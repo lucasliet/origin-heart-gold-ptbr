@@ -26,7 +26,7 @@ SITE_URL = os.environ.get('GUIDE_PUBLIC_URL', '')
 TEMPLATE_HEADER = r'''
 #set page(paper: "a4", margin: (x: 2cm, y: 2.2cm), numbering: "1",
   header: context { if counter(page).get().first() > 2 [ #set text(8pt, fill: luma(120)); Origin HeartGold · Guia de missões #h(1fr) #counter(page).display() ] })
-#set text(font: ("Noto Sans", "Helvetica Neue", "Arial", "PingFang SC", "Noto Sans CJK SC"), size: 9.5pt, lang: "pt-BR")
+#set text(font: ("Noto Sans", "Helvetica Neue", "Arial", "PingFang SC", "Noto Sans CJK SC"), size: 9.5pt, lang: "pt", region: "BR")
 #set par(justify: false, leading: 0.6em)
 #show heading.where(level: 1): it => { pagebreak(weak: true); block(below: 1em, text(20pt, weight: "bold", fill: rgb("#8c6400"), it.body)) }
 #show heading.where(level: 2): it => block(above: 1.4em, below: 0.6em, sticky: true, text(12pt, weight: "bold", it.body))
@@ -172,9 +172,9 @@ def main(argv=None):
         hdr = os.path.join(tmp, 'header.typ')
         open(src, 'w', encoding='utf-8').write(md)
         open(hdr, 'w', encoding='utf-8').write(TEMPLATE_HEADER)
-        cmd = ['pandoc', src, '-f', 'gfm+yaml_metadata_block', '-o', a.out, '--pdf-engine=typst',
+        cmd = ['pandoc', src, '-f', 'gfm+yaml_metadata_block-tex_math_dollars', '--wrap=none', '-o', os.path.abspath(a.out), '--pdf-engine=typst',
                '--toc', '--toc-depth=1', '--resource-path=' + GUIDE, '-H', hdr, '-V', 'papersize=a4']
-        r = subprocess.run(cmd, capture_output=True, text=True)
+        r = subprocess.run(cmd, capture_output=True, text=True, cwd=GUIDE)
         if r.returncode:
             print(r.stderr[-3000:])
             return r.returncode

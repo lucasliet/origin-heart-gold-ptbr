@@ -18,8 +18,8 @@ test('Charmander distinguishes morning wild encounter, starter choice and Pikach
   assert.match(conditions(rescue), /Pikachu starter only/);
   assert.match(conditions(rescue), /before the Cascade Badge/);
   assert.doesNotMatch(s.how, /Route 3/);
-  assert.ok(s.quests.some(q => q.href.includes('abandoned-charmander')));
-  assert.ok(!s.quests.some(q => q.title.includes('Meowth thief')));
+  assert.ok(s.quests.some(q => q.href.includes('o-charmander-abandonado')));
+  assert.ok(!s.quests.some(q => q.title.includes('Meowth ladrão')));
   assert.ok(!areas.find(a => a.slug === 'route-3').statics.some(a => a.id === 4));
 });
 

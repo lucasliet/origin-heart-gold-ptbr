@@ -69,7 +69,7 @@ test('emulator-verified: paralysis halves Speed (100 → 50 moves before 49, aft
   const r = calc.speedOrder(fast, { speciesId: 143, level: 30, nature: 'Serious', abilityId: 50, itemId: null, moveIds: [] });
   const unpar = calc.speedOrder({ ...fast, status: '' }, { speciesId: 143, level: 30, nature: 'Serious', abilityId: 50, itemId: null, moveIds: [] });
   assert.equal(r.aSpeed, Math.floor(unpar.aSpeed / 2));
-  assert.ok(!r.caveats.some(c => c.startsWith('Paralysis')));
+  assert.ok(!r.caveats.some(c => c.startsWith('Paralisia')));
 });
 
 test('emulator-verified: no caveat for Glaive Rush, Parental Bond, hail, or the two inert duplicate items checked', () => {
@@ -82,8 +82,8 @@ test('emulator-verified: no caveat for Glaive Rush, Parental Bond, hail, or the 
     calc.calculateMatchup(machamp, { ...snorlax, itemId: 324 }),
   ];
   const caveats = all.flatMap(r => r.moves[0].caveats);
-  assert.ok(!caveats.some(c => /Glaive Rush|Parental Bond|hail chip|not confirmed in game/.test(c)), caveats.join(' | '));
-  assert.ok(all[3].moves[0].caveats.some(c => c.includes('This Rocky Helmet') && c.includes('checked in game')));
+  assert.ok(!caveats.some(c => /Glaive Rush|Parental Bond|dano de granizo|não confirmad[oa] (?:no|neste) jogo/.test(c)), caveats.join(' | '));
+  assert.ok(all[3].moves[0].caveats.some(c => c.includes('Rocky Helmet não tem efeito') && c.includes('verificado no jogo')));
 });
 
 test('emulator-verified: Corrosion leaves Steel types immune to Poison moves', () => {
@@ -91,5 +91,5 @@ test('emulator-verified: Corrosion leaves Steel types immune to Poison moves', (
     itemId: null, moveIds: [moves.find(m => m.name === 'Poison Jab').id] };
   const r = calc.calculateMatchup(corr, { speciesId: 379, level: 100, nature: 'Serious', abilityId: 50, itemId: null, moveIds: [] });
   assert.equal(r.moves[0].maxDamage, 0);
-  assert.ok(r.notes.some(n => n.startsWith('Corrosion does not')));
+  assert.ok(r.notes.some(n => n.startsWith('Corrosion não permite')));
 });

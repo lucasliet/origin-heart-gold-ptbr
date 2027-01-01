@@ -136,18 +136,18 @@ test('Showdown export and import round-trip with the hack’s names', () => {
   assert.equal(team.sets[0].set.ability, ABILITY['Surge Surfer']);
   const bad = importShowdown(dex, 'Pikachoo @ Leftovers\n- Thunderbolt\n\nPikachu @ Mystery Thing\nAbility: Drizzle\n- Not A Move\n- Thunderbolt');
   assert.deepEqual(bad.errors, [
-    'Unknown Pokémon “Pikachoo”. Use the name shown in this guide’s Pokédex.',
-    'Pikachu: unknown item “Mystery Thing”.',
-    'Pikachu can’t have the Ability Drizzle in this game.',
-    'Pikachu: unknown move “Not A Move”.',
+    'Pokémon desconhecido: “Pikachoo”. Use o nome mostrado na Pokédex deste guia.',
+    'Pikachu: item desconhecido “Mystery Thing”.',
+    'Pikachu não pode ter a habilidade Drizzle neste jogo.',
+    'Pikachu: golpe desconhecido “Not A Move”.',
   ]);
-  assert.deepEqual(importShowdown(dex, '  ').errors, ['Paste a set in Showdown format first.']);
+  assert.deepEqual(importShowdown(dex, '  ').errors, ['Cole primeiro um set no formato Showdown.']);
   const hp = importShowdown(dex, 'Pikachu\n- Hidden Power [Fire]\n- Thunderbolt');
   assert.deepEqual(hp.errors, []);
-  assert.ok(hp.warnings.some(w => w.includes('Hidden Power’s type comes from the IVs')));
+  assert.ok(hp.warnings.some(w => w.includes('o tipo de Hidden Power vem dos IVs')));
   assert.equal(hp.sets[0].set.moves[0], MOVE['Hidden Power']);
   assert.deepEqual(importShowdown(dex, 'Pikachu\nEVs: 252 Atk / 252 Spe / 252 HP\n- Thunderbolt').errors,
-    ['Pikachu: EVs add up to 756; the most a Pokémon can have is 510.']);
+    ['Pikachu: os EVs somam 756; o máximo permitido por Pokémon é 510.']);
   assert.ok(showdownAliases('Heat Rotom', new Set(['Rotom'])).includes('Rotom-Heat'));
 });
 

@@ -40,7 +40,7 @@ test('indexable pages have unique titles and descriptions, valid JSON-LD and a s
 		const graph = JSON.parse(blocks[0][1])['@graph'];
 		assert.ok(graph.some((n) => n['@type'] === 'Organization') && graph.some((n) => n['@type'] === 'WebSite'), rel);
 		assert.match(html, /<meta property="og:image" content="https:\/\/[^"]+\/og\/default\.png"/, rel);
-		assert.match(html, /<meta property="og:locale" content="en_US"/, rel);
+		assert.match(html, /<meta property="og:locale" content="pt_BR"/, rel);
 		checked++;
 		if (!canonical.endsWith(rel)) continue; // a duplicate that names its main page
 		const title = unescape(html.match(/<title>([^<]*)<\/title>/)[1]);
@@ -54,7 +54,7 @@ test('indexable pages have unique titles and descriptions, valid JSON-LD and a s
 	// A /preview/ build (GUIDE_PREVIEW=1) marks every page noindex: there is nothing indexable to check.
 	if (checked === 0 && seen > 0) { t.skip('preview build: every page is noindex'); return; }
 	assert.ok(checked > 4000, `${checked} pages`);
-	assert.equal(titles.get('Pokémon Origin HeartGold English Patch & Guide'), '/');
+	assert.equal(titles.get('Pokémon Origin HeartGold — Patch PT-BR e Guia'), '/');
 });
 
 test('home, patch and FAQ structured data', { skip: !built }, () => {
@@ -66,7 +66,7 @@ test('home, patch and FAQ structured data', { skip: !built }, () => {
 	const faq = ld('faq/index.html').find((n) => [].concat(n['@type']).includes('FAQPage'));
 	assert.ok(faq.mainEntity.length >= 10 && faq.mainEntity.every((q) => q.name && q.acceptedAnswer.text));
 	const crumbs = ld('pokemon/cyndaquil/index.html').find((n) => n.breadcrumb).breadcrumb.itemListElement.map((i) => i.name);
-	assert.deepEqual(crumbs, ['Home', 'Pokémon', '#0155 Cyndaquil']);
+	assert.deepEqual(crumbs, ['Início', 'Pokémon', '#0155 Cyndaquil']);
 });
 
 test('sitemap leaves out noindex and duplicate pages; icons and llms files exist', { skip: !built }, () => {

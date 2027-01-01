@@ -2,7 +2,7 @@
 // Changelog & contributors: one section per public release, newest first, from src/data/releases.json
 // (player-facing summaries written from CHANGELOG.md) and src/data/contributors.json (who helped with each release).
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { ownReleases, baseReleases, contributors, releaseUrl, formatDate, OFFICIAL_LINE, DISCORD_URL, RELEASES_URL } from '../../lib/site-meta';
+import { ownReleases, baseReleases, contributors, releaseUrl, formatDate, OFFICIAL_LINE, RELEASES_URL } from '../../lib/site-meta';
 import { url } from '../../lib/data';
 import { releaseChangeHtml as inline } from '../../lib/release-text';
 import Cjk from '../../components/Cjk.astro';
@@ -46,7 +46,6 @@ const headings = [
 
 <h2 id="credits">Créditos</h2>
 <p>Origin HeartGold (<span lang="zh-Hans">起源心金</span>) é uma ROM hack feita por <strong><span lang="zh-Hans">雁南飞</span>TB (Yannanfei TB)</strong>, com a v4 feita por <strong>Alex</strong>. Os patches chineses foram empacotados por u/riap0526, a tradução parcial v3 em inglês de u/Shake69 foi reutilizada na base em inglês, e a tradução em português brasileiro é mantida neste repositório. Alguns gráficos no jogo vêm do hg-engine e de seus colaboradores. A lista completa, com as ferramentas e imagens que este site usa, está na seção de <a href={url('/about/#créditos')}>créditos</a> da página Sobre.</p>
-<p>Encontrou um problema ou quer ajudar a testar o próximo lançamento? Entre no <a href={DISCORD_URL}>Discord</a> oficial ou <a href={url('/contribute/')}>relate o problema</a>.</p>
 </StarlightPage>
 <style>
 	.release + .release { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--sl-color-gray-6); }

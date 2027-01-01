@@ -363,7 +363,7 @@ const base = raw.endsWith('/') ? raw : raw + '/';
 					return;
 				}
 				if (!m.verified) {
-					fail(`<p><strong>O jogo com patch não passou na verificação final.</strong> O SHA-1 obtido é ${esc(m.sha1)}, mas deveria ser ${esc(latest!.patched_sha1)}. Não jogue este arquivo. Tente novamente ou use os passos manuais abaixo; se acontecer de novo, por favor <a href="${esc(repo)}/issues" rel="noopener">relate o problema</a>.</p>`);
+					fail(`<p><strong>O jogo com patch não passou na verificação final.</strong> O SHA-1 obtido é ${esc(m.sha1)}, mas deveria ser ${esc(latest!.patched_sha1)}. Não jogue este arquivo. Tente novamente ou use os passos manuais abaixo.</p>`);
 					return;
 				}
 				setBusy(false);

@@ -176,7 +176,7 @@
 3. Volte ao portão e fale com ele. "Convince him to go home?" → **Sim**. Ele volta para casa.
 4. De volta a Blackthorn, o pai agradece.
 
-**Recompensa:** o pai oferece ensinar **Play Rough** (de graça, sempre que você pedir). A partir da rc8 ele ensina Play Rough. Na rc7 e anteriores, o movimento que ele ensinava de fato era **[Flail](/moves/flail/)** (um bug da hack; veja [Problemas conhecidos](known-issues.md#tutor-de-play-rough-ensina-flail)).
+**Recompensa:** o pai oferece ensinar **Play Rough** (de graça, sempre que você pedir). No patch PT-BR ele ensina Play Rough mesmo. Na hack original em chinês, o movimento que ele ensina de fato é **[Flail](/moves/flail/)** (um bug da hack; veja [Problemas conhecidos](known-issues.md#tutor-de-play-rough-ensina-flail)).
 
 **Observações:** se você ainda não tiver falado com o pai dele, ele apenas conta a própria história.
 
@@ -205,7 +205,7 @@
 - **National Park, casais em encontro** (Batalhas em Dupla opcionais, sem recompensa): Rich Boy Alan & Lady Olivia (cerca de dez passos ao norte da entrada sul), Veteran Wilbur & Veteran Nancy (lado oeste, a leste das crianças do namorico), Karate King Ming & Aroma Lady Connie (logo ao sul da entrada leste), Ace Trainers Everett & Penny (meio da metade norte do parque). Nv. 62–65. Uma vitória em cada.
 - **National Park, Bugsy:** cerca de 17 passos a oeste da entrada leste. Após sua entrada final no Hall da Fama, às **segundas, quartas e sextas-feiras**, Bugsy oferece uma foto.
 - **Rota 35, Ace Trainer Marshal** (o homem com um Glaceon, lado leste da rota): Batalha Simples ou em Dupla mediante pedido, Nv. 81–82, repetível, sem recompensa.
-- **Rota 36, Arthur (quintas-feiras):** alguns passos ao norte da porta do portão que leva ao sul para as Ruins of Alph. O irmão da quinta-feira dá uma **Hard Stone**. Se você tiver encontrado todos os sete irmãos, ele dá uma fita ao seu Pokémon líder no lugar; o presente termina normalmente a partir da rc8 (na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; [problema conhecido](known-issues.md#mensagem-da-ribbon-do-arthur)).
+- **Rota 36, Arthur (quintas-feiras):** alguns passos ao norte da porta do portão que leva ao sul para as Ruins of Alph. O irmão da quinta-feira dá uma **Hard Stone**. Se você tiver encontrado todos os sete irmãos, ele dá uma fita ao seu Pokémon líder no lugar; o presente termina normalmente no patch PT-BR (na hack original em chinês a mensagem fica na tela até você andar ou apertar X; [problema conhecido](known-issues.md#mensagem-da-ribbon-do-arthur)).
 - **Rota 36, vendedor de Honey** (o homem com dois Combee, alguns passos a oeste do portão de Violet City): vende Honey, 1/3/5/10 por $200/$600/$1.000/$2.000.
 - **Pokéathlon Dome**: o Pokéathlon habitual de HeartGold. Três fãs dão um **Rare Candy** cada quando seus recordes passam da meta deles: a senhora no 1F por **1.000 saltos no total**, o homem no 1F por **2.001 investidas no total**, o homem do lado de fora do Dome por **1.000 corridas no total**.
 
@@ -431,7 +431,7 @@
 ## Ecruteak City: pequenos extras
 <!-- quest: kind=side; id=q-0293 -->
 
-- **Sunny, o irmão do domingo (Rota 37, apenas aos domingos):** dá um **Magnet**. Se você tiver encontrado todos os sete irmãos ele dá uma fita ao seu Pokémon líder no lugar (isso termina normalmente a partir da rc8; na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; veja [Problemas conhecidos](known-issues.md#mensagem-da-ribbon-do-arthur)).
+- **Sunny, o irmão do domingo (Rota 37, apenas aos domingos):** dá um **Magnet**. Se você tiver encontrado todos os sete irmãos ele dá uma fita ao seu Pokémon líder no lugar (isso termina normalmente no patch PT-BR; na hack original em chinês a mensagem fica na tela até você andar ou apertar X; veja [Problemas conhecidos](known-issues.md#mensagem-da-ribbon-do-arthur)).
 - **Sage Mozhi (Rota 37):** Batalha Simples ou em Dupla repetível.
 - **Fã do S.S. Anne:** na casa da esquerda (oeste) entre as duas logo ao sul da Burned Tower. Apenas se você salvou o S.S. Anne. Dá uma **Muscle Band** uma vez.
 - **Tutor de Eruption (Burned Tower 1F):** o sobrevivente do S.S. Anne ensina Eruption apenas se o navio não afundou. **Tutor de Aura Sphere (portão da Bell Tower):** após a batalha da Burned Tower, o guarda ao fundo do portão (o mesmo que fez o quiz) ensina Aura Sphere.

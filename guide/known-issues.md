@@ -2,9 +2,9 @@
 
 [← Índice do guia](README.md)
 
-Estes são suspeitos bugs da hack original em chinês, encontrados ao ler os arquivos do jogo. A tradução mantém o comportamento da hack exatamente como ele é, então eles são relatados aqui, não corrigidos. Vários deles foram corrigidos no patch em inglês; as respectivas entradas dizem a partir de qual versão. **Entradas marcadas com "Corrigido em rc8" não acontecem mais na v1.0.0-rc8 e posteriores; elas continuam listadas para que jogadores de uma versão anterior saibam o que esperar.** A maioria ainda não foi confirmada dentro do jogo; as entradas que foram testadas em emulador informam isso.
+Estes são suspeitos bugs da hack original em chinês, encontrados ao ler os arquivos do jogo. A tradução mantém o comportamento da hack exatamente como ele é, então eles são relatados aqui, não corrigidos. Vários deles já vêm corrigidos no patch PT-BR. **Entradas marcadas com "Corrigido no patch PT-BR" não acontecem na v1.0.0; elas continuam listadas para quem joga a hack original em chinês.** A maioria ainda não foi confirmada dentro do jogo; as entradas que foram testadas em emulador informam isso.
 
-Cada entrada explica o que você faria no jogo, o que dá errado e como evitar ou recuperar. A maior parte trata de um item, cena ou batalha perdidos. Alguns podem travar o jogo (uma derrota em Rock Tunnel ou contra o Magcargo da Torre Pokémon, entrar em Goldenrod City em um estado incomum da história; a Double Battle da Loja de Departamentos com apenas um Pokémon foi corrigida na rc8), e duas cenas gravam além do fim dos registros de história do jogo, invadindo os dados da sua Pokédex (veja [Registros de história fora do limite (dados do save)](#registros-de-história-fora-do-limite-dados-do-save)).
+Cada entrada explica o que você faria no jogo, o que dá errado e como evitar ou recuperar. A maior parte trata de um item, cena ou batalha perdidos. Alguns podem travar o jogo (uma derrota em Rock Tunnel ou contra o Magcargo da Torre Pokémon, entrar em Goldenrod City em um estado incomum da história; a Double Battle da Loja de Departamentos com apenas um Pokémon já vem corrigida no patch PT-BR), e duas cenas gravam além do fim dos registros de história do jogo, invadindo os dados da sua Pokédex (veja [Registros de história fora do limite (dados do save)](#registros-de-história-fora-do-limite-dados-do-save)).
 
 ## Confira estes primeiro
 
@@ -47,9 +47,9 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Aviso de apelido do Poliwag diz Poliwhirl
 
-**Na hack em chinês, o jogo pergunta "Dar um apelido a Poliwhirl?" depois que você recebe um Poliwag.** Você recebe mesmo um Poliwag. O patch em inglês pergunta "Give Poliwag a nickname?" da rc6 em diante; da rc5 para trás nomeia Poliwhirl, como o chinês. Cosmético. Um presente separado de Poliwhirl na mesma casa não pode ser alcançado.
+**Na hack em chinês, o jogo pergunta "Dar um apelido a Poliwhirl?" depois que você recebe um Poliwag.** Você recebe mesmo um Poliwag. O patch PT-BR pergunta pelo Poliwag. Cosmético. Um presente separado de Poliwhirl na mesma casa não pode ser alcançado.
 
-*Fonte:* bank 0537#87; file 842 L6375 (`GiveMon 60` depois msg 87); o presente de Poliwhirl é script 9, inalcançável. Corrigido em inglês com aprovação do usuário na rc6 (D-2282, D-1496).
+*Fonte:* bank 0537#87; file 842 L6375 (`GiveMon 60` depois msg 87); o presente de Poliwhirl é script 9, inalcançável. Corrigido na base em inglês com aprovação do usuário (D-2282, D-1496).
 
 ### Cena de espionagem não utilizada na Rota 2
 
@@ -89,7 +89,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Incompatibilidades de Romance Mail
 
-**Os pedidos de Romance Mail não batem com o que é recolhido.** Se fosse possível chegar à mudança, alguns pares pediriam uma Mail e levariam outra, e duas dessas Mails não podem ser obtidas em lugar algum. Red nem sequer tem cena de carta de amor. Isso só importa se a mudança algum dia se tornar alcançável (veja a entrada acima). Corrigido em rc8 para as cenas da Cynthia na casa em Pallet Town: ela agora recolhe a Snow Mail que pede e sua resposta "I'm busy" exibe sua própria fala. O "Rest in my room" da Cynthia tem entrada própria em [Ilex Forest e Goldenrod City](#ilex-forest-e-goldenrod-city).
+**Os pedidos de Romance Mail não batem com o que é recolhido.** Se fosse possível chegar à mudança, alguns pares pediriam uma Mail e levariam outra, e duas dessas Mails não podem ser obtidas em lugar algum. Red nem sequer tem cena de carta de amor. Isso só importa se a mudança algum dia se tornar alcançável (veja a entrada acima). Corrigido no patch PT-BR para as cenas da Cynthia na casa em Pallet Town: ela agora recolhe a Snow Mail que pede e sua resposta "I'm busy" exibe sua própria fala. O "Rest in my room" da Cynthia tem entrada própria em [Ilex Forest e Goldenrod City](#ilex-forest-e-goldenrod-city).
 
 *Fonte:* carta de amor no PC do 2F (ramos de file 843 L363): Yellow verifica e recolhe Heart Mail (143, L1345/@2836); Green verifica e recolhe Grass Mail (137, L1372/@3234); Misty verifica Grass Mail (137, L1399) mas recolhe Bubble Mail (139, @3637); Cynthia verifica Snow Mail (144, L1318) mas recolhe Heart Mail (143, @2438). "Rest in my room" do 1F (file 842 script 15): Yellow 143/143, Green 137/137, Misty 139/139, Cynthia verifica 144 (L7063) mas recolhe 139 (@8417). Red não tem ramo de carta de amor, e o menu do script 13 dele não tem a opção "Rest in my room" (537#210 inalcançável). Bubble Mail e Snow Mail não têm fonte no jogo (site/src/data/items.json: sem fontes) (D-1398, D-1343).
 
@@ -181,7 +181,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Preço da TM no S.S. Anne
 
-**A loja do navio S.S. Anne exige $400 na checagem, mas cobra $4,000.** Com $400–$3,999 você ainda consegue comprar e seu dinheiro cai para $0 (testado em emulador: $1,000 → $0, $5,000 → $1,000). O menu diz "TM63" (em chinês também), mas você recebe **TM21 Frustration**. **Corrigido em rc8:** a loja agora recusa se você tiver menos de $4,000. Na rc7 e anteriores, tenha pelo menos $4,000 antes de comprar.
+**A loja do navio S.S. Anne exige $400 na checagem, mas cobra $4,000.** Com $400–$3,999 você ainda consegue comprar e seu dinheiro cai para $0 (testado em emulador: $1,000 → $0, $5,000 → $1,000). O menu diz "TM63" (em chinês também), mas você recebe **TM21 Frustration**. **Corrigido no patch PT-BR:** a loja recusa se você tiver menos de $4,000. Na hack original, tenha pelo menos $4,000 antes de comprar.
 
 *Fonte:* file 156 L4328 `HasEnoughMoneyImmediate 400`, L4349 `SubMoneyImmediate 4000`; bank 252#31 ("Frustration TM63, $4000"); item 348.
 
@@ -461,7 +461,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Travamento na Double Battle da Safari Zone
 
-**Corrigido em rc6 no patch em inglês: os encontros selvagens na Safari Zone são sempre batalhas individuais.** Na hack em chinês, e nos patches em inglês até a rc5, cerca de um em cada quatro encontros selvagens na Safari Zone pode virar uma Double Battle quebrada que trava o jogo. Se você tiver dois ou mais Pokémon capazes de batalhar, o jogo pode montar uma Double Battle selvagem, mas a Safari Zone cria apenas um Pokémon selvagem: o segundo é lixo invisível e o jogo trava no menu de comandos. Na rc5 ou anteriores, entre na Safari Zone com apenas um Pokémon capaz de batalhar (deposite o resto ou leve Pokémon desmaiados). Testado em emulador (ROM em chinês e build em inglês) e relatado por jogadores; a correção foi testada no DeSmuME e no melonDS.
+**Corrigido no patch PT-BR: os encontros selvagens na Safari Zone são sempre batalhas individuais.** Na hack em chinês, cerca de um em cada quatro encontros selvagens na Safari Zone pode virar uma Double Battle quebrada que trava o jogo. Se você tiver dois ou mais Pokémon capazes de batalhar, o jogo pode montar uma Double Battle selvagem, mas a Safari Zone cria apenas um Pokémon selvagem: o segundo é lixo invisível e o jogo trava no menu de comandos. Na hack original, entre na Safari Zone com apenas um Pokémon capaz de batalhar (deposite o resto ou leve Pokémon desmaiados). Testado em emulador (ROM em chinês e build em inglês) e relatado por jogadores; a correção foi testada no DeSmuME e no melonDS.
 
 *Fonte:* D-1535. ov2 0x022470C4: a rolagem de Double Battle selvagem (rand % 4 com 2+ Pokémon utilizáveis) roda antes da verificação de Safari, e o ramo da Safari (0x0224718C → 0x02248204) cria apenas um Pokémon selvagem. O Bug-Catching Contest passa pelo mesmo código (lido apenas do código); você entra nele com um Pokémon, então não precisa de aviso. Correção: work/patches/safari-no-wild-double (D-2289), uma exceção aprovada pelo usuário para D-1337.
 
@@ -471,7 +471,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Aula de Lightning Whip ensina Charge
 
-**Corrigido em rc8: a aula de "Lightning Whip" do Ma Baoguo no Fighting Dojo de Saffron agora sempre ensina Volt Switch.** Na rc7 e anteriores, ela ensinava Charge a um Pokémon com espaço livre para golpe, e só um Pokémon que já soubesse quatro golpes (e esquecesse um) aprendia Volt Switch. De qualquer forma ele diz que aprendeu Lightning Whip e cobra $10,000; nessas versões, ensine a um Pokémon que saiba quatro golpes. Testado em emulador: um Pikachu com três golpes aprendeu Charge, um com quatro golpes aprendeu Volt Switch; $10,000 foram cobrados nas duas vezes.
+**Corrigido no patch PT-BR: a aula de "Lightning Whip" do Ma Baoguo no Fighting Dojo de Saffron sempre ensina Volt Switch.** Na hack original, ela ensina Charge a um Pokémon com espaço livre para golpe, e só um Pokémon que já saiba quatro golpes (e esqueça um) aprende Volt Switch. De qualquer forma ele diz que aprendeu Lightning Whip e cobra $10,000; na hack original, ensine a um Pokémon que saiba quatro golpes. Testado em emulador: um Pikachu com três golpes aprendeu Charge, um com quatro golpes aprendeu Volt Switch; $10,000 foram cobrados nas duas vezes.
 
 *Fonte:* file 829 L4309: `CountMonMoves` ≤ 3 → L6363 `SetMonMove` golpe 268 (Charge, o número antigo da v3 do golpe); quatro golpes → @4437 golpe 521 (Volt Switch); o caminho de tentativa extra (L6641, @6748) também usa 268 (D-1347; `emu_harness.py hackbugs --case tutor`).
 
@@ -489,7 +489,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Lairon da Rota 21 chamado de Onix
 
-**O Lairon do Treinador da Rota 21 é chamado de Onix uma vez, e você ouve o grito de Onix.** Você não batalha contra ele; o Lairon fica ao lado dele tentando quebrar a barreira do Mr. Mime. Em chinês também diz Onix nessa fala. Cosmético. Na rc8, as duas falas em que ele manda o Lairon entrar dizem Lairon, como em chinês (patches anteriores em inglês diziam Onix ali); o comentário posterior dele e o grito continuam sendo de Onix, como na hack.
+**O Lairon do Treinador da Rota 21 é chamado de Onix uma vez, e você ouve o grito de Onix.** Você não batalha contra ele; o Lairon fica ao lado dele tentando quebrar a barreira do Mr. Mime. Em chinês também diz Onix nessa fala. Cosmético. As duas falas em que ele manda o Lairon entrar dizem Lairon, como em chinês; o comentário posterior dele e o grito continuam sendo de Onix, como na hack.
 
 *Fonte:* bank 0732#18/#19 dizem Lairon (可多拉) e #21 diz Onix (大岩蛇); o grito é da espécie 95 (Onix) (file 957 L260/L610; D-0691).
 
@@ -799,7 +799,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Preço do Irmão Cabeleireiro
 
-**O Irmão Cabeleireiro mais novo exige $500, mas cobra $300.** No jogo americano ele verifica e cobra $300; a hack aumentou só a verificação. **Corrigido em rc8:** $300 já bastam. Na rc7 e anteriores, tenha $500 com você.
+**O Irmão Cabeleireiro mais novo exige $500, mas cobra $300.** No jogo americano ele verifica e cobra $300; a hack aumentou só a verificação. **Corrigido no patch PT-BR:** $300 já bastam. Na hack original, tenha $500 com você.
 
 *Fonte:* file 94 L2806 (`HasEnoughMoneyImmediate 500`) / L2912 (`SubMoneyImmediate 300`).
 
@@ -835,13 +835,13 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Double Battle da Loja de Departamentos com um Pokémon
 
-**Corrigido em rc8: defender o homem cego no 6F da Loja de Departamentos com menos de dois Pokémon não trava mais o jogo; a Double Battle vira uma Single Battle.** Na rc7 e anteriores ela travava o jogo. A Double Battle dos compradores começa sem verificar o tamanho da sua equipe. Com um Pokémon, um segundo Pokémon quebrado ("nnnnnnr", Nv. 2) aparece ao lado do seu, e o jogo trava assim que você escolhe FIGHT. Nessas versões, tenha pelo menos dois Pokémon antes de responder Sim. Testado em emulador (ROM em chinês e build em inglês); com uma equipe cheia a mesma batalha ocorre normalmente.
+**Corrigido no patch PT-BR: defender o homem cego no 6F da Loja de Departamentos com menos de dois Pokémon não trava o jogo; a Double Battle vira uma Single Battle.** Na hack original, ela trava o jogo. A Double Battle dos compradores começa sem verificar o tamanho da sua equipe. Com um Pokémon, um segundo Pokémon quebrado ("nnnnnnr", Nv. 2) aparece ao lado do seu, e o jogo trava assim que você escolhe FIGHT. Na hack original, tenha pelo menos dois Pokémon antes de responder Sim. Testado em emulador (ROM em chinês e build em inglês); com uma equipe cheia a mesma batalha ocorre normalmente.
 
 *Fonte:* file 901 script 11, L3087 `TrainerBattle 777, 778, 0, 0` (sem `GetPartyCount` antes). Observado (`emu_harness.py guide0813 --case white_flute`): equipe reduzida a um como o jogo deixa após um depósito (contagem 1, os outros espaços limpos); ambas as equipes dos compradores são montadas, o menu de batalha aparece, tocar em FIGHT deixa a tela inferior em branco e a CPU em loop em 0x01FF8030; o controle com seis Pokémon conclui o turno (D-1559).
 
 ### Preço da vidente
 
-**A leitura do Pokémon ideal pela vidente exige $300 na checagem, mas cobra $10,000.** Com $300–$9,999 você ainda recebe o item, e seu dinheiro cai para $0. **Corrigido em rc8:** ela agora recusa se você tiver menos de $10,000. Na rc7 e anteriores, tenha $10,000 antes de pedir. Testado em emulador: $5,000 → $0 com o item; $20,000 → $10,000. Se você pedir uma leitura de amor sem ter $10,000, ela recusa e o menu tátil na tela inferior fica escondido; você ainda pode andar e apertar X para abrir o menu. Cosmético.
+**A leitura do Pokémon ideal pela vidente exige $300 na checagem, mas cobra $10,000.** Com $300–$9,999 você ainda recebe o item, e seu dinheiro cai para $0. **Corrigido no patch PT-BR:** ela recusa se você tiver menos de $10,000. Na hack original, tenha $10,000 antes de pedir. Testado em emulador: $5,000 → $0 com o item; $20,000 → $10,000. Se você pedir uma leitura de amor sem ter $10,000, ela recusa e o menu tátil na tela inferior fica escondido; você ainda pode andar e apertar X para abrir o menu. Cosmético.
 
 *Fonte:* file 895 L228 `HasEnoughMoneyImmediate 300`; `SubMoneyImmediate 10000` em L313/L537/L589. Leitura de amor: L323 → L484 sem `TouchscreenMenuShow` (D-1546).
 
@@ -895,7 +895,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Opção de 500 fichas no Game Corner
 
-**Com o preço aumentado no Game Corner, "500 coins for $50000" entrega apenas 50 fichas.** **Corrigido em rc8:** a opção entrega 500 fichas. Na rc7 e anteriores, escolha "50 coins for $5000" em vez disso, quantas vezes precisar. Testado: $60,000 → $10,000 por 50 fichas; a opção de $5,000 entrega as mesmas 50 fichas.
+**Com o preço aumentado no Game Corner, "500 coins for $50000" entrega apenas 50 fichas.** **Corrigido no patch PT-BR:** a opção entrega 500 fichas. Na hack original, escolha "50 coins for $5000" em vez disso, quantas vezes precisar. Testado: $60,000 → $10,000 por 50 fichas; a opção de $5,000 entrega as mesmas 50 fichas.
 
 *Fonte:* file 903 L6374–L6455 (menu 94/95) → L7575: `HasEnoughMoneyImmediate 50000`, `SubMoneyImmediate 50000`, `GiveCoins 50` (L7596–L7623) (D-1415).
 
@@ -959,7 +959,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Mensagem da ribbon do Arthur
 
-**Corrigido em rc8: o presente de ribbon do Arthur na Rota 36 (e o dos outros seis irmãos dos dias da semana) agora termina normalmente.** Na rc7 e anteriores, a mensagem ficava presa na tela. Isso acontecia com todos os sete irmãos dos dias da semana. Arthur entrega sua ribbon às quintas-feiras depois que você conhece os sete. O seu primeiro Pokémon da equipe recebe a ribbon, mas a cena para logo após a mensagem de "colocou a ribbon", que permanece na tela. O jogo não trava: você ainda consegue andar, e apertar X abre o menu (que limpa a mensagem) e permite salvar. Versões anteriores desta página chamavam isso de travamento; testado em emulador, não é um travamento.
+**Corrigido no patch PT-BR: o presente de ribbon do Arthur na Rota 36 (e o dos outros seis irmãos dos dias da semana) termina normalmente.** Na hack original, a mensagem fica presa na tela. Isso acontece com todos os sete irmãos dos dias da semana. Arthur entrega sua ribbon às quintas-feiras depois que você conhece os sete. O seu primeiro Pokémon da equipe recebe a ribbon, mas a cena para logo após a mensagem de "colocou a ribbon", que permanece na tela. O jogo não trava: você ainda consegue andar, e apertar X abre o menu (que limpa a mensagem) e permite salvar. Versões anteriores desta página chamavam isso de travamento; testado em emulador, não é um travamento.
 
 *Fonte:* file 243 script 2 (dia da semana 4, var 0x4094 = 7) → L1617 → L2301–L2334: `GiveRibbon` 62, `PlayFanfare [20]`, depois opcode 2009 em @2334, que o interpretador (RunScriptContext 0x0203F474) rejeita por ser ≥ 843 comandos e interrompe o script (D-1331; work/notes/softlock_audit.md). Observado para todos os sete irmãos em ambas as ROMs (`emu_harness.py guide0813 --case ribbon`): o byte de ribbon do líder muda, o script morre no opcode inválido, a janela permanece aberta, o jogador anda, X abre o menu e SALVAR pergunta se quer salvar; o presente diário normal (var 0x4094 = 6) termina sem problemas. O restante do final original (`WaitFanfare`, o `SetFlag` do dia, `CloseMsg`, `ReleaseAll`) nunca executa (D-1558).
 
@@ -1225,7 +1225,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Mensagem da ribbon do Santos e do Wesley
 
-**Corrigido em rc8: o presente de ribbon do Santos (e o do Wesley no Lake of Rage) agora termina normalmente.** Na rc7 e anteriores, a mensagem ficava presa na tela. Era o mesmo deslize de todos os sete irmãos dos dias da semana. Eles só oferecem a ribbon depois que você conhece os sete, no dia próprio de cada um. O seu primeiro Pokémon recebe a ribbon; afaste-se andando ou aperte X para limpar a mensagem. O jogo não trava (testado em emulador; veja [Mensagem da ribbon do Arthur](#mensagem-da-ribbon-do-arthur)).
+**Corrigido no patch PT-BR: o presente de ribbon do Santos (e o do Wesley no Lake of Rage) termina normalmente.** Na hack original, a mensagem fica presa na tela. É o mesmo deslize de todos os sete irmãos dos dias da semana. Eles só oferecem a ribbon depois que você conhece os sete, no dia próprio de cada um. O seu primeiro Pokémon recebe a ribbon; afaste-se andando ou aperte X para limpar a mensagem. O jogo não trava (testado em emulador; veja [Mensagem da ribbon do Arthur](#mensagem-da-ribbon-do-arthur)).
 
 *Fonte:* file 937 script 7: ramo da ribbon quando var 0x4094 = 7 e dia da semana 6 (L197 → L1611 → L2751); L2774 `GiveRibbon` 64, `PlayFanfare [20]` em L2780, opcode 2009 em @2784. Wesley: file 934 L5643 `GiveRibbon` 61, mesmos bytes (@5653). Ambos observados com `emu_harness.py guide0813 --case ribbon` (Wesley em uma quarta-feira calma, flag 202 e var 0x40B2 = 5). D-1331, D-1558; work/notes/softlock_audit.md.
 
@@ -1237,7 +1237,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Tutor de Play Rough ensina Flail
 
-**Corrigido em rc8: o tutor de "Play Rough" em Blackthorn agora ensina Play Rough.** Na rc7 e anteriores ele ensinava Flail. O pai da Treinadora do Dragonair fujão promete Play Rough, e todas as falas dizem Play Rough, mas seu Pokémon aprendia Flail. Testado em emulador: um Pokémon com três golpes e um com quatro aprenderam Flail; a tela de esquecer golpe já mostra Flail como o novo golpe.
+**Corrigido no patch PT-BR: o tutor de "Play Rough" em Blackthorn ensina Play Rough.** Na hack original ele ensina Flail. O pai da Treinadora do Dragonair fujão promete Play Rough, e todas as falas dizem Play Rough, mas seu Pokémon aprende Flail. Testado em emulador: um Pokémon com três golpes e um com quatro aprenderam Flail; a tela de esquecer golpe já mostra Flail como o novo golpe.
 
 *Fonte:* file 944 script 8: `MonHasMove`/`SetMonMove` usam o golpe 175 (Flail; Play Rough é 583) em L1925, L3461 e L3619 (D-1305; 626#62). Emulador: `emu_harness.py hackbugs --case tutor`, ambas as ROMs.
 
@@ -1337,7 +1337,7 @@ Estas entradas podem travar o jogo, custar dinheiro ou itens, ou fechar uma miss
 
 ### Forest of Time durante a caça aos insetos
 
-**Entrar na Forest of Time no meio da caça aos insetos de Ilex Forest dispara cenas do capítulo posterior do Sammy.** Os dois compartilham um registro de progresso. Dependendo de até onde a caça avançou, pisar na clareira de entrada da floresta reproduz a cena de chegada de Sammy e Celebi sem Sammy, Celebi nem o guarda, ou o labirinto deixa você passar para a floresta superior, onde a cena de Marauder começa imediatamente e leva à batalha dele. Qualquer uma das duas também altera o próprio progresso da caça, então a caça pode não continuar normalmente depois (não testado). **Corrigido em rc8:** as duas cenas só rodam enquanto o capítulo do Sammy estiver ativo, então a caça não pode mais iniciá-las. Na rc7 e anteriores, termine a caça aos insetos antes de entrar na Forest of Time. Do momento em que Bugsy entrega o Honey a você, e após a caça até que o velho guarda em Ilex Forest inicie o capítulo do Sammy, a última saída do labirinto apenas manda você de volta à clareira de entrada, o que é inofensivo. Testado em emulador (ROM em chinês e build em inglês): com os valores da caça, a cena de chegada vazia roda por completo e a cena de Marauder entra na batalha; o teste do labirinto está em [Forest of Time: o labirinto de clareiras](13-dungeons-and-common.md#floresta-do-tempo-o-labirinto-de-clareiras-continua-os-tópicos-da-floresta-do-tempo-de-ilex-forest-e-goldenrod-city).
+**Entrar na Forest of Time no meio da caça aos insetos de Ilex Forest dispara cenas do capítulo posterior do Sammy.** Os dois compartilham um registro de progresso. Dependendo de até onde a caça avançou, pisar na clareira de entrada da floresta reproduz a cena de chegada de Sammy e Celebi sem Sammy, Celebi nem o guarda, ou o labirinto deixa você passar para a floresta superior, onde a cena de Marauder começa imediatamente e leva à batalha dele. Qualquer uma das duas também altera o próprio progresso da caça, então a caça pode não continuar normalmente depois (não testado). **Corrigido no patch PT-BR:** as duas cenas só rodam enquanto o capítulo do Sammy estiver ativo, então a caça não pode iniciá-las. Na hack original, termine a caça aos insetos antes de entrar na Forest of Time. Do momento em que Bugsy entrega o Honey a você, e após a caça até que o velho guarda em Ilex Forest inicie o capítulo do Sammy, a última saída do labirinto apenas manda você de volta à clareira de entrada, o que é inofensivo. Testado em emulador (ROM em chinês e build em inglês): com os valores da caça, a cena de chegada vazia roda por completo e a cena de Marauder entra na batalha; o teste do labirinto está em [Forest of Time: o labirinto de clareiras](13-dungeons-and-common.md#floresta-do-tempo-o-labirinto-de-clareiras-continua-os-tópicos-da-floresta-do-tempo-de-ilex-forest-e-goldenrod-city).
 
 *Fonte:* var 0x4099: a entrega de Honey do Bugsy define 2 (file 92 L6516); a caça define 3 (L10693), 4 (L10735) e 5 (L2209, L2398 e outros) e volta para 2 na recompensa (L5713); apenas a cena do Sammy com o guarda (script 16 em var 0x40A2 = 17) define 3 (L5372) e limpa a hide flag 1120 dos personagens (L5378; ativada em novo jogo, file 842 L292). A Forest of Time (map 327, file 52) tem coord triggers em 0x4099 = 3 (script 1, clareira de entrada 16–18,81–82; termina com 0x4099 = 4 em L2875) e = 5 (script 3, chegada na floresta superior 15,38; Marauder, Sammy e Celebi são objects 7–11, hide flag 2110, ativada apenas no fim daquela cena, L2397; a cena continua definindo 6, L2405); a cópia em labirinto de Ilex Forest (map 462, file 106) manda você de volta da última saída em 2 e 4 (D-1429). A porta da floresta em Ilex Forest não tem condição. Emulador: work/build/harness/guide-review-20261006/pass2-A/fot_{v3,v5}_{cn,en} (0x4099 = 3: cena de chegada, bank 81 #0–16, personagens ausentes, 0x4099 → 4; 0x4099 = 5: falas do Marauder bank 81 #59–73, depois `TrainerBattle`); labirinto: ch13/maze_*.
 
@@ -1376,7 +1376,7 @@ Bide, que também dura dois turnos, funciona como nos jogos oficiais.
 ### Mensagens de batalha que exibem o nome errado
 
 **Algumas mensagens de batalha imprimem a palavra ou o lado errado.** Cosmético; o jogo em chinês faz o mesmo:
-- Após **Soak**, **Protean**, **Color Change** e mudanças de tipo parecidas, a mensagem diz o golpe em vez do novo tipo ("…transformed into the Soak type!"). Corrigido em rc6 no patch em inglês e na versão PT-BR: a mensagem diz o novo tipo ("…se transformou no tipo Água!").
+- Após **Soak**, **Protean**, **Color Change** e mudanças de tipo parecidas, a mensagem diz o golpe em vez do novo tipo ("…transformed into the Soak type!"). Corrigido no patch PT-BR: a mensagem diz o novo tipo ("…se transformou no tipo Água!").
 - Quando o **Future Sight** de um Pokémon selvagem acerta o seu Pokémon, a mensagem diz "The wild …took the Future Sight attack!" com o nome do seu Pokémon; quando o seu acerta o selvagem, omite "The wild". A mensagem segue o lado do Pokémon que usou o golpe.
 
 *Fonte:* D-1461 (battle_string 1#1212–1215), D-1568 (1#1464–1467). Emulador (`emu_harness.py vqueue --case probe`, ambas as ROMs): Soak em um Geodude selvagem imprimiu 1#1213 com 浸水 / Soak no espaço do tipo (corrigido por work/patches/type-change-message, D-2290); um Greninja com Protean usando Quick Attack imprimiu 1#1212 com o nome do golpe; o Future Sight de um Mewtwo selvagem na Chansey do jogador imprimiu 1#1465, o do jogador em um Shuckle selvagem 1#1464.
@@ -1401,7 +1401,7 @@ Bide, que também dura dois turnos, funciona como nos jogos oficiais.
 
 ### Evoluções que não podem acontecer
 
-**Alguns Pokémon têm um método de evolução que o jogo nunca verifica, então não conseguem evoluir desse jeito.** Pancham nunca vira Pangoro, e Gimmighoul, Kubfu, Galarian Yamask, White-Striped Basculin, Pawmo, Rellor e Finizen nunca evoluem pelo método que seus dados definem. Galarian Farfetch'd não consegue virar Sirfetch'd acertando golpes críticos; um Farfetch'd comum ainda evolui para Sirfetch'd no Nv. 40. Eevee não consegue virar Leafeon em uma Moss Rock e Nosepass não consegue virar Probopass em um campo magnético, mas Leaf Stone e Thunder Stone ainda funcionam. Petilil segurando uma Black Belt durante o dia não vira Hisuian Lilligant: o jogo diz "Petilil evoluiu para Petilil", consome a Black Belt e continua sendo um Petilil; uma Sun Stone então transforma esse Petilil em Hisuian Lilligant (testado em emulador). **Corrigido em rc8:** ele evolui direto para Hisuian Lilligant (testado em emulador). A maioria desses Pokémon nem pode ser encontrada no jogo. A página de cada Pokémon (por exemplo [Eevee](/pokemon/eevee/#evolution)) marca esses métodos como impossíveis e lista os métodos que ainda funcionam. Verificado no código do jogo; testado em emulador para Pancham: um Pancham que chega ao Nv. 32 com um tipo Sombrio na equipe continua sendo um Pancham.
+**Alguns Pokémon têm um método de evolução que o jogo nunca verifica, então não conseguem evoluir desse jeito.** Pancham nunca vira Pangoro, e Gimmighoul, Kubfu, Galarian Yamask, White-Striped Basculin, Pawmo, Rellor e Finizen nunca evoluem pelo método que seus dados definem. Galarian Farfetch'd não consegue virar Sirfetch'd acertando golpes críticos; um Farfetch'd comum ainda evolui para Sirfetch'd no Nv. 40. Eevee não consegue virar Leafeon em uma Moss Rock e Nosepass não consegue virar Probopass em um campo magnético, mas Leaf Stone e Thunder Stone ainda funcionam. Petilil segurando uma Black Belt durante o dia não vira Hisuian Lilligant: o jogo diz "Petilil evoluiu para Petilil", consome a Black Belt e continua sendo um Petilil; uma Sun Stone então transforma esse Petilil em Hisuian Lilligant (testado em emulador). **Corrigido no patch PT-BR:** ele evolui direto para Hisuian Lilligant (testado em emulador). A maioria desses Pokémon nem pode ser encontrada no jogo. A página de cada Pokémon (por exemplo [Eevee](/pokemon/eevee/#evolution)) marca esses métodos como impossíveis e lista os métodos que ainda funcionam. Verificado no código do jogo; testado em emulador para Pancham: um Pancham que chega ao Nv. 32 com um tipo Sombrio na equipe continua sendo um Pancham.
 
 *Fonte:* D-1481. Tabela de evolução `a/0/3/4` (10 espaços × 6 bytes), verificação de evolução arm9 0x020700FC: no switch de subida de nível os métodos 31–36 caem em "sem evolução" e métodos 38+ falham na verificação de limite (`cmp r0, #0x25`); métodos 24–26 comparam um código de evolução de mapa que é sempre 0 (stub 0x0203AAA0, copiado para a configuração de batalha em 0x020511B8). O contexto de troca trata apenas métodos 5–6, uso de item apenas 7, 16, 17. Petilil: D-1485 (a configuração da evolução gera espécie 548 em vez de 549 para Hisuian Lilligant; um patch de correção desativado, D-2334, corrige isso).
 

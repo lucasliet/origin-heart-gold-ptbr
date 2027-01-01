@@ -354,7 +354,7 @@
 
 **Recompensa:** White Flute.
 
-**Observações:** o jogo não verifica o tamanho da sua equipe antes dessa batalha. A partir da rc8, com menos de dois Pokémon a batalha vira uma Batalha Simples. Na rc7 e anteriores, **leve pelo menos dois Pokémon:** com apenas um, um segundo Pokémon corrompido aparece ao lado do seu e o jogo congela quando você escolhe FIGHT (testado em emulador; [problema conhecido](known-issues.md#double-battle-da-loja-de-departamentos-com-um-pokémon)).
+**Observações:** o jogo não verifica o tamanho da sua equipe antes dessa batalha. No patch PT-BR, com menos de dois Pokémon a batalha vira uma Batalha Simples. Na hack original em chinês, **leve pelo menos dois Pokémon:** com apenas um, um segundo Pokémon corrompido aparece ao lado do seu e o jogo congela quando você escolhe FIGHT (testado em emulador; [problema conhecido](known-issues.md#double-battle-da-loja-de-departamentos-com-um-pokémon)).
 
 *Fonte:* arquivo de script 901 (script 11, L2210–L3303; flags 2146/2147; treinadores 777+778). Senhor ≈2,6 no 6F.
 
@@ -517,7 +517,7 @@ Com **30 pontos** no primeiro cartão, Buena também dá o **número de telefone
 
 **Observações:**
 - **Se ele não tiver sido denunciado até você conseguir a Insígnia da Geleira, as moedas passam a custar dez vezes mais** ($5.000 por 50 em vez de $500), e os frequentadores reclamam do homem que sempre ganha. Denunciá-lo mantém o preço normal para sempre.
-- No preço inflacionado, a opção "500 coins for $50,000" dava apenas **50 moedas** na rc7 e anteriores; dá 500 moedas a partir da rc8 ([problema conhecido](known-issues.md#opção-de-500-fichas-no-game-corner)).
+- No preço inflacionado, a opção "500 coins for $50,000" dá apenas **50 moedas** na hack original em chinês; no patch PT-BR, dá 500 moedas ([problema conhecido](known-issues.md#opção-de-500-fichas-no-game-corner)).
 - Ele paga sem verificar se você tem um Coin Case. As moedas ficam guardadas mesmo assim: seu total de moedas é salvo separadamente do Coin Case, então você as verá assim que conseguir um (Celadon City).
 
 *Fonte:* arquivo de script 903 (script 35, L3231–L3582, L5995–L6372; preços L2554 vs L6374; flags 1605/1606; treinador 768); Insígnia da Geleira = insígnia 14. `GiveCoins` (overlay 23 0x0225C08C) soma ao contador de moedas do save sem verificar o item. Posições: porta do Cassino ≈351,360; Pokéfan ≈3,10 lá dentro.
@@ -539,7 +539,7 @@ Com **30 pontos** no primeiro cartão, Buena também dá o **número de telefone
 
 **Recompensa:** o item, por uma taxa de **$10.000**.
 
-**Observações:** uma única vez. Depois ela só repete o seu resultado. "That's superstition!" só rende um sermão. A partir da rc8 ela recusa você se tiver menos de $10.000. Na rc7 e anteriores ela só conferia $300 mas cobrava $10.000, então com menos seu dinheiro caía para $0 (veja [Problemas conhecidos](known-issues.md#preço-da-vidente)).
+**Observações:** uma única vez. Depois ela só repete o seu resultado. "That's superstition!" só rende um sermão. No patch PT-BR ela recusa você se tiver menos de $10.000. Na hack original em chinês ela só confere $300 mas cobra $10.000, então com menos seu dinheiro cai para $0 (veja [Problemas conhecidos](known-issues.md#preço-da-vidente)).
 
 *Fonte:* arquivo de script 895 (script 1, L215–L597; flag 1617). Porta da casa ≈352,334. Métodos de evolução da tabela de evolução da ROM, conferidos no código de evolução (arm9 0x020700FC): Rhydon método 37 (subir de nível segurando Protector), Happiny método 1 (amizade 220+), Haunter método 19 (segurando Spell Tag à noite, horas 20–3).
 
@@ -638,7 +638,7 @@ Você pode se declarar **uma vez por jogo**, no capítulo final. Exige ter feito
 
 - **Vovó da troca de itens** (B1F): 6 Pearls → Big Pearl, 5 Stardust → Star Piece, 3 Revives → Max Revive. Repetível.
 - **Loja de um item por dia** (B1F), por dia da semana: dom PP Max $3.000 · seg Rare Candy $5.000 · ter Max Elixir $2.000 · qua Lum Berry $500 · qui Sacred Ash $8.000 · sex Heart Scale $5.000 · sáb Sport Ball $1.000.
-- Os Haircut Brothers, o sorteio de Acessórios e os estúdios de foto são os serviços habituais. As lojas e os Haircut Brothers só abrem depois que os lutadores subterrâneos forem embora. O corte de $300 do irmão mais novo é aceito com $300 a partir da rc8 (na rc7 e anteriores exigia $500 com você; [problema conhecido](known-issues.md#preço-do-irmão-cabeleireiro)). O sorteio de Acessórios ($100 por tentativa) precisa de uma **Fashion Case** (veja "Goldenrod City: o Air Balloon estourado").
+- Os Haircut Brothers, o sorteio de Acessórios e os estúdios de foto são os serviços habituais. As lojas e os Haircut Brothers só abrem depois que os lutadores subterrâneos forem embora. O corte de $300 do irmão mais novo é aceito com $300 no patch PT-BR (a hack original em chinês exige $500 com você; [problema conhecido](known-issues.md#preço-do-irmão-cabeleireiro)). O sorteio de Acessórios ($100 por tentativa) precisa de uma **Fashion Case** (veja "Goldenrod City: o Air Balloon estourado").
 
 *Fonte:* arquivo de script 94 (scripts 1–4, 9; L2368–L2534, L3054–L3245; verificação de Fashion Case L3948).
 

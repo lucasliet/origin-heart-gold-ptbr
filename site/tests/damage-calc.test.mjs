@@ -7,18 +7,18 @@ const read = name => JSON.parse(readFileSync(new URL(`../src/data/${name}.json`,
 const species = read('species'), moves = read('moves'), abilities = read('abilities'), items = read('items'), trainers = read('trainers');
 // Same table as src/lib/verified-mechanics.ts (a .ts file with types Node cannot strip on import from here).
 const formChanges = [
-  { base: 6, result: 1027, item: 325, condition: 'Qualquer Nature exceto Timid ou Modest.' },
-  { base: 6, result: 1028, item: 325, condition: 'Nature Timid ou Modest.' },
-  { base: 150, result: 1440, item: 114, condition: 'Sem exigência de Nature.' },
-  { base: 493, result: 1162, item: 298, condition: 'A habilidade Multitype muda o tipo para corresponder à Plate.' },
+  { base: 6, result: 1027, item: 325, natures: { except: ['Timid', 'Modest'] } },
+  { base: 6, result: 1028, item: 325, natures: { only: ['Timid', 'Modest'] } },
+  { base: 150, result: 1440, item: 114 },
+  { base: 493, result: 1162, item: 298 },
 ];
 const data = buildCalcData({ species, moves, abilities, items, trainers, formChanges });
 const calc = loadCalc(JSON.parse(JSON.stringify(data)));
 
 const verifiedSource = readFileSync(new URL('../src/lib/verified-mechanics.ts', import.meta.url), 'utf8');
 test('test form table matches verified-mechanics.ts', () => {
-  assert.match(verifiedSource, /base: 6, result: 1027, item: 325, condition: 'Qualquer Nature exceto Timid ou Modest\.'/);
-  assert.match(verifiedSource, /base: 6, result: 1028, item: 325, condition: 'Nature Timid ou Modest\.'/);
+  assert.match(verifiedSource, /base: 6, result: 1027, item: 325, condition: 'Qualquer Natureza, menos Tímida ou Modesta\.', natures: \{ except: \['Timid', 'Modest'\] \}/);
+  assert.match(verifiedSource, /base: 6, result: 1028, item: 325, condition: 'Natureza Tímida ou Modesta\.', natures: \{ only: \['Timid', 'Modest'\] \}/);
   assert.match(verifiedSource, /base: 150, result: 1440, item: 114/);
 });
 
@@ -339,8 +339,8 @@ test('dev 21: Hail gives Ice types Def ×1.5; sand gives Rock types SpD ×1.5', 
   const gDef = calc.stats(glaceon).stats.def;
   const hail = hit(machamp(), glaceon, 'Strength', { weather: 'Hail' });
   assert.deepEqual(hail.rolls, ref({ bp: 80, A: M_ATK, D: pokeRound(gDef * 1.5) }));
-  assert.ok(!hail.caveats.some(c => c.startsWith('Hail')));
-  assert.ok(hail.out.notes.some(n => n.startsWith('Hail aqui funciona como Snow')));
+  assert.ok(!hail.caveats.some(c => c.startsWith('O granizo')));
+  assert.ok(hail.out.notes.some(n => n.startsWith('O granizo aqui funciona como neve')));
   const golem = set(76, { abilityId: ABILITY['Rock Head'] });
   const spd = calc.stats(golem).stats.spd;
   const sand = hit(machamp(), golem, 'Hyper Voice', { weather: 'Sand' });
@@ -411,7 +411,7 @@ test('dev 24: trainer IVs (hpIvs for HP), EVs as given, set natures', () => {
   // A missing nature is assumed neutral and flagged
   const unknown = fromTrainerMon({ ...mon, nature: null });
   assert.equal(unknown.nature, null);
-  assert.ok(unknown.caveats.includes('Nature gerada pelo jogo; considerada neutra.'));
+  assert.ok(unknown.caveats.includes('Natureza gerada pelo jogo; considerada neutra.'));
 });
 
 test('dev 25: held-item forms (Charizardite by nature, Steel Armor, Plates)', () => {
@@ -598,7 +598,7 @@ test('engine requests: structured weather/terrain source, one no-KO phrase, per-
   const boom = calc.calculateMatchup({ ...machamp(), moveIds: [MOVE['Sonic Boom'], MOVE['Strength']] }, snorlax(), { weather: 'Hail' });
   assert.ok(boom.moves[0].notes.some(n => n.startsWith('Sonic Boom não tem dano fixo')));
   assert.ok(!boom.moves[1].notes.some(n => n.startsWith('Sonic Boom')));
-  assert.ok(boom.moves[1].notes.some(n => n.startsWith('Hail aqui funciona como Snow')));
+  assert.ok(boom.moves[1].notes.some(n => n.startsWith('O granizo aqui funciona como neve')));
   // Supreme Overlord (no species has it in this game; engine callers may still pass alliesFainted): caveat only while not given
   const so = ABILITY['Supreme Overlord'];
   assert.ok(hit(machamp({ abilityId: so }), snorlax(), 'Strength').caveats.some(c => c.startsWith('Supreme Overlord')));

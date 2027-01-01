@@ -12,17 +12,17 @@ Tradução feita por fãs para o português brasileiro de **起源心金 (Pokém
 **Site oficial desta tradução PT-BR: https://lucasliet.github.io/origin-heart-gold-ptbr/**
 
 [Aplique o patch no seu jogo aqui](https://lucasliet.github.io/origin-heart-gold-ptbr/patch/) e jogue em um emulador. As verificações automatizadas rodam no DeSmuME; as correções de travamento e batalha também foram testadas no melonDS.
-O funcionamento em consoles DS, DSi e 3DS reais segue em teste: o patch já desativa as travas anti-pirataria da hack, então não aplique outro patch anti-pirataria por cima. Veja as [Perguntas frequentes](https://lucasliet.github.io/origin-heart-gold-ptbr/faq/#posso-jogar-em-um-ds-dsi-ou-3ds-real) para instruções de uso e como reportar problemas.
+O funcionamento em consoles DS, DSi e 3DS reais segue em teste: o patch já desativa as travas anti-pirataria da hack, então não aplique outro patch anti-pirataria por cima. Veja as [Perguntas frequentes](https://lucasliet.github.io/origin-heart-gold-ptbr/faq/#posso-jogar-em-um-ds-dsi-ou-3ds-real) para instruções de uso. O projeto é distribuído como está e não oferece suporte.
 
 Travou em alguma missão? O [Guia de missões](https://lucasliet.github.io/origin-heart-gold-ptbr/guide/) ([código-fonte](guide/README.md)) cobre missões secundárias, quebra-cabeças e eventos fáceis de perder, região por região.
 
-Não encontra algum Pokémon? A [Pokédex](https://lucasliet.github.io/origin-heart-gold-ptbr/pokemon/) lista os golpes por nível, TMs, tutores e Egg Moves de cada espécie, como evoluir, onde capturar e muito mais.
+Não encontra algum Pokémon? A [Pokédex](https://lucasliet.github.io/origin-heart-gold-ptbr/pokemon/) lista os golpes por nível, MTs, tutores e golpes de ovo de cada espécie, como evoluir, onde capturar e muito mais.
 
-**Status: tradução PT-BR (baseada na v1.0.0-rc8).** Todas as 67.078 strings traduzíveis foram localizadas para português brasileiro: golpes, habilidades e itens usam os nomes oficiais em português (referência: Pokémon GO), lugares traduzem só a palavra genérica (“Cidade de Pallet”) e as espécies de Pokémon seguem em inglês, passando pelas verificações automatizadas de caixa de texto e largura de fonte.
+**Status:** versão atual na [release mais recente](https://github.com/lucasliet/origin-heart-gold-ptbr/releases/latest), baseada na v1.0.0-rc8 em inglês. Todas as 67.078 strings traduzíveis foram localizadas para português brasileiro: golpes, habilidades e itens usam os nomes oficiais em português (referência: Pokémon GO), lugares traduzem só a palavra genérica (“Cidade de Pallet”) e as espécies de Pokémon seguem em inglês, passando pelas verificações automatizadas de caixa de texto e largura de fonte.
 
 ## Como funciona
 
-A tradução fica armazenada em arquivos JSON em `work/translate/banks/`: um arquivo por banco de mensagens, com o texto original em chinês e o texto traduzido de cada string. Ferramentas em Python em `work/tools/` validam o texto dentro das caixas de diálogo do DS, quebram linhas, registram decisões de nomes e compilam a ROM e o patch `.xdelta`. Todas as outras alterações feitas na ROM chinesa (gráficos, glifos de fonte com acentuação PT-BR, patches de código e poucas strings fora dos arquivos de mensagem) ficam documentadas em `work/patches/` ([FIXES.md](work/patches/FIXES.md)); os patches de código, dados e strings fixas usam código-fonte [armips](https://github.com/Kingcom/armips) ([toolchain](work/notes/toolchain.md)). Veja [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.
+O texto em português fica em `work/translate/locales/pt-br/banks/`: um arquivo JSON por banco de mensagens, com a referência de cada string e o campo `text`. O texto original em chinês e a tradução em inglês que serve de base ficam em `work/translate/banks/` e não são alterados aqui. Ferramentas em Python em `work/tools/` validam o texto dentro das caixas de diálogo do DS, quebram linhas, registram decisões de nomes e compilam a ROM e o patch `.xdelta`. Todas as outras alterações feitas na ROM chinesa (gráficos, glifos de fonte com acentuação PT-BR, patches de código e poucas strings fora dos arquivos de mensagem) ficam documentadas em `work/patches/` ([FIXES.md](work/patches/FIXES.md)); os patches de código, dados e strings fixas usam código-fonte [armips](https://github.com/Kingcom/armips) ([toolchain](work/notes/toolchain.md)). Veja [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.
 
 ## Arquivos gerados
 
@@ -54,12 +54,13 @@ Execute todos os comandos a partir da raiz do repositório. Nunca edite arquivos
 | `site/src/data/*.json` (dados do jogo no site) | `python3 work/tools/site/build.py --content` | o build do site no CI não tem ROM |
 | `site/src/data/primo.json` | `python3 work/tools/primo_passwords.py --site` (precisa do build traduzido) | mesmo motivo |
 | `work/save-editor/src/core/generated-reference.ts` | `(cd work/save-editor && npm run build) && node work/save-editor/scripts/generate-reference.mjs work/build/origin_hg_v4.0.3_ptbr_wip.nds` | o CI testa o editor de save |
+| `work/save-editor/src/ui/generated-locale.ts` (nomes em português no editor de save) | `node work/save-editor/scripts/generate-locale.mjs` | o CI testa o editor de save |
 | `work/docs/*.md` (documentação do jogo) | `python3 work/tools/docs/gen_docs.py` | referenciado no guia |
 | `work/tools/font_widths.json` | `python3 work/tools/textmetrics.py build-widths <rom>` | `qa.py` lê em toda verificação |
 | `work/translate/bank_maps.json` | `python3 work/translate/scripts/build_bank_maps.py` (também precisa de `work/translate/ref/hgss_map_constants.json`) | usado pelas ferramentas e tradutores |
 | `work/glossary/*.json` | editado manualmente | usado pelo `qa.py` e demais ferramentas |
 
-Os bancos de tradução (`work/translate/banks/`) guardam a tradução em si, portanto são arquivos-fonte, não saída gerada.
+Os bancos de tradução (`work/translate/locales/pt-br/banks/` e `work/translate/banks/`) guardam a tradução em si, portanto são arquivos-fonte, não saída gerada. O mesmo vale para `site/src/data/locale/pt-br.json`, com os nomes e as frases em português que o site mostra por cima dos dados exportados.
 
 ## Créditos
 

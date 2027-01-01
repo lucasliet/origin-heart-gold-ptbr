@@ -32,7 +32,7 @@ export function pokemonSeo(s: Species): PageSeo {
 const sourceKind: Record<string, string> = {
 	'item ball': 'itens no chão', hidden: 'itens ocultos', gift: 'presentes', prize: 'prêmios', 'bought/exchanged': 'trocas', shop: 'lojas',
 	automatic: 'automático', 'savings reward': 'recompensas de economia', 'minigame prize': 'prêmios de minijogo', 'held by wild Pokémon': 'Pokémon selvagens',
-	Pickup: 'Pickup', tree: 'árvores', stolen: 'roubo em batalha',
+	Pickup: 'Coleta', tree: 'árvores', stolen: 'roubo em batalha',
 };
 const sameName = (pool: Map<string, number>, name: string) => (pool.get(name) ?? 0) > 0;
 const nth = <T extends { id: number; name: string }>(pool: T[], x: T) => pool.filter((p) => p.name === x.name).sort((a, b) => a.id - b.id).indexOf(x) + 1;

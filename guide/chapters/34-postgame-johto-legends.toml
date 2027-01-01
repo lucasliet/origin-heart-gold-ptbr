@@ -1,15 +1,15 @@
 id = "ch34-postgame-johto-legends"
 order = 34
 title = "Capítulo 34: Pós-jogo, as Lendas de Johto"
-summary = "As três feras, Ho-Oh e Lugia, a Griseous Orb, a pedra da Battle Frontier e os sonhos de Cresselia e Darkrai."
+summary = "As três feras, Ho-Oh e Lugia, o Orbe Platinado, a pedra da Fronteira de Batalha e os sonhos de Cresselia e Darkrai."
 kind = "postgame"
-hidden_items = ["Burned Tower", "Mt. Mortar", "Mt. Mortar 1F, caverna dos fundos", "Mt. Mortar 2F", "Mt. Mortar B1F", "Bell Tower 3F", "Bell Tower 5F", "Bell Tower 8F", "Whirl Islands", "Whirl Islands B1F", "Whirl Islands B2F", "Frontier Access"]
+hidden_items = ["Torre Queimada", "Monte Mortar", "1º andar do Monte Mortar, caverna dos fundos", "2º andar do Monte Mortar", "1º subsolo do Monte Mortar", "3º andar da Torre dos Sinos", "5º andar da Torre dos Sinos", "8º andar da Torre dos Sinos", "Ilhas Redemoinho", "1º subsolo das Ilhas Redemoinho", "2º subsolo das Ilhas Redemoinho", "Acesso à Fronteira"]
 intro = """
-A segunda metade do pós-jogo é a de Johto: **Prof. Hale e Molly** libertam as três feras lendárias na Burned Tower, Satsuki e Morty trazem **Ho-Oh** e **Lugia** de volta, Dark Cave devolve a Griseous Orb, e **Cresselia e Darkrai** do Dream World estão de volta. Tudo isso exige sua entrada final no Hall da Fama e, na maior parte, a **visita de Lance** (Capítulo 33).
+A segunda metade do pós-jogo é a de Johto: **Prof. Hale e Molly** libertam as três feras lendárias na Torre Queimada, Satsuki e Morty trazem **Ho-Oh** e **Lugia** de volta, Caverna Escura devolve o Orbe Platinado, e **Cresselia e Darkrai** do Mundo dos Sonhos estão de volta. Tudo isso exige sua entrada final no Hall da Fama e, na maior parte, a **visita de Lance** (Capítulo 33).
 
 **Missão principal neste capítulo:** nenhuma; este é o pós-jogo.
 
-**Faça isto primeiro, pois pode ser perdido:** a cena da Burned Tower com Prof. Hale e Molly. **Não fale com o líder da expedição de Mt. Mortar de novo** antes de vê-la: se você disser Sim para "Você é mesmo um Treinador forte?" e vencê-lo, a cena nunca acontece e Entei, Raikou e Suicune nunca aparecem. Responda Não para garantir.
+**Faça isto primeiro, pois pode ser perdido:** a cena da Torre Queimada com Prof. Hale e Molly. **Não fale com o líder da expedição do Monte Mortar de novo** antes de vê-la: se você disser Sim para "Você batalha bem mesmo?" e vencê-lo, a cena nunca acontece e Entei, Raikou e Suicune nunca aparecem. Responda Não para garantir.
 
 **Chance única para cada um, então salve antes:** Raikou, Suicune, Entei, Lugia, a luta estilo Treinador contra Ho-Oh, Cresselia e Darkrai.
 """
@@ -18,43 +18,43 @@ A segunda metade do pós-jogo é a de Johto: **Prof. Hale e Molly** libertam as 
 id = "s01"
 main = true
 text = """
-**A Burned Tower e as três feras.** Após a visita de Lance, entre no subsolo da Burned Tower onde ficava o Sealing Mirror. **Prof. Hale e Molly** encontram Entei, Raikou e Suicune, e todos os três saem correndo. Isso libera os encontros de pós-jogo deles: **Suicune** no Cabo de Cerulean (Rota 25) em Kanto, **Raikou** na Rota 47 no ponto onde ficava o aparelho de Will, e **Entei** na sala do sonho das Ruins of Alph. Antes da cena, **não** enfrente novamente o líder da expedição de Mt. Mortar (veja acima).
+**A Torre Queimada e as três feras.** Após a visita de Lance, entre no subsolo da Torre Queimada onde ficava o Espelho do Selo. **Prof. Hale e Molly** encontram Entei, Raikou e Suicune, e todos os três saem correndo. Isso libera os encontros de pós-jogo deles: **Suicune** no Cabo de Cerulean (Rota 25) em Kanto, **Raikou** na Rota 47 no ponto onde ficava o aparelho de Will, e **Entei** na sala do sonho das Ruínas de Alph. Antes da cena, **não** enfrente novamente o líder da expedição do Monte Mortar (veja acima).
 """
 unlocks = ["q-0292", "q-0358", "q-0041", "q-0227"]
-evidence = "guide/10 q-0292 (após a entrada final e a visita de Lance; Aviso: enfrentar novamente o líder da expedição de Mt. Mortar antes impede a cena), guide/12 q-0358 (Raikou da Rota 47; chance única; 'essa cena pode ser perdida se você enfrentar novamente o líder da expedição de Mt. Mortar antes'), guide/02 q-0041 (Suicune da Rota 25, Nv. 90, após a cena da Burned Tower), guide/08 q-0227 (a nota de Entei nos extras das Ruins of Alph)."
+evidence = "guide/10 q-0292 (após a entrada final e a visita de Lance; Aviso: enfrentar novamente o líder da expedição do Monte Mortar antes impede a cena), guide/12 q-0358 (Raikou da Rota 47; chance única; 'essa cena pode ser perdida se você enfrentar novamente o líder da expedição do Monte Mortar antes'), guide/02 q-0041 (Suicune da Rota 25, Nv. 90, após a cena da Torre Queimada), guide/08 q-0227 (a nota de Entei nos extras das Ruínas de Alph)."
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**Enfrentar o líder de Mt. Mortar antes.** Se você entrar na expedição de Mt. Mortar (Capítulo 25) após a visita de Lance e derrotar o líder antes de a cena da Burned Tower acontecer, a cena é perdida para sempre e as três feras também. Responda Não à pergunta dele.
+**Enfrentar o líder do Monte Mortar antes.** Se você entrar na expedição do Monte Mortar (Capítulo 25) após a visita de Lance e derrotar o líder antes de a cena da Torre Queimada acontecer, a cena é perdida para sempre e as três feras também. Responda Não à pergunta dele.
 """
 closes = ["q-0292", "q-0358", "q-0041"]
-evidence = "Aviso de guide/10 q-0292 e Observações de guide/11 q-0322 ('Vencê-lo nessa janela reinicia o progresso da expedição ... e a cena que liberta Entei, Raikou e Suicune nunca acontece'; problema conhecido burned-tower-beasts-scene-and-the-expedition-leader), Aviso de guide/12 q-0358, guide/02 q-0041 ('após a cena pós-jogo da Burned Tower'). NÃO VERIFICADO: se Suicune e Raikou também se perdem; o guia diz que as feras nunca aparecem."
+evidence = "Aviso de guide/10 q-0292 e Observações de guide/11 q-0322 ('Vencê-lo nessa janela reinicia o progresso da expedição ... e a cena que liberta Entei, Raikou e Suicune nunca acontece'; problema conhecido burned-tower-beasts-scene-and-the-expedition-leader), Aviso de guide/12 q-0358, guide/02 q-0041 ('após a cena pós-jogo da Torre Queimada'). NÃO VERIFICADO: se Suicune e Raikou também se perdem; o guia diz que as feras nunca aparecem."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Ho-Oh, Lugia e a Griseous Orb.** No Teatro de Dança de Ecruteak, **Satsuki**, a Garota Kimono mais velha, deixa você pedir para ver **Ho-Oh** ou **Lugia**. Para Ho-Oh, Morty dá o **Clear Bell** após uma Batalha Simples contra a equipe completa dele, depois você sobe ao telhado da Bell Tower e enfrenta Ho-Oh (Nv. 95) no estilo Treinador antes da captura. Para Lugia ela manda as irmãs para as Whirl Islands (Lugia, chance única). Em **Dark Cave**, a senhora junto à entrada da Rota 45 diz que a Liga mandou a **Griseous Orb** de volta: pegue-a no santuário na parte mais profunda.
+**Ho-Oh, Lugia e o Orbe Platinado.** No Teatro de Dança de Ecruteak, **Satsuki**, a Garota Kimono mais velha, deixa você pedir para ver **Ho-Oh** ou **Lugia**. Para Ho-Oh, Morty dá o **Sino Cintilante** após uma Batalha Individual contra a equipe completa dele, depois você sobe ao telhado da Torre dos Sinos e enfrenta Ho-Oh (Nv. 95) no estilo Treinador antes da captura. Para Lugia ela manda as irmãs para as Ilhas Redemoinho (Lugia, chance única). Na **Caverna Escura**, a senhora junto à entrada da Rota 45 diz que a Liga mandou o **Orbe Platinado** de volta: pegue-a no santuário na parte mais profunda.
 """
 unlocks = ["q-0291", "q-0329", "q-0240"]
-evidence = "guide/10 q-0291 (Satsuki, Clear Bell de Morty, Ho-Oh Nv. 95), guide/11 q-0329 (Whirl Islands B3F, Lugia; 'Lugia volta para você após sua entrada final no Hall da Fama'; a Silver Wing de Lance), guide/08 q-0240 (santuário de Dark Cave, Griseous Orb uma vez)."
+evidence = "guide/10 q-0291 (Satsuki, Sino Cintilante de Morty, Ho-Oh Nv. 95), guide/11 q-0329 (3º subsolo das Ilhas Redemoinho, Lugia; 'Lugia volta para você após sua entrada final no Hall da Fama'; a Asa Prateada de Lance), guide/08 q-0240 (santuário da Caverna Escura, Orbe Platinado uma vez)."
 
 [[steps]]
 id = "s04"
 main = false
 text = """
-**A Battle Frontier e a Floresta do Tempo.** Em Frontier Access, o homem ao lado da pedra danificada no lado leste explica que ela foi desenterrada durante a construção da Frontier e nada conseguia quebrá-la; após a entrada final ela leva a **Jirachi** (veja a missão). No Centro Pokémon de Frontier Access, o médium à direita agora oferece suas batalhas de memória. Na **Floresta do Tempo**, se o S.S. Anne **afundou** e você tem tanto Shaymin quanto Celebi, lidere com Celebi no santuário e responda "I can't watch innocents be killed": Celebi leva você de volta ao navio para enfrentar Archie, desfazendo o naufrágio.
+**A Fronteira de Batalha e a Floresta do Tempo.** No Acesso à Fronteira, o homem ao lado da pedra danificada no lado leste explica que ela foi desenterrada durante a construção da Frontier e nada conseguia quebrá-la; após a entrada final ela leva a **Jirachi** (veja a missão). No Centro Pokémon do Acesso à Fronteira, o médium à direita agora oferece suas batalhas de memória. Na **Floresta do Tempo**, se o S.S. Anne **afundou** e você tem tanto Shaymin quanto Celebi, lidere com Celebi no santuário e responda "Não aceito que matem inocentes": Celebi leva você de volta ao navio para enfrentar Archie, desfazendo o naufrágio.
 """
 unlocks = ["q-0330", "q-0331", "q-0247"]
-evidence = "guide/11 q-0330 (pedra de Frontier Access; 'Antes disso, examinar a pedra só mostra A hard stone'), q-0331 (o médium: 'Antes disso ele só diz que ainda está desenvolvendo esse poder'), guide/09 q-0247 (após a entrada final, tanto Shaymin quanto Celebi, apenas se o navio afundou; Archie Nv. 43-45)."
+evidence = "guide/11 q-0330 (pedra do Acesso à Fronteira; 'Antes disso, examinar a pedra só mostra A hard stone'), q-0331 (o médium: 'Antes disso ele só diz que ainda está desenvolvendo esse poder'), guide/09 q-0247 (após a entrada final, tanto Shaymin quanto Celebi, apenas se o navio afundou; Archie Nv. 43-45)."
 
 [[steps]]
 id = "s05"
 main = false
 text = """
-**O Dream World.** No estábulo da MooMoo Farm na Rota 39, entre pela porta oeste e examine o ponto na parede do fundo: a energia teleporta você para o Dream World (o jogo não verifica de fato a Lunar Wing). **Cresselia** espera no lado oeste e **Darkrai** no lado leste, ambos no Nv. 90, chance única cada. A estátua quebrada na ponta norte traz você de volta.
+**O Mundo dos Sonhos.** No estábulo da Fazenda MooMoo na Rota 39, entre pela porta oeste e examine o ponto na parede do fundo: a energia teleporta você para o Mundo dos Sonhos (o jogo não verifica de fato a Pluma Lunar). **Cresselia** espera no lado oeste e **Darkrai** no lado leste, ambos no Nv. 90, chance única cada. A estátua quebrada na ponta norte traz você de volta.
 """
 unlocks = ["q-0269"]
 evidence = "guide/09 q-0269 (após a entrada final, depois que a cena de pós-jogo em casa mandar você caçar Pokémon lendários; selvagens Nv. 90; sair pela estátua quebrada)."
@@ -62,13 +62,13 @@ evidence = "guide/09 q-0269 (após a entrada final, depois que a cena de pós-jo
 [[quests]]
 id = "q-0292"
 missable = true
-available_note = "Exige a entrada final no Hall da Fama e a visita de Lance. Faça antes de enfrentar novamente o líder da expedição de Mt. Mortar."
+available_note = "Exige a entrada final no Hall da Fama e a visita de Lance. Faça antes de enfrentar novamente o líder da expedição do Monte Mortar."
 
 [[quests]]
 id = "q-0358"
 missable = true
 needs = ["q-0292"]
-available_note = "Chance única: salve antes. Exige a cena da Burned Tower."
+available_note = "Chance única: salve antes. Exige a cena da Torre Queimada."
 level_note = "Raikou é Nv. 90."
 
 [[quests]]
@@ -80,7 +80,7 @@ level_note = "Suicune é Nv. 90."
 
 [[quests]]
 id = "q-0291"
-available_note = "Você precisa de um espaço livre na equipe e do Clear Bell de Morty."
+available_note = "Você precisa de um espaço livre na equipe e do Sino Cintilante de Morty."
 level_note = "Ho-Oh é Nv. 95."
 
 [[quests]]

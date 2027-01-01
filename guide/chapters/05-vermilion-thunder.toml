@@ -1,15 +1,15 @@
 id = "ch05-vermilion-thunder"
 order = 5
-title = "Capítulo 5: Vermilion City e a Insígnia do Trovão"
+title = "Capítulo 5: Cidade de Vermilion e a Insígnia do Trovão"
 summary = "A disputa do canteiro de obras, a Insígnia do Trovão de Lt. Surge e tudo o que Vermilion libera."
 kind = "story"
-hidden_items = ["Vermilion City", "Diglett’s Cave", "Rota 11"]
+hidden_items = ["Cidade de Vermilion", "Caverna dos Diglett", "Rota 11"]
 intro = """
-Vermilion City está à beira de uma briga: a Vovó Kin quer construir sobre os túneis de Diglett e Lt. Surge deveria estar impedindo-a. Você chega bem quando a discussão ferve.
+A Cidade de Vermilion está à beira de uma briga: a Vovó Kin quer construir sobre os túneis de Diglett e Lt. Surge deveria estar impedindo-a. Você chega bem quando a discussão ferve.
 
-**Missão principal neste capítulo:** ouça os seis moradores, escolha um lado com Blue ou com Green/Red (essa escolha **bloqueia um par da rota de romance** e muda dois presentes), lute o conflito na manhã seguinte e depois derrote Lt. Surge para ganhar a **Insígnia do Trovão** (Strength).
+**Missão principal neste capítulo:** ouça os seis moradores, escolha um lado com Blue ou com Green/Red (essa escolha **bloqueia um par da rota de romance** e muda dois presentes), lute o conflito na manhã seguinte e depois derrote Lt. Surge para ganhar a **Insígnia do Trovão** (Força).
 
-Chegar a Vermilion também retira os falsos policiais na Rota 2 perto de Viridian City. Isso abre um depósito e uma guarita lá que estavam inacessíveis até agora. Várias missões secundárias começam aqui: a Good Rod, o Fã-Clube, Horsea e Wingull, a cozinheira litorânea e a Rota 11.
+Chegar a Vermilion também retira os falsos policiais na Rota 2 perto da Cidade de Viridian. Isso abre um depósito e uma guarita lá que estavam inacessíveis até agora. Várias missões secundárias começam aqui: a Vara Boa, o Fã-Clube, Horsea e Wingull, a cozinheira litorânea e a Rota 11.
 """
 
 [[steps]]
@@ -18,25 +18,25 @@ main = true
 text = """
 **Chegando a Vermilion.** Na primeira vez em que você entra na cidade, uma cena na rua acontece: Lt. Surge, Vovó Kin e os moradores discutem sobre o canteiro de obras. Depois você pode andar pela cidade. Blue e Green (Red para meninas) esperam no Centro Pokémon.
 
-**Como você já foi a Vermilion, os falsos policiais na Rota 2 vão embora.** O depósito da Equipe Rocket na estrada leste ao norte de Viridian City e a guarita com o fã de Magcargo estão abertos agora (veja as duas missões; a esfera do depósito é um **presente que depende do inicial** e se perde quando o esconderijo de Celadon cai).
+**Como você já foi a Vermilion, os falsos policiais na Rota 2 vão embora.** O depósito da Equipe Rocket na estrada leste ao norte da Cidade de Viridian e a guarita com o fã de Magcargo estão abertos agora (veja as duas missões; a esfera do depósito é um **presente que depende do inicial** e se perde quando o esconderijo de Celadon cai).
 """
 unlocks = ["q-0009", "q-0012"]
-evidence = "script file 774 (script 14: gatilho por coordenada em 1305,289 com var 0x40A3 = 0; fim da cena @1227-@1263 ativa flag 1873, que é a flag de ocultação dos policiais de 'estrada fechada' da Rota 2: zona 10 objetos 1050-1051,193, zona 414 objeto 1034,139; e o homem da Rota 2 diz 'Agora que os guardas se foram...' quando 1873 está ativada, file 169 script 10 L1496). Verificação de colisão (MapGrid zona 414, flood fill a partir da guarita norte de Viridian Forest): com os policiais em 1034,139 a porta de Diglett's Cave e a porta do depósito ficam inacessíveis; sem eles ambas são alcançáveis. Suspeita do testador 'após Diglett's Cave': REFUTADO, o gatilho é a primeira chegada em Vermilion (a Caverna em si não participa). Nível de Ariana: treinador 443 = Tyranitar Nv. 55, Nidoqueen Nv. 50 (testador chutou 64: REFUTADO); recruta = treinador 274 (equipe Nv. 25)."
+evidence = "script file 774 (script 14: gatilho por coordenada em 1305,289 com var 0x40A3 = 0; fim da cena @1227-@1263 ativa flag 1873, que é a flag de ocultação dos policiais de 'estrada fechada' da Rota 2: zona 10 objetos 1050-1051,193, zona 414 objeto 1034,139; e o homem da Rota 2 diz 'Agora que os guardas se foram...' quando 1873 está ativada, file 169 script 10 L1496). Verificação de colisão (MapGrid zona 414, flood fill a partir da guarita norte da Floresta de Viridian): com os policiais em 1034,139 a porta da Caverna dos Diglett e a porta do depósito ficam inacessíveis; sem eles ambas são alcançáveis. Suspeita do testador 'após a Caverna dos Diglett': REFUTADO, o gatilho é a primeira chegada em Vermilion (a Caverna em si não participa). Nível de Ariana: treinador 443 = Tyranitar Nv. 55, Nidoqueen Nv. 50 (testador chutou 64: REFUTADO); recruta = treinador 274 (equipe Nv. 25)."
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**O que fazer na cidade** (tudo aberto assim que você puder andar por aí): alimente os Wingull e o Horsea junto à água (Oran e Yache Berries), mostre ao pescador Ryochi um Horsea para ganhar a Good Rod, conquiste três membros do Fã-Clube para ganhar o Bike Voucher (você precisa de uma Poké Doll para um deles), e leve à cozinheira litorânea um Shoal Salt e um Big Mushroom. A leste da cidade, a Rota 11 tem a garota do Swablu e uma discussão sobre cortar a grama.
+**O que fazer na cidade** (tudo aberto assim que você puder andar por aí): alimente os Wingull e o Horsea junto à água (Oran e Frutas Yache), mostre ao pescador Ryochi um Horsea para ganhar a Vara Boa, conquiste três membros do Fã-Clube para ganhar o Vale Bicicleta (você precisa de um Poké Boneco para um deles), e leve à cozinheira litorânea um Sal Praieiro e um Cogumelo Grande. A leste da cidade, a Rota 11 tem a garota do Swablu e uma discussão sobre cortar a grama.
 """
 unlocks = ["q-0044", "q-0047", "q-0048", "q-0049", "q-0054", "q-0055"]
-evidence = "guide/02-pewter-to-vermilion.md q-0044; guide/03 q-0047, q-0048, q-0049, q-0054, q-0055 (script files 774, 779, 780, 781, 197). A devolução do Swablu exige o ataque da Rota 5 (q-0033). O pescador da Good Rod exige que o conflito tenha terminado e o lado dos moradores."
+evidence = "guide/02-pewter-to-vermilion.md q-0044; guide/03 q-0047, q-0048, q-0049, q-0054, q-0055 (script files 774, 779, 780, 781, 197). A devolução do Swablu exige o ataque da Rota 5 (q-0033). O pescador da Vara Boa exige que o conflito tenha terminado e o lado dos moradores."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**A disputa.** Fale com Blue ou Green/Red, depois ouça todos os seis moradores: Lt. Surge e Vovó Kin no canteiro cercado, uma moradora perto da Loja Pokémon, um marinheiro perto do porto, um homem no canto sudeste e uma mulher a oeste da obra. Volte e diga Sim para o companheiro cujo lado você quer apoiar. **Aviso:** o próximo Sim bloqueia um par de romance (Green/Red se você apoiar Blue, Blue se você apoiar Green/Red) até o desejo de Six Island.
+**A disputa.** Fale com Blue ou Green/Red, depois ouça todos os seis moradores: Lt. Surge e Vovó Kin no canteiro cercado, uma moradora perto da Loja Pokémon, um marinheiro perto do porto, um homem no canto sudeste e uma mulher a oeste da obra. Volte e diga Sim para o companheiro cujo lado você quer apoiar. **Aviso:** o próximo Sim bloqueia um par de romance (Green/Red se você apoiar Blue, Blue se você apoiar Green/Red) até o desejo da Ilha Seis.
 """
 unlocks = ["q-0046"]
 evidence = "guide/03-vermilion-to-celadon.md q-0046 (script files 777 scripts 2/11, 774 scripts 1, 12, 13, 21, 23, 24; lado da lei ativa 2141, lado dos moradores ativa 2153)"
@@ -45,27 +45,27 @@ evidence = "guide/03-vermilion-to-celadon.md q-0046 (script files 777 scripts 2/
 id = "s04"
 main = true
 text = """
-**O conflito.** A noite passa e o conflito começa na manhã seguinte (Lorelei anuncia a proibição da Liga à construção). O lado da lei trava duas Batalhas Múltiplas, o lado dos moradores trava uma contra Lt. Surge e Blue. Depois a cidade entrega presentes de agradecimento: Cheri Berries, um Magnet e (apenas no lado dos moradores) um King's Rock do marinheiro e Big Mushrooms da mulher.
+**O conflito.** A noite passa e o conflito começa na manhã seguinte (Lorelei anuncia a proibição da Liga à construção). O lado da lei trava duas Batalhas Múltiplas, o lado dos moradores trava uma contra Lt. Surge e Blue. Depois a cidade entrega presentes de agradecimento: Frutas Cheri, um Ímã e (apenas no lado dos moradores) uma Pedra do Rei do marinheiro e Cogumelos Grandes da mulher.
 """
 unlocks = ["q-0045", "q-0036"]
-evidence = "guide/02-pewter-to-vermilion.md q-0045 (file 774 scripts 1, 21, 23, 24, 31); King's Rock exige flag 1065 = lado dos moradores (a troca de TM04 em Cerulean, q-0036, então funciona com ele)"
+evidence = "guide/02-pewter-to-vermilion.md q-0045 (file 774 scripts 1, 21, 23, 24, 31); Pedra do Rei exige flag 1065 = lado dos moradores (a troca de MT04 em Cerulean, q-0036, então funciona com ele)"
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Ginásio de Lt. Surge.** Enfrente Lt. Surge pela **Insígnia do Trovão**. Ele dá uma Light Ball (uma Thunder Stone se seu inicial for Pikachu), o Radio Card e o número dele. Com a insígnia você pode usar Strength, o parceiro de treino de Vermilion treina Velocidade e o S.S. Anne fica aberto para você.
+**Ginásio de Lt. Surge.** Enfrente Lt. Surge pela **Insígnia do Trovão**. Ele dá uma Bola de Luz (uma Pedra do Trovão se seu inicial for Pikachu), o Cartão de Rádio e o número dele. Com a insígnia você pode usar Força, o parceiro de treino de Vermilion treina Velocidade e o S.S. Anne fica aberto para você.
 """
-evidence = "script file 776 (GiveBadge 2 @428; Light Ball/Thunder Stone conforme flag de inicial 1288); guide/13 'Movimentos de campo' (Strength = Insígnia do Trovão); embarque no S.S. Anne verifica CheckBadge 2 e o S.S. Ticket (154 L890-L946)"
+evidence = "script file 776 (GiveBadge 2 @428; Bola de Luz/Pedra do Trovão conforme flag de inicial 1288); guide/13 'Movimentos de campo' (Força = Insígnia do Trovão); embarque no S.S. Anne verifica CheckBadge 2 e o Bilhete S.S. (154 L890-L946)"
 
 [[steps]]
 id = "s06"
 main = false
 text = """
-**O Bike Voucher.** Assim que o presidente do Fã-Clube entregar o Bike Voucher, a Loja de Bicicletas de Cerulean o troca por uma Bicycle. Você pode então emprestar a Bicycle ao garoto no sul de Cerulean para ganhar uma Amulet Coin depois (a recompensa espera pela Insígnia do Arco-Íris).
+**O Vale Bicicleta.** Assim que o presidente do Fã-Clube entregar o Vale Bicicleta, a Loja de Bicicletas de Cerulean o troca por uma Bicicleta. Você pode então emprestar a Bicicleta ao garoto no sul de Cerulean para ganhar uma Moeda Amuleto depois (a recompensa espera pela Insígnia do Arco-Íris).
 """
 unlocks = ["q-0037"]
-evidence = "script files 780 (vale), 764 (Loja de Bicicletas), 756 (script 22 garoto: devolve a bicicleta e dá Amulet Coin apenas com a Insígnia do Arco-Íris; a oferta fecha na cena da Rota 7, 186 @1807, Capítulo 8)"
+evidence = "script files 780 (vale), 764 (Loja de Bicicletas), 756 (script 22 garoto: devolve a bicicleta e dá Moeda Amuleto apenas com a Insígnia do Arco-Íris; a oferta fecha na cena da Rota 7, 186 @1807, Capítulo 8)"
 
 [[quests]]
 id = "q-0046"
@@ -88,12 +88,12 @@ id = "q-0049"
 [[quests]]
 id = "q-0009"
 missable = true
-available_note = "Não disponível no início: abre quando você chega pela primeira vez a Vermilion City. Pegue a esfera real antes que o esconderijo de Celadon caia (Capítulo 8)."
+available_note = "Não disponível no início: abre quando você chega pela primeira vez a Cidade de Vermilion. Pegue a esfera real antes que o esconderijo de Celadon caia (Capítulo 8)."
 level_note = "O time da Ariana tem Tyranitar Nv. 55 e Nidoqueen Nv. 50. Perder para ela não faz você desmaiar; perder para o recruta faz."
 
 [[quests]]
 id = "q-0012"
-available_note = "Não disponível no início: abre quando você chega pela primeira vez a Vermilion City."
+available_note = "Não disponível no início: abre quando você chega pela primeira vez a Cidade de Vermilion."
 
 [[quests]]
 id = "q-0054"
@@ -106,10 +106,10 @@ id = "q-0055"
 
 [[quests]]
 id = "q-0036"
-available_note = "Precisa de um King's Rock: o presente do marinheiro aqui se você apoiou o lado dos moradores."
+available_note = "Precisa de uma Pedra do Rei: o presente do marinheiro aqui se você apoiou o lado dos moradores."
 
 [[quests]]
 id = "q-0037"
 missable = true
 needs = ["q-0048"]
-available_note = "Precisa da sua Bicycle (Bike Voucher do Fã-Clube). A recompensa espera pela Insígnia do Arco-Íris, e a oferta se perde na luta de treino da Misty na Rota 7 (Capítulo 8)."
+available_note = "Precisa da sua Bicicleta (Vale Bicicleta do Fã-Clube). A recompensa espera pela Insígnia do Arco-Íris, e a oferta se perde na luta de treino da Misty na Rota 7 (Capítulo 8)."

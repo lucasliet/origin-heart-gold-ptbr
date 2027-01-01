@@ -59,15 +59,6 @@ export function defaultLevelUpMoves(levelup: Array<[number, number]>, level: num
   return moves;
 }
 
-function formNatures(condition: string): [string[] | null, string[] | null] {
-  const list = (s: string) => s.split(/,\s*|\s+ou\s+/).map(x => x.trim()).filter(Boolean);
-  const except = /Qualquer Nature exceto ([A-Za-z ,]+?)\./.exec(condition);
-  if (except) return [null, list(except[1])];
-  const only = /^Nature ([A-Za-z ,]+?)\./.exec(condition);
-  if (only) return [list(only[1]), null];
-  return [null, null];
-}
-
 export function buildCalcData({species, moves, abilities, items, trainers = [], formChanges = []}: {
   species: Json[]; moves: Json[]; abilities: Json[]; items: Json[]; trainers?: Json[]; formChanges?: Json[];
 }) {
@@ -99,7 +90,7 @@ export function buildCalcData({species, moves, abilities, items, trainers = [], 
     }),
     abilities: abilities.map(a => [a.id, a.name]),
     items: items.filter(i => i.pocket !== 'Key Items' && i.pocket !== 'TMs & HMs').map(i => [i.id, i.name]),
-    forms: formChanges.map(f => [f.base, f.result, f.item, ...formNatures(f.condition ?? '')]),
+    forms: formChanges.map(f => [f.base, f.result, f.item, f.natures?.only ?? null, f.natures?.except ?? null]),
     defaultMoves,
   };
 }

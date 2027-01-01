@@ -38,7 +38,7 @@ const headings = [
 	...(s.calendar.length ? [{ depth: 2, slug: 'calendar', text: 'Encontros de calendário' }] : []),
 	{ depth: 2, slug: 'evolution', text: 'Evolução' },
 	{ depth: 2, slug: 'moves', text: 'Golpes por nível' },
-	{ depth: 2, slug: 'tm', text: 'TMs e HMs' },
+	{ depth: 2, slug: 'tm', text: 'MTs e MOs' },
 	...(s.tutors.length ? [{ depth: 2, slug: 'tutors', text: 'Tutores de golpes' }] : []),
 	...(s.egg.length ? [{ depth: 2, slug: 'egg', text: 'Golpes de ovo' }] : []),
 ];
@@ -98,9 +98,9 @@ const headings = [
 	<h2 id="moves">Golpes por nível</h2>
   <p class="small">Golpes “Ao evoluir” são aprendidos quando este Pokémon evolui. Abra um golpe para ver seus efeitos completos e qualquer comportamento especial neste hack.</p>
   <MoveTable rows={s.levelup.map(([lv,id]) => ({ id, label: lv === 0 ? 'Ao evoluir' : String(lv) }))} label="Nível" caption={`Golpes por nível de ${s.name}`} />
-  <h2 id="tm">TMs e HMs</h2>
-  {s.tms === 'all' && <p>Pode aprender todas as TMs e HMs. Todas as {tms.length} TMs e HMs estão listadas abaixo.</p>}
-  {tmRows.length ? <MoveTable rows={tmRows} label="TM / HM" caption={`TMs e HMs que ${s.name} pode aprender`} /> : <p>Nenhuma.{s.tmNote ? ` ${s.tmNote}` : ''}</p>}
+  <h2 id="tm">MTs e MOs</h2>
+  {s.tms === 'all' && <p>Pode aprender todas as MTs e MOs. Todas as {tms.length} MTs e MOs estão listadas abaixo.</p>}
+  {tmRows.length ? <MoveTable rows={tmRows} label="MT / MO" caption={`MTs e MOs que ${s.name} pode aprender`} /> : <p>Nenhuma.{s.tmNote ? ` ${s.tmNote}` : ''}</p>}
   {s.tutors.length > 0 && <><h2 id="tutors">Tutores de golpes</h2><MoveTable rows={s.tutors.map(id => ({ id, tutors: tutorsByMove.get(id) ?? [] }))} tutorMode caption={`Golpes que ${s.name} pode aprender com tutores`} /></>}
   {s.egg.length > 0 && <><h2 id="egg">Golpes de ovo</h2><MoveTable rows={s.egg.map(id => ({id}))} caption={`Golpes de ovo de ${s.name}`} /></>}
 

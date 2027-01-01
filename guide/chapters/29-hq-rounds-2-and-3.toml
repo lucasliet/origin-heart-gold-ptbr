@@ -1,22 +1,22 @@
 id = "ch29-hq-rounds-2-and-3"
 order = 29
 title = "Capítulo 29: 2ª e 3ª Rodadas do Quartel-General da Liga"
-summary = "Seafoam Islands e Kyogre, depois a Jade Orb roubada de Violet City, a Floresta do Tempo, os rastros lendários em Johto e as Miltank doentes em MooMoo Farm."
+summary = "Ilhas Seafoam e Kyogre, depois o Orbe de Jade roubada da Cidade de Violet, a Floresta do Tempo, os rastros lendários em Johto e as Miltank doentes na Fazenda MooMoo."
 kind = "story"
-hidden_items = ["Pewter City", "Cerulean City", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Violet City", "New Bark Town", "Cherrygrove City", "Ilex Forest", "Rota 39"]
+hidden_items = ["Cidade de Pewter", "Cidade de Cerulean", "Ilhas Seafoam", "1º subsolo das Ilhas Seafoam", "2º subsolo das Ilhas Seafoam", "3º subsolo das Ilhas Seafoam", "4º subsolo das Ilhas Seafoam", "Cidade de Violet", "Cidade de New Bark", "Cidade de Cherrygrove", "Floresta Ilex", "Rota 39"]
 intro = """
-Relate a 1ª rodada à mesa de Assuntos de Treinadores e ela passa a **2ª rodada**, depois a **3ª rodada**. A 2ª rodada continua em Kanto: uma exposição de museu em Pewter City e o balé aquático no Ginásio de Cerulean, que leva às Seafoam Islands. A 3ª rodada manda você por toda Johto: a Jade Orb em Violet City, rastros lendários perto de New Bark Town e Cherrygrove City, pessoas de preto em Ilex Forest e boatos fantasmagóricos em MooMoo Farm.
+Relate a 1ª rodada à mesa de Assuntos de Treinadores e ela passa a **2ª rodada**, depois a **3ª rodada**. A 2ª rodada continua em Kanto: uma exposição de museu na Cidade de Pewter e o balé aquático no Ginásio de Cerulean, que leva às Ilhas Seafoam. A 3ª rodada manda você por toda Johto: o Orbe de Jade na Cidade de Violet, rastros lendários perto da Cidade de New Bark e da Cidade de Cherrygrove, pessoas de preto na Floresta Ilex e boatos fantasmagóricos na Fazenda MooMoo.
 
 **Missão principal neste capítulo:** concluir todas as pistas da 2ª rodada, reportar, depois concluir todas as pistas da 3ª rodada e reportar novamente.
 
-**Efeitos temporários importantes:** aceitar a ordem da 3ª rodada faz as Miltank da MooMoo Farm adoecerem (a senhora dos Sunflora para de conversar até você curá-las), e enquanto o troféu dourado estiver sumido em Violet City o corredor não atende ao pedido do Rapidash dele. **Se quiser a rota do romance, faça a leitura amorosa em Goldenrod antes do Dream World** (Capítulo 20).
+**Efeitos temporários importantes:** aceitar a ordem da 3ª rodada faz as Miltank da Fazenda MooMoo adoecerem (a senhora dos Sunflora para de conversar até você curá-las), e enquanto o troféu dourado estiver sumido na Cidade de Violet o corredor não atende ao pedido do Rapidash dele. **Se quiser a rota do romance, faça a leitura amorosa em Goldenrod antes do Mundo dos Sonhos** (Capítulo 20).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**2ª rodada: Museu de Pewter e o Ginásio de Cerulean.** A mesa manda você atrás de pessoas suspeitas na exposição do **Museu de Pewter** e de estranhos no balé aquático do **Ginásio de Cerulean**. No Ginásio, Archie rouba a **Blue Orb** de Misty e a envia para as Seafoam Islands. Na câmara profunda das Seafoam Islands, Misty se junta a você para uma **Batalha Múltipla** contra dois Recrutas (Nv. 63-65). Então Lawrence faz Moltres derreter o gelo e **Articuno é levado**: uma segunda Batalha Múltipla contra o Executivo Lawrence (Nv. 87-90) e um Recruta. Archie invoca **Kyogre** com a Blue Orb e foge com ela. **Isso encerra para sempre:** a batalha de Articuno e sua TM14 Blizzard (Capítulo 10); o próprio Articuno retorna após a visita de Lance (Capítulo 33). As paredes de gelo derretidas voltam, então derreta você mesmo para alcançar o pedestal da Blue Orb na ponta norte.
+**2ª rodada: Museu de Pewter e o Ginásio de Cerulean.** A mesa manda você atrás de pessoas suspeitas na exposição do **Museu de Pewter** e de estranhos no balé aquático do **Ginásio de Cerulean**. No Ginásio, Archie rouba o **Orbe Azul** de Misty e a envia para as Ilhas Seafoam. Na câmara profunda das Ilhas Seafoam, Misty se junta a você para uma **Batalha Múltipla** contra dois Recrutas (Nv. 63-65). Então Lawrence faz Moltres derreter o gelo e **Articuno é levado**: uma segunda Batalha Múltipla contra o Executivo Lawrence (Nv. 87-90) e um Recruta. Archie invoca **Kyogre** com o Orbe Azul e foge com ela. **Isso encerra para sempre:** a batalha de Articuno e sua MT14 Nevasca (Capítulo 10); o próprio Articuno retorna após a visita de Lance (Capítulo 33). As paredes de gelo derretidas voltam, então derreta você mesmo para alcançar o pedestal do Orbe Azul na ponta norte.
 """
 unlocks = ["q-0129"]
 closes = ["q-0128"]
@@ -26,7 +26,7 @@ evidence = "guide/05 q-0129 (arquivo de script 195: gatilho de passo script 12 e
 id = "s02"
 main = true
 text = """
-**3ª rodada: o Ginásio de Violet e a Jade Orb.** Fale com Falkner no Ginásio de Violet: um guarda relata que o troféu dourado do maratonista foi roubado. A casa do corredor fica na ponta sul da cidade; uma cena acontece lá e chega a notícia de que o antigo Líder Verdell levou algo do Ginásio. De volta ao Ginásio, Falkner diz que a **Jade Orb** sumiu. Isso conta como a pista de Violet.
+**3ª rodada: o Ginásio de Violet e o Orbe de Jade.** Fale com Falkner no Ginásio de Violet: um guarda relata que o troféu dourado do maratonista foi roubado. A casa do corredor fica na ponta sul da cidade; uma cena acontece lá e chega a notícia de que o antigo Líder Verdell levou algo do Ginásio. De volta ao Ginásio, Falkner diz que o **Orbe de Jade** sumiu. Isso conta como a pista de Violet.
 """
 unlocks = ["q-0215"]
 evidence = "guide/08 q-0215 (3ª rodada; Ginásio de Violet, casa do corredor, Falkner), script do Ginásio de Violet; guide/07 q-0192 (ordem da 3ª rodada, arquivo 31 script 29 @4654 SetVar 0x40a2 = 17)."
@@ -35,7 +35,7 @@ evidence = "guide/08 q-0215 (3ª rodada; Ginásio de Violet, casa do corredor, F
 id = "s03"
 main = true
 text = """
-**3ª rodada: rastros lendários em New Bark Town e Cherrygrove City.** Pergunte a Gold e Crystal. Em New Bark Town você e Gold enfrentam Cassidy e Butch em uma Batalha Múltipla antes de **Raikou** escolher Gold como Treinador; em Cherrygrove, **Suicune** escolhe Crystal depois do duelo dela com Eusine. Essas cenas não têm missão própria.
+**3ª rodada: rastros lendários na Cidade de New Bark e na Cidade de Cherrygrove.** Pergunte a Gold e Crystal. Na Cidade de New Bark você e Gold enfrentam Cassidy e Butch em uma Batalha Múltipla antes de **Raikou** escolher Gold como Treinador; em Cherrygrove, **Suicune** escolhe Crystal depois do duelo dela com Eusine. Essas cenas não têm missão própria.
 """
 evidence = "Observações de guide/07 q-0192 (cena de New Bark: Batalha Múltipla contra Cassidy e Butch, Raikou escolhe Gold, arquivo 839, flag 2292; Cherrygrove: Suicune escolhe Crystal, arquivo 847, flag 2294)."
 
@@ -43,20 +43,20 @@ evidence = "Observações de guide/07 q-0192 (cena de New Bark: Batalha Múltipl
 id = "s04"
 main = true
 text = """
-**3ª rodada: Ilex Forest e a Floresta do Tempo.** A velha guarda perto do caminho para a Floresta do Tempo agora toca a cena: um garoto, **Sammy**, cai do passado e o **Celebi** ferido precisa de 10 Fresh Water, 10 Sitrus Berries e um Pokémon na liderança capaz de fazer luz (Staryu, Starmie, Chinchou, Lanturn, Ampharos, Volbeat ou Clamperl). Cure Celebi, segure dois Recrutas e siga a rota de cinco saídas pela floresta (centro superior, centro superior, direita superior, esquerda superior, centro superior). No final o Executivo Marauder (Nv. 89-90) ataca duas vezes. A recompensa é uma Leaf Stone, um Max Elixir e um PP Max. Depois disso o santuário na ponta norte da floresta permite receber **Shaymin** (Gracidea e um Leafeon na liderança, entre 8h00 e 19h59) e depois **Celebi** (Shaymin na liderança, entre 20h00 e 7h59).
+**3ª rodada: Floresta Ilex e a Floresta do Tempo.** A velha guarda perto do caminho para a Floresta do Tempo agora toca a cena: um garoto, **Sammy**, cai do passado e o **Celebi** ferido precisa de 10 Águas Fresca, 10 Frutas Sitrus e um Pokémon na liderança capaz de fazer luz (Staryu, Starmie, Chinchou, Lanturn, Ampharos, Volbeat ou Clamperl). Cure Celebi, segure dois Recrutas e siga a rota de cinco saídas pela floresta (centro superior, centro superior, direita superior, esquerda superior, centro superior). No final o Executivo Saqueador (Nv. 89-90) ataca duas vezes. A recompensa é uma Pedra da Folha, um Elixir Máximo e um PP Máximo. Depois disso o santuário na ponta norte da floresta permite receber **Shaymin** (Gracídea e um Leafeon na liderança, entre 8h00 e 19h59) e depois **Celebi** (Shaymin na liderança, entre 20h00 e 7h59).
 """
 unlocks = ["q-0245", "q-0365", "q-0246"]
-evidence = "guide/09 q-0245 (3ª rodada; 'antes disso ela só conta a lenda de Celebi'), q-0365 (a rota de cinco saídas; a última saída volta em ciclo enquanto você busca o remédio e desde o Honey de Bugsy até o capítulo de Sammy começar), q-0246 (após o capítulo de Sammy; Gracidea do laboratório de Cinnabar; um Shaymin e um Celebi por jogo)."
+evidence = "guide/09 q-0245 (3ª rodada; 'antes disso ela só conta a lenda de Celebi'), q-0365 (a rota de cinco saídas; a última saída volta em ciclo enquanto você busca o remédio e desde o Mel de Bugsy até o capítulo de Sammy começar), q-0246 (após o capítulo de Sammy; Gracídea do laboratório de Cinnabar; um Shaymin e um Celebi por jogo)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**3ª rodada: MooMoo Farm.** A ordem da 3ª rodada deixou as Miltank doentes: o fazendeiro agora pede ajuda. Diga Sim, entre na sala oeste do estábulo e caminhe até a parede do fundo. Will e Karen abrem uma fenda e você é puxado para o **Dream World** (escolha do par, uma Batalha em Dupla contra Will e Karen e o caminho de volta). Fale com o fazendeiro de novo depois: ele dá uma Moomoo Milk, e a fazenda volta ao normal para sempre. Relate a 3ª rodada à mesa quando todas as quatro pistas estiverem concluídas.
+**3ª rodada: Fazenda MooMoo.** A ordem da 3ª rodada deixou as Miltank doentes: o fazendeiro agora pede ajuda. Diga Sim, entre na sala oeste do estábulo e caminhe até a parede do fundo. Will e Karen abrem uma fenda e você é puxado para o **Mundo dos Sonhos** (escolha do par, uma Batalha em Dupla contra Will e Karen e o caminho de volta). Fale com o fazendeiro de novo depois: ele dá um Leite Moomoo, e a fazenda volta ao normal para sempre. Relate a 3ª rodada à mesa quando todas as quatro pistas estiverem concluídas.
 """
 unlocks = ["q-0298"]
 closes = ["q-0266"]
-evidence = "guide/10 q-0298 (3ª rodada; a ordem deixa as Miltank doentes: arquivo 31 @4654-@4666 ClearFlag 744 (Miltank saudáveis), marcada de novo pela cura do Dream World, arquivo 898 @2329; emulador, CN e EN: Miltank saudáveis e o fazendeiro só cumprimenta até a ordem). O Dream World e a escolha de par de romance: guia da rota do romance em guide/09. Fecha q-0266: a leitura amorosa (e a rota do romance) precisa ser feita antes desta etapa; a cartomante para de oferecê-la quando você já enfrentou Will e Karen no Dream World (guide/09 q-0266 etapa 1)."
+evidence = "guide/10 q-0298 (3ª rodada; a ordem deixa as Miltank doentes: arquivo 31 @4654-@4666 ClearFlag 744 (Miltank saudáveis), marcada de novo pela cura do Mundo dos Sonhos, arquivo 898 @2329; emulador, CN e EN: Miltank saudáveis e o fazendeiro só cumprimenta até a ordem). O Mundo dos Sonhos e a escolha de par de romance: guia da rota do romance em guide/09. Fecha q-0266: a leitura amorosa (e a rota do romance) precisa ser feita antes desta etapa; a cartomante para de oferecê-la quando você já enfrentou Will e Karen no Mundo dos Sonhos (guide/09 q-0266 etapa 1)."
 
 [[quests]]
 id = "q-0129"
@@ -68,8 +68,8 @@ id = "q-0215"
 
 [[quests]]
 id = "q-0245"
-available_note = "Exige 10 Fresh Water e um Pokémon na liderança capaz de fazer luz. As Sitrus Berries nunca são verificadas."
-level_note = "A equipe do Executivo Marauder é Nv. 89-90."
+available_note = "Exige 10 Águas Fresca e um Pokémon na liderança capaz de fazer luz. As Frutas Sitrus nunca são verificadas."
+level_note = "A equipe do Executivo Saqueador é Nv. 89-90."
 
 [[quests]]
 id = "q-0365"
@@ -77,7 +77,7 @@ id = "q-0365"
 [[quests]]
 id = "q-0246"
 needs = ["q-0245"]
-available_note = "Um Shaymin e um Celebi por jogo. Exige a Gracidea (uma Poké Ball de item no laboratório de Cinnabar) e um Leafeon, depois Shaymin na liderança para Celebi."
+available_note = "Um Shaymin e um Celebi por jogo. Exige a Gracídea (uma Poké Bola de item no laboratório de Cinnabar) e um Leafeon, depois Shaymin na liderança para Celebi."
 level_note = "Shaymin e Celebi são presentes Nv. 90."
 
 [[quests]]

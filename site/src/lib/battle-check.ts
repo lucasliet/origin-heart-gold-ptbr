@@ -8,7 +8,7 @@ import { loadCalc, mirrorField, NO_KO_TEXT } from './calc/index.ts';
 import { trainerMon, LATER } from './battle-check-data.mjs';
 import { trainerProfilePath } from './trainer-encounters.mjs';
 import {
-  createDex, resolveSet, compactSet, learnableMoves, exportShowdown, importShowdown, NATURES, STAT_LABELS, DEFAULT_LEVEL,
+  createDex, resolveSet, compactSet, learnableMoves, exportShowdown, importShowdown, localNames, NATURES, STAT_LABELS, DEFAULT_LEVEL,
   normalizeName, evolutionLevel, EV_TOTAL, applyFoeEdit, cleanFoeEdit,
 } from './battle-sets.mjs';
 import { CAVEATS } from './calc/caveats.ts';
@@ -45,9 +45,9 @@ export interface BattleHost {
 
 const STATUS_NAMES: Record<string, string> = { brn: 'Queimado', par: 'Paralisado', psn: 'Envenenado', tox: 'Grav. envenenado', slp: 'Dormindo', frz: 'Congelado' };
 const WEATHERS = ['Sun', 'Rain', 'Sand', 'Hail', 'Harsh Sunshine', 'Heavy Rain', 'Strong Winds'];
-const WEATHER_PT: Record<string, string> = { Sun: 'Sol', Rain: 'Chuva', Sand: 'Tempestade de Areia', Hail: 'Granizo (Hail)', 'Harsh Sunshine': 'Sol abrasador', 'Heavy Rain': 'Chuva intensa', 'Strong Winds': 'Ventos fortes' };
+const WEATHER_PT: Record<string, string> = { Sun: 'Sol', Rain: 'Chuva', Sand: 'Vento de Areia', Hail: 'Granizo', 'Harsh Sunshine': 'Sol abrasador', 'Heavy Rain': 'Chuva intensa', 'Strong Winds': 'Ventos fortes' };
 const TERRAINS = ['Electric', 'Grassy', 'Psychic', 'Misty'];
-const TERRAIN_PT: Record<string, string> = { Electric: 'Terreno Elétrico', Grassy: 'Terreno Gramíneo', Psychic: 'Terreno Psíquico', Misty: 'Terreno Nebuloso' };
+const TERRAIN_PT: Record<string, string> = { Electric: 'Terreno Raio', Grassy: 'Terreno de Grama', Psychic: 'Terreno Psíquico', Misty: 'Terreno Névoa' };
 const TYPE_PT: Record<string, string> = { Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra', Rock: 'Pedra', Bug: 'Inseto', Ghost: 'Fantasma', Steel: 'Aço', Fire: 'Fogo', Water: 'Água', Grass: 'Planta', Electric: 'Elétrico', Psychic: 'Psíquico', Ice: 'Gelo', Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada' };
 const CAT_PT: Record<string, string> = { Physical: 'Físico', Special: 'Especial', Status: 'Status' };
 const NATURE_PT: Record<string, string> = {
@@ -58,7 +58,7 @@ const NATURE_PT: Record<string, string> = {
   Calm: 'Calma', Gentle: 'Gentil', Sassy: 'Atrevida', Careful: 'Cuidadosa', Quirky: 'Excêntrica',
 };
 const STAT_PT: Record<string, string> = { hp: 'PS', atk: 'Atq', def: 'Def', spa: 'AEsp', spd: 'DEsp', spe: 'Vel' };
-const SIDE_TOGGLES: Array<[string, string]> = [['reflect', 'Reflect'], ['lightScreen', 'Light Screen'], ['auroraVeil', 'Aurora Veil'], ['helpingHand', 'Helping Hand'], ['tailwind', 'Tailwind'], ['stealthRock', 'Stealth Rock']];
+const SIDE_TOGGLES: Array<[string, string]> = [['reflect', 'Reflexo'], ['lightScreen', 'Tela de Luz'], ['auroraVeil', 'Véu Aurora'], ['helpingHand', 'Mão Amiga'], ['tailwind', 'Vento a Favor'], ['stealthRock', 'Pedras Furtivas']];
 const PAGE = 40;
 /** Base caveats that an edited field of a trainer's Pokémon makes obsolete. */
 const FOE_CAVEATS = { nature: CAVEATS.natureGenerated, moves: CAVEATS.levelUpMovesMissing };
@@ -84,6 +84,8 @@ export async function mountBattleCheck(host: BattleHost) {
   await styles;
   const calc = loadCalc(calcData);
   const dex = createDex(calcData, battleData);
+  const inPortuguese = localNames(dex);
+  const moveName = (m: Any) => dex.moves.get(m.moveId)?.name ?? m.name;
   const areaNames: Record<string, string> = battleData.areaNames ?? {};
   const mainIds: Record<number, number> = battleData.mainIds ?? {};
   const trainers = (battleData.trainers as Any[]).map(([id, cls, name, double, flags, area, places, team], order) => {
@@ -430,7 +432,7 @@ export async function mountBattleCheck(host: BattleHost) {
         const first = speed?.faster === 'a';
         const tone = ha >= 99 && hb >= 99 ? 'even' : ha < hb || (ha === hb && first) ? 'good' : ha > hb || (ha === hb && speed?.faster === 'b') ? 'bad' : 'even';
         const word = { good: 'Favorável', even: 'Equilibrado', bad: 'Arriscado' }[tone];
-        const label = `${mon.name} contra ${foe.label}: ${a ? `seu ${a.name} ${range(a)}, ${koText(a)}` : 'sem golpe de dano'}. ${b ? `O ${b.name} deles ${range(b)}` : 'Sem golpe de dano do oponente'}. ${first ? 'Você age primeiro' : speed?.faster === 'b' ? 'Oponente age primeiro' : 'Empate de Velocidade'}. ${word}.`;
+        const label = `${mon.name} contra ${foe.label}: ${a ? `seu ${moveName(a)} ${range(a)}, ${koText(a)}` : 'sem golpe de dano'}. ${b ? `O ${moveName(b)} deles ${range(b)}` : 'Sem golpe de dano do oponente'}. ${first ? 'Você age primeiro' : speed?.faster === 'b' ? 'Oponente age primeiro' : 'Empate de Velocidade'}. ${word}.`;
         const selected = id === pickedMine && j === foeIndex;
         return `<td><button type="button" class="tb-bc-cell tb-bc-${tone}" data-bc-cell="${id}:${j}" aria-pressed="${selected}" aria-label="${escape(label)}">
           <strong>${a ? `${escape(cap(a.maxPercent))}%` : '—'}</strong><span>${escape(a ? verdict(a) : 'Sem dano')}</span>
@@ -453,23 +455,23 @@ export async function mountBattleCheck(host: BattleHost) {
     const detailId = `tb-bc-detail-${side}-${m.moveId}`;
     const flags = m.caveats?.length ?? 0;
     if (!m.modelled) {
-      return `<li class="tb-bc-move is-unmodelled"><div class="tb-bc-move-main"><span class="tb-bc-move-name">${escape(m.name)}<small>${escape(TYPE_PT[m.type] ?? m.type)} · não calculado</small></span>
-        <span class="tb-bc-reason">${escape(m.caveats?.[0] ?? 'O dano deste golpe não pode ser calculado.')}</span></div></li>`;
+      return `<li class="tb-bc-move is-unmodelled"><div class="tb-bc-move-main"><span class="tb-bc-move-name">${escape(moveName(m))}<small>${escape(TYPE_PT[m.type] ?? m.type)} · não calculado</small></span>
+        <span class="tb-bc-reason">${escape(inPortuguese(m.caveats?.[0] ?? 'O dano deste golpe não pode ser calculado.'))}</span></div></li>`;
     }
     const lo = Math.min(100, m.minPercent), hi = Math.min(100, m.maxPercent);
     const rolls = m.rolls?.length ? m.rolls : [];
     const prio = m.priority ? ` · prioridade ${m.priority > 0 ? '+' : ''}${m.priority}` : '';
     return `<li class="tb-bc-move${isBest ? ' is-best' : ''}" style="--type-hue:${hue(m.type)}">
       <button type="button" class="tb-bc-move-main" data-bc-move="${escape(key)}" aria-expanded="${open}" aria-controls="${detailId}">
-        <span class="tb-bc-move-name">${escape(m.name)}${isBest ? '<em class="tb-bc-best">Melhor</em>' : ''}<small>${escape(TYPE_PT[m.type] ?? m.type)} · ${escape(CAT_PT[m.category] ?? m.category)}${escape(prio)}</small></span>
+        <span class="tb-bc-move-name">${escape(moveName(m))}${isBest ? '<em class="tb-bc-best">Melhor</em>' : ''}<small>${escape(TYPE_PT[m.type] ?? m.type)} · ${escape(CAT_PT[m.category] ?? m.category)}${escape(prio)}</small></span>
         <span class="tb-bc-bar" aria-hidden="true"><i style="width:${lo}%"></i><b style="left:${lo}%;width:${Math.max(0, hi - lo)}%"></b></span>
         <span class="tb-bc-numbers"><strong>${escape(range(m))}</strong><span>${escape(koText(m))}</span></span>
-        ${flags ? `<span class="tb-bc-flag" title="${escape(m.caveats.join(' '))}"><span aria-hidden="true">⚠</span> ${flags}<span class="sr-only"> ${flags === 1 ? 'nota' : 'notas'}, abra para detalhes</span></span>` : ''}
+        ${flags ? `<span class="tb-bc-flag" title="${escape(inPortuguese(m.caveats.join(' ')))}"><span aria-hidden="true">⚠</span> ${flags}<span class="sr-only"> ${flags === 1 ? 'nota' : 'notas'}, abra para detalhes</span></span>` : ''}
       </button>
       <div class="tb-bc-move-detail" id="${detailId}"${open ? '' : ' hidden'}>
-        ${m.description ? `<p>${escape(m.description)}</p>` : ''}
-        ${flags ? `<ul class="tb-bc-caveats">${m.caveats.map((c: string) => `<li><span aria-hidden="true">⚠</span> ${escape(c)}</li>`).join('')}</ul>` : ''}
-        ${m.notes?.length ? `<ul class="tb-bc-notes">${m.notes.map((n: string) => `<li><span aria-hidden="true">✓</span> ${escape(n)}</li>`).join('')}</ul>` : ''}
+        ${m.description ? `<p>${escape(inPortuguese(m.description))}</p>` : ''}
+        ${flags ? `<ul class="tb-bc-caveats">${m.caveats.map((c: string) => `<li><span aria-hidden="true">⚠</span> ${escape(inPortuguese(c))}</li>`).join('')}</ul>` : ''}
+        ${m.notes?.length ? `<ul class="tb-bc-notes">${m.notes.map((n: string) => `<li><span aria-hidden="true">✓</span> ${escape(inPortuguese(n))}</li>`).join('')}</ul>` : ''}
         ${m.maxDamage > 0 ? `<p class="tb-bc-hint">Dano: ${m.minDamage}-${m.maxDamage} PS de ${defenderHP} (${escape(pct(m.minPercent))}-${escape(pct(m.maxPercent))}%)</p>` : ''}
         ${rolls.length ? `<p class="tb-bc-rolls"><span>Rolagens de dano (de ${defenderHP} PS)</span> ${escape(rolls.join(', '))}</p>` : ''}
         <p class="tb-bc-hint">Chance de acerto crítico: ${escape(critText(m.critChance))}</p>
@@ -486,13 +488,13 @@ export async function mountBattleCheck(host: BattleHost) {
     const damaging = result.moves.filter((m: Any) => m.category !== 'Status');
     const status = result.moves.filter((m: Any) => m.category === 'Status');
     return `<ul class="tb-bc-moves">${damaging.map((m: Any) => moveRow(m, side, m === top, result.defender.maxHP)).join('') || '<li class="tb-bc-hint">Sem golpes de dano.</li>'}</ul>
-      ${status.length ? `<p class="tb-bc-status">Também: ${status.map((m: Any) => escape(m.name)).join(', ')} <span>(sem dano direto)</span></p>` : ''}`;
+      ${status.length ? `<p class="tb-bc-status">Também: ${status.map((m: Any) => escape(moveName(m))).join(', ')} <span>(sem dano direto)</span></p>` : ''}`;
   }
 
   function fieldSourceText(result: Any) {
     const out: string[] = [];
     const ability = (from: Any) => dex.abilities.get(dex.abilityByName.get(normalizeName(from.ability)))?.name ?? from.ability;
-    const whose = (from: Any) => `${from.name} (${from.side === 'attacker' ? 'seu' : 'do oponente'})`;
+    const whose = (from: Any) => `${inPortuguese(from.name)} (${from.side === 'attacker' ? 'seu' : 'do oponente'})`;
     if (result?.field?.weatherFrom) out.push(`${WEATHER_PT[result.field.weather] ?? result.field.weather} por ${whose(result.field.weatherFrom)} (${ability(result.field.weatherFrom)}).`);
     if (result?.field?.terrainFrom) out.push(`${TERRAIN_PT[result.field.terrain] ?? result.field.terrain} por ${whose(result.field.terrainFrom)} (${ability(result.field.terrainFrom)}).`);
     return out;
@@ -500,7 +502,7 @@ export async function mountBattleCheck(host: BattleHost) {
   function noAttackText(id: number, moveIds: number[]) {
     const name = dex.species.get(id)!.name;
     const moveNames = moveIds.map(m => dex.moves.get(m)?.name).filter(Boolean);
-    if (moveNames.length === 1 && moveNames[0] === 'Transform') return `${name} aprende apenas Transform, que copia o oponente; isso não pode ser calculado. Adicione golpes em Editar set para comparar.`;
+    if (moveNames.length === 1 && dex.moves.get(moveIds[0])?.english === 'Transform') return `${name} aprende apenas ${moveNames[0]}, que copia o oponente; isso não pode ser calculado. Adicione golpes em Editar set para comparar.`;
     return `${name} não tem golpe de dano sugerido. Adicione golpes em Editar set para comparar.`;
   }
   function drawMatchup() {
@@ -517,7 +519,7 @@ export async function mountBattleCheck(host: BattleHost) {
     const myName = dex.species.get(id)!.name;
     const speedText = !speed ? '' : speed.faster === 'tie'
       ? `Empate de Velocidade em ${speed.aSpeed}: qualquer um pode agir primeiro`
-      : `${escape(speed.faster === 'a' ? myName : foe.label)} age primeiro · Velocidade ${speed.aSpeed} vs ${speed.bSpeed}${speed.trickRoom ? ' (Trick Room)' : ''}`;
+      : `${escape(speed.faster === 'a' ? myName : foe.label)} age primeiro · Velocidade ${speed.aSpeed} vs ${speed.bSpeed}${speed.trickRoom ? ' (Sala de Truques)' : ''}`;
     const speedFlags = [...(speed?.caveats ?? [])];
     const notes = [...new Set([...(out?.notes ?? []), ...(back?.notes ?? [])].filter((n: string) => !/ \((?:checked in game|verificado no jogo)\)\.$/.test(n)))];
     const auto = [...new Set([...fieldSourceText(out)])];
@@ -531,7 +533,7 @@ export async function mountBattleCheck(host: BattleHost) {
         <div>${host.art(foe.speciesId, 'md')}<span><strong>${escape(foe.label)}</strong><small>Nv. ${foe.set.level} · ${out ? `${out.defender.maxHP} PS` : ''}</small></span></div>
       </div>
       ${speed ? `<p class="tb-bc-speed"><span aria-hidden="true">⚡</span> ${speedText}${speedFlags.length ? ` <span class="tb-bc-flag" title="${escape(speedFlags.join(' '))}"><span aria-hidden="true">⚠</span><span class="sr-only">Nota: ${escape(speedFlags.join(' '))}</span></span>` : ''}</p>` : ''}
-      ${auto.length || notes.length ? `<p class="tb-bc-hint">${[...auto, ...notes].map(n => escape(n)).join(' ')}</p>` : ''}
+      ${auto.length || notes.length ? `<p class="tb-bc-hint">${[...auto, ...notes].map(n => escape(inPortuguese(n))).join(' ')}</p>` : ''}
       <div class="tb-bc-columns">
         <section aria-label="Seus golpes"><h4>Seus golpes <span>contra ${escape(foe.label)}</span></h4>${me.suggestedMoves ? `<p class="tb-bc-suggested">${escape(damaging ? 'Golpes sugeridos: os ataques mais fortes até este nível, incluindo golpes aprendidos antes de evoluir. Altere em Editar set.' : noAttackText(id, me.calc.moveIds))}</p>` : ''}${moveList(out, 'mine')}</section>
         <section aria-label="Golpes do oponente"><h4>Golpes do oponente <span>contra ${escape(myName)}</span></h4>${moveList(back, 'theirs')}</section>
@@ -577,7 +579,7 @@ export async function mountBattleCheck(host: BattleHost) {
       : learnable.length ? `${learnable.length} golpes que pode aprender neste jogo` : 'Sem dados de learnset: qualquer golpe é aceito.';
     return `
       <label>Nível<input type="number" min="1" max="100" inputmode="numeric" data-bc-field="${who}:level" value="${resolved.autoLevel ? '' : s.level}" placeholder="${foe ? foe.level : s.level}" /><small>${escape(levelNote)}</small>${evo ? `<small class="tb-bc-evo">${escape(evo)}</small>` : ''}</label>
-      <label>Nature<select data-bc-field="${who}:nature">${options(natures, s.nature ?? (foe ? '' : 'Hardy'))}</select></label>
+      <label>Natureza<select data-bc-field="${who}:nature">${options(natures, s.nature ?? (foe ? '' : 'Hardy'))}</select></label>
       <label>Habilidade<select data-bc-field="${who}:ability">${options(resolved.abilityChoices.map((a: number) => [a, `${dex.abilities.get(a)?.name ?? a}${a === dex.species.get(speciesId)?.hiddenAbilityId && !dex.species.get(speciesId)?.abilityIds.includes(a) ? ' (oculta)' : ''}`]), s.abilityId)}</select>${form ? `<small>${escape(form.text)}</small>` : ''}</label>
       <label>Item segurado<input list="tb-bc-items" data-bc-field="${who}:item" value="${escape(s.itemId ? dex.items.get(s.itemId)?.name : '')}" placeholder="Sem item" autocomplete="off" /></label>
       <fieldset class="tb-bc-wide tb-bc-moves-edit"><legend>Golpes ${movesLegend}</legend>
@@ -633,7 +635,7 @@ export async function mountBattleCheck(host: BattleHost) {
     const gameTypeLabel = f.gameType === 'Doubles' ? 'Em dupla' : 'Individual';
     const active = [gameTypeLabel, field.weather && field.weather !== 'none' ? (WEATHER_PT[field.weather] ?? field.weather) : '', field.terrain && field.terrain !== 'none' ? (TERRAIN_PT[field.terrain] ?? field.terrain) : '',
       f.gameType === 'Doubles' && field.spread ? (field.spread === '1' ? 'golpes em área acertam um' : 'golpes em área acertam dois') : '',
-      field.trickRoom ? 'Trick Room' : '', field.gravity ? 'Gravity' : '', field.crit ? 'acertos críticos' : '',
+      field.trickRoom ? 'Sala de Truques' : '', field.gravity ? 'Gravidade' : '', field.crit ? 'acertos críticos' : '',
       ...['mine', 'theirs'].flatMap(side => SIDE_TOGGLES.filter(([key]) => field[side][key]).map(([, label]) => `${label} (${side === 'mine' ? 'você' : 'oponente'})`))].filter(Boolean);
     const open = box.open;
     box.innerHTML = `<summary>Campo <span>${escape(active.join(' · '))}</span></summary>
@@ -644,8 +646,8 @@ export async function mountBattleCheck(host: BattleHost) {
         <label>Terreno<select data-bc-global="terrain">${options([['', 'Automático (por habilidades)'], ['none', 'Nenhum (ignorar habilidades)'], ...TERRAINS.map(t => [t, TERRAIN_PT[t] ?? t] as [string, string])], field.terrain)}</select></label>
         <div class="tb-bc-checks">
           <label class="tb-bc-check"><input type="checkbox" data-bc-global="crit"${field.crit ? ' checked' : ''} />Acertos críticos</label>
-          <label class="tb-bc-check"><input type="checkbox" data-bc-global="trickRoom"${field.trickRoom ? ' checked' : ''} />Trick Room</label>
-          <label class="tb-bc-check"><input type="checkbox" data-bc-global="gravity"${field.gravity ? ' checked' : ''} />Gravity</label>
+          <label class="tb-bc-check"><input type="checkbox" data-bc-global="trickRoom"${field.trickRoom ? ' checked' : ''} />Sala de Truques</label>
+          <label class="tb-bc-check"><input type="checkbox" data-bc-global="gravity"${field.gravity ? ' checked' : ''} />Gravidade</label>
         </div>
         ${sideBoxes('mine')}${sideBoxes('theirs')}
       </div>

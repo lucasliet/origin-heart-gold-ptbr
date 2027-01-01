@@ -5,26 +5,26 @@ summary = "A festa a bordo, o sequestro da Equipe Rocket e a única chance de sa
 kind = "story"
 hidden_items = ["Píer do Porto de Vermilion"]
 intro = """
-O S.S. Anne parte do Porto de Vermilion em um cruzeiro para Olivine City, e a Equipe Rocket tem outros planos. Você só pode embarcar com a **Insígnia do Trovão** e o **S.S. Ticket** que Bill deu a você na Cabana do Mar.
+O S.S. Anne parte do Porto de Vermilion em um cruzeiro para a Cidade de Olivine, e a Equipe Rocket tem outros planos. Você só pode embarcar com a **Insígnia do Trovão** e o **Bilhete S.S.** que Bill deu a você na Cabana do Mar.
 
 **Missão principal neste capítulo:** sobreviva à festa, siga a trilha da Teddiursa, impeça o sequestro e **vença a luta final contra Archie com a bomba desarmada**. Não há segunda tentativa depois que você enfrenta Archie. Se o navio afundar, NPCs posteriores em Johto falam como se passageiros tivessem morrido, e o presente do passageiro do S.S. Anne em Celadon nunca aparece.
 
-Derrotar Archie também abre a entrada norte de Rock Tunnel para o próximo capítulo, e Cynthia deixa o Centro Pokémon da Rota 10.
+Derrotar Archie também abre a entrada norte do Túnel de Pedra para o próximo capítulo, e Cynthia deixa o Centro Pokémon da Rota 10.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Embarque.** No Porto de Vermilion o funcionário deixa você passar assim que tiver a Insígnia do Trovão e o S.S. Ticket (o bilhete é o agradecimento de Bill do Capítulo 3). **Salve antes**: duas ordens de eventos abaixo podem travar você no navio para sempre.
+**Embarque.** No Porto de Vermilion o funcionário deixa você passar assim que tiver a Insígnia do Trovão e o Bilhete S.S. (o bilhete é o agradecimento de Bill do Capítulo 3). **Salve antes**: duas ordens de eventos abaixo podem travar você no navio para sempre.
 """
-evidence = "script file 154 (recepcionista do porto: L890 CheckBadge 2 senão 'preparativos finais, volte depois'; L946 HasItem 478 S.S. Ticket senão 'Você não parece ter um S.S. Ticket'); bilhete entregue no file 217 @1249 (Capítulo 3)."
+evidence = "script file 154 (recepcionista do porto: L890 CheckBadge 2 senão 'preparativos finais, volte depois'; L946 HasItem 478 Bilhete S.S. senão 'Você não parece ter um Bilhete S.S.'); bilhete entregue no file 217 @1249 (Capítulo 3)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**O idoso, depois o Honey da garota.** Desde o momento em que você embarca, os convidados da festa ficam no salão principal e Blue oferece uma batalha. Faça nesta ordem: **derrote o idoso no salão principal primeiro**, **não** fale com o Blue ainda, depois ajude a garota com a Teddiursa na primeira cabine noroeste. Ela quer Honey: dê o seu, ou troque um Shoal Salt com o cozinheiro na cozinha do B1F por Honey (um mercador no salão vende Shoal Salt por $1.500). O avô dela recompensa você com uma Water Stone. Dar o Honey antes da batalha do idoso, ou falar com Blue primeiro, trava a história.
+**O idoso, depois o Mel da garota.** Desde o momento em que você embarca, os convidados da festa ficam no salão principal e Blue oferece uma batalha. Faça nesta ordem: **derrote o idoso no salão principal primeiro**, **não** fale com o Blue ainda, depois ajude a garota com a Teddiursa na primeira cabine noroeste. Ela quer Mel: dê o seu, ou troque um Sal Praieiro com o cozinheiro na cozinha do 1º subsolo por Mel (um mercador no salão vende Sal Praieiro por $1.500). O avô dela recompensa você com uma Pedra da Água. Dar o Mel antes da batalha do idoso, ou falar com Blue primeiro, trava a história.
 """
 unlocks = ["q-0050"]
 evidence = "guide/03-vermilion-to-celadon.md q-0050 (script files 161, 162, 156 scripts 22/23, 157; flags 1423, 1424, 1440). Ordem testada em emulador conforme aquela entrada."
@@ -33,7 +33,7 @@ evidence = "guide/03-vermilion-to-celadon.md q-0050 (script files 161, 162, 156 
 id = "s03"
 main = true
 text = """
-**As batalhas da festa.** Vença os seis convidados no salão principal (Blue, o velhote, o Cavalheiro do Raticate, o Treinador ao norte, o Treinador a oeste que estava "de olho em você" e o aluno Psíquico da Sabrina). O garçom então quer servir a comida, mas a Teddiursa fugiu: desça até a cozinha do B1F, onde ela está comendo mel da geladeira. De volta ao salão começa o sequestro da Equipe Rocket; você e Green/Red lutam três Batalhas Múltiplas seguidas.
+**As batalhas da festa.** Vença os seis convidados no salão principal (Blue, o velhote, o Cavalheiro do Raticate, o Treinador ao norte, o Treinador a oeste que estava "de olho em você" e o aluno Psíquico da Sabrina). O garçom então quer servir a comida, mas a Teddiursa fugiu: desça até a cozinha do 1º subsolo, onde ela está comendo mel da geladeira. De volta ao salão começa o sequestro da Equipe Rocket; você e Green/Red lutam três Batalhas Múltiplas seguidas.
 """
 unlocks = ["q-0051"]
 evidence = "guide/03 q-0051 (file 156 scripts 30-32, 34, 40; 162 scripts 5, 6; 158 script 5)"
@@ -42,19 +42,19 @@ evidence = "guide/03 q-0051 (file 156 scripts 30-32, 34, 40; 162 scripts 5, 6; 1
 id = "s04"
 main = true
 text = """
-**A bomba e Archie.** Após o sequestro, desça à sala de máquinas no B1F e derrote o homem da "manutenção" para **desarmar a bomba**. Depois suba à cabine do capitão e enfrente Archie. Você pode perder a primeira batalha dele, mas **a última precisa ser vencida** ou o navio afunda mesmo com a bomba desarmada. Com a bomba desarmada e Archie derrotado, o Capitão navega de volta a Vermilion e Lt. Surge dá um Magnet lá fora.
+**A bomba e Archie.** Após o sequestro, desça à sala de máquinas no 1º subsolo e derrote o homem da "manutenção" para **desarmar a bomba**. Depois suba à cabine do capitão e enfrente Archie. Você pode perder a primeira batalha dele, mas **a última precisa ser vencida** ou o navio afunda mesmo com a bomba desarmada. Com a bomba desarmada e Archie derrotado, o Capitão navega de volta a Vermilion e Lt. Surge dá um Ímã lá fora.
 """
 unlocks = ["q-0052"]
-evidence = "guide/03 q-0052 (file 162 script 9; file 157 script 4: apenas @2154 ativa 'bomba desarmada'; derrota na última luta de Archie pula para o naufrágio). Consequências: luta de Archie ativa flag de ocultação da Cynthia na Rota 10 1102 (157 @1492) e remove o guarda de Rock Tunnel (veja capítulo 7)."
+evidence = "guide/03 q-0052 (file 162 script 9; file 157 script 4: apenas @2154 ativa 'bomba desarmada'; derrota na última luta de Archie pula para o naufrágio). Consequências: luta de Archie ativa flag de ocultação da Cynthia na Rota 10 1102 (157 @1492) e remove o guarda do Túnel de Pedra (veja capítulo 7)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Depois do navio.** Blue diz que está mirando as oito Insígnias de Kanto; Green/Red avisa sobre a Equipe Rocket. O guarda na frente da porta norte de Rock Tunnel sumiu, então o túnel está aberto, e Cynthia saiu do Centro Pokémon da Rota 10.
+**Depois do navio.** Blue diz que está mirando as oito Insígnias de Kanto; Green/Red avisa sobre a Equipe Rocket. O guarda na frente da porta norte do Túnel de Pedra sumiu, então o túnel está aberto, e Cynthia saiu do Centro Pokémon da Rota 10.
 """
 closes = ["q-0052"]
-evidence = "script file 157 (@1488-@1496 a luta de Archie ativa flags de ocultação 1101 (Steven na Rota 10), 1102 (Cynthia no Centro Pokémon da Rota 10) e 1092 (o guarda de 'arqueólogos trabalhando' na frente da porta de Rock Tunnel); @1961-@2117 falas de Blue/Green; Magnet de Surge apenas com a bomba desarmada) Fecha q-0052: a bomba só pode ser desarmada entre o sequestro e a última luta com Archie (guide/03 q-0052 linha Quando), que já foi jogada a essa altura."
+evidence = "script file 157 (@1488-@1496 a luta de Archie ativa flags de ocultação 1101 (Steven na Rota 10), 1102 (Cynthia no Centro Pokémon da Rota 10) e 1092 (o guarda de 'arqueólogos trabalhando' na frente da porta do Túnel de Pedra); @1961-@2117 falas de Blue/Green; Ímã de Surge apenas com a bomba desarmada) Fecha q-0052: a bomba só pode ser desarmada entre o sequestro e a última luta com Archie (guide/03 q-0052 linha Quando), que já foi jogada a essa altura."
 
 [[quests]]
 id = "q-0050"

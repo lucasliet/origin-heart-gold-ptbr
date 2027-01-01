@@ -1,57 +1,57 @@
 id = "ch30-hq-round-4"
 order = 30
 title = "Capítulo 30: 4ª Rodada do Quartel-General da Liga"
-summary = "Ho-Oh roubado da Bell Tower, Lugia nas Whirl Islands, a perseguição a Giovanni de Dark Cave até os espaços de Dialga e Palkia, e Petrel em Lake of Rage."
+summary = "Ho-Oh roubado da Torre dos Sinos, Lugia nas Ilhas Redemoinho, a perseguição a Giovanni da Caverna Escura até os espaços de Dialga e Palkia, e Petrel no Lago da Fúria."
 kind = "story"
-hidden_items = ["Bell Tower 3F", "Bell Tower 5F", "Bell Tower 8F", "Whirl Islands", "Whirl Islands B1F", "Whirl Islands B2F", "Dark Cave", "Dark Cave (lado da Rota 31)", "Ice Path", "Ice Path B1F", "Ice Path B2F", "Ice Path B3F", "Lake of Rage"]
+hidden_items = ["3º andar da Torre dos Sinos", "5º andar da Torre dos Sinos", "8º andar da Torre dos Sinos", "Ilhas Redemoinho", "1º subsolo das Ilhas Redemoinho", "2º subsolo das Ilhas Redemoinho", "Caverna Escura", "Caverna Escura (lado da Rota 31)", "Trilha de Gelo", "1º subsolo da Trilha de Gelo", "2º subsolo da Trilha de Gelo", "3º subsolo da Trilha de Gelo", "Lago da Fúria"]
 intro = """
-A **4ª rodada** é a grande rodada. A Equipe Rocket está roubando Pokémon lendários um por um, e a mesa manda você a quatro lugares: a **Bell Tower** em Ecruteak City, as **Whirl Islands**, **Dark Cave** e o **Lake of Rage**. A pista de Dark Cave é uma sequência longa: o grupo de Giovanni pega a Griseous Orb, você os persegue pelo Distortion World em Reversal Cave, sobe pelo túnel amaldiçoado da Ice Path e entra nos espaços selados de Dialga e Palkia. (Os títulos das missões no guia chamam essas cenas de "capítulo final"; o jogo as conta como parte desta rodada: a mesa só aceita seu relatório depois que toda a sequência termina.)
+A **4ª rodada** é a grande rodada. A Equipe Rocket está roubando Pokémon lendários um por um, e a mesa manda você a quatro lugares: a **Torre dos Sinos** na Cidade de Ecruteak, as **Ilhas Redemoinho**, **Caverna Escura** e o **Lago da Fúria**. A pista da Caverna Escura é uma sequência longa: o grupo de Giovanni pega o Orbe Platinado, você os persegue pelo Mundo Distorcido na Caverna Reversa, sobe pelo túnel amaldiçoado da Trilha de Gelo e entra nos espaços selados de Dialga e Palkia. (Os títulos das missões no guia chamam essas cenas de "capítulo final"; o jogo as conta como parte desta rodada: a mesa só aceita seu relatório depois que toda a sequência termina.)
 
 **Missão principal neste capítulo:** concluir todas as pistas da 4ª rodada e avisar a mesa de Assuntos de Treinadores. A 4ª rodada termina com a ordem para se inscrever na Peregrinação das Ilhas (próximo capítulo).
 
-**Prepare tudo isto antes:** a **Insígnia da Névoa** (Morty não batalha com você do momento em que Ho-Oh é roubado até sua entrada final no Hall da Fama), a **Rainbow Wing** da sala de Archer no QG de Mahogany (Capítulo 26), a **expedição de Mt. Mortar** concluída (Capítulo 25) e o **Anti-Age Spray** da Ice Path (Capítulo 27).
+**Prepare tudo isto antes:** a **Insígnia da Névoa** (Morty não batalha com você do momento em que Ho-Oh é roubado até sua entrada final no Hall da Fama), a **Asa Arco-íris** da sala de Archer no QG de Mahogany (Capítulo 26), a **expedição do Monte Mortar** concluída (Capítulo 25) e o **Spray Antienvelhecimento** da Trilha de Gelo (Capítulo 27).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**A Bell Tower.** Fale com **Morty** no Ginásio: ele precisa de uma **Rainbow Wing**. Com uma, ele sai para se preparar e o monge ao fundo do 1F da Bell Tower deixa você subir a torre. No telhado, as "Garotas Kimono" dançam a Dança da Oração. Elas são Joy da Equipe Rocket e seu Ditto: enfrente o **Executivo Archer e um Recruta** em uma Batalha em Dupla. Depois Goh captura **Ho-Oh** com uma única Poké Ball e eles fogem. Daqui até sua entrada final no Hall da Fama, Morty não batalha com você pela Insígnia da Névoa, as Garotas Kimono só falam da Equipe Rocket e a carta de Momo não pode ser entregue.
+**A Torre dos Sinos.** Fale com **Morty** no Ginásio: ele precisa de uma **Asa Arco-íris**. Com uma, ele sai para se preparar e o monge ao fundo do 1º andar da Torre dos Sinos deixa você subir a torre. No telhado, as "Garotas de Quimono" dançam a Dança da Oração. Elas são Joy da Equipe Rocket e seu Ditto: enfrente o **Executivo Archer e um Recruta** em uma Batalha em Dupla. Depois Goh captura **Ho-Oh** com uma única Poké Bola e eles fogem. Daqui até sua entrada final no Hall da Fama, Morty não batalha com você pela Insígnia da Névoa, as Garotas Kimono só falam da Equipe Rocket e a carta de Momo não pode ser entregue.
 """
 unlocks = ["q-0290"]
-evidence = "guide/10 q-0290 (Morty precisa de uma Rainbow Wing; a luta contra Archer no telhado; 'Daqui até seu Hall da Fama final Morty não aceita a batalha de Ginásio'), Observações de guide/10 q-0281 (as duas janelas de recusa), Observações de guide/10 q-0286 (Garotas Kimono). Ordem da 4ª rodada: arquivo 31 script 29 @4517 SetVar 0x40a2 = 18 com 0x40a4 = 7, 0x40a9 = 3, 0x40af = 4, 0x40b2 = 4. A verificação do relatório em @1702 exige 0x40a4 = 8, 0x40a9 = 5, 0x40af = 13 e 0x40b2 = 5."
+evidence = "guide/10 q-0290 (Morty precisa de uma Asa Arco-íris; a luta contra Archer no telhado; 'Daqui até seu Hall da Fama final Morty não aceita a batalha de Ginásio'), Observações de guide/10 q-0281 (as duas janelas de recusa), Observações de guide/10 q-0286 (Garotas Kimono). Ordem da 4ª rodada: arquivo 31 script 29 @4517 SetVar 0x40a2 = 18 com 0x40a4 = 7, 0x40a9 = 3, 0x40af = 4, 0x40b2 = 4. A verificação do relatório em @1702 exige 0x40a4 = 8, 0x40a9 = 5, 0x40af = 13 e 0x40b2 = 5."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**As Whirl Islands.** Atravessar os redemoinhos exige a Insígnia do Vulcão. O Executivo Lawrence usa os pássaros lendários para despertar **Lugia**: você enfrenta uma dupla Rocket, Lawrence e depois o próprio Lugia, mas ele o captura mesmo assim. (Lugia volta após o Hall da Fama final.)
+**As Ilhas Redemoinho.** Atravessar os redemoinhos exige a Insígnia do Vulcão. O Executivo Lawrence usa os pássaros lendários para despertar **Lugia**: você enfrenta uma dupla Rocket, Lawrence e depois o próprio Lugia, mas ele o captura mesmo assim. (Lugia volta após o Hall da Fama final.)
 """
-evidence = "guide/11 q-0329 (Lugia é roubado durante a 4ª rodada; a captura de Lugia em si é após o Hall da Fama final), guide/10 q-0300 (Whirlpool exige a Insígnia do Vulcão). A pista das Whirl Islands é a variável 0x40a4 (7 para 8) da verificação do relatório da 4ª rodada, arquivo 31 @1702."
+evidence = "guide/11 q-0329 (Lugia é roubado durante a 4ª rodada; a captura de Lugia em si é após o Hall da Fama final), guide/10 q-0300 (Redemoinho exige a Insígnia do Vulcão). A pista das Ilhas Redemoinho é a variável 0x40a4 (7 para 8) da verificação do relatório da 4ª rodada, arquivo 31 @1702."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Dark Cave e Reversal Cave.** Em Dark Cave, Charon pega a **Griseous Orb** no santuário no sudoeste da parte mais profunda (ela retorna após o Hall da Fama final). Giovanni, Charon e três Recrutas então esperam na frente da estátua antiga em **Reversal Cave**, no lado oeste da Rota 47. A estátua manda você para o **Distortion World**, um labirinto de plataformas de teleporte onde Escape Ropes não funcionam. No fim Charon segura você (Nv. 87-88), Giovanni invoca **Giratina** com a esfera e vai embora, dizendo que está indo para a parte mais profunda da Ice Path.
+**Caverna Escura e Caverna Reversa.** Na Caverna Escura, Charon pega o **Orbe Platinado** no santuário no sudoeste da parte mais profunda (ela retorna após o Hall da Fama final). Giovanni, Charon e três Recrutas então esperam na frente da estátua antiga na **Caverna Reversa**, no lado oeste da Rota 47. A estátua manda você para o **Mundo Distorcido**, um labirinto de plataformas de teleporte onde Cordas de Fuga não funcionam. No fim Charon segura você (Nv. 87-88), Giovanni invoca **Giratina** com a esfera e vai embora, dizendo que está indo para a parte mais profunda da Trilha de Gelo.
 """
 unlocks = ["q-0354"]
-evidence = "guide/12 q-0354 (arquivo de script 135: script 7 coord 28,18 @861 SetVar 0x40af = 7; script 24 coord 49,123 treinador 553, @2222 SetVar = 8), arquivo 108 (cena da esfera de Dark Cave: @522 SetVar 0x40af = 5, @1180 = 6; flag 1808, grupo de Giovanni exibido ao limpar flag 1142 em L1176), guide/08 q-0240 ('Antes, na história, Charon pega a Griseous Orb deste santuário')."
+evidence = "guide/12 q-0354 (arquivo de script 135: script 7 coord 28,18 @861 SetVar 0x40af = 7; script 24 coord 49,123 treinador 553, @2222 SetVar = 8), arquivo 108 (cena da esfera da Caverna Escura: @522 SetVar 0x40af = 5, @1180 = 6; flag 1808, grupo de Giovanni exibido ao limpar flag 1142 em L1176), guide/08 q-0240 ('Antes, na história, Charon pega o Orbe Platinado deste santuário')."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**O túnel da Ice Path e os espaços selados.** Na Ice Path B2F, mostre ao garoto que vigia o túnel seu **Anti-Age Spray** (Capítulo 27) e caminhe até a estátua antiga no fim dele: ela manda você para o **espaço de Dialga**. Giovanni está forçando Dialga para dentro de uma Special Ball e o Executivo Cyrus (Nv. 89-90) segura você. Depois pegue a estátua em Mt. Mortar B1F (a expedição, Capítulo 25) para o **espaço de Palkia**: após a Executiva Ariana (Nv. 90), a estátua manda você atrás de Giovanni, cujo Beedrill finaliza Palkia. Ele o captura e parte levando todas as três chaves para "o poder supremo". A luta de Dialga mantém o túnel da Ice Path aberto dali em diante.
+**O túnel da Trilha de Gelo e os espaços selados.** No 2º subsolo da Trilha de Gelo, mostre ao garoto que vigia o túnel seu **Spray Antienvelhecimento** (Capítulo 27) e caminhe até a estátua antiga no fim dele: ela manda você para o **espaço de Dialga**. Giovanni está forçando Dialga para dentro de uma Bola Especial e o Executivo Cyrus (Nv. 89-90) segura você. Depois pegue a estátua no 1º subsolo do Monte Mortar (a expedição, Capítulo 25) para o **espaço de Palkia**: após a Executiva Ariana (Nv. 90), a estátua manda você atrás de Giovanni, cujo Beedrill finaliza Palkia. Ele o captura e parte levando todas as três chaves para "o poder supremo". A luta de Dialga mantém o túnel da Trilha de Gelo aberto dali em diante.
 """
 unlocks = ["q-0356"]
-evidence = "guide/12 q-0356 (arquivo de script 130: script 7 coord 88,42 @1947 treinador 817, SetVar 0x40af = 10; script 8 coord 24,57 = 12; script 9 coord 24,45 treinadores 817 + 553, SetVar = 13), guide/12 q-0355 (o túnel exige o Anti-Age Spray; volta a trancar até a batalha no espaço de Dialga), guide/11 q-0322 (Ariana na estátua de Mt. Mortar). Ordem da cadeia 0x40af (verificação do agente 4, dumps de arquivo): Dark Cave arquivo 108 exige 4 e define 5, 6; Reversal Cave arquivo 135 exige 7 (definido @861) e define 8 (@2222); Ice Path arquivo 101 define 9 (@4735) e exige 9 em @3929; Dialga arquivo 130 define 10 (@1959); estátua de Mt. Mortar arquivo 98 define 11 (@3520); Palkia arquivo 130 define 12 (@1008) e 13 (@2696); a verificação do relatório no arquivo 31 @1702 exige 0x40af = 13."
+evidence = "guide/12 q-0356 (arquivo de script 130: script 7 coord 88,42 @1947 treinador 817, SetVar 0x40af = 10; script 8 coord 24,57 = 12; script 9 coord 24,45 treinadores 817 + 553, SetVar = 13), guide/12 q-0355 (o túnel exige o Spray Antienvelhecimento; volta a trancar até a batalha no espaço de Dialga), guide/11 q-0322 (Ariana na estátua do Monte Mortar). Ordem da cadeia 0x40af (verificação do agente 4, dumps de arquivo): Caverna Escura arquivo 108 exige 4 e define 5, 6; Caverna Reversa arquivo 135 exige 7 (definido @861) e define 8 (@2222); Trilha de Gelo arquivo 101 define 9 (@4735) e exige 9 em @3929; Dialga arquivo 130 define 10 (@1959); estátua do Monte Mortar arquivo 98 define 11 (@3520); Palkia arquivo 130 define 12 (@1008) e 13 (@2696); a verificação do relatório no arquivo 31 @1702 exige 0x40af = 13."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**O Lake of Rage.** Na casa no canto noroeste do lago, Petrel ameaça o homem que mora lá por causa "do Pokémon no lago". Intervenha e enfrente **Petrel e um Recruta** (Petrel é Nv. 86-87). Ele foge, e o homem agradece e fala sobre os três Pokémon lendários do lago. **Após essa cena, às quartas-feiras** (pelo relógio do DS, depois que o QG de Mahogany for limpo), os visitantes do dia calmo aparecem no lago: Fisherman Carson, Wesley o irmão da quarta-feira e um item no chão. Os três desafios do homem (um quiz para **Uxie**, um laço de amizade máxima para **Mesprit** e uma batalha para **Azelf**) precisam ser feitos em ordem, e cada Pokémon passa a esperar no lago às quartas-feiras.
+**O Lago da Fúria.** Na casa no canto noroeste do lago, Petrel ameaça o homem que mora lá por causa "os Pokémon do lago". Intervenha e enfrente **Petrel e um Recruta** (Petrel é Nv. 86-87). Ele foge, e o homem agradece e fala sobre os três Pokémon lendários do lago. **Após essa cena, às quartas-feiras** (pelo relógio do DS, depois que o QG de Mahogany for limpo), os visitantes do dia calmo aparecem no lago: Pescador Carson, Wesley o irmão da quarta-feira e um item no chão. Os três desafios do homem (um quiz para **Uxie**, um laço de amizade máxima para **Mesprit** e uma batalha para **Azelf**) precisam ser feitos em ordem, e cada Pokémon passa a esperar no lago às quartas-feiras.
 
 Quando todas as quatro pistas estiverem concluídas, reporte à mesa de Assuntos de Treinadores.
 """
@@ -61,17 +61,17 @@ evidence = "guide/12 q-0351 (4ª rodada; Petrel e um Recruta, arquivo de script 
 [[quests]]
 id = "q-0290"
 needs = ["q-0324"]
-available_note = "Exige a Rainbow Wing da sala de Archer no QG de Mahogany."
+available_note = "Exige a Asa Arco-íris da sala de Archer no QG de Mahogany."
 
 [[quests]]
 id = "q-0354"
-available_note = "Escape Ropes não funcionam no Distortion World."
+available_note = "Cordas de Fuga não funcionam no Mundo Distorcido."
 level_note = "A equipe do Executivo Charon é Nv. 87-88."
 
 [[quests]]
 id = "q-0356"
 needs = ["q-0354", "q-0355", "q-0322"]
-available_note = "Exige o Anti-Age Spray para o espaço de Dialga e a expedição de Mt. Mortar concluída para o de Palkia."
+available_note = "Exige o Spray Antienvelhecimento para o espaço de Dialga e a expedição do Monte Mortar concluída para o de Palkia."
 level_note = "Executivo Cyrus é Nv. 89-90 e Executiva Ariana é Nv. 90."
 
 [[quests]]

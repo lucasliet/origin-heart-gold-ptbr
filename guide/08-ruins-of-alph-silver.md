@@ -1,10 +1,10 @@
-# Ruins of Alph: grama bloqueada e a porta do Silver
+# Ruínas de Alph: grama bloqueada e a porta do Silver
 
 **Não consegue passar pela grama nem entrar pela porta onde o Silver está esperando?** O trecho verde ao lado da ruína do nordeste é cenário sólido. Não dá para atravessá-lo. Dê a volta na ruína grande logo ao sul da porta e aproxime-se pelo leste (direita).
 
 1. **Comece no trecho verde bloqueado.** Dê um passo para a esquerda até o caminho principal e depois siga para o sul (baixo). Mantenha-se à esquerda da pessoa ao lado da ruína grande.
 
-   ![Ruins of Alph: a grama bloqueada ao lado da câmara de Kabuto, com o jogador no caminho à esquerda.](images/ruins-of-alph-blocked-grass.png)
+   ![Ruínas de Alph: a grama bloqueada ao lado da câmara de Kabuto, com o jogador no caminho à esquerda.](images/ruins-of-alph-blocked-grass.png)
 
 2. **Contorne a parte de baixo da ruína grande.** Vire para o leste (direita) abaixo dela, em direção ao caminho junto às árvores.
 
@@ -18,7 +18,7 @@
 
    ![O jogador diretamente em frente à entrada da câmara de Kabuto após se aproximar pela direita.](images/ruins-of-alph-kabuto-door.png)
 
-**O Silver não está lá dentro?** Fale com o assistente do Centro de Pesquisa e depois pergunte **tanto ao Gold quanto à Crystal sobre a Molly**, respondendo Sim para cada um. Veja [os passos perdidos da história da Molly](08-cherrygrove-to-azalea.md#ruins-of-alph-os-passos-perdidos-da-história-da-molly-como-avançar).
+**O Silver não está lá dentro?** Fale com o assistente do Centro de Pesquisa e depois pergunte **tanto ao Gold quanto à Crystal sobre a Molly**, respondendo Sim para cada um. Veja [os passos perdidos da história da Molly](08-cherrygrove-to-azalea.md#ruínas-de-alph-os-passos-perdidos-da-história-da-molly-como-avançar).
 
 O atalho bloqueado também está presente na hack chinesa original. A rota acima foi percorrida com sucesso no emulador.
 

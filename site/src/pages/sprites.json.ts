@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
 	const i: Record<string, string> = {};
 	for (const it of items) {
 		// TMs are named by number here but by type in PokéAPI's sprite set; the rest share the slug
-		if (!/^(TM|HM)\d/.test(it.name) && !(it.name in i)) i[it.name] = it.slug;
+		if (!/^M[TO]\d/.test(it.name) && !(it.name in i)) i[it.name] = it.slug;
 	}
 	return new Response(JSON.stringify({ p, i }), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 };

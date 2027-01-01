@@ -1,40 +1,40 @@
 id = "ch27-ice-path-blackthorn-rising-badge"
 order = 27
-title = "Capítulo 27: Rota 44, a Ice Path, Blackthorn City e a Insígnia da Ascensão"
-summary = "A leste de Mahogany pela Ice Path, a regra dos dragões de Clair e a Dragon's Den: a oitava e última Insígnia de Johto."
+title = "Capítulo 27: Rota 44, a Trilha de Gelo, a Cidade de Blackthorn e a Insígnia da Ascensão"
+summary = "A leste de Mahogany pela Trilha de Gelo, a regra dos dragões de Clair e a Toca do Dragão: a oitava e última Insígnia de Johto."
 kind = "story"
-hidden_items = ["Rota 44", "Ice Path", "Ice Path B1F", "Ice Path B2F", "Ice Path B3F", "Dragon’s Den", "Rota 45"]
+hidden_items = ["Rota 44", "Trilha de Gelo", "1º subsolo da Trilha de Gelo", "2º subsolo da Trilha de Gelo", "3º subsolo da Trilha de Gelo", "Toca do Dragão", "Rota 45"]
 intro = """
-A leste de Mahogany Town, a estrada segue pela Rota 44 e atravessa a **Ice Path** até **Blackthorn City**, sede do Ginásio tipo Dragão. **Clair** duvida do seu título de Campeão e impõe condições, e o teste verdadeiro espera na **Dragon's Den**, onde o Ancião entrega a **Insígnia da Ascensão**. Essa é a oitava Insígnia de Johto e encerra muitas tarefas de Johto para sempre.
+A leste da Cidade de Mahogany, a estrada segue pela Rota 44 e atravessa a **Trilha de Gelo** até a **Cidade de Blackthorn**, sede do Ginásio tipo Dragão. **Clair** duvida do seu título de Campeão e impõe condições, e o teste verdadeiro espera na **Toca do Dragão**, onde o Ancião entrega a **Insígnia da Ascensão**. Essa é a oitava Insígnia de Johto e encerra muitas tarefas de Johto para sempre.
 
-**Missão principal neste capítulo:** atravessar a Rota 44 e a Ice Path (com Crystal, e uma armadilha da Equipe Rocket para Suicune no B2F), derrotar Clair com uma equipe de dragões ou Pokémon de aparência dracônica e passar pelo teste do Ancião na Dragon's Den pela **Insígnia da Ascensão**.
+**Missão principal neste capítulo:** atravessar a Rota 44 e a Trilha de Gelo (com Crystal, e uma armadilha da Equipe Rocket para Suicune no 2º subsolo), derrotar Clair com uma equipe de dragões ou Pokémon de aparência dracônica e passar pelo teste do Ancião na Toca do Dragão pela **Insígnia da Ascensão**.
 
-**Antes da Insígnia da Ascensão, estas fecham para sempre:** treinar Crystal fora do Ginásio de Blackthorn, o pedido de Water Stone de Sakura em Ecruteak, as tarefas dos motoqueiros de Three Island (Capítulo 23), a recompensa de Razor Claw na Rota 34 e o comprador da Mystery Stone em Four Island (Capítulo 20 e Capítulo 12). Prepare também o **Anti-Age Spray** da Ice Path neste capítulo: você precisa dele no capítulo final.
+**Antes da Insígnia da Ascensão, estas fecham para sempre:** treinar Crystal fora do Ginásio de Blackthorn, o pedido de Pedra da Água de Sakura em Ecruteak, as tarefas dos motoqueiros da Ilha Três (Capítulo 23), a recompensa de Garra Navalha na Rota 34 e o comprador da Pedra Misteriosa na Ilha Quatro (Capítulo 20 e Capítulo 12). Prepare também o **Spray Antienvelhecimento** da Trilha de Gelo neste capítulo: você precisa dele no capítulo final.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Rota 44.** A caminho da Ice Path você encontra uma garota com um **Cleffa** (os golpistas dela esperam no 1F da Ice Path) e um garoto cujo irmão tem um **Heracross** na ponta leste.
+**Rota 44.** A caminho da Trilha de Gelo você encontra uma garota com um **Cleffa** (os golpistas dela esperam no 1º andar da Trilha de Gelo) e um garoto cujo irmão tem um **Heracross** na ponta leste.
 """
 unlocks = ["q-0337", "q-0338"]
-evidence = "guide/12 q-0337 (ponta oeste da Rota 44; os golpistas no 1F da Ice Path; uma vez), q-0338 (Rota 44; o irmão mais velho na ponta leste). Ambas 'a qualquer momento' segundo guide/12; colocadas com a travessia da Ice Path, que a história alcança após o QG Rocket (guide/12 q-0355: 'a qualquer momento após o capítulo do Team Rocket HQ')."
+evidence = "guide/12 q-0337 (ponta oeste da Rota 44; os golpistas no 1º andar da Trilha de Gelo; uma vez), q-0338 (Rota 44; o irmão mais velho na ponta leste). Ambas 'a qualquer momento' segundo guide/12; colocadas com a travessia da Trilha de Gelo, que a história alcança após o QG Rocket (guide/12 q-0355: 'a qualquer momento após o capítulo do QG da Equipe Rocket')."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**A Ice Path.** Crystal estuda o "solo úmido" que Suicune deixa para trás. No 1F dois Treinadores duelam por uma **Icy Rock** (parte norte do andar) e há tutores e extras. No B2F você encontra Eusine e depois a "Joy de Blackthorn City": ela diz que Suicune está ferido e monta um "aparelho de tratamento". É uma armadilha de lavagem cerebral. Você enfrenta dois Recrutas seguidos, depois a **Elite Rocket Joy**, e o Meganium de Crystal destrói o aparelho. Na parte leste do B2F, acessada pelo B3F, um Treinador de Swinub quer **10 Durin Berries** (a enfermeira de Mahogany dá 15) e um senhor pode fazer o **Anti-Age Spray**. **Você precisa do spray no capítulo final.**
+**A Trilha de Gelo.** Crystal estuda o "terra úmida" que Suicune deixa para trás. No 1º andar dois Treinadores duelam por uma **Rocha Gelada** (parte norte do andar) e há tutores e extras. No 2º subsolo você encontra Eusine e depois a "a Joy da Cidade de Blackthorn": ela diz que Suicune está ferido e monta um "aparelho de tratamento". É uma armadilha de lavagem cerebral. Você enfrenta dois Recrutas seguidos, depois a **Elite Rocket Joy**, e o Meganium de Crystal destrói o aparelho. Na parte leste do 2º subsolo, acessada pelo 3º subsolo, um Treinador de Swinub quer **10 Frutas Durin** (a enfermeira de Mahogany dá 15) e um senhor pode fazer o **Spray Antienvelhecimento**. **Você precisa do spray no capítulo final.**
 """
 unlocks = ["q-0339", "q-0340", "q-0355", "q-0361"]
-evidence = "guide/12 q-0339 (a qualquer momento), q-0340 (a travessia da história pela Ice Path), q-0355 (a qualquer momento após o capítulo do Team Rocket HQ; exige 20 Durin Berries no total), q-0361 (tutor de Icicle Spear, Black Belt Boyd, extras de Blackthorn). Vars: arquivo 101 script 3 @477 SetVar 0x40a2 = 2, script 4 @3793 = 3."
+evidence = "guide/12 q-0339 (a qualquer momento), q-0340 (a travessia da história pela Trilha de Gelo), q-0355 (a qualquer momento após o capítulo do QG da Equipe Rocket; exige 20 Frutas Durin no total), q-0361 (tutor de Lança Congelada, Faixa Preta Boyd, extras de Blackthorn). Vars: arquivo 101 script 3 @477 SetVar 0x40a2 = 2, script 4 @3793 = 3."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Blackthorn City.** A cidade tem algumas tarefas antes de você encarar o Ginásio. **Crystal** fica logo fora do Ginásio com seu Meganium e oferece uma batalha de treino por um **PP Max**: faça antes da Dragon's Den. Um Treinador de Blackthorn perdeu suas sete Insígnias de Johto; o "Senior Trainer" na Rota 45 com as crianças só se gaba delas até você falar com o homem de Blackthorn (3 Energy Powder). Na Rota 45 um homem cuida de Pokémon selvagens feridos, e o Dragonite enfurecido dele ensina **Outrage**.
+**Cidade de Blackthorn.** A cidade tem algumas tarefas antes de você encarar o Ginásio. **Crystal** fica logo fora do Ginásio com seu Meganium e oferece uma batalha de treino por um **PP Máximo**: faça antes da Toca do Dragão. Um Treinador de Blackthorn perdeu suas sete Insígnias de Johto; o "Treinador Sênior" na Rota 45 com as crianças só se gaba delas até você falar com o homem de Blackthorn (3 Pós de Energia). Na Rota 45 um homem cuida de Pokémon selvagens feridos, e o Dragonite enfurecido dele ensina **Ultraje**.
 """
 unlocks = ["q-0341", "q-0342", "q-0345"]
 evidence = "guide/12 q-0341 (quando você chega a Blackthorn; Gold e Crystal acabaram de perder para Clair), q-0342 (fale primeiro com o Treinador de Blackthorn), q-0345 (a qualquer momento na Rota 45). Chegada: arquivo 939 (Ginásio de Blackthorn), 937 (cidade)."
@@ -43,7 +43,7 @@ evidence = "guide/12 q-0341 (quando você chega a Blackthorn; Gold e Crystal aca
 id = "s04"
 main = true
 text = """
-**O Ginásio de Clair.** O piso do Ginásio tem buracos: o quadrado errado derruba você de volta à entrada. Clair só enfrenta você em uma **Batalha Simples** com Pokémon tipo Dragão ou de forma dracônica e confere sua **equipe inteira** contra uma lista fixa (Gyarados, Charizard, Rhydon, Kingdra e assim por diante; Horsea, Onix, Tyranitar e quase todos os outros Pokémon da Ger. 1-4 são recusados). Derrote-a (Nv. 85) e ela ainda retém a Insígnia: ela manda você até o Ancião na Dragon's Den.
+**O Ginásio de Clair.** O piso do Ginásio tem buracos: o quadrado errado derruba você de volta à entrada. Clair só enfrenta você em uma **Batalha Individual** com Pokémon tipo Dragão ou de forma dracônica e confere sua **equipe inteira** contra uma lista fixa (Gyarados, Charizard, Rhydon, Kingdra e assim por diante; Horsea, Onix, Tyranitar e quase todos os outros Pokémon da Ger. 1-4 são recusados). Derrote-a (Nv. 85) e ela ainda retém a Insígnia: ela manda você até o Ancião na Toca do Dragão.
 """
 unlocks = ["q-0343"]
 evidence = "guide/12 q-0343 (arquivo de script 939: @14168 SetVar 0x40a2 = 4 após a batalha de Clair; a lista da equipe; problema conhecido clairs-dragon-rule)."
@@ -52,20 +52,20 @@ evidence = "guide/12 q-0343 (arquivo de script 939: @14168 SetVar 0x40a2 = 4 ap�
 id = "s05"
 main = true
 text = """
-**A Dragon's Den e a Insígnia da Ascensão.** Ao norte da cidade, **Ace Trainer Ao Run** para você quatro passos para dentro. O Santuário do Dragão fica atrás de um redemoinho: examine-o com a Insígnia do Vulcão para atravessar. Entrar no santuário inicia a **batalha do Ancião** (seis dragões Nv. 90). Depois vêm cinco perguntas (não dá para falhar), e Clair chega para entregar a **Insígnia da Ascensão**, TM59 Dragon Pulse e o telefone dela. O Ancião também é onde a **Mystery Stone do Sr. Fuji** vira uma **Charizardite**, e sem a pedra ele ensina **Dragon Rush**. **Isso encerra para sempre** (a Insígnia da Ascensão): o treino de Crystal fora do Ginásio, o pedido de Water Stone de Sakura, os **motoqueiros de Three Island** (e a recompensa de Protector do Chefe), a recompensa de Razor Claw na Rota 34 e o comprador da Mystery Stone em Four Island. Rock Climb passa a funcionar agora.
+**A Toca do Dragão e a Insígnia da Ascensão.** Ao norte da cidade, **Treinador Ás Ao Run** para você quatro passos para dentro. O Santuário do Dragão fica atrás de um redemoinho: examine-o com a Insígnia do Vulcão para atravessar. Entrar no santuário inicia a **batalha do Ancião** (seis dragões Nv. 90). Depois vêm cinco perguntas (não dá para falhar), e Clair chega para entregar a **Insígnia da Ascensão**, MT59 Pulso do Dragão e o telefone dela. O Ancião também é onde a **Pedra Misteriosa do Sr. Fuji** vira uma **Charizardita**, e sem a pedra ele ensina **Avanço Dragão**. **Isso encerra para sempre** (a Insígnia da Ascensão): o treino de Crystal fora do Ginásio, o pedido de Pedra da Água de Sakura, os **motoqueiros da Ilha Três** (e a recompensa de Protetor do Chefe), a recompensa de Garra Navalha na Rota 34 e o comprador da Pedra Misteriosa na Ilha Quatro. Escalada passa a funcionar agora.
 """
 unlocks = ["q-0346", "q-0347"]
 closes = ["q-0341", "q-0286", "q-0136", "q-0157", "q-0158", "q-0159", "q-0250"]
-evidence = "arquivo de script 111 (script 15 @926 SetVar 0x40a2 = 5), arquivo 112 (script 6: @4849 SetVar 0x40a2 = 6 e a insígnia; @4859-@4917 limpam as flags dos motoqueiros 2013, 2014, 2018 e a flag do solicitante 2022, marcam 2020, guide/05 q-0136 e notas dos arquivos 879/735; @4871 marca a flag de ocultação da Big Sis 2019). guide/12 q-0346 ('Conseguir a Insígnia da Ascensão também encerra para sempre a ocupação dos motoqueiros em Three Island'), q-0341 ('quando você recebe a Insígnia da Ascensão ela deixa o lugar dela'), guide/10 q-0286 ('depois de conquistar a Insígnia da Ascensão ela pula o pedido'), guide/09 q-0250 (pegue a Razor Claw antes da Insígnia da Ascensão; handoff do agente 3), guide/05 q-0159 (após a Insígnia da Ascensão ele não compra mais; handoff do agente 3). Rock Climb exige CheckBadge 15 (guide/13 q-0367)."
+evidence = "arquivo de script 111 (script 15 @926 SetVar 0x40a2 = 5), arquivo 112 (script 6: @4849 SetVar 0x40a2 = 6 e a insígnia; @4859-@4917 limpam as flags dos motoqueiros 2013, 2014, 2018 e a flag do solicitante 2022, marcam 2020, guide/05 q-0136 e notas dos arquivos 879/735; @4871 marca a flag de ocultação da Irmãzona 2019). guide/12 q-0346 ('Conseguir a Insígnia da Ascensão também encerra para sempre a ocupação dos motoqueiros na Ilha Três'), q-0341 ('quando você recebe a Insígnia da Ascensão ela deixa o lugar dela'), guide/10 q-0286 ('depois de conquistar a Insígnia da Ascensão ela pula o pedido'), guide/09 q-0250 (pegue a Garra Navalha antes da Insígnia da Ascensão; handoff do agente 3), guide/05 q-0159 (após a Insígnia da Ascensão ele não compra mais; handoff do agente 3). Escalada exige CheckBadge 15 (guide/13 q-0367)."
 
 [[steps]]
 id = "s06"
 main = false
 text = """
-**De volta a Blackthorn City.** Gold e Crystal encontram você na frente do Ginásio: Gold acabou de conquistar a oitava Insígnia e pergunta se você tem todas as oito Insígnias de Johto. Com todas as oito (Zéfiro a Ascensão) ele admite que perdeu a corrida e dá **5 PP Max**; faltando qualquer uma ele dá **1 PP Up**, e Crystal acrescenta 3 Max Revives de todo jeito. **Chance única.** Elm em New Bark Town também tem um presente para todas as oito Insígnias: 5 Rare Candy e 5 PP Max.
+**De volta à Cidade de Blackthorn.** Gold e Crystal encontram você na frente do Ginásio: Gold acabou de conquistar a oitava Insígnia e pergunta se você tem todas as oito Insígnias de Johto. Com todas as oito (Zéfiro a Ascensão) ele admite que perdeu a corrida e dá **5 PP Máximos**; faltando qualquer uma ele dá **1 Mais PP**, e Crystal acrescenta 3 Máximos Reviver de todo jeito. **Chance única.** Elm na Cidade de New Bark também tem um presente para todas as oito Insígnias: 5 Doces Raros e 5 PP Máximos.
 """
 unlocks = ["q-0344", "q-0191"]
-evidence = "guide/12 q-0344 (automática logo após a Insígnia da Ascensão; o jogo confere todas as oito insígnias), guide/07 q-0191 (arquivo de script 840 script 1: CheckBadge 8 a 15, flag 220, itens 50 e 53). Vars: arquivo 937 @4630 SetVar 0x40a2 = 7 após a Dragon's Den."
+evidence = "guide/12 q-0344 (automática logo após a Insígnia da Ascensão; o jogo confere todas as oito insígnias), guide/07 q-0191 (arquivo de script 840 script 1: CheckBadge 8 a 15, flag 220, itens 50 e 53). Vars: arquivo 937 @4630 SetVar 0x40a2 = 7 após a Toca do Dragão."
 
 [[quests]]
 id = "q-0337"
@@ -83,11 +83,11 @@ level_note = "Os Recrutas são Nv. 62-65; Elite Rocket Joy é Nv. 86-87."
 [[quests]]
 id = "q-0355"
 needs = ["q-0327"]
-available_note = "Exige 10 Durin Berries para o Treinador do Swinub e mais 10 para o spray."
+available_note = "Exige 10 Frutas Durin para o Treinador do Swinub e mais 10 para o spray."
 
 [[quests]]
 id = "q-0361"
-available_note = "Um tópico misto. Santos (sábados) e os tutores de Blackthorn estão na cidade; o tutor de Play Rough exige a tarefa do Treinador fujão da Rota 36."
+available_note = "Um tópico misto. Santos (sábados) e os tutores de Blackthorn estão na cidade; o tutor de Jogo Duro exige a tarefa do Treinador fujão da Rota 36."
 
 [[quests]]
 id = "q-0341"
@@ -108,18 +108,18 @@ level_note = "A equipe de Clair é Nv. 85."
 [[quests]]
 id = "q-0346"
 needs = ["q-0343"]
-available_note = "Exige a Insígnia do Vulcão para atravessar o redemoinho. Faça primeiro as tarefas dos motoqueiros de Three Island."
+available_note = "Exige a Insígnia do Vulcão para atravessar o redemoinho. Faça primeiro as tarefas dos motoqueiros da Ilha Três."
 level_note = "A equipe do Ancião é Nv. 90."
 
 [[quests]]
 id = "q-0347"
-available_note = "Leve a Mystery Stone do Sr. Fuji para conseguir a Charizardite; não a venda em Four Island."
+available_note = "Leve a Pedra Misteriosa do Sr. Fuji para conseguir a Charizardita; não a venda na Ilha Quatro."
 
 [[quests]]
 id = "q-0344"
 needs = ["q-0346"]
-available_note = "Chance única, logo após a Insígnia da Ascensão. Tenha todas as oito Insígnias de Johto para ganhar 5 PP Max."
+available_note = "Chance única, logo após a Insígnia da Ascensão. Tenha todas as oito Insígnias de Johto para ganhar 5 PP Máximos."
 
 [[quests]]
 id = "q-0191"
-available_note = "Exige todas as oito Insígnias de Johto (Zéfiro a Ascensão). Elm está no laboratório dele em New Bark Town."
+available_note = "Exige todas as oito Insígnias de Johto (Zéfiro a Ascensão). Elm está no laboratório dele na Cidade de New Bark."

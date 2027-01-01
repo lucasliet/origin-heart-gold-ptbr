@@ -24,6 +24,7 @@ What the conversion adds for the website:
 import argparse
 import filecmp
 import html
+import functools
 import json
 import os
 import re
@@ -38,6 +39,7 @@ GUIDE = os.path.join(REPO, 'guide')
 IMAGES = os.path.join(GUIDE, 'images')
 OUT = os.path.join(REPO, 'site', 'src', 'content', 'docs', 'guide')
 AREAS = os.path.join(REPO, 'site', 'src', 'data', 'areas.json')
+LOCALE = os.path.join(REPO, 'site', 'src', 'data', 'locale', 'pt-br.json')
 
 ALIASES = os.path.join(HERE, 'area_aliases.json')
 LEDGER_PATH = os.path.join(HERE, 'quest_ledger.json')
@@ -185,6 +187,12 @@ def apply_meta(tags, meta, where):
     return tags
 
 
+@functools.lru_cache(maxsize=1)
+def place_names():
+    with open(LOCALE, encoding='utf-8') as source:
+        return json.load(source)['maps']['place']
+
+
 def norm_place(s):
     return s.replace('\u2019', "'").replace('\u2018', "'").strip()
 
@@ -195,7 +203,7 @@ NO_PLACE = (
     'The Hall of Fame', 'Small extras', 'Field moves', 'Mew', 'Forest of Time', "Dialga's and Palkia's spaces",
     'Dialga, Palkia and Giratina',
     'Rota do romance', 'Parceiros de treino de Ginásio', 'Treinadores fortes opcionais', 'Ilhas Sevii',
-    'Quartel-General da Liga', 'O Hall da Fama', 'Pequenos extras', 'Movimentos de campo', 'Floresta do Tempo',
+    'Quartel-General da Liga', 'O Hall da Fama', 'Pequenos extras', 'Golpes de campo', 'Floresta do Tempo',
     'Espaços de Dialga e Palkia', 'Dialga, Palkia e Giratina',
 )
 
@@ -223,7 +231,7 @@ class AreaIndex:
         self.keys = sorted(keys, key=lambda k: -len(k[0]))
 
     def find_one(self, place):
-        place = norm_place(place)
+        place = re.sub(r'^\d+º (?:andar|subsolo) d[aeo]s? ', '', norm_place(place))
         for k, found in self.keys:
             if place == k or place.startswith(k + ' ') or place.startswith(k + ','):
                 return found
@@ -584,7 +592,7 @@ def convert(fn, src, areas, shared_ids=(), report=None, force_mdx=False, collect
             if in_quest:
                 found, explicit = link_place(areas, h, meta)
                 for a in found:
-                    tagline.append('<a class="tag tag-place" href="%s../locations/%s/">%s</a>' % ('../' * depth, a['slug'], a['name']))
+                    tagline.append('<a class="tag tag-place" href="%s../locations/%s/">%s</a>' % ('../' * depth, a['slug'], place_names().get(a['name'], a['name'])))
                 if not found and not explicit and report is not None and not h.startswith(NO_PLACE):
                     report.append('%s: %s' % (fn, h))
             badges = tag_badges(tags) if in_quest else ''

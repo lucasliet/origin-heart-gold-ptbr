@@ -1,4 +1,3 @@
-import { encounterMethodText } from './player-terms.mjs';
 import { escapeHtml, formatTimeHints } from './time-hints.mjs';
 
 /** Explanations of existing encounter categories; the row retains its exact conditions. */
@@ -6,16 +5,16 @@ export const ENCOUNTER_HINTS = {
   land: { label: 'Grama / caverna', description: 'Encontros terrestres na grama ou em cavernas, conforme o local. Siga o horário e as condições listadas nesta linha.' },
   grass: { label: 'Grama', description: 'Ande pela grama alta na área listada. Siga eventuais condições de horário ou especiais exibidas.' },
   cave: { label: 'Caverna', description: 'Encontros caminhando dentro da caverna listada. Siga eventuais condições de horário ou especiais exibidas.' },
-  surf: { label: 'Surfando', description: 'Encontre Pokémon na água usando Surf na área listada.' },
-  oldrod: { label: 'Old Rod', description: 'Pesque com a Old Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
-  goodrod: { label: 'Good Rod', description: 'Pesque com a Good Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
-  superrod: { label: 'Super Rod', description: 'Pesque com a Super Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
-  headbutt: { label: 'Headbutt', description: 'Use Headbutt no tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador; árvores especiais usam uma tabela separada.' },
-  rock: { label: 'Rock Smash', description: 'Use Rock Smash em pedras quebráveis nesta área. A chance exibida se aplica quando ocorre um encontro de Pokémon.' },
+  surf: { label: 'Surfando', description: 'Encontre Pokémon na água usando Surfar na área listada.' },
+  oldrod: { label: 'Vara Antiga', description: 'Pesque com a Vara Antiga. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
+  goodrod: { label: 'Vara Boa', description: 'Pesque com a Vara Boa. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
+  superrod: { label: 'Super Vara', description: 'Pesque com a Super Vara. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
+  headbutt: { label: 'Cabeçada', description: 'Use Cabeçada no tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador; árvores especiais usam uma tabela separada.' },
+  rock: { label: 'Esmagamento de Pedras', description: 'Use Esmagamento de Pedras em pedras quebráveis nesta área. A chance exibida se aplica quando ocorre um encontro de Pokémon.' },
   radio: { label: 'Encontros de rádio', description: 'Sintonize o rádio na estação listada nesta linha. Esses encontros substituem os slots indicados na grama; os demais não mudam.' },
-  swarm: { label: 'Swarm', description: 'Exige as condições de swarm listadas. As taxas exibidas cobrem os slots substituídos; os demais não mudam.' },
-  safari: { label: 'Safari Zone', description: 'Selecione a área do Safari listada. Os Pokémon disponíveis podem depender de blocos posicionados e da evolução deles; não há taxa fixa estabelecida.' },
-  contest: { label: 'Bug-Catching Contest', description: 'Participe do concurso sob as condições de dia da semana e National Pokédex exibidas. Os valores são pesos internos, não porcentagens.' },
+  swarm: { label: 'Enxame', description: 'Exige as condições de enxame listadas. As taxas exibidas cobrem os slots substituídos; os demais não mudam.' },
+  safari: { label: 'Zona do Safári', description: 'Selecione a área do Safari listada. Os Pokémon disponíveis podem depender de blocos posicionados e da evolução deles; não há taxa fixa estabelecida.' },
+  contest: { label: 'Concurso de Insetos', description: 'Participe do concurso sob as condições de dia da semana e Pokédex Nacional exibidas. Os valores são pesos internos, não porcentagens.' },
   calendar: { label: 'Encontro de calendário', description: 'Exige a data e o horário exibidos, usando o relógio do jogo. Esses encontros substituem um slot de grama/caverna nessa data.' },
 };
 const shapes = {
@@ -36,23 +35,23 @@ export function encounterIcon(key) {
   return `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[key] ?? shapes.rod}</svg>`;
 }
 const terms = {
-  'grass/cave': 'land', 'grama / caverna': 'land', 'grama/caverna': 'land',
-  grass: 'grass', grama: 'grass',
-  cave: 'cave', caverna: 'cave',
-  surfing: 'surf', surfando: 'surf',
-  'old rod': 'oldrod', 'good rod': 'goodrod', 'super rod': 'superrod',
-  headbutt: 'headbutt', 'headbutt em árvores': 'headbutt',
-  'rock smash': 'rock',
-  radio: 'radio', 'rádio': 'radio', 'encontros de rádio': 'radio',
-  swarm: 'swarm',
-  'safari zone': 'safari',
-  'bug-catching contest': 'contest',
-  'calendar encounter': 'calendar', 'encontro de calendário': 'calendar',
+  'grama / caverna': 'land', 'grama/caverna': 'land',
+  grama: 'grass',
+  caverna: 'cave',
+  surfando: 'surf',
+  'vara antiga': 'oldrod', 'vara boa': 'goodrod', 'super vara': 'superrod',
+  'cabeçada': 'headbutt',
+  'esmagamento de pedras': 'rock',
+  'rádio': 'radio', 'encontros de rádio': 'radio',
+  enxame: 'swarm',
+  'zona do safári': 'safari',
+  'concurso de insetos': 'contest',
+  'encontro de calendário': 'calendar',
 };
 /** Only method fields: never annotate Pokémon, item or move names in ordinary prose. */
 export function formatEncounterHints(value) {
-  const text = encounterMethodText(value);
-  const pattern = /(?<![\p{L}\p{N}])(grass\/cave|grama\s*\/\s*caverna|grama|grass|caverna|cave|surfando|surfing|old rod|good rod|super rod|headbutt em árvores|headbutt|rock smash|encontros de rádio|rádio|radio|swarm|safari zone|bug-catching contest|encontro de calendário|calendar encounter)(?![\p{L}\p{N}])/giu;
+  const text = String(value ?? '');
+  const pattern = /(?<![\p{L}\p{N}])(grama\s*\/\s*caverna|grama|caverna|surfando|vara antiga|vara boa|super vara|cabeçada|esmagamento de pedras|encontros de rádio|rádio|enxame|zona do safári|concurso de insetos|encontro de calendário)(?![\p{L}\p{N}])/giu;
   let result = '', offset = 0;
   for (const match of text.matchAll(pattern)) {
     const key = terms[match[0].toLowerCase().replace(/\s+/g, ' ')], hint = ENCOUNTER_HINTS[key];

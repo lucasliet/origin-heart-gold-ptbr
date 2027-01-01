@@ -1,6 +1,17 @@
 # Instructions for AI agents
 
-This repo is the English translation of 起源心金 (Pokémon Origin HeartGold) v4.0.3, a Simplified Chinese hack of Pokémon HeartGold. Run every command from the repo root. All project files live under `work/`.
+This repo is the Brazilian Portuguese translation of 起源心金 (Pokémon Origin HeartGold) v4.0.3, a Simplified Chinese hack of Pokémon HeartGold, built on the English translation project. Run every command from the repo root. All project files live under `work/`.
+
+## Brazilian Portuguese
+
+- **Where the text lives:** `work/translate/locales/pt-br/banks/`, field `text`. Never edit `work/translate/banks/` (Chinese source and English base): always read both before changing a line.
+- **Names:** moves, items and abilities use the Pokémon GO names in Portuguese; species stay in English; places translate the generic word and keep the proper name ("Cidade de Pallet"). Keep every `{...}` tag.
+- **The player is never assumed to be male or female.**
+- **Check:** `python3 work/tools/qa.py check --locale pt-br` must report 0 errors.
+- **The site shows the game's own names.** `site/src/data/*.json` is exported from the English ROM and stays untouched; `site/src/lib/localize-data.mjs` applies `site/src/data/locale/pt-br.json` when the pages load it. A name changed in the game must change in that file and in `guide/` too (`site/tests/locale.test.mjs` compares them with the banks).
+- **No support:** issues are off. Don't add contact, report or help links to the site or the docs.
+
+The rest of this file comes from the English project and covers the English workflow, the tools and the patches.
 
 ## Rules for every agent
 

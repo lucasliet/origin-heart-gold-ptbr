@@ -1,22 +1,22 @@
 id = "ch19-azalea-slowpoke-well-ilex-forest"
 order = 19
-title = "Capítulo 19: Azalea Town, Slowpoke Well e Ilex Forest"
-summary = "A Equipe Rocket vai atrás da Tidal Bell no Slowpoke Well, Bugsy precisa de ajuda na Ilex Forest e você conquista a Insígnia da Colmeia."
+title = "Capítulo 19: Cidade de Azalea, Poço dos Slowpoke e Floresta Ilex"
+summary = "A Equipe Rocket vai atrás do Sino da Maré no Poço dos Slowpoke, Bugsy precisa de ajuda na Floresta Ilex e você conquista a Insígnia da Colmeia."
 kind = "story"
-hidden_items = ["Azalea Town", "Slowpoke Well", "Slowpoke Well B1F", "Ilex Forest"]
+hidden_items = ["Cidade de Azalea", "Poço dos Slowpoke", "1º subsolo do Poço dos Slowpoke", "Floresta Ilex"]
 intro = """
-O aviso do Silver na Rota 33 estava certo: a Equipe Rocket está em **Azalea Town** e segue para o **Slowpoke Well**. Depois do poço, a Ilex Forest é o próximo destino: Bugsy está fora em uma caçada de insetos, então o Ginásio de Azalea fica vazio até você ajudá-lo.
+O aviso do Silver na Rota 33 estava certo: a Equipe Rocket está na **Cidade de Azalea** e segue para o **Poço dos Slowpoke**. Depois do poço, a Floresta Ilex é o próximo destino: Bugsy está fora em uma caçada de insetos, então o Ginásio de Azalea fica vazio até você ajudá-lo.
 
-**Missão principal neste capítulo:** detenha a Equipe Rocket no Slowpoke Well, participe da caçada de Honey de Bugsy na Ilex Forest, conquiste a **Insígnia da Colmeia** no Ginásio de Azalea (sem Pokémon forte contra Inseto) e guie a Garota de Quimono perdida Koume para fora da floresta, o que abre a estrada para a Rota 34 e Goldenrod City.
+**Missão principal neste capítulo:** detenha a Equipe Rocket no Poço dos Slowpoke, participe da caçada de Mel de Bugsy na Floresta Ilex, conquiste a **Insígnia da Colmeia** no Ginásio de Azalea (sem Pokémon forte contra Inseto) e guie a Garota de Quimono perdida Koume para fora da floresta, o que abre a estrada para a Rota 34 e Cidade de Goldenrod.
 
-**Dicas de ordem:** termine a caçada de Bugsy **antes** de falar com Koume, Sakura ou o guarda florestal do fogo (eles compartilham o progresso da caçada), e pegue o **Rocky Helmet** apenas após a caçada. O resgate de Koume encerra o Cyndaquil da Union Cave e o Marill de Violet City para sempre.
+**Dicas de ordem:** termine a caçada de Bugsy **antes** de falar com Koume, Sakura ou o guarda florestal do fogo (eles compartilham o progresso da caçada), e pegue o **Capacete Rochoso** apenas após a caçada. O resgate de Koume encerra o Cyndaquil da Caverna União e o Marill da Cidade de Violet para sempre.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Azalea Town: o problema dos Slowpoke.** Azalea tem um **quiz sobre Slowpoke** (alguns passos ao sul do Centro Pokémon), um **Super Nerd** obcecado por dados com um Porygon-Z ao lado do Ginásio e a **Carvoaria** ao sul, onde o Farfetch'd do aprendiz não consegue aprender Cut. Vá até a **casa do Kurt** no noroeste: o Slowpoke dele de repente sai correndo e Kurt pede a você e Crystal que descubram o porquê. Lá fora, um recruta Rocket bloqueia o Slowpoke Well; Gold derrota o Steelix dele e o recruta convida você para dentro do poço.
+**Cidade de Azalea: o problema dos Slowpoke.** Azalea tem um **quiz sobre Slowpoke** (alguns passos ao sul do Centro Pokémon), um **Super Nerd** obcecado por dados com um Porygon-Z ao lado do Ginásio e a **Carvoaria** ao sul, onde o Farfetch'd do aprendiz não consegue aprender Cortar. Vá até a **casa do Kurt** no noroeste: o Slowpoke dele de repente sai correndo e Kurt pede a você e Crystal que descubram o porquê. Lá fora, um recruta Rocket bloqueia o Poço dos Slowpoke; Gold derrota o Steelix dele e o recruta convida você para dentro do poço.
 """
 unlocks = ["q-0235", "q-0236", "q-0238", "q-0239"]
 evidence = "guide/08 q-0235, q-0236, q-0238, q-0239 (arquivos de script 863 Azalea, 871 casa do Kurt). Cenas: arquivo 871 script de coord 2 em var 0x40ac = 4 (Slowpoke sai correndo, @925-@1245, SetVar 0x40ac = 5); arquivo 863 script de coord 5 em var 0x40ac = 5 (recruta, Steelix, batalha do Gold, @1316-@1856, SetVar 0x40ac = 6)."
@@ -25,51 +25,51 @@ evidence = "guide/08 q-0235, q-0236, q-0238, q-0239 (arquivos de script 863 Azal
 id = "s02"
 main = true
 text = """
-**Slowpoke Well.** Kurt, Gold e Crystal entram com você. No primeiro andar Jessie, James e Meowth oferecem deixar você passar (aceite ou lute com eles; eles atacam pelas costas se você confiar neles), e os Executivos **Proton** e **Archie** querem a **Tidal Bell**, que um Slowking protege. Silver rouba o sino no meio da luta; Gold o toma de volta dele. Kurt agradece na casa dele com Apricorn Balls e o telefone dele e pede que você guarde o segredo do sino. **Isto encerra para sempre** o serviço de Apricorn Balls do artesão de Pewter City (ele diz que não fará mais bolas).
+**Poço dos Slowpoke.** Kurt, Gold e Crystal entram com você. No primeiro andar Jessie, James e Meowth oferecem deixar você passar (aceite ou lute com eles; eles atacam pelas costas se você confiar neles), e os Executivos **Proton** e **Archie** querem o **Sino da Maré**, que um Slowking protege. Silver rouba o sino no meio da luta; Gold o toma de volta dele. Kurt agradece na casa dele com bolas de Bolota e o telefone dele e pede que você guarde o segredo do sino. **Isto encerra para sempre** o serviço de bolas de Bolota do artesão da Cidade de Pewter (ele diz que não fará mais bolas).
 """
 closes = ["q-0024"]
-evidence = "arquivo de script 60 (Slowpoke Well B1F: script de coord 1 em var 0x40ac = 6 e script 2 em 7, cenas @218-@3967, SetVar 0x40ac = 7 @3925 e 8 @3085; @3165 SetFlag 415 que encerra o serviço do artesão de Pewter, guide/02 q-0024: 'Serviço termina quando flag 415 é definida'); agradecimentos do Kurt e Apricorn Balls @3237-@3563."
+evidence = "arquivo de script 60 (1º subsolo do Poço dos Slowpoke: script de coord 1 em var 0x40ac = 6 e script 2 em 7, cenas @218-@3967, SetVar 0x40ac = 7 @3925 e 8 @3085; @3165 SetFlag 415 que encerra o serviço do artesão de Pewter, guide/02 q-0024: 'Serviço termina quando flag 415 é definida'); agradecimentos do Kurt e bolas de Bolota @3237-@3563."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Ilex Forest: a caçada de insetos do Bugsy.** Entre na Ilex Forest pelo portão sul. Cerca de doze passos caminho acima, Bugsy e a equipe dele esperam com um plano: espalhar **Honey** em quatro rochas para atrair quatro Pokémon Inseto (Kricketune, Ariados, Burmy, Skorupi). **Onde você fica decide o resultado:** se você estiver no caminho de um inseto, ele foge. Faça a rocha de Ariados antes da rocha de Skorupi e termine a caçada antes de falar com Koume, Sakura ou o guarda florestal do fogo. Lidar com no máximo três insetos você mesmo rende a recompensa máxima (3 Energy Powder, PP Max e uma Heart Scale). Bugsy então volta ao Ginásio de Azalea.
+**Floresta Ilex: a caçada de insetos do Bugsy.** Entre na Floresta Ilex pelo portão sul. Cerca de doze passos caminho acima, Bugsy e a equipe dele esperam com um plano: espalhar **Mel** em quatro rochas para atrair quatro Pokémon Inseto (Kricketune, Ariados, Burmy, Skorupi). **Onde você fica decide o resultado:** se você estiver no caminho de um inseto, ele foge. Faça a rocha de Ariados antes da rocha de Skorupi e termine a caçada antes de falar com Koume, Sakura ou o guarda florestal do fogo. Lidar com no máximo três insetos você mesmo rende a recompensa máxima (3 Pós de Energia, PP Máximo e uma Escama de Coração). Bugsy então volta ao Ginásio de Azalea.
 
-Não pegue o **Rocky Helmet** do homem com dor de cabeça antes de a caçada acabar; os outros extras da floresta (tutor de Leaf Storm, guardas florestais, Bug Catcher Andy) estão listados na missão.
+Não pegue o **Capacete Rochoso** do homem com dor de cabeça antes de a caçada acabar; os outros extras da floresta (tutor de Tempestade de Folhas, guardas florestais, Caça-Insetos Andy) estão listados na missão.
 """
 unlocks = ["q-0242", "q-0248"]
-evidence = "guide/09 q-0242, q-0248 (arquivo de script 92 Ilex Forest: progresso da caçada compartilhado com Sakura, Koume e o guarda florestal; a história da floresta termina em @10509 SetVar 0x40ac = 9). Slowpoke Well precisa ter terminado: guide/09 q-0242 'após Slowpoke Well'."
+evidence = "guide/09 q-0242, q-0248 (arquivo de script 92 Floresta Ilex: progresso da caçada compartilhado com Sakura, Koume e o guarda florestal; a história da floresta termina em @10509 SetVar 0x40ac = 9). O Poço dos Slowpoke precisa ter terminado: guide/09 q-0242 'após o Poço dos Slowpoke'."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Ginásio de Azalea: Bugsy.** Com a caçada concluída, Bugsy voltou ao Ginásio dele. Ele pede para você não levar **nenhum Pokémon que seja forte contra Inseto** (uma lista fixa de 203 espécies: todos os tipos Fogo, Voador e Pedra e mais alguns, Ovos pulados). Conquiste a **Insígnia da Colmeia**, o **TM81 X-Scissor** e o número dele. Você também pode fazer isso após o resgate de Koume.
+**Ginásio de Azalea: Bugsy.** Com a caçada concluída, Bugsy voltou ao Ginásio dele. Ele pede para você não levar **nenhum Pokémon que seja forte contra Inseto** (uma lista fixa de 203 espécies: todos os tipos Fogo, Voador e Pedra e mais alguns, Ovos pulados). Conquiste a **Insígnia da Colmeia**, a **MT81 Tesoura X** e o número dele. Você também pode fazer isso após o resgate de Koume.
 """
 unlocks = ["q-0237"]
-evidence = "guide/08 q-0237 ('Bugsy fica fora na Ilex Forest até você concluir a história de captura de insetos da Ilex Forest'; lista fixa de 203 espécies; Insígnia da Colmeia, TM81)."
+evidence = "guide/08 q-0237 ('Bugsy fica fora na Floresta Ilex até você concluir a história de captura de insetos da Floresta Ilex'; lista fixa de 203 espécies; Insígnia da Colmeia, MT81)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Koume, a Garota de Quimono perdida.** Koume fica no meio da floresta e não consegue achar o caminho; qualquer que seja sua resposta, ela sai vagando. Fale com a irmã dela **Sakura** no portão norte (ela bloqueia a porta da Rota 34 até Koume ficar segura), depois volte e escolha **"Sua irmã me mandou buscar você"**: Koume segue você até a saída e agradece com uma Sun Stone. Logo em seguida Gold e Crystal falam com você. **Isto fecha para sempre:** o Cyndaquil selvagem na Union Cave (e Goh lá) e o Marill fujão em Violet City. Os guardas florestais aparecem. O **Houndour perdido** do guarda florestal do fogo (10 Safari Balls) pode ser iniciado assim que a caçada acabar.
+**Koume, a Garota de Quimono perdida.** Koume fica no meio da floresta e não consegue achar o caminho; qualquer que seja sua resposta, ela sai vagando. Fale com a irmã dela **Sakura** no portão norte (ela bloqueia a porta da Rota 34 até Koume ficar segura), depois volte e escolha **"Sua irmã me mandou buscar você"**: Koume segue você até a saída e agradece com uma Pedra Solar. Logo em seguida Gold e Crystal falam com você. **Isto fecha para sempre:** o Cyndaquil selvagem na Caverna União (e Goh lá) e o Marill fujão na Cidade de Violet. Os guardas florestais aparecem. O **Houndour perdido** do guarda florestal do fogo (10 Bolas Safari) pode ser iniciado assim que a caçada acabar.
 """
 unlocks = ["q-0243", "q-0244"]
 closes = ["q-0230", "q-0210"]
-evidence = "guide/09 q-0243 (esta cena 'encerra várias missões secundárias anteriores para sempre: o Cyndaquil da Union Cave e o Marill de Violet City'), q-0244, guide/08 q-0230 ('fecha para sempre quando você conclui a história de captura de insetos da Ilex Forest'), q-0210 ('a missão fecha quando a cena de história da Crystal na Ilex Forest acontece'). Arquivo de script 92 @10509 SetVar 0x40ac = 9."
+evidence = "guide/09 q-0243 (esta cena 'encerra várias missões secundárias anteriores para sempre: o Cyndaquil da Caverna União e o Marill da Cidade de Violet'), q-0244, guide/08 q-0230 ('fecha para sempre quando você conclui a história de captura de insetos da Floresta Ilex'), q-0210 ('a missão fecha quando a cena de história da Crystal na Floresta Ilex acontece'). Arquivo de script 92 @10509 SetVar 0x40ac = 9."
 
 [[quests]]
 id = "q-0235"
 
 [[quests]]
 id = "q-0236"
-level_note = "O Shedinja de Shingo está no Nv. 65 com Wonder Guard."
+level_note = "O Shedinja de Shingo está no Nv. 65 com Guarda Milagrosa."
 
 [[quests]]
 id = "q-0238"
-available_note = "Exige o HM01 Cut (Cerulean). O jogo não checa se você o possui."
+available_note = "Exige a MO01 Cortar (Cerulean). O jogo não checa se você o possui."
 level_note = "O time do mestre está no Nv. 62-65."
 
 [[quests]]
@@ -80,7 +80,7 @@ id = "q-0242"
 
 [[quests]]
 id = "q-0248"
-available_note = "Pegue o Rocky Helmet apenas após a caçada de insetos."
+available_note = "Pegue o Capacete Rochoso apenas após a caçada de insetos."
 
 [[quests]]
 id = "q-0237"

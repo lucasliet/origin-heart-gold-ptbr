@@ -3,10 +3,10 @@ import { itemById, itemUrl } from '../lib/data';
 import { pickup } from '../lib/pickup';
 const rates = [...new Set(pickup.items.flatMap(row => row.rates))].filter(Boolean).sort((a, b) => b - a);
 ---
-<p class="small">Cada item tem a chance mostrada no topo da sua coluna <strong>depois que Pickup ativa</strong>. Use o nível do Pokémon com Pickup.</p>
-<div class="pickup-chart" tabindex="0" role="region" aria-label="Itens de Pickup por nível do Pokémon">
+<p class="small">Cada item tem a chance mostrada no topo da sua coluna <strong>depois que a Coleta ativa</strong>. Use o nível do Pokémon com Coleta.</p>
+<div class="pickup-chart" tabindex="0" role="region" aria-label="Itens de Coleta por nível do Pokémon">
 	<table>
-		<caption class="sr-only">Itens de Pickup por nível do Pokémon</caption>
+		<caption class="sr-only">Itens de Coleta por nível do Pokémon</caption>
 		<thead><tr><th scope="col">Nível</th>{rates.map(rate => <th scope="col">{rate}%</th>)}</tr></thead>
 		<tbody>{pickup.bands.map((band, index) => <tr>
 			<th scope="row">{band.min}–{band.max}</th>

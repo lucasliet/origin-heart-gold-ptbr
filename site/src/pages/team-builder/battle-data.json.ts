@@ -1,9 +1,8 @@
 // Trainer teams (in play order) and learnsets for the damage calculator, fetched only when it opens.
 import species from '../../data/species.json';
-import areas from '../../data/areas.json';
-import trainers from '../../data/trainers.json';
 import guide from '../../data/trainer_guide.json';
 import tms from '../../data/tms.json';
+import { areas, trainers } from '../../lib/data';
 import { buildBattleData } from '../../lib/battle-check-data.mjs';
 
 const body = JSON.stringify(buildBattleData({ species, areas, trainers, guide, tms } as any));

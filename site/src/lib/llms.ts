@@ -16,7 +16,7 @@ export function intro() {
 	return [
 		'# Pokémon Origin HeartGold — Tradução PT-BR',
 		'',
-		`> ${OFFICIAL_LINE} Origin HeartGold (起源心金) v4.0.3 é um jogo de fã chinês construído sobre Pokémon HeartGold, por 雁南飞TB (Yannanfei TB), com v4 por Alex. Esta tradução para português brasileiro é um patch gratuito para a sua própria ROM de Pokémon HeartGold Version (USA) (CRC32 C180A0E9); nenhuma ROM é fornecida. Versão atual do patch: v${latestRelease.version}, lançada em ${formatDate(latestRelease.date)}. Este site também traz o detonado (guia de missões), a Pokédex e páginas de referência para locais, itens, golpes, habilidades, TMs e treinadores.`,
+		`> ${OFFICIAL_LINE} Origin HeartGold (起源心金) v4.0.3 é um jogo de fã chinês construído sobre Pokémon HeartGold, por 雁南飞TB (Yannanfei TB), com v4 por Alex. Esta tradução para português brasileiro é um patch gratuito para a sua própria ROM de Pokémon HeartGold Version (USA) (CRC32 C180A0E9); nenhuma ROM é fornecida. Versão atual do patch: v${latestRelease.version}, lançada em ${formatDate(latestRelease.date)}. Este site também traz o detonado (guia de missões), a Pokédex e páginas de referência para locais, itens, golpes, habilidades, MTs e treinadores. O projeto não oferece suporte.`,
 		'',
 		LICENCE_NOTE,
 		'',
@@ -27,7 +27,7 @@ export function intro() {
 		`- Releases no GitHub (único lugar oficial de publicação dos patches): ${RELEASES_URL}`,
 		`- Notas da última release: ${releaseUrl(latestRelease) ?? RELEASES_URL}`,
 		`- Repositório no GitHub: ${GITHUB_URL}`,
-		`- Discord (comunidade oficial do projeto base): ${DISCORD_URL}`,
+		`- Discord do projeto base em inglês (não atende esta tradução): ${DISCORD_URL}`,
 	];
 }
 
@@ -67,12 +67,8 @@ export function cleanMarkdown(body: string, id: string) {
 /** A chapter's walkthrough part (before the quest entries), plus the list of its quests. */
 export function chapterOverview(d: Doc) {
 	const body = d.body ?? '';
-	let cut = body.indexOf('## Missões neste capítulo');
-	let heading = 'Missões neste capítulo';
-	if (cut < 0) {
-		cut = body.indexOf('## Quests in this chapter');
-		heading = 'Quests in this chapter';
-	}
+	const heading = 'Missões neste capítulo';
+	const cut = body.indexOf(`## ${heading}`);
 	const quests = [...body.slice(cut >= 0 ? cut : body.length).matchAll(/^## (.+)$/gm)].map((m) => m[1]).filter((h) => h !== heading);
 	let text = cleanMarkdown(cut >= 0 ? body.slice(0, cut) : body, d.id);
 	if (quests.length) text += '\n\nMissões neste capítulo:\n\n' + quests.map((q) => `- ${q}`).join('\n');

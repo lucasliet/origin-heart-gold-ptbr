@@ -1,70 +1,70 @@
 id = "ch28-silver-conference-hq-round-1"
 order = 28
-title = "Capítulo 28: A Conferência Silver e a Primeira Rodada do Quartel-General da Liga"
-summary = "Giovanni em Mt. Silver, a Conferência Silver no cume e as primeiras pistas da mesa de Assuntos de Treinadores."
+title = "Capítulo 28: A Liga Prateada e a Primeira Rodada do Quartel-General da Liga"
+summary = "Giovanni no Monte Silver, a Liga Prateada no cume e as primeiras pistas da mesa de Assuntos de Treinadores."
 kind = "story"
-hidden_items = ["Mt. Silver", "Mt. Silver Cave", "Mt. Silver Cave (encosta superior)", "Mt. Silver Cave 2F", "Mt. Silver Cave 3F", "Rota 10", "Cinnabar Island", "Rock Tunnel", "Rock Tunnel B1F"]
+hidden_items = ["Monte Silver", "Caverna Silver", "Caverna Silver (encosta superior)", "2º andar da Caverna Silver", "3º andar da Caverna Silver", "Rota 10", "Ilha Cinnabar", "Túnel de Pedra", "1º subsolo do Túnel de Pedra"]
 intro = """
-Com a Insígnia da Ascensão no estojo, a história volta para a Liga Pokémon. O **Presidente Goodshow** anuncia a **Conferência Silver**, um torneio em Mt. Silver cujos oito melhores Treinadores ganham uma batalha contra o Campeão da Liga: você. Essa não é a Conferência de Indigo que você já venceu. No cume, **Giovanni** aparece primeiro; a conferência acontece em seguida; e o discurso de encerramento de Goodshow dá início à **investigação do Quartel-General da Liga**, uma longa série de "rodadas" em que a mesa de Assuntos de Treinadores envia você para lugares por Kanto e Johto.
+Com a Insígnia da Ascensão no estojo, a história volta para a Liga Pokémon. O **Presidente Goodshow** anuncia a **Liga Prateada**, um torneio no Monte Silver cujos oito melhores Treinadores ganham uma batalha contra o Campeão da Liga: você. Essa não é a Liga Índigo que você já venceu. No cume, **Giovanni** aparece primeiro; a conferência acontece em seguida; e o discurso de encerramento de Goodshow dá início à **investigação do Quartel-General da Liga**, uma longa série de "rodadas" em que a mesa de Assuntos de Treinadores envia você para lugares por Kanto e Johto.
 
-**Missão principal neste capítulo:** ouvir Goodshow no Quartel-General da Liga, subir Mt. Silver (o caminho abre com a Insígnia da Ascensão), deter Giovanni, enfrentar os oito finalistas, depois se reportar a Goodshow e pegar a primeira ordem na mesa de Assuntos de Treinadores. A 1ª rodada manda você para a Power Plant, Cinnabar Island e Rock Tunnel.
+**Missão principal neste capítulo:** ouvir Goodshow no Quartel-General da Liga, subir Monte Silver (o caminho abre com a Insígnia da Ascensão), deter Giovanni, enfrentar os oito finalistas, depois se reportar a Goodshow e pegar a primeira ordem na mesa de Assuntos de Treinadores. A 1ª rodada manda você para a Usina Elétrica, a Ilha Cinnabar e o Túnel de Pedra.
 
-**O que abre após a cerimônia de encerramento:** a pedra quente na estátua de Diglett's Cave (a Magma Stone) e, com ela, Heatran em Union Cave (terças-feiras). **Enquanto a conferência dura**, o fotógrafo ao pé de Mt. Silver fica ausente.
+**O que abre após a cerimônia de encerramento:** a pedra quente na estátua da Caverna dos Diglett (a Pedra Magma) e, com ela, Heatran na Caverna União (terças-feiras). **Enquanto a conferência dura**, o fotógrafo ao pé do Monte Silver fica ausente.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Quartel-General da Liga e Mt. Silver.** Vá ao prédio administrativo da Liga Pokémon em Indigo Plateau. Goodshow explica a Conferência Silver: Lance e Lorelei vão avaliar os competidores na montanha, e você enfrentará os oito primeiros Treinadores a alcançar o cume, uma batalha Pokémon contra cada. Vá até Mt. Silver (o caminho além do chalé das águas termais fica fechado até você ter a Insígnia da Ascensão). Na subida, **Giovanni** ataca Lance e Lorelei; intervenha e **enfrente Giovanni** você mesmo. Então, no cume, você é o Campeão no palco: os oito finalistas (entre eles um Treinador de Hoenn, Yellow, Green ou Red, Karate King Kiyo, Silver e Gold) desafiam você um por vez, em Simples ou em Dupla, com chance de restaurar seus Pokémon entre as lutas.
+**Quartel-General da Liga e Monte Silver.** Vá ao prédio administrativo da Liga Pokémon no Planalto Índigo. Goodshow explica a Liga Prateada: Lance e Lorelei vão avaliar os competidores na montanha, e você enfrentará os oito primeiros Treinadores a alcançar o cume, uma batalha Pokémon contra cada. Vá até o Monte Silver (o caminho além do chalé das águas termais fica fechado até você ter a Insígnia da Ascensão). Na subida, **Giovanni** ataca Lance e Lorelei; intervenha e **enfrente Giovanni** você mesmo. Então, no cume, você é o Campeão no palco: os oito finalistas (entre eles um Treinador de Hoenn, Yellow, Green ou Red, Rei do Caratê Kiyo, Silver e Gold) desafiam você um por vez, em Simples ou em Dupla, com chance de restaurar seus Pokémon entre as lutas.
 """
-evidence = "arquivo de script 31 (script 10, coord trigger na área da mesa do QG em var 0x40a2 = 7: @2845 SetVar 0x40a2 = 8 com flags 684, 302, 1108, 1806, 499, 1122 marcadas e flags 1964, 1339 limpas; Lance: 'Nos vemos em Mt. Silver'), arquivo 105 (guarda da entrada da caverna: CheckBadge 15 com flag 1501), arquivo 844 (script 3, coord em 23,139 em var 0x40a2 = 8: Lance e Lorelei contra Giovanni, TrainerBattle 701; @1717 SetVar 0x40a2 = 9), arquivo 107 (scripts 1 a 7: a conferência no cume; @3835 SetVar 9, @4561 = 10, @6028 = 11, @2553 = 12). O fotógrafo ao pé da montanha fica oculto enquanto a flag 1339 estiver limpa (Fonte de guide/07 q-0198)."
+evidence = "arquivo de script 31 (script 10, coord trigger na área da mesa do QG em var 0x40a2 = 7: @2845 SetVar 0x40a2 = 8 com flags 684, 302, 1108, 1806, 499, 1122 marcadas e flags 1964, 1339 limpas; Lance: 'Nos vemos no Monte Silver'), arquivo 105 (guarda da entrada da caverna: CheckBadge 15 com flag 1501), arquivo 844 (script 3, coord em 23,139 em var 0x40a2 = 8: Lance e Lorelei contra Giovanni, TrainerBattle 701; @1717 SetVar 0x40a2 = 9), arquivo 107 (scripts 1 a 7: a conferência no cume; @3835 SetVar 9, @4561 = 10, @6028 = 11, @2553 = 12). O fotógrafo ao pé da montanha fica oculto enquanto a flag 1339 estiver limpa (Fonte de guide/07 q-0198)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**A cerimônia de encerramento.** Após a última batalha, Goodshow sobe ao palco, declara encerrada a primeira Conferência Silver e avisa que a Equipe Rocket está escondida. A partir desse momento a **pedra quente** na estátua quebrada no nordeste da parte inferior de Diglett's Cave pode ser pega (uma **Magma Stone**, apenas uma vez). Em Union Cave, **Heatran** dorme na piscina de lava no B1F: coloque a Magma Stone no pedestal em uma **terça-feira**.
+**A cerimônia de encerramento.** Após a última batalha, Goodshow sobe ao palco, declara encerrada a primeira Liga Prateada e avisa que a Equipe Rocket está escondida. A partir desse momento a **pedra quente** na estátua quebrada no nordeste da parte inferior da Caverna dos Diglett pode ser pega (uma **Pedra Magma**, apenas uma vez). Na Caverna União, **Heatran** dorme na piscina de lava no 1º subsolo: coloque a Pedra Magma no pedestal em uma **terça-feira**.
 """
 unlocks = ["q-0053", "q-0232"]
-evidence = "arquivo de script 107 (script 7: @9518 SetVar 0x40a2 = 13, discurso de encerramento, marca flag 1339). guide/03 q-0053 ('a partir da cerimônia de encerramento da Conferência Silver'; arquivo 5 script 4 exige 0x40a2 >= 13), guide/08 q-0232 (exige a Magma Stone; não exige entrada no Hall da Fama; terças-feiras)."
+evidence = "arquivo de script 107 (script 7: @9518 SetVar 0x40a2 = 13, discurso de encerramento, marca flag 1339). guide/03 q-0053 ('a partir da cerimônia de encerramento da Liga Prateada'; arquivo 5 script 4 exige 0x40a2 >= 13), guide/08 q-0232 (exige a Pedra Magma; não exige entrada no Hall da Fama; terças-feiras)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**A mesa de Assuntos de Treinadores.** O informe de Goodshow no QG explica que a Equipe Rocket está atrás de Pokémon lendários e que a Liga reuniu pistas de toda a região. Caminhe para o norte a partir das placas de Assuntos de Treinadores na entrada do salão até a mesa ao fundo: ela passa as pistas de cada **rodada**, e você precisa voltar e se reportar após concluir **todas** as pistas de uma rodada. Se o relatório estiver incompleto, a mesa só repete as pistas atuais. A **1ª rodada** manda você atrás de pessoas suspeitas na **Power Plant** (Capítulo 9) e depois em **Cinnabar Island**, e atrás de um grupo secreto no **Rock Tunnel**.
+**A mesa de Assuntos de Treinadores.** O informe de Goodshow no QG explica que a Equipe Rocket está atrás de Pokémon lendários e que a Liga reuniu pistas de toda a região. Caminhe para o norte a partir das placas de Assuntos de Treinadores na entrada do salão até a mesa ao fundo: ela passa as pistas de cada **rodada**, e você precisa voltar e se reportar após concluir **todas** as pistas de uma rodada. Se o relatório estiver incompleto, a mesa só repete as pistas atuais. A **1ª rodada** manda você atrás de pessoas suspeitas na **Usina Elétrica** (Capítulo 9) e depois na **Ilha Cinnabar**, e atrás de um grupo secreto no **Túnel de Pedra**.
 """
 unlocks = ["q-0192"]
-evidence = "arquivo de script 31 (script 29 @1625 SetVar 0x40a2 = 14 após o informe; script 4 a mesa: var 14 dá a ordem da 1ª rodada, @2261 SetVar 15). guide/07 q-0192 (tabela de rodadas). Sequência da Power Plant: guide/03 q-0060 (parte da 1ª rodada, colocada no Capítulo 9)."
+evidence = "arquivo de script 31 (script 29 @1625 SetVar 0x40a2 = 14 após o informe; script 4 a mesa: var 14 dá a ordem da 1ª rodada, @2261 SetVar 15). guide/07 q-0192 (tabela de rodadas). Sequência da Usina Elétrica: guide/03 q-0060 (parte da 1ª rodada, colocada no Capítulo 9)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**1ª rodada: Power Plant e Cinnabar.** Na Power Plant (alcançada pela água com Surf), o ecologista avisa você e os Recrutas de Lawrence atacam mais lá dentro. Em Cinnabar Island, caminhe em direção à lava no nordeste: o **Executivo Lawrence** (Nv. 87-88) queima um Paras para atrair Moltres, e seus Recrutas o capturam e fogem. **Isso encerra para sempre:** o homem do Ovo e seu Ovo em Cinnabar.
+**1ª rodada: Usina Elétrica e Cinnabar.** Na Usina Elétrica (alcançada pela água com Surfar), o ecologista avisa você e os Recrutas de Lawrence atacam mais lá dentro. Na Ilha Cinnabar, caminhe em direção à lava no nordeste: o **Executivo Lawrence** (Nv. 87-88) queima um Paras para atrair Moltres, e seus Recrutas o capturam e fogem. **Isso encerra para sempre:** o homem do Ovo e seu Ovo em Cinnabar.
 """
 unlocks = ["q-0130"]
 closes = ["q-0126"]
-evidence = "guide/05 q-0130 (arquivo de script 196: a cena de Lawrence; L1642-L1650 removem o homem do Ovo e o Ovo), q-0126 (guide/05; 'o homem e o Ovo são removidos ao fim da cena de Moltres da 1ª rodada do QG da Liga'). Power Plant: guide/03 q-0060."
+evidence = "guide/05 q-0130 (arquivo de script 196: a cena de Lawrence; L1642-L1650 removem o homem do Ovo e o Ovo), q-0126 (guide/05; 'o homem e o Ovo são removidos ao fim da cena de Moltres da 1ª rodada do QG da Liga'). Usina Elétrica: guide/03 q-0060."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**1ª rodada: Rock Tunnel.** Na câmara memorial na extremidade sul do nível inferior do Rock Tunnel, Goh se juntou à Equipe Rocket e está lendo a pedra com uma "Joy" Rocket. Vença duas Batalhas em Dupla. Depois leia a pedra com um **Wailord no primeiro espaço da equipe e um Relicanth no sexto** e responda a quatro perguntas (Sim, Não, Sim, "Be ready to fight"): Regirock, Regice e Registeel aparecem e cada um entra para sua equipe como presente no **Nv. 90**. Volte para avisar a mesa quando todas as pistas estiverem concluídas.
+**1ª rodada: Túnel de Pedra.** Na câmara memorial na extremidade sul do nível inferior do Túnel de Pedra, Goh se juntou à Equipe Rocket e está lendo a pedra com uma "Joy" Rocket. Vença duas Batalhas em Dupla. Depois leia a pedra com um **Wailord no primeiro espaço da equipe e um Relicanth no sexto** e responda a quatro perguntas (Sim, Não, Sim, "Ficar alerta e lutar"): Regirock, Regice e Registeel aparecem e cada um entra para sua equipe como presente no **Nv. 90**. Volte para avisar a mesa quando todas as pistas estiverem concluídas.
 """
 unlocks = ["q-0067"]
-evidence = "guide/03 q-0067 (câmara memorial do Rock Tunnel; a condição da equipe e as quatro respostas; examine cada titã para convidá-lo)."
+evidence = "guide/03 q-0067 (câmara memorial do Túnel de Pedra; a condição da equipe e as quatro respostas; examine cada titã para convidá-lo)."
 
 [[quests]]
 id = "q-0053"
-available_note = "Em Kanto: Diglett's Cave. A parte da foto do Brock não é alcançável por causa de um bug da hack."
+available_note = "Em Kanto: Caverna dos Diglett. A parte da foto do Brock não é alcançável por causa de um bug da hack."
 
 [[quests]]
 id = "q-0232"
 needs = ["q-0053"]
-available_note = "Apenas às terças-feiras. Surf é necessário em Union Cave. Heatran é uma captura de chance única."
+available_note = "Apenas às terças-feiras. Surfar é necessário na Caverna União. Heatran é uma captura de chance única."
 level_note = "Heatran é Nv. 90."
 
 [[quests]]

@@ -4,7 +4,7 @@ import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import type { HeadConfig } from '@astrojs/starlight/types';
 import { PREVIEW, SITE_URL } from '../site.config.mjs';
 import {
-	HOME_TITLE, SITE_NAME, ORG_NAME, OFFICIAL_LINE, DISCORD_URL, GITHUB_URL, SOCIAL_IMAGE, latestRelease, releaseUrl, RELEASES_URL,
+	HOME_TITLE, SITE_NAME, ORG_NAME, OFFICIAL_LINE, GITHUB_URL, SOCIAL_IMAGE, latestRelease, releaseUrl, RELEASES_URL,
 	composeTitle, breadcrumbs,
 } from './lib/site-meta';
 
@@ -27,7 +27,7 @@ const removeWhere = (head: Head, test: (e: Head[number]) => boolean) => {
 export const organization = {
 	'@type': 'Organization', '@id': `${homeUrl}#organization`, name: ORG_NAME, url: homeUrl,
 	logo: { '@type': 'ImageObject', url: abs(`${prodBase}favicon-512.png`), width: 512, height: 512 },
-	sameAs: [GITHUB_URL, DISCORD_URL],
+	sameAs: [GITHUB_URL],
 };
 export const website = {
 	'@type': 'WebSite', '@id': `${homeUrl}#website`, name: SITE_NAME, url: homeUrl, inLanguage: 'pt-BR',

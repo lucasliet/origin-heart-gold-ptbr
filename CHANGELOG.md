@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the English translation of 起源心金 (Pokémon Origin HeartGold) v4.0.3.
+All notable changes to the Brazilian Portuguese translation of 起源心金 (Pokémon Origin HeartGold) v4.0.3. The `1.0.0-rc` sections are the releases of the English translation it is built on.
 Patches apply to **Pokémon HeartGold (USA)**, CRC32 `C180A0E9`.
 
 ## [Unreleased]
@@ -24,6 +24,23 @@ Patches apply to **Pokémon HeartGold (USA)**, CRC32 `C180A0E9`.
 
 ### Credits
 Advanced trainer AI: from the Spanish translation by luisvent.
+
+## [1.0.0] - 2027-01-01
+
+First Brazilian Portuguese release, built on the English v1.0.0-rc8. It does not include the features listed under Unreleased.
+
+### Added
+- The whole game in Brazilian Portuguese: story, trainers, battles, Pokédex, moves, items, menus and signposts.
+- Moves, items and Abilities use the Brazilian Portuguese names of Pokémon GO. Species names stay in English, and places translate only the generic word ("Cidade de Pallet").
+- The guide and the website in Brazilian Portuguese, including 211 images.
+
+### Changed
+- Lines that address the player avoid grammatical gender where the sentence allows it.
+- Some strong swearing, romance and sexual lines are softer than in the Chinese.
+
+### Known limits
+- Drawn buttons and icons, such as YES/NO and the types, are still in English.
+- Tested in an emulator (DeSmuME), not on hardware.
 
 ## [1.0.0-rc8] - 2026-10-13
 

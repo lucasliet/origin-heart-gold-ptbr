@@ -6,7 +6,7 @@ product
 
 ## Users
 
-People playing the Origin HeartGold English patch, usually mid-game with the DS or an emulator in front of them and the site open on a phone. They come with one question ("where is Steven?", "can I still get Bruno?", "what does this quest need?"), want the answer in seconds, and go back to playing. A smaller group reads a chapter ahead of time on a laptop. Translators and maintainers use the same pages to check facts.
+Brazilian Portuguese speakers playing the Origin HeartGold PT-BR patch, usually mid-game with the DS or an emulator in front of them and the site open on a phone. They come with one question ("where is Steven?", "can I still get Bruno?", "what does this quest need?"), want the answer in seconds, and go back to playing. A smaller group reads a chapter ahead of time on a laptop. Translators and maintainers use the same pages to check facts.
 
 ## Product Purpose
 
@@ -14,7 +14,7 @@ The site ships the patch and is the companion reference for the game: a chapter-
 
 ## Brand Personality
 
-Knowledgeable, calm, exact. The voice of a patient friend who has finished the game three times: plain words, no hype, no game-magazine excitement. Warm through the HeartGold gold accent and the paper-and-ink palette, never through decoration.
+Knowledgeable, calm, exact. The voice of a patient friend who has finished the game three times: plain words, no hype, no game-magazine excitement. Written in Brazilian Portuguese, with every name spelled as the game shows it. Warm through the HeartGold gold accent and the paper-and-ink palette, never through decoration.
 
 ## Anti-references
 

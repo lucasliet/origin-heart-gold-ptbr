@@ -1,22 +1,22 @@
 id = "ch16-cherrygrove-dark-cave"
 order = 16
-title = "Capítulo 16: Rota 29, Cherrygrove City e a Dark Cave"
-summary = "O passeio da Crystal por Cherrygrove City, as Rotas 30 e 31, e a escavação da Equipe Rocket do outro lado da Dark Cave."
+title = "Capítulo 16: Rota 29, Cidade de Cherrygrove e a Caverna Escura"
+summary = "O passeio da Crystal pela Cidade de Cherrygrove, as Rotas 30 e 31, e a escavação da Equipe Rocket do outro lado da Caverna Escura."
 kind = "story"
-hidden_items = ["Rota 29", "Cherrygrove City", "Rota 30", "Dark Cave (lado da Rota 31)", "Dark Cave"]
+hidden_items = ["Rota 29", "Cidade de Cherrygrove", "Rota 30", "Caverna Escura (lado da Rota 31)", "Caverna Escura"]
 intro = """
-De New Bark Town a estrada segue para oeste pela Rota 29 até Cherrygrove City, depois para o norte pelas Rotas 30 e 31 rumo a Violet City. No caminho você conhece **Crystal**, uma garota local prestes a se tornar portadora de Pokédex, e enfrenta o primeiro problema com a Equipe Rocket em Johto na Dark Cave.
+Da Cidade de New Bark a estrada segue para oeste pela Rota 29 até a Cidade de Cherrygrove, depois para o norte pelas Rotas 30 e 31 rumo à Cidade de Violet. No caminho você conhece **Crystal**, uma garota local prestes a se tornar portadora de Pokédex, e enfrenta o primeiro problema com a Equipe Rocket em Johto na Caverna Escura.
 
-**Missão principal neste capítulo:** siga o passeio da Crystal por Cherrygrove City até o orfanato, continue para o norte até a entrada da Dark Cave na Rota 31 e depois interrompa a escavação da Equipe Rocket na **Rota 46**. Você precisa fazer a cena da Rota 46: a cerimônia memorial na Sprout Tower de Violet City só começa depois dela.
+**Missão principal neste capítulo:** siga o passeio da Crystal pela Cidade de Cherrygrove até o orfanato, continue para o norte até a entrada da Caverna Escura na Rota 31 e depois interrompa a escavação da Equipe Rocket na **Rota 46**. Você precisa fazer a cena da Rota 46: a cerimônia memorial na Torre Sprout da Cidade de Violet só começa depois dela.
 
-**Prazos:** a cena da escavação remove o rebanho de Stantler na Rota 30, então faça o truque do Noctowl primeiro se quiser o Stantler. Mr. Pokémon só faz o quiz dele depois que o problema da Dark Cave acabar, e **antes de você possuir o HM08 Rock Climb**.
+**Prazos:** a cena da escavação remove o rebanho de Stantler na Rota 30, então faça o truque do Noctowl primeiro se quiser o Stantler. Sr. Pokémon só faz o quiz dele depois que o problema da Caverna Escura acabar, e **antes de você possuir a MO08 Escalada**.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Rota 29.** Caminhe para oeste saindo de New Bark Town. Um homem junto à árvore de Apricorn quer comprar a Apricorn Box do Kurt, uma garota com um Elekid pergunta sobre um atleta do Pokéathlon (chance única de qualquer jeito para ambos), e um fã fervoroso desafia você para uma batalha perto da ponta de New Bark da rota (ele oferece treinos sempre depois disso). Um portão lateral leva ao norte para a Rota 46 e a saída da Dark Cave; você o usará mais tarde neste capítulo.
+**Rota 29.** Caminhe para oeste saindo da Cidade de New Bark. Um homem junto à árvore de Bolota quer comprar a Caixa de Bolotas do Kurt, uma garota com um Elekid pergunta sobre um atleta do Pokéathlon (chance única de qualquer jeito para ambos), e um fã fervoroso desafia você para uma batalha perto da ponta de New Bark da rota (ele oferece treinos sempre depois disso). Um portão lateral leva ao norte para a Rota 46 e a saída da Caverna Escura; você o usará mais tarde neste capítulo.
 """
 unlocks = ["q-0181", "q-0182"]
 evidence = "guide/07 q-0181, q-0182 (arquivo de script 225: scripts 3, 14, 15; o fã @4003-@4118 é uma cena de coord em var 0x408b = 5 e define 0x408b = 6). NOCLOSE q-0181: escolha única, qualquer resposta encerra. NOCLOSE q-0182: venda única, a oferta termina quando você aceita ou recusa três vezes."
@@ -25,16 +25,16 @@ evidence = "guide/07 q-0181, q-0182 (arquivo de script 225: scripts 3, 14, 15; o
 id = "s02"
 main = true
 text = """
-**Cherrygrove City: o passeio da Crystal.** Na ponta leste da cidade Crystal chama você e mostra a cidade: ela vende 10 Poké Balls por $800 durante o passeio (uma grátis se você não puder pagar) e termina no **orfanato**. No orfanato deixe as crianças brincarem com seu Pokémon; Rhett sai correndo atrás de um Slugma, e você ajuda Crystal a conter os Slugma na ponta norte da cidade (uma batalha contra três Slugma que rende 5 Heal Balls). Silver também aparece aqui e deixa cair seu Trainer Card. Além da história você pode fazer na cidade: a **garota dos Berry Pots** nas flores a sudeste (exige a Squirt Bottle), o **Wooper e a Poké Ball perdida** na margem oeste, e a casa de um lutador na fileira sudoeste.
+**Cidade de Cherrygrove: o passeio da Crystal.** Na ponta leste da cidade Crystal chama você e mostra a cidade: ela vende 10 Poké Bolas por $800 durante o passeio (uma grátis se você não puder pagar) e termina no **orfanato**. No orfanato deixe as crianças brincarem com seu Pokémon; Rhett sai correndo atrás de um Slugma, e você ajuda Crystal a conter os Slugma na ponta norte da cidade (uma batalha contra três Slugma que rende 5 Bolas Cura). Silver também aparece aqui e deixa cair seu Cartão de Treinador. Além da história você pode fazer na cidade: a **garota dos Vasos de Frutas** nas flores a sudeste (exige o Regador), o **Wooper e a Poké Bola perdida** na margem oeste, e a casa de um lutador na fileira sudoeste.
 """
 unlocks = ["q-0199", "q-0183", "q-0184", "q-0204"]
-evidence = "arquivo de script 847 (Cherrygrove: scripts de coord em var 0x408b = 6, 7, 8; bolas da Crystal @7093-@7122 e @7956, Rhett e Slugma @7271-@7374, Trainer Card do Silver @7410, porta do orfanato @8030, SetVar 0x408b = 7 @8091 e 8 @7374); guide/08 q-0199, q-0204; guide/07 q-0183, q-0184 (arquivo 847 scripts 15, 17, 18). NOCLOSE q-0183: escolha única (garota dos Berry Pots), Não desiste para sempre."
+evidence = "arquivo de script 847 (Cherrygrove: scripts de coord em var 0x408b = 6, 7, 8; bolas da Crystal @7093-@7122 e @7956, Rhett e Slugma @7271-@7374, Cartão de Treinador do Silver @7410, porta do orfanato @8030, SetVar 0x408b = 7 @8091 e 8 @7374); guide/08 q-0199, q-0204; guide/07 q-0183, q-0184 (arquivo 847 scripts 15, 17, 18). NOCLOSE q-0183: escolha única (garota dos Vasos de Frutas), Não desiste para sempre."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Elm e a Pokédex da Crystal.** A habilidade da Crystal impressiona você. Mais tarde, de volta ao laboratório do Prof. Elm com Gold (o assunto é um Totodile roubado e o Trainer Card que Silver deixou cair), você recomenda Crystal como portadora de Pokédex. Elm vai ao orfanato e entrega a Crystal uma Pokédex e um Chikorita. Isso libera o **Chikorita** selvagem nas Rotas 30 e 31.
+**Elm e a Pokédex da Crystal.** A habilidade da Crystal impressiona você. Mais tarde, de volta ao laboratório do Prof. Elm com Gold (o assunto é um Totodile roubado e o Cartão de Treinador que Silver deixou cair), você recomenda Crystal como portadora de Pokédex. Elm vai ao orfanato e entrega a Crystal uma Pokédex e um Chikorita. Isso libera o **Chikorita** selvagem nas Rotas 30 e 31.
 """
 unlocks = ["q-0201"]
 evidence = "guide/08 q-0199 passos 4-5 e sua linha Fonte (arquivo 851 scripts 4 e 6, var 0x408b 7 para 9; arquivo 840 script 3 do laboratório L1436-L1530 oculta a Crystal do orfanato com flag 1964 e mostra a cena do Elm limpando 1968), q-0201 (o evento do Chikorita começa depois que Elm dá a Pokédex à Crystal). NÃO VERIFICADO: a ligação ou caminhada exata que manda você de volta ao laboratório do Elm (arquivo 840 script 3 @1222-@1530 toca a conversa do roubo e da recomendação, flags 413, 401, 1964). NOCLOSE q-0201: chance única de captura, o Chikorita desaparece após a batalha como quer que ela termine; também se perde para sempre se você falar com Brock no Museu de Pewter antes do evento (guide/08 q-0201 Notas)."
@@ -43,29 +43,29 @@ evidence = "guide/08 q-0199 passos 4-5 e sua linha Fonte (arquivo 851 scripts 4 
 id = "s04"
 main = true
 text = """
-**Rota 30.** Ao norte de Cherrygrove a estrada passa por um lago de pesca até a **casa do Mr. Pokémon** na ponta norte. Um rebanho de **Stantler** bloqueia um dos dois caminhos: lidere com um **Noctowl** (ele não precisa saber Foresight) e fale com um Stantler para desfazer a ilusão; resta um Stantler real para capturar. Um Youngster com um Rattata inicia a jornada do Chikorita selvagem, que continua na Rota 31. Mr. Pokémon primeiro só se preocupa com a Dark Cave; depois que o problema acabar ele faz seu quiz de cinco perguntas (Exp. Share).
+**Rota 30.** Ao norte de Cherrygrove a estrada passa por um lago de pesca até a **casa do Sr. Pokémon** na ponta norte. Um rebanho de **Stantler** bloqueia um dos dois caminhos: lidere com um **Noctowl** (ele não precisa saber Previsão) e fale com um Stantler para desfazer a ilusão; resta um Stantler real para capturar. Um Jovem com um Rattata inicia a jornada do Chikorita selvagem, que continua na Rota 31. Sr. Pokémon primeiro só se preocupa com a Caverna Escura; depois que o problema acabar ele faz seu quiz de cinco perguntas (Partilha Exp.).
 """
 unlocks = ["q-0200", "q-0202"]
-evidence = "arquivo de script 227 (Rota 30: objetos do rebanho de Stantler ocultados pela flag 1807, definida pela solução de Foresight @2557/@4080 e pela escavação na Rota 46, arquivo 259 @3586); arquivo 229 (casa do Mr. Pokémon: quiz após flag 1808 ou 2335, e uma dica de Rock Climb em vez disso quando você carregar HM08, script 3 @88). guide/08 q-0200, q-0202."
+evidence = "arquivo de script 227 (Rota 30: objetos do rebanho de Stantler ocultados pela flag 1807, definida pela solução de Previsão @2557/@4080 e pela escavação na Rota 46, arquivo 259 @3586); arquivo 229 (casa do Sr. Pokémon: quiz após flag 1808 ou 2335, e uma dica de Escalada em vez disso quando você carregar MO08, script 3 @88). guide/08 q-0200, q-0202."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Rota 31 e a entrada da Dark Cave.** Na Rota 31 o Chikorita selvagem derrota um Oddish e encontra um Bug Catcher com um Yanma perto da ponta oeste (capture o Chikorita lá). Diante da entrada da Dark Cave Gold e Crystal discutem: Gold quer entrar correndo, Crystal diz que ninguém tem **Flash**. Dê a Crystal seu **TM70 Flash** para que o Chikorita dela ilumine o caminho (TM70 custa $8.000 no Centro Pokémon da Rota 10 em Kanto se você não tiver um).
+**Rota 31 e a entrada da Caverna Escura.** Na Rota 31 o Chikorita selvagem derrota um Oddish e encontra um Caça-Insetos com um Yanma perto da ponta oeste (capture o Chikorita lá). Diante da entrada da Caverna Escura Gold e Crystal discutem: Gold quer entrar correndo, Crystal diz que ninguém tem **Clarão**. Dê a Crystal sua **MT70 Clarão** para que o Chikorita dela ilumine o caminho (MT70 custa $8.000 no Centro Pokémon da Rota 10 em Kanto se você não tiver um).
 """
 unlocks = ["q-0203"]
-evidence = "arquivo de script 230 (Rota 31: script de coord 16 na entrada da Dark Cave em var 0x40ac = 0 toca a discussão de Gold e Crystal @536-@587 e define var 0x40ac = 1 @594 o que quer que você carregue); guide/08 q-0203 (a entrega do TM)."
+evidence = "arquivo de script 230 (Rota 31: script de coord 16 na entrada da Caverna Escura em var 0x40ac = 0 toca a discussão de Gold e Crystal @536-@587 e define var 0x40ac = 1 @594 o que quer que você carregue); guide/08 q-0203 (a entrega da MT)."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**Rota 46: a escavação da Equipe Rocket.** Caminhe até a ponta norte da Rota 46, dois passos ao sul da porta da Dark Cave (pelo portão da Rota 29 ou atravessando a Dark Cave). Crystal encurralou Cassidy e Butch enquanto escavavam: você os enfrenta em uma Batalha Múltipla com Crystal como parceira, depois **Charon e Lawrence** em uma Batalha em Duplas sem cura entre elas. O Dugtrio de Charon agarra Crystal; quando Charon ordenar que você guarde seu Pokémon, responda **Sim** se quiser Crystal como par de romance. Depois o local da escavação é liberado, o rebanho de Stantler na Rota 30 some para sempre e a loja de itens "rolantes" do homem da escavação para de vender.
+**Rota 46: a escavação da Equipe Rocket.** Caminhe até a ponta norte da Rota 46, dois passos ao sul da porta da Caverna Escura (pelo portão da Rota 29 ou atravessando a Caverna Escura). Crystal encurralou Cassidy e Butch enquanto escavavam: você os enfrenta em uma Batalha Múltipla com Crystal como parceira, depois **Charon e Lawrence** em uma Batalha em Duplas sem cura entre elas. O Dugtrio de Charon agarra Crystal; quando Charon ordenar que você guarde seu Pokémon, responda **Sim** se quiser Crystal como par de romance. Depois o local da escavação é liberado, o rebanho de Stantler na Rota 30 some para sempre e a loja de itens "rolantes" do homem da escavação para de vender.
 """
 unlocks = ["q-0332"]
 closes = ["q-0200"]
-evidence = "guide/12 q-0332 (arquivo de script 259: script de coord 4 em var 0x40ac = 1; batalhas @227-@1789; Sim/Não @2133/@2267 (Não define flag 2145, Crystal bloqueada); @3570-@3594 define flags 1807 e 1808 e var 0x40ac = 2). Flag 1807 oculta os objetos do rebanho de Stantler da Rota 30 (lista de objetos da zona 34). Arquivo 18 (Sprout Tower 3F): script de coord 2 dispara a cerimônia apenas em var 0x40ac = 2."
+evidence = "guide/12 q-0332 (arquivo de script 259: script de coord 4 em var 0x40ac = 1; batalhas @227-@1789; Sim/Não @2133/@2267 (Não define flag 2145, Crystal bloqueada); @3570-@3594 define flags 1807 e 1808 e var 0x40ac = 2). Flag 1807 oculta os objetos do rebanho de Stantler da Rota 30 (lista de objetos da zona 34). Arquivo 18 (3º andar da Torre Sprout): script de coord 2 dispara a cerimônia apenas em var 0x40ac = 2."
 
 [[quests]]
 id = "q-0181"
@@ -81,7 +81,7 @@ id = "q-0199"
 [[quests]]
 id = "q-0183"
 missable = true
-available_note = "Ela só checa pela Squirt Bottle (do jardim de flores de Pewter)."
+available_note = "Ela só checa pelo Regador (do jardim de flores de Pewter)."
 
 [[quests]]
 id = "q-0184"
@@ -104,12 +104,12 @@ available_note = "Faça antes da cena da escavação na Rota 46: a escavação r
 id = "q-0202"
 missable = true
 needs = ["q-0332"]
-available_note = "Apenas após o fim do problema na Dark Cave, e apenas enquanto você não carregar o HM08 Rock Climb."
+available_note = "Apenas após o fim do problema na Caverna Escura, e apenas enquanto você não carregar a MO08 Escalada."
 
 [[quests]]
 id = "q-0203"
 
 [[quests]]
 id = "q-0332"
-available_note = "Obrigatório: a cerimônia da Sprout Tower em Violet City só começa após esta cena."
+available_note = "Obrigatório: a cerimônia da Torre Sprout na Cidade de Violet só começa após esta cena."
 level_note = "Cassidy e Butch estão no Nv. 67-69; Charon e Lawrence estão no Nv. 87-88."

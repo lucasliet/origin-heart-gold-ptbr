@@ -1,100 +1,120 @@
 {
- "_note": "Player-facing summaries of each English patch release, newest first, rewritten by hand from CHANGELOG.md (no decision ids, no tooling notes). Add the new release at the top when it is published; site/tests/changelog.test.mjs checks that every version in CHANGELOG.md is here or folded into one (rc1 and rc2 were never released publicly; rc3 includes them). rc3 and rc4 were shared as patch files, not GitHub releases (\"github\": false). Contributors per release are in contributors.json.",
+ "_note": "Player-facing summaries of each patch release, newest first, written by hand from CHANGELOG.md (no decision ids, no tooling notes). Add the new release at the top when it is published; site/tests/changelog.test.mjs checks that every version in CHANGELOG.md is here or folded into one. \"base\": true marks the releases of the English patch this translation is built on: they were published by the English project, not here, so they get no download link (rc1 and rc2 were never released publicly; rc3 includes them). Contributors per release are in contributors.json.",
  "releases": [
+  {
+   "version": "1.0.0",
+   "tag": "v1.0.0",
+   "date": "2027-01-01",
+   "summary": "A primeira versão em português brasileiro: o jogo inteiro traduzido, com todas as correções da v1.0.0-rc8 em inglês.",
+   "changes": [
+    "**O jogo inteiro em português:** história, Treinadores, batalhas, Pokédex, golpes, itens, menus e placas.",
+    "**Nomes oficiais:** golpes, itens e habilidades usam os nomes do Pokémon GO em português. As espécies continuam em inglês.",
+    "**Lugares:** a palavra genérica foi traduzida e o nome continua em inglês, como \"Cidade de Pallet\".",
+    "**Travamentos corrigidos:** os da hack original na Estrada da Vitória, na Zona do Safári, na Loja de Departamentos de Goldenrod e em outras cenas.",
+    "**Dificuldade opcional:** limite de nível, EXP compartilhada e itens de batalha, na segunda página de Opções.",
+    "**Falas neutras:** o jogo fala com você sem supor se o personagem é homem ou mulher, sempre que a frase permite.",
+    "**Falas suavizadas:** alguns palavrões fortes, cenas de romance e insinuações sexuais ficaram mais leves do que no original em chinês.",
+    "**Ainda em inglês:** botões e ícones desenhados, como YES/NO e os tipos.",
+    "**Testes:** feita e testada em emulador (DeSmuME), ainda não em console."
+   ],
+   "github": true
+  },
   {
    "version": "1.0.0-rc8",
    "tag": "v1.0.0-rc8",
    "date": "2026-10-13",
-   "summary": "More freezes and story bugs of the original hack fixed, battle sounds back, and the difficulty settings brought closer to the original hack.",
+   "summary": "Mais travamentos e erros de história da hack original corrigidos, sons de batalha de volta e as configurações de dificuldade mais próximas da hack original.",
    "changes": [
-    "**Freezes fixed:** stepping under the arch in front of the Victory Road stairs (reported on a real DS Lite), the weekday siblings' ribbon scene, the Pallet Town photographer when none of your Pokémon can fight, losing to Giovanni at the Mt. Silver hot spring, and scripted Double Battles when you have fewer than two Pokémon (such as the Department Store's 6F).",
-    "**Money and quantities:** the Goldenrod fortune teller, the younger Haircut Brother and the S.S. Anne shop now check for the price they charge, and the Game Corner's \"500 coins\" option gives 500 coins. Rewards of several items say how many you got (\"Obtained Ultra Ball x2!\").",
-    "**Story fixes:** the Ilex Forest bug hunt can no longer set off the Forest of Time scenes early, the Cynthia romance scenes take the Snow Mail they ask for, Petilil holding a Black Belt evolves straight into Hisuian Lilligant, the Blackthorn tutor teaches Play Rough and the Saffron Dojo tutor always teaches Volt Switch. The Ice Stone and the Dragon Scale can be used from the Bag again.",
-    "**Names and sprites:** your name no longer shows up blank in dozens of lines, and 36 stationary overworld Pokémon are drawn as the species the text and cry name.",
-    "**Battles:** fainting Pokémon cry again, and moves that deal damage play the hit sound.",
-    "**Difficulty settings:** ITEMS LIMITED is now called DEFAULT and follows the original hack's battle-item rules (Potions included); ALL still adds twenty more medicines. SHARE OFF no longer switches off a held Exp. Share, and CAP, SHARE and ITEMS also apply in story battles you're allowed to lose.",
-    "**Text fixes:** the Route 21 Trainer's Lairon, the Celadon Skitty boy's \"Fluffy Tail\", and the Rock Tunnel tutor now names Pollen Puff, the move he really teaches."
+    "**Travamentos corrigidos:** passar sob o arco em frente às escadas da Estrada da Vitória (relatado em um DS Lite real), a cena da fita dos irmãos dos dias da semana, o fotógrafo da Cidade de Pallet quando nenhum dos seus Pokémon pode lutar, perder para Giovanni na fonte termal do Monte Silver e as Batalhas em Dupla de história com menos de dois Pokémon (como no 6º andar da Loja de Departamentos).",
+    "**Dinheiro e quantidades:** a vidente de Goldenrod, o irmão cabeleireiro mais novo e a loja do S.S. Anne conferem o preço que cobram, e a opção de 500 fichas do Cassino entrega 500 fichas. Recompensas com vários itens dizem quantos você recebeu.",
+    "**Correções de história:** a caça aos insetos da Floresta Ilex não dispara mais as cenas da Floresta do Tempo antes da hora, as cenas de romance da Cynthia recolhem a Carta Neve que pedem, Petilil segurando uma Faixa Preta evolui direto para Lilligant de Hisui, o tutor de Blackthorn ensina Jogo Duro e o do dojo de Saffron sempre ensina Troca Elétrica. A Pedra do Gelo e a Escama de Dragão voltaram a funcionar na Mochila.",
+    "**Nomes e sprites:** o seu nome não aparece mais em branco em dezenas de falas, e 36 Pokémon parados no mapa usam o sprite da espécie que o texto e o grito indicam.",
+    "**Batalhas:** os Pokémon voltam a gritar ao desmaiar, e golpes que causam dano tocam o som de impacto.",
+    "**Configurações de dificuldade:** ITENS LIMITADOS passou a se chamar PADRÃO e segue as regras de itens da hack original (Poções incluídas); TODOS libera vinte remédios a mais. DIVIDIR EXP. em NÃO não desliga mais uma Partilha Exp. segurada, e LIMITE DE NÍVEL, DIVIDIR EXP. e ITENS NA BATALHA também valem nas batalhas de história que você pode perder.",
+    "**Correções de texto:** o Lairon do Treinador da Rota 21, a \"Cauda Fofa\" do garoto do Skitty em Celadon e o tutor do Túnel de Pedra, que agora cita Bola de Pólen, o golpe que ele ensina."
    ],
-   "github": true
+   "github": false,
+   "base": true
   },
   {
    "version": "1.0.0-rc7",
    "tag": "v1.0.0-rc7",
    "date": "2026-10-11",
-   "summary": "Optional difficulty settings and a round of battle fixes.",
+   "summary": "Configurações opcionais de dificuldade e uma rodada de correções de batalha.",
    "changes": [
-    "**New difficulty settings** on a second Options page: ITEMS (which battle items you can use against trainers), SHARE (turn shared EXP for benched Pokémon off) and CAP (a level cap that follows your badges).",
-    "**Startup screens** now show the translation credits and the release version.",
-    "**Crashes and black screens fixed:** Lugia's entrance in the Whirl Islands after Lawrence's first battle, and losing to the Rock Tunnel corner kid or the Pokémon Tower Magcargo (now a normal blackout).",
-    "**Battle fixes:** better target selection in Double Battles, Struggle when every move is out of PP, healing HP bars, Cute Charm really infatuates, party screens show new status conditions, fainting waits for multi-hit damage, and \"The wild\" / \"The foe's\" name the right Pokémon.",
-    "**Other fixes:** Pryce's challenge checks weather-changing Abilities instead of species, and Honey Gather collects Honey after battle again."
+    "**Novas configurações de dificuldade** na segunda página de Opções: ITENS NA BATALHA (que itens você pode usar contra Treinadores), DIVIDIR EXP. (desliga a EXP dividida com quem está no banco) e LIMITE DE NÍVEL (limite de nível que acompanha as suas insígnias).",
+    "**Telas de abertura** com os créditos da tradução e a versão do patch.",
+    "**Travamentos e telas pretas corrigidos:** a entrada de Lugia nas Ilhas Redemoinho depois da primeira batalha contra Lawrence, e perder para o garoto do canto do Túnel de Pedra ou para o Magcargo da Torre Pokémon (agora é uma derrota normal).",
+    "**Correções de batalha:** escolha de alvo melhor em Batalhas em Dupla, Insistência quando todos os golpes ficam sem PP, barras de PS que enchem na cura, Charme Fofo que apaixona de verdade, novas condições na tela da equipe, desmaio só depois do dano de golpes múltiplos e mensagens que citam o Pokémon certo.",
+    "**Outras correções:** o desafio de Pryce confere as Habilidades que mudam o clima em vez da espécie, e Pegar Mel volta a recolher Mel depois da batalha."
    ],
-   "github": true
+   "github": false,
+   "base": true
   },
   {
    "version": "1.0.0-rc6",
    "tag": "v1.0.0-rc6",
    "date": "2026-10-09",
-   "summary": "A text speed option, the first real-hardware support, a full reread of the translation and fixes for freezes players reported.",
+   "summary": "Opção de velocidade do texto, primeiro suporte a console real, releitura completa da tradução em inglês e correções de travamentos relatados por jogadores.",
    "changes": [
-    "**TEXT SPEED** option (NORMAL or FAST; new games start on FAST), and text prints faster in towns and on routes. Phone calls wait for you to press A or B.",
-    "**Real DS, DSi and 3DS:** the original hack's anti-piracy checks are switched off, so the game no longer freezes after a while on a flashcart or loader. Not yet tested on a real console.",
-    "**Translation:** every line was reread against the Chinese with its scene; about 2,200 lines were improved and line breaks rebalanced in 762 more.",
-    "**Freezes fixed:** objects in the Rocket hideout under Mahogany Town and on Five and Seven Island, Bulbasaur following you next to water (such as the Viridian City pond), and broken Double Battles in the Safari Zone.",
-    "**Pokémon learn their evolution moves when they evolve**, as in modern games (Crobat gets Cross Poison, Charizard Air Slash and so on).",
-    "**Battle text:** Nature Power, Attract and type-changing moves and Abilities name the right move, Pokémon and type instead of Chinese error text.",
-    "**Boldore and Gurdurr** evolve at Lv. 35 and Lv. 40 instead of by trade.",
-    "**Screens:** clearer IV/EV panel, full names in the PC, fixed Pokédex labels, a fuller battle INFO panel, and descriptions that fit their windows."
+    "**Opção VEL. TEXTO** (NORMAL ou ALTA; jogos novos começam em ALTA), e o texto aparece mais rápido em cidades e rotas. Ligações esperam você apertar A ou B.",
+    "**DS, DSi e 3DS reais:** as verificações antipirataria da hack original foram desligadas, e o jogo não congela mais depois de um tempo em flashcart ou loader. Ainda não testado em console real.",
+    "**Tradução em inglês:** todas as falas foram relidas com o chinês e a cena; cerca de 2.200 foram melhoradas.",
+    "**Travamentos corrigidos:** objetos no esconderijo da Equipe Rocket sob a Cidade de Mahogany e nas Ilhas Cinco e Sete, Bulbasaur seguindo você perto da água (como no lago da Cidade de Viridian) e Batalhas em Dupla quebradas na Zona do Safári.",
+    "**Golpes de evolução:** os Pokémon aprendem os golpes de evolução quando evoluem, como nos jogos modernos (Corte-veneno no Crobat, Golpe de Ar no Charizard e outros).",
+    "**Texto de batalha:** Poder Natural, Atrair e os golpes e Habilidades que mudam de tipo citam o golpe, o Pokémon e o tipo certos.",
+    "**Boldore e Gurdurr** evoluem no Nv. 35 e no Nv. 40 em vez de por troca.",
+    "**Telas:** painel de IV e EV mais claro, nomes completos no PC, rótulos da Pokédex corrigidos, painel INFO de batalha mais completo e descrições que cabem nas janelas."
    ],
-   "github": true
+   "github": false,
+   "base": true
   },
   {
    "version": "1.0.0-rc5",
    "tag": "v1.0.0-rc5",
    "date": "2026-10-04",
-   "summary": "Text fixes: blank descriptions, skipped dialogues and a review of the translation.",
+   "summary": "Correções de texto: descrições em branco, diálogos pulados e uma revisão da tradução em inglês.",
    "changes": [
-    "**Blank descriptions fixed:** 17 item and move descriptions (Scope Lens, Lucky Egg, Focus Band and others) were too long and showed an empty box.",
-    "**Skipped dialogues fixed:** three very long scenes could be skipped or show old text: the League briefing before the Bell Tower, the Lightning Whip lecture and the Marcel and Sunflora story.",
-    "**Chain Logger bar** no longer shows garbled graphics.",
-    "**Translation fixes** from a review against the Chinese, eleven Easy Chat words that looked the same are now distinct, and some untranslated Contest and Pokéwalker messages are now in English.",
-    "**Anime and manga quotes** use the official English dub wording, such as Team Rocket's motto."
+    "**Descrições em branco corrigidas:** 17 descrições de itens e golpes (Lentes de Foco, Ovo da Sorte, Bandana de Foco e outras) eram longas demais e mostravam uma caixa vazia.",
+    "**Diálogos pulados corrigidos:** três cenas muito longas podiam ser puladas ou mostrar texto antigo: a reunião da Liga antes da Torre dos Sinos, a aula de Chicote Relâmpago e a história de Marcel e Sunflora.",
+    "**Barra do Registro de Cadeia** sem gráficos corrompidos.",
+    "**Correções na tradução em inglês** depois de uma revisão com o chinês, e onze palavras do Easy Chat que pareciam iguais agora são diferentes.",
+    "**Frases do anime e do mangá** com o texto oficial da dublagem em inglês, como o lema da Equipe Rocket."
    ],
-   "github": true
+   "github": false,
+   "base": true
   },
   {
    "version": "1.0.0-rc4",
    "tag": "v1.0.0-rc4",
    "date": "2026-09-30",
-   "summary": "Crash fixes for menus and big shouts.",
+   "summary": "Correções de travamentos em menus e em falas gritadas.",
    "changes": [
-    "**Menu crashes fixed:** switching Pokémon on the summary screen's skills page could crash the game, and the Bag was close to the same crash.",
-    "**Shout crashes fixed:** big double-size shouts (Misty and Gyarados on Route 3, Mt. Moon, Vermilion City) could crash the game afterwards."
+    "**Menus:** trocar de Pokémon na página de habilidades do resumo podia travar o jogo, e a Mochila estava perto do mesmo problema.",
+    "**Falas gritadas:** os textos em tamanho duplo (Misty e Gyarados na Rota 3, Monte Moon, Cidade de Vermilion) podiam travar o jogo em seguida."
    ],
    "github": false,
-   "note": "Shared as a patch file before GitHub releases; no longer offered — use the latest patch."
+   "base": true
   },
   {
    "version": "1.0.0-rc3",
    "tag": "v1.0.0-rc3",
    "date": "2026-09-29",
-   "summary": "The first public release: the whole game in English, with fixes from an outside review.",
+   "summary": "A primeira versão pública em inglês: o jogo inteiro traduzido, com correções de uma revisão externa.",
    "changes": [
-    "**The whole game in English:** the Kanto story, the Alto Mare islands and Johto with every partner, gender and choice branch, plus menus, battles, all 1,440 Pokédex entries, descriptions and side content.",
-    "**English graphics:** type and status icons, Pokédex screens, the naming screen, trainer card, Bag and battle labels, and a bilingual title screen.",
-    "**Longer names:** up to 7 letters for trainers and 10 for Pokémon, with an English keyboard.",
-    "**Faithful tone:** the English keeps the Chinese hack's story and tone at full strength.",
-    "**Trainer names longer than seven letters** (Giovanni, Lt. Surge, Prof. Oak and 55 others) no longer show garbage in battle.",
-    "**614 lines corrected** after an outside review, such as the Lake of Rage Speed quiz, wrong Pokémon, move and item names, and swearing that had been softened.",
-    "**Official names** for A.J., Lara, Suzie, Bebe, Casey and Kimono Girl Sakura, and Ace Trainer everywhere.",
-    "**Signposts** with a map picture fit their box, and lines that split names such as \"Pokémon Center\" are rewrapped."
+    "**O jogo inteiro em inglês:** a história de Kanto, as ilhas Alto Mare e Johto, com todos os parceiros e escolhas, além de menus, batalhas, as 1.440 entradas da Pokédex, descrições e conteúdo extra.",
+    "**Gráficos em inglês:** ícones de tipo e condição, telas da Pokédex, tela de nome, cartão de Treinador, Mochila, batalha e uma tela de título bilíngue.",
+    "**Nomes mais longos:** até 7 letras para Treinadores e 10 para Pokémon.",
+    "**Nomes de Treinador com mais de sete letras** (Giovanni, Lt. Surge, Prof. Carvalho e outros 55) não mostram mais lixo na batalha.",
+    "**614 falas corrigidas** depois de uma revisão externa.",
+    "**Placas** com imagem de mapa cabem na caixa."
    ],
    "includes": [
     "1.0.0-rc1",
     "1.0.0-rc2"
    ],
    "github": false,
-   "note": "Shared as a patch file before GitHub releases; no longer offered — use the latest patch."
+   "base": true
   }
  ]
 }

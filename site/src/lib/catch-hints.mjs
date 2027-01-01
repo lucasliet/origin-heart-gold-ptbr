@@ -15,7 +15,7 @@ export function catchHint(value) {
     ...band,
     label: `Dificuldade de captura: ${band.name}`,
     detail: known ? `Valor base: ${Number(value)} / 255` : 'Valor base de captura desconhecido',
-    description: 'Mais barras preenchidas indicam captura mais difícil. Esta classificação relativa do guia usa o valor base de captura: valores menores significam captura mais difícil. Não é uma porcentagem. A chance por lançamento também depende do PS restante, de condições de status e da Pokébola usada.',
+    description: 'Mais barras preenchidas indicam captura mais difícil. Esta classificação relativa do guia usa o valor base de captura: valores menores significam captura mais difícil. Não é uma porcentagem. A chance por lançamento também depende do PS restante, de condições de status e da Poké Bola usada.',
   };
 }
 export function catchIcon() {

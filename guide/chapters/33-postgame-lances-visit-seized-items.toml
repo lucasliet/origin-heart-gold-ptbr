@@ -1,13 +1,13 @@
 id = "ch33-postgame-lances-visit-seized-items"
 order = 33
 title = "Capítulo 33: Pós-jogo, a Visita de Lance e os Itens Apreendidos"
-summary = "De volta para casa após o Hall da Fama final: Lance devolve os itens lendários, e as esferas liberam os encontros lendários em Kanto, nas Ilhas Sevii e nas Sinjoh Ruins."
+summary = "De volta para casa após o Hall da Fama final: Lance devolve os itens lendários, e as esferas liberam os encontros lendários em Kanto, nas Ilhas Sevii e nas Ruínas de Sinjoh."
 kind = "postgame"
-hidden_items = ["Cerulean Cave", "Cerulean Cave 2F", "Cerulean Cave B1F", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Alto Mare Waters"]
+hidden_items = ["Caverna Cerulean", "2º andar da Caverna Cerulean", "1º subsolo da Caverna Cerulean", "Ilhas Seafoam", "1º subsolo das Ilhas Seafoam", "2º subsolo das Ilhas Seafoam", "3º subsolo das Ilhas Seafoam", "4º subsolo das Ilhas Seafoam", "Águas de Alto Mare"]
 intro = """
-A história termina com sua entrada final no Hall da Fama. Você acorda em casa em Pallet Town, e **Lance** faz uma visita trazendo os itens lendários que foram apreendidos da Equipe Rocket. Eles são a chave para a maior parte do pós-jogo: as Red, Blue, Jade, Adamant e Lustrous Orbs, além da Silver Wing e da Rainbow Wing. O lado de Johto do pós-jogo fica no próximo capítulo.
+A história termina com sua entrada final no Hall da Fama. Você acorda em casa na Cidade de Pallet, e **Lance** faz uma visita trazendo os itens lendários que foram apreendidos da Equipe Rocket. Eles são a chave para a maior parte do pós-jogo: as Red, Blue, Jade, Adamant e Orbes Lustroso, além da Asa Prateada e da Asa Arco-íris. O lado de Johto do pós-jogo fica no próximo capítulo.
 
-**Missão principal neste capítulo:** nenhuma; este é o pós-jogo. Entre na sua casa em Pallet Town para iniciar a visita de Lance, depois use as esferas: Groudon em Mt. Moon, Kyogre nas Seafoam Islands, Rayquaza em Four Island, Deoxys em Six Island, e Dialga, Palkia e Giratina, com Regigigas e Arceus nas Sinjoh Ruins.
+**Missão principal neste capítulo:** nenhuma; este é o pós-jogo. Entre na sua casa na Cidade de Pallet para iniciar a visita de Lance, depois use as esferas: Groudon no Monte Moon, Kyogre nas Ilhas Seafoam, Rayquaza na Ilha Quatro, Deoxys na Ilha Seis, e Dialga, Palkia e Giratina, com Regigigas e Arceus nas Ruínas de Sinjoh.
 
 **Chance única para cada um, então salve antes:** Groudon, Kyogre, Rayquaza, Deoxys, Dialga, Palkia, Giratina, Regigigas e Arceus desaparecem todos para sempre se você os capturar, nocautear ou fugir. Uma derrota só permite tentar de novo onde a missão disser isso.
 """
@@ -16,7 +16,7 @@ A história termina com sua entrada final no Hall da Fama. Você acorda em casa 
 id = "s01"
 main = true
 text = """
-**A visita de Lance.** Quando você pisa no andar térreo da sua casa, a Mãe chama você para assistir ao discurso ao vivo do Presidente Goodshow sobre o caso da Equipe Rocket. Então Lance chega com os itens apreendidos: a **Silver Wing**, **Rainbow Wing**, **Red Orb**, **Blue Orb**, **Jade Orb**, **Adamant Orb** e **Lustrous Orb**. (A Griseous Orb não está entre eles.) A visita também traz **Articuno** de volta às Seafoam Islands, **Cresselia e Darkrai** ao Dream World, **Dialga, Palkia e Giratina** aos lugares deles e a **Fallen Red Star** de volta a Six Island. A Elite dos Quatro volta para suas salas e **Zapdos** (Power Plant) e **Moltres** (Cinnabar) podem ser capturados.
+**A visita de Lance.** Quando você pisa no andar térreo da sua casa, a Mãe chama você para assistir ao discurso ao vivo do Presidente Goodshow sobre o caso da Equipe Rocket. Então Lance chega com os itens apreendidos: a **Asa Prateada**, **Asa Arco-íris**, **Orbe Vermelho**, **Orbe Azul**, **Orbe de Jade**, **Orbe Adamante** e **Orbe Lustroso**. (O Orbe Platinado não está entre eles.) A visita também traz **Articuno** de volta às Ilhas Seafoam, **Cresselia e Darkrai** ao Mundo dos Sonhos, **Dialga, Palkia e Giratina** aos lugares deles e a **Estrela Vermelha Caída** de volta à Ilha Seis. A Elite dos Quatro volta para suas salas e **Zapdos** (Usina Elétrica) e **Moltres** (Cinnabar) podem ser capturados.
 """
 unlocks = ["q-0022", "q-0060", "q-0130"]
 evidence = "guide/01 q-0022 (arquivo de script 842, o ramo de Lance do script 15 após flag 2261; os presentes são os sete itens-chave 482, 483, 534, 535, 532, 135, 136 definidos em L1868-L1964), guide/07 q-0197 (entrada final: flag 2261; Zapdos e Moltres), guide/03 q-0060 e guide/05 q-0130 (as capturas de pós-jogo). Zapdos e Moltres fazem parte daquelas missões anteriores."
@@ -25,38 +25,38 @@ evidence = "guide/01 q-0022 (arquivo de script 842, o ramo de Lance do script 15
 id = "s02"
 main = false
 text = """
-**Kanto.** Na parte mais profunda da **caverna interna de Mt. Moon**, no altar onde Maxie invocou Groudon, use a **Red Orb**: um **Groudon** selvagem. Na câmara profunda das **Seafoam Islands**, derreta o gelo, depois capture **Articuno** (de volta desde a visita de Lance) e use a **Blue Orb** no pedestal na ponta norte para **Kyogre** (Nv. 95).
+**Kanto.** Na parte mais profunda da **caverna interna do Monte Moon**, no altar onde Maxie invocou Groudon, use o **Orbe Vermelho**: um **Groudon** selvagem. Na câmara profunda das **Ilhas Seafoam**, derreta o gelo, depois capture **Articuno** (de volta desde a visita de Lance) e use o **Orbe Azul** no pedestal na ponta norte para **Kyogre** (Nv. 95).
 """
 unlocks = ["q-0032", "q-0128", "q-0129"]
-evidence = "guide/02 q-0032 (altar de Mt. Moon; exige a Red Orb na Mochila; nocautear ou fugir remove Groudon para sempre), guide/05 q-0129 etapa 4 (Kyogre Nv. 95 no pedestal, uma tentativa) e q-0128 ('Articuno não volta depois dessa cena até a visita de Lance')."
+evidence = "guide/02 q-0032 (altar do Monte Moon; exige o Orbe Vermelho na Mochila; nocautear ou fugir remove Groudon para sempre), guide/05 q-0129 etapa 4 (Kyogre Nv. 95 no pedestal, uma tentativa) e q-0128 ('Articuno não volta depois dessa cena até a visita de Lance')."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**As Ilhas Sevii.** Em **Four Island**, suba Sky Pillar Peak com a **Jade Orb** para **Rayquaza**. Em **Six Island**, examine a Fallen Red Star com as duas **Red e Blue Orbs** na Mochila: um **Deoxys** selvagem (Nv. 95), chance única. O chefe então exige uma fortuna; **Jessie, James e Meowth** trabalham no Island Restaurant em One Island, e o "Meowth God" resolve a cobrança. **Isso encerra para sempre** as tarefas da Island Forest (o valentão do pedágio, a boneca roubada e a lagoa dos desejos, e o ladrão de carteira Crawdaunt) se você deixar o trio ficar em Six Island, então conclua essas primeiro. A guardiã do Ritual Shrine em Seven Island pode oferecer emprestar a **Azure Flute**, mas em um jogo normal a oferta não pode ser alcançada. Com Latias liderando sua equipe, a fonte na Floresta Secreta em One Island também tem uma cena extra curta.
+**As Ilhas Sevii.** Na **Ilha Quatro**, suba Topo do Pilar Celeste com o **Orbe de Jade** para **Rayquaza**. Na **Ilha Seis**, examine a Estrela Vermelha Caída com as duas **Orbes Vermelho e Azul** na Mochila: um **Deoxys** selvagem (Nv. 95), chance única. O chefe então exige uma fortuna; **Jessie, James e Meowth** trabalham no Restaurante da Ilha na Ilha Um, e o "Deus Meowth" resolve a cobrança. **Isso encerra para sempre** as tarefas da Floresta da Ilha (o valentão do pedágio, a boneca roubada e a lagoa dos desejos, e o ladrão de carteira Crawdaunt) se você deixar o trio ficar na Ilha Seis, então conclua essas primeiro. A guardiã do Santuário Ritual na Ilha Sete pode oferecer emprestar a **Flauta Celeste**, mas em um jogo normal a oferta não pode ser alcançada. Com Latias liderando sua equipe, a fonte na Floresta Secreta na Ilha Um também tem uma cena extra curta.
 """
 unlocks = ["q-0174", "q-0175", "q-0176", "q-0147"]
 closes = ["q-0138", "q-0170"]
-evidence = "guide/06 q-0174 (cume de Sky Pillar Peak; a Jade Orb), q-0175 (a luta contra Deoxys, a cobrança do chefe e os três finais; 'o final de deixá-los ficar muda a Island Forest para sempre. Termine primeiro o valentão do pedágio da floresta, a boneca roubada e a lagoa dos desejos e a missão da carteira do Crawdaunt'), q-0176 (a guardiã verifica o progresso da história e diz 'mantenha-a em segurança' após o relatório no QG da Liga), Observações de guide/05 q-0147 (a cena da fonte com Latias após a entrada final), q-0138 e q-0170 (missões da Island Forest que precisam ser feitas antes do Lucky Meowth God, handoff do agente 2 e agente 3)."
+evidence = "guide/06 q-0174 (cume do Topo do Pilar Celeste; o Orbe de Jade), q-0175 (a luta contra Deoxys, a cobrança do chefe e os três finais; 'o final de deixá-los ficar muda a Floresta da Ilha para sempre. Termine primeiro o valentão do pedágio da floresta, a boneca roubada e a lagoa dos desejos e a missão da carteira do Crawdaunt'), q-0176 (a guardiã verifica o progresso da história e diz 'mantenha-a em segurança' após o relatório no QG da Liga), Observações de guide/05 q-0147 (a cena da fonte com Latias após a entrada final), q-0138 e q-0170 (missões da Floresta da Ilha que precisam ser feitas antes do Lucky Deus Meowth, handoff do agente 2 e agente 3)."
 
 [[steps]]
 id = "s04"
 main = false
 text = """
-**Dialga, Palkia, Giratina e as Sinjoh Ruins.** Com a visita de Lance feita, Dialga e Palkia estão de volta às pontas norte dos respectivos espaços (pela Ice Path e por Mt. Mortar) e Giratina ao fim do Distortion World em Reversal Cave. Após a entrada final no Hall da Fama, a estátua da Ice Path só funciona se você carregar a **Adamant Orb**. Depois, com **Dialga, Palkia e Giratina todos na equipe** e a **Azure Flute** na Mochila, pise no círculo central das Sinjoh Ruins (o templo de Arceus das Ruins of Alph), enfrente **Regigigas** (Nv. 95) no caminho para a escada e chame **Arceus**. Se você não conseguiu pegar a flauta, Arceus continua fora de alcance.
+**Dialga, Palkia, Giratina e as Ruínas de Sinjoh.** Com a visita de Lance feita, Dialga e Palkia estão de volta às pontas norte dos respectivos espaços (pela Trilha de Gelo e pelo Monte Mortar) e Giratina ao fim do Mundo Distorcido na Caverna Reversa. Após a entrada final no Hall da Fama, a estátua da Trilha de Gelo só funciona se você carregar o **Orbe Adamante**. Depois, com **Dialga, Palkia e Giratina todos na equipe** e a **Flauta Celeste** na Mochila, pise no círculo central das Ruínas de Sinjoh (o templo de Arceus das Ruínas de Alph), enfrente **Regigigas** (Nv. 95) no caminho para a escada e chame **Arceus**. Se você não conseguiu pegar a flauta, Arceus continua fora de alcance.
 """
 unlocks = ["q-0357", "q-0359"]
-evidence = "guide/12 q-0357 (após a entrada final e a visita de Lance; chance única cada; Dialga e Palkia reaparecem, Giratina reinicia), q-0359 (Regigigas e Arceus: 'após sua entrada final no Hall da Fama, se você pudesse voltar lá para dentro'; a Azure Flute do presente pós-jogo da guardiã do santuário e todos os três entre Dialga, Palkia e Giratina na equipe), Observações de q-0355 (a estátua da Ice Path exige a Adamant Orb após a entrada final)."
+evidence = "guide/12 q-0357 (após a entrada final e a visita de Lance; chance única cada; Dialga e Palkia reaparecem, Giratina reinicia), q-0359 (Regigigas e Arceus: 'após sua entrada final no Hall da Fama, se você pudesse voltar lá para dentro'; a Flauta Celeste do presente pós-jogo da guardiã do santuário e todos os três entre Dialga, Palkia e Giratina na equipe), Observações de q-0355 (a estátua da Trilha de Gelo exige o Orbe Adamante após a entrada final)."
 
 [[steps]]
 id = "s05"
 main = false
 text = """
-**Encontros.** Após a entrada final no Hall da Fama, os encontros dos pares abrem (se a rota do romance estiver ativa e você tiver se declarado a alguém). **Misty** (jogadores meninos) oferece um encontro na Resort Zone pelo menu do Ginásio de Cerulean com quatro Batalhas Múltiplas seguidas; vencer a Batalha em Dupla de Casais pode deixá-la sumida do Ginásio depois, então salve antes. **Green ou Red** (o inverso de todos os outros pares) mora com os pais na casa da Rota 30 e só oferece encontros se você nunca tiver se declarado a ninguém. Os encontros de Yellow em Viridian City estão no guia de romance do Capítulo 32.
+**Encontros.** Após a entrada final no Hall da Fama, os encontros dos pares abrem (se a rota do romance estiver ativa e você tiver se declarado a alguém). **Misty** (jogadores meninos) oferece um encontro na Zona de Lazer pelo menu do Ginásio de Cerulean com quatro Batalhas Múltiplas seguidas; vencer a Batalha em Dupla de Casais pode deixá-la sumida do Ginásio depois, então salve antes. **Green ou Red** (o inverso de todos os outros pares) mora com os pais na casa da Rota 30 e só oferece encontros se você nunca tiver se declarado a ninguém. Os encontros de Yellow na Cidade de Viridian estão no guia de romance do Capítulo 32.
 """
 unlocks = ["q-0107", "q-0241"]
-evidence = "guide/04 q-0107 (começa pelo menu de encontro de Misty; o bug da hack de Misty sumida), guide/08 q-0241 (casa da Rota 30; apenas se você nunca se declarou), guide/01 q-0021 (encontros de Yellow em Viridian City, colocados no Capítulo 32 com as declarações). O progresso dos encontros é compartilhado por todos os pares (var 0x40b5)."
+evidence = "guide/04 q-0107 (começa pelo menu de encontro de Misty; o bug da hack de Misty sumida), guide/08 q-0241 (casa da Rota 30; apenas se você nunca se declarou), guide/01 q-0021 (encontros de Yellow na Cidade de Viridian, colocados no Capítulo 32 com as declarações). O progresso dos encontros é compartilhado por todos os pares (var 0x40b5)."
 
 [[quests]]
 id = "q-0022"
@@ -64,16 +64,16 @@ available_note = "A cena começa sozinha assim que você fica no andar térreo d
 
 [[quests]]
 id = "q-0032"
-available_note = "Exige a Red Orb. Chance única."
+available_note = "Exige o Orbe Vermelho. Chance única."
 
 [[quests]]
 id = "q-0174"
-available_note = "Exige a Jade Orb. Chance única: salve antes."
+available_note = "Exige o Orbe de Jade. Chance única: salve antes."
 
 [[quests]]
 id = "q-0175"
-available_note = "Exige a Red Orb e a Blue Orb. Chance única: se você perder, a Red Star some e o restante deste tópico nunca acontece."
-level_note = "Deoxys é Nv. 95; Elder Wensha é Nv. 81-82."
+available_note = "Exige o Orbe Vermelho e o Orbe Azul. Chance única: se você perder, a Estrela Vermelha some e o restante deste tópico nunca acontece."
+level_note = "Deoxys é Nv. 95; Ancião Wensha é Nv. 81-82."
 
 [[quests]]
 id = "q-0176"
@@ -81,12 +81,12 @@ available_note = "Provavelmente inobtível em um jogo normal: a guardiã para de
 
 [[quests]]
 id = "q-0357"
-available_note = "Chance única cada: salve antes. A estátua da Ice Path exige a Adamant Orb."
+available_note = "Chance única cada: salve antes. A estátua da Trilha de Gelo exige o Orbe Adamante."
 
 [[quests]]
 id = "q-0359"
 needs = ["q-0357"]
-available_note = "Exige a Azure Flute e Dialga, Palkia e Giratina na sua equipe."
+available_note = "Exige a Flauta Celeste e Dialga, Palkia e Giratina na sua equipe."
 level_note = "Regigigas é Nv. 95."
 
 [[quests]]

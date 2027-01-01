@@ -1,45 +1,45 @@
 id = "ch18-ruins-of-alph-union-cave"
 order = 18
-title = "Capítulo 18: As Ruins of Alph, Rota 32 e Union Cave"
-summary = "Encontre a desaparecida Molly nas Ruins of Alph, depois siga pela Rota 32 e pela Union Cave para o sul até a Rota 33."
+title = "Capítulo 18: As Ruínas de Alph, Rota 32 e Caverna União"
+summary = "Encontre a desaparecida Molly nas Ruínas de Alph, depois siga pela Rota 32 e pela Caverna União para o sul até a Rota 33."
 kind = "story"
-hidden_items = ["Ruins of Alph", "Rota 32", "Union Cave", "Union Cave B1F"]
+hidden_items = ["Ruínas de Alph", "Rota 32", "Caverna União", "1º subsolo da Caverna União"]
 intro = """
-Com a cerimônia da Sprout Tower encerrada, Gold e Crystal aparecem nas **Ruins of Alph**, onde a filha de um pesquisador desapareceu. As ruínas também são a chave para a estrada ao sul: uma **equipe ferroviária** bloqueia a Rota 32 logo ao sul de Violet City, e ela só sai quando a história da Molly termina. Atrás dela ficam a Rota 32, a Union Cave e a Rota 33.
+Com a cerimônia da Torre Sprout encerrada, Gold e Crystal aparecem nas **Ruínas de Alph**, onde a filha de um pesquisador desapareceu. As ruínas também são a chave para a estrada ao sul: uma **equipe ferroviária** bloqueia a Rota 32 logo ao sul da Cidade de Violet, e ela só sai quando a história da Molly termina. Atrás dela ficam a Rota 32, a Caverna União e a Rota 33.
 
-**Missão principal neste capítulo:** encontre Molly nas Ruins of Alph, traga-a de volta e caminhe para o sul pela Rota 32 e pela Union Cave. Na Rota 33, uma cena com Gold, Crystal, Silver e dois Executivos da Equipe Rocket manda você seguir para Azalea Town.
+**Missão principal neste capítulo:** encontre Molly nas Ruínas de Alph, traga-a de volta e caminhe para o sul pela Rota 32 e pela Caverna União. Na Rota 33, uma cena com Gold, Crystal, Silver e dois Executivos da Equipe Rocket manda você seguir para a Cidade de Azalea.
 
-**Prazos:** os **pacientes da tempestade do Centro Pokémon da Rota 32** (Enfermeira Joy, o Cubone, o Bonsly e o Igglybuff) precisam ser concluídos antes de você sair da Union Cave para a Rota 33. Leve **Moomoo Milk** e uma **Hard Stone** com você.
+**Prazos:** os **pacientes da tempestade do Centro Pokémon da Rota 32** (Enfermeira Joy, o Cubone, o Bonsly e o Igglybuff) precisam ser concluídos antes de você sair da Caverna União para a Rota 33. Leve **Leite Moomoo** e uma **Pedra Dura** com você.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**As Ruins of Alph.** No Centro de Pesquisa o assistente conta que **Molly**, a filha de seis anos do Prof. Hale, desapareceu. Pergunte **tanto a Gold** (logo a noroeste da porta do Centro de Pesquisa) **quanto a Crystal** (ao sul do prédio pequeno no meio das ruínas) sobre Molly e responda Sim nas duas vezes: só então **Silver** aparece na câmara de Kabuto no nordeste. Se a grama ao lado da câmara bloquear você, ela é cenário sólido: dê a volta na ruína grande pelo sul e aproxime-se da porta pelo leste.
+**As Ruínas de Alph.** No Centro de Pesquisa o assistente conta que **Molly**, a filha de seis anos do Prof. Hale, desapareceu. Pergunte **tanto a Gold** (logo a noroeste da porta do Centro de Pesquisa) **quanto a Crystal** (ao sul do prédio pequeno no meio das ruínas) sobre Molly e responda Sim nas duas vezes: só então **Silver** aparece na câmara de Kabuto no nordeste. Se a grama ao lado da câmara bloquear você, ela é cenário sólido: dê a volta na ruína grande pelo sul e aproxime-se da porta pelo leste.
 
-Enfrente Silver; os Unown então derrubam todo mundo em um beco sem saída. Continue escolhendo até aparecer a nova opção **"Eu também não sei"**, enfrente **Entei**, toque a estátua à direita e abra caminho lutando pelo mundo dos sonhos: o clone de Molly, três Batalhas Múltiplas com Silver, Gold e Crystal, e duas Batalhas em Duplas contra o time de Entei na escadaria. De volta ao Centro de Pesquisa você recebe o **Unown Report**.
+Enfrente Silver; os Unown então derrubam todo mundo em um beco sem saída. Continue escolhendo até aparecer a nova opção **"Também não sei"**, enfrente **Entei**, toque a estátua à direita e abra caminho lutando pelo mundo dos sonhos: o clone de Molly, três Batalhas Múltiplas com Silver, Gold e Crystal, e duas Batalhas em Duplas contra o time de Entei na escadaria. De volta ao Centro de Pesquisa você recebe o **Relatório Unown**.
 
-Também nas ruínas: uma garota que viu o próprio rosto em uma estátua (leve uma Potion), um dono de Infernape fora do portão da Rota 36, um tutor de Ancient Power (1 Rare Bone) e os quatro painéis de pedra com suas paredes dos fundos.
+Também nas ruínas: uma garota que viu o próprio rosto em uma estátua (leve uma Poção), um dono de Infernape fora do portão da Rota 36, um tutor de Poder Ancestral (1 Osso Raro) e os quatro painéis de pedra com suas paredes dos fundos.
 """
 unlocks = ["q-0224", "q-0225", "q-0364", "q-0226", "q-0227"]
-evidence = "guide/08 q-0224, q-0225, q-0226, q-0227 e guide/13 q-0364 (arquivos de script 51 cadeia do Centro de Pesquisa de Alph, 39/41/43/45 quebra-cabeças das câmaras, 38 Centro de Pesquisa; 08-ruins-of-alph-silver.md tem o desvio da grama). Gold e Crystal nas ruínas aparecem após a cerimônia da Sprout Tower (arquivo 18 @3835-@3865 flags 1839, 1909, 1827, 1849, 1851). O capítulo de 'Alph' termina no arquivo 51 @4253 (SetFlag 1904) e @4269 (limpa a flag da parede de Kabuto 539); arquivo 51 @4308 define var 0x40a7 = 2."
+evidence = "guide/08 q-0224, q-0225, q-0226, q-0227 e guide/13 q-0364 (arquivos de script 51 cadeia do Centro de Pesquisa de Alph, 39/41/43/45 quebra-cabeças das câmaras, 38 Centro de Pesquisa; 08-ruins-of-alph-silver.md tem o desvio da grama). Gold e Crystal nas ruínas aparecem após a cerimônia da Torre Sprout (arquivo 18 @3835-@3865 flags 1839, 1909, 1827, 1849, 1851). O capítulo de 'Alph' termina no arquivo 51 @4253 (SetFlag 1904) e @4269 (limpa a flag da parede de Kabuto 539); arquivo 51 @4308 define var 0x40a7 = 2."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**O capítulo da Molly termina.** **Isto fecha para sempre:** o desafio do Goh em Violet City ("Dê uma lição em Goh"). A **equipe ferroviária** na Rota 32 vai embora, e a parede de Kabuto fecha de novo. Se você pegou a Poké Ball do Wooper à força em Cherrygrove City, um Quagsire embosca você na próxima vez que caminhar pela margem do rio na Rota 32 (uma batalha, depois 10 de cada entre suas Ultra Balls, Great Balls e Poké Balls são levadas).
+**O capítulo da Molly termina.** **Isto fecha para sempre:** o desafio do Goh na Cidade de Violet ("Dar uma lição no Goh?"). A **equipe ferroviária** na Rota 32 vai embora, e a parede de Kabuto fecha de novo. Se você pegou a Poké Bola do Wooper à força na Cidade de Cherrygrove, um Quagsire embosca você na próxima vez que caminhar pela margem do rio na Rota 32 (uma batalha, depois 10 de cada entre suas Ultra Bolas, Grandes Bola e Poké Bolas são levadas).
 """
 unlocks = ["q-0223"]
 closes = ["q-0211"]
-evidence = "arquivo de script 232 (Rota 32: os objetos da equipe são ocultados pela flag 1904, definida em arquivo 51 @4253; o script de coord do Quagsire 23 em 468,387 dispara em var 0x40a7 = 2, definida em arquivo 51 @4308); guide/08 q-0211 ('até o final da história das Ruins of Alph, que faz Goh ir embora'), q-0223 ('disparado após o capítulo das Ruins of Alph, quando você traz Molly de volta ao Centro de Pesquisa')."
+evidence = "arquivo de script 232 (Rota 32: os objetos da equipe são ocultados pela flag 1904, definida em arquivo 51 @4253; o script de coord do Quagsire 23 em 468,387 dispara em var 0x40a7 = 2, definida em arquivo 51 @4308); guide/08 q-0211 ('até o final da história das Ruínas de Alph, que faz Goh ir embora'), q-0223 ('disparado após o capítulo das Ruínas de Alph, quando você traz Molly de volta ao Centro de Pesquisa')."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Rota 32.** Ao sul do antigo ponto da equipe, a rota está cheia de pequenas tarefas: um **cospe-fogo** que só batalha com tipos Fogo (TM50 Overheat), uma garota cujo **Mareep** vive fugindo (dê a ela um Magnet), um homem que pergunta se as pessoas deveriam comer Pokémon, e uma dona de **Hoppip levados pela tempestade** que quer seus três Hoppip de volta (o tutor de Hurricane). Na ponta sul o **Centro Pokémon da Rota 32** está lotado de pacientes da tempestade: fale com a **Enfermeira Joy** primeiro, dê ao Cubone **Moomoo Milk** e remende o Bonsly com uma **Hard Stone** (um PP Max cada), e busque a Joy para o Igglybuff ferido lá fora (uma Life Orb).
+**Rota 32.** Ao sul do antigo ponto da equipe, a rota está cheia de pequenas tarefas: um **cospe-fogo** que só batalha com tipos Fogo (MT50 Superaquecimento), uma garota cujo **Mareep** vive fugindo (dê a ela um Ímã), um homem que pergunta se as pessoas deveriam comer Pokémon, e uma dona de **Hoppip levados pela tempestade** que quer seus três Hoppip de volta (o tutor de Furacão). Na ponta sul o **Centro Pokémon da Rota 32** está lotado de pacientes da tempestade: fale com a **Enfermeira Joy** primeiro, dê ao Cubone **Leite Moomoo** e remende o Bonsly com uma **Pedra Dura** (um PP Máximo cada), e busque a Joy para o Igglybuff ferido lá fora (um Orbe da Vida).
 """
 unlocks = ["q-0218", "q-0219", "q-0220", "q-0221", "q-0222"]
 evidence = "guide/08 q-0218, q-0219, q-0220, q-0221, q-0222 (arquivo de script 232 Rota 32; os pacientes do Centro Pokémon são rastreados por marcadores que a cena da Rota 33 reinicia, arquivo 236 @6565 e @6584)."
@@ -48,20 +48,20 @@ evidence = "guide/08 q-0218, q-0219, q-0220, q-0221, q-0222 (arquivo de script 2
 id = "s04"
 main = true
 text = """
-**Union Cave.** A Union Cave 1F tem Goh e um Cyndaquil selvagem em uma saliência no oeste, um garoto com um Zubat no leste e Hiker Jeb com seu Tyranitar no sudoeste. No B1F esperam mais adiante um vendedor de itens por dia da semana, uma curandeira psíquica e a idosa que pede $2.000 para guiar você pelo calor da lava. (A missão do Cyndaquil fecha quando você conclui a caçada de Bugsy na Ilex Forest.)
+**Caverna União.** O 1º andar da Caverna União tem Goh e um Cyndaquil selvagem em uma saliência no oeste, um garoto com um Zubat no leste e Montanhista Jeb com seu Tyranitar no sudoeste. No 1º subsolo esperam mais adiante um vendedor de itens por dia da semana, uma curandeira psíquica e a idosa que pede $2.000 para guiar você pelo calor da lava. (A missão do Cyndaquil fecha quando você conclui a caçada de Bugsy na Floresta Ilex.)
 """
 unlocks = ["q-0230", "q-0231", "q-0233"]
-evidence = "guide/08 q-0230, q-0231, q-0233 (arquivos de script para Union Cave 1F/B1F; objetos do Cyndaquil removidos pela cena da Koume na Ilex Forest, veja Capítulo 19). O evento do Heatran q-0232 exige a Magma Stone da cerimônia de encerramento da Conferência de Silver (entrega)."
+evidence = "guide/08 q-0230, q-0231, q-0233 (arquivos de script para o 1º andar da Caverna União/1º subsolo; objetos do Cyndaquil removidos pela cena da Koume na Floresta Ilex, veja Capítulo 19). O evento do Heatran q-0232 exige a Pedra Magma da cerimônia de encerramento da Liga Prateada (entrega)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Rota 33: Gold, Crystal, Silver e a Equipe Rocket.** Ao sair da Union Cave, Gold fala sobre o andar de baixo, Crystal chega com novas capturas e Silver é encurralado por Proton e Archie. Gold expulsa Silver; Silver diz que a Equipe Rocket está planejando algo perto de Azalea Town. **Isto fecha para sempre:** o evento da tempestade do Centro Pokémon da Rota 32 (qualquer PP Max pendente ou a Life Orb é perdido). Um Ace Trainer de time de chuva espera alguns passos a sudoeste da saída da caverna.
+**Rota 33: Gold, Crystal, Silver e a Equipe Rocket.** Ao sair da Caverna União, Gold fala sobre o andar de baixo, Crystal chega com novas capturas e Silver é encurralado por Proton e Archie. Gold expulsa Silver; Silver diz que a Equipe Rocket está planejando algo perto da Cidade de Azalea. **Isto fecha para sempre:** o evento da tempestade do Centro Pokémon da Rota 32 (qualquer PP Máximo pendente ou o Orbe da Vida é perdido). Um Treinador Ás de time de chuva espera alguns passos a sudoeste da saída da caverna.
 """
 unlocks = ["q-0234"]
 closes = ["q-0222"]
-evidence = "arquivo de script 236 (Rota 33: script de coord 3 em var 0x40ac = 3, cena @4808-@6565, SetVar 0x40ac = 4 @6565, SetVar 0x40a6 = 5 @6584 que reinicia os marcadores compartilhados); guide/08 q-0222 ('da sua primeira visita até você sair da Union Cave para a Rota 33... todas as recompensas não concluídas se perdem'), q-0234."
+evidence = "arquivo de script 236 (Rota 33: script de coord 3 em var 0x40ac = 3, cena @4808-@6565, SetVar 0x40ac = 4 @6565, SetVar 0x40a6 = 5 @6584 que reinicia os marcadores compartilhados); guide/08 q-0222 ('da sua primeira visita até você sair da Caverna União para a Rota 33... todas as recompensas não concluídas se perdem'), q-0234."
 
 [[quests]]
 id = "q-0224"
@@ -69,23 +69,23 @@ available_note = "Um passo a passo para a grama que bloqueia o caminho até Silv
 
 [[quests]]
 id = "q-0225"
-available_note = "Começa assim que Gold e Crystal estão nas ruínas, após a cerimônia da Sprout Tower."
+available_note = "Começa assim que Gold e Crystal estão nas ruínas, após a cerimônia da Torre Sprout."
 
 [[quests]]
 id = "q-0364"
 
 [[quests]]
 id = "q-0226"
-available_note = "Traga uma Potion."
+available_note = "Traga uma Poção."
 
 [[quests]]
 id = "q-0227"
-available_note = "Entrada mista: dono do Infernape, o tutor de Ancient Power, dicas de lendários do Prof. Hale (após a história Rocket de Mahogany) e duas notas pós-jogo de Entei e Sinjoh."
+available_note = "Entrada mista: dono do Infernape, o tutor de Poder Ancestral, dicas de lendários do Prof. Hale (após a história Rocket de Mahogany) e duas notas pós-jogo de Entei e Sinjoh."
 
 [[quests]]
 id = "q-0223"
 needs = ["q-0184"]
-available_note = "Apenas se você pegou a Poké Ball do Wooper à força em Cherrygrove City."
+available_note = "Apenas se você pegou a Poké Bola do Wooper à força na Cidade de Cherrygrove."
 
 [[quests]]
 id = "q-0218"
@@ -98,7 +98,7 @@ level_note = "O time do cospe-fogo está no Nv. 62-65."
 
 [[quests]]
 id = "q-0220"
-available_note = "Exige um Magnet."
+available_note = "Exige um Ímã."
 
 [[quests]]
 id = "q-0221"
@@ -106,12 +106,12 @@ id = "q-0221"
 [[quests]]
 id = "q-0222"
 missable = true
-available_note = "Exige Moomoo Milk e uma Hard Stone (não são consumidos). Conclua antes de sair da Union Cave."
+available_note = "Exige Leite Moomoo e uma Pedra Dura (não são consumidos). Conclua antes de sair da Caverna União."
 
 [[quests]]
 id = "q-0230"
 missable = true
-available_note = "Fecha quando você conclui a caçada de insetos da Ilex Forest (Capítulo 19)."
+available_note = "Fecha quando você conclui a caçada de insetos da Floresta Ilex (Capítulo 19)."
 level_note = "O time de Goh está no Nv. 84-85."
 
 [[quests]]
@@ -119,8 +119,8 @@ id = "q-0231"
 
 [[quests]]
 id = "q-0233"
-available_note = "A passagem do B1F para as câmaras das Ruins of Alph fica bloqueada por um guarda até o Prof. Hale voltar (após a história Rocket de Mahogany)."
-level_note = "O time do Hiker Jeb está no Nv. 82-83."
+available_note = "A passagem do 1º subsolo para as câmaras das Ruínas de Alph fica bloqueada por um guarda até o Prof. Hale voltar (após a história Rocket de Mahogany)."
+level_note = "O time do Montanhista Jeb está no Nv. 82-83."
 
 [[quests]]
 id = "q-0234"

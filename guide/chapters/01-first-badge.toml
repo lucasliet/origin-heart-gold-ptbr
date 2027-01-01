@@ -1,25 +1,25 @@
 id = "ch01-first-badge"
 order = 1
 title = "Capítulo 1: A Primeira Insígnia"
-summary = "De Pallet Town a Pewter City e a Insígnia da Rocha de Brock."
+summary = "Da Cidade de Pallet a Cidade de Pewter e a Insígnia da Rocha de Brock."
 kind = "story"
-hidden_items = ["Pewter City"]
+hidden_items = ["Cidade de Pewter"]
 intro = """
-Você começa em Pallet Town. O Professor Oak pediu a você e ao Blue para tentarem a vaga de Líder do Ginásio de Viridian, e o caminho até lá passa pela Viridian Forest até Pewter City e sua primeira Insígnia.
+Você começa na Cidade de Pallet. O Professor Carvalho pediu a você e ao Blue para tentarem a vaga de Líder do Ginásio de Viridian, e o caminho até lá passa pela Floresta de Viridian até a Cidade de Pewter e sua primeira Insígnia.
 
-**Missão principal neste capítulo:** escolha seu inicial, chegue a Viridian City, leve o Oak's Parcel de volta a Pallet Town, derrote Blue na Rota 22, atravesse a Viridian Forest e depois conquiste a **Insígnia da Rocha** com Brock em Pewter City.
+**Missão principal neste capítulo:** escolha seu inicial, chegue à Cidade de Viridian, leve a Encomenda do Carvalho de volta à Cidade de Pallet, derrote Blue na Rota 22, atravesse a Floresta de Viridian e depois conquiste a **Insígnia da Rocha** com Brock na Cidade de Pewter.
 
-Três coisas neste capítulo podem ser perdidas para sempre, então faça-as antes de seguir em frente: os presentes de despedida de Pallet Town (antes de entrar em Viridian), os alunos de intercâmbio da Academia de Viridian (antes de sair de Viridian para o norte; o desafio na verdade não pode ser iniciado em um jogo normal, veja a missão) e Bruno da Elite dos Quatro no Centro Pokémon de Pewter (antes de Mt. Moon).
+Três coisas neste capítulo podem ser perdidas para sempre, então faça-as antes de seguir em frente: os presentes de despedida da Cidade de Pallet (antes de entrar em Viridian), os alunos de intercâmbio da Academia de Viridian (antes de sair de Viridian para o norte; o desafio na verdade não pode ser iniciado em um jogo normal, veja a missão) e Bruno da Elite dos Quatro no Centro Pokémon de Pewter (antes do Monte Moon).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Pallet Town.** Escolha seu inicial no laboratório do Professor Oak. Depois fale com a Mãe em casa (ela dá os Running Shoes) e pegue o Town Map com a Daisy antes de sair da cidade. Cada inicial tem um presente de despedida esperando na cidade: Pikachu com o homem do Eevee, Charmander com o homem junto à cerca sul, Bulbasaur com o Poliwag na sua própria cozinha.
+**Cidade de Pallet.** Escolha seu inicial no laboratório do Professor Carvalho. Depois fale com a Mãe em casa (ela dá os Tênis de Corrida) e pegue o Mapa com a Daisy antes de sair da cidade. Cada inicial tem um presente de despedida esperando na cidade: Pikachu com o homem do Eevee, Charmander com o homem junto à cerca sul, Bulbasaur com o Poliwag na sua própria cozinha.
 """
 unlocks = ["q-0001"]
-evidence = "guide/01-pallet-to-pewter.md#pallet-town-presentes-de-despedida-um-por-inicial-antes-de-viridian; script files 733, 736, 738, 842 (inicial, Running Shoes, Town Map, scripts dos NPCs de presente)"
+evidence = "guide/01-pallet-to-pewter.md#cidade-de-pallet-presentes-de-despedida-um-por-inicial-antes-de-viridian; script files 733, 736, 738, 842 (inicial, Tênis de Corrida, Mapa, scripts dos NPCs de presente)"
 
 [[steps]]
 id = "s02"
@@ -33,7 +33,7 @@ evidence = "script file 168 (cena de tutorial da Rota 1 ativa as flags das miss�
 id = "s03"
 main = true
 text = """
-**Viridian City.** Entrar vindo da Rota 1 toca a cena do Blue ao lado do Centro Pokémon: ele entrega o número dele e parte para o Indigo Plateau. **Isso encerra os presentes de despedida de Pallet Town para sempre.** A partir daqui a cidade é sua. A missão do ladrão do seu inicial, o quiz do futuro professor (Exp. Share) e a Academia Pokémon estão abertos agora (mas o desafio dos alunos de intercâmbio não pode ser iniciado, veja a missão).
+**Cidade de Viridian.** Entrar vindo da Rota 1 toca a cena do Blue ao lado do Centro Pokémon: ele entrega o número dele e parte para o Planalto Índigo. **Isso encerra os presentes de despedida da Cidade de Pallet para sempre.** A partir daqui a cidade é sua. A missão do ladrão do seu inicial, o quiz do futuro professor (Partilha Exp.) e a Academia Pokémon estão abertos agora (mas o desafio dos alunos de intercâmbio não pode ser iniciado, veja a missão).
 """
 closes = ["q-0001"]
 unlocks = ["q-0002", "q-0003", "q-0004", "q-0005", "q-0008"]
@@ -43,9 +43,9 @@ evidence = "script file 739 (coord script 14 no único caminho para a cidade; ce
 id = "s04"
 main = true
 text = """
-**A encomenda.** O atendente na Loja Pokémon de Viridian pede para você levar uma encomenda vinda de Johto para o Professor Oak. Leve-a de volta a Pallet Town; Oak agradece com uma Apricorn Box. Você precisa dessa caixa para sair de Viridian para o norte.
+**A encomenda.** O atendente na Loja Pokémon de Viridian pede para você levar uma encomenda vinda de Johto para o Professor Carvalho. Leve-a de volta à Cidade de Pallet; Oak agradece com uma Caixa de Bolotas. Você precisa dessa caixa para sair de Viridian para o norte.
 """
-evidence = "script file 740 (atendente entrega item 484 Oak's Parcel, L134-L182), 738 L1536-L1677 (Oak pega a encomenda, entrega item 468 Apricorn Box); 739 coord script 16 (saída norte de Viridian: sem Apricorn Box -> barrado, L3453/L4965). Testador disse que uma cena do Mew toca na viagem: NÃO ENCONTRADO. As únicas cenas de Mew na Rota 1 (168 scripts 6 e 16) pertencem à caçada tardia do Mew (var 0x409C = 11) e não fazem parte desta viagem."
+evidence = "script file 740 (atendente entrega item 484 Encomenda do Carvalho, L134-L182), 738 L1536-L1677 (Oak pega a encomenda, entrega item 468 Caixa de Bolotas); 739 coord script 16 (saída norte de Viridian: sem Caixa de Bolotas -> barrado, L3453/L4965). Testador disse que uma cena do Mew toca na viagem: NÃO ENCONTRADO. As únicas cenas de Mew na Rota 1 (168 scripts 6 e 16) pertencem à caçada tardia do Mew (var 0x409C = 11) e não fazem parte desta viagem."
 
 [[steps]]
 id = "s05"
@@ -59,16 +59,16 @@ evidence = "script file 212 (script 6: Blue L478-L529, define 0x4076=1); 739 coo
 id = "s06"
 main = true
 text = """
-**Saindo de Viridian para o norte.** Com a encomenda entregue e Blue derrotado, a estrada para o norte se abre. **Isso encerra os alunos de intercâmbio da Academia** (Steven e Cynthia deixam a sala de aula). Siga para o norte até a Rota 2: falsos policiais bloqueiam a estrada para Pewter, então entre pela guarita para a Viridian Forest.
+**Saindo de Viridian para o norte.** Com a encomenda entregue e Blue derrotado, a estrada para o norte se abre. **Isso encerra os alunos de intercâmbio da Academia** (Steven e Cynthia deixam a sala de aula). Siga para o norte até a Rota 2: falsos policiais bloqueiam a estrada para Pewter, então entre pela guarita para a Floresta de Viridian.
 """
 closes = ["q-0008"]
-evidence = "script file 212 L1880-L1947 (evento do Blue, com Apricorn Box na mochila) e 738 L1651-L1655 (encomenda, se Blue já foi feito) ambos ativam flags 1057 e 1244 (alunos foram embora), o que vier por último; 739 coord script 16 exige var 0x4076 = 1 e item 468 para passar. Polícia da Rota 2: objetos da zona 10 em 1050-1051,193 (flag de ocultação 1873, veja capítulo 5)."
+evidence = "script file 212 L1880-L1947 (evento do Blue, com Caixa de Bolotas na mochila) e 738 L1651-L1655 (encomenda, se Blue já foi feito) ambos ativam flags 1057 e 1244 (alunos foram embora), o que vier por último; 739 coord script 16 exige var 0x4076 = 1 e item 468 para passar. Polícia da Rota 2: objetos da zona 10 em 1050-1051,193 (flag de ocultação 1873, veja capítulo 5)."
 
 [[steps]]
 id = "s07"
 main = false
 text = """
-**Viridian Forest, ponta sul.** O homem na guarita sul oferece $20.000 para trazer de volta seu Snubbull fujão; o Snubbull está brincando com um Pidgey no meio da floresta. A mulher do jardim de flores no lado leste dá 2 Honey por espantar o bando de Spearow, e a árvore de Honey no sudoeste permite espalhá-lo para atrair um Pokémon Inseto conforme o dia da semana.
+**Floresta de Viridian, ponta sul.** O homem na guarita sul oferece $20.000 para trazer de volta seu Snubbull fujão; o Snubbull está brincando com um Pidgey no meio da floresta. A mulher do jardim de flores no lado leste dá 2 Meis por espantar o bando de Spearow, e a árvore de Mel no sudoeste permite espalhá-lo para atrair um Pokémon Inseto conforme o dia da semana.
 """
 unlocks = ["q-0013", "q-0014", "q-0016"]
 evidence = "guide/01-pallet-to-pewter.md fontes q-0013, q-0014, q-0016 (script file 173 guarita, 115 scripts da floresta 11-16). q-0014 fecha na Insígnia do Vulcão (Cinnabar, um capítulo posterior)."
@@ -94,33 +94,33 @@ evidence = "script file 741 (coord script 8 em 5,7 exige var 0x40AF = 1; cena L1
 id = "s10"
 main = true
 text = """
-**Saída norte da floresta.** Depois da guarita, a Rota 2 continua para o norte rumo a Pewter. Um Charmander fraco (iniciais de Pikachu) ou uma Nidoran♀ abandonada com um homem que a quer (outros iniciais) esperam logo do lado de fora da saída. Ambos exigem algo de Pewter City primeiro: iniciais de Pikachu precisam ouvir um Treinador no Centro Pokémon de Pewter se gabando de seu Charmander "lixo"; os outros precisam de uma Friend Ball, que o Treinador de aquecimento em Pewter dá após você derrotá-lo.
+**Saída norte da floresta.** Depois da guarita, a Rota 2 continua para o norte rumo a Pewter. Um Charmander fraco (iniciais de Pikachu) ou uma Nidoran♀ abandonada com um homem que a quer (outros iniciais) esperam logo do lado de fora da saída. Ambos exigem algo da Cidade de Pewter primeiro: iniciais de Pikachu precisam ouvir um Treinador no Centro Pokémon de Pewter se gabando de seu Charmander "lixo"; os outros precisam de uma Bola Amizade, que o Treinador de aquecimento em Pewter dá após você derrotá-lo.
 """
 unlocks = ["q-0010", "q-0011"]
-evidence = "script file 170 (scripts 3-5; Charmander precisa do Treinador do Centro Pokémon de Pewter, 751 L430; homem da Nidoran♀ precisa do item 497 Friend Ball), 748 L1582-L1641 (Treinador de aquecimento 124 dá Friend Ball x2). Verificação de posição: o nome do mapa é apenas 'Route 2'; esses NPCs ficam no canto noroeste da zona que o guia chama de Rota 2 Leste (1026-1032,133-136), fora da porta da guarita norte de Viridian Forest em 1028,138. O título foi corrigido de 'Route 2 East'."
+evidence = "script file 170 (scripts 3-5; Charmander precisa do Treinador do Centro Pokémon de Pewter, 751 L430; homem da Nidoran♀ precisa do item 497 Bolas Amizade), 748 L1582-L1641 (Treinador de aquecimento 124 dá Bola Amizade x2). Verificação de posição: o nome do mapa é apenas 'Route 2'; esses NPCs ficam no canto noroeste da zona que o guia chama de Rota 2 Leste (1026-1032,133-136), fora da porta da guarita norte da Floresta de Viridian em 1028,138. O título foi corrigido de 'Route 2 East'."
 
 [[steps]]
 id = "s11"
 main = true
 text = """
-**Pewter City.** Dê uma olhada antes do Ginásio: o jardim de flores da Anemone na colina (Sitrus Berries para a Hard Stone do montanhista e a TM69 do homem do Sudowoodo), a casinha no sudoeste para Apricorn Balls e o Centro Pokémon, onde Bruno da Elite dos Quatro luta com você uma vez. **Blue embosca você no caminho entre o Centro Pokémon e o Ginásio**; derrote-o (uma cena posterior em Mt. Moon precisa dele). O Museu de Ciência tem Steven, outro companheiro que você vai precisar em Mt. Moon.
+**Cidade de Pewter.** Dê uma olhada antes do Ginásio: o jardim de flores da Anemone na colina (Frutas Sitrus para a Pedra Dura do montanhista e a MT69 do homem do Sudowoodo), a casinha no sudoeste para bolas de Bolota e o Centro Pokémon, onde Bruno da Elite dos Quatro luta com você uma vez. **Blue embosca você no caminho entre o Centro Pokémon e o Ginásio**; derrote-o (uma cena posterior no Monte Moon precisa dele). O Museu de Ciência tem Steven, outro companheiro que você vai precisar no Monte Moon.
 """
 unlocks = ["q-0023", "q-0018", "q-0024", "q-0025"]
-evidence = "script files 748 (Anemone, montanhista, homem do Sudowoodo, gatilho por passo do Blue 1045,96-98 -> var 0x407B), 754 (artesão de Apricorn Balls), 751 (Bruno, script 8 L612); Steven: 753/133 conforme notas de q-0029."
+evidence = "script files 748 (Anemone, montanhista, homem do Sudowoodo, gatilho por passo do Blue 1045,96-98 -> var 0x407B), 754 (artesão de bolas de Bolota), 751 (Bruno, script 8 L612); Steven: 753/133 conforme notas de q-0029."
 
 [[steps]]
 id = "s12"
 main = true
 text = """
-**O Ginásio de Pewter.** Brock vive saindo. Siga-o do Ginásio até a casa nordeste, depois ao museu (responda aos quizzes dos irmãos), depois ao jardim da Anemone, e ele finalmente batalha com você de volta no Ginásio. Ganhe a **Insígnia da Rocha**, 5 TM39 Rock Tomb e o número de Brock. Com a insígnia você pode usar Rock Smash.
+**O Ginásio de Pewter.** Brock vive saindo. Siga-o do Ginásio até a casa nordeste, depois ao museu (responda aos quizzes dos irmãos), depois ao jardim da Anemone, e ele finalmente batalha com você de volta no Ginásio. Ganhe a **Insígnia da Rocha**, 5 MT39 Tumba de Rochas e o número de Brock. Com a insígnia você pode usar Esmagamento de Pedras.
 """
 unlocks = ["q-0367"]
-evidence = "guide/01..02 q-0023; script files 750, 753, 754, 748. Movimentos de campo: guide/13 'Movimentos de campo: de qual Insígnia cada um precisa' (Rock Smash = Insígnia da Rocha)."
+evidence = "guide/01..02 q-0023; script files 750, 753, 754, 748. Movimentos de campo: guide/13 'Movimentos de campo: de qual Insígnia cada um precisa' (Esmagamento de Pedras = Insígnia da Rocha)."
 
 [[quests]]
 id = "q-0001"
 missable = true
-available_note = "Fecha para sempre no momento em que você entra em Viridian City."
+available_note = "Fecha para sempre no momento em que você entra na Cidade de Viridian."
 
 [[quests]]
 id = "q-0002"
@@ -137,7 +137,7 @@ id = "q-0005"
 [[quests]]
 id = "q-0008"
 missable = true
-available_note = "Não pode ser iniciada em um jogo novo normal (suspeita de bug da hack): o professor só oferece o desafio em um estado de jogo que a introdução no laboratório do Professor Oak desliga para sempre, então ele apenas se despede de Steven e Cynthia. Verificado no código do jogo e no emulador."
+available_note = "Não pode ser iniciada em um jogo novo normal (suspeita de bug da hack): o professor só oferece o desafio em um estado de jogo que a introdução no laboratório do Professor Carvalho desliga para sempre, então ele apenas se despede de Steven e Cynthia. Verificado no código do jogo e no emulador."
 
 [[quests]]
 id = "q-0013"
@@ -156,7 +156,7 @@ id = "q-0017"
 [[quests]]
 id = "q-0010"
 missable = true
-available_note = "Fecha quando você conquista a Insígnia da Cascata em Cerulean City."
+available_note = "Fecha quando você conquista a Insígnia da Cascata na Cidade de Cerulean."
 
 [[quests]]
 id = "q-0011"
@@ -170,13 +170,13 @@ id = "q-0018"
 [[quests]]
 id = "q-0024"
 missable = true
-available_note = "Iniciais de Pikachu encontram o artesão de Apricorn Balls aqui desde o início. Com outros iniciais ele só se muda para cá depois que você salva Nidoran♀ na Rota 2."
+available_note = "Iniciais de Pikachu encontram o artesão de bolas de Bolota aqui desde o início. Com outros iniciais ele só se muda para cá depois que você salva Nidoran♀ na Rota 2."
 
 [[quests]]
 id = "q-0025"
 missable = true
-available_note = "Uma tentativa apenas, e ele vai embora assim que a história do bloqueio de Mt. Moon termina (Capítulo 2)."
+available_note = "Uma tentativa apenas, e ele vai embora assim que a história do bloqueio do Monte Moon termina (Capítulo 2)."
 
 [[quests]]
 id = "q-0367"
-available_note = "Uma referência para o jogo inteiro: de qual Insígnia cada movimento de campo (Rock Smash, Cut, Strength, Surf, Fly, Whirlpool, Waterfall, Rock Climb) precisa. Nesta hack você não precisa de um Pokémon que conheça o golpe."
+available_note = "Uma referência para o jogo inteiro: de qual Insígnia cada golpe de campo (Esmagamento de Pedras, Cortar, Força, Surfar, Voar, Redemoinho, Cachoeira, Escalada) precisa. Nesta hack você não precisa de um Pokémon que conheça o golpe."

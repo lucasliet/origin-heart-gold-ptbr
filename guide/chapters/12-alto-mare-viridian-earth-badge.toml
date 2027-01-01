@@ -1,15 +1,15 @@
 id = "ch12-alto-mare-viridian-earth-badge"
 order = 12
 title = "Capítulo 12: As Ilhas Alto Mare, o Ginásio de Viridian e a Insígnia da Terra"
-summary = "O desafio da Vovó Mae em Two Island reabre o Ginásio de Viridian; a Insígnia da Terra do Giovanni é a última Insígnia de Kanto."
+summary = "O desafio da Vó Mae na Ilha Dois reabre o Ginásio de Viridian; a Insígnia da Terra do Giovanni é a última Insígnia de Kanto."
 kind = "story"
-hidden_items = ["Alto Mare Waters"]
+hidden_items = ["Águas de Alto Mare"]
 intro = """
-Sabrina enviou você às Ilhas Alto Mare. O motivo é simples: **o Ginásio de Viridian fica fechado até você passar no desafio da Vovó Mae em Two Island**, e a Insígnia da Terra é a última Insígnia de Kanto necessária para o portão de Victory Road.
+Sabrina enviou você às Ilhas Alto Mare. O motivo é simples: **o Ginásio de Viridian fica fechado até você passar no desafio da Vó Mae na Ilha Dois**, e a Insígnia da Terra é a última Insígnia de Kanto necessária para o portão da Estrada da Vitória.
 
-**Missão principal neste capítulo:** pegue o navio de Vermilion para as Ilhas Alto Mare, encontre um parceiro para o desafio da Vovó Mae em Two Island (acaba sendo o Blue) e passe pelo teste de cinco etapas dela, depois volte a Viridian City e conquiste a **Insígnia da Terra** com Giovanni.
+**Missão principal neste capítulo:** pegue o navio de Vermilion para as Ilhas Alto Mare, encontre um parceiro para o desafio da Vó Mae na Ilha Dois (acaba sendo o Blue) e passe pelo teste de cinco etapas dela, depois volte à Cidade de Viridian e conquiste a **Insígnia da Terra** com Giovanni.
 
-A agência de viagens de Alto Mare, que navega para Four, Five, Six e Seven Island, está fechada para a "temporada de maré alta" até a rota marítima de Johto reabrir, e a questão dos motoqueiros de Three Island também só começa lá. Mas você não precisa esperar pelas balsas: One Island e Two Island estão abertas, e com Surf você pode navegar para **todas as ilhas** por conta própria (veja a etapa opcional sobre Four a Seven Island). A Peregrinação das Ilhas, a história da Island Cave e os motoqueiros vêm muito mais tarde.
+A agência de viagens de Alto Mare, que navega para as Ilhas Quatro, Cinco, Seis e Sete, está fechada para a "época de maré alta" até a rota marítima de Johto reabrir, e a questão dos motoqueiros da Ilha Três também só começa lá. Mas você não precisa esperar pelas balsas: Ilha Um e Ilha Dois estão abertas, e com Surfar você pode navegar para **todas as ilhas** por conta própria (veja a etapa opcional sobre as Ilhas Quatro a Sete). A Peregrinação das Ilhas, a história da Caverna da Ilha e os motoqueiros vêm muito mais tarde.
 
 A Insígnia da Terra também encerra o empréstimo do Pidgeot para iniciais de Pikachu.
 """
@@ -18,15 +18,15 @@ A Insígnia da Terra também encerra o empréstimo do Pidgeot para iniciais de P
 id = "s01"
 main = true
 text = """
-**O navio.** No Porto de Vermilion, mostre seu S.S. Ticket e pegue o navio até as Ilhas Alto Mare. Sabrina avisou que o porto está aberto novamente. **Salve antes de começar o desafio da Vovó Mae:** não dá para pausar no meio.
+**O navio.** No Porto de Vermilion, mostre seu Bilhete S.S. e pegue o navio até as Ilhas Alto Mare. Sabrina avisou que o porto está aberto novamente. **Salve antes de começar o desafio da Vó Mae:** não dá para pausar no meio.
 """
-evidence = "arquivo de script 826 script 3 @905-@1013 (Sabrina: 'O porto em Vermilion City está aberto de novo. Leve seu S.S. Ticket até lá'); arquivo 153/155 (menu de destino do navio 'Vermilion City / Alto Mare Islands'; Olivine City fica fechada até flag 2024, definida em Johto pela cena de Gold na Rota 39, 249 @4066). NÃO VERIFICADO: em qual ilha o navio atraca."
+evidence = "arquivo de script 826 script 3 @905-@1013 (Sabrina: 'O porto na Cidade de Vermilion está aberto de novo. Leve seu Bilhete S.S. até lá'); arquivo 153/155 (menu de destino do navio 'Vermilion City / Ilhas de Alto Mare'; a Cidade de Olivine fica fechada até flag 2024, definida em Johto pela cena de Gold na Rota 39, 249 @4066). NÃO VERIFICADO: em qual ilha o navio atraca."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Two Island: um parceiro para a Vovó Mae.** O salão da Vovó Mae fica atrás da porta nordeste de Two Island. A recepcionista só inicia o desafio para dois desafiantes, então convide o Treinador de Johto parado alguns passos ao sul da porta nordeste da Islander's House para entrar com você. Ele perdeu a coragem, mas **Blue** aparece ("O Ginásio de Viridian estava fechado...") e faz dupla com você.
+**Ilha Dois: um parceiro para a Vó Mae.** O salão da Vó Mae fica atrás da porta nordeste da Ilha Dois. A recepcionista só inicia o desafio para dois desafiantes, então convide o Treinador de Johto parado alguns passos ao sul da porta nordeste da Casa do Morador para entrar com você. Ele perdeu a coragem, mas **Blue** aparece ("O Ginásio de Viridian estava fechado...") e faz dupla com você.
 """
 unlocks = ["q-0134"]
 evidence = "guide/05 q-0134 (arquivo de script 734 script 3 L1508/L2497-L2962; var 0x40b0 = 2, flag 1105; arquivo 782 define 0x40b0)."
@@ -35,7 +35,7 @@ evidence = "guide/05 q-0134 (arquivo de script 734 script 3 L1508/L2497-L2962; v
 id = "s03"
 main = true
 text = """
-**O desafio dos golpes supremos da Vovó Mae.** Fale com a recepcionista com Blue ao seu lado: uma avaliação simples, um quiz de conhecimento de cinco perguntas, uma avaliação em duplas, uma batalha simples contra **Blue** e uma Batalha Múltipla com Blue contra Vovó Mae e Dana. As três últimas acontecem em sequência direta sem cura entre elas, então **cure antes de andar até o oponente das duplas**. Passe no desafio e Blue diz que vai para o Ginásio de Viridian. A Vovó Mae agora ensina Frenzy Plant, Blast Burn e Hydro Cannon para iniciais totalmente evoluídos, de graça.
+**O desafio dos golpes supremos da Vó Mae.** Fale com a recepcionista com Blue ao seu lado: uma avaliação simples, um quiz de conhecimento de cinco perguntas, uma avaliação em duplas, uma batalha simples contra **Blue** e uma Batalha Múltipla com Blue contra Vó Mae e Dana. As três últimas acontecem em sequência direta sem cura entre elas, então **cure antes de andar até o oponente das duplas**. Passe no desafio e Blue diz que vai para o Ginásio de Viridian. A Vó Mae agora ensina Planta Mortal, Queimadura Explosiva e Hidro Canhão para iniciais totalmente evoluídos, de graça.
 """
 unlocks = ["q-0151"]
 evidence = "guide/06 q-0151 (arquivo de script 782 scripts 5-10, 14; vars 0x40b0, 0x40ab; flag 1705 definida em L5318/L5370 após o desafio, que é o que o guarda da porta do Ginásio de Viridian checa, arquivo 741 script 2)."
@@ -44,33 +44,33 @@ evidence = "guide/06 q-0151 (arquivo de script 782 scripts 5-10, 14; vars 0x40b0
 id = "s04"
 main = false
 text = """
-**Também nas ilhas.** Em **Two Island**, a clínica da Fern tem um Chatot "doente" (leve um Chatot como seu primeiro Pokémon saudável), e o mercado tem uma barraca de trocas, um vendedor de tesouros e uma passageira do S.S. Anne que agradece se o navio não afundou. Em **One Island**, o compositor do Centro Pokémon quer um título para a música dele, o Island Restaurant serve refeições de batalha e a Alto Mare Library tem um quiz de lendas. Com Surf você também pode alcançar as **Alto Mare Waters**: um salva-vidas e o dono de um Charmander, e uma fã que batalha com você por uma Heart Scale.
+**Também nas ilhas.** Na **Ilha Dois**, a clínica da Fern tem um Chatot "doente" (leve um Chatot como seu primeiro Pokémon saudável), e o mercado tem uma barraca de trocas, um vendedor de tesouros e uma passageira do S.S. Anne que agradece se o navio não afundou. Na **Ilha Um**, o compositor do Centro Pokémon quer um título para a música dele, o Restaurante da Ilha serve refeições de batalha e a Biblioteca de Alto Mare tem um quiz de lendas. Com Surfar você também pode alcançar as **Águas de Alto Mare**: um salva-vidas e o dono de um Charmander, e uma fã que batalha com você por uma Escama de Coração.
 """
 unlocks = ["q-0152", "q-0135", "q-0153", "q-0154", "q-0146", "q-0148", "q-0150"]
-evidence = "guide/06 q-0152, q-0153, q-0154; guide/05 q-0135, q-0146, q-0148, q-0150 (arquivos de script 782, 734, 889, 845, 894, 244, 965, 963). A agência de viagens (arquivo 894 script 11) fica fechada enquanto flag 2024 está limpa. NÃO VERIFICADO: quando um Chatot fica disponível pela primeira vez. As Alto Mare Waters podem ser acessadas por Surf a partir de One Island (o mar é um único corpo d'água, veja s04b)."
+evidence = "guide/06 q-0152, q-0153, q-0154; guide/05 q-0135, q-0146, q-0148, q-0150 (arquivos de script 782, 734, 889, 845, 894, 244, 965, 963). A agência de viagens (arquivo 894 script 11) fica fechada enquanto flag 2024 está limpa. NÃO VERIFICADO: quando um Chatot fica disponível pela primeira vez. As Águas de Alto Mare podem ser acessadas por Surfar a partir da Ilha Um (o mar é um único corpo d'água, veja s04b)."
 
 [[steps]]
 id = "s04b"
 main = false
 text = """
-**Use Surf até Four, Five, Six e Seven Island.** As balsas da agência de viagens estão fechadas, mas você não precisa delas: com Surf (Insígnia do Arco-Íris) o mar aberto das Alto Mare Waters leva até a costa de cada ilha e, de lá, para dentro das cidades. Os extras sem condição de história podem ser feitos assim que você chegar aqui: a garota do **Ovo de Manaphy** nas Alto Mare Waters e o trajeto dela por Six, Five e Four Island; em **Four Island**, o comprador da Mystery Stone (**não** venda a pedra do Sr. Fuji) e os extras da Oficina de Pedras; em **Five Island**, a cena do trevo de quatro folhas (apenas enquanto um Treinador doente estiver lá, isto é, **antes** de você encontrar o examinador da Virtude no Ginásio de Viridian), o Snorlax faminto do monge e a mãe do Croagunk; em **Six Island**, as tarefas da Island Forest e o Crawdaunt ladrão de carteiras; em **Seven Island**, o golpe da pérola do Clamperl e o ladrão de lanches (um Alomomola primeiro na sua equipe); e mais alguns pequenos extras. A Peregrinação das Ilhas, a história da Island Cave e os motoqueiros de Three Island vêm muito depois.
+**Use Surfar até as Ilhas Quatro, Cinco, Seis e Sete.** As balsas da agência de viagens estão fechadas, mas você não precisa delas: com Surfar (Insígnia do Arco-Íris) o mar aberto das Águas de Alto Mare leva até a costa de cada ilha e, de lá, para dentro das cidades. Os extras sem condição de história podem ser feitos assim que você chegar aqui: a garota do **Ovo de Manaphy** nas Águas de Alto Mare e o trajeto dela pelas Ilhas Seis, Cinco e Quatro; na **Ilha Quatro**, o comprador da Pedra Misteriosa (**não** venda a pedra do Sr. Fuji) e os extras da Oficina de Pedras; na **Ilha Cinco**, a cena do trevo de quatro folhas (apenas enquanto um Treinador doente estiver lá, isto é, **antes** de você encontrar o examinador da Virtude no Ginásio de Viridian), o Snorlax faminto do monge e a mãe do Croagunk; na **Ilha Seis**, as tarefas da Floresta da Ilha e o Crawdaunt ladrão de carteiras; na **Ilha Sete**, o golpe da pérola do Clamperl e o ladrão de lanches (um Alomomola primeiro na sua equipe); e mais alguns pequenos extras. A Peregrinação das Ilhas, a história da Caverna da Ilha e os motoqueiros da Ilha Três vêm muito depois.
 """
 unlocks = ["q-0149", "q-0159", "q-0160", "q-0142", "q-0143", "q-0144", "q-0138", "q-0170", "q-0171", "q-0172", "q-0177"]
-evidence = "Emulador (ROM chinesa, harness DeSmuME, 2026-10-13; taxas de encontros selvagens zeradas em cópia de rascunho da ROM apenas para evitar lutas aleatórias): das Alto Mare Waters apenas com a Insígnia do Arco-Íris, flag 2024 limpa e var 0x408b = 1, Surf e caminhada alcançaram Four Island (mapa 162 na área da porta da Island Cave), Five Island (mapa 154, ao lado da porta da casa da balsa), Six Island (tile da porta da Island Forest) e Seven Island (entrou pela porta do Ritual Shrine no mapa 289). Estático: o mar é um único corpo d'água que toca a costa de cada ilha (grade de colisão da matriz de Alto Mare), e nenhum script das ilhas testa flag 2024; os scripts das balsas (arquivos 155, 845, 894) testam. Restrições por missão lidas nos scripts: arquivo 965 (cadeia do Manaphy flags 2203-2208 apenas), 861 (Four Island: apenas coords), 58 scripts 9, 14, 15, 18, 19 (sem var de história), 943 (script 13 garota do ovo; sem var de história), 870 scripts 19 e 12, 55 (Island Forest, apenas coords). O novo S.S. Anne dá a opção de Alto Mare apenas com a Insígnia do Pântano (arquivo 155 L133 CheckBadge 4). O trevo exige flag 1228 limpa, que o examinador da Virtude do Ginásio de Viridian define (guide/05 q-0142, arquivo 741 @1226)."
+evidence = "Emulador (ROM chinesa, harness DeSmuME, 2026-10-13; taxas de encontros selvagens zeradas em cópia de rascunho da ROM apenas para evitar lutas aleatórias): das Águas de Alto Mare apenas com a Insígnia do Arco-Íris, flag 2024 limpa e var 0x408b = 1, Surfar e caminhada alcançaram Ilha Quatro (mapa 162 na área da porta da Caverna da Ilha), Ilha Cinco (mapa 154, ao lado da porta da casa da balsa), Ilha Seis (tile da porta da Floresta da Ilha) e Ilha Sete (entrou pela porta do Santuário Ritual no mapa 289). Estático: o mar é um único corpo d'água que toca a costa de cada ilha (grade de colisão da matriz de Alto Mare), e nenhum script das ilhas testa flag 2024; os scripts das balsas (arquivos 155, 845, 894) testam. Restrições por missão lidas nos scripts: arquivo 965 (cadeia do Manaphy flags 2203-2208 apenas), 861 (Ilha Quatro: apenas coords), 58 scripts 9, 14, 15, 18, 19 (sem var de história), 943 (script 13 garota do ovo; sem var de história), 870 scripts 19 e 12, 55 (Floresta da Ilha, apenas coords). O novo S.S. Anne dá a opção de Alto Mare apenas com a Insígnia do Pântano (arquivo 155 L133 CheckBadge 4). O trevo exige flag 1228 limpa, que o examinador da Virtude do Ginásio de Viridian define (guide/05 q-0142, arquivo 741 @1226)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**De volta a Viridian City: o Ginásio de Viridian.** O Ginásio está aberto novamente. Fale com o homem logo após a entrada (olhe para ele diretamente pela frente): ele é o **examinador da Virtude**. Ajude Yellow, a garota parada com o tio e o Doduo dele logo ao sul da Loja Pokémon, a conseguir o primeiro Pokémon dela (você precisa de uma Poké Ball comum). Depois responda ao quiz da Sabedoria do segundo examinador, passe pelos treinadores da Habilidade e enfrente **Giovanni** pela **Insígnia da Terra**. **A Insígnia da Terra encerra o empréstimo do Pidgeot** para iniciais de Pikachu.
+**De volta à Cidade de Viridian: o Ginásio de Viridian.** O Ginásio está aberto novamente. Fale com o homem logo após a entrada (olhe para ele diretamente pela frente): ele é o **examinador da Virtude**. Ajude Yellow, a garota parada com o tio e o Doduo dele logo ao sul da Loja Pokémon, a conseguir o primeiro Pokémon dela (você precisa de uma Poké Bola comum). Depois responda ao quiz da Sabedoria do segundo examinador, passe pelos treinadores da Habilidade e enfrente **Giovanni** pela **Insígnia da Terra**. **A Insígnia da Terra encerra o empréstimo do Pidgeot** para iniciais de Pikachu.
 """
 unlocks = ["q-0006", "q-0007"]
 closes = ["q-0015", "q-0142"]
-evidence = "guide/01 q-0006, q-0007 (arquivos de script 739 script 11, 741 scripts 2, 6; GiveBadge 7 @2863 no arquivo 741). Arquivo 115 L2247: CheckBadge 7 (Terra) definida manda a mulher das flores para a fala de 'Spearow expulsos', então o pedido de empréstimo para (q-0015). Fecha q-0142: depois que você encontrar o examinador da Virtude, o Treinador doente em Five Island some e a cena do trevo normalmente não pode começar (guide/05 q-0142 Quem recebe / quando)."
+evidence = "guide/01 q-0006, q-0007 (arquivos de script 739 script 11, 741 scripts 2, 6; GiveBadge 7 @2863 no arquivo 741). Arquivo 115 L2247: CheckBadge 7 (Terra) definida manda a mulher das flores para a fala de 'Spearow expulsos', então o pedido de empréstimo para (q-0015). Fecha q-0142: depois que você encontrar o examinador da Virtude, o Treinador doente na Ilha Cinco some e a cena do trevo normalmente não pode começar (guide/05 q-0142 Quem recebe / quando)."
 
 [[quests]]
 id = "q-0134"
-available_note = "Apenas enquanto o desafio da Vovó Mae estiver esperando por um parceiro."
+available_note = "Apenas enquanto o desafio da Vó Mae estiver esperando por um parceiro."
 
 [[quests]]
 id = "q-0151"
@@ -96,22 +96,22 @@ id = "q-0146"
 
 [[quests]]
 id = "q-0148"
-available_note = "Exige Surf."
+available_note = "Exige Surfar."
 
 [[quests]]
 id = "q-0150"
-available_note = "A fã nas Alto Mare Waters exige Surf. O Treinador de Mt. Mortar na mesma entrada fica em Johto."
+available_note = "A fã nas Águas de Alto Mare exige Surfar. O Treinador do Monte Mortar na mesma entrada fica em Johto."
 
 [[quests]]
 id = "q-0149"
-available_note = "Exige Surf. A garota nas Alto Mare Waters inicia; você a segue para Six, Five e Four Island e volta."
+available_note = "Exige Surfar. A garota nas Águas de Alto Mare inicia; você a segue para as Ilhas Seis, Cinco e Quatro e volta."
 level_note = "Os caçadores de tesouros estão no Nv. 62-65."
 
 [[quests]]
 id = "q-0159"
 missable = true
 needs = ["q-0064"]
-available_note = "Exige Surf e a Mystery Stone do Sr. Fuji. Não a venda. Fecha com a Insígnia Ascendente."
+available_note = "Exige Surfar e a Pedra Misteriosa do Sr. Fuji. Não a venda. Fecha com a Insígnia Ascendente."
 
 [[quests]]
 id = "q-0160"
@@ -120,39 +120,39 @@ level_note = "O time do veterano do Garchomp está no Nv. 65."
 [[quests]]
 id = "q-0142"
 missable = true
-available_note = "Exige Surf. Apenas enquanto um Treinador doente estiver em Five Island: faça antes de encontrar o examinador da Virtude no Ginásio de Viridian."
+available_note = "Exige Surfar. Apenas enquanto um Treinador doente estiver na Ilha Cinco: faça antes de encontrar o examinador da Virtude no Ginásio de Viridian."
 
 [[quests]]
 id = "q-0143"
-available_note = "Traga 5 Lava Cookies, 5 Rare Candies e 5 Old Gateaux."
+available_note = "Traga 5 Biscoitos de Lava, 5 Doces Raros e 5 Doces Antigos."
 level_note = "O monge varrendo está no Nv. 88-89."
 
 [[quests]]
 id = "q-0144"
-available_note = "Traga Fresh Water."
+available_note = "Traga Água Fresca."
 
 [[quests]]
 id = "q-0138"
 missable = true
-available_note = "Faça estas antes da cena do Deus Meowth da Sorte no pós-jogo, que altera a Island Forest para sempre."
+available_note = "Faça estas antes da cena do Deus Meowth da Sorte no pós-jogo, que altera a Floresta da Ilha para sempre."
 
 [[quests]]
 id = "q-0170"
 missable = true
-available_note = "Exige Surf. Antes da mudança pós-jogo da Island Forest."
-level_note = "Sailor John está no Nv. 62-65."
+available_note = "Exige Surfar. Antes da mudança pós-jogo da Floresta da Ilha."
+level_note = "Marinheiro John está no Nv. 62-65."
 
 [[quests]]
 id = "q-0171"
-level_note = "Lady Mina está no Nv. 62-65."
+level_note = "Dama Mina está no Nv. 62-65."
 
 [[quests]]
 id = "q-0172"
-available_note = "Um Alomomola precisa ser seu primeiro Pokémon saudável (encontrado usando Surf na Rota 19)."
+available_note = "Um Alomomola precisa ser seu primeiro Pokémon saudável (encontrado usando Surfar na Rota 19)."
 
 [[quests]]
 id = "q-0177"
-available_note = "Uma entrada mista de pequenos extras em Two, Six e Seven Island; todos podem ser feitos agora."
+available_note = "Uma entrada mista de pequenos extras nas Ilhas Dois, Seis e Sete; todos podem ser feitos agora."
 
 [[quests]]
 id = "q-0006"

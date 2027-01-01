@@ -15,7 +15,6 @@ const sitemapExcluded = excludedPaths();
 const sitemapDates = lastmodByPath();
 /** A sitemap URL -> its path without the site and base ("/pokemon/cyndaquil/"). */
 const sitePath = (url) => "/" + new URL(url).pathname.slice(base.length);
-const DISCORD_URL = "https://discord.gg/sQY2udrQS";
 
 export default defineConfig({
   site: SITE_URL,
@@ -44,7 +43,6 @@ export default defineConfig({
       },
       social: [
         { icon: "github", label: "GitHub", href: REPO_URL },
-        { icon: "discord", label: "Discord", href: DISCORD_URL },
       ],
       routeMiddleware: "./src/routeData.ts",
       customCss: ["./src/styles/custom.css"],
@@ -105,21 +103,15 @@ export default defineConfig({
             { label: "Encontros de calendário", slug: "calendar" },
             { label: "Itens", link: "/items/" },
             { label: "Golpes", link: "/moves/" },
-            { label: "TMs e HMs", link: "/tms/" },
+            { label: "MTs e MOs", link: "/tms/" },
             { label: "Habilidades", link: "/abilities/" },
             { label: "Habilidades no mapa", slug: "overworld-abilities" },
             { label: "Mudanças de tipo", link: "/type-changes/" },
             { label: "Mudanças de atributos base", link: "/stat-changes/" },
-            { label: "Árvores de Apricorn", slug: "apricorn-trees" },
+            { label: "Árvores de Bolota", slug: "apricorn-trees" },
             { label: "Treinadores", link: "/trainers/" },
             { label: "Tutores de golpes", link: "/tutors/" },
             { label: "Fontes de referência", link: "/reference-sources/" },
-          ],
-        },
-        {
-          label: "Ajude",
-          items: [
-            { label: "Reportar problema ou contribuir", slug: "contribute" },
           ],
         },
       ],

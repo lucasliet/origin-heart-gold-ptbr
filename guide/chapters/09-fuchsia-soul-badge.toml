@@ -1,31 +1,31 @@
 id = "ch09-fuchsia-soul-badge"
 order = 9
-title = "Capítulo 9: Rota de Ciclismo, Fuchsia City e a Insígnia da Alma"
-summary = "A corrida com a Secret Potion pela Rota de Ciclismo, a prova ninja de Koga em Fuchsia e a Insígnia da Alma."
+title = "Capítulo 9: Ciclovia, Cidade de Fuchsia e a Insígnia da Alma"
+summary = "A corrida com a Poção Secreta pela Ciclovia, a prova ninja de Koga em Fuchsia e a Insígnia da Alma."
 kind = "story"
-hidden_items = ["Rota 17", "Fuchsia City", "Resort Zone"]
+hidden_items = ["Rota 17", "Cidade de Fuchsia", "Zona de Lazer"]
 intro = """
-Com a Insígnia do Arco-Íris no bolso, a loja de ervas na Rota 16 tem uma tarefa para você e a Rota de Ciclismo leva ao sul até Fuchsia City. Você precisa de uma **Bicycle** para a estrada (o Bike Voucher do Fã-Clube de Vermilion consegue uma em Cerulean).
+Com a Insígnia do Arco-Íris no bolso, a loja de ervas na Rota 16 tem uma tarefa para você e a Ciclovia leva ao sul até a Cidade de Fuchsia. Você precisa de uma **Bicicleta** para a estrada (o Vale Bicicleta do Fã-Clube de Vermilion consegue uma em Cerulean).
 
-**Missão principal neste capítulo:** entregue a Secret Potion ao Guarda da Safari Zone, depois em Fuchsia City passe pela prova de Koga (os falsos Kogas, o sino ninja na Floresta de Fuchsia, Blue e os Executivos) e conquiste a **Insígnia da Alma**. O **HM de Surf fica no chão na Floresta de Fuchsia**, então você o pega durante a prova de Koga. Conquistar a Insígnia da Alma também reabre a Rota 19 (a estrada marítima ao sul) e coloca Cynthia e Steven em Fuchsia.
+**Missão principal neste capítulo:** entregue a Poção Secreta ao Guarda da Zona do Safári, depois na Cidade de Fuchsia passe pela prova de Koga (os falsos Kogas, o sino ninja na Floresta de Fuchsia, Blue e os Executivos) e conquiste a **Insígnia da Alma**. A **MO de Surfar fica no chão na Floresta de Fuchsia**, então você o pega durante a prova de Koga. Conquistar a Insígnia da Alma também reabre a Rota 19 (a estrada marítima ao sul) e coloca Cynthia e Steven em Fuchsia.
 
-A maioria das missões secundárias aqui é **opcional, mas várias desaparecem para sempre quando Sabrina ri na Torre Pokémon (Capítulo 11)**: a Maratona de Batalha e sua White Flute, as batalhas de Cynthia e Steven em Fuchsia e Goh no estande do Tropius. Faça-as antes. Duas escolhas aqui não podem ser refeitas: o desfecho da poção decide se o Dragonair de Baoba vive, e o resgate de Taro depende de um Sim.
+A maioria das missões secundárias aqui é **opcional, mas várias desaparecem para sempre quando Sabrina ri na Torre Pokémon (Capítulo 11)**: a Maratona de Batalha e sua Flauta Branca, as batalhas de Cynthia e Steven em Fuchsia e Goh no estande do Tropius. Faça-as antes. Duas escolhas aqui não podem ser refeitas: o desfecho da poção decide se o Dragonair de Baoba vive, e o resgate de Taro depende de um Sim.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**A Secret Potion.** Saia de Celadon pelo portão oeste até a Rota 16. A senhora na guarita da loja de ervas só está lá desde a cena da Insígnia do Arco-Íris; ela dá uma **Secret Potion** para um Pokémon doente na Safari Zone de Fuchsia. Você tem uma chance: a poção precisa chegar ao Guarda da Safari Zone antes que o Dragonair se perca, e **derrotar dois ou mais dos motoqueiros da estrada faz você chegar tarde demais.**
+**A Poção Secreta.** Saia de Celadon pelo portão oeste até a Rota 16. A senhora na guarita da loja de ervas só está lá desde a cena da Insígnia do Arco-Íris; ela dá uma **Poção Secreta** para um Pokémon doente na Zona do Safári de Fuchsia. Você tem uma chance: a poção precisa chegar ao Guarda da Zona do Safári antes que o Dragonair se perca, e **derrotar dois ou mais dos motoqueiros da estrada faz você chegar tarde demais.**
 """
 unlocks = ["q-0083"]
-evidence = "guide/04 q-0083 (script files 207 script 5, 209 script 3 L1708-L2104, 211 script 5 L501-L1468, 805 L82). A herbalista é ocultada pela flag 1800, que a cena da Insígnia do Arco-Íris limpa (file 853 L3774 região); o desfecho é flag 1801 (ativada = Dragonair morre), decidido pelas 12 flags dos motoqueiros 1674-1682, 1687, 1692, 1693. O guarda da guarita na Rota de Ciclismo verifica a Bicycle."
+evidence = "guide/04 q-0083 (script files 207 script 5, 209 script 3 L1708-L2104, 211 script 5 L501-L1468, 805 L82). A herbalista é ocultada pela flag 1800, que a cena da Insígnia do Arco-Íris limpa (file 853 L3774 região); o desfecho é flag 1801 (ativada = Dragonair morre), decidido pelas 12 flags dos motoqueiros 1674-1682, 1687, 1692, 1693. O guarda da guarita na Ciclovia verifica a Bicicleta."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Rota de Ciclismo.** No topo da estrada um motoqueiro da Aliança da Velocidade de Kanto bloqueia você; com a poção na Mochila escolha forçar passagem e derrote o **Motoqueiro Eddie**. Depois desça para o sul e **evite os outros motoqueiros** (uma vitória tudo bem, duas estragam a entrega). Lá embaixo, na Rota 18, o chefe da gangue Paxton para você e batalha com você, então você entra na guarita da Rota 18 onde Baoba pega a poção. Depois Paxton pergunta se você quer entrar para a gangue ou enfrentá-la: entrar faz todos os doze motoqueiros contarem como derrotados, recusar três vezes exige derrotar todos os doze e depois enfrentar Paxton novamente em uma Batalha em Dupla.
+**Ciclovia.** No topo da estrada um motoqueiro da Aliança da Velocidade de Kanto bloqueia você; com a poção na Mochila escolha forçar passagem e derrote o **Motoqueiro Eddie**. Depois desça para o sul e **evite os outros motoqueiros** (uma vitória tudo bem, duas estragam a entrega). Lá embaixo, na Rota 18, o chefe da gangue Paxton para você e batalha com você, então você entra na guarita da Rota 18 onde Baoba pega a poção. Depois Paxton pergunta se você quer entrar para a gangue ou enfrentá-la: entrar faz todos os doze motoqueiros contarem como derrotados, recusar três vezes exige derrotar todos os doze e depois enfrentar Paxton novamente em uma Batalha em Dupla.
 """
 unlocks = ["q-0084"]
 evidence = "guide/04 q-0083, q-0084 (script files 209, 210 script 4 L820-L1735, 211). q-0084 exige que a poção seja entregue antes (a oferta de Paxton é script 4 do file 210, disponível após a entrega)."
@@ -43,25 +43,25 @@ evidence = "guide/04 q-0092 (script file 210 scripts 6, 9; disponível enquanto 
 id = "s04"
 main = true
 text = """
-**Fuchsia City e o Ginásio de Koga.** Fuchsia City tem várias coisas pequenas para fazer assim que você chega: o fã do tipo Pedra no Centro Pokémon, o trocador de Shards, o vendedor de Safari Balls, a casa da família de Baoba e **Goh junto à exposição do Tropius**. O assunto principal é o Ginásio de Koga no canto sudoeste. Uma cena perto do Ginásio mostra a Vovó Kin subornando Koga. Lá dentro, quatro falsos Kogas (um é Janine) levam ao Koga verdadeiro, que quer Blue e Green/Red com você antes de explicar o desafio: trazer de volta o **sino ninja** da Floresta de Fuchsia, a reserva no canto nordeste da cidade. O guarda deixa você entrar depois que Koga explica.
+**Cidade de Fuchsia e o Ginásio de Koga.** Cidade de Fuchsia tem várias coisas pequenas para fazer assim que você chega: o fã do tipo Pedra no Centro Pokémon, o trocador de Cacos, o vendedor de Bolas Safari, a casa da família de Baoba e **Goh junto à exposição do Tropius**. O assunto principal é o Ginásio de Koga no canto sudoeste. Uma cena perto do Ginásio mostra a Vovó Kin subornando Koga. Lá dentro, quatro falsos Kogas (um é Janine) levam ao Koga verdadeiro, que quer Blue e Green/Red com você antes de explicar o desafio: trazer de volta o **sino ninja** da Floresta de Fuchsia, a reserva no canto nordeste da cidade. O guarda deixa você entrar depois que Koga explica.
 """
 unlocks = ["q-0085", "q-0089", "q-0091"]
-evidence = "guide/04 q-0085, q-0089, q-0091 (script files 804, 806 scripts 2, 9, 14, 807, 810). Flag de ocultação de Goh 1683 só é ativada pela ocupação de Saffron (file 17 @12119), então ele fica lá desde a primeira visita; o desafio de Koga é explicado quando Blue, Green/Red e você estão no Ginásio (806 L1892-L1903 linha 'dois dos seus amigos também vieram a Fuchsia City pela Insígnia da Alma')."
+evidence = "guide/04 q-0085, q-0089, q-0091 (script files 804, 806 scripts 2, 9, 14, 807, 810). Flag de ocultação de Goh 1683 só é ativada pela ocupação de Saffron (file 17 @12119), então ele fica lá desde a primeira visita; o desafio de Koga é explicado quando Blue, Green/Red e você estão no Ginásio (806 L1892-L1903 linha 'dois dos seus amigos também vieram à Cidade de Fuchsia pela Insígnia da Alma')."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Floresta de Fuchsia e o sino ninja.** Blue e seu amigo pegam dois dos três caminhos; pegue o terceiro. Derrote os "Pássaros Maus" que cercam de Fearow, depois **Blue** pelo sino, depois **a batalha com o Venonat cansado de Koga e a luta contra o Executivo Maxie** (perder para Maxie não faz você desmaiar). **HM03 Surf fica no chão na floresta, pouco a nordeste da entrada**: pegue-o. Assim que a história do sino termina, os três discípulos de Koga, o Kangaskhan e uma Toxic Orb e Toxic Plate aparecem na floresta, e a casa dos guardas florestais no nordeste da cidade tem um guarda que quer ver um Golem.
+**Floresta de Fuchsia e o sino ninja.** Blue e seu amigo pegam dois dos três caminhos; pegue o terceiro. Derrote os "Aves Más" que cercam de Fearow, depois **Blue** pelo sino, depois **a batalha com o Venonat cansado de Koga e a luta contra o Executivo Maxie** (perder para Maxie não faz você desmaiar). **MO03 Surfar fica no chão na floresta, pouco a nordeste da entrada**: pegue-o. Assim que a história do sino termina, os três discípulos de Koga, o Kangaskhan e um Orbe Tóxico e Placa Venenosa aparecem na floresta, e a casa dos guardas florestais no nordeste da cidade tem um guarda que quer ver um Golem.
 """
 unlocks = ["q-0086", "q-0087", "q-0088"]
-evidence = "guide/04 q-0085 (script file 61 L2224-L7367 e a lista de itens: HM03 Surf é uma esfera de item na reserva de Fuchsia, site/src/data/items.json: a única fonte de HM03 no jogo, nenhum GiveItem 422 em nenhum script), q-0086, q-0087, q-0088 (61 scripts 6, 8, 9, 15, 17, 19; 810 script 6). Koga fica oculto durante a ocupação de Saffron, então o passo do Koga na missão de Taro precisa esperar se você ainda não tiver feito até lá."
+evidence = "guide/04 q-0085 (script file 61 L2224-L7367 e a lista de itens: MO03 Surfar é uma esfera de item na reserva de Fuchsia, site/src/data/items.json: a única fonte de MO03 no jogo, nenhum GiveItem 422 em nenhum script), q-0086, q-0087, q-0088 (61 scripts 6, 8, 9, 15, 17, 19; 810 script 6). Koga fica oculto durante a ocupação de Saffron, então o passo do Koga na missão de Taro precisa esperar se você ainda não tiver feito até lá."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**A Insígnia da Alma.** De volta ao Ginásio, enfrente **Koga** pela **Insígnia da Alma**, **TM36 Sludge Bomb** e o número dele. A cena da insígnia também **reabre a Rota 19** (a estrada marítima para Cinnabar, fechada por cinzas vulcânicas desde a Insígnia do Arco-Íris) e traz **Cynthia e Steven** para fora em Fuchsia para uma batalha cada.
+**A Insígnia da Alma.** De volta ao Ginásio, enfrente **Koga** pela **Insígnia da Alma**, **MT36 Bomba de Lodo** e o número dele. A cena da insígnia também **reabre a Rota 19** (a estrada marítima para Cinnabar, fechada por cinzas vulcânicas desde a Insígnia do Arco-Íris) e traz **Cynthia e Steven** para fora em Fuchsia para uma batalha cada.
 """
 unlocks = ["q-0090"]
 evidence = "script file 806 (GiveBadge 5 @407; L1977-L2011: SetFlag 1804, ClearFlag 1207 (Cynthia e Steven, q-0090), ClearFlag 1210 e SetVar 0x40ae = 1 (garoto da Rota 19, q-0121), SetFlag 1214/1222/1216/1590 (restaurante de Cinnabar e cena de Blaine, próximo capítulo)); file 853 L3174 fechou a Rota 19 na cena da Insígnia do Arco-Íris."
@@ -79,7 +79,7 @@ evidence = "guide/04 q-0093 (script files 203, 202, 201 script 28, 210 script 9;
 id = "s08"
 main = false
 text = """
-**Depois da maratona.** O dono do Dodrio em Fuchsia agora entrega a **White Flute**; Mack o mágico e o homem da carteira vazia aparecem nas pontas da Rota 15; a mulher na ponta norte da Rota 14 quer ver uma Chansey liderando sua equipe; e o membro da Liga que bloqueava Rota 13 -> Rota 14 sai da frente.
+**Depois da maratona.** O dono do Dodrio em Fuchsia agora entrega a **Flauta Branca**; Mack o mágico e o homem da carteira vazia aparecem nas pontas da Rota 15; a mulher na ponta norte da Rota 14 quer ver uma Chansey liderando sua equipe; e o membro da Liga que bloqueava Rota 13 -> Rota 14 sai da frente.
 """
 unlocks = ["q-0094", "q-0095", "q-0096"]
 evidence = "guide/04 q-0094 (file 804 scripts 20, 22; var 0x40db = 1 após a maratona, file 202 L3578), q-0095 (file 203 scripts 3, 18; flag de ocultação 1823, limpa quando a maratona termina, file 202 L974/L3446, ou é cancelada, 17 @12590), q-0096 (file 202 script 6)."
@@ -88,14 +88,14 @@ evidence = "guide/04 q-0094 (file 804 scripts 20, 22; var 0x40db = 1 após a mar
 id = "s09"
 main = false
 text = """
-**Com Surf na Mochila.** **Power Plant** na Rota 10: a porta fica do outro lado da água, então você precisa de Surf (e da Insígnia do Arco-Íris). Lá dentro há Zapdos, uma **luta estilo treinador no Nv. 90** com TM25 Thunder como único prêmio, e uma ecologista. **Rota 19**, agora aberta: um garoto com um Pikachu quer um Pidgeot para levantar ondas na praia sul (precisa de um Pidgeot liderando sua equipe e Surf).
+**Com Surfar na Mochila.** **Usina Elétrica** na Rota 10: a porta fica do outro lado da água, então você precisa de Surfar (e da Insígnia do Arco-Íris). Lá dentro há Zapdos, uma **luta estilo treinador no Nv. 90** com MT25 Trovão como único prêmio, e uma ecologista. **Rota 19**, agora aberta: um garoto com um Pikachu quer um Pidgeot para levantar ondas na praia sul (precisa de um Pidgeot liderando sua equipe e Surfar).
 """
 unlocks = ["q-0060", "q-0121"]
-evidence = "guide/03 q-0060 (script file 196 scripts 11-14: porta da Power Plant ~20 passos ao sul do Centro Pokémon da Rota 10; grade de colisão da zona 18 com água bloqueada isola a porta, conforme handoff do capítulo 7), guide/05 q-0121 (script file 954 scripts 4, 8; file 955). A verificação do movimento de campo Surf é Insígnia 3 (Arco-Íris), item HM03 apenas na reserva de Fuchsia."
+evidence = "guide/03 q-0060 (script file 196 scripts 11-14: porta da Usina Elétrica ~20 passos ao sul do Centro Pokémon da Rota 10; grade de colisão da zona 18 com água bloqueada isola a porta, conforme handoff do capítulo 7), guide/05 q-0121 (script file 954 scripts 4, 8; file 955). A verificação do movimento de campo Surfar é Insígnia 3 (Arco-Íris), item MO03 apenas na reserva de Fuchsia."
 
 [[quests]]
 id = "q-0083"
-available_note = "Chance única: derrotar dois ou mais motoqueiros da Rota de Ciclismo antes da entrega condena o Dragonair de Baoba. Precisa de uma Bicycle."
+available_note = "Chance única: derrotar dois ou mais motoqueiros da Ciclovia antes da entrega condena o Dragonair de Baoba. Precisa de uma Bicicleta."
 
 [[quests]]
 id = "q-0084"
@@ -156,9 +156,9 @@ available_note = "A Rota 14 só abre depois que a maratona termina ou é cancela
 
 [[quests]]
 id = "q-0060"
-available_note = "Precisa de Surf. A luta com Zapdos e a TM25 são opcionais; uma cadeia da Equipe Rocket aqui e a captura vêm bem mais tarde."
+available_note = "Precisa de Surfar. A luta com Zapdos e a MT25 são opcionais; uma cadeia da Equipe Rocket aqui e a captura vêm bem mais tarde."
 level_note = "Zapdos está no Nv. 90."
 
 [[quests]]
 id = "q-0121"
-available_note = "Precisa da Insígnia da Alma (Rota 19 reabre), Surf e um Pidgeot liderando sua equipe."
+available_note = "Precisa da Insígnia da Alma (Rota 19 reabre), Surfar e um Pidgeot liderando sua equipe."

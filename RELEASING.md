@@ -1,5 +1,10 @@
 # Releasing
 
+> **Versão em português.** A ROM em português é montada localmente e distribuída só como `.xdelta` contra a HeartGold (USA),
+> CRC32 `C180A0E9`. A release leva o `.xdelta`, o `README.txt` e o `latest.json` (`tag`, `file`, `size`, `sha1` e
+> `patched_sha1`); publicar dispara o `site.yml`, que confere esses valores e liga o aplicador em
+> https://lucasliet.github.io/origin-heart-gold-ptbr/patch/. O resto desta página descreve o processo do projeto em inglês.
+
 How a version (release candidate or final) goes out. Everything is done from the **developer account**
 (`originheartgold`): git over the `github-originheartgold` SSH alias, and the GitHub **web UI** for the release page.
 Do not use the `gh` CLI: it is logged in with a personal account.

@@ -1,13 +1,13 @@
 id = "ch24-cianwood-city-storm-badge"
 order = 24
-title = "Capítulo 24: Cianwood City, Cianwood Cave e a Insígnia da Tempestade"
-summary = "A Secret Potion para Amphy, Chuck na Cianwood Cave, o aparelho de Raikou na Rota 47 e a Insígnia da Tempestade."
+title = "Capítulo 24: Cidade de Cianwood, Caverna de Cianwood e a Insígnia da Tempestade"
+summary = "A Poção Secreta para Amphy, Chuck na Caverna de Cianwood, o aparelho de Raikou na Rota 47 e a Insígnia da Tempestade."
 kind = "story"
-hidden_items = ["Rota 40", "Frontier Access", "Rota 41", "Cianwood City", "Cianwood Cave", "Rota 47"]
+hidden_items = ["Rota 40", "Acesso à Fronteira", "Rota 41", "Cidade de Cianwood", "Caverna de Cianwood", "Rota 47"]
 intro = """
-Cianwood City fica do outro lado da água a sudoeste de Olivine, passando pelas Rotas 40 e 41. A Farmácia de lá tem o remédio para **Amphy**, e o Ginásio fica fechado até ela ser curada. Quando o Ginásio reabre, seu Líder, **Chuck**, está treinando em Cianwood Cave, e uma cena na Rota 47 do outro lado da caverna faz você enfrentar a Equipe Rocket ao lado de Gold.
+A Cidade de Cianwood fica do outro lado da água a sudoeste de Olivine, passando pelas Rotas 40 e 41. A Farmácia de lá tem o remédio para **Amphy**, e o Ginásio fica fechado até ela ser curada. Quando o Ginásio reabre, seu Líder, **Chuck**, está treinando na Caverna de Cianwood, e uma cena na Rota 47 do outro lado da caverna faz você enfrentar a Equipe Rocket ao lado de Gold.
 
-**Missão principal neste capítulo:** conseguir a Secret Potion na Farmácia de Cianwood, levá-la a Jasmine no topo do Farol de Olivine, encontrar e derrotar Chuck em Cianwood Cave, enfrentar Will, Karen e o aparelho de Raikou com Gold na Rota 47 e conquistar a **Insígnia da Tempestade** no Ginásio de Cianwood.
+**Missão principal neste capítulo:** conseguir a Poção Secreta na Farmácia de Cianwood, levá-la a Jasmine no topo do Farol de Olivine, encontrar e derrotar Chuck na Caverna de Cianwood, enfrentar Will, Karen e o aparelho de Raikou com Gold na Rota 47 e conquistar a **Insígnia da Tempestade** no Ginásio de Cianwood.
 
 **Antes de seguir para a Rota 42 (Capítulo 25):** a cena de Eusine, Suicune e Goh na praia de Cianwood (ela desaparece para sempre assim que a cena de Silver na Rota 42 acontece).
 """
@@ -16,12 +16,12 @@ Cianwood City fica do outro lado da água a sudoeste de Olivine, passando pelas 
 id = "s01"
 main = true
 text = """
-**Cianwood City e a Farmácia.** Chegue a Cianwood pela água (Surf, a partir da Insígnia do Arco-Íris). Vá à Farmácia logo a oeste do Centro Pokémon: **Gold e Crystal** estão lá dentro discutindo com o farmacêutico. Fale com Gold ou Crystal, não com o homem atrás do balcão; eles mostram seu Trainer Card de Campeão da Liga e você recebe a **Secret Potion**. Voe de volta até Jasmine no topo do Farol de Olivine e fale com ela ao lado de Amphy para ganhar a **TM91 Flash Cannon** e o telefone dela (Capítulo 23).
+**Cidade de Cianwood e a Farmácia.** Chegue a Cianwood pela água (Surfar, a partir da Insígnia do Arco-Íris). Vá à Farmácia logo a oeste do Centro Pokémon: **Gold e Crystal** estão lá dentro discutindo com o farmacêutico. Fale com Gold ou Crystal, não com o homem atrás do balcão; eles mostram seu Cartão de Treinador de Campeão da Liga e você recebe a **Poção Secreta**. Voe de volta até Jasmine no topo do Farol de Olivine e fale com ela ao lado de Amphy para ganhar a **MT91 Canhão de Flash** e o telefone dela (Capítulo 23).
 
-Enquanto estiver por aqui: um Rhydon que sabe Surf na Rota 40, o anfitrião do **Desafio das Whirl Islands** ao norte do Centro Pokémon (quatro ilhas de quiz e batalha na Rota 41), Ace Trainer Hans (Close Combat), uma garota pescando na costa leste (uma Lure Ball por um Max Elixir), casas com uma garota de Happiny, um Breloom e um Gligar, uma mulher no Centro Pokémon com um Tentacool extra e pequenos extras nas Rotas 40 e 41. Na Battle Frontier ao norte você ganha um Vs. Recorder grátis.
+Enquanto estiver por aqui: um Rhydon que sabe Surfar na Rota 40, o anfitrião do **Desafio das Ilhas Redemoinho** ao norte do Centro Pokémon (quatro ilhas de quiz e batalha na Rota 41), Treinador Ás Hans (Corpo-a-corpo), uma garota pescando na costa leste (uma Bola Isca por um Elixir Máximo), casas com uma garota de Happiny, um Breloom e um Gligar, uma mulher no Centro Pokémon com um Tentacool extra e pequenos extras nas Rotas 40 e 41. Na Fronteira de Batalha ao norte você ganha um Gravador VS grátis.
 """
 unlocks = ["q-0308", "q-0307", "q-0309", "q-0311", "q-0312", "q-0315", "q-0316", "q-0317", "q-0319", "q-0318"]
-evidence = "guide/11 q-0308 (Gold e Crystal na loja, da batalha do Farol até Amphy ser curada), q-0307, q-0309 (exige Surf; sempre que você puder chegar a Cianwood), q-0311, q-0312, q-0315, q-0316, q-0317, q-0319, q-0318 ('na prática indisponível': Yellow e Misty são ocultadas pela cena da Rota 39, guide/11 q-0318). Nenhum script nas Rotas 40 e 41, Cianwood City ou Frontier Access testa a variável da história de Johto (scripts 958, 959, 960, 872-878), então esses locais podem ser alcançados de Surf assim que você estiver em Olivine City; estão colocados aqui porque a história manda você para cá após o Farol."
+evidence = "guide/11 q-0308 (Gold e Crystal na loja, da batalha do Farol até Amphy ser curada), q-0307, q-0309 (exige Surfar; sempre que você puder chegar a Cianwood), q-0311, q-0312, q-0315, q-0316, q-0317, q-0319, q-0318 ('na prática indisponível': Yellow e Misty são ocultadas pela cena da Rota 39, guide/11 q-0318). Nenhum script nas Rotas 40 e 41, Cidade de Cianwood ou Acesso à Fronteira testa a variável da história de Johto (scripts 958, 959, 960, 872-878), então esses locais podem ser alcançados de Surfar assim que você estiver na Cidade de Olivine; estão colocados aqui porque a história manda você para cá após o Farol."
 
 [[steps]]
 id = "s02"
@@ -36,16 +36,16 @@ evidence = "guide/11 q-0310 (aparece depois que você cura Amphy; arquivo de scr
 id = "s03"
 main = true
 text = """
-**Cianwood Cave: Chuck.** Passe pelo portão na ponta oeste da cidade e siga o caminho da caverna passando por dois alunos de Chuck. Na área de treino a lição de postura dele toca, e então você enfrenta **Chuck** (seis Pokémon, Nv. 88-89). Vença e ele volta para o Ginásio, e a **Resort Zone** na Rota 48 abre.
+**Caverna de Cianwood: Chuck.** Passe pelo portão na ponta oeste da cidade e siga o caminho da caverna passando por dois alunos de Chuck. Na área de treino a lição de postura dele toca, e então você enfrenta **Chuck** (seis Pokémon, Nv. 88-89). Vença e ele volta para o Ginásio, e a **Zona de Lazer** na Rota 48 abre.
 """
 unlocks = ["q-0106", "q-0108", "q-0349"]
-evidence = "guide/11 q-0313 (Cianwood Cave arquivo 121: @1533 SetVar 0x4098 = 14, @1630 SetVar = 15); q-0349 (Rota 48 após a batalha de Cianwood Cave); guide/04 q-0106 (mochileiro da pousada da Resort Zone, arquivo 117), q-0108 ('aberto após a história do Ginásio de Cianwood', recepção do Pal Park, arquivo 809)."
+evidence = "guide/11 q-0313 (Caverna de Cianwood arquivo 121: @1533 SetVar 0x4098 = 14, @1630 SetVar = 15); q-0349 (Rota 48 após a batalha da Caverna de Cianwood); guide/04 q-0106 (mochileiro da pousada da Zona de Lazer, arquivo 117), q-0108 ('aberto após a história do Ginásio de Cianwood', recepção do Parque dos Amigos, arquivo 809)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Rota 47: Will, Karen e o aparelho de Raikou.** Ao sair para a Rota 47 do outro lado da caverna, Gold chama você: Will e Karen construíram um aparelho que atrai Raikou. Você e Gold enfrentam cinco batalhas seguidas **sem cura no meio**: duas Batalhas Múltiplas contra Recrutas, depois Will e Karen (Nv. 90), depois **Raikou** sob controle deles duas vezes. O Togetic de Gold esmaga o aparelho e Raikou foge. **Cure-se totalmente e leve bastante item de cura antes.** A cena também tira a multidão de turistas do **portão da Rota 42** do lado de Ecruteak, então a estrada para o leste fica aberta. Um homem ao pé da cachoeira na Rota 47 tem a história de um caçador ilegal de Qwilfish (você precisa de Waterfall).
+**Rota 47: Will, Karen e o aparelho de Raikou.** Ao sair para a Rota 47 do outro lado da caverna, Gold chama você: Will e Karen construíram um aparelho que atrai Raikou. Você e Gold enfrentam cinco batalhas seguidas **sem cura no meio**: duas Batalhas Múltiplas contra Recrutas, depois Will e Karen (Nv. 90), depois **Raikou** sob controle deles duas vezes. O Togetic de Gold esmaga o aparelho e Raikou foge. **Cure-se totalmente e leve bastante item de cura antes.** A cena também tira a multidão de turistas do **portão da Rota 42** do lado de Ecruteak, então a estrada para o leste fica aberta. Um homem ao pé da cachoeira na Rota 47 tem a história de um caçador ilegal de Qwilfish (você precisa de Cachoeira).
 """
 unlocks = ["q-0348", "q-0132", "q-0350", "q-0362"]
 evidence = "guide/12 q-0348 (arquivo de script 260: scripts 2 e 4, coord triggers em var 0x4098 = 15; cena termina com flags 2116 e 2185 e @4467 SetVar 0x4098 = 12), guide/05 q-0132 (arquivo 253 objetos 1-4 ocultos pela flag 2116, marcada pelo arquivo 260 @4455), q-0350."
@@ -54,7 +54,7 @@ evidence = "guide/12 q-0348 (arquivo de script 260: scripts 2 e 4, coord trigger
 id = "s05"
 main = true
 text = """
-**O Ginásio de Cianwood.** Chuck treina debaixo da cachoeira: gire o **guincho grande** na parede do fundo para pará-la (em toda visita), depois escolha "Vim pela Insígnia". É uma **Batalha em Dupla**, 4 contra 4, com 2 a 4 Pokémon na equipe. Ele pede tipos Lutador; o jogo verifica uma lista fixa de espécies banidas. Vença para ganhar a **Insígnia da Tempestade**, Macho Brace e o telefone dele. A esposa dele passa a ensinar Heal Bell.
+**O Ginásio de Cianwood.** Chuck treina debaixo da cachoeira: gire o **guincho grande** na parede do fundo para pará-la (em toda visita), depois escolha "Vim pela Insígnia". É uma **Batalha em Dupla**, 4 contra 4, com 2 a 4 Pokémon na equipe. Ele pede tipos Lutador; o jogo verifica uma lista fixa de espécies banidas. Vença para ganhar a **Insígnia da Tempestade**, Pulseira Macho e o telefone dele. A esposa dele passa a ensinar Sino Curativo.
 """
 unlocks = ["q-0314"]
 evidence = "guide/11 q-0314 (regras de Chuck; script do Ginásio de Cianwood). Ordem: o Ginásio exige Chuck de volta da caverna (q-0313); não depende da Rota 47 nem da Rota 42."
@@ -65,11 +65,11 @@ available_note = "Fale com Gold ou Crystal, não com o farmacêutico. Depois voe
 
 [[quests]]
 id = "q-0307"
-available_note = "Exige Surf."
+available_note = "Exige Surfar."
 
 [[quests]]
 id = "q-0309"
-available_note = "Exige Surf. Inscreva-se com o anfitrião antes de falar com os desafiantes das ilhas."
+available_note = "Exige Surfar. Inscreva-se com o anfitrião antes de falar com os desafiantes das ilhas."
 
 [[quests]]
 id = "q-0311"
@@ -86,7 +86,7 @@ available_note = "O presente de Tentacool exige exatamente um Pokémon na equipe
 
 [[quests]]
 id = "q-0317"
-available_note = "Deixe Swimmer Marina na Rota 41 para depois da entrega do Dragonair na Rota 18 (Capítulo 9)."
+available_note = "Deixe Nadadora♀ Marina na Rota 41 para depois da entrega do Dragonair na Rota 18 (Capítulo 9)."
 
 [[quests]]
 id = "q-0319"
@@ -124,11 +124,11 @@ id = "q-0132"
 
 [[quests]]
 id = "q-0350"
-available_note = "Exige Waterfall (Insígnia da Terra) para o Shady Guy acima da cachoeira."
+available_note = "Exige Cachoeira (Insígnia da Terra) para o Suspeito acima da cachoeira."
 
 [[quests]]
 id = "q-0362"
-available_note = "Um tópico misto: os extras da Rota 47 e da Rota 48 abrem aqui, o tutor de Earth Power da Rota 46 está aberto desde o Capítulo 16, as partes da Rota 45 e Dragon's Den pertencem ao Capítulo 27 e os pontos de foto vêm após o Hall da Fama final."
+available_note = "Um tópico misto: os extras da Rota 47 e da Rota 48 abrem aqui, o tutor de Poder da Terra da Rota 46 está aberto desde o Capítulo 16, as partes da Rota 45 e Toca do Dragão pertencem ao Capítulo 27 e os pontos de foto vêm após o Hall da Fama final."
 
 [[quests]]
 id = "q-0314"

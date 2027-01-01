@@ -84,7 +84,7 @@ try {
   assert.ok(await page.locator('.tag-postgame').count() > 0);
 
   // Old region URLs forward to the chapter that now holds the quest, anchor included.
-  await page.goto(new URL('guide/pallet-to-pewter/#viridian-forest-a-árvore-de-honey-pokémon-inseto-por-dia-da-semana', base).href, { waitUntil: 'networkidle' });
+  await page.goto(new URL('guide/pallet-to-pewter/#floresta-de-viridian-a-árvore-de-mel-pokémon-inseto-por-dia-da-semana', base).href, { waitUntil: 'networkidle' });
   await page.waitForURL(/ch\d\d-[a-z0-9-]+\/#viridian-forest-the-honey-tree/);
 
   // Mobile controls in both themes.

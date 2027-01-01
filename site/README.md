@@ -2,7 +2,19 @@
 
 The player website: the quest guide, Pokédex, locations, items, moves, trainers and move tutors,
 plus a PDF of the quest guide. Built with [Astro Starlight](https://starlight.astro.build) and
-published at https://originheartgold.github.io/ by `.github/workflows/site.yml` (see [Publishing](#publishing)).
+published at https://lucasliet.github.io/origin-heart-gold-ptbr/ by `.github/workflows/site.yml` (see [Publishing](#publishing)).
+
+### Portuguese names and texts
+
+`src/data/*.json` is exported from the English ROM and is never edited by hand for the language. `src/lib/data.ts` passes every
+file through `localizeData` (`src/lib/localize-data.mjs`), which applies `src/data/locale/pt-br.json`:
+
+- `maps`: English to Portuguese for places, species forms, items, abilities, moves and sentences. The `FIELDS` table in
+  `localize-data.mjs` says which field of each file uses which map.
+- `descriptions`, `gameSpelling` and `trainers`, by id: the game's own texts, from `work/translate/locales/pt-br/banks/`.
+
+Ids, slugs and links stay the same. The exported name is kept in `english`: item, move, ability and location pages show it, and
+the list searches match it. `tests/locale.test.mjs` compares the file with the game's text banks.
 
 ## Where the content comes from
 
@@ -13,7 +25,7 @@ published at https://originheartgold.github.io/ by `.github/workflows/site.yml` 
 | Room names ("Celadon Game Corner") | map data + `work/docs/place_names.json` | `work/tools/docs/places.py` |
 | PDF (`public/downloads/`, not committed) | `guide/*.md` | `work/tools/site/build_pdf.py` (Pandoc + Typst) |
 | Patch page data (`public/patch/`, not committed) | the newest GitHub release and its `latest.json` | the site workflow; `work/tools/site/patch_manifest.py` makes `latest.json` |
-| Home, About, Contribute, Patch pages | `src/content/docs/*.md(x)` | hand-written |
+| Home, About, Patch pages | `src/content/docs/*.md(x)` | hand-written |
 | Pokémon / location / item / move / trainer / tutor pages | `src/pages/**` (templates) | Astro, from `src/data` |
 
 ### Quest guide chapters
@@ -184,9 +196,9 @@ shared as patch files, `"github": false`, with a note instead of a release link)
 
 ### Search titles, structured data and discovery files
 
-- `src/lib/site-meta.ts`: site name, home title, the official statement, official links (GitHub, Discord) and the
+- `src/lib/site-meta.ts`: site name, home title, the official statement, official links (GitHub, and the base project's Discord in `llms.txt`) and the
   breadcrumbs (real section names). `src/routeData.ts` (Starlight route middleware) writes every page's `<title>`
-  ("<page> · Origin HeartGold English", shortened above 60 characters), Open Graph and Twitter tags, the social card,
+  ("<page> · Origin HeartGold PT-BR", shortened above 60 characters), Open Graph and Twitter tags, the social card,
   canonical rules (404: none and `noindex`; preview: points at production) and one JSON-LD block (Organization,
   WebSite, WebPage with BreadcrumbList; VideoGame on home, patch and changelog; FAQPage on the FAQ).
 - `src/lib/page-seo.ts`: unique titles and data-based descriptions for Pokémon, item, move, ability, location and
@@ -319,22 +331,12 @@ and compares it with the release README's SHA-1 (and with native `xdelta3 -d` wh
 The workflow builds on every push to `main` that touches `site/`, `guide/` or `work/tools/site/`, and on every published release,
 checks that the guide pages are in sync and that no link is broken, and deploys:
 
-- **The site, at the host root** https://originheartgold.github.io/ (`GUIDE_BASE=/`). The `deploy-root` job
-  force-pushes the build, as one orphan commit by `github-actions[bot]`, to the `main` branch of the user-site repo
-  `originheartgold/originheartgold.github.io`, which serves it with GitHub Pages (Deploy from a branch: main, / (root)).
-  It authenticates with a write deploy key on that repo whose private half is the Actions secret `PAGES_DEPLOY_KEY`
-  in this repo. The build adds a root `robots.txt` (allow all, a `Sitemap:` line; no `Disallow: /preview/`, the preview pages are `noindex`) and
-  `.nojekyll` (Jekyll would drop `_astro/`). The tester preview is under `/preview/`.
-- **Redirects at the old address** https://originheartgold.github.io/origin-heart-gold-EN-translation/, still this
-  repo's GitHub Pages (**Settings → Pages → Source: GitHub Actions**). `work/tools/site/redirect_site.py` turns the
-  build into a stub per page (canonical to the new URL, `noindex`, meta refresh and a `location.replace` that keeps
-  the query and `#anchor`), a `404.html` that sends any other old path to the same path at the root, and copies of
-  every non-HTML file (patch, PDF, patch tool, save editor files) so old download links keep working. The `deploy`
-  job publishes it only after `deploy-root` has pushed and the root answers, so the old address never points at an
-  empty site.
+- **GitHub Pages of this repository** https://lucasliet.github.io/origin-heart-gold-ptbr/ (`GUIDE_BASE=/origin-heart-gold-ptbr/`,
+  **Settings → Pages → Source: GitHub Actions**). The build downloads the newest release's `.xdelta` and checks it against
+  `latest.json`, so the patch page turns on by itself after a release.
 
 The repository URL comes from the repository; the site URL is set in the workflow (`site.config.mjs` holds the local
-fallbacks). The move and its checklist: `work/notes/root_site_move.md`.
+fallbacks).
 Search engine ownership tags (W-011): set the Actions variables `GUIDE_GOOGLE_VERIFICATION` (Search Console's
 HTML-tag `content`) and `GUIDE_BING_VERIFICATION` (Bing's `msvalidate.01` value); production builds then carry the
 `google-site-verification` and `msvalidate.01` meta tags on every page. Preview builds never do.
@@ -343,8 +345,8 @@ A local build with the production URLs, from the repository root (W-056):
 
 ```sh
 python3 work/tools/site/sync_guide.py
-cd site && GUIDE_SITE_URL=https://originheartgold.github.io GUIDE_BASE=/ \
-  GUIDE_REPO_URL=https://github.com/originheartgold/origin-heart-gold-EN-translation npm run build
+cd site && GUIDE_SITE_URL=https://lucasliet.github.io GUIDE_BASE=/origin-heart-gold-ptbr/ \
+  GUIDE_REPO_URL=https://github.com/lucasliet/origin-heart-gold-ptbr npm run build
 ```
 
 Add `GUIDE_PREVIEW=1 GUIDE_BASE=/preview/` for the tester preview. A git worktree has no `node_modules`: link both
@@ -353,8 +355,7 @@ installed in work/save-editor/node_modules":
 `ln -s <main checkout>/site/node_modules site/node_modules` and
 `ln -s <main checkout>/work/save-editor/node_modules work/save-editor/node_modules`.
 
-Bug reports, screenshots and edit suggestions arrive as GitHub issues through the forms in
-`.github/ISSUE_TEMPLATE/`; every page links to them with the page filled in.
+The project offers no support: issues are off, and no page links to a report form.
 
 ## Save editor and navigation
 

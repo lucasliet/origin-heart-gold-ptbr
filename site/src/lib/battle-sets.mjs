@@ -33,18 +33,21 @@ export function showdownAliases(name, baseNames) {
 
 /** Indexes the lazily loaded calc-data.json and battle-data.json. */
 export function createDex(calcData, battleData) {
-  const species = new Map(calcData.species.map(([id, name, baseId, types, stats, abilityIds, hiddenAbilityId]) =>
-    [id, { id, name, baseId, types, stats, abilityIds, hiddenAbilityId }]));
-  const moves = new Map(calcData.moves.map(([id, name, type, cat, power, priority, , , , hits]) =>
-    [id, { id, name, type, cat: cat === 'P' ? 'Physical' : cat === 'S' ? 'Special' : 'Status', power, priority, hits: hits || null }]));
-  const abilities = new Map(calcData.abilities.map(([id, name]) => [id, { id, name }]));
-  const items = new Map(calcData.items.filter(([, name]) => name && !/^\?+$/.test(name)).map(([id, name]) => [id, { id, name }]));
+  const named = (kind, records) => {
+    const labels = new Map(calcData.labels?.[kind]);
+    return new Map(records.map(record => [record.id, { ...record, name: labels.get(record.id) ?? record.name, english: record.name }]));
+  };
+  const species = named('species', calcData.species.map(([id, name, baseId, types, stats, abilityIds, hiddenAbilityId]) =>
+    ({ id, name, baseId, types, stats, abilityIds, hiddenAbilityId })));
+  const moves = named('moves', calcData.moves.map(([id, name, type, cat, power, priority, , , , hits]) =>
+    ({ id, name, type, cat: cat === 'P' ? 'Physical' : cat === 'S' ? 'Special' : 'Status', power, priority, hits: hits || null })));
+  const abilities = named('abilities', calcData.abilities.map(([id, name]) => ({ id, name })));
+  const items = named('items', calcData.items.filter(([, name]) => name && !/^\?+$/.test(name)).map(([id, name]) => ({ id, name })));
   const learnsets = battleData?.learnsets ?? {};
-  const baseNames = new Set([...species.values()].filter(s => s.id === s.baseId).map(s => s.name));
-  const index = (map, aliases = record => [record.name], all = false) => {
+  const baseNames = new Set([...species.values()].filter(s => s.id === s.baseId).map(s => s.english));
+  const index = (map, aliases = record => [record.name, record.english], all = false) => {
     const out = new Map();
-    for (const record of map.values()) for (const alias of aliases(record)) {
-      const key = normalizeName(alias);
+    for (const record of map.values()) for (const key of new Set(aliases(record).map(normalizeName))) {
       if (!key) continue;
       if (all) out.set(key, [...(out.get(key) ?? []), record.id]);
       else if (!out.has(key)) out.set(key, record.id);
@@ -53,9 +56,19 @@ export function createDex(calcData, battleData) {
   };
   return {
     species, moves, abilities, items, learnsets, evolutions: battleData?.evolutions ?? {},
-    speciesByName: index(species, record => showdownAliases(record.name, baseNames), true),
+    speciesByName: index(species, record => [record.name, ...showdownAliases(record.english, baseNames)], true),
     moveByName: index(moves), abilityByName: index(abilities), itemByName: index(items),
   };
+}
+
+/** The engine's notes and results name things in English; show the site's names instead. */
+export function localNames(dex) {
+  const names = new Map([dex.moves, dex.items, dex.abilities, dex.species].flatMap(map => [...map.values()])
+    .filter(record => record.english !== record.name).map(record => [record.english, record.name]));
+  if (!names.size) return text => text;
+  const escaped = [...names.keys()].sort((a, b) => b.length - a.length).map(name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const pattern = new RegExp(`(?<![\\p{L}\\p{N}])(?:${escaped.join('|')})(?![\\p{L}\\p{N}])`, 'gu');
+  return text => text.replace(pattern, name => names.get(name));
 }
 
 /** Level-up moves ([level, moveId] pairs) and other learnable moves; forms without a list use their base species'. */
@@ -107,10 +120,10 @@ const DRAWBACK = new Set(['Hyper Beam', 'Giga Impact', 'Blast Burn', 'Frenzy Pla
 // Variable-power moves with a predictable value: Return at maximum friendship.
 const FIXED_POWER = { Return: 102 };
 
-const movePower = move => FIXED_POWER[move.name] ?? (move.power > 0 ? move.power : 0);
+const movePower = move => FIXED_POWER[move.english ?? move.name] ?? (move.power > 0 ? move.power : 0);
 function moveScore(move, types) {
   const hits = Array.isArray(move.hits) ? (move.hits[0] === move.hits[1] ? move.hits[0] : 3) : 1;
-  return movePower(move) * hits * (types.includes(move.type) ? 1.5 : 1) * (DRAWBACK.has(move.name) ? 0.5 : 1);
+  return movePower(move) * hits * (types.includes(move.type) ? 1.5 : 1) * (DRAWBACK.has(move.english ?? move.name) ? 0.5 : 1);
 }
 /** Up to `max` damaging moves, strongest first (same-type moves get ×1.5), one per type before any repeats. */
 function strongest(dex, ids, types, max) {
@@ -136,7 +149,7 @@ export function suggestedMoves(dex, speciesId, level) {
     for (const [lv, move] of learnset(dex, id).levelUp) if (lv <= level && dex.moves.has(move)) levelUp.push(move);
   }
   // Ditto: Transform is the whole point; a TM attack would misrepresent it.
-  if (levelUp.length && levelUp.every(id => dex.moves.get(id).name === 'Transform')) return [levelUp[0]];
+  if (levelUp.length && levelUp.every(id => dex.moves.get(id).english === 'Transform')) return [levelUp[0]];
   let moves = strongest(dex, levelUp, types, 4);
   if (moves.length < 2) moves = [...moves, ...strongest(dex, learnableMoves(dex, speciesId).filter(id => !moves.includes(id)), types, 4 - moves.length)];
   if (moves.length) return moves;
@@ -236,17 +249,17 @@ export function cleanFoeEdit(base, edit) {
 /** One set as Showdown text, using the hack's English names. */
 export function exportShowdown(dex, speciesId, resolved) {
   const set = resolved.calc;
-  const name = dex.species.get(speciesId)?.name ?? `Pokémon #${speciesId}`;
-  const item = set.itemId ? dex.items.get(set.itemId)?.name : null;
+  const name = dex.species.get(speciesId)?.english ?? `Pokémon #${speciesId}`;
+  const item = set.itemId ? dex.items.get(set.itemId)?.english : null;
   const lines = [`${name}${item ? ` @ ${item}` : ''}`];
-  if (set.abilityId) lines.push(`Ability: ${dex.abilities.get(set.abilityId)?.name ?? ''}`);
+  if (set.abilityId) lines.push(`Ability: ${dex.abilities.get(set.abilityId)?.english ?? ''}`);
   lines.push(`Level: ${set.level}`);
   const evs = STATS.filter(stat => set.evs[stat]).map(stat => `${set.evs[stat]} ${STAT_LABELS[stat]}`);
   if (evs.length) lines.push(`EVs: ${evs.join(' / ')}`);
   lines.push(`${set.nature ?? 'Hardy'} Nature`);
   const ivs = STATS.filter(stat => set.ivs[stat] !== 31).map(stat => `${set.ivs[stat]} ${STAT_LABELS[stat]}`);
   if (ivs.length) lines.push(`IVs: ${ivs.join(' / ')}`);
-  for (const id of set.moveIds) lines.push(`- ${dex.moves.get(id)?.name ?? `Move #${id}`}`);
+  for (const id of set.moveIds) lines.push(`- ${dex.moves.get(id)?.english ?? `Move #${id}`}`);
   return lines.join('\n');
 }
 

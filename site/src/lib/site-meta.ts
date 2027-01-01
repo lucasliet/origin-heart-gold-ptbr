@@ -3,6 +3,7 @@
 import { REPO_URL, SITE_URL } from '../../site.config.mjs';
 import releasesJson from '../data/releases.json';
 import contributorsJson from '../data/contributors.json';
+import { readPatchManifest, resolveReleases } from './latest-release.mjs';
 
 export const SITE_NAME = 'Origin HeartGold PT-BR';
 export const HOME_TITLE = 'Pokémon Origin HeartGold — Patch PT-BR e Guia';
@@ -16,13 +17,16 @@ export const SOCIAL_IMAGE = { path: 'og/default.png', width: 1200, height: 630, 
 /** Titles longer than this drop the site suffix (or use the short one), so search results show the page part. */
 export const TITLE_MAX = 60;
 
-/** One public release. `github: false`: shared as a patch file before GitHub releases (no tag); `includes`: earlier, never
- * released versions folded into this one. */
-export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; note?: string; includes?: string[] }
+/** One public release. `github: false`: not a GitHub release of this project; `base`: a release of the English patch this
+ * translation is built on; `includes`: earlier, never released versions folded into this one. */
+export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; base?: boolean; url?: string; note?: string; includes?: string[] }
 export const releases = (releasesJson as { releases: Release[] }).releases;
-export const latestRelease = releases[0];
+/** Newest first; the newest one is the latest GitHub release, whatever releases.json says. */
+export const ownReleases: Release[] = resolveReleases(releases.filter((r) => !r.base), readPatchManifest());
+export const baseReleases = releases.filter((r) => r.base);
+export const latestRelease = ownReleases[0];
 export const contributors = contributorsJson as Record<string, string[]>;
-export const releaseUrl = (r: Release) => r.github ? `${REPO_URL}/releases/tag/${r.tag}` : undefined;
+export const releaseUrl = (r: Release) => r.url ?? (r.github ? `${REPO_URL}/releases/tag/${r.tag}` : undefined);
 export function formatDate(iso: string) {
 	return new Date(iso + 'T12:00:00Z').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
@@ -48,12 +52,12 @@ export const SECTIONS: Record<string, { label: string; mon: number }> = {
 	'team-builder': { label: 'Montador de Equipe', mon: 133 },
 	pokemon: { label: 'Pokémon', mon: 151 }, locations: { label: 'Locais', mon: 149 },
 	items: { label: 'Itens', mon: 52 }, moves: { label: 'Golpes', mon: 448 },
-	abilities: { label: 'Habilidades', mon: 197 }, tms: { label: 'TMs e HMs', mon: 137 },
+	abilities: { label: 'Habilidades', mon: 197 }, tms: { label: 'MTs e MOs', mon: 137 },
 	tutors: { label: 'Tutores de golpes', mon: 65 }, trainers: { label: 'Treinadores', mon: 6 },
 	guide: { label: 'Guia de missões', mon: 133 }, calendar: { label: 'Encontros de calendário', mon: 251 },
 	mechanics: { label: 'Mecânicas e controles', mon: 25 }, faq: { label: 'Perguntas frequentes', mon: 175 },
 	patch: { label: 'Patch PT-BR', mon: 250 }, 'save-editor': { label: 'Editor de save', mon: 233 },
-	about: { label: 'Sobre', mon: 154 }, contribute: { label: 'Contribuir', mon: 152 },
+	about: { label: 'Sobre', mon: 154 },
 	'camera-codes': { label: 'Códigos de câmera', mon: 164 }, 'reference-sources': { label: 'Fontes de referência', mon: 201 },
 	changelog: { label: 'Histórico de versões', mon: 143 },
 };

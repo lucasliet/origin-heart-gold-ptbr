@@ -1,59 +1,59 @@
 id = "ch23-route-39-olivine-mineral-badge"
 order = 23
-title = "Capítulo 23: Rotas 38 e 39, Olivine City e a Insígnia do Mineral"
-summary = "A oeste de Ecruteak: MooMoo Farm, Gold e Crystal na Rota 39, Olivine City, o Ginásio de Aço de Jasmine e a Equipe Rocket no Farol."
+title = "Capítulo 23: Rotas 38 e 39, Cidade de Olivine e a Insígnia do Mineral"
+summary = "A oeste de Ecruteak: Fazenda MooMoo, Gold e Crystal na Rota 39, Cidade de Olivine, o Ginásio de Aço de Jasmine e a Equipe Rocket no Farol."
 kind = "story"
-hidden_items = ["Rota 38", "Rota 39", "Olivine City", "Olivine City, parte sudeste", "Lighthouse 3F", "Island Cave"]
+hidden_items = ["Rota 38", "Rota 39", "Cidade de Olivine", "Cidade de Olivine, parte sudeste", "3º andar do Farol", "Caverna da Ilha"]
 intro = """
-As Rotas 38 e 39 levam de Ecruteak City a Olivine City, uma cidade portuária com um Ginásio, um Café e um Farol. Na extremidade sul da Rota 39 **Gold e Crystal** param você para a cena que abre as rotas marítimas: dali em diante as balsas funcionam e várias tarefas nas Ilhas Sevii despertam. Em Olivine você vence a **Insígnia do Mineral**, e a Equipe Rocket toma o Farol logo em seguida.
+As Rotas 38 e 39 levam da Cidade de Ecruteak a Cidade de Olivine, uma cidade portuária com um Ginásio, um Café e um Farol. Na extremidade sul da Rota 39 **Gold e Crystal** param você para a cena que abre as rotas marítimas: dali em diante as balsas funcionam e várias tarefas nas Ilhas Sevii despertam. Em Olivine você vence a **Insígnia do Mineral**, e a Equipe Rocket toma o Farol logo em seguida.
 
-**Missão principal neste capítulo:** atravessar as Rotas 38 e 39, enfrentar Gold na ponta sul da Rota 39, vencer a **Insígnia do Mineral** com Jasmine e expulsar a Equipe Rocket do Farol. Amphy, a Pokémon do Farol, foi envenenada: o remédio vem de Cianwood City (próximo capítulo) e a recompensa espera no topo do Farol.
+**Missão principal neste capítulo:** atravessar as Rotas 38 e 39, enfrentar Gold na ponta sul da Rota 39, vencer a **Insígnia do Mineral** com Jasmine e expulsar a Equipe Rocket do Farol. Amphy, a Pokémon do Farol, foi envenenada: o remédio vem da Cidade de Cianwood (próximo capítulo) e a recompensa espera no topo do Farol.
 
-**Antes da Insígnia do Mineral:** a carta do guarda para Momo (Capítulo 15) e dar sua Super Rod para Crystal. **Antes da Insígnia da Ascensão (Capítulo 27):** as tarefas dos motoqueiros de Three Island.
+**Antes da Insígnia do Mineral:** a carta do guarda para Momo (Capítulo 15) e dar sua Super Vara para Crystal. **Antes da Insígnia da Ascensão (Capítulo 27):** as tarefas dos motoqueiros da Ilha Três.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Rota 38.** A oeste de Ecruteak a estrada é curta: um garoto com um Murkrow que roubou uma moeda ("armadilha do Nugget") se esconde atrás da cerca na ponta leste, um Magician treina Apricorns na parte oeste e um mercador vende TM78 Captivate na ponta oeste. De Rota 38 a Olivine City também há vários pequenos extras (o Hiker da Rota 39, o veterano bêbado no Café, a aula de Endeavor do garoto do Aron).
+**Rota 38.** A oeste de Ecruteak a estrada é curta: um garoto com um Murkrow que roubou uma moeda ("armadilha da Pepita") se esconde atrás da cerca na ponta leste, um Mágico treina Bolotas na parte oeste e um mercador vende MT78 Cativar na ponta oeste. De Rota 38 a Cidade de Olivine também há vários pequenos extras (o Montanhista da Rota 39, o veterano bêbado no Café, a aula de Esforço do garoto do Aron).
 """
 unlocks = ["q-0294", "q-0306"]
-evidence = "guide/10 q-0294 (Rota 38, a qualquer momento, uma vez), q-0306 (pequenos extras pela Rota 38, Rota 39 e Olivine City). Rota 38 e Rota 39 não são bloqueadas por nenhuma variável de história (nenhum script testa 0x4098 nelas; a cena de Gold na Rota 39 dispara em var 0x4098 = 7, arquivo 249 script 23)."
+evidence = "guide/10 q-0294 (Rota 38, a qualquer momento, uma vez), q-0306 (pequenos extras pela Rota 38, Rota 39 e Cidade de Olivine). Rota 38 e Rota 39 não são bloqueadas por nenhuma variável de história (nenhum script testa 0x4098 nelas; a cena de Gold na Rota 39 dispara em var 0x4098 = 7, arquivo 249 script 23)."
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**MooMoo Farm (Rota 39).** As Miltank estão saudáveis agora. O fazendeiro vende Moomoo Milk, um "Recruta da Equipe Rocket" a leste do estábulo quer $10.000 (batalha opcional Nv. 62-65), a senhora entre os Sunflora conta a história dela por uma **Seal Case**, e um dono de Donphan precisa de um **Protector** (ele dá um Power Weight). Compre **10 Moomoo Milk** para a mãe do bebê Pichu em Ecruteak, que passa a ensinar Volt Tackle.
+**Fazenda MooMoo (Rota 39).** As Miltank estão saudáveis agora. O fazendeiro vende Leite Moomoo, um "Recruta da Equipe Rocket" a leste do estábulo quer $10.000 (batalha opcional Nv. 62-65), a senhora entre os Sunflora conta a história dela por uma **Caixa de Selos**, e um dono de Donphan precisa de um **Protetor** (ele dá um Peso Forte). Compre **10 Leites Moomoo** para a mãe do bebê Pichu em Ecruteak, que passa a ensinar Investida Trovão.
 """
 unlocks = ["q-0295", "q-0296", "q-0297", "q-0288"]
-evidence = "guide/10 q-0295 (desde sua primeira visita, uma vez), q-0296 (exige um Protector, de Three Island q-0158), q-0297 (apenas enquanto as Miltank estão saudáveis: da primeira visita até a ordem da 3ª rodada do QG da Liga, testado em emulador), q-0288 (10 Moomoo Milk; o leite é vendido na MooMoo Farm)."
+evidence = "guide/10 q-0295 (desde sua primeira visita, uma vez), q-0296 (exige um Protetor, da Ilha Três q-0158), q-0297 (apenas enquanto as Miltank estão saudáveis: da primeira visita até a ordem da 3ª rodada do QG da Liga, testado em emulador), q-0288 (10 Leites Moomoo; o leite é vendido na Fazenda MooMoo)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Rota 39: Gold e Crystal.** Na extremidade sul da Rota 39 os dois amigos param você. Gold tem a Insígnia da Névoa e quer uma batalha com os parceiros dele na hora. **Isso encerra para sempre:** as batalhas de treino de Gold no Centro Pokémon de Ecruteak (ele vai embora de vez, tendo terminado ou não). A cena também **abre as rotas marítimas**: o novo S.S. Anne oferece Olivine City, o barqueiro de One Island e o barco da agência de viagens de Alto Mare passam a operar, um homem no Centro Pokémon de One Island começa a pedir para você expulsar os motoqueiros de Three Island e a Island Cave em Four Island desperta. (Yellow e Misty ficam ocultas daqui em diante; veja o tópico da sala de parceiros da Battle Tower no Capítulo 24.)
+**Rota 39: Gold e Crystal.** Na extremidade sul da Rota 39 os dois amigos param você. Gold tem a Insígnia da Névoa e quer uma batalha com os parceiros dele na hora. **Isso encerra para sempre:** as batalhas de treino de Gold no Centro Pokémon de Ecruteak (ele vai embora de vez, tendo terminado ou não). A cena também **abre as rotas marítimas**: o novo S.S. Anne oferece Cidade de Olivine, o barqueiro da Ilha Um e o barco da agência de viagens de Alto Mare passam a operar, um homem no Centro Pokémon da Ilha Um começa a pedir para você expulsar os motoqueiros da Ilha Três e a Caverna da Ilha na Ilha Quatro desperta. (Yellow e Misty ficam ocultas daqui em diante; veja o tópico da sala de parceiros da Torre de Batalha no Capítulo 24.)
 """
 unlocks = ["q-0136", "q-0157", "q-0158", "q-0139", "q-0140"]
 closes = ["q-0285"]
-evidence = "arquivo de script 249 (script 23, coord trigger em var 0x4098 = 7: Gold 'Idol!!!', TrainerBattle 809 em @1543; @4042 SetVar 0x4098 = 8, @4066 SetFlag 2024, @4048 SetVar 0x409a = 6, @5025 limpa flag 1109 que inicia a missão dos motoqueiros). Flag 2024 libera as balsas (arquivo 155 L392, arquivo 845 L1871, arquivo 894 script 11 L346), não viagens de Surf para Four a Seven Island. guide/10 q-0285 (Gold deixa o Centro Pokémon quando esta cena toca). O solicitante dos motoqueiros (arquivo 889 script 6) exige 1109 limpa; a sequência da Island Cave exige 0x409a >= 6 (Fonte de guide/05 q-0139)."
+evidence = "arquivo de script 249 (script 23, coord trigger em var 0x4098 = 7: Gold 'Idol!!!', TrainerBattle 809 em @1543; @4042 SetVar 0x4098 = 8, @4066 SetFlag 2024, @4048 SetVar 0x409a = 6, @5025 limpa flag 1109 que inicia a missão dos motoqueiros). Flag 2024 libera as balsas (arquivo 155 L392, arquivo 845 L1871, arquivo 894 script 11 L346), não viagens de Surfar para as Ilhas Quatro a Sete. guide/10 q-0285 (Gold deixa o Centro Pokémon quando esta cena toca). O solicitante dos motoqueiros (arquivo 889 script 6) exige 1109 limpa; a sequência da Caverna da Ilha exige 0x409a >= 6 (Fonte de guide/05 q-0139)."
 
 [[steps]]
 id = "s04"
 main = false
 text = """
-**Olivine City, antes do Ginásio.** Pela cidade: três **Irmãs Caça-Estrelas** (fale com elas pelo meio), o Café com seus **três pratos para a Super Rod do pescador**, o veterano bêbado no Café, a sequência das Sitrus Berries até a **HM05 Whirlpool** (Café, engenheiro do Farol, depois um garoto na casa nordeste que precisa de um Tentacool), e um vendedor com um "Magikarp que bota ouro" se o S.S. Anne foi salvo. Na entrada do porto **Crystal** ainda está na cidade: se carregar uma Super Rod ela adoraria ficar com uma para o Kingler dela.
+**Cidade de Olivine, antes do Ginásio.** Pela cidade: três **Irmãs Caça-Estrelas** (fale com elas pelo meio), o Café com seus **três pratos para a Super Vara do pescador**, o veterano bêbado no Café, a sequência das Frutas Sitrus até a **MO05 Redemoinho** (Café, engenheiro do Farol, depois um garoto na casa nordeste que precisa de um Tentacool), e um vendedor com um "Magikarp que bota ouro" se o S.S. Anne foi salvo. Na entrada do porto **Crystal** ainda está na cidade: se carregar uma Super Vara ela adoraria ficar com uma para o Kingler dela.
 """
 unlocks = ["q-0299", "q-0300", "q-0301", "q-0302", "q-0303"]
-evidence = "guide/10 q-0299, q-0300 (o engenheiro do Farol fica fora da Insígnia do Mineral até a Equipe Rocket ser expulsa), q-0301, q-0302 (Crystal deixa Olivine com o alarme da Equipe Rocket após a batalha do Ginásio), q-0303 (apenas se o S.S. Anne não afundou; banco de script de Olivine City, arquivo 909)."
+evidence = "guide/10 q-0299, q-0300 (o engenheiro do Farol fica fora da Insígnia do Mineral até a Equipe Rocket ser expulsa), q-0301, q-0302 (Crystal deixa Olivine com o alarme da Equipe Rocket após a batalha do Ginásio), q-0303 (apenas se o S.S. Anne não afundou; banco de script da Cidade de Olivine, arquivo 909)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**O Ginásio de Olivine.** Jasmine luta em uma **Batalha Simples 3 contra 3** apenas com Pokémon da lista dela de Defense base 130 ou mais (leve três ou menos). Vença para ganhar a **Insígnia do Mineral**. Ela começa a entregar uma TM, mas um Treinador de Ginásio entra correndo: a Equipe Rocket está no Farol. **Isso encerra para sempre:** Crystal no porto (o alarme da Equipe Rocket a remove), então dê a Super Rod para ela antes da luta, e a carta de Momo (entregue antes desta insígnia, Capítulo 15). A Insígnia do Mineral também libera o quiz de tipo Água de **Two Island**.
+**O Ginásio de Olivine.** Jasmine luta em uma **Batalha Individual 3 contra 3** apenas com Pokémon da lista dela de Defesa base 130 ou mais (leve três ou menos). Vença para ganhar a **Insígnia do Mineral**. Ela começa a entregar uma MT, mas um Treinador de Ginásio entra correndo: a Equipe Rocket está no Farol. **Isso encerra para sempre:** Crystal no porto (o alarme da Equipe Rocket a remove), então dê a Super Vara para ela antes da luta, e a carta de Momo (entregue antes desta insígnia, Capítulo 15). A Insígnia do Mineral também libera o quiz de tipo Água da **Ilha Dois**.
 """
 unlocks = ["q-0304", "q-0133"]
 closes = ["q-0302", "q-0185"]
@@ -63,10 +63,10 @@ evidence = "arquivo de script 909 (script 8: @370 SetVar 0x4098 = 9, @16106 SetV
 id = "s06"
 main = true
 text = """
-**O Farol de Olivine.** A Equipe Rocket toma o Farol: as escadas ficam fechadas e você sobe pelo elevador. Expulse-os. No topo, **Amphy** foi envenenada e Jasmine pede para você buscar remédio em Cianwood City. Isso fica para o próximo capítulo; a **Secret Potion** traz você de volta aqui para receber a TM91 Flash Cannon e o telefone de Jasmine.
+**O Farol de Olivine.** A Equipe Rocket toma o Farol: as escadas ficam fechadas e você sobe pelo elevador. Expulse-os. No topo, **Amphy** foi envenenada e Jasmine pede para você buscar remédio na Cidade de Cianwood. Isso fica para o próximo capítulo; a **Poção Secreta** traz você de volta aqui para receber a MT91 Canhão de Flash e o telefone de Jasmine.
 """
 unlocks = ["q-0305"]
-evidence = "arquivo de script 66 (Farol: @567 SetVar 0x4098 = 11, @2501 = 12, @3750 = 13). guide/10 q-0305 (história logo após a Insígnia do Mineral; exige a Secret Potion de Cianwood, guide/11 q-0308). Nota: o engenheiro do Farol na sequência da Machine Part fica fora da Insígnia do Mineral até a Equipe Rocket sair (guide/10 q-0300)."
+evidence = "arquivo de script 66 (Farol: @567 SetVar 0x4098 = 11, @2501 = 12, @3750 = 13). guide/10 q-0305 (história logo após a Insígnia do Mineral; exige a Poção Secreta de Cianwood, guide/11 q-0308). Nota: o engenheiro do Farol na sequência da Peça de Máquina fica fora da Insígnia do Mineral até a Equipe Rocket sair (guide/10 q-0300)."
 
 [[quests]]
 id = "q-0294"
@@ -79,7 +79,7 @@ id = "q-0295"
 
 [[quests]]
 id = "q-0296"
-available_note = "Exige um Protector (da tarefa dos motoqueiros de Three Island)."
+available_note = "Exige um Protetor (da tarefa dos motoqueiros da Ilha Três)."
 
 [[quests]]
 id = "q-0297"
@@ -87,12 +87,12 @@ available_note = "Apenas enquanto as Miltank estão saudáveis: antes da ordem d
 
 [[quests]]
 id = "q-0288"
-available_note = "Exige 10 Moomoo Milk (MooMoo Farm). A mulher com o Pichu está em Ecruteak City."
+available_note = "Exige 10 Leites Moomoo (Fazenda MooMoo). A mulher com o Pichu está na Cidade de Ecruteak."
 
 [[quests]]
 id = "q-0136"
 missable = true
-available_note = "Um homem no Centro Pokémon de One Island pede para você expulsar os motoqueiros. Os motoqueiros deixam Three Island para sempre quando você vence a Insígnia da Ascensão."
+available_note = "Um homem no Centro Pokémon da Ilha Um pede para você expulsar os motoqueiros. Os motoqueiros deixam Ilha Três para sempre quando você vence a Insígnia da Ascensão."
 
 [[quests]]
 id = "q-0157"
@@ -102,13 +102,13 @@ available_note = "Apenas durante a ocupação dos motoqueiros, até a Insígnia 
 [[quests]]
 id = "q-0158"
 missable = true
-available_note = "Apenas durante a ocupação dos motoqueiros, até a Insígnia da Ascensão. O Protector que você ganha é para o dono de Donphan na Rota 39."
+available_note = "Apenas durante a ocupação dos motoqueiros, até a Insígnia da Ascensão. O Protetor que você ganha é para o dono de Donphan na Rota 39."
 level_note = "A sequência do Chefe é Nv. 62-64."
 
 [[quests]]
 id = "q-0139"
-available_note = "Four Island: fale primeiro com o artesão. Chance única no Crystal Onix; salve e leve Poké Balls."
-level_note = "O Crystal Onix é Nv. 40."
+available_note = "Ilha Quatro: fale primeiro com o artesão. Chance única no Onix de Cristal; salve e leve Poké Bolas."
+level_note = "O Onix de Cristal é Nv. 40."
 
 [[quests]]
 id = "q-0140"
@@ -118,7 +118,7 @@ id = "q-0299"
 
 [[quests]]
 id = "q-0300"
-available_note = "Exige 20 Sitrus Berries, depois um Tentacool na equipe para o garoto. O engenheiro do Farol fica ausente entre a Insígnia do Mineral e o fim da luta contra os Rocket."
+available_note = "Exige 20 Frutas Sitrus, depois um Tentacool na equipe para o garoto. O engenheiro do Farol fica ausente entre a Insígnia do Mineral e o fim da luta contra os Rocket."
 
 [[quests]]
 id = "q-0301"
@@ -126,7 +126,7 @@ id = "q-0301"
 [[quests]]
 id = "q-0302"
 missable = true
-available_note = "Exige uma Super Rod. Crystal deixa Olivine para sempre após a batalha do Ginásio."
+available_note = "Exige uma Super Vara. Crystal deixa Olivine para sempre após a batalha do Ginásio."
 
 [[quests]]
 id = "q-0303"
@@ -134,14 +134,14 @@ available_note = "Apenas se o S.S. Anne não afundou."
 
 [[quests]]
 id = "q-0304"
-available_note = "Leve três Pokémon ou menos, cada um na lista de Defense de Jasmine."
+available_note = "Leve três Pokémon ou menos, cada um na lista de Defesa de Jasmine."
 level_note = "A equipe de Jasmine é Nv. 80."
 
 [[quests]]
 id = "q-0133"
-available_note = "Two Island: exige a Insígnia do Mineral."
+available_note = "Ilha Dois: exige a Insígnia do Mineral."
 
 [[quests]]
 id = "q-0305"
 needs = ["q-0304"]
-available_note = "Concluída após a viagem a Cianwood (próximo capítulo): traga de volta a Secret Potion."
+available_note = "Concluída após a viagem a Cianwood (próximo capítulo): traga de volta a Poção Secreta."

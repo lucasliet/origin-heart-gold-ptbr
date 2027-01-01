@@ -15,9 +15,6 @@ const TYPE_PT: Record<string, string> = {
   Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada',
 };
 const typeLabel = (t: string) => TYPE_PT[t] ?? t;
-const REGION_PT: Record<string, string> = {
-  'Galar and Hisui': 'Galar e Hisui',
-};
 const labels: Record<string, string> = { documented: 'Fonte documentada', unknown: 'Sem fonte conhecida', battle: 'Apenas em batalha', unavailable: 'Indisponível' };
 const kinds: Record<string, string> = { gift: 'Presente', egg: 'Ovo de presente', trade: 'Troca', loan: 'Empréstimo', 'loan-return': 'Devolução de empréstimo', starter: 'Escolha de inicial', prize: 'Prêmio', static: 'Encontro roteirizado' };
 export const hues: Record<string, number> = { Normal: 42, Grass: 140, Poison: 280, Fire: 22, Water: 205, Electric: 46, Ice: 182, Fighting: 10, Ground: 32, Flying: 220, Psychic: 326, Bug: 85, Rock: 40, Ghost: 268, Dragon: 250, Dark: 255, Steel: 195, Fairy: 330 };
@@ -219,7 +216,7 @@ export function setupTeamBuilder() {
       const detail = cache.get(id);
       const members = detail.members;
       const evolutionNotes = [...new Set(detail.members.flatMap((member: any) => member.evoNotes))];
-      panel.innerHTML = `<div class="tb-detail-heading" ${tone(mon)}><div><span class="tb-eyebrow">#${String(mon.baseSpeciesId).padStart(3, '0')} · ${escape(REGION_PT[mon.region] ?? mon.region)}</span><h3>${escape(mon.name)}</h3><span>${types(mon)}</span><p>${link(`/pokemon/${mon.slug}/`, 'Pokédex →')}</p>${mon.formId ? '<small class="tb-help">Artwork da forma padrão</small>' : ''}</div>${art(mon, '', true)}</div>
+      panel.innerHTML = `<div class="tb-detail-heading" ${tone(mon)}><div><span class="tb-eyebrow">#${String(mon.baseSpeciesId).padStart(3, '0')} · ${escape(mon.region)}</span><h3>${escape(mon.name)}</h3><span>${types(mon)}</span><p>${link(`/pokemon/${mon.slug}/`, 'Pokédex →')}</p>${mon.formId ? '<small class="tb-help">Artwork da forma padrão</small>' : ''}</div>${art(mon, '', true)}</div>
         <details class="tb-stat-details"><summary>Atributos base e habilidades <span>Total ${mon.stats.reduce((a, b) => a + b, 0)}</span></summary><div class="tb-stat-grid">${['PS', 'Ataque', 'Defesa', 'Atq. Esp.', 'Def. Esp.', 'Velocidade'].map((name, i) => `<div><span>${name}</span><strong>${mon.stats[i]}</strong><i style="--stat:${Math.min(100, mon.stats[i] / 2)}%"></i></div>`).join('')}</div>
         <p class="tb-help">${escape(mon.abilities.join(' / ') || 'Nenhuma documentada')}${mon.hidden ? ` · Oculta: ${escape(mon.hidden)}` : ''}</p></details>
         <h4>Linha evolutiva <span>${detail.steps.length ? 'Toque em um estágio para localizar' : ''}</span></h4>

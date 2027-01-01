@@ -126,7 +126,7 @@ jobs:
             exit 0
           }
           release=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 100 \
-            --json tagName,isPrerelease --jq '
+            --json tagName,isPrerelease,publishedAt --jq '
               map(select(.tagName | test("^v[0-9]+\\.[0-9]+\\.[0-9]+(-rc[0-9]+)?$")))
               | max_by(.tagName | capture("^v(?<a>[0-9]+)\\.(?<b>[0-9]+)\\.(?<c>[0-9]+)(-rc(?<r>[0-9]+))?$")
                        | [(.a, .b, .c | tonumber), (.r // "1e9" | tonumber)]) // empty') \
@@ -144,8 +144,9 @@ jobs:
           [ "$(sha1sum "$out/$file" | cut -d' ' -f1)" = "$(jq -r .sha1 "$manifest")" ] \
             && [ "$(stat -c %s "$out/$file")" = "$(jq -r .size "$manifest")" ] \
             || off "$file does not match the SHA-1 and size in latest.json"
-          jq --arg url "$RELEASE_URL$tag" --argjson prerelease "$(jq .isPrerelease <<<"$release")" \
-            '{available: true, tag, file, size, patched_sha1, release_url: $url, prerelease: $prerelease}' \
+          jq --arg url "$RELEASE_URL$tag" --argjson release "$release" \
+            '{available: true, tag, file, size, patched_sha1, release_url: $url, prerelease: $release.isPrerelease,
+              date: ($release.publishedAt | fromdateiso8601 - 3 * 3600 | strftime("%Y-%m-%d"))}' \
             "$manifest" > "$out/latest.json"
           cat "$out/latest.json"
       - run: npm ci

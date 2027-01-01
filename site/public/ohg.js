@@ -8,7 +8,6 @@
 		get(k, d) { try { const v = localStorage.getItem('ohg:' + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
 		set(k, v) { try { localStorage.setItem('ohg:' + k, JSON.stringify(v)); } catch { /* private mode */ } },
 	};
-	const repo = document.querySelector('meta[name="ohg-repo"]')?.content;
 
 	// ---------------------------------------------------------------- technical references
 	// Script files, flags and code addresses are hidden by CSS (.tech). Maintainers turn them on in their own
@@ -79,8 +78,7 @@
 			if (!id || !key) continue;
 			const tools = document.createElement('p');
 			tools.className = 'quest-tools not-content';
-			const issue = repo ? `${repo}/issues/new?template=guide-problem.yml&page=${encodeURIComponent(location.pathname + '#' + id)}&title=${encodeURIComponent('[' + h.textContent.trim() + '] ')}` : '';
-			tools.innerHTML = `<label><input type="checkbox"> Concluída</label>${issue ? `<a href="${issue}" rel="noopener">Reportar um problema nesta missão</a>` : ''}`;
+			tools.innerHTML = '<label><input type="checkbox"> Concluída</label>';
 			const box = tools.querySelector('input');
 			box.checked = done.has(key);
 			q.classList.toggle('is-done', box.checked);
@@ -748,7 +746,7 @@
 		const states = targets.map((target, index) => {
 			const f = filters.find(f => f.dataset.table === target.id), body = target.tBodies?.[0];
 			const rows = body ? [...body.rows] : [...target.querySelectorAll('[data-row]')].filter(r => !r.parentElement?.closest('[data-row]'));
-			const text = new Map(rows.map(r => [r, searchText(r.textContent)]));
+			const text = new Map(rows.map(r => [r, searchText(`${r.textContent} ${r.dataset.terms || ''}`)]));
 			const input = f?.querySelector('input[type="search"]');
 			const selects = [...(f?.querySelectorAll('select[data-key]') || [])];
 			const checks = [...(f?.querySelectorAll('input[type="checkbox"][data-key]') || [])];
@@ -902,7 +900,7 @@
 			for (const tr of table.querySelectorAll('tbody tr')) [...tr.cells].forEach((td, i) => { if (heads[i]) td.dataset.label = heads[i]; });
 			return heads;
 		};
-		const SHORT = { Accuracy: 'Acc', Power: 'Pow', Level: 'Lv', 'TM / HM': 'TM', 'Learning method': 'How', 'Hold chance': 'Hold', 'Encounter chance': 'Chance', 'Method / time / condition': 'Method', 'Precisão': 'Prec', Poder: 'Pod', 'Nível': 'Nv', 'Como aprende': 'Modo', 'Chance de segurar': 'Seg.', 'Chance de encontro': 'Chance', 'Método / horário / condição': 'Método' };
+		const SHORT = { Accuracy: 'Acc', Power: 'Pow', Level: 'Lv', 'MT / MO': 'MT', 'Learning method': 'How', 'Hold chance': 'Hold', 'Encounter chance': 'Chance', 'Method / time / condition': 'Method', 'Precisão': 'Prec', Poder: 'Pod', 'Nível': 'Nv', 'Como aprende': 'Modo', 'Chance de segurar': 'Seg.', 'Chance de encontro': 'Chance', 'Método / horário / condição': 'Método' };
 		const shorten = (table) => table.querySelectorAll('thead th').forEach((th) => {
 			const full = th.textContent.trim();
 			if (SHORT[full]) th.innerHTML = `<span class="ohg-m-full">${th.innerHTML}</span><span class="ohg-m-short" aria-hidden="true">${SHORT[full]}</span>`;
@@ -1031,7 +1029,7 @@
 		}
 		// Moves: three tabs at the top (level-up, TMs and HMs with the tutors, egg moves), each its own fitted table
 		const kinds = { moves: 'level', golpes: 'level', tm: 'tm', tutors: 'tm', tutores: 'tm', egg: 'egg', ovo: 'egg' };
-		const names = { level: 'Por nível', tm: 'TMs / HMs', egg: 'Egg Moves' };
+		const names = { level: 'Por nível', tm: 'MTs e MOs', egg: 'Golpes de ovo' };
 		let kind = '';
 		const seen = new Set();
 		for (const n of content.querySelectorAll(':scope > [data-ohg-tab="moves"]')) {

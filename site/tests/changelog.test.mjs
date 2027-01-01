@@ -4,7 +4,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { readPatchManifest, resolveReleases } from '../src/lib/latest-release.mjs';
 
+const SITE_DIR = fileURLToPath(new URL('../', import.meta.url));
 const changelog = readFileSync(new URL('../../CHANGELOG.md', import.meta.url), 'utf8');
 const { releases } = JSON.parse(readFileSync(new URL('../src/data/releases.json', import.meta.url), 'utf8'));
 const contributors = JSON.parse(readFileSync(new URL('../src/data/contributors.json', import.meta.url), 'utf8'));
@@ -27,7 +30,7 @@ test('releases are newest first, complete and player-facing', () => {
 	for (const r of releases) {
 		assert.equal(r.tag, `v${r.version}`);
 		assert.equal(typeof r.github, 'boolean');
-		if (!r.github) assert.ok(r.note, `${r.version}: a release without a GitHub page needs a note`);
+		if (!r.github && !r.base) assert.ok(r.note, `${r.version}: a release without a GitHub page needs a note`);
 		assert.ok(r.summary && r.changes.length, r.version);
 		for (const text of [r.summary, ...r.changes]) {
 			assert.doesNotMatch(text, /\bD-\d{4}\b|work\/|\.py\b|a027\//, `${r.version}: no decision ids or tooling in player text`);
@@ -46,12 +49,13 @@ test('built changelog, home release strip, llms files and 404 page', { skip: pro
 	const page = readFileSync(new URL('changelog/index.html', dist), 'utf8');
 	for (const r of releases) assert.match(page, new RegExp(`id="v${r.version.replace(/\./g, '-')}"`));
 	assert.match(page, /Agradecimentos a<\/strong> Touya, issacrojas15/);
-	assert.doesNotMatch(page, /releases\/tag\/v1\.0\.0-rc[34]"/);
+	assert.doesNotMatch(page, /releases\/tag\/v1\.0\.0-rc/);
 	const home = readFileSync(new URL('index.html', dist), 'utf8');
 	assert.match(home, /<title>Pokémon Origin HeartGold — Patch PT-BR e Guia<\/title>/);
 	assert.match(home, /class="home-hero/);
 	assert.match(home, /<h1 id="_top"[^>]*>[^]*?Tradução em Português<\/span><\/h1>/);
-	assert.ok(home.includes(`v${releases[0].version}`));
+	const [latest] = resolveReleases(releases.filter((r) => !r.base), readPatchManifest(SITE_DIR));
+	assert.ok(home.includes(`v${latest.version}`));
 	const llms = readFileSync(new URL('llms.txt', dist), 'utf8');
 	assert.match(llms, /^# /);
 	assert.match(llms, /discord\.gg/);

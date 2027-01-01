@@ -1,22 +1,22 @@
 id = "ch15-route-26-new-bark-town"
 order = 15
-title = "Capítulo 15: Rumo a Johto: Rota 26, Rota 27 e New Bark Town"
-summary = "Caminhe para o sul do portão do Indigo Plateau até a Rota 27 e New Bark Town e entregue as Pokédexes do Prof. Oak ao Prof. Elm."
+title = "Capítulo 15: Rumo a Johto: Rota 26, Rota 27 e Cidade de New Bark"
+summary = "Caminhe para o sul do portão do Planalto Índigo até a Rota 27 e Cidade de New Bark e entregue as Pokédexes do Prof. Carvalho ao Prof. Elm."
 kind = "story"
-hidden_items = ["Rota 26", "Rota 27", "New Bark Town"]
+hidden_items = ["Rota 26", "Rota 27", "Cidade de New Bark"]
 intro = """
-Johto começa. O guarda na ponta norte da Rota 26 não manda mais você voltar, e a estrada segue para o sul e depois para leste até New Bark Town, onde o Prof. Elm espera pelas Pokédexes que você carrega.
+Johto começa. O guarda na ponta norte da Rota 26 não manda mais você voltar, e a estrada segue para o sul e depois para leste até a Cidade de New Bark, onde o Prof. Elm espera pelas Pokédexes que você carrega.
 
-**Missão principal neste capítulo:** siga pela Rota 26 e pela Rota 27 até New Bark Town e entregue as Pokédexes ao Prof. Elm no laboratório dele. Gold, o garoto que está começando a jornada, desafia você para uma corrida pelas oito Insígnias de Johto.
+**Missão principal neste capítulo:** siga pela Rota 26 e pela Rota 27 até a Cidade de New Bark e entregue as Pokédexes ao Prof. Elm no laboratório dele. Gold, o garoto que está começando a jornada, desafia você para uma corrida pelas oito Insígnias de Johto.
 
-**Antes de seguir adiante:** Johto tem sua própria ordem de Insígnias (Zéfiro, Colmeia, Planície, Névoa, Tempestade, Mineral, Geleira, Ascendente). Suas oito Insígnias de Kanto bastam para Surf, Cut, Strength, Fly, Whirlpool e Waterfall; Rock Climb exige a Insígnia Ascendente.
+**Antes de seguir adiante:** Johto tem sua própria ordem de Insígnias (Zéfiro, Colmeia, Planície, Névoa, Tempestade, Mineral, Geleira, Ascendente). Suas oito Insígnias de Kanto bastam para Surfar, Cortar, Força, Voar, Redemoinho e Cachoeira; Escalada exige a Insígnia Ascendente.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Rota 26.** Saia do portão de recepção para o sul. O guarda na ponta norte da Rota 26 ("Adiante fica a região de Johto...") só barra você até o recado do Oak ter começado. Duas casas ficam junto à estrada: a **casa dos irmãos dos dias da semana** (o quiz de itens) com um homem e seu Phanpy um pouco a sudeste da porta, e a casa na **ponta norte** da rota (o senhor que vende descanso).
+**Rota 26.** Saia do portão de recepção para o sul. O guarda na ponta norte da Rota 26 ("Logo adiante fica a região de Johto...") só barra você até o recado do Oak ter começado. Duas casas ficam junto à estrada: a **casa dos irmãos dos dias da semana** (o quiz de itens) com um homem e seu Phanpy um pouco a sudeste da porta, e a casa na **ponta norte** da rota (o senhor que vende descanso).
 """
 unlocks = ["q-0187", "q-0188", "q-0189"]
 evidence = "arquivo de script 218 (Rota 26: script de coord 5 na ponta norte exige var 0x408b = 1, Oak define 2 @3591 no arquivo 738); guide/07 q-0187, q-0188, q-0189 (arquivos 218 script 7, 220 script 2, 219)."
@@ -25,16 +25,16 @@ evidence = "arquivo de script 218 (Rota 26: script de coord 5 na ponta norte exi
 id = "s02"
 main = true
 text = """
-**Rota 27 e Tohjo Falls.** Na Rota 27 uma cena curta acontece: um Mew se esfrega em você, Goh se intromete e batalha com você por ele, e Eusine percebe que o "Suicune" que estava perseguindo não era o verdadeiro. Perto da ponta oeste, o **posto de guarda** logo ao sul das duas entradas de Tohjo Falls registra você como Campeão; o guarda lá tem uma carta para uma garota em Ecruteak. Um **músico** fica cerca de 40 passos a leste do posto de guarda. Com a Insígnia da Terra (Waterfall) e Surf você também pode alcançar a **sala escondida em Tohjo Falls**, onde um Black Belt espera por uma batalha.
+**Rota 27 e Cataratas Tohjo.** Na Rota 27 uma cena curta acontece: um Mew se esfrega em você, Goh se intromete e batalha com você por ele, e Eusine percebe que o "Suicune" que estava perseguindo não era o verdadeiro. Perto da ponta oeste, o **posto de guarda** logo ao sul das duas entradas das Cataratas Tohjo registra você como Campeão; o guarda lá tem uma carta para uma garota em Ecruteak. Um **músico** fica cerca de 40 passos a leste do posto de guarda. Com a Insígnia da Terra (Cachoeira) e Surfar você também pode alcançar a **sala escondida nas Cataratas Tohjo**, onde uma Faixa Preta espera por uma batalha.
 """
 unlocks = ["q-0185", "q-0186", "q-0190"]
-evidence = "arquivo de script 221 (Rota 27: script de coord 2 em var 0x408b = 2, cena de Mew/Goh/Eusine @1951-@2337, SetVar 0x408b = 3 @2337; registro do guarda @1564-@1630, músico script 7); arquivo 114 (sala escondida de Tohjo Falls, script 5); arquivo 146 L2402 (Waterfall exige CheckBadge 7 = Insígnia da Terra)."
+evidence = "arquivo de script 221 (Rota 27: script de coord 2 em var 0x408b = 2, cena de Mew/Goh/Eusine @1951-@2337, SetVar 0x408b = 3 @2337; registro do guarda @1564-@1630, músico script 7); arquivo 114 (sala escondida das Cataratas Tohjo, script 5); arquivo 146 L2402 (Cachoeira exige CheckBadge 7 = Insígnia da Terra)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**New Bark Town e o Prof. Elm.** Na ponta leste da Rota 27 você chega a New Bark Town. Gold está prestes a partir com seu Cyndaquil. Entre no **laboratório do Prof. Elm** e entregue a Pokédex: Elm fica impressionado que o próprio Campeão a trouxe pessoalmente, entrega a Gold a Pokédex dele (as outras duas são guardadas para novos Treinadores promissores), registra o telefone dele na sua Pokégear e agradece com um presente. Gold desafia você para ver quem reúne todas as oito Insígnias de Johto primeiro.
+**Cidade de New Bark e o Prof. Elm.** Na ponta leste da Rota 27 você chega à Cidade de New Bark. Gold está prestes a partir com seu Cyndaquil. Entre no **laboratório do Prof. Elm** e entregue a Pokédex: Elm fica impressionado que o próprio Campeão a trouxe pessoalmente, entrega a Gold a Pokédex dele (as outras duas são guardadas para novos Treinadores promissores), registra o telefone dele na sua Pokégear e agradece com um presente. Gold desafia você para ver quem reúne todas as oito Insígnias de Johto primeiro.
 
 Na **Casa de Hóspedes de New Bark**, uma mulher com um Luxray faz um quiz de três perguntas sobre o Pokémon ao lado dela.
 """
@@ -53,15 +53,15 @@ id = "q-0189"
 [[quests]]
 id = "q-0185"
 missable = true
-available_note = "Pegue a carta agora e entregue a Momo em Ecruteak antes de conquistar a Insígnia Mineral em Olivine City."
+available_note = "Pegue a carta agora e entregue a Momo em Ecruteak antes de conquistar a Insígnia Mineral na Cidade de Olivine."
 
 [[quests]]
 id = "q-0186"
 
 [[quests]]
 id = "q-0190"
-available_note = "Exige Surf e a Insígnia da Terra (Waterfall)."
-level_note = "O time do Black Belt está no Nv. 81-82."
+available_note = "Exige Surfar e a Insígnia da Terra (Cachoeira)."
+level_note = "O time da Faixa Preta está no Nv. 81-82."
 
 [[quests]]
 id = "q-0180"

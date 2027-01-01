@@ -1,13 +1,13 @@
 id = "ch08-celadon"
 order = 8
-title = "Capítulo 8: Saffron City e Celadon City"
-summary = "Atravessando Saffron City até a Rota 7, o esconderijo da Equipe Rocket sob Celadon e a Insígnia do Arco-Íris."
+title = "Capítulo 8: Cidade de Saffron e Cidade de Celadon"
+summary = "Atravessando Cidade de Saffron até a Rota 7, o esconderijo da Equipe Rocket sob Celadon e a Insígnia do Arco-Íris."
 kind = "story"
-hidden_items = ["Celadon City"]
+hidden_items = ["Cidade de Celadon"]
 intro = """
-Saffron City está aberta para você agora, e o portão oeste leva para a Rota 7 e Celadon City. Celadon é a cidade da Erika, e o esconderijo da Equipe Rocket fica embaixo do Cassino.
+A Cidade de Saffron está aberta para você agora, e o portão oeste leva para a Rota 7 e Cidade de Celadon. Celadon é a cidade da Erika, e o esconderijo da Equipe Rocket fica embaixo do Cassino.
 
-**Missão principal neste capítulo:** passe por Saffron City, lute ao lado da Misty na Rota 7, ajude Erika a encontrar seu Gloom roubado (a busca leva você à cobertura dos Condomínios e ao dono do Cassino), atravesse o esconderijo Rocket (a senha da estátua de Persian é um quebra-cabeça de dia e hora) e conquiste a **Insígnia do Arco-Íris**. A insígnia permite usar Surf, mas o próprio HM de Surf não é entregue aqui: ele fica no chão na Floresta de Fuchsia (próximo capítulo).
+**Missão principal neste capítulo:** passe pela Cidade de Saffron, lute ao lado da Misty na Rota 7, ajude Erika a encontrar seu Gloom roubado (a busca leva você à cobertura dos Condomínios e ao dono do Cassino), atravesse o esconderijo Rocket (a senha da estátua de Persian é um quebra-cabeça de dia e hora) e conquiste a **Insígnia do Arco-Íris**. A insígnia permite usar Surfar, mas a própria MO de Surfar não é entregue aqui: ele fica no chão na Floresta de Fuchsia (próximo capítulo).
 
 Coisas que fecham neste capítulo: a luta de treino da Misty na Rota 7 encerra a oferta de empréstimo da Bicicleta em Cerulean, e o desfecho do esconderijo de Celadon esvazia o depósito da Equipe Rocket na Rota 2.
 """
@@ -16,19 +16,19 @@ Coisas que fecham neste capítulo: a luta de treino da Misty na Rota 7 encerra a
 id = "s01"
 main = true
 text = """
-**Saffron City.** Na primeira vez que você entra, Lance traz você, Blue e Green (Red para meninas) para conhecer o Presidente da Liga Pokémon no prédio da Silph Co. (ele entrega 3 Rare Candies). Assim que essa cena termina, os guardas na Rota 7 abrem o portão oeste de Saffron. **Cynthia deixa a Rota 12 neste ponto**, então enfrente-a lá antes se quiser a luta opcional dela.
+**Cidade de Saffron.** Na primeira vez que você entra, Lance traz você, Blue e Green (Red para meninas) para conhecer o Presidente da Liga Pokémon no prédio da Silph S.A. (ele entrega 3 Doces Raros). Assim que essa cena termina, os guardas na Rota 7 abrem o portão oeste de Saffron. **Cynthia deixa a Rota 12 neste ponto**, então enfrente-a lá antes se quiser a luta opcional dela.
 
-As próprias missões de Saffron estão abertas agora, todas antes de a Equipe Rocket ocupar a cidade mais tarde no jogo. **O teste de força de vontade da Sabrina no Ginásio de Saffron faz parte da história principal:** ele manda Sabrina para a Torre Pokémon, então você precisa fazê-lo antes de poder ir atrás da Insígnia do Pântano. Você pode fazê-lo agora mesmo (pegue a Mind Plate na dimensão de bolso antes de sair dela). Também há aqui: Cynthia e Steven no Ginásio e no saguão da Silph Co., o show de transformação da Copycat, o amante de cachorros (traga um Growlithe), o Dojo Hunyuan e alguns pequenos extras.
+As próprias missões de Saffron estão abertas agora, todas antes de a Equipe Rocket ocupar a cidade mais tarde no jogo. **O teste de força de vontade da Sabrina no Ginásio de Saffron faz parte da história principal:** ele manda Sabrina para a Torre Pokémon, então você precisa fazê-lo antes de poder ir atrás da Insígnia do Pântano. Você pode fazê-lo agora mesmo (pegue a Placa Psíquica na dimensão de bolso antes de sair dela). Também há aqui: Cynthia e Steven no Ginásio e no saguão da Silph S.A., o show de transformação da Imitadora, o amante de cachorros (traga um Growlithe), o Dojô Hunyuan e alguns pequenos extras.
 """
 unlocks = ["q-0113", "q-0114", "q-0115", "q-0116", "q-0117", "q-0120"]
 closes = ["q-0105"]
-evidence = "script file 795 (Saffron City coord script 1 em 11,12 var 0x40C5 = 0: a cena de Goodshow @560-@972, define 0x40B9 = 1, que abre o portão da Rota 7 (file 187 script 2 dispara enquanto 0x40B9 = 0: 'Saffron City está fechada para todo o tráfego no momento'); @976 ativa flag de ocultação da Cynthia na Rota 12 1162 (q-0105 fecha); @988 limpa flag 1089 (Cynthia e Steven em Saffron, q-0114); @992 limpa flag 1097 (Sabrina no Ginásio dela, q-0113)); guide/04 q-0112 (reunião do Presidente, 3 Rare Candies). Sabrina sai do Ginásio para a torre no file 830 @923-@927 (SetFlag 1097, ClearFlag 1100: a Sabrina da torre, lista de marcos da zona 155); a Sabrina da torre só existe após essa cena (flag 1100 também é ativada pelo file 9 @5566 e file 17 @11987). Posicionamento de q-0113..q-0120 reverificado: todas abrem antes da ocupação (ocupação ativa 1511, que oculta os moradores, file 17 @12077)."
+evidence = "script file 795 (Cidade de Saffron coord script 1 em 11,12 var 0x40C5 = 0: a cena de Goodshow @560-@972, define 0x40B9 = 1, que abre o portão da Rota 7 (file 187 script 2 dispara enquanto 0x40B9 = 0: 'Saffron City está fechada para todo o tráfego no momento'); @976 ativa flag de ocultação da Cynthia na Rota 12 1162 (q-0105 fecha); @988 limpa flag 1089 (Cynthia e Steven em Saffron, q-0114); @992 limpa flag 1097 (Sabrina no Ginásio dela, q-0113)); guide/04 q-0112 (reunião do Presidente, 3 Doces Raros). Sabrina sai do Ginásio para a torre no file 830 @923-@927 (SetFlag 1097, ClearFlag 1100: a Sabrina da torre, lista de marcos da zona 155); a Sabrina da torre só existe após essa cena (flag 1100 também é ativada pelo file 9 @5566 e file 17 @11987). Posicionamento de q-0113..q-0120 reverificado: todas abrem antes da ocupação (ocupação ativa 1511, que oculta os moradores, file 17 @12077)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Rota 7.** Saia de Saffron pelo portão oeste. Dois passos a noroeste da porta da guarita no lado da Rota 7, começa a luta de treino da Misty: uma luta contra um treinador de Flareon, depois uma Batalha Múltipla ao lado da Misty contra dois Pokémon descontrolados, um Aggron e um Cacturne, ambos **Nv. 45**. Erika chega, os acalma com o Sweet Scent de Gloom e leva Misty para sua loja de perfumes. **Isso encerra a oferta de empréstimo da Bicicleta em Cerulean.** Também esvazia o salão de massagem dos Condomínios de Celadon e inicia a cena de Tony e Mary na cobertura da Loja de Departamentos (veja a missão).
+**Rota 7.** Saia de Saffron pelo portão oeste. Dois passos a noroeste da porta da guarita no lado da Rota 7, começa a luta de treino da Misty: uma luta contra um treinador de Flareon, depois uma Batalha Múltipla ao lado da Misty contra dois Pokémon descontrolados, um Aggron e um Cacturne, ambos **Nv. 45**. Erika chega, os acalma com o Aroma Doce de Gloom e leva Misty para sua loja de perfumes. **Isso encerra a oferta de empréstimo da Bicicleta em Cerulean.** Também esvazia o salão de massagem dos Condomínios de Celadon e inicia a cena de Tony e Mary na cobertura da Loja de Departamentos (veja a missão).
 """
 unlocks = ["q-0068", "q-0077"]
 closes = ["q-0037"]
@@ -38,7 +38,7 @@ evidence = "script file 186 (script 3 gatilho por coordenada em 1271,238 var 0x4
 id = "s03"
 main = true
 text = """
-**Loja de Departamentos de Celadon, 5F.** O balcão de perfumes da Erika: Erika pergunta a Misty, Blue e Green/Red o que acham do perfume dela. Jogadores meninos escolhem: "Tem um cheiro maravilhoso" mantém o Ginásio aberto para você; "Perfume não serve para nada" bane você do Ginásio até entrar escondido vestido de menina. Após a cena, enfrente Erika (normalmente, ou disfarçado).
+**Loja de Departamentos de Celadon, 5º andar.** O balcão de perfumes da Erika: Erika pergunta a Misty, Blue e Green/Red o que acham do perfume dela. Jogadores meninos escolhem: "É muito cheiroso" mantém o Ginásio aberto para você; "Perfume é inútil" bane você do Ginásio até entrar escondido vestido de menina. Após a cena, enfrente Erika (normalmente, ou disfarçado).
 """
 unlocks = ["q-0070", "q-0071"]
 evidence = "guide/03 q-0070, q-0071 (script files 791 script 7 L1124/L1137, 783 scripts 22, 26, 784)"
@@ -47,7 +47,7 @@ evidence = "guide/03 q-0070, q-0071 (script files 791 script 7 L1124/L1137, 783 
 id = "s04"
 main = true
 text = """
-**O Gloom da Erika é roubado.** Ninguém diz a você para onde ir. Fale com sua companhia no Restaurante e com Cynthia na Loja de Departamentos 1F; ambas dão uma pista. A casa de leilões fica na cobertura dos Condomínios (use o elevador no canto superior esquerdo do saguão); um garçom lá batalha com você se você tiver as duas pistas, e o chefe só acredita em você se carregar $65.535 ou um dos Pokémon iniciais na sua equipe. O apostador no meio da cidade vende o Coin Case dele por $50.000 e depois conta que o comprador é Lawrence, o dono do Cassino. Relate para Erika. **Assim que você contar à Erika que Lawrence é o Colecionador, Tony e Mary na cobertura da Loja de Departamentos somem para sempre.**
+**O Gloom da Erika é roubado.** Ninguém diz a você para onde ir. Fale com sua companhia no Restaurante e com Cynthia na Loja de Departamentos 1º andar; ambas dão uma pista. A casa de leilões fica na cobertura dos Condomínios (use o elevador no canto superior esquerdo do saguão); um garçom lá batalha com você se você tiver as duas pistas, e o chefe só acredita em você se carregar $65.535 ou um dos Pokémon iniciais na sua equipe. O apostador no meio da cidade vende o Porta-Fichas dele por $50.000 e depois conta que o comprador é Lawrence, o dono do Cassino. Relate para Erika. **Assim que você contar à Erika que Lawrence é o Colecionador, Tony e Mary na cobertura da Loja de Departamentos somem para sempre.**
 """
 unlocks = ["q-0072"]
 closes = ["q-0077"]
@@ -57,7 +57,7 @@ evidence = "guide/03 q-0072 (script files 783, 787, 803, 794, 797, 798, 799; fla
 id = "s05"
 main = true
 text = """
-**O Cassino e o esconderijo Rocket.** Misty vai com você (ela dá HM07 Waterfall no caminho, e o Gyarados dela se você for um jogador menino que escolheu Bulbasaur). Rode o programa lançador no primeiro subsolo, depois desvende a senha de cinco dígitos da estátua de Persian (ela muda com o dia da semana e a hora). Derrote Jessie, James e os Executivos. Quando tudo acaba, Erika entrega a **Insígnia do Arco-Íris**, Misty volta para Cerulean e **o depósito da Equipe Rocket na Rota 2 é esvaziado para sempre.** O Professor Birch também deixa a Rota 12 para sempre (o Torchic dele).
+**O Cassino e o esconderijo Rocket.** Misty vai com você (ela dá MO07 Cachoeira no caminho, e o Gyarados dela se você for um jogador menino que escolheu Bulbasaur). Rode o programa lançador no primeiro subsolo, depois desvende a senha de cinco dígitos da estátua de Persian (ela muda com o dia da semana e a hora). Derrote Jessie, James e os Executivos. Quando tudo acaba, Erika entrega a **Insígnia do Arco-Íris**, Misty volta para Cerulean e **o depósito da Equipe Rocket na Rota 2 é esvaziado para sempre.** O Professor Birch também deixa a Rota 12 para sempre (o Torchic dele).
 """
 unlocks = ["q-0073"]
 closes = ["q-0009", "q-0099"]
@@ -67,19 +67,19 @@ evidence = "guide/03 q-0073 (script file 172 scripts 7, 9-17, 28, verificação 
 id = "s06"
 main = false
 text = """
-**Por Celadon.** Um senhor idoso e sua neta com a Teddiursa esperam no 3F da Loja de Departamentos com um Max Revive para você, mas apenas se o S.S. Anne não tiver afundado. No lado oeste da cidade uma criança com um Skitty troca o tutor de Fake Out por uma Fluffy Tail (o quiz de prêmios na cobertura da Loja de Departamentos dá as Fluffy Tails).
+**Por Celadon.** Um senhor idoso e sua neta com a Teddiursa esperam no 3º andar da Loja de Departamentos com um Máximo Reviver para você, mas apenas se o S.S. Anne não tiver afundado. No lado oeste da cidade uma criança com um Skitty troca o tutor de Golpe Surpresa por uma Cauda Fofa (o quiz de prêmios na cobertura da Loja de Departamentos dá as Caudas Fofa).
 """
 unlocks = ["q-0076", "q-0074", "q-0075"]
-evidence = "guide/03 q-0074 (script file 783 scripts 39, 40; Fluffy Tails vêm do quiz de prêmios da cobertura da Loja de Departamentos, q-0076, script file 792 script 15) e q-0075 (file 789 script 3; flag de ocultação 1093 ativada quando o navio afunda)"
+evidence = "guide/03 q-0074 (script file 783 scripts 39, 40; Caudas Fofa vêm do quiz de prêmios da cobertura da Loja de Departamentos, q-0076, script file 792 script 15) e q-0075 (file 789 script 3; flag de ocultação 1093 ativada quando o navio afunda)"
 
 [[steps]]
 id = "s07"
 main = false
 text = """
-**Mais em Celadon (tudo opcional).** No Restaurante você pode participar do concurso de comida ($2.000 de inscrição, repetível). Os Condomínios têm o recado dos doces da vovó no 2F (Master Ball; termina quando Saffron é libertada mais tarde no jogo) e o Clube Game Freak no 3F (o GB Sounds exige a Insígnia da Terra). Assim que o esconderijo Rocket cair, a sala da cobertura dos Condomínios reabre: o Hypno lá cura sua equipe de graça, e o homem com insônia do 4F da Loja de Departamentos recompensa você por isso. O Cassino também vende moedas bem mais barato depois do esconderijo (veja a missão).
+**Mais em Celadon (tudo opcional).** No Restaurante você pode participar do concurso de comida ($2.000 de inscrição, repetível). Os Condomínios têm o recado dos doces da vovó no 2º andar (Bola Mestra; termina quando Saffron é libertada mais tarde no jogo) e o Clube Game Freak no 3º andar (os Sons de GB exige a Insígnia da Terra). Assim que o esconderijo Rocket cair, a sala da cobertura dos Condomínios reabre: o Hypno lá cura sua equipe de graça, e o homem com insônia do 4º andar da Loja de Departamentos recompensa você por isso. O Cassino também vende fichas bem mais barato depois do esconderijo (veja a missão).
 """
 unlocks = ["q-0078", "q-0079", "q-0080", "q-0081", "q-0082"]
-evidence = "guide/04 q-0076 (script file 792 script 15, flag 1883), q-0078 (794 scripts 12-14; chefe de P&D ocultado pela flag 1226 até o resgate do Rock Tunnel, 129 @1141), q-0079 (803 script 1), q-0080 (790 script 7, 798; sala da cobertura abre quando 853 limpa flag 1803), q-0081 (796), q-0082 (801: $20 por moeda enquanto flag 1803 está ativada, $5 após a cena da base Rocket). O quiz da cobertura e o Restaurante não têm bloqueio de história em seus scripts (NÃO VERIFICADO: não jogado a partir de um jogo novo)."
+evidence = "guide/04 q-0076 (script file 792 script 15, flag 1883), q-0078 (794 scripts 12-14; chefe de P&D ocultado pela flag 1226 até o resgate do Túnel de Pedra, 129 @1141), q-0079 (803 script 1), q-0080 (790 script 7, 798; sala da cobertura abre quando 853 limpa flag 1803), q-0081 (796), q-0082 (801: $20 por ficha enquanto flag 1803 está ativada, $5 após a cena da base Rocket). O quiz da cobertura e o Restaurante não têm bloqueio de história em seus scripts (NÃO VERIFICADO: não jogado a partir de um jogo novo)."
 
 [[quests]]
 id = "q-0068"
@@ -105,7 +105,7 @@ id = "q-0076"
 [[quests]]
 id = "q-0074"
 needs = ["q-0076"]
-available_note = "Precisa de Fluffy Tails do quiz de prêmios na cobertura da Loja de Departamentos."
+available_note = "Precisa de Caudas Fofa do quiz de prêmios na cobertura da Loja de Departamentos."
 
 [[quests]]
 id = "q-0075"
@@ -119,7 +119,7 @@ available_note = "Começa na luta de treino da Misty na Rota 7 e termina para se
 [[quests]]
 id = "q-0078"
 missable = true
-available_note = "O chefe de P&D na Silph Co. só fica lá após o resgate do Rock Tunnel. A missão fecha quando Saffron é libertada (Capítulo 11): volte à vovó antes disso."
+available_note = "O chefe de P&D na Silph S.A. só fica lá após o resgate do Túnel de Pedra. A missão fecha quando Saffron é libertada (Capítulo 11): volte à vovó antes disso."
 
 [[quests]]
 id = "q-0079"
@@ -130,7 +130,7 @@ available_note = "Abre depois que o esconderijo Rocket cai."
 
 [[quests]]
 id = "q-0081"
-available_note = "O GB Sounds do Designer de Som exige a Insígnia da Terra."
+available_note = "Os Sons de GB do Designer de Som exige a Insígnia da Terra."
 
 [[quests]]
 id = "q-0082"
@@ -144,7 +144,7 @@ id = "q-0114"
 
 [[quests]]
 id = "q-0115"
-available_note = "Você precisa de uma Twisted Spoon (esfera de item na estação do Trem Magnético, ou da Rota 13)."
+available_note = "Você precisa de uma Colher Torcida (esfera de item na estação do Trem Magnético, ou da Rota 13)."
 
 [[quests]]
 id = "q-0116"

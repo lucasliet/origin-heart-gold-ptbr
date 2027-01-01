@@ -1,8 +1,14 @@
 # Contributing
 
-Thanks for helping! The most useful things right now:
+> **Projeto em português.** Este repositório é a tradução PT-BR feita sobre a tradução em inglês. O projeto não oferece suporte
+> e não recebe relatos de problemas: correções entram por pull request. O texto em português fica no campo `text` de
+> `work/translate/locales/pt-br/banks/`; `work/translate/banks/` (chinês e inglês) é a base e não deve ser editado.
+> Confira os bancos com `python3 work/tools/qa.py check --locale pt-br`. O resto desta página é a documentação técnica do
+> projeto em inglês, que continua valendo para as ferramentas, os patches e o site.
 
-1. **Play and report.** Play the latest patch from [Releases](../../releases) and [open an issue](../../issues) for anything wrong: mistranslations, awkward lines, text running off the box, leftover Chinese, or a crash. Include a screenshot and where you were in the game.
+The most useful things right now:
+
+1. **Play and fix.** Play the latest patch from [Releases](../../releases) and open a pull request for anything wrong: mistranslations, awkward lines, text running off the box, or leftover Chinese or English. Say where in the game the text appears.
 2. **Review text.** Read the English against the Chinese in `work/translate/banks/`. You don't need to know Chinese to catch unnatural English, typos or inconsistent names.
 3. **Translate.** Every string is translated now, so this means fixing lines rather than filling gaps. `python3 work/tools/ws.py stats --by-bank` lists each bank's `todo` count, in case strings reappear (for example after a source update).
 
@@ -10,7 +16,7 @@ Thanks for helping! The most useful things right now:
 
 - **Never commit ROMs, patches of the original hack, or text dumped from a ROM.** `.gitignore` covers the usual paths. Don't force-add anything past it.
 - **Keep the hack's tone.** Swearing, crude jokes and dark humour stay at full strength (decision D-0627). Don't soften them, and don't add crudeness that isn't there.
-- **Use the established names.** Check `work/translate/decisions/DIGEST.md` (generate it with `python3 work/tools/decisions.py render-progress --out work/translate/decisions/DIGEST.md`) and `work/glossary/` before naming anything. To propose a new name or rename an existing one, open an issue rather than changing it everywhere.
+- **Use the established names.** Check `work/translate/decisions/DIGEST.md` (generate it with `python3 work/tools/decisions.py render-progress --out work/translate/decisions/DIGEST.md`) and `work/glossary/` before naming anything. To propose a new name or rename an existing one, explain it in the pull request and change it everywhere at once.
 - **Anime and manga quotes use the canon English wording** (decision D-1436), and song lyrics are never quoted. Details are in [STYLE.md](work/translate/STYLE.md).
 - If you use AI tools, tell us in the PR. The same rules apply, and [AGENTS.md](AGENTS.md) has instructions you can give the tool.
 

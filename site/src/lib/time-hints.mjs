@@ -37,7 +37,7 @@ export function timeHint(key, context = 'encounter') {
 }
 /** Call only on condition prose, never on names (Morning Sun and Sunny Day are moves). */
 export function formatTimeHints(text, context = 'encounter') {
-  const pattern = /\b(qualquer horário|o dia todo|any time|all day|manhã|morning|entardecer|evening|dia|day|noite|night)\b/gi;
+  const pattern = /(?<![\p{L}\p{N}])(qualquer horário|o dia todo|any time|all day|manhã|morning|entardecer|evening|dia|day|noite|night)(?![\p{L}\p{N}])/giu;
   let result = '', offset = 0;
   for (const match of String(text ?? '').matchAll(pattern)) {
     const raw = match[0];

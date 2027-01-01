@@ -29,7 +29,7 @@ const regions = [...new Set(species.map((s) => s.region))];
 		<span class="filter-count" aria-live="polite"></span>
 	</div>
 	<p>Os atributos base vêm da ROM deste hack. Selecione o título de um atributo para ordenar do menor para o maior; selecione novamente para ordenar do maior para o menor. BST é a soma dos seis atributos base. Role horizontalmente para ver todas as colunas.</p>
-	<p class="small">Planejando para um ginásio? A <a href={url('/guide/ch23-route-39-olivine-mineral-badge/#olivine-gym-jasmines-rule-three-pokémon-with-base-defense-130')}>regra de Defense da Jasmine</a> também verifica uma lista fixa de espécies, com exceções explicadas no guia.</p>
+	<p class="small">Planejando para um ginásio? A <a href={url('/guide/ch23-route-39-olivine-mineral-badge/#ginásio-de-olivine-a-regra-de-jasmine-três-pokémon-com-defense-base-130')}>regra de Defense da Jasmine</a> também verifica uma lista fixa de espécies, com exceções explicadas no guia.</p>
 	<table id="mon-table" class="sortable compact"><caption class="sr-only">Pokémon, tipos, habilidades e atributos base</caption>
 		<thead><tr><th data-sort-type="number">Espécie / forma</th><th>Pokémon</th><th>Tipo</th><th>Habilidades</th><th>Oculta</th><th class="base-stat" data-sort-type="number">BST</th>{STAT_NAMES.map(name => <th class="base-stat" data-sort-type="number">{name}</th>)}<th>Disponibilidade</th></tr></thead>
 		<tbody>

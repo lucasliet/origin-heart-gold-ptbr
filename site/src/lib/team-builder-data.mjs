@@ -1,5 +1,6 @@
 import { acquisitionFamily } from './team-builder.mjs';
 import { playerNote } from './reference-format.mjs';
+import { evolutionText } from './player-terms.mjs';
 
 /** Project only acquisition facts, rather than shipping movesets and other unrelated data. */
 export function createPlannerData({ species, areas, items, moves, formChanges = [] }) {
@@ -9,17 +10,16 @@ export function createPlannerData({ species, areas, items, moves, formChanges = 
   const moveById = new Map(moves.map(move => [move.id, move]));
   const monLink = id => ({ id, name: byId.get(id)?.name ?? `Pokémon #${id}`, href: `/pokemon/${byId.get(id)?.slug}/` });
   const condition = entry => {
-    if (entry.never) return { text: playerNote(entry.blocked) || `Esta evolução não funciona em Origin HeartGold${entry.official ? ` (jogos oficiais: ${entry.official})` : ''}.`, links: [], blocked: true };
+    if (entry.never) return { text: evolutionText(entry.blocked) || `Esta evolução não funciona em Origin HeartGold${entry.official ? ` (jogos oficiais: ${evolutionText(entry.official)})` : ''}.`, links: [], blocked: true };
     const links = [];
     const text = (entry.conds ?? []).map(cond => {
       const record = cond.item != null ? itemById.get(cond.item) : cond.move != null ? moveById.get(cond.move) : byId.get(cond.species);
       if (record) links.push({ name: record.name, href: `/${cond.item != null ? 'items' : cond.move != null ? 'moves' : 'pokemon'}/${record.slug}/` });
-      return cond.text.replace('{}', record?.name ?? 'Requisito desconhecido');
+      return evolutionText(cond.text).replace('{}', record?.name ?? 'Requisito desconhecido');
     }).join(' ');
-    const levelUp = /^(level up\b|high friendship\b|Beauty\b|Lv\s|subir de nível\b|alta amizade\b|Nv\s)/i.test(entry.how);
-    const howText = text || entry.how;
-    const prefix = levelUp && !/^(subir de nível|ao subir)/i.test(howText) ? 'Subir de nível ' : '';
-    return { text: `${prefix}${howText}`, links, blocked: false };
+    const levelUp = /^(level up\b|high friendship\b|Beauty\b)/i.test(entry.how);
+    const prefix = /^Lv\s/.test(entry.how) ? 'Evolui ' : levelUp ? 'Subir de nível ' : '';
+    return { text: `${prefix}${text || evolutionText(entry.how)}`, links, blocked: false };
   };
   const evolution = (from, to, entry) => ({ from: monLink(from), to: monLink(to), ...condition(entry), kind: 'evolution' });
   const transformation = form => ({ from: monLink(form.base), to: monLink(form.result), kind: 'form', blocked: false,

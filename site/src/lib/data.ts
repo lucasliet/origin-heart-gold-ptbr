@@ -1,5 +1,6 @@
 // Typed access to the generated game data (src/data/*.json, written by work/tools/site/export_data.py).
 // Everything here runs at build time only; nothing is shipped to the browser unless a page embeds it.
+import { TYPE_PT as TYPE_NAMES, CATEGORY_PT } from './player-terms.mjs';
 import speciesJson from '../data/species.json';
 import movesJson from '../data/moves.json';
 import itemsJson from '../data/items.json';
@@ -213,15 +214,8 @@ export const areaUrl = (slug: string | null) => (slug && areaBySlug.has(slug) ? 
 export const STAT_NAMES = ['PS', 'Ataque', 'Defesa', 'Atq. Esp.', 'Def. Esp.', 'Velocidade'];
 export const REGIONS = ['kanto', 'johto', 'sevii', 'other'];
 
-export const TYPE_PT: Record<string, string> = {
-	Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra',
-	Rock: 'Pedra', Bug: 'Inseto', Ghost: 'Fantasma', Steel: 'Aço', Fire: 'Fogo',
-	Water: 'Água', Grass: 'Planta', Electric: 'Elétrico', Psychic: 'Psíquico', Ice: 'Gelo',
-	Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada',
-};
-export const CAT_PT: Record<string, string> = {
-	Physical: 'Físico', Special: 'Especial', Status: 'Status',
-};
+export const TYPE_PT: Record<string, string> = TYPE_NAMES;
+export const CAT_PT: Record<string, string> = CATEGORY_PT;
 export const POCKET_PT: Record<string, string> = {
 	Items: 'Itens', Medicine: 'Remédios', 'Poké Balls': 'Pokébolas',
 	'TMs & HMs': 'TMs e HMs', Berries: 'Berries', Mail: 'Cartas',

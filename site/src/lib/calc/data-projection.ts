@@ -60,10 +60,10 @@ export function defaultLevelUpMoves(levelup: Array<[number, number]>, level: num
 }
 
 function formNatures(condition: string): [string[] | null, string[] | null] {
-  const list = (s: string) => s.split(/,\s*|\s+or\s+/).map(x => x.trim()).filter(Boolean);
-  const except = /Any nature except ([A-Za-z ,]+?)\./.exec(condition);
+  const list = (s: string) => s.split(/,\s*|\s+ou\s+/).map(x => x.trim()).filter(Boolean);
+  const except = /Qualquer Nature exceto ([A-Za-z ,]+?)\./.exec(condition);
   if (except) return [null, list(except[1])];
-  const only = /^([A-Za-z ,]+?) nature\./.exec(condition);
+  const only = /^Nature ([A-Za-z ,]+?)\./.exec(condition);
   if (only) return [list(only[1]), null];
   return [null, null];
 }

@@ -131,7 +131,7 @@ export function setupTeamBuilder() {
   }
 
   function condition(step: any, compact = false) {
-    let text = compact ? step.text.replace(/^(?:Level up at Lv|Subir de nível no Nv\.?) (\d+)$/i, 'Nv. $1') : step.text;
+    let text = compact ? step.text.replace(/^Evolui no Nv\. (\d+)$/, 'Nv. $1') : step.text;
     let result = '';
     while (text) {
       const next = step.links.map((entry: any) => ({ ...entry, index: text.indexOf(entry.name) })).filter((entry: any) => entry.index >= 0).sort((a: any, b: any) => a.index - b.index)[0];

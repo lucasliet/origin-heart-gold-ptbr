@@ -1,4 +1,5 @@
 ---
+import { evolutionText } from '../../lib/player-terms.mjs';
 import EncounterHints from '../../components/EncounterHints.astro';
 import { encounterChance } from '../../lib/encounter-format.mjs';
 import { playerNote } from '../../lib/reference-format.mjs';
@@ -118,7 +119,7 @@ const priceLine = i.price ? (sold ? ` · compra por ${money(i.price)}, venda por
 	</>}
 	<ItemReferenceNotes item={i} />
 	{(i.evolutionUses.length > 0 || i.tutorUses.length > 0 || i.trainerUses.length > 0) && <><h2 id="related-uses">Outros usos</h2>
-	{i.evolutionUses.length > 0 && <><h3>Requisitos de evolução</h3><ul>{i.evolutionUses.map(e => <li><a href={pokemonUrl(e.speciesId)}>{speciesById.get(e.speciesId)?.name}</a> → <a href={pokemonUrl(e.resultId)}>{speciesById.get(e.resultId)?.name}</a>: {e.how}{e.never && <> · <strong>Indisponível:</strong> {e.blocked ?? 'Este método de evolução não é suportado neste jogo.'}</>}</li>)}</ul></>}
+	{i.evolutionUses.length > 0 && <><h3>Requisitos de evolução</h3><ul>{i.evolutionUses.map(e => <li><a href={pokemonUrl(e.speciesId)}>{speciesById.get(e.speciesId)?.name}</a> → <a href={pokemonUrl(e.resultId)}>{speciesById.get(e.resultId)?.name}</a>: {evolutionText(e.how)}{e.never && <> · <strong>Indisponível:</strong> {e.blocked ? evolutionText(e.blocked) : 'Este método de evolução não é suportado neste jogo.'}</>}</li>)}</ul></>}
 	{i.tutorUses.length > 0 && <><h3>Pagamentos de tutores de golpes</h3><ul>{i.tutorUses.map(t => <li><a href={moveUrl(moveById.get(t.moveId))}>{moveById.get(t.moveId)?.name}</a> · {tutorCost(t.cost)} · {t.places.map((p,k) => <>{k>0 && ', '}{p.area ? <a href={areaUrl(p.area)}>{p.place}</a> : p.place}</>)}</li>)}</ul></>}
 	{i.trainerUses.length > 0 && <details><summary>Segurado por Pokémon de treinadores ({i.trainerUses.length} equipes)</summary><p class="small">Um item segurado por um treinador não é necessariamente obtível. Verifique o local da batalha e as condições de história na página da equipe.</p><ul>{i.trainerUses.map(id => {const t=trainerById.get(id);return <li><a href={trainerTeamUrl(id)}>{t ? `${t.cls} ${t.name}` : `Treinador ${id}`}</a></li>;})}</ul></details>}
 	</>}

@@ -1,3 +1,4 @@
+import { encounterMethodText } from './player-terms.mjs';
 import { escapeHtml, formatTimeHints } from './time-hints.mjs';
 
 /** Explanations of existing encounter categories; the row retains its exact conditions. */
@@ -9,7 +10,7 @@ export const ENCOUNTER_HINTS = {
   oldrod: { label: 'Old Rod', description: 'Pesque com a Old Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
   goodrod: { label: 'Good Rod', description: 'Pesque com a Good Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
   superrod: { label: 'Super Rod', description: 'Pesque com a Super Rod. Cada vara tem sua própria tabela de encontros; a chance exibida é a fatia da espécie nos encontros, não a chance de fisgar.' },
-  headbutt: { label: 'Headbutt em árvores', description: 'Use Headbutt no tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador; árvores especiais usam uma tabela separada.' },
+  headbutt: { label: 'Headbutt', description: 'Use Headbutt no tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador; árvores especiais usam uma tabela separada.' },
   rock: { label: 'Rock Smash', description: 'Use Rock Smash em pedras quebráveis nesta área. A chance exibida se aplica quando ocorre um encontro de Pokémon.' },
   radio: { label: 'Encontros de rádio', description: 'Sintonize o rádio na estação listada nesta linha. Esses encontros substituem os slots indicados na grama; os demais não mudam.' },
   swarm: { label: 'Swarm', description: 'Exige as condições de swarm listadas. As taxas exibidas cobrem os slots substituídos; os demais não mudam.' },
@@ -50,8 +51,8 @@ const terms = {
 };
 /** Only method fields: never annotate Pokémon, item or move names in ordinary prose. */
 export function formatEncounterHints(value) {
-  const text = String(value ?? '');
-  const pattern = /\b(grass\/cave|grama\s*\/\s*caverna|grama|grass|caverna|cave|surfando|surfing|old rod|good rod|super rod|headbutt em árvores|headbutt|rock smash|encontros de rádio|rádio|radio|swarm|safari zone|bug-catching contest|encontro de calendário|calendar encounter)\b/gi;
+  const text = encounterMethodText(value);
+  const pattern = /(?<![\p{L}\p{N}])(grass\/cave|grama\s*\/\s*caverna|grama|grass|caverna|cave|surfando|surfing|old rod|good rod|super rod|headbutt em árvores|headbutt|rock smash|encontros de rádio|rádio|radio|swarm|safari zone|bug-catching contest|encontro de calendário|calendar encounter)(?![\p{L}\p{N}])/giu;
   let result = '', offset = 0;
   for (const match of text.matchAll(pattern)) {
     const key = terms[match[0].toLowerCase().replace(/\s+/g, ' ')], hint = ENCOUNTER_HINTS[key];

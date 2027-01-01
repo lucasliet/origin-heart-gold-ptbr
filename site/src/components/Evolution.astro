@@ -1,5 +1,5 @@
 ---
-import { playerNote } from '../lib/reference-format.mjs';
+import { evolutionText } from '../lib/player-terms.mjs';
 // Keep each evolution and its conditions together in one sentence.
 import Mon from './Mon.astro';
 import TimeHints from './TimeHints.astro';
@@ -10,8 +10,7 @@ const name = (id: number, fallback?: string) => speciesById.get(id)?.name ?? fal
 const trigger = (entry: EvoLink) => /^(level up\b|subir de nível\b|high friendship\b|amizade alta\b|Beauty\b|Beleza\b)/i.test(entry.how) ? ' ao subir de nível' : '';
 /** A condition split around its link: [text before, link, text after]. */
 function parts(c: EvoCond) {
-	const text = c.text.startsWith('holding ') ? `segurando ${c.text.slice(8)}` : c.text.startsWith('segurando ') ? c.text : c.text;
-	const [pre, post = ''] = text.split('{}');
+	const [pre, post = ''] = evolutionText(c.text).split('{}');
 	if (!c.text.includes('{}')) return { pre, post: '' };
 	if (c.species !== undefined) return { pre, post, mon: c.species };
 	const it = c.item !== undefined ? itemById.get(c.item) : undefined;
@@ -24,8 +23,8 @@ const single = entries.length === 1;
 	<p>{label} <Mon id={entries[0].id} name={name(entries[0].id, entries[0].name)} />
 		{entries[0].never ? (
 			entries[0].blocked
-				? <>: <strong>indisponível por meios normais de jogo</strong>: {playerNote(entries[0].blocked)}.</>
-				: <>: <strong>impossível neste jogo</strong>. Este método não funciona (nos jogos oficiais: {entries[0].official}).</>
+				? <>: <strong>indisponível por meios normais de jogo</strong>: {evolutionText(entries[0].blocked)}.</>
+				: <>: <strong>impossível neste jogo</strong>. Este método não funciona (nos jogos oficiais: {evolutionText(entries[0].official)}).</>
 		) : (
 			<>{trigger(entries[0])}{entries[0].conds.map((c) => { const p = parts(c); return <> <TimeHints text={p.pre} context="evolution" />{p.mon !== undefined ? <Mon id={p.mon} name={name(p.mon)} /> : p.href ? <a href={p.href}>{p.text}</a> : p.text}<TimeHints text={p.post} context="evolution" /></>; })}.</>
 		)}
@@ -40,8 +39,8 @@ const single = entries.length === 1;
 				<Mon id={e.id} name={name(e.id, e.name)} />
 				{e.never ? (
 					e.blocked
-						? <>: <strong>indisponível por meios normais de jogo</strong> ({playerNote(e.blocked)})</>
-						: <>: <strong>impossível neste jogo</strong> (nos jogos oficiais: {e.official})</>
+						? <>: <strong>indisponível por meios normais de jogo</strong> ({evolutionText(e.blocked)})</>
+						: <>: <strong>impossível neste jogo</strong> (nos jogos oficiais: {evolutionText(e.official)})</>
 				) : (
 					<>{trigger(e)}{e.conds.map((c) => { const p = parts(c); return <> <TimeHints text={p.pre} context="evolution" />{p.mon !== undefined ? <Mon id={p.mon} name={name(p.mon)} /> : p.href ? <a href={p.href}>{p.text}</a> : p.text}<TimeHints text={p.post} context="evolution" /></>; })}.</>
 				)}

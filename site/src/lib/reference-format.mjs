@@ -1,3 +1,5 @@
+import { CATEGORY_PT, TARGET_PT, TYPE_PT, evolutionNoteText, moveEffectText } from './player-terms.mjs';
+
 const STAT_PT = {
   Attack: 'Ataque',
   Defense: 'Defesa',
@@ -15,6 +17,7 @@ const FIELD_PT = {
   Accuracy: 'Precisão',
   PP: 'PP',
   Priority: 'Prioridade',
+  Target: 'Alvo',
 };
 
 /** Explicitly empty configured payment lists are free; absent data remains unknown. */
@@ -95,15 +98,16 @@ export function playerAbilityDescription(ability) {
 export function playerMoveChanges(move) {
   const comparison = move.originalComparison;
   if (!comparison) return [];
-  const value = (field, text) => field === 'Accuracy' && text !== '—' ? `${text}%` : text;
+  const names = {Type: TYPE_PT, Category: CATEGORY_PT, Target: TARGET_PT};
+  const value = (field, text) => field === 'Accuracy' && text !== '—' ? `${text}%` : names[field]?.[text] ?? text;
   return [
     ...comparison.fields.map(({field, before, after}) => {
       const label = FIELD_PT[field] ?? field;
       return before == null
-        ? `${label} alterado para ${value(field, after)}.`
+        ? `${label}: agora ${value(field, after)}.`
         : `${label}: ${value(field, before)} → ${value(field, after)}.`;
     }),
-    ...comparison.effects.map(({text}) => text),
+    ...comparison.effects.map(({text}) => moveEffectText(text)),
   ];
 }
 
@@ -120,7 +124,7 @@ export function playerNote(text) {
   if (!text) return '';
   if (text.startsWith('Every wild Unown') || text.startsWith('Unown selvagens sempre')) return 'Unown selvagens sempre aparecem na forma A, então as outras letras não podem ser capturadas normalmente.';
   if (text.startsWith("Lycanroc's form depends") || text.startsWith('A forma de Lycanroc')) return 'A forma de Lycanroc depende do horário em que Rockruff evolui: Forma Dusk das 17:00 às 19:59, Forma Midnight das 20:00 às 03:59, e Forma Midday nos demais horários.';
-  return text.replace(/ \(tested in an emulator[^)]*\)/gi, '')
+  return evolutionNoteText(text).replace(/ \(tested in an emulator[^)]*\)/gi, '')
     .replace(/; read from the game code; not tested in game/gi, '')
     .replace(/ Read from the game code; not tested in game\./gi, '')
     .replace(/ Tested in an emulator[^.]*\./gi, '');

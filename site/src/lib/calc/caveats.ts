@@ -141,7 +141,7 @@ export const ITEM_CAVEATS: Record<string, [Side, string]> = {
 };
 
 /** KO text when the move does not knock out within 9 hits (the engine's search limit). One phrase everywhere. */
-export const NO_KO_TEXT = 'sem KO em 9 hits';
+export const NO_KO_TEXT = 'sem nocaute em 9 acertos';
 
 export const CAVEATS = {
   natureGenerated: 'Nature gerada pelo jogo; considerada neutra.',

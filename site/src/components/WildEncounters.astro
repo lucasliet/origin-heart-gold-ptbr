@@ -15,9 +15,9 @@ const methods = encounters.map(e => e.method);
 	</ul>
 	{methods.some(m => /Radio|Swarm|Fishing at night|Rádio|Enxame|Pesca à noite/.test(m)) && <p class="small">As taxas de rádio, enxame e pesca noturna cobrem os espaços substituídos; os demais espaços permanecem iguais.</p>}
 	{methods.some(m => m.startsWith('Grass/cave') || m.startsWith('Grama/caverna')) && <p class="small"><a href={url('/calendar/')}>Encontros de calendário</a> podem substituir um espaço terrestre em datas específicas.</p>}
-	{methods.some(m => m.startsWith('Headbutt') || m.startsWith('Cabeçada')) && <p class="small">As chances de Headbutt valem para o tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador.</p>}
-	{methods.some(m => m.startsWith('Safari Zone')) && <p class="small">Os candidatos do Safari dependem da área e do horário selecionados. O Object Arrangement não é desbloqueado neste hack; encontros bônus por blocos são excluídos.</p>}
-	{methods.some(m => m.startsWith('Bug-Catching Contest')) && <p class="small">Os valores do concurso são pesos armazenados, não porcentagens.</p>}
+	{methods.some(m => m.startsWith('Headbutt') || m.startsWith('Cabeçada')) && <p class="small">As chances de Cabeçada valem para o tipo de árvore listado. Árvores comuns e raras dependem do seu ID de Treinador.</p>}
+	{methods.some(m => m.startsWith('Zona do Safári')) && <p class="small">Os candidatos do Safari dependem da área e do horário selecionados. O Posicionamento de Objetos não é liberado nesta versão; encontros extras por blocos são excluídos.</p>}
+	{methods.some(m => m.startsWith('Concurso de Insetos')) && <p class="small">Os valores do concurso são pesos armazenados, não porcentagens.</p>}
 </details>
 {encounters.length > 10 && <div class="table-filter" data-table="wild-encounters-table">
 	<input type="search" placeholder="Filtrar locais ou métodos de encontro…" aria-label={`Filtrar encontros selvagens de ${name}`} />

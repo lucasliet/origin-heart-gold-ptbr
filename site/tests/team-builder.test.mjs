@@ -49,7 +49,7 @@ test('hack evolution requirements retain trigger, item, clock and priority notes
   assert.match(espeon.steps.find(step => step.from.id === 133).text, /Subir de nível.*220.*4:00 a 19:59/);
   assert.ok(espeon.members.find(member => member.id === 133).evoNotes.some(note => note.includes('vira Sylveon')));
   const leafeon = planner.detail(470);
-  assert.ok(leafeon.steps.some(step => step.blocked && step.text.includes('Moss Rock')));
+  assert.ok(leafeon.steps.some(step => step.blocked && step.text.includes('Pedra de Musgo')));
   assert.ok(leafeon.steps.some(step => !step.blocked && step.text === 'usando Leaf Stone'));
 });
 

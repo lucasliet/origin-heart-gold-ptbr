@@ -14,7 +14,7 @@ try {
 	page.on('pageerror', error => errors.push(error.message));
 	for (const viewport of [{width:1440,height:1000}, {width:390,height:844}]) {
 		await page.setViewportSize(viewport);
-		for (const [path, target] of [['mechanics/', '#pickup'], ['items/pp-max/', '#source-pickup'], ['items/gold-bottle-cap/', '#source-pickup'], ['abilities/pickup/', '#effect']]) {
+		for (const [path, target] of [['mechanics/', '#coleta'], ['items/pp-max/', '#source-pickup'], ['items/gold-bottle-cap/', '#source-pickup'], ['abilities/pickup/', '#effect']]) {
 			await page.goto(new URL(path, base).href);
 			await page.locator(target).evaluate(el => el.scrollIntoView({block:'start'}));
 			assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false, `${path}: page overflow`);

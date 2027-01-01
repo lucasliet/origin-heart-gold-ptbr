@@ -29,7 +29,7 @@ for (const id of [176, 280, 611, 669, 670]) identityOverrides.set(id, 'character
 
 export function trainerIdentity(t) {
   return identityOverrides.get(t.id) ??
-    (t.group && t.name.trim() && t.name !== 'Unnamed trainer' ? `character:${t.name}` : `record:${t.id}`);
+    (t.group && t.name.trim() && t.name !== 'Treinador sem nome' ? `character:${t.name}` : `record:${t.id}`);
 }
 
 /** The profile page of a character whose main (lowest) record is `mainId`; with `teamId`, that team's card on it. */

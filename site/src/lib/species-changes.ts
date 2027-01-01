@@ -58,10 +58,9 @@ export function signed(n: number) {
 
 /** Sections in Pokédex order: regions of the base species, then official forms, then the hack's own forms. */
 export const SECTIONS = ['Kanto', 'Johto', 'Hoenn', 'Sinnoh', 'Unova', 'Kalos', 'Alola', 'Galar e Hisui', 'Paldea'] as const;
-const REGION_TO_SECTION: Record<string, string> = { 'Galar and Hisui': 'Galar e Hisui' };
 export function sectionOf(c: SpeciesChange) {
 	if (c.comparedWith) return 'Formas personalizadas';
-	const region = REGION_TO_SECTION[c.s.region] ?? c.s.region;
+	const region = c.s.region;
 	return c.s.formId > 0 || !SECTIONS.includes(region as (typeof SECTIONS)[number]) ? 'Formas oficiais' : region;
 }
 export function grouped(list: SpeciesChange[]) {

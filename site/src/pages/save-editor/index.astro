@@ -6,7 +6,7 @@ import shell from '../../../../work/save-editor/index.html?raw';
 import '../../../../work/save-editor/styles.css';
 // The site's phone shell (menu button and menu sheet), so the editor is one of the site's pages on a phone.
 import '../../styles/phone-shell.css';
-import { PREVIEW, SITE_URL, REPO_URL } from '../../../site.config.mjs';
+import { PREVIEW, SITE_URL } from '../../../site.config.mjs';
 import { SITE_NAME, SOCIAL_IMAGE, composeTitle } from '../../lib/site-meta';
 import { organization, website } from '../../routeData';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -75,7 +75,7 @@ if (!head || !body || !brand || !drop) throw new Error('Save editor HTML must co
 	<body>
 		<Fragment set:html={body} />
 		<footer class="site-footer">
-			<p>Parte do site <a href={base}>Origin HeartGold PT-BR</a> · <a href={`${base}faq/`}>Perguntas frequentes</a> · <a href={`${REPO_URL}/issues/new?template=guide-problem.yml&page=${encodeURIComponent(`${base}save-editor/`)}&title=${encodeURIComponent('[Editor de save] ')}`} rel="noopener">Reportar um problema</a></p>
+			<p>Parte do site <a href={base}>Origin HeartGold PT-BR</a> · <a href={`${base}faq/`}>Perguntas frequentes</a></p>
 			<p>Projeto gratuito e não comercial feito por fãs. Sem vínculo ou endosso da Nintendo, Creatures Inc., GAME FREAK inc. ou The Pokémon Company.</p>
 		</footer>
 		<script>

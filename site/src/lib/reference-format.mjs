@@ -8,7 +8,12 @@ const STAT_PT = {
   'Sp. Def': 'Def. Esp.',
   Accuracy: 'Precisão',
   Evasion: 'Evasão',
+  accuracy: 'Precisão',
+  evasion: 'Evasão',
+  'all stats': 'Todos os atributos',
 };
+
+const CHANCE_PT = { flinch: 'hesitação', burn: 'queimadura', paralysis: 'paralisia', poison: 'envenenamento', confusion: 'confusão', freezing: 'congelamento', sleep: 'sono' };
 
 const FIELD_PT = {
   Type: 'Tipo',
@@ -32,6 +37,7 @@ export function playerMoveEffects(move) {
   return move.effectSummary.flatMap(({text}) => {
     if (text.includes('HP loss/cost field')) return [];
     return [text.replace(/^Configured /, '')
+      .replace(/^(\d+)% (?:chance of (\w+)|(flinch) chance)\.$/, (_, chance, effect, flinch) => `${chance}% de chance de ${CHANCE_PT[effect ?? flinch]}.`)
       .replace(/^hits: (.+)\.$/, 'Acerta $1 vezes.')
       .replace(/^critical-hit stage: \+(.+)\.$/, (_, stage) => `Taxa de acerto crítico: +${stage} ${Number(stage) === 1 ? 'estágio' : 'estágios'}.`)
       .replace(/^healing: /, 'PS restaurados: ')
@@ -47,31 +53,31 @@ export function playerMoveEffects(move) {
 /** Player wording of existing acquisition audits; originals remain in source panels. */
 export function playerItemCaveat(id, text) {
   const specific = {
-    15: 'Compre em Saffron City ou obtenha como presente na Rota 16. Poké Marts comuns não vendem.',
-    32: 'Use as máquinas de venda listadas acima; as lojas de Azalea Town não vendem Lemonade.',
-    86: 'Procure em itens ocultos ou no presente da Rota 9. A loja de Azalea Town não vende.',
-    155: 'Custa $100 em New Bark Town, $80 em Goldenrod City ou $20 em Viridian City.',
-    169: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.', 170: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.',
-    171: 'Ganhe nos cartões Scratch-Off da Battle Frontier.', 172: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.',
-    173: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.', 174: 'Ganhe nos cartões Scratch-Off da Battle Frontier.',
+    15: 'Compre na Cidade de Saffron ou receba de presente na Rota 16. As Lojas Pokémon comuns não vendem.',
+    32: 'Use as máquinas de venda listadas acima; as lojas da Cidade de Azalea não vendem Limonada.',
+    86: 'Procure em itens ocultos ou no presente da Rota 9. A loja da Cidade de Azalea não vende.',
+    155: 'Custa $100 na Cidade de New Bark, $80 na Cidade de Goldenrod ou $20 na Cidade de Viridian.',
+    169: 'Obtido na troca de Cacos na Cidade de Fuchsia.', 170: 'Obtido na troca de Cacos na Cidade de Fuchsia.',
+    171: 'Ganhe nos cartões de Raspadinha da Fronteira de Batalha.', 172: 'Obtido na troca de Cacos na Cidade de Fuchsia.',
+    173: 'Obtido na troca de Cacos na Cidade de Fuchsia.', 174: 'Ganhe nos cartões de Raspadinha da Fronteira de Batalha.',
     201: 'Compre com o vendedor do S.S. Anne por $800.', 202: 'Compre com o vendedor do S.S. Anne por $800.',
-    203: 'Roube do Pinsir do Recruta da Equipe Rocket no S.S. Anne usando Thief ou Covet. Seu Pokémon continua segurando a berry após a batalha.',
-    204: 'Roube do Empoleon do Nadador♂ Ned na Rota 21 usando Thief ou Covet. Seu Pokémon continua segurando a berry após a batalha.',
+    203: 'Roube do Pinsir do Recruta da Equipe Rocket no S.S. Anne usando Ladrão ou Cobiça. Seu Pokémon continua segurando a Fruta após a batalha.',
+    204: 'Roube do Empoleon do Nadador♂ Ned na Rota 21 usando Ladrão ou Cobiça. Seu Pokémon continua segurando a Fruta após a batalha.',
     205: 'Nenhuma forma conhecida de obter na v4.', 206: 'Nenhuma forma conhecida de obter na v4.',
     209: 'Compre com o vendedor da Rota 9 por $1.500.', 210: 'Compre com o vendedor da Rota 9 por $1.500.',
-    242: 'Compre em Goldenrod City ou obtenha como presente nos locais listados acima.',
+    242: 'Compre na Cidade de Goldenrod ou receba de presente nos locais listados acima.',
     286: 'Nenhuma forma conhecida de obter na v4.',
     370: 'Receba como presente na casa da Rota 26.',
-    373: 'Nenhuma forma conhecida de obter o TM46. Não conte com a missão do Meowth na Six Island para isso.',
-    429: 'A receita do Ice Path exige 10 Durin Berries, 5 Rare Candies, Sacred Ash, Fresh Water e $10.000.',
-    481: 'Obtido através do evento de Olivine City.',
+    373: 'Nenhuma forma conhecida de obter a MT46. Não conte com a missão do Meowth na Ilha Seis para isso.',
+    429: 'A receita da Trilha de Gelo exige 10 unidades de Fruta Durin, 5 Doces Raros, Cinza Sagrada, Água Fresca e $10.000.',
+    481: 'Vem do evento da Cidade de Olivine.',
   };
   if (specific[id]) return specific[id];
   if (text.startsWith('The author’s S rarity')) return 'Notas antigas de disponibilidade ignoram as lojas ou outras fontes listadas acima.';
   return text.replace(/Configured sources/g, 'Fontes').replace(/configured /g, '')
     .replace(/The audited v4 sources/g, 'As fontes da v4').replace(/the audited vendors/g, 'os vendedores')
     .replace(/the audited quest/g, 'a missão').replace(/ in the reachable scripts/g, '')
-    .replace(/reachable v4/g, 'v4').replace(/reachable TM46/g, 'TM46').replace(/reachable /g, '')
+    .replace(/reachable v4/g, 'v4').replace(/reachable TM46/g, 'MT46').replace(/reachable /g, '')
     .replace(/, recorded separately under Sources/g, '').replace(/ \(D-\d+\)/g, '');
 }
 
@@ -123,7 +129,7 @@ export function playerItemDescription(item) {
 export function playerNote(text) {
   if (!text) return '';
   if (text.startsWith('Every wild Unown') || text.startsWith('Unown selvagens sempre')) return 'Unown selvagens sempre aparecem na forma A, então as outras letras não podem ser capturadas normalmente.';
-  if (text.startsWith("Lycanroc's form depends") || text.startsWith('A forma de Lycanroc')) return 'A forma de Lycanroc depende do horário em que Rockruff evolui: Forma Dusk das 17:00 às 19:59, Forma Midnight das 20:00 às 03:59, e Forma Midday nos demais horários.';
+  if (text.startsWith("Lycanroc's form depends") || text.startsWith('A forma de Lycanroc')) return 'A forma de Lycanroc depende do horário em que Rockruff evolui: Forma Crepúsculo das 17:00 às 19:59, Forma Meia-Noite das 20:00 às 03:59, e Forma Meio-Dia nos demais horários.';
   return evolutionNoteText(text).replace(/ \(tested in an emulator[^)]*\)/gi, '')
     .replace(/; read from the game code; not tested in game/gi, '')
     .replace(/ Read from the game code; not tested in game\./gi, '')

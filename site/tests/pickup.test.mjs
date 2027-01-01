@@ -20,7 +20,7 @@ test('all 22 Pickup items have exactly one source and each level band totals 100
 test('built chart and item pages preserve all rates and distinguish activation odds', { skip: process.env.GUIDE_TEST_DIST !== '1' }, () => {
 	const read = path => readFileSync(new URL(`../dist/${path}/index.html`, import.meta.url), 'utf8');
 	const mechanics = read('mechanics');
-	const chart = mechanics.split('aria-label="Itens de Pickup por nível do Pokémon"')[1].split('</table>')[0];
+	const chart = mechanics.split('aria-label="Itens de Coleta por nível do Pokémon"')[1].split('</table>')[0];
 	assert.equal((chart.match(/scope="row"/g) ?? []).length, 10);
 	assert.ok(mechanics.includes('10% de chance de ativar em cada checagem elegível'));
 	assert.ok(mechanics.includes('3% por checagem elegível'));
@@ -38,7 +38,7 @@ test('built chart and item pages preserve all rates and distinguish activation o
 			assert.equal(found ? +found[3] : 0, expected, `${item.name}, level ${level}`);
 			if (found) assert.equal(+found[4], expected / 10);
 		}
-		assert.ok(html.includes('/mechanics/#pickup'));
+		assert.ok(html.includes('/mechanics/#coleta'));
 	}
-	assert.ok(read('abilities/pickup').includes('/mechanics/#pickup'));
+	assert.ok(read('abilities/pickup').includes('/mechanics/#coleta'));
 });

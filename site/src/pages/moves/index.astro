@@ -4,11 +4,11 @@ import Type from '../../components/Type.astro';
 import { playerMoveChanges } from '../../lib/reference-format.mjs';
 import { moves, moveUrl, moveLearners, tutorsByMove, tms, itemById, itemUrl, typeLabel, catLabel, url } from '../../lib/data';
 const types = [...new Set(moves.map(m => m.type))].sort();
-const methods = { level: 'Nível / evolução', tm: 'TM / HM', tutor: 'Tutor', egg: 'Ovo' };
+const methods = { level: 'Nível / evolução', tm: 'MT / MO', tutor: 'Tutor', egg: 'Ovo' };
 ---
 <StarlightPage frontmatter={{ title: 'Golpes', description: 'Golpes de Origin HeartGold: atributos, efeitos, mudanças e quais Pokémon podem aprendê-los.', tableOfContents: false }}>
 <p>Encontre um golpe por tipo, categoria ou forma de aprendizado. Abra-o para ver efeitos, mudanças neste hack e Pokémon compatíveis. As {moves.length} entradas incluem golpes sem nome; as contagens de aprendizes incluem formas, então confira a disponibilidade de cada Pokémon. Tutores restritos também aparecem em Tutor, mesmo quando a lista completa de Pokémon compatíveis não é conhecida.</p>
-<p>Poder “var.” é calculado em batalha. Precisão “—” indica ausência de teste de precisão. <a href={url('/tms/')}>Ver TMs e HMs</a> · <a href={url('/abilities/')}>Ver habilidades</a></p>
+<p>Poder “var.” é calculado em batalha. Precisão “—” indica ausência de teste de precisão. <a href={url('/tms/')}>Ver MTs e MOs</a> · <a href={url('/abilities/')}>Ver habilidades</a></p>
 <div class="table-filter" data-table="move-table">
 <input type="search" placeholder="Buscar golpes…" aria-label="Buscar golpes" />
 <select data-key="type" aria-label="Tipo do golpe"><option value="">Todos os tipos</option>{types.map(t => <option value={t}>{typeLabel(t)}</option>)}</select>
@@ -17,12 +17,12 @@ const methods = { level: 'Nível / evolução', tm: 'TM / HM', tutor: 'Tutor', e
 <select data-key="changed" aria-label="Mudanças neste hack"><option value="">Todos os golpes</option><option value="yes">Mudanças neste hack</option><option value="no">Sem mudança listada</option></select>
 <span class="filter-count" aria-live="polite"></span>
 </div>
-<table id="move-table" class="sortable compact"><caption class="sr-only">Golpes</caption><thead><tr><th>Golpe</th><th>Tipo</th><th>Categoria</th><th data-sort-type="number">Poder</th><th data-sort-type="number">Precisão</th><th data-sort-type="number">PP</th><th data-sort-type="number">Prioridade</th><th>TM / HM</th><th data-sort-type="number">Aprendizes</th><th>Notas</th></tr></thead><tbody>
-{moves.map(m => { const learners = moveLearners.get(m.id) ?? []; const tmRows = tms.filter(t => t.moveId === m.id); const changed = playerMoveChanges(m).length > 0; return <tr id={`move-${m.id}`} data-type={m.type} data-category={m.cat} data-method={[...new Set([...learners.flatMap(l => l.methods.map(x => x.method)), ...(tutorsByMove.has(m.id) ? ['tutor'] : [])])].join('|')} data-changed={changed ? 'yes' : 'no'}>
+<table id="move-table" class="sortable compact"><caption class="sr-only">Golpes</caption><thead><tr><th>Golpe</th><th>Tipo</th><th>Categoria</th><th data-sort-type="number">Poder</th><th data-sort-type="number">Precisão</th><th data-sort-type="number">PP</th><th data-sort-type="number">Prioridade</th><th>MT / MO</th><th data-sort-type="number">Aprendizes</th><th>Notas</th></tr></thead><tbody>
+{moves.map(m => { const learners = moveLearners.get(m.id) ?? []; const tmRows = tms.filter(t => t.moveId === m.id); const changed = playerMoveChanges(m).length > 0; return <tr id={`move-${m.id}`} data-terms={m.english} data-type={m.type} data-category={m.cat} data-method={[...new Set([...learners.flatMap(l => l.methods.map(x => x.method)), ...(tutorsByMove.has(m.id) ? ['tutor'] : [])])].join('|')} data-changed={changed ? 'yes' : 'no'}>
 <td><a href={moveUrl(m)}>{m.name}</a>{m.game && <span class="sr-only"> {m.game}</span>}</td><td><Type type={m.type} /></td><td>{catLabel(m.cat)}</td><td>{m.power}</td><td>{m.acc}</td><td>{m.pp}</td><td>{m.priority}</td>
 <td>{tmRows.map((t,i) => <>{i > 0 && ', '}<a href={itemUrl(itemById.get(t.itemId))}>{t.label}</a></>)}</td><td>{learners.length}</td><td>{m.unnamed ? 'Golpe sem nome' : ''}{changed && <span class="tag">Notas de mudança</span>}</td>
 </tr>; })}
 </tbody></table>
-<h2 id="tm-list">Lista de TMs e HMs</h2>
-<p>A referência dedicada de <a href={url('/tms/')}>TMs e HMs</a> lista todas as 130 TMs e 8 HMs com obtenção, custo, condições e compatibilidade.</p>
+<h2 id="tm-list">Lista de MTs e MOs</h2>
+<p>A referência dedicada de <a href={url('/tms/')}>MTs e MOs</a> lista todas as 130 MTs e 8 MOs com obtenção, custo, condições e compatibilidade.</p>
 </StarlightPage>

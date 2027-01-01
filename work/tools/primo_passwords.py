@@ -43,6 +43,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import struct
 import sys
 
@@ -53,6 +54,7 @@ sys.path.insert(0, HERE)
 DEFAULT_ROM = os.path.join(REPO, 'work', 'build', 'origin_hg_v4.0.3_en_wip.nds')
 CHARMAP_EN = os.path.join(HERE, 'charmap_en.tsv')
 BANKS_DIR = os.path.join(REPO, 'work', 'translate', 'banks', 'a027')
+LOCALE_DIR = os.path.join(REPO, 'work', 'translate', 'locales', 'pt-br', 'banks', 'a027')
 SITE_JSON = os.path.join(REPO, 'site', 'src', 'data', 'primo.json')
 
 ARM9_BASE = 0x02000000
@@ -201,6 +203,7 @@ class RomData:
         self._msg = msgtool.Narc.parse(msgtool.get_file(rom, MSG_NARC))
         self._msgtool = msgtool
         self._bank_cache = {}
+        self._locale_cache = {}
         self.text = text
 
     def fingerprint(self, key):
@@ -221,6 +224,14 @@ class RomData:
             _, strings, _ = self._msgtool.decrypt_bank(self._msg.files[num])
             self._bank_cache[num] = [self._msgtool.decode_units(u, self._cm) for u in strings]
         return self._bank_cache[num]
+
+    def locale_text(self, num, index):
+        """The PT-BR text of a message, as the picker shows it."""
+        if num not in self._locale_cache:
+            with open(os.path.join(LOCALE_DIR, '%04d.json' % num), encoding='utf-8') as fh:
+                strings = json.load(fh)['strings']
+            self._locale_cache[num] = {int(st['ref'].split('#')[1]): st['text'] for st in strings}
+        return ' '.join(re.sub(r'\{[^}]*\}', ' ', self._locale_cache[num][index]).split())
 
     def word_source(self, wid):
         base = 0
@@ -244,6 +255,19 @@ class RomData:
         """1-based position of the word in its category list (picker order)."""
         c = self.category_of.get(wid)
         return c[1] if c else 0
+
+    def word_pt(self, wid):
+        _, b, i = self.word_source(wid)
+        return self.locale_text(b, i)
+
+    def group_pt(self, wid):
+        c = self.category_of.get(wid)
+        return self.locale_text(CATEGORY_BANK, c[0]) if c else '?'
+
+    def reward_name_pt(self, r):
+        if r <= 7:
+            return 'Papel de parede %s' % self.locale_text(WALLPAPER_BANK, WALLPAPER_FIRST + r)
+        return 'Ovo de %s' % self.bank(SPECIES_BANK)[EGGS[r]]
 
     def reward_name(self, r):
         if r <= 7:
@@ -323,18 +347,18 @@ def site_json(rd):
     words = []
     for w in rd.wordlist:
         en = rd.word(w)
-        words.append({'id': w, 'en': en, 'category': rd.group(w), 'position': rd.position(w)})
-    rewards = [{'value': r, 'kind': 'wallpaper' if r <= 7 else 'egg', 'en': rd.reward_name(r)}
+        words.append({'id': w, 'en': en, 'text': rd.word_pt(w), 'category': rd.group_pt(w), 'position': rd.position(w)})
+    rewards = [{'value': r, 'kind': 'wallpaper' if r <= 7 else 'egg', 'en': rd.reward_name(r), 'text': rd.reward_name_pt(r)}
                for r in list(range(8, 11)) + list(range(8))]
     for x in words + rewards:
-        for k in [k for k in ('en', 'category') if k in x]:
+        for k in [k for k in ('en', 'text', 'category') if k in x]:
             v = x[k]
             if not isinstance(v, str) or not v.strip() or has_cjk(v) or '{' in v:
                 raise SystemExit('primo site data: bad text %r for %s (untranslated, empty or a text code?)' % (v, x))
     if any(x['position'] < 1 for x in words):
         raise SystemExit('primo site data: a password word is in no Easy Chat picker category')
     return {
-        '_generated': 'python3 work/tools/primo_passwords.py --site (words from work/translate/banks/a027; '
+        '_generated': 'python3 work/tools/primo_passwords.py --site (words from work/translate/banks/a027 and locales/pt-br; '
                       'list, categories and positions from %s). Do not edit by hand.' % os.path.basename(rd.path),
         'marker': MARKER,
         'rotate_all_bits': ROTATE_ALL,
@@ -354,7 +378,7 @@ def main(argv=None):
     ap.add_argument('--cross-check', metavar='ROM')
     ap.add_argument('--solver-json', metavar='OUT')
     ap.add_argument('--site', action='store_true',
-                    help='write %s (English from the translation banks)' % os.path.relpath(SITE_JSON, REPO))
+                    help='write %s (text from the translation banks)' % os.path.relpath(SITE_JSON, REPO))
     a = ap.parse_args(argv)
     rd = RomData(a.rom or default_rom(), text='banks' if a.site else 'rom')
     if not rd.fingerprint_ok:

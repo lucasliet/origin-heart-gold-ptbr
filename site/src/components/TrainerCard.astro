@@ -21,8 +21,8 @@ const EV_STATS = ['PS', 'Atq', 'Def', 'AtqE', 'DefE', 'Vel'];
 const evText = (evs: number[] | null) =>
 	evs ? evs.map((v, i) => (v ? `${v} ${EV_STATS[i]}` : '')).filter(Boolean).join(', ') : '0';
 const label = `${t.cls} ${t.name}`.trim() || 'Treinador sem nome';
-const partnerOnly = battles.length > 0 && battles.every((p) => p.how.startsWith('your partner') || p.how.startsWith('seu parceiro'));
-const inactive = battles.length > 0 && battles.every((p) => p.conds.length > 0 && p.conds.every((c) => c.startsWith('never ') || c.startsWith('nunca ')));
+const partnerOnly = battles.length > 0 && battles.every((p) => p.how.startsWith('seu parceiro'));
+const inactive = battles.length > 0 && battles.every((p) => p.conds.length > 0 && p.conds.every((c) => c.startsWith('nunca ')));
 ---
 <details class="trainer" open={expanded} id={`trainer-${t.id}`} data-team-url={lite ? teamUrl : undefined}>
 	<summary>

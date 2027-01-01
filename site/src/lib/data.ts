@@ -9,10 +9,14 @@ import trainersJson from '../data/trainers.json';
 import tutorsJson from '../data/tutors.json';
 import abilitiesJson from '../data/abilities.json';
 import tmsJson from '../data/tms.json';
+import trainerGuideJson from '../data/trainer_guide.json';
+import metaJson from '../data/meta.json';
 import battleNotesJson from '../data/battle_notes.json';
 import referenceCoverageJson from '../data/reference_coverage.json';
 import { formatTutorCost } from './reference-format.mjs';
 import { buildBattleIndexes } from './battle-indexes.mjs';
+import ptBr from '../data/locale/pt-br.json';
+import { localizeData } from './localize-data.mjs';
 import { engineItemSources, formChanges, calendarEncounters, type FormChange, type CalendarEncounter } from './verified-mechanics';
 
 export interface Evidence {
@@ -32,13 +36,13 @@ export interface AuthorNote {
 	verifiedGameplay?: boolean; evidence: Evidence;
 }
 export interface Ability {
-	id: number; name: string; slug: string; unnamed: boolean; description: Description | null;
+	id: number; name: string; english?: string | null; slug: string; unnamed: boolean; description: Description | null;
 	authorNotes: AuthorNote[]; applicability: AuthorNote[]; evidence: Evidence[]; conflicts: { kind: string; text: string; source: string }[];
 }
 export interface TM { itemId: number; moveId: number; label: string; newInV4: boolean; evidence: Evidence; authorNotes: AuthorNote[] }
 export interface Species {
 	unavailableReason?: string | null;
-	id: number; name: string; slug: string; region: string; types: string[];
+	id: number; name: string; english?: string | null; slug: string; region: string; types: string[];
 	baseSpeciesId: number; formId: number; abilityIds: number[]; abilitySlots: number[]; hiddenAbilityId: number | null;
 	abilities: string[]; hidden: string | null; stats: number[]; catch: number; gender: string;
 	eggGroups: string[]; growth: string; ev: number[]; held: string[];
@@ -69,7 +73,7 @@ export interface Move {
 		condition_kind: number; condition_turns: number[]; crit_stage: number; flinch_chance: number;
 		effect: number; drain: number; heal: number; stat_changes: { stat: number; stages: number; chance: number }[] };
 	conflicts: { kind: string; text: string; source: string }[];
-	id: number; name: string; slug: string; type: string; cat: string; power: string; acc: string; pp: string; tm: string[];
+	id: number; name: string; english?: string | null; slug: string; type: string; cat: string; power: string; acc: string; pp: string; tm: string[];
 	game?: string | null;
 }
 export interface ItemSource {
@@ -99,7 +103,7 @@ export interface Item {
 	tutorUses: { moveId: number; places: { place: string; area: string | null }[]; cost: unknown }[]; trainerUses: number[];
 	effects: { holdEffectId: number; evidence: Evidence; note: string };
 	unavailableReason?: string | null;
-	id: number; name: string; slug: string; pocket: string; price: number; sources: ItemSource[];
+	id: number; name: string; english?: string | null; slug: string; pocket: string; price: number; sources: ItemSource[];
 	wildHeld?: WildHeldSource[];
 	neededBy: { place: string; area: string | null }[]; game?: string | null; note?: string | null;
 }
@@ -107,7 +111,7 @@ export interface ContestRow { id: number; name: string; level: string; rate: num
 export interface EncRow { id: number | null; name: string; level: string; pct: number | null }
 export interface EncSection { title: string; rows: EncRow[] }
 export interface Area {
-	name: string; slug: string; region: string; rank: number; zones: number[]; calendar: CalendarEncounter[];
+	name: string; english?: string | null; slug: string; region: string; rank: number; zones: number[]; calendar: CalendarEncounter[];
 	referenceNotes: AuthorNote[]; maps: { zone: number; name: string; type: string; vanilla: string }[];
 	encounters: { label: string; rates: Record<string, number>; sections: EncSection[] }[];
 	encNotes: string[]; safari: EncSection[]; contest: { note: string; sets: { title: string; rows: ContestRow[] }[] } | null;
@@ -135,16 +139,20 @@ export interface Tutor {
 	note: { text: string; alias: string; href: string } | null;
 }
 
-export const species: Species[] = speciesJson.map((s) => ({ ...s,
+const localized = (file: string, data: unknown) => localizeData(file, data, ptBr) as any;
+
+const REGION_PT: Record<string, string> = { 'Galar and Hisui': 'Galar e Hisui', 'Alternate forms': 'Formas alternativas' };
+export const species: Species[] = localized('species', speciesJson).map((s: Species) => ({ ...s,
+	region: REGION_PT[s.region] ?? s.region,
 	formChanges: formChanges.filter((f) => f.base === s.id || f.result === s.id),
 	calendar: calendarEncounters.filter((e) => e.pokemon === s.id || e.species === s.id),
 })) as Species[];
-export const moves = movesJson as Move[];
-export const abilities = abilitiesJson as Ability[];
-export const tms = tmsJson as TM[];
+export const moves = localized('moves', movesJson) as Move[];
+export const abilities = localized('abilities', abilitiesJson) as Ability[];
+export const tms = localized('tms', tmsJson) as TM[];
 export const battleNotes = battleNotesJson as Record<string, AuthorNote[]>;
 export const referenceCoverage = referenceCoverageJson;
-export const items: Item[] = itemsJson.map((i) => ({ ...i, sources: [
+export const items: Item[] = localized('items', itemsJson).map((i: Item) => ({ ...i, sources: [
 	...i.sources, ...engineItemSources.filter((s) => s.item === i.id).map(({ item, ...source }) => source),
 ] })) as Item[];
 // Region of a location as players know it. The map data only knows "kanto" or "johto" (by map number),
@@ -159,12 +167,22 @@ const REGION_OVERRIDES: Record<string, string> = {
 	's-s-anne': 'other', 'jubilife-city': 'other', 'dream-world': 'other',
 	'safari-zone-gate': 'johto',    // the Pal Park map; reached only from the Resort Zone
 };
-export const areas: Area[] = areasJson.map((a) => ({ ...a,
+export const areas: Area[] = localized('areas', areasJson).map((a: Area) => ({ ...a,
 	region: REGION_OVERRIDES[a.slug] ?? a.region,
 	calendar: calendarEncounters.filter((e) => a.zones.includes(e.zone)),
 })) as Area[];
-export const trainers = trainersJson as Trainer[];
-export const tutors = tutorsJson as Tutor[];
+export const trainers = localized('trainers', trainersJson) as Trainer[];
+export const trainerGuide = localized('trainer_guide', trainerGuideJson) as typeof trainerGuideJson;
+/** Short source-kind labels for tables; the raw kinds stay as data keys. */
+export const sourceKindLabels: Record<string, string> = {
+	'item ball': 'Poké Bola no chão', hidden: 'item oculto', gift: 'presente',
+	prize: 'prêmio', 'bought/exchanged': 'comprado ou trocado', shop: 'loja',
+	automatic: 'automático', 'savings reward': 'recompensa de poupança',
+	'minigame prize': 'prêmio de minijogo', 'held by wild Pokémon': 'segurado por Pokémon selvagem',
+	Pickup: 'Coleta', tree: 'árvore', stolen: 'roubado em batalha',
+};
+export const meta = localized('meta', metaJson) as typeof metaJson;
+export const tutors = localized('tutors', tutorsJson) as Tutor[];
 
 export const speciesById = new Map(species.map((s) => [s.id, s]));
 export const abilityById = new Map(abilities.map((a) => [a.id, a]));
@@ -217,11 +235,11 @@ export const REGIONS = ['kanto', 'johto', 'sevii', 'other'];
 export const TYPE_PT: Record<string, string> = TYPE_NAMES;
 export const CAT_PT: Record<string, string> = CATEGORY_PT;
 export const POCKET_PT: Record<string, string> = {
-	Items: 'Itens', Medicine: 'Remédios', 'Poké Balls': 'Pokébolas',
-	'TMs & HMs': 'TMs e HMs', Berries: 'Berries', Mail: 'Cartas',
+	Items: 'Itens', Medicine: 'Remédios', 'Poké Balls': 'Poké Bolas',
+	'TMs & HMs': 'MTs e MOs', Berries: 'Frutas', Mail: 'Cartas',
 	'Battle Items': 'Itens de Batalha', 'Key Items': 'Itens-Chave',
-	items: 'Itens', medicine: 'Remédios', balls: 'Pokébolas',
-	tmHm: 'TMs e HMs', berries: 'Berries', mail: 'Cartas',
+	items: 'Itens', medicine: 'Remédios', balls: 'Poké Bolas',
+	tmHm: 'MTs e MOs', berries: 'Frutas', mail: 'Cartas',
 	battle: 'Itens de Batalha', keyItems: 'Itens-Chave',
 };
 export const NATURE_PT: Record<string, string> = {
@@ -236,7 +254,7 @@ export const catLabel = (c: string) => CAT_PT[c] ?? c;
 export const pocketLabel = (p: string) => POCKET_PT[p] ?? p;
 export const natureLabel = (n: string) => NATURE_PT[n] ?? n;
 export function areaLabel(name: string) {
-	return name.replace(/^Route (\d+)\b/, 'Rota $1');
+	return name;
 }
 
 export function regionLabel(r: string) {

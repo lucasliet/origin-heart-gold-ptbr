@@ -9,8 +9,8 @@ import EncTable from '../../components/EncTable.astro';
 import EncounterHints from '../../components/EncounterHints.astro';
 import TrainerCard from '../../components/TrainerCard.astro';
 import Mon from '../../components/Mon.astro';
-import { areas, trainerById, itemById, itemUrl, tutors, moveById, moveUrl, regionLabel, url, type Area, type Quest } from '../../lib/data';
-import meta from '../../data/meta.json';
+import { areas, meta, sourceKindLabels, trainerById, itemById, itemUrl, tutors, moveById, moveUrl, regionLabel, url, type Area, type Quest } from '../../lib/data';
+
 import { getCollection } from 'astro:content';
 import { slug as ghSlug } from 'github-slugger';
 
@@ -54,7 +54,7 @@ const questLinks = (qs: Quest[] | undefined) => (qs ?? []).map((q) => ({ title: 
 const iu = (id: number) => itemUrl(itemById.get(id));
 ---
 <StarlightPage frontmatter={{ title: a.name, description: locationSeo(a).description, seo: { title: locationSeo(a).title } }} headings={headings}>
-	<p class="small muted">{regionLabel(a.region)}</p>
+	<p class="small muted">{regionLabel(a.region)}{a.english && ` · nome em inglês: ${a.english}`}</p>
 
 	{quests.length > 0 && <>
 		<h2 id="quests">Missões e eventos</h2>
@@ -71,12 +71,12 @@ const iu = (id: number) => itemUrl(itemById.get(id));
 			<EncTable sections={e.sections} />
 		</>)}
 		{a.safari.length > 0 && <>
-			<h3>Áreas da <EncounterHints text="Safari Zone" /></h3>
+			<h3>Áreas da <EncounterHints text="Zona do Safári" /></h3>
 			<p>Estes são os Pokémon candidatos para cada área, método e horário selecionados. Espécies adicionais exigem objetos colocados e o tempo de desenvolvimento deles. Um traço significa que a leitura não estabelece uma porcentagem fixa de encontro.</p>
 			{a.safari.map((section) => <details><summary>{section.title}</summary><EncTable sections={[section]} /></details>)}
 		</>}
 		{a.contest && <>
-			<h3><EncounterHints text="Bug-Catching Contest" /></h3>
+			<h3><EncounterHints text="Concurso de Insetos" /></h3>
 			<p class="small">{a.contest.note} Taxa é o peso do espaço; pontuação são os pontos base da captura.</p>
 			<div class="enc-grid">
 				{a.contest.sets.map((st) => (
@@ -91,7 +91,7 @@ const iu = (id: number) => itemUrl(itemById.get(id));
 			</div>
 		</>}
 		{a.headbutt.map((h) => <>
-			<h3>Árvores de <EncounterHints text="Headbutt" />: {h.label}</h3>
+			<h3>Árvores de <EncounterHints text="Cabeçada" />: {h.label}</h3>
 			<p class="small">{h.trees} árvores normais{h.special ? `, ${h.special} árvores especiais` : ''}. Se uma árvore é "comum" ou "rara" depende do seu ID de Treinador.</p>
 			<EncTable sections={h.sections} />
 		</>)}
@@ -125,7 +125,7 @@ const iu = (id: number) => itemUrl(itemById.get(id));
 		{a.items.length > 0 && (
 			<table class="compact"><caption class="sr-only">Itens encontrados aqui</caption>
 				<thead><tr><th>Item</th><th>Qtd</th><th>Tipo</th><th>Onde</th></tr></thead>
-				<tbody>{a.items.map((i) => <tr><td><a href={iu(i.id)}>{i.name}</a></td><td>{i.qty}</td><td>{i.kind}</td><td>{i.map}{i.near ? <span class="small muted"> · {i.near}</span> : ''}</td></tr>)}</tbody>
+				<tbody>{a.items.map((i) => <tr><td><a href={iu(i.id)}>{i.name}</a></td><td>{i.qty}</td><td>{sourceKindLabels[i.kind] ?? i.kind}</td><td>{i.map}{i.near ? <span class="small muted"> · {i.near}</span> : ''}</td></tr>)}</tbody>
 			</table>
 		)}
 		{gifts.length > 0 && <>

@@ -23,7 +23,7 @@ const counts = (a: typeof areas[number]) => [
 		{groups.map((g) => <>
 			<h2>{regionLabel(g.r)}</h2>
 			<ul class="loc-list">
-				{g.list.map((a) => <li data-row><a href={url(`/locations/${a.slug}/`)}>{a.name}</a> <span class="small muted">{counts(a)}</span></li>)}
+				{g.list.map((a) => <li data-row data-terms={a.english}><a href={url(`/locations/${a.slug}/`)}>{a.name}</a> <span class="small muted">{counts(a)}</span></li>)}
 			</ul>
 		</>)}
 	</div>

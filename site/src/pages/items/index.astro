@@ -1,17 +1,10 @@
 ---
 import Availability from '../../components/Availability.astro';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { items, pocketLabel, url } from '../../lib/data';
+import { items, pocketLabel, sourceKindLabels, url } from '../../lib/data';
 const pockets = [...new Set(items.map((i) => i.pocket))];
-const kindPt: Record<string, string> = {
-	'item ball': 'poké bola no chão', hidden: 'item oculto', gift: 'presente',
-	prize: 'prêmio', 'bought/exchanged': 'comprado/trocado', shop: 'loja',
-	automatic: 'automático', 'savings reward': 'recompensa de poupança',
-	'minigame prize': 'prêmio de minijogo', 'held by wild Pokémon': 'segurado por Pokémon selvagem',
-	Pickup: 'Pickup', tree: 'árvore', stolen: 'roubado em batalha',
-};
 const kinds = (i: typeof items[number]) => [...new Set([
-	...i.sources.map((s) => kindPt[s.kind] ?? s.kind), ...((i.wildHeld?.length ?? 0) ? ['segurado por Pokémon selvagem'] : []),
+	...i.sources.map((s) => sourceKindLabels[s.kind] ?? s.kind), ...((i.wildHeld?.length ?? 0) ? ['segurado por Pokémon selvagem'] : []),
 ])].join(', ');
 const hasSource = (i: typeof items[number]) => !!(i.sources.length || i.wildHeld?.length);
 const places = (i: typeof items[number]) => new Set([
@@ -39,7 +32,7 @@ const places = (i: typeof items[number]) => new Set([
 		<thead><tr><th>Item</th><th>Bolso</th><th>Preço de loja</th><th>Como obter</th><th>Locais</th><th>Disponibilidade</th></tr></thead>
 		<tbody>
 			{items.map((i) => (
-				<tr data-pocket={i.pocket} data-availability={i.unavailableReason ? 'unavailable' : hasSource(i) ? 'documented' : 'unknown'}>
+				<tr data-terms={i.english} data-pocket={i.pocket} data-availability={i.unavailableReason ? 'unavailable' : hasSource(i) ? 'documented' : 'unknown'}>
 					<td><img class="ohg-m-sprite ohg-m-sprite-item" src={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${i.slug}.png`} alt="" width="30" height="30" loading="lazy" decoding="async" /><a href={url(`/items/${i.slug}/`)}>{i.name}</a>{i.game && <span class="sr-only"> {i.game}</span>}</td>
 					<td>{pocketLabel(i.pocket)}</td>
 					<td>{i.price && i.sources.some((s) => s.kind === 'shop') ? `$${i.price.toLocaleString('pt-BR')}` : '—'}</td>

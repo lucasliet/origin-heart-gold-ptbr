@@ -57,7 +57,7 @@ export function playOrder({ trainers, areas, guide = [] }) {
   const inactive = p => p.conds?.length > 0 && p.conds.every(c => c.startsWith('never ') || c.startsWith('nunca '));
   const partner = p => p.how?.startsWith('your partner') || p.how?.startsWith('seu parceiro');
   const live = t => (t.places ?? []).filter(p => !inactive(p) && !partner(p));
-  const postGame = p => p.conds?.length > 0 && p.conds.every(c => /(?:after the final Hall of Fame|após o Hall da Fama final)/.test(c));
+  const postGame = p => p.conds?.length > 0 && p.conds.every(c => /(?:after the final Hall of Fame|(?:após o|depois do) Hall da Fama final)/.test(c));
 
   // Typical level per place, from teams that battle only there.
   const samples = new Map();

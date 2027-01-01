@@ -44,8 +44,8 @@ test('player effect summaries preserve chances and stages without inventing disp
  }
 });
 test('player item instructions retain practical acquisition without source disputes',()=>{
- for(const id of [171,174])assert.match(playerItemCaveat(id,''),/Scratch-Off/);
- assert.match(playerItemCaveat(203,''),/Pinsir.*S\.S\. Anne.*Thief ou Covet.*continua segurando/);
- assert.match(playerItemCaveat(204,''),/Empoleon.*Rota 21.*Thief ou Covet.*continua segurando/);
+ for(const id of [171,174])assert.match(playerItemCaveat(id,''),/Raspadinha/);
+ assert.match(playerItemCaveat(203,''),/Pinsir.*S\.S\. Anne.*Ladrão ou Cobiça.*continua segurando/);
+ assert.match(playerItemCaveat(204,''),/Empoleon.*Rota 21.*Ladrão ou Cobiça.*continua segurando/);
  assert.match(playerItemCaveat(205,''),/Nenhuma forma conhecida de obter na v4/);
 });

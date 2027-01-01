@@ -5,13 +5,13 @@ import { areaUrl } from '../lib/data';
 import type { CalendarEncounter } from '../lib/verified-mechanics';
 const { entries } = Astro.props as { entries: CalendarEncounter[] };
 const playerNotes: Record<string, string> = {
-  keldeo: 'Apenas na reserva florestal de Koga, não em toda Fuchsia City.',
+  keldeo: 'Apenas na reserva florestal de Koga, não em toda a Cidade de Fuchsia.',
   meloetta: 'Aparece entre os encontros terrestres normais.',
   hoopa: '04:00–09:59. Nenhuma forma de Hoopa aparece durante o dia (10:00–19:59).',
   'hoopa-unbound': '20:00–03:59 em 18 de julho: madrugada e noite do dia 18, não a madrugada do dia 19. Mantém a forma Unbound após a captura.',
   diancie: 'Aparece como Diancie normal, não Mega Diancie.',
   genesect: 'Apenas do lado de fora das ruínas, não nas câmaras de quebra-cabeça.',
-  'floette-eternal-flower': 'Aparece nos encontros normais do parque e mantém a forma Eternal Flower após a captura. A disponibilidade durante o Bug-Catching Contest não foi confirmada.',
+  'floette-eternal-flower': 'Aparece nos encontros normais do parque e mantém a forma Flor Eterna após a captura. A disponibilidade durante o Concurso de Insetos não foi confirmada.',
 };
 ---
 <div class="calendar-table" tabindex="0" role="region" aria-label="Encontros de calendário">

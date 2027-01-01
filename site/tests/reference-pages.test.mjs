@@ -187,7 +187,7 @@ test('all restricted tutors survive detail rendering and index method tokens', {
     assert.match(row,/data-method="[^"]*tutor/);
     if (t.cost?.length === 0) assert.ok(html.includes('Custo: Grátis'),m.name);
   }
-  assert.ok(read('moves/volt-switch').includes('₽10000'));
+  assert.ok(read('moves/volt-switch').includes('$10.000'));
   assert.ok(read('moves/blast-burn').includes('Aprenda este golpe com o tutor abaixo'));
 });
 
@@ -209,16 +209,16 @@ test('practical move effects retain full tests only in research', {skip: !built}
 });
 
 test('berry acquisition and Ursaring operation stay accurate without contradictory recipes', {skip: !built}, () => {
-  for(const slug of ['qualot-berry','tamato-berry']) assert.ok(read(`items/${slug}`).includes('Scratch-Off'));
+  for(const slug of ['qualot-berry','tamato-berry']) assert.ok(read(`items/${slug}`).includes('Raspadinha'));
   for(const slug of ['salac-berry','petaya-berry']) {
     const html=read(`items/${slug}`);
-    assert.ok(html.includes('steal it with Thief or Covet'));
-    assert.ok(html.includes('keeps holding it after the battle'));
+    assert.ok(html.includes('roube com Ladrão ou Cobiça'));
+    assert.ok(html.includes('depois da batalha; el'));
     assert.ok(!html.includes('No confirmed way to get it'));
   }
   for(const slug of ['apicot-berry','lansat-berry']) assert.ok(read(`items/${slug}`).includes('Nenhuma forma conhecida de obter na v4'));
   const ursaring=read('pokemon/ursaring');
-  assert.match(ursaring,/segurando <a[^>]*>Moon Stone<\/a>/);
+  assert.match(ursaring,/segurando <a[^>]*>Pedra da Lua<\/a>/);
   assert.ok(!ursaring.includes('Use a Moon Stone at Night'));
   assert.ok(read('reference-sources').includes('Use a Moon Stone at Night'));
   const note=species.find(s=>s.id===217).referenceNotes.find(n=>n.comparison?.evolution);

@@ -16,7 +16,7 @@ const rows = [...tutors].sort((a, b) => a.moveName.localeCompare(b.moveName));
 		<thead><tr><th>Golpe</th><th>Tipo</th><th>Onde</th><th>Custo</th><th>Quem pode aprender</th></tr></thead>
 		<tbody>
 			{rows.map((t) => { const m = moveById.get(t.move); const first = t.quests[0]; return (
-				<tr id={`tutor-${t.move}`}>
+				<tr id={`tutor-${t.move}`} data-terms={m?.english}>
 					<td>
 						<a href={moveUrl(m)}>{t.moveName}</a>{t.game && <span class="sr-only"> {t.game}</span>}
 

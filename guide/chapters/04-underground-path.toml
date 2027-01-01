@@ -1,13 +1,13 @@
 id = "ch04-underground-path"
 order = 4
 title = "Capítulo 4: Depois da Insígnia da Cascata"
-summary = "Mt. Moon Square revisitada, Rotas 9 e 10, o abrigo da Rota 5 e o Caminho Subterrâneo até Vermilion."
+summary = "Praça do Monte Moon revisitada, Rotas 9 e 10, o abrigo da Rota 5 e o Passagem Subterrânea até Vermilion."
 kind = "story"
-hidden_items = ["Mt. Moon Square", "Mt. Moon Square (noite da dança de Clefairy)", "Rota 10", "Rota 5 (Caminho Subterrâneo)"]
+hidden_items = ["Praça do Monte Moon", "Praça do Monte Moon (noite da dança de Clefairy)", "Rota 10", "Rota 5 (Passagem Subterrânea)"]
 intro = """
-Com a Insígnia da Cascata você pode usar Cut e o ataque à Rota 5 está armado. Saffron City está fechada, então o único caminho para Vermilion City é o **Caminho Subterrâneo** sob a Rota 5 e a Rota 6.
+Com a Insígnia da Cascata você pode usar Cortar e o ataque à Rota 5 está armado. A Cidade de Saffron está fechada, então o único caminho para a Cidade de Vermilion é o **Passagem Subterrânea** sob a Rota 5 e a Rota 6.
 
-**Missão principal neste capítulo:** desça pelo Caminho Subterrâneo (exige a Insígnia da Cascata) e saia na Rota 6, a estrada para Vermilion City.
+**Missão principal neste capítulo:** desça pelo Passagem Subterrânea (exige a Insígnia da Cascata) e saia na Rota 6, a estrada para a Cidade de Vermilion.
 
 Faça o ataque ao abrigo da Rota 5 antes de descer: o ataque é uma chance única (também tem prazo na história) e a missão do Swablu da Rota 11 em Vermilion depende dele.
 """
@@ -16,7 +16,7 @@ Faça o ataque ao abrigo da Rota 5 antes de descer: o ataque é uma chance únic
 id = "s01"
 main = false
 text = """
-**Mt. Moon Square novamente.** Os visitantes da praça voltaram e a gangue do Asher bloqueia a fonte (a loja para de vender Fresh Water enquanto isso). Derrote Asher e pegue os presentes de agradecimento: Destiny Knot, Everstone e uma Soothe Bell do casal perto da loja.
+**Praça do Monte Moon novamente.** Os visitantes da praça voltaram e a gangue do Asher bloqueia a fonte (a loja para de vender Água Fresca enquanto isso). Derrote Asher e pegue os presentes de agradecimento: Nó do Destino, Pedra Eterna e um Sino da Calma do casal perto da loja.
 """
 unlocks = ["q-0031"]
 evidence = "guide/02-pewter-to-vermilion.md q-0031; script files 9, 6, 758 @3895/@3899 (a cena da Insígnia da Cascata limpa flags 1387 e 1994)"
@@ -25,7 +25,7 @@ evidence = "guide/02-pewter-to-vermilion.md q-0031; script files 9, 6, 758 @3895
 id = "s02"
 main = false
 text = """
-**A leste de Cerulean: Rotas 9 e 10.** A Rota 9 tem a armadilha do Esquadrão Squirtle (iniciais de Pikachu), uma garota decidindo se solta seu Butterfree e um homem com um Paras que quer um Repel. O Centro Pokémon na ponta norte da Rota 10 tem Cynthia, que oferece uma batalha entre o festival do Cabo e o dia em que você derrota Archie no S.S. Anne. A porta do túnel ao lado dele (Rock Tunnel) está guardada por enquanto.
+**A leste de Cerulean: Rotas 9 e 10.** A Rota 9 tem a armadilha do Esquadrão Squirtle (iniciais de Pikachu), uma garota decidindo se solta seu Butterfree e um homem com um Paras que quer um Repelente. O Centro Pokémon na ponta norte da Rota 10 tem Cynthia, que oferece uma batalha entre o festival do Cabo e o dia em que você derrota Archie no S.S. Anne. A porta do túnel ao lado dele (Túnel de Pedra) está guardada por enquanto.
 """
 unlocks = ["q-0056", "q-0057", "q-0058", "q-0066"]
 evidence = "script files 190 (Rota 9: scripts 4/5 Squirtle, 13/19 garota do Butterfree), 192 (Centro Pokémon da Rota 10, flag de ocultação da Cynthia 1102 limpa no festival 216 @11989, ativada novamente na luta de Archie 157 @1492). NÃO VERIFICADO: o momento mais cedo em que a Rota 9 pode ser acessada. A grade de colisão mostra que o corredor a leste de Cerulean termina em degraus de mão única; percorrê-lo não foi concluído no emulador. Posicionado aqui, após o festival, porque Cynthia só fica no Centro Pokémon da Rota 10 a partir de então."
@@ -34,7 +34,7 @@ evidence = "script files 190 (Rota 9: scripts 4/5 Squirtle, 13/19 garota do Butt
 id = "s03"
 main = false
 text = """
-**Rota 5.** Caminhe para o sul pelo meio do caminho até o abrigo Pokémon: um recruta da Equipe Rocket está roubando o Pokémon da garota do abrigo. **Intervenha e ajude** (o Pokémon em perigo é Bulbasaur para iniciais de Pikachu, Growlithe para todos os outros). Recusar o perde para sempre. Vencer dá a você o Pokémon, uma Cleanse Tag do avô e o tutor de Magical Leaf. O Swablu dela foge para a Rota 11.
+**Rota 5.** Caminhe para o sul pelo meio do caminho até o abrigo Pokémon: um recruta da Equipe Rocket está roubando o Pokémon da garota do abrigo. **Intervenha e ajude** (o Pokémon em perigo é Bulbasaur para iniciais de Pikachu, Growlithe para todos os outros). Recusar o perde para sempre. Vencer dá a você o Pokémon, um Talismã Puro do avô e o tutor de Folha Mágica. O Swablu dela foge para a Rota 11.
 """
 unlocks = ["q-0033"]
 evidence = "script files 179 (script 3 gatilho x1297-1302 z160, var 0x409E = 0; a cena da Insígnia da Cascata o reinicia), 183 (casa do abrigo); file 17 @12165 encerra um ataque inacabado na risada da Sabrina."
@@ -43,15 +43,15 @@ evidence = "script files 179 (script 3 gatilho x1297-1302 z160, var 0x409E = 0; 
 id = "s04"
 main = true
 text = """
-**Portões de Saffron e o Caminho Subterrâneo.** Os guardas na guarita recusam sua entrada em Saffron City ("bloqueio"). Pegue o Caminho Subterrâneo pela guarita da Rota 5 em vez disso. No meio dele acontece um evento de lutas de rua: a sequência de vitórias do Blue, quatro desafiantes e depois Green (Red para meninas). Você não precisa vencer a última luta. Depois o MC se esconde na Rota 6 e entrega seu "prêmio em dinheiro" (Fast Ball e Love Ball). **As portas do Caminho Subterrâneo fecham novamente quando você resgata o Prof. Hale no Rock Tunnel.**
+**Portões de Saffron e o Passagem Subterrânea.** Os guardas na guarita recusam sua entrada na Cidade de Saffron ("bloqueio"). Pegue o Passagem Subterrânea pela guarita da Rota 5 em vez disso. No meio dele acontece um evento de lutas de rua: a sequência de vitórias do Blue, quatro desafiantes e depois Green (Red para meninas). Você não precisa vencer a última luta. Depois o apresentador se esconde na Rota 6 e entrega seu "prêmio em dinheiro" (Bola Veloz e Bola Amor). **As portas do Passagem Subterrânea fecham novamente quando você resgata o Prof. Hale no Túnel de Pedra.**
 """
 unlocks = ["q-0034"]
-evidence = "script files 182 (guarita da Rota 5 script 2 dispara enquanto var 0x409F = 0: 'Os portões de Saffron City estão sob bloqueio'), 185, 187 (portões das Rotas 6/7); 181 (script 3 e o script de batalha verificam CheckBadge 1 = Cascata; script 8 L2293/L2389); 184 (MC, flag 1866). Bloqueadores de porta: flag 1226 (ativada no fim do bloqueio 9 @5598, limpa pelo resgate no Rock Tunnel 129 @1141)."
+evidence = "script files 182 (guarita da Rota 5 script 2 dispara enquanto var 0x409F = 0: 'Os portões da Cidade de Saffron estão sob bloqueio'), 185, 187 (portões das Rotas 6/7); 181 (script 3 e o script de batalha verificam CheckBadge 1 = Cascata; script 8 L2293/L2389); 184 (apresentador, flag 1866). Bloqueadores de porta: flag 1226 (ativada no fim do bloqueio 9 @5598, limpa pelo resgate no Túnel de Pedra 129 @1141)."
 
 [[quests]]
 id = "q-0031"
 needs = ["q-0029"]
-available_note = "Abre com a Insígnia da Cascata. A loja de Fresh Water fecha enquanto a gangue do Asher ocupa a fonte."
+available_note = "Abre com a Insígnia da Cascata. A loja de Água Fresca fecha enquanto a gangue do Asher ocupa a fonte."
 
 [[quests]]
 id = "q-0056"
@@ -72,7 +72,7 @@ available_note = "A batalha da Cynthia na Rota 10 só fica aqui até você derro
 [[quests]]
 id = "q-0033"
 missable = true
-available_note = "Fecha quando Sabrina ri na Torre Pokémon. Escolher Não perde o Pokémon, a Cleanse Tag, o tutor de Magical Leaf e a recompensa do Swablu na Rota 11."
+available_note = "Fecha quando Sabrina ri na Torre Pokémon. Escolher Não perde o Pokémon, o Talismã Puro, o tutor de Folha Mágica e a recompensa do Swablu na Rota 11."
 
 [[quests]]
 id = "q-0034"

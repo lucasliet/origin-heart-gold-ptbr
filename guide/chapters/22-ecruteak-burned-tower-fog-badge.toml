@@ -1,22 +1,22 @@
 id = "ch22-ecruteak-burned-tower-fog-badge"
 order = 22
-title = "Capítulo 22: Ecruteak City, a Burned Tower e a Insígnia da Névoa"
-summary = "O Marauder na Burned Tower, o quiz do portão da Bell Tower, o Ginásio Fantasma de Morty e as pequenas tarefas de Ecruteak."
+title = "Capítulo 22: Cidade de Ecruteak, a Torre Queimada e a Insígnia da Névoa"
+summary = "O Saqueador na Torre Queimada, o quiz do portão da Torre dos Sinos, o Ginásio Fantasma de Morty e as pequenas tarefas de Ecruteak."
 kind = "story"
-hidden_items = ["Ecruteak City", "Burned Tower", "Bellchime Trail"]
+hidden_items = ["Cidade de Ecruteak", "Torre Queimada", "Trilha Bellchime"]
 intro = """
-Ecruteak City é uma cidade antiga e tranquila com um Teatro de Dança, a Burned Tower no noroeste e a Bell Tower atrás de um portão ao norte. A Equipe Rocket aparece aqui também: um homem de capa vermelha, o **Marauder**, está prestes a quebrar o Sealing Mirror na Burned Tower, e ele só vai ouvir **Morty**, que está na Bell Tower.
+A Cidade de Ecruteak é uma cidade antiga e tranquila com um Teatro de Dança, a Torre Queimada no noroeste e a Torre dos Sinos atrás de um portão ao norte. A Equipe Rocket aparece aqui também: um homem de capa vermelha, o **Saqueador**, está prestes a quebrar o Espelho do Selo na Torre Queimada, e ele só vai ouvir **Morty**, que está na Torre dos Sinos.
 
-**Missão principal neste capítulo:** deter o Marauder no subsolo da Burned Tower, passar pelo quiz do portão da Bell Tower para chegar a Morty, enfrentar o Marauder e Maxie na Burned Tower e conquistar a **Insígnia da Névoa** com Morty (o Capítulo 23 começa na estrada oeste para Olivine).
+**Missão principal neste capítulo:** deter o Saqueador no subsolo da Torre Queimada, passar pelo quiz do portão da Torre dos Sinos para chegar a Morty, enfrentar o Saqueador e Maxie na Torre Queimada e conquistar a **Insígnia da Névoa** com Morty (o Capítulo 23 começa na estrada oeste para Olivine).
 
-**Antes da Insígnia da Ascensão** (Capítulo 27): o pedido de Water Stone de Sakura no Teatro de Dança. **Antes da cena da Rota 39 com Gold** (próximo capítulo): as batalhas de treino de Gold no Centro Pokémon.
+**Antes da Insígnia da Ascensão** (Capítulo 27): o pedido de Pedra da Água de Sakura no Teatro de Dança. **Antes da cena da Rota 39 com Gold** (próximo capítulo): as batalhas de treino de Gold no Centro Pokémon.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**A Burned Tower e o portão da Bell Tower.** No subsolo da Burned Tower, o Marauder está junto ao Sealing Mirror: escolha a opção para detê-lo. Ele diz que só vai ouvir Morty. Vá ao portão da Bell Tower no norte da cidade e diga ao guarda **"Sou o Campeão. Preciso do Morty."** Depois responda às seis perguntas dele, todas de uma vez (uma resposta errada faz você recomeçar). Suba por Bellchime Trail até Morty e Eusine, depois volte à Burned Tower: Gold e Silver esperam na entrada, e no subsolo o Marauder quebra o selo e a Equipe Rocket ataca. Você enfrenta **Marauder e Maxie** juntos em uma Batalha em Dupla sozinho.
+**A Torre Queimada e o portão da Torre dos Sinos.** No subsolo da Torre Queimada, o Saqueador está junto ao Espelho do Selo: escolha a opção para detê-lo. Ele diz que só vai ouvir Morty. Vá ao portão da Torre dos Sinos no norte da cidade e diga ao guarda **"O título é meu. Cadê o Morty?"** Depois responda às seis perguntas dele, todas de uma vez (uma resposta errada faz você recomeçar). Suba pela Trilha Bellchime até Morty e Eusine, depois volte à Torre Queimada: Gold e Silver esperam na entrada, e no subsolo o Saqueador quebra o selo e a Equipe Rocket ataca. Você enfrenta **Saqueador e Maxie** juntos em uma Batalha em Dupla sozinho.
 """
 unlocks = ["q-0280"]
 evidence = "guide/10 q-0280 (arquivo de script 23: script 5 L3965-L5402 define 0x4098 = 4; script 4 define 6; script 1 L1482 treinadores 800 + 822, L3517 define 7 e flag 462 que abre o Ginásio; arquivo 22 script 7 define 5; arquivo 922 script 1 flag 457). Começa após a cena de Silver na Rota 37 (guide/10 q-0280)."
@@ -25,24 +25,24 @@ evidence = "guide/10 q-0280 (arquivo de script 23: script 5 L3965-L5402 define 0
 id = "s02"
 main = false
 text = """
-**O que a história da Burned Tower abre em Ecruteak.** O Ginásio de Morty abre agora, e **Gold** aparece à esquerda da entrada do Centro Pokémon para uma série de batalhas de treino (três seguidas, 12 Soda Pop no fim). O guarda do portão da Bell Tower passa a ensinar **Aura Sphere**. Pela cidade:
+**O que a história da Torre Queimada abre em Ecruteak.** O Ginásio de Morty abre agora, e **Gold** aparece à esquerda da entrada do Centro Pokémon para uma série de batalhas de treino (três seguidas, 12 Refrigerantes no fim). O guarda do portão da Torre dos Sinos passa a ensinar **Aura Esférica**. Pela cidade:
 
 - Duas crianças discutem qual é a fera lendária mais forte (uma resposta por jogo).
-- Uma garota na ponta oeste quer ver um Pokémon tão deslumbrante quanto Ho-Oh (Shed Shell).
-- Um senhor no lado leste faz cinco charadas de lanterna (2 Power Bands).
-- A escritora cadeirante na casa a leste do Centro Pokémon espera pelo seu Pidgey; se você trouxe a carta da Rota 35, ela recompensa suas histórias (Wise Glasses).
-- O garoto com um Shellos na casa da direita entre as duas abaixo da Burned Tower (uma escolha única).
-- **Sakura**, a Garota Kimono na ponta direita da fila no Teatro de Dança, quer uma **Water Stone** em troca de uma Spell Tag.
-- A Rota 37 e o resto da cidade têm pequenos extras (Sunny o irmão do domingo, o fã do S.S. Anne, o tutor de Eruption e mais).
+- Uma garota na ponta oeste quer ver um Pokémon tão deslumbrante quanto Ho-Oh (Exoesqueleto).
+- Um senhor no lado leste faz cinco charadas de lanterna (2 Faixas Fortes).
+- A escritora cadeirante na casa a leste do Centro Pokémon espera pelo seu Pidgey; se você trouxe a carta da Rota 35, ela recompensa suas histórias (Óculos Sábios).
+- O garoto com um Shellos na casa da direita entre as duas abaixo da Torre Queimada (uma escolha única).
+- **Sakura**, a Garota Kimono na ponta direita da fila no Teatro de Dança, quer uma **Pedra da Água** em troca de um Talismã Mágico.
+- A Rota 37 e o resto da cidade têm pequenos extras (Sunny o irmão do domingo, o fã do S.S. Anne, o tutor de Erupção e mais).
 """
 unlocks = ["q-0285", "q-0282", "q-0283", "q-0284", "q-0289", "q-0287", "q-0286", "q-0293"]
-evidence = "guide/10 q-0285 ('depois do capítulo da Burned Tower'; Gold vai embora quando a cena da Rota 39 acontece), q-0282, q-0283, q-0284, q-0286 (entregue uma Water Stone; pulado quando você já tem a Insígnia da Ascensão), q-0287 (NOCLOSE q-0287: uma escolha única, nada posterior a encerra), q-0289 (exige a carta do Pidgey de q-0271), q-0293 (tutor de Aura Sphere após a batalha da Burned Tower). Ginásio abre com var 0x4098 = 7 e flag 462 (arquivo 23 script 1, @3517)."
+evidence = "guide/10 q-0285 ('depois do capítulo da Torre Queimada'; Gold vai embora quando a cena da Rota 39 acontece), q-0282, q-0283, q-0284, q-0286 (entregue uma Pedra da Água; pulado quando você já tem a Insígnia da Ascensão), q-0287 (NOCLOSE q-0287: uma escolha única, nada posterior a encerra), q-0289 (exige a carta do Pidgey de q-0271), q-0293 (tutor de Aura Esférica após a batalha da Torre Queimada). Ginásio abre com var 0x4098 = 7 e flag 462 (arquivo 23 script 1, @3517)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**O Ginásio Fantasma de Morty.** Morty só enfrenta uma **equipe completa de seis**, e o jogo confere cada Pokémon contra uma lista fixa de espécies Psíquicas e Fantasmas, não seus tipos reais. É uma **Batalha em Dupla** e ele manda os seis de dois em dois. Vença para ganhar a **Insígnia da Névoa** e a TM30 Shadow Ball. **Pegue a Insígnia da Névoa antes da 4ª rodada do Quartel-General da Liga:** depois que Ho-Oh é roubado na Bell Tower, Morty não batalha com você até sua entrada final no Hall da Fama.
+**O Ginásio Fantasma de Morty.** Morty só enfrenta uma **equipe completa de seis**, e o jogo confere cada Pokémon contra uma lista fixa de espécies Psíquicas e Fantasmas, não seus tipos reais. É uma **Batalha em Dupla** e ele manda os seis de dois em dois. Vença para ganhar a **Insígnia da Névoa** e a MT30 Bola Sombria. **Pegue a Insígnia da Névoa antes da 4ª rodada do Quartel-General da Liga:** depois que Ho-Oh é roubado na Torre dos Sinos, Morty não batalha com você até sua entrada final no Hall da Fama.
 """
 unlocks = ["q-0281"]
 evidence = "guide/10 q-0281 (arquivo de script 918 script 2: verificações de tamanho da equipe e espécies, TrainerBattle 31; as recusas do Ginásio em duas janelas da investigação do QG da Liga estão nas Observações). A história não verifica a Insígnia da Névoa nas Rotas 38 e 39 (nenhum teste de script de 0x4098 nessas rotas; a cena de Gold na Rota 39 dispara em var 0x4098 = 7)."
@@ -72,7 +72,7 @@ available_note = "Gold deixa o Centro Pokémon para sempre quando a cena com Gol
 [[quests]]
 id = "q-0286"
 missable = true
-available_note = "Exige uma Water Stone. Depois que você tiver a Insígnia da Ascensão, Sakura não faz mais o pedido."
+available_note = "Exige uma Pedra da Água. Depois que você tiver a Insígnia da Ascensão, Sakura não faz mais o pedido."
 
 [[quests]]
 id = "q-0287"
@@ -86,4 +86,4 @@ available_note = "Exige a carta do Pidgey faminto na Rota 35."
 
 [[quests]]
 id = "q-0293"
-available_note = "Um tópico misto. O fã do S.S. Anne e o tutor de Eruption só existem se o navio foi salvo; o ensaio de dança das Garotas Kimono exige a história de Koume em Ilex Forest."
+available_note = "Um tópico misto. O fã do S.S. Anne e o tutor de Erupção só existem se o navio foi salvo; o ensaio de dança das Garotas Kimono exige a história de Koume na Floresta Ilex."

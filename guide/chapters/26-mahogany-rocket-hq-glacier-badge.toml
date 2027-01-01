@@ -1,22 +1,22 @@
 id = "ch26-mahogany-rocket-hq-glacier-badge"
 order = 26
-title = "Capítulo 26: Mahogany Town, o Team Rocket HQ e a Insígnia da Geleira"
-summary = "A loja de lembranças que esconde uma base Rocket, as Boot Camp Ruins, os três andares do QG e o Ginásio sem clima de Pryce."
+title = "Capítulo 26: Cidade de Mahogany, o QG da Equipe Rocket e a Insígnia da Geleira"
+summary = "A loja de lembranças que esconde uma base Rocket, as Ruínas do Acampamento, os três andares do QG e o Ginásio sem clima de Pryce."
 kind = "story"
-hidden_items = ["Team Rocket HQ", "Team Rocket HQ B2F"]
+hidden_items = ["QG da Equipe Rocket", "2º subsolo do QG da Equipe Rocket"]
 intro = """
-As ondas de rádio que causam interferência em Lake of Rage vêm de uma **base da Equipe Rocket sob a loja de lembranças de Mahogany Town**. **Lance, Pryce, Gold e Crystal** entram com você, mas o atendente da loja nega tudo: Pryce manda você procurar do lado de fora. O antigo campo de treinamento da Equipe Rocket, as **Boot Camp Ruins** na ponta leste de Mt. Mortar B1F, esconde a passagem secreta para dentro da base. Quando a base cai, Pryce cancela a aposentadoria e o Ginásio reabre.
+As ondas de rádio que causam interferência no Lago da Fúria vêm de uma **base da Equipe Rocket sob a loja de lembranças da Cidade de Mahogany**. **Lance, Pryce, Gold e Crystal** entram com você, mas o atendente da loja nega tudo: Pryce manda você procurar do lado de fora. O antigo campo de treinamento da Equipe Rocket, as **Ruínas do Acampamento** na ponta leste do 1º subsolo do Monte Mortar, esconde a passagem secreta para dentro da base. Quando a base cai, Pryce cancela a aposentadoria e o Ginásio reabre.
 
-**Missão principal neste capítulo:** revistar a loja com Pryce, decifrar a senha nas Boot Camp Ruins, abrir caminho pelo B1F, B2F e B3F do QG até a sala de Archer e a sala do rádio, e conquistar a **Insígnia da Geleira**.
+**Missão principal neste capítulo:** revistar a loja com Pryce, decifrar a senha nas Ruínas do Acampamento, abrir caminho pelo 1º subsolo, 2º subsolo e 3º subsolo do QG até a sala de Archer e a sala do rádio, e conquistar a **Insígnia da Geleira**.
 
-**Antes da Insígnia da Geleira:** o trapaceiro do ímã no Cassino de Goldenrod. **Não perca a Rainbow Wing:** é uma Poké Ball de item na sala de Archer e você precisa dela para a Bell Tower no Capítulo 30 (o guarda da loja deixa você voltar para a base depois).
+**Antes da Insígnia da Geleira:** o trapaceiro do ímã no Cassino de Goldenrod. **Não perca a Asa Arco-íris:** é uma Poké Bola de item na sala de Archer e você precisa dela para a Torre dos Sinos no Capítulo 30 (o guarda da loja deixa você voltar para a base depois).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**A loja de lembranças e as Boot Camp Ruins.** Aproxime-se da porta da loja: Gold, Crystal, Lance e Pryce entram com você. Fale com **Pryce** lá dentro; ele manda você procurar do lado de fora. Vá às Boot Camp Ruins (a porta fica bem na extremidade leste de Mt. Mortar B1F, Capítulo 25). Seu amigo (Green para jogadores meninos, Red para jogadoras meninas) e Silver esperam lá. Examine o **PC no escritório** (pede uma senha de cinco dígitos), leia o **caderno de Archer** no grande salão e descubra os dígitos pelos números da Pokédex no bilhete amassado: o código é **1 4 2 4 6**. A passagem para a base abre na sala ao sul.
+**A loja de lembranças e as Ruínas do Acampamento.** Aproxime-se da porta da loja: Gold, Crystal, Lance e Pryce entram com você. Fale com **Pryce** lá dentro; ele manda você procurar do lado de fora. Vá às Ruínas do Acampamento (a porta fica bem na extremidade leste do 1º subsolo do Monte Mortar, Capítulo 25). Seu amigo (Green para jogadores meninos, Red para jogadoras meninas) e Silver esperam lá. Examine o **PC no escritório** (pede uma senha de cinco dígitos), leia o **caderno de Archer** no grande salão e descubra os dígitos pelos números da Pokédex no bilhete amassado: o código é **1 4 2 4 6**. A passagem para a base abre na sala ao sul.
 """
 unlocks = ["q-0323"]
 evidence = "guide/11 q-0323 (arquivo de script 881: vars 0x4098 = 21 a 26 pelas ruínas; arquivos 88 e 926 para a loja, @498 SetVar 0x4098 = 18, @422 = 19, @736 = 20), guide/11 q-0324 etapa 1 (Pryce manda procurar do lado de fora)."
@@ -25,17 +25,17 @@ evidence = "guide/11 q-0323 (arquivo de script 881: vars 0x4098 = 21 a 26 pelas 
 id = "s02"
 main = true
 text = """
-**O Team Rocket HQ.** A base tem três andares e a sala de Archer. B1F: estátuas de Persian são câmeras que chamam Recrutas; a sala de controle abre todas as passagens e uma **Sun Stone** fica nesse andar. B2F: Butch e Cassidy, Scientist Fujimoto (derrote-o pela **Secret Key**) e Karen, que está derrotando Silver. B3F: a porta da sala dos Executivos exige a Secret Key e duas senhas ("Slowpoke Tail" e "Raticate Tail"); atrás dela, "Giovanni" é Petrel disfarçado. A sala de Archer tem uma Batalha em Dupla seguida direto pelo próprio Archer, **sem cura no meio**. A última luta é na sala do rádio, onde você para os Electrode. **Fale com o Chatot de Petrel no B2F antes de sair** (chance única). **Isso encerra para sempre:** a garota com o Sentret abatido na Rota 43 não pede mais a fruta depois que o QG é limpo.
+**O QG da Equipe Rocket.** A base tem três andares e a sala de Archer. 1º subsolo: estátuas de Persian são câmeras que chamam Recrutas; a sala de controle abre todas as passagens e uma **Pedra Solar** fica nesse andar. 2º subsolo: Butch e Cassidy, Cientista Fujimoto (derrote-a pela **Chave Secreta**) e Karen, que está derrotando Silver. 3º subsolo: a porta da sala dos Executivos exige a Chave Secreta e duas senhas ("Cauda de Slowpoke" e "Cauda de Raticate"); atrás dela, "Giovanni" é Petrel disfarçado. A sala de Archer tem uma Batalha em Dupla seguida direto pelo próprio Archer, **sem cura no meio**. A última luta é na sala do rádio, onde você para os Electrode. **Fale com o Chatot de Petrel no 2º subsolo antes de sair** (chance única). **Isso encerra para sempre:** a garota com o Sentret abatido na Rota 43 não pede mais a fruta depois que o QG é limpo.
 """
 unlocks = ["q-0324", "q-0335"]
 closes = ["q-0333"]
-evidence = "guide/11 q-0324 (arquivos de script 89 e 90: @716 SetVar 0x4098 = 27, @2331 / @3047 = 28, arquivo 90 @811 = 29, @3001 = 30; arquivo 933 @3313 = 31; o Chatot some quando você sai do B2F), guide/12 q-0335 (Secret Key e as duas senhas), guide/12 q-0333 ('depois que o QG é limpo, ela não pede mais a fruta')."
+evidence = "guide/11 q-0324 (arquivos de script 89 e 90: @716 SetVar 0x4098 = 27, @2331 / @3047 = 28, arquivo 90 @811 = 29, @3001 = 30; arquivo 933 @3313 = 31; o Chatot some quando você sai do 2º subsolo), guide/12 q-0335 (Chave Secreta e as duas senhas), guide/12 q-0333 ('depois que o QG é limpo, ela não pede mais a fruta')."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**O Ginásio de Mahogany.** O Ginásio reabre porque Pryce cancela a aposentadoria. É uma **Batalha em Dupla** (você precisa de pelo menos 2 Pokémon) e Pryce recusa qualquer pessoa levando um Pokémon cuja Habilidade altere o clima (a verificação é por espécie). Vença para ganhar a **Insígnia da Geleira**. **Isso encerra para sempre:** o trapaceiro do ímã no Cassino de Goldenrod. Após o QG, a assistente de enfermeira no Centro Pokémon de Mahogany dá Durin Berries para a Ice Path, e um bando de Pidgeot e Noctowl briga na Rota 43.
+**O Ginásio de Mahogany.** O Ginásio reabre porque Pryce cancela a aposentadoria. É uma **Batalha em Dupla** (você precisa de pelo menos 2 Pokémon) e Pryce recusa qualquer pessoa levando um Pokémon cuja Habilidade altere o clima (a verificação é por espécie). Vença para ganhar a **Insígnia da Geleira**. **Isso encerra para sempre:** o trapaceiro do ímã no Cassino de Goldenrod. Após o QG, a assistente de enfermeira no Centro Pokémon de Mahogany dá Frutas Durin para a Trilha de Gelo, e um bando de Pidgeot e Noctowl briga na Rota 43.
 """
 unlocks = ["q-0325", "q-0327", "q-0336"]
 closes = ["q-0264"]
@@ -43,7 +43,7 @@ evidence = "guide/11 q-0325 (Ginásio só após o capítulo do QG, lista sem cli
 
 [[quests]]
 id = "q-0323"
-available_note = "A porta para as ruínas fica na ponta leste de Mt. Mortar B1F."
+available_note = "A porta para as ruínas fica na ponta leste do 1º subsolo do Monte Mortar."
 
 [[quests]]
 id = "q-0324"
@@ -52,7 +52,7 @@ level_note = "Karen é Nv. 90; a sala de Archer é uma Batalha em Dupla seguida 
 [[quests]]
 id = "q-0335"
 needs = ["q-0324"]
-available_note = "Exige a Secret Key do B2F."
+available_note = "Exige a Chave Secreta do 2º subsolo."
 level_note = "Charon, Cyrus, Ariana e Lawrence são Nv. 87-90; Petrel é Nv. 86-87."
 
 [[quests]]

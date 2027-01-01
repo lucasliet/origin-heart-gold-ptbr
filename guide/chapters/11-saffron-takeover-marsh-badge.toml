@@ -1,21 +1,21 @@
 id = "ch11-saffron-takeover-marsh-badge"
 order = 11
-title = "Capítulo 11: Pokémon Tower, a Invasão de Saffron e a Insígnia do Pântano"
-summary = "Faça a Sabrina rir na Pokémon Tower, retome Saffron City da Equipe Rocket e conquiste a Insígnia do Pântano."
+title = "Capítulo 11: Torre Pokémon, a Invasão de Saffron e a Insígnia do Pântano"
+summary = "Faça a Sabrina rir na Torre Pokémon, retome Cidade de Saffron da Equipe Rocket e conquiste a Insígnia do Pântano."
 kind = "story"
 intro = """
-Tudo está alinhado para o desafio da Sabrina: você fez o teste de força de vontade no Ginásio de Saffron (Capítulo 8), tem a Insígnia do Vulcão e viu Mewtwo fugir no laboratório Detrick (Capítulo 10). Se faltar qualquer um deles, Sabrina na Pokémon Tower manda você embora.
+Tudo está alinhado para o desafio da Sabrina: você fez o teste de força de vontade no Ginásio de Saffron (Capítulo 8), tem a Insígnia do Vulcão e viu Mewtwo fugir no laboratório Detrick (Capítulo 10). Se faltar qualquer um deles, Sabrina na Torre Pokémon manda você embora.
 
-**Missão principal neste capítulo:** faça a Sabrina rir na Pokémon Tower (a ligação que encerra a cena avisa que a Equipe Rocket tomou Saffron City), entre na cidade selada pela dimensão de bolso da Sabrina, abra caminho pela Silph Co. até o Chefe da Equipe Rocket e depois enfrente Sabrina pela **Insígnia do Pântano** (Fly).
+**Missão principal neste capítulo:** faça a Sabrina rir na Torre Pokémon (a ligação que encerra a cena avisa que a Equipe Rocket tomou Cidade de Saffron), entre na cidade selada pela dimensão de bolso da Sabrina, abra caminho pela Silph S.A. até o Chefe da Equipe Rocket e depois enfrente Sabrina pela **Insígnia do Pântano** (Voar).
 
-**Antes de ir à torre, termine isto, pois a invasão fecha tudo para sempre:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean (se você ainda não derrotou o recruta da Rota 24), o Swablu da Rota 11, o Esquadrão Squirtle da Rota 9 (iniciais de Pikachu), a Maratona de Batalhas de Fuchsia e sua White Flute, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. O Lapras do funcionário e os doces da Vovó para Shota terminam mais tarde neste capítulo.
+**Antes de ir à torre, termine isto, pois a invasão fecha tudo para sempre:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean (se você ainda não derrotou o recruta da Rota 24), o Swablu da Rota 11, o Esquadrão Squirtle da Rota 9 (iniciais de Pikachu), a Maratona de Batalhas de Fuchsia e sua Flauta Branca, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. O Lapras do funcionário e os doces da Vovó para Shota terminam mais tarde neste capítulo.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Pokémon Tower, o teste do riso da Sabrina.** Sabrina espera nos andares superiores da torre, com seu Alakazam. Aceite o treinamento de força de vontade dela ("Faça-me rir"). O menu dela começa apenas com "Contar uma piada"; cada Pokémon fantasma na torre (um Gastly, um Haunter e um Gengar) dá mais uma ideia depois que Sabrina passa a tarefa. Experimente todas as quatro opções uma vez cada. Depois da quarta, você diz que não vai desistir e ela ri.
+**Torre Pokémon, o teste do riso da Sabrina.** Sabrina espera nos andares superiores da torre, com seu Alakazam. Aceite o treinamento de força de vontade dela ("Não me faça rir"). O menu dela começa apenas com "Contar uma piada"; cada Pokémon fantasma na torre (um Gastly, um Haunter e um Gengar) dá mais uma ideia depois que Sabrina passa a tarefa. Experimente todas as quatro opções uma vez cada. Depois da quarta, você diz que não vai desistir e ela ri.
 """
 unlocks = ["q-0065"]
 evidence = "guide/03 q-0065 (arquivo de script 17 scripts 23, 26, 28, 29; flag de tarefa 1504; opções 1505-1508; checagem da Insígnia do Vulcão em L1383; var 0x40AF != 0 em L3237 ou 'profundamente concentrada no treino'). A flag de ocultação 1100 da Sabrina da torre é limpa pela cena do Ginásio (830 @927) e definida de novo pela invasão (17 @11987). A flag de ocultação 1570 dos fantasmas é limpa no escritório do presidente (795)."
@@ -24,7 +24,7 @@ evidence = "guide/03 q-0065 (arquivo de script 17 scripts 23, 26, 28, 29; flag d
 id = "s02"
 main = true
 text = """
-**A ligação: a Equipe Rocket invadiu Saffron City.** No instante em que Sabrina ri, a invasão de Saffron começa. **Isto fecha para sempre tudo o que você ainda não fez desta lista:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean, o Swablu da Rota 11, o Esquadrão Squirtle na Rota 9, a Maratona de Batalhas de Fuchsia e a White Flute, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. Os moradores e as lojas de Saffron somem até a cidade ser libertada, e Koga fica fora do Ginásio de Fuchsia.
+**A ligação: a Equipe Rocket invadiu Cidade de Saffron.** No instante em que Sabrina ri, a invasão de Saffron começa. **Isto fecha para sempre tudo o que você ainda não fez desta lista:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean, o Swablu da Rota 11, o Esquadrão Squirtle na Rota 9, a Maratona de Batalhas de Fuchsia e a Flauta Branca, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. Os moradores e as lojas de Saffron somem até a cidade ser libertada, e Koga fica fora do Ginásio de Fuchsia.
 """
 unlocks = ["q-0110"]
 closes = ["q-0033", "q-0035", "q-0054", "q-0056", "q-0089", "q-0090", "q-0093", "q-0094"]
@@ -34,7 +34,7 @@ evidence = "arquivo de script 17 L11987-L12610 (final da cena da torre): SetFlag
 id = "s03"
 main = true
 text = """
-**Entrando em Saffron.** Uma barreira invisível sela todos os quatro portões. No portão da Rota 8 (lado de Lavender) Sabrina, Agatha e seu amigo explicam a situação e mandam você checar os outros três portões: fale com pelo menos uma **pessoa** (não um Pokémon) nos portões norte, sul e oeste. Depois volte até Sabrina e diga Sim: ela envia você pela dimensão de bolso dela. Lá dentro, a guardiã na casa do sudeste entrega a **Sub. Doll** e manda você para dentro do Ginásio de Saffron ocupado. Blue se junta a você lá e vocês expulsam os Rockets juntos; ele sugere infiltrar-se na Silph Co.
+**Entrando em Saffron.** Uma barreira invisível sela todos os quatro portões. No portão da Rota 8 (lado de Lavender) Sabrina, Agatha e seu amigo explicam a situação e mandam você checar os outros três portões: fale com pelo menos uma **pessoa** (não um Pokémon) nos portões norte, sul e oeste. Depois volte até Sabrina e diga Sim: ela envia você pela dimensão de bolso dela. Lá dentro, a guardiã na casa do sudeste entrega o **Boneco Substituto** e manda você para dentro do Ginásio de Saffron ocupado. Blue se junta a você lá e vocês expulsam os Rockets juntos; ele sugere infiltrar-se na Silph S.A.
 """
 unlocks = ["q-0111"]
 evidence = "guide/04 q-0111 (arquivo de script 188 script 16, L618-L2723; flags de portão 1494-1496 limpas ao falar com pessoas: arquivos 179, 184, 186; Warp 405; cena do Blue no banco de mensagens 524 linhas 20-44, jogada no emulador pelo autor anterior)."
@@ -43,28 +43,28 @@ evidence = "guide/04 q-0111 (arquivo de script 188 script 16, L618-L2723; flags 
 id = "s04"
 main = true
 text = """
-**Silph Co.** Use o elevador até a Rotom's Room (vigiada por quatro Recrutas e pelo Executivo Lawrence, que está no Nv. 73-74: leve uma equipe saudável). Um painel brilhante no chão no canto sudeste leva ao andar dos reféns. Lá, após Jessie, James e a luta contra Maxie, o funcionário na sala dos reféns oferece um **Lapras Nv. 70**: pegue-o antes de subir, porque **os reféns vão embora quando a batalha contra o Chefe da Equipe Rocket termina**. Do lado de fora do Dojo Hunyuan, um Recruta Rocket está importunando Mestre Ma (opcional).
+**Silph S.A.** Use o elevador até o Quarto do Rotom (vigiada por quatro Recrutas e pelo Executivo Lawrence, que está no Nv. 73-74: leve uma equipe saudável). Um painel brilhante no chão no canto sudeste leva ao andar dos reféns. Lá, após Jessie, James e a luta contra Maxie, o funcionário na sala dos reféns oferece um **Lapras Nv. 70**: pegue-o antes de subir, porque **os reféns vão embora quando a batalha contra o Chefe da Equipe Rocket termina**. Do lado de fora do Dojô Hunyuan, um Recruta Rocket está importunando Mestre Ma (opcional).
 """
 unlocks = ["q-0119", "q-0109", "q-0118"]
-evidence = "guide/05 q-0119 (arquivo de script 835 scripts 2-8, objetos da invasão ocultados pela flag 1208), guide/04 q-0109 (755 script 28 L3176; reféns ocultados pela flag 1208, definida em 834 @5066/@5207), guide/05 q-0118 (824 scripts 37, 38). A Rotom's Room também fica aberta antes da invasão (flag 1208 oculta apenas os objetos da invasão); ela está colocada aqui porque o painel no chão dela é o caminho para seguir adiante."
+evidence = "guide/05 q-0119 (arquivo de script 835 scripts 2-8, objetos da invasão ocultados pela flag 1208), guide/04 q-0109 (755 script 28 L3176; reféns ocultados pela flag 1208, definida em 834 @5066/@5207), guide/05 q-0118 (824 scripts 37, 38). O Quarto do Rotom também fica aberta antes da invasão (flag 1208 oculta apenas os objetos da invasão); ela está colocada aqui porque o painel no chão dela é o caminho para seguir adiante."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**O escritório do presidente.** Derrote Ariana no topo da Silph Co. para chegar ao escritório, onde o Chefe da Equipe Rocket pressiona o presidente para se juntar à Equipe Rocket. Escolha como agir (muda apenas algumas falas), veja sua Sub. Doll absorver o golpe e enfrente o **Chefe da Equipe Rocket** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, todos Nv. 100). **Perder não faz você desmaiar e a história continua de qualquer jeito.** Você acorda no Centro Pokémon e Lance entrega um Vs. Recorder: **Saffron está libertada**, os reféns foram embora e o recado dos doces da Vovó em Celadon acabou.
+**O escritório do presidente.** Derrote Ariana no topo da Silph S.A. para chegar ao escritório, onde o Chefe da Equipe Rocket pressiona o presidente para se juntar à Equipe Rocket. Escolha como agir (muda apenas algumas falas), veja seu Boneco Substituto absorver o golpe e enfrente o **Chefe da Equipe Rocket** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, todos Nv. 100). **Perder não faz você desmaiar e a história continua de qualquer jeito.** Você acorda no Centro Pokémon e Lance entrega um Gravador VS: **Saffron está libertada**, os reféns foram embora e o recado dos doces da Vovó em Celadon acabou.
 """
 unlocks = ["q-0112"]
 closes = ["q-0109", "q-0078"]
-evidence = "guide/04 q-0112 (arquivo de script 834 script 30 Ariana L1401, escolha L3400/L3756, batalha L4755, Vs. Recorder L5641, flags finais L5948-L6010; libertação define 0x40cf = 5 @5994, que fecha o recado da Vovó, e limpa a flag de ocultação 755 do Koga @5968)."
+evidence = "guide/04 q-0112 (arquivo de script 834 script 30 Ariana L1401, escolha L3400/L3756, batalha L4755, Gravador VS L5641, flags finais L5948-L6010; libertação define 0x40cf = 5 @5994, que fecha o recado da Vovó, e limpa a flag de ocultação 755 do Koga @5968)."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**A Insígnia do Pântano.** Com Saffron livre novamente, enfrente **Sabrina** no Ginásio dela pela **Insígnia do Pântano**, que permite aos seus Pokémon usar Fly fora de batalha. Ela registra o número dela e manda você visitar as **Ilhas Alto Mare**, onde a Vovó Mae domina golpes supremos: **o porto de Vermilion reabriu**, então leve seu S.S. Ticket até lá. A Insígnia do Pântano também libera dois Treinadores opcionais fortes: Veteran Dawn na Rota 9 agora, e Ace Trainer Marisa na Rota 11 assim que uma cena posterior da história em Johto tiver acontecido. Koga voltou a Fuchsia para o que tiver restado naquela cidade.
+**A Insígnia do Pântano.** Com Saffron livre novamente, enfrente **Sabrina** no Ginásio dela pela **Insígnia do Pântano**, que permite aos seus Pokémon usar Voar fora de batalha. Ela registra o número dela e manda você visitar as **Ilhas Alto Mare**, onde a Vó Mae domina golpes supremos: **o porto de Vermilion reabriu**, então leve seu Bilhete S.S. até lá. A Insígnia do Pântano também libera dois Treinadores opcionais fortes: Veterana Dawn na Rota 9 agora, e Treinadora Ás Marisa na Rota 11 assim que uma cena posterior da história em Johto tiver acontecido. Koga voltou a Fuchsia para o que tiver restado naquela cidade.
 """
-evidence = "arquivo de script 826 (script 1: Insígnia do Pântano apenas depois que flag 1166 (Saffron libertada) está definida, GiveBadge 4 @165; script 3 @830-@1013: número da Sabrina, 'O porto em Vermilion City está aberto de novo. Leve seu S.S. Ticket até lá', limpa as flags do porto e das ilhas 1494-1508/2013-2019, define 0x4097 = 2); guide/03 q-0066 (Rota 9 Dawn: CheckBadge 4; Rota 11 Marisa: CheckBadge 4 e flag 759)."
+evidence = "arquivo de script 826 (script 1: Insígnia do Pântano apenas depois que flag 1166 (Saffron libertada) está definida, GiveBadge 4 @165; script 3 @830-@1013: número da Sabrina, 'O porto na Cidade de Vermilion está aberto de novo. Leve seu Bilhete S.S. até lá', limpa as flags do porto e das ilhas 1494-1508/2013-2019, define 0x4097 = 2); guide/03 q-0066 (Rota 9 Dawn: CheckBadge 4; Rota 11 Marisa: CheckBadge 4 e flag 759)."
 
 [[quests]]
 id = "q-0065"

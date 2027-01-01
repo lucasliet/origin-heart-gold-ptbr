@@ -22,11 +22,11 @@ class HiddenItems(unittest.TestCase):
     def test_counts_include_spots_without_screenshots(self):
         self.assertEqual(sum(s['count'] for s in self.sections.values()), 210)
         self.assertEqual(sum(s['missing'] for s in self.sections.values()), 6)
-        self.assertEqual(self.sections['Celadon City']['count'], 1)
-        self.assertEqual(self.sections['Celadon City']['missing'], 1)
+        self.assertEqual(self.sections['Cidade de Celadon']['count'], 1)
+        self.assertEqual(self.sections['Cidade de Celadon']['missing'], 1)
 
     def test_unknown_or_duplicate_locations_fail_generation(self):
-        for names in (['Typo City'], ['Pewter City', 'Pewter City']):
+        for names in (['Typo City'], ['Cidade de Pewter', 'Cidade de Pewter']):
             with self.subTest(names=names), self.assertRaises(SystemExit):
                 guide.chapter_hidden_items({'_file': 'example.toml', 'hidden_items': names}, self.sections)
 
@@ -34,22 +34,22 @@ class HiddenItems(unittest.TestCase):
         self.assertEqual(guide.chapter_hidden_items({}, self.sections), [])
 
     def test_native_disclosure_preserves_links_and_caveats_through_mdx(self):
-        chapter = {'_file': 'example.toml', 'hidden_items': ['Celadon City', 'Diglett’s Cave']}
+        chapter = {'_file': 'example.toml', 'hidden_items': ['Cidade de Celadon', 'Caverna dos Diglett']}
         text = '\n'.join(guide.chapter_hidden_items(chapter, self.sections))
         self.assertNotIn(' open', text)
         self.assertNotIn('<img', text)
         self.assertIn('(1 sem captura de tela)', text)
         for source in (text, guide.escape_mdx(text)):
             page = guide.rewrite_links(source, 1, {}, [])
-            self.assertIn('(../hidden-items/#digletts-cave)', page)
-            self.assertIn('(../hidden-items/#celadon-city)', page)
+            self.assertIn('(../hidden-items/#caverna-dos-diglett)', page)
+            self.assertIn('(../hidden-items/#cidade-de-celadon)', page)
             self.assertIn('(../hidden-items/)', page)
 
     def test_areas_carry_pictures_and_directions_but_no_sources(self):
-        chapter = {'_file': 'example.toml', 'hidden_items': ['Rota 3', 'Celadon City']}
+        chapter = {'_file': 'example.toml', 'hidden_items': ['Rota 3', 'Cidade de Celadon']}
         text = '\n'.join(guide.chapter_hidden_areas(chapter, self.sections))
         self.assertIn('<section class="chapter-hidden-area" data-area="Rota 3" data-spots="1" data-anchor="rota-3">', text)
-        self.assertIn('![Rota 3: Ultra Ball obtido', text)
+        self.assertIn('![Rota 3: Ultra Bola na caixa de texto', text)
         self.assertIn('**Sem captura de tela.**', text)
         self.assertNotIn('*Fonte:*', text)
         self.assertNotIn('*Source:*', text)

@@ -1,22 +1,22 @@
 id = "ch32-final-march-hall-of-fame"
 order = 32
 title = "Capítulo 32: A Marcha Final e o Hall da Fama Final"
-summary = "A guerra total da Equipe Rocket: a transmissão da Torre de Rádio, Victory Road, Mewtwo, as salas da Elite dos Quatro e Giovanni no Hall da Fama."
+summary = "A guerra total da Equipe Rocket: a transmissão da Torre de Rádio, Estrada da Vitória, Mewtwo, as salas da Elite dos Quatro e Giovanni no Hall da Fama."
 kind = "story"
-hidden_items = ["Goldenrod City", "Victory Road", "Victory Road 2F", "Victory Road 3F", "Indigo Plateau"]
+hidden_items = ["Cidade de Goldenrod", "Estrada da Vitória", "2º andar da Estrada da Vitória", "3º andar da Estrada da Vitória", "Planalto Índigo"]
 intro = """
-Goodshow manda você para casa descansar. Enquanto você descansa, a Equipe Rocket inicia uma guerra total: ataca a Torre de Rádio de Goldenrod e depois o Quartel-General da Liga Pokémon. Como Campeão Herói, você transmite um chamado às armas pela Torre de Rádio e marcha sobre Indigo Plateau pela Victory Road, pela encosta do planalto e pelas salas da Elite dos Quatro, agora tomadas por Executivos da Equipe Rocket, até Giovanni no Hall da Fama. Sua **entrada final no Hall da Fama** encerra a história. Tudo depois dela é pós-jogo.
+Goodshow manda você para casa descansar. Enquanto você descansa, a Equipe Rocket inicia uma guerra total: ataca a Torre de Rádio de Goldenrod e depois o Quartel-General da Liga Pokémon. Como Campeão Herói, você transmite um chamado às armas pela Torre de Rádio e marcha sobre o Planalto Índigo pela Estrada da Vitória, pela encosta do planalto e pelas salas da Elite dos Quatro, agora tomadas por Executivos da Equipe Rocket, até Giovanni no Hall da Fama. Sua **entrada final no Hall da Fama** encerra a história. Tudo depois dela é pós-jogo.
 
-**Missão principal neste capítulo:** transmitir da Torre de Rádio, abrir caminho pela Victory Road (o sósia de Blue, seus companheiros), vencer a Batalha Múltipla com a ajuda de Mewtwo, passar pelas quatro salas da Elite dos Quatro, Archer e Ariana, e vencer as três batalhas seguidas de Giovanni.
+**Missão principal neste capítulo:** transmitir da Torre de Rádio, abrir caminho pela Estrada da Vitória (o sósia de Blue, seus companheiros), vencer a Batalha Múltipla com a ajuda de Mewtwo, passar pelas quatro salas da Elite dos Quatro, Archer e Ariana, e vencer as três batalhas seguidas de Giovanni.
 
-**Coisas que você ainda pode perder aqui:** todas as declarações de romance (uma por jogo), Mewtwo (pegue antes da Elite dos Quatro) e a prova do chefe de Six Island (Capítulo 31). Tudo isso fecha com a entrada final no Hall da Fama. **Não há cura dentro das salas da Elite dos Quatro.**
+**Coisas que você ainda pode perder aqui:** todas as declarações de romance (uma por jogo), Mewtwo (pegue antes da Elite dos Quatro) e a prova do chefe da Ilha Seis (Capítulo 31). Tudo isso fecha com a entrada final no Hall da Fama. **Não há cura dentro das salas da Elite dos Quatro.**
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Casa e a Torre de Rádio.** Goodshow diz para você ir para casa descansar enquanto a Equipe Rocket ainda não começou a guerra total. Descanse em casa em Pallet Town; então a Equipe Rocket ataca a Torre de Rádio em Goldenrod City e o QG da Liga. Vá ao Mirante no topo da Torre de Rádio: o diretor deixa você transmitir ao vivo para toda a região, um chamado às armas que faz os Líderes de Ginásio enviarem suprimentos a Goldenrod e Saffron. A transmissão ativa as cenas da Victory Road e também libera a **declaração de Misty** no Ginásio de Cerulean para jogadores meninos (ela pergunta por que você não está em Indigo Plateau).
+**Casa e a Torre de Rádio.** Goodshow diz para você ir para casa descansar enquanto a Equipe Rocket ainda não começou a guerra total. Descanse em casa na Cidade de Pallet; então a Equipe Rocket ataca a Torre de Rádio na Cidade de Goldenrod e o QG da Liga. Vá ao Mirante no topo da Torre de Rádio: o diretor deixa você transmitir ao vivo para toda a região, um chamado às armas que faz os Líderes de Ginásio enviarem suprimentos a Goldenrod e Saffron. A transmissão ativa as cenas da Estrada da Vitória e também libera a **declaração de Misty** no Ginásio de Cerulean para jogadores meninos (ela pergunta por que você não está no Planalto Índigo).
 """
 unlocks = ["q-0042"]
 evidence = "arquivo de script 31 (script 29: @3322 e @3854 SetVar 0x40a2 = 20 após o relatório da peregrinação, 'vá para casa e descanse'), arquivo 843 (script 4 @1025 SetVar 0x40a2 = 21), arquivo 842 (script 15 @5078 SetVar 0x40a2 = 22, muitas flags marcadas e limpas), arquivo 34 (Torre de Rádio: a transmissão ao vivo, @3187 ClearFlag 2311, @3191 ClearFlag 2312; @6164 SetVar 0x40a2 = 23). guide/02 q-0042 (declaração de Misty: após a transmissão ao vivo, antes do Hall da Fama final; arquivo 758 L6418 exige flag 2311 limpa)."
@@ -25,16 +25,16 @@ evidence = "arquivo de script 31 (script 29: @3322 e @3854 SetVar 0x40a2 = 20 ap
 id = "s02"
 main = true
 text = """
-**Victory Road.** No 1F **Blue** está preso em um impasse contra um sósia da Equipe Rocket, e você precisa dizer qual Blue é o verdadeiro. **"O da direita é o verdadeiro Blue"** é a certa; a resposta errada não pode ser desfeita, obriga você a enfrentar o verdadeiro Blue também e fecha a rota de romance de Blue para jogadoras meninas. Seus companheiros enfrentam a Equipe Rocket na Victory Road e ficam para trás para curar: **fale novamente apenas com o par que você escolheu** para ter uma declaração (uma por jogo). No **3F**, depois que a barreira no portão é quebrada, Silver e Crystal têm mais duas cenas, e o lado que perdeu a disputa da obra de Vermilion (Capítulo 5) volta lá.
+**Estrada da Vitória.** No 1º andar **Blue** está preso em um impasse contra um sósia da Equipe Rocket, e você precisa dizer qual Blue é o verdadeiro. **"O da direita é o verdadeiro Blue"** é a certa; a resposta errada não pode ser desfeita, obriga você a enfrentar o verdadeiro Blue também e fecha a rota de romance de Blue para jogadoras meninas. Seus companheiros enfrentam a Equipe Rocket na Estrada da Vitória e ficam para trás para curar: **fale novamente apenas com o par que você escolheu** para ter uma declaração (uma por jogo). No **3º andar**, depois que a barreira no portão é quebrada, Silver e Crystal têm mais duas cenas, e o lado que perdeu a disputa da obra de Vermilion (Capítulo 5) volta lá.
 """
 unlocks = ["q-0019", "q-0021", "q-0173"]
-evidence = "guide/01 q-0019 (arquivo de script 109 script 12: a resposta errada marca flag 2153), q-0021 (arquivo 109 scripts 14, 18, 21, 24: pontos de declaração, uma declaração por jogo; flags 1618 e 1645), guide/06 q-0173 (Victory Road 3F; arquivo 110), nota de guide/03 q-0020 (a Poké Ball falsa, colocada no Capítulo 13). Os objetos da Victory Road aguardam a limpeza da flag 2311 pela transmissão da Torre de Rádio (Fonte de guide/01 q-0021)."
+evidence = "guide/01 q-0019 (arquivo de script 109 script 12: a resposta errada marca flag 2153), q-0021 (arquivo 109 scripts 14, 18, 21, 24: pontos de declaração, uma declaração por jogo; flags 1618 e 1645), guide/06 q-0173 (3º andar da Estrada da Vitória; arquivo 110), nota de guide/03 q-0020 (a Poké Bola falsa, colocada no Capítulo 13). Os objetos da Estrada da Vitória aguardam a limpeza da flag 2311 pela transmissão da Torre de Rádio (Fonte de guide/01 q-0021)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**A encosta de Indigo Plateau e Mewtwo.** No alto da Victory Road, Cyrus e Charon erguem uma barreira espacial. **Mewtwo** quebra a barreira de Palkia e você vence uma **Batalha Múltipla** ao lado dele. Depois Mewtwo espera no meio do caminho, cerca de 28 passos ao norte da saída da Victory Road, e diz: "Quando tiver organizado sua equipe... venha me procurar aqui." **Pegue-o antes de entrar na Elite dos Quatro** (ele fecha para sempre). Cerca de nove passos ao norte de Mewtwo, **Steven** (jogadoras meninas) e **Cynthia** (jogadores meninos) descansam junto ao caminho: fale com o par escolhido para uma declaração se a rota do romance estiver ativa e ninguém mais tiver recebido declaração.
+**A encosta do Planalto Índigo e Mewtwo.** No alto da Estrada da Vitória, Cyrus e Charon erguem uma barreira espacial. **Mewtwo** quebra a barreira de Palkia e você vence uma **Batalha Múltipla** ao lado dele. Depois Mewtwo espera no meio do caminho, cerca de 28 passos ao norte da saída da Estrada da Vitória, e diz: "Depois de organizar a sua equipe... venha me encontrar aqui." **Pegue-o antes de entrar na Elite dos Quatro** (ele fecha para sempre). Cerca de nove passos ao norte de Mewtwo, **Steven** (jogadoras meninas) e **Cynthia** (jogadores meninos) descansam junto ao caminho: fale com o par escolhido para uma declaração se a rota do romance estiver ativa e ninguém mais tiver recebido declaração.
 """
 unlocks = ["q-0194", "q-0195"]
 evidence = "guide/07 q-0194 (capítulo final, depois que Mewtwo quebra a barreira de Palkia; 'O Hall da Fama final o remove para sempre, e quando você entra nas salas da Elite dos Quatro não dá mais para voltar'; arquivo de script 923 script 31), q-0195 (arquivo 923 scripts 29, 30; zona 85 nesta hack)."
@@ -43,7 +43,7 @@ evidence = "guide/07 q-0194 (capítulo final, depois que Mewtwo quebra a barreir
 id = "s04"
 main = true
 text = """
-**As salas da Elite dos Quatro sob a Equipe Rocket.** Depois de atravessar a porta da Elite dos Quatro você não pode voltar e as atendentes não podem curar você; uma enfermeira Rocket no hall de entrada cura sua equipe por **$10.000** cada vez. Em cada uma das quatro salas esperam dois Executivos (Archie e Charon na de Lorelei, Maxie e Cyrus na de Agatha, Proton e Petrel na de Bruno, o Marauder e Lawrence na de Lance): enfrente-os um após o outro ou em Batalha em Dupla. Depois **Archer e Ariana** em uma Batalha em Dupla.
+**As salas da Elite dos Quatro sob a Equipe Rocket.** Depois de atravessar a porta da Elite dos Quatro você não pode voltar e as atendentes não podem curar você; uma enfermeira Rocket no hall de entrada cura sua equipe por **$10.000** cada vez. Em cada uma das quatro salas esperam dois Executivos (Archie e Charon na de Lorelei, Maxie e Cyrus na de Agatha, Proton e Petrel na de Bruno, o Saqueador e Lawrence na de Lance): enfrente-os um após o outro ou em Batalha em Dupla. Depois **Archer e Ariana** em uma Batalha em Dupla.
 """
 unlocks = ["q-0196"]
 evidence = "guide/07 q-0196 (arquivo de script 816 script 12 L1556-L1632 a cura de $10.000, script 9 a porta; arquivos 817-820 as quatro salas; os pares e escolhas na tabela da missão)."
@@ -52,10 +52,10 @@ evidence = "guide/07 q-0196 (arquivo de script 816 script 12 L1556-L1632 a cura 
 id = "s05"
 main = true
 text = """
-**Giovanni e o Hall da Fama final.** No Hall da Fama, Giovanni espera com três batalhas seguidas: uma batalha simples (Arceus, Dialga, Nidoking, Empoleon e outros), uma Batalha em Dupla contra Giovanni e seu sósia de Cerulean Cave (Mewtwo, Rhydon, Tyranitar, Arcanine e outros) e, por fim, uma batalha simples contra um único **Beedrill Nv. 100**. Sua entrada final no Hall da Fama encerra a história e **fecha para sempre** a prova do chefe de Six Island, Mewtwo e todas as cenas de declaração (Victory Road, encosta do planalto, Victory Road 3F e a de Misty). O pós-jogo começa em casa em Pallet Town.
+**Giovanni e o Hall da Fama final.** No Hall da Fama, Giovanni espera com três batalhas seguidas: uma batalha simples (Arceus, Dialga, Nidoking, Empoleon e outros), uma Batalha em Dupla contra Giovanni e seu sósia da Caverna Cerulean (Mewtwo, Rhydon, Tyranitar, Arcanine e outros) e, por fim, uma batalha simples contra um único **Beedrill Nv. 100**. Sua entrada final no Hall da Fama encerra a história e **fecha para sempre** a prova do chefe da Ilha Seis, Mewtwo e todas as cenas de declaração (Estrada da Vitória, encosta do planalto, 3º andar da Estrada da Vitória e a de Misty). O pós-jogo começa em casa na Cidade de Pallet.
 """
 closes = ["q-0167", "q-0194", "q-0021", "q-0042", "q-0173", "q-0195"]
-evidence = "arquivo de script 822 (script 1: @2570 SetVar 0x40a2 = 25; a entrada final L2450-L2582 marca flag 2261; caminho da primeira entrada L20-L316 com flag 2404; L870 o caminho do capítulo final var 0x409e = 18), arquivo 815 (@3815 SetVar 0x40a2 = 24 em Indigo Plateau). Fecha: guide/06 q-0167 ('apenas antes da sua entrada final no Hall da Fama'), guide/07 q-0194 ('perdível ... o Hall da Fama final o remove para sempre'), guide/01 q-0021 ('Declaração ... antes da sua entrada final no Hall da Fama'), guide/02 q-0042 ('Perdível: após o Hall da Fama final ela só oferece batalhas de treino'), q-0173 e q-0195 (cenas de declaração antes da entrada final)."
+evidence = "arquivo de script 822 (script 1: @2570 SetVar 0x40a2 = 25; a entrada final L2450-L2582 marca flag 2261; caminho da primeira entrada L20-L316 com flag 2404; L870 o caminho do capítulo final var 0x409e = 18), arquivo 815 (@3815 SetVar 0x40a2 = 24 no Planalto Índigo). Fecha: guide/06 q-0167 ('apenas antes da sua entrada final no Hall da Fama'), guide/07 q-0194 ('perdível ... o Hall da Fama final o remove para sempre'), guide/01 q-0021 ('Declaração ... antes da sua entrada final no Hall da Fama'), guide/02 q-0042 ('Perdível: após o Hall da Fama final ela só oferece batalhas de treino'), q-0173 e q-0195 (cenas de declaração antes da entrada final)."
 
 [[quests]]
 id = "q-0042"
@@ -70,7 +70,7 @@ level_note = "A equipe do verdadeiro Blue é Nv. 96-97."
 [[quests]]
 id = "q-0021"
 missable = true
-available_note = "Um tópico misto: as declarações na Victory Road fecham no Hall da Fama final; os encontros de Yellow e sua casa são pós-jogo."
+available_note = "Um tópico misto: as declarações na Estrada da Vitória fecham no Hall da Fama final; os encontros de Yellow e sua casa são pós-jogo."
 
 [[quests]]
 id = "q-0173"

@@ -14,11 +14,11 @@ export const hasPdf = existsSync('public/downloads/origin-heartgold-guide.pdf');
 <p><strong>{OFFICIAL_LINE}</strong></p>
 
 Este guia cobre **Origin HeartGold (起源心金) v4.0.3** jogado com o patch de tradução em português brasileiro.
-O jogo começa em Pallet Town, em Kanto. Johto é liberada depois que você se torna Campeão de Kanto e conclui as cenas de história seguintes.
+O jogo começa na Cidade de Pallet, em Kanto. Johto é liberada depois que você se torna Campeão de Kanto e conclui as cenas de história seguintes.
 
 ## O que você precisa para jogar
 
-A tradução PT-BR é distribuída como um patch: ele transforma a sua própria cópia de **Pokémon HeartGold Version (USA)** no Origin HeartGold em português brasileiro.
+A tradução PT-BR é distribuída como um patch, sem suporte: ele transforma a sua própria cópia de **Pokémon HeartGold Version (USA)** no Origin HeartGold em português brasileiro.
 Nenhuma ROM é fornecida aqui, e o patch só funciona nessa versão exata.
 
 O jeito mais fácil é usar o [aplicador de patch deste site](../patch/): arraste seu arquivo de HeartGold (`.nds`, ou um `.zip` contendo o arquivo) e a página confere tudo, aplica o patch no navegador e entrega o jogo traduzido. Nada é enviado para a internet e você não precisa baixar o patch separadamente. Para fazer manualmente:
@@ -27,12 +27,12 @@ O jeito mais fácil é usar o [aplicador de patch deste site](../patch/): arrast
 2. Confira o arquivo: o CRC32 precisa ser **C180A0E9**. No Windows, o 7-Zip exibe esse valor (clique com o botão direito → 7-Zip → CRC SHA → CRC-32). No Mac ou Linux, rode `crc32` ou `python3 -c "import zlib; print(hex(zlib.crc32(open('sua_rom.nds','rb').read())))"` no terminal e confira `c180a0e9`. Se não bater, o patch falha ou o jogo fica corrompido.
 3. Baixe o patch `.xdelta` na <a href={REPO_URL + '/releases'}>release mais recente no GitHub</a>.
 4. Aplique o patch com uma ferramenta xdelta, por exemplo o [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/) direto no navegador: selecione seu HeartGold `.nds` como origem, o `.xdelta` como patch, aplique e salve o novo `.nds`. Guarde o arquivo original.
-5. Jogue o novo `.nds`. O projeto base é testado no melonDS e DeSmuME; outros emuladores e flashcarts ainda têm testes limitados.
+5. Jogue o novo `.nds`. O patch em português foi testado no DeSmuME, e o projeto base também é testado no melonDS; outros emuladores e flashcarts não foram testados.
 
 ## Cópia offline
 
 {hasPdf && <p>O guia de missões também está disponível em <a href="../downloads/origin-heartgold-guide.pdf">PDF</a>, gerado a partir do mesmo conteúdo.
-O site também reúne Pokémon, locais, itens, golpes, habilidades, TMs/HMs, treinadores e tutores, com efeitos, formas de aprendizado e instruções de obtenção.</p>}
+O site também reúne Pokémon, locais, itens, golpes, habilidades, MTs/MOs, treinadores e tutores, com efeitos, formas de aprendizado e instruções de obtenção.</p>}
 
 ## Configure seu jogo uma única vez
 
@@ -48,7 +48,7 @@ Ao abrir um link direto para uma missão específica, ela permanece sempre visí
 ## Como este guia foi feito
 
 As instruções de missões e os dados de referência vêm diretamente dos scripts de eventos, mapas, tabelas de encontros e registros de treinadores da hack. As páginas de referência também incluem levantamentos atribuídos aos autores e planilhas fornecidas pela comunidade. Notas de lançamento em chinês e relatos de jogadores ajudaram a identificar pontos que exigiam checagem; auditorias de mecânicas usaram a ROM v4.0.3 original. Boa parte dos passos foi lida diretamente dos scripts e ainda não foi confirmada jogando do início ao fim, por isso alguns caminhos podem ter indicações aproximadas. Passos testados em emulador trazem essa indicação; passos menos certos avisam que não foram confirmados no jogo.
-As páginas de Pokédex e itens mantêm todas as entradas nomeadas nos dados da ROM. Entradas auditadas sem rota normal de obtenção aparecem marcadas como **INDISPONÍVEL NO JOGO**, com o motivo explicado na página de detalhes. Elas continuam úteis como referência para o editor de save e para o gerador embutido (segure SELECT e aperte X). Outras entradas sem fonte confirmada permanecem como incertas. Se você testar algo no jogo, [conte para a gente como foi](../contribute/).
+As páginas de Pokédex e itens mantêm todas as entradas nomeadas nos dados da ROM. Entradas auditadas sem rota normal de obtenção aparecem marcadas como **INDISPONÍVEL NO JOGO**, com o motivo explicado na página de detalhes. Elas continuam úteis como referência para o editor de save e para o gerador embutido (segure SELECT e aperte X). Outras entradas sem fonte confirmada permanecem como incertas.
 
 A página de [mecânicas e controles](../mechanics/) explica as mudanças de treino e batalha da hack. Os [encontros de calendário](../calendar/) ficam listados à parte porque aparecem somente em datas específicas.
 
@@ -61,7 +61,7 @@ A página de [mecânicas e controles](../mechanics/) explica as mudanças de tre
 
 O [relatório de fontes](../reference-sources/) documenta todas as {coverageTotals.rows.toLocaleString('pt-BR')} linhas de planilhas analisadas: {coverageTotals.included.toLocaleString('pt-BR')} incluídas e {coverageTotals.unresolved.toLocaleString('pt-BR')} comparações ainda em aberto. "Incluída" significa considerada na análise, não necessariamente verificada em gameplay completo.
 
-Use os detalhes de [golpes](../moves/), [habilidades](../abilities/) e a [lista de TMs/HMs](../tms/) para planejar sua equipe; as [páginas de itens](../items/) diferenciam rotas de obtenção, efeitos e notas antigas de referência.
+Use os detalhes de [golpes](../moves/), [habilidades](../abilities/) e a [lista de MTs/MOs](../tms/) para planejar sua equipe; as [páginas de itens](../items/) diferenciam rotas de obtenção, efeitos e notas antigas de referência.
 
 ## Problemas conhecidos
 
@@ -70,8 +70,8 @@ Algumas missões esbarram em bugs que vêm da hack chinesa original. Eles estão
 ## Links do projeto
 
 - **Este site:** aplicador de patch, detonado e páginas de referência.
-- **<a href={REPO_URL + '/releases'}>Releases no GitHub</a>:** único local oficial onde este patch PT-BR é publicado. O <a href={REPO_URL}>repositório no GitHub</a> também recebe relatos de bugs.
-- **<a href={DISCORD_URL}>Discord</a>:** servidor oficial da comunidade do projeto base em inglês, para ajuda e novidades.
+- **<a href={REPO_URL + '/releases'}>Releases no GitHub</a>:** único local oficial onde este patch PT-BR é publicado. O código e os textos ficam no <a href={REPO_URL}>repositório no GitHub</a>.
+- **<a href={DISCORD_URL}>Discord</a>:** servidor da comunidade do projeto base em inglês. Não atende esta versão em português.
 - **[Histórico e colaboradores](../changelog/):** o que mudou em cada versão e quem contribuiu.
 
 ## Créditos

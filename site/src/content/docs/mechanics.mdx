@@ -30,22 +30,22 @@ Sua equipe divide **pontos de experiência (EXP)** e **effort values (EVs)** aut
 
 Os Pokémon que participaram recebem EXP integral; os que ficaram no banco recebem metade. Ambos recebem EVs.
 
-A hack v4.0.3 original **não tem opção de desligar esse compartilhamento**. Não é preciso segurar o item Exp. Share para ativá-lo. Tenha esse ganho de EVs em mente ao treinar. O patch adiciona uma chave opcional para isso e um limite de nível opcional: veja [Configurações de dificuldade](../difficulty/). Um Exp. Share segurado continua funcionando mesmo com a chave desligada.
+A hack v4.0.3 original **não tem opção de desligar esse compartilhamento**. Não é preciso segurar o item Partilha Exp. para ativá-lo. Tenha esse ganho de EVs em mente ao treinar. O patch adiciona uma chave opcional para isso e um limite de nível opcional: veja [Configurações de dificuldade](../difficulty/). Um Partilha Exp. segurado continua funcionando mesmo com a chave desligada.
 
 ## Cadeias de captura
 
-O [Chain Logger](../items/chain-logger/) é adicionado à sua Mochila durante a configuração de novo jogo. Use-o para acompanhar sua cadeia e os encontros da área.
+O [Registro de Cadeia](../items/chain-logger/) é adicionado à sua Mochila durante a configuração de novo jogo. Use-o para acompanhar sua cadeia e os encontros da área.
 
 Capturar a mesma **espécie e forma** forma uma cadeia. Os bônus usam o número já capturado antes de o próximo encontro ser gerado:
 
-| Capturas concluídas | Chance de Hidden Ability pela cadeia | IVs distintos fixados em 31 |
+| Capturas concluídas | Chance de Habilidade Oculta pela cadeia | IVs distintos fixados em 31 |
 |---|---:|---:|
 | 0 a 5 | Sem bônus de cadeia | 0 |
 | 6 a 9 | 10% | 1 |
 | 10 a 19 | 50% | 2 |
 | 20+ | 70% | 4 |
 
-Um Pokémon ainda pode nascer naturalmente com mais IVs perfeitos. A escolha de Hidden Ability continua dependendo dos dados de habilidade da espécie.
+Um Pokémon ainda pode nascer naturalmente com mais IVs perfeitos. A escolha de Habilidade Oculta continua dependendo dos dados de habilidade da espécie.
 
 **As faixas exibidas no jogo são imprecisas perto de 10 e 20.** Os limiares reais de bônus são 6, 10 e 20 capturas. A chance de shiny também aumenta, mas as frações exibidas no aparelho não representam a probabilidade exata combinada.
 
@@ -56,9 +56,9 @@ Um Pokémon ainda pode nascer naturalmente com mais IVs perfeitos. A escolha de 
 
 Bônus de cadeia podem se aplicar a uma espécie diferente daquela que você encadeou, inclusive em encontros selvagens roteirizados. O contador da cadeia para de subir em 255.
 
-## EV Allocator
+## Alocador EV
 
-O [EV Allocator](../items/ev-allocator/) é adicionado após batalha caso você ainda não o possua.
+O [Alocador EV](../items/ev-allocator/) é adicionado após batalha caso você ainda não o possua.
 
 Ele **redistribui os EVs que você já ganhou**. Não cria pontos novos de treinamento. Antes de sair, você precisa restaurar o total de cada membro da equipe ao mesmo valor que ele tinha ao abrir a ferramenta.
 
@@ -78,15 +78,15 @@ As compras feitas pela Mãe com suas economias incluem estes três amuletos. Cad
 
 | Amuleto | Limiar nas economias | Custo das economias |
 |---|---:|---:|
-| [Catching Charm](../items/catching-charm/) | $30.000 | $3.000 |
-| [Exp. Charm](../items/exp-charm/) | $40.000 | $3.000 |
-| [Shiny Charm](../items/shiny-charm/) | $50.000 | $3.000 |
+| [Amuleto de Captura](../items/catching-charm/) | $30.000 | $3.000 |
+| [Amuleto Exp.](../items/exp-charm/) | $40.000 | $3.000 |
+| [Amuleto Brilhante](../items/shiny-charm/) | $50.000 | $3.000 |
 
-**Não existe Oval Charm** neste jogo: ele está indisponível.
+**Não existe Amuleto Oval** neste jogo: ele está indisponível.
 
 ## Encontros visíveis e shinies
 
-O jogo suporta até **seis Pokémon selvagens visíveis** por perto. Repel impede novos spawns visíveis. Pokémon visíveis também podem reduzir encontros aleatórios comuns próximos.
+O jogo suporta até **seis Pokémon selvagens visíveis** por perto. Repelente impede novos spawns visíveis. Pokémon visíveis também podem reduzir encontros aleatórios comuns próximos.
 
 Um shiny visível emite brilho e sinal sonoro. O jogo guarda **um shiny visível** e pode recolocá-lo ao reentrar no mesmo mapa, procurando uma posição próxima. O terreno ainda pode impedir o posicionamento acessível, e outro shiny pode substituir esse registro único.
 
@@ -98,34 +98,34 @@ Os [encontros de calendário](../calendar/) especiais alteram certos encontros t
 
 A hack reescreve muitas evoluções. Cada [página de Pokémon](../pokemon/) lista os requisitos exatos. As regras principais são:
 
-- **Não precisa trocar para as antigas evoluções por troca.** Kadabra, Machoke, Graveler, Haunter e os demais evoluem ao subir de nível segurando um item, muitas vezes só de dia ou à noite (por exemplo, Haunter → Gengar segurando Spell Tag à noite, Machoke → Machamp segurando Black Belt de dia). Onix e Porygon evoluem apenas por nível. Boldore e Gurdurr evoluem no Nv. 35 e Nv. 40 no patch.
-- **Golpes de evolução:** o patch oferece ao Pokémon os golpes de evolução quando ele evolui (como Cross Poison no Crobat), uma vez cada. Na hack original apenas o Move Reminder os ensina.
+- **Não precisa trocar para as antigas evoluções por troca.** Kadabra, Machoke, Graveler, Haunter e os demais evoluem ao subir de nível segurando um item, muitas vezes só de dia ou à noite (por exemplo, Haunter → Gengar segurando Talismã Mágico à noite, Machoke → Machamp segurando Faixa Preta de dia). Onix e Porygon evoluem apenas por nível. Boldore e Gurdurr evoluem no Nv. 35 e Nv. 40 no patch.
+- **Golpes de evolução:** o patch oferece ao Pokémon os golpes de evolução quando ele evolui (como Corte-veneno no Crobat), uma vez cada. Na hack original apenas o Lembrador de Golpes os ensina.
 - **Dia e noite:** noite é de 20:00 a 03:59, "dia" é de 04:00 a 19:59. Poucas evoluções exigem 10:00 a 16:59 e indicam isso.
 - **Amizade:** "alta amizade" significa 220 ou mais; Sylveon exige 158 ou mais além de um golpe do tipo Fada.
 - **A primeira regra válida vence:** Meowth, Slowpoke e Cubone precisam fazer a evolução por item segurado antes do nível da evolução normal, e Eevee testa Sylveon e Espeon antes de Glaceon.
-- **Algumas evoluções não funcionam:** alguns métodos de evolução não ativam. A maioria pertence a Pokémon que nem podem ser encontrados; os casos relevantes são Leafeon por Moss Rock e Probopass por campo magnético, que evoluem normalmente usando Leaf Stone e Thunder Stone. Veja [Problemas conhecidos](../guide/known-issues/#evoluções-que-não-podem-acontecer).
+- **Algumas evoluções não funcionam:** alguns métodos de evolução não ativam. A maioria pertence a Pokémon que nem podem ser encontrados; os casos relevantes são Leafeon por Pedra de Musgo e Probopass por campo magnético, que evoluem normalmente usando Pedra da Folha e Pedra do Trovão. Veja [Problemas conhecidos](../guide/known-issues/#evoluções-que-não-podem-acontecer).
 
 ## Formas por item segurado
 
 <FormChanges entries={formChanges} />
 
-Use a [referência de golpes](../moves/) para atributos, efeitos e aprendizado, e a [referência de habilidades](../abilities/) para escolher habilidades para sua equipe. A [lista de TMs/HMs](../tms/) mostra onde pegar cada máquina e quais Pokémon aprendem.
+Use a [referência de golpes](../moves/) para atributos, efeitos e aprendizado, e a [referência de habilidades](../abilities/) para escolher habilidades para sua equipe. A [lista de MTs/MOs](../tms/) mostra onde pegar cada máquina e quais Pokémon aprendem.
 
-## Pickup
+## Coleta
 
-Um Pokémon com [Pickup](../abilities/pickup/) pode encontrar itens após a batalha. Os itens vão direto para a Mochila; o Pokémon não precisa estar com o espaço de item segurado vazio. Ovos não ativam Pickup.
+Um Pokémon com [Coleta](../abilities/pickup/) pode encontrar itens após a batalha. Os itens vão direto para a Mochila; o Pokémon não precisa estar com o espaço de item segurado vazio. Ovos não ativam Coleta.
 
-**Pickup tem primeiro 10% de chance de ativar em cada checagem elegível.** A tabela mostra a chance de cada item **depois da ativação**. Por exemplo, **30%** significa cerca de **3% por checagem elegível**; **1%** significa cerca de **0,1%**. São chances nominais, não recompensas garantidas após um número fixo de batalhas.
+**Coleta tem primeiro 10% de chance de ativar em cada checagem elegível.** A tabela mostra a chance de cada item **depois da ativação**. Por exemplo, **30%** significa cerca de **3% por checagem elegível**; **1%** significa cerca de **0,1%**. São chances nominais, não recompensas garantidas após um número fixo de batalhas.
 
 <PickupChart />
 
 ## Outras mudanças de treino e batalha
 
-- **Itens segurados após a batalha:** o jogo restaura muitos itens, mas há exceções, incluindo tratamento especial para berries. Não presuma que todo item consumido, roubado ou derrubado com Knock Off volte sempre.
-- **Chocagem de ovos:** Flame Body e Magma Armor aceleram a chocagem. O efeito não acumula com vários portadores. Veja [Habilidades no mapa](../overworld-abilities/) para todas as habilidades com efeito fora de batalha, e [Árvores de Apricorn](../apricorn-trees/) para saber onde colher cada cor.
-- **Destiny Knot:** qualquer um dos pais segurando o item aumenta para cinco os IVs herdados. Isso não garante cinco IVs perfeitos.
-- **Everstone:** dê a um dos pais para passar a Nature dele. Usar em ambos os pais ou pais de idiomas diferentes pode afetar a herança.
+- **Itens segurados após a batalha:** o jogo restaura muitos itens, mas há exceções, incluindo tratamento especial para berries. Não presuma que todo item consumido, roubado ou derrubado com Desarmar volte sempre.
+- **Chocagem de ovos:** Corpo Flamejante e Armadura Magma aceleram a chocagem. O efeito não acumula com vários portadores. Veja [Habilidades no mapa](../overworld-abilities/) para todas as habilidades com efeito fora de batalha, e [Árvores de Bolota](../apricorn-trees/) para saber onde colher cada cor.
+- **Nó do Destino:** qualquer um dos pais segurando o item aumenta para cinco os IVs herdados. Isso não garante cinco IVs perfeitos.
+- **Pedra Eterna:** dê a um dos pais para passar a Natureza dele. Usar em ambos os pais ou pais de idiomas diferentes pode afetar a herança.
 
-## Golpes de campo (HMs)
+## Golpes de campo (MOs)
 
 A hack permite intencionalmente usar golpes roteirizados em obstáculos sem ensiná-los a um Pokémon. Os requisitos de Insígnias continuam valendo, e os golpes acionados pelo menu de equipe têm restrições próprias.

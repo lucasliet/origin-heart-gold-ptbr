@@ -1,52 +1,52 @@
 id = "ch17-violet-city-sprout-tower"
 order = 17
-title = "Capítulo 17: Violet City, Sprout Tower e a Insígnia do Zéfiro"
-summary = "Violet City, a cerimônia memorial na Sprout Tower e o Ginásio de tipo Voador de Falkner."
+title = "Capítulo 17: Cidade de Violet, Torre Sprout e a Insígnia do Zéfiro"
+summary = "Cidade de Violet, a cerimônia memorial na Torre Sprout e o Ginásio de tipo Voador de Falkner."
 kind = "story"
-hidden_items = ["Violet City"]
+hidden_items = ["Cidade de Violet"]
 intro = """
-Violet City é a primeira cidade de Johto com um Ginásio, mas o Ginásio está fechado: **Falkner está na Sprout Tower**, onde uma cerimônia memorial está prestes a começar. Várias missões locais estão ligadas a essa cerimônia e desaparecem quando ela acontece.
+A Cidade de Violet é a primeira cidade de Johto com um Ginásio, mas o Ginásio está fechado: **Falkner está na Torre Sprout**, onde uma cerimônia memorial está prestes a começar. Várias missões locais estão ligadas a essa cerimônia e desaparecem quando ela acontece.
 
-**Missão principal neste capítulo:** suba a Sprout Tower (passando pelos monges que cobram pedágio), participe da cerimônia memorial no terceiro andar e depois conquiste a **Insígnia do Zéfiro** de Falkner. A cerimônia só começa depois que você tiver jogado a cena da escavação na Rota 46 do Capítulo 16.
+**Missão principal neste capítulo:** suba à Torre Sprout (passando pelos monges que cobram pedágio), participe da cerimônia memorial no terceiro andar e depois conquiste a **Insígnia do Zéfiro** de Falkner. A cerimônia só começa depois que você tiver jogado a cena da escavação na Rota 46 do Capítulo 16.
 
-**Antes da cerimônia** (ela fecha tudo para sempre): as batalhas contra a Garota de Quimono Tamao e Crystal, o ladrão arrependido e a batalha de aquecimento contra Gold na Sprout Tower. **Antes de deixar Violet para o sul:** a missão do Marill e a batalha contra Goh também expiram depois (veja as notas delas).
+**Antes da cerimônia** (ela fecha tudo para sempre): as batalhas contra a Garota de Quimono Tamao e Crystal, o ladrão arrependido e a batalha de aquecimento contra Gold na Torre Sprout. **Antes de deixar Violet para o sul:** a missão do Marill e a batalha contra Goh também expiram depois (veja as notas delas).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Violet City.** Caminhe para o norte saindo da Rota 31 até Violet City. Na parte norte da cidade **Tamao** (uma Garota de Quimono) e **Crystal** pedem cada uma uma batalha, um homem a sudeste da entrada da Sprout Tower tem uma confissão a fazer, a **dona do Marill** procura seu Marill fujão no lado oeste, **Goh** está intimidando um garoto perto da Loja Pokémon, a **Academia Pokémon** (casa leste na rua do Ginásio) faz perguntas e respostas em aula, e uma casa de corredor na ponta sul da cidade quer ver um Rapidash. Um casal fica ao sul da porta da Academia (o namorado só se o S.S. Anne não afundou). O Centro Pokémon tem o homem das senhas do Primo e um trocador de Shards.
+**Cidade de Violet.** Caminhe para o norte saindo da Rota 31 até a Cidade de Violet. Na parte norte da cidade **Tamao** (uma Garota de Quimono) e **Crystal** pedem cada uma uma batalha, um homem a sudeste da entrada da Torre Sprout tem uma confissão a fazer, a **dona do Marill** procura seu Marill fujão no lado oeste, **Goh** está intimidando um garoto perto da Loja Pokémon, a **Academia Pokémon** (casa leste na rua do Ginásio) faz perguntas e respostas em aula, e uma casa de corredor na ponta sul da cidade quer ver um Rapidash. Um casal fica ao sul da porta da Academia (o namorado só se o S.S. Anne não afundou). O Centro Pokémon tem o homem das senhas do Primo e um trocador de Cacos.
 
-Bem na ponta norte da **Rota 32**, logo ao sul de Violet City e ao norte da equipe ferroviária, um vendedor ambulante oferece Skull e Armor Fossils.
+Bem na ponta norte da **Rota 32**, logo ao sul da Cidade de Violet e ao norte da equipe ferroviária, um vendedor ambulante oferece os Fósseis Crânio e Armadura.
 """
 unlocks = ["q-0205", "q-0206", "q-0209", "q-0210", "q-0211", "q-0212", "q-0216", "q-0217", "q-0229"]
-evidence = "guide/08 q-0205, q-0206, q-0209, q-0210, q-0211, q-0212, q-0216, q-0217, q-0229 (arquivos de script 854 Violet; 232 Rota 32 para o vendedor de fósseis e a equipe: os objetos da equipe são ocultados pela flag 1904, definida ao fim do capítulo de Alph, arquivo 51 @4253; a Quick Powder e o irmão de sexta-feira ficam ao sul da equipe)."
+evidence = "guide/08 q-0205, q-0206, q-0209, q-0210, q-0211, q-0212, q-0216, q-0217, q-0229 (arquivos de script 854 Violet; 232 Rota 32 para o vendedor de fósseis e a equipe: os objetos da equipe são ocultados pela flag 1904, definida ao fim do capítulo de Alph, arquivo 51 @4253; o Pó Veloz e o irmão de sexta-feira ficam ao sul da equipe)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Sprout Tower: o pedágio dos monges.** No primeiro andar três monges bloqueiam a subida até o terceiro andar com seus Bellsprout e pedem uma oferenda: **$3.000, $5.000 e $10.000**, ou você batalha contra eles (Nv. 62-65 cada). Qualquer resposta tira o Bellsprout daquele monge do caminho para sempre; o jogo não checa se você tem o dinheiro. Extras opcionais: **Gold** quer uma batalha de aquecimento no primeiro andar (apenas antes da cerimônia), o **monge do S.S. Anne** (apenas se você salvou o navio) dá uma Chesto Berry, e o **Ancião** no terceiro andar aceita batalhas de treino.
+**Torre Sprout: o pedágio dos monges.** No primeiro andar três monges bloqueiam a subida até o terceiro andar com seus Bellsprout e pedem uma oferenda: **$3.000, $5.000 e $10.000**, ou você batalha contra eles (Nv. 62-65 cada). Qualquer resposta tira o Bellsprout daquele monge do caminho para sempre; o jogo não checa se você tem o dinheiro. Extras opcionais: **Gold** quer uma batalha de aquecimento no primeiro andar (apenas antes da cerimônia), o **monge do S.S. Anne** (apenas se você salvou o navio) dá uma Fruta Chesto, e o **Ancião** no terceiro andar aceita batalhas de treino.
 """
 unlocks = ["q-0207", "q-0208"]
-evidence = "guide/08 q-0207, q-0208 (arquivo de script 18 Sprout Tower; bloqueios de Bellsprout liberados por monge; Gold ocultado com a cerimônia)."
+evidence = "guide/08 q-0207, q-0208 (arquivo de script 18 Torre Sprout; bloqueios de Bellsprout liberados por monge; Gold ocultado com a cerimônia)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**A cerimônia memorial.** No terceiro andar Falkner pede para você dizer algumas palavras (todas as três respostas levam à mesma cena). **Isto fecha para sempre:** as batalhas contra Tamao e Crystal e o ladrão arrependido em Violet City, e a batalha de aquecimento contra Gold na Sprout Tower; Crystal segue para as Ruins of Alph. Depois disso um **Youngster com um Forretress** aparece na ponta oeste de Violet, ensinando Shell Smash se você mostrar o TM74 Gyro Ball a ele.
+**A cerimônia memorial.** No terceiro andar Falkner pede para você dizer algumas palavras (todas as três respostas levam à mesma cena). **Isto fecha para sempre:** as batalhas contra Tamao e Crystal e o ladrão arrependido na Cidade de Violet, e a batalha de aquecimento contra Gold na Torre Sprout; Crystal segue para as Ruínas de Alph. Depois disso um **Jovem com um Forretress** aparece na ponta oeste de Violet, ensinando Quebra-concha se você mostrar a MT74 Girobola a ele.
 """
 unlocks = ["q-0213"]
 closes = ["q-0205", "q-0209"]
-evidence = "arquivo de script 18 (Sprout Tower 3F): HidePerson nos objetos de Violet @3604-@3831 (Tamao e Crystal são objetos ocultados pela flag 739), SetVar 0x40ac = 3 @3835, ClearFlag 740 @3841 (novos objetos de Violet aparecem); o script de coord da cerimônia exige var 0x40ac = 2 (definida pela escavação da Rota 46). guide/08 q-0205, q-0209 fechamentos; q-0213 'aparece após a cerimônia da Sprout Tower'."
+evidence = "arquivo de script 18 (3º andar da Torre Sprout): HidePerson nos objetos de Violet @3604-@3831 (Tamao e Crystal são objetos ocultados pela flag 739), SetVar 0x40ac = 3 @3835, ClearFlag 740 @3841 (novos objetos de Violet aparecem); o script de coord da cerimônia exige var 0x40ac = 2 (definida pela escavação da Rota 46). guide/08 q-0205, q-0209 fechamentos; q-0213 'aparece após a cerimônia da Torre Sprout'."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Ginásio de Violet: Falkner.** O Ginásio agora está aberto. Falkner só aceita o desafio se você carregar **quatro Pokémon ou menos e todos forem do tipo Voador** (o jogo checa uma lista fixa de espécies não-Voadoras; Ovos são pulados). Conquiste a **Insígnia do Zéfiro**, o **TM51 Roost** e o número do Falkner. O tutor do Ginásio então ensina Sky Attack.
+**Ginásio de Violet: Falkner.** O Ginásio agora está aberto. Falkner só aceita o desafio se você carregar **quatro Pokémon ou menos e todos forem do tipo Voador** (o jogo checa uma lista fixa de espécies não-Voadoras; Ovos são pulados). Conquiste a **Insígnia do Zéfiro**, a **MT51 Pouso** e o número do Falkner. O tutor do Ginásio então ensina Ataque do Céu.
 """
 unlocks = ["q-0214"]
 evidence = "guide/08 q-0214 (lista de espécies do Falkner, Insígnia do Zéfiro; Ginásio fechado até a cerimônia: um guarda diz que Falkner está na torre)."
@@ -67,12 +67,12 @@ missable = true
 [[quests]]
 id = "q-0210"
 missable = true
-available_note = "Conclua antes da cena da Crystal em Ilex Forest (Capítulo 19), que encerra a missão."
+available_note = "Conclua antes da cena da Crystal na Floresta Ilex (Capítulo 19), que encerra a missão."
 
 [[quests]]
 id = "q-0211"
 missable = true
-available_note = "Goh vai embora quando a história das Ruins of Alph termina (Capítulo 18)."
+available_note = "Goh vai embora quando a história das Ruínas de Alph termina (Capítulo 18)."
 level_note = "O time de Goh está no Nv. 84-85."
 
 [[quests]]
@@ -86,7 +86,7 @@ id = "q-0217"
 
 [[quests]]
 id = "q-0229"
-available_note = "Uma entrada mista. Apenas o vendedor de fósseis na ponta norte da Rota 32 pode ser visitado agora; a Quick Powder e o irmão de sexta-feira ficam ao sul da equipe ferroviária (Capítulo 18)."
+available_note = "Uma entrada mista. Apenas o vendedor de fósseis na ponta norte da Rota 32 pode ser visitado agora; o Pó Veloz e o irmão de sexta-feira ficam ao sul da equipe ferroviária (Capítulo 18)."
 
 [[quests]]
 id = "q-0207"
@@ -99,8 +99,8 @@ level_note = "Gold está no Nv. 10-11; o Ancião e o monge do S.S. Anne estão n
 
 [[quests]]
 id = "q-0213"
-available_note = "Exige o TM74 Gyro Ball (10.000 fichas no Cassino de Celadon). O jogo não pega o TM."
+available_note = "Exige a MT74 Girobola (10.000 fichas no Cassino de Celadon). O jogo não pega a MT."
 
 [[quests]]
 id = "q-0214"
-available_note = "Apenas após a cerimônia da Sprout Tower; no máximo quatro Pokémon, todos do tipo Voador."
+available_note = "Apenas após a cerimônia da Torre Sprout; no máximo quatro Pokémon, todos do tipo Voador."

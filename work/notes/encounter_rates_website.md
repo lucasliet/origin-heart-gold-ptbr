@@ -132,7 +132,7 @@ level-band totals other than 100. Exported `pickup.json` drives both the chart
 and all 22 item sources, replacing the five manual Pickup source rows in the
 website export without changing other acquisition sources.
 
-The full ten-band chart lives at `/mechanics/#pickup`, linked from the Pickup
+The full ten-band chart lives at `/mechanics/#coleta`, linked from the Pickup
 ability page and each item page. Item pages show only nonzero level ranges,
 merge adjacent equal rates, and distinguish conditional item selection from
 approximate overall chance (activation × selection). Mechanics explains that

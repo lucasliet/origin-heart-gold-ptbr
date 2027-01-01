@@ -53,10 +53,10 @@ Os gráficos 2D da tela superior são esticados pela configuração 16:9 do emul
 
 ## 3D real dentro de construções
 
-Casas, Pokémon Centers, Poké Marts e quase todos os interiores usam uma **câmera plana**: a sala é
+Casas, Centros Pokémon, Lojas Pokémon e quase todos os interiores usam uma **câmera plana**: a sala é
 desenhada sem perspectiva, parecendo 2D. Alguns renderizadores de emuladores (como certas versões Vulkan do melonDS) desenham essas salas incorretamente. Estes códigos aplicam uma câmera 3D real aos interiores. Rotas, cidades, cavernas e ginásios que já têm ângulo próprio não mudam.
 
-![Um Poké Mart com a câmera plana original, 3D real com mesmo enquadramento e câmera externa](../../assets/camera/interiors.png)
+![Uma Loja Pokémon com a câmera plana original, 3D real com mesmo enquadramento e câmera externa](../../assets/camera/interiors.png)
 
 **3D real, mesmo enquadramento.** Fica quase igual ao original, com leve profundidade nas paredes e prateleiras:
 
@@ -84,7 +84,7 @@ D2000000 00000000
 
 ## Usar um ângulo de câmera em todo lugar
 
-O jogo tem 17 presets de câmera internos. A maioria dos mapas externos usa o preset `00`; alguns ginásios, torres e a Battle Frontier têm os seus próprios. Este código faz todos os mapas usarem o preset escolhido. Troque `XX` pelo número do preset nas imagens abaixo:
+O jogo tem 17 presets de câmera internos. A maioria dos mapas externos usa o preset `00`; alguns ginásios, torres e a Fronteira de Batalha têm os seus próprios. Este código faz todos os mapas usarem o preset escolhido. Troque `XX` pelo número do preset nas imagens abaixo:
 
 ```
 621CFF30 00000000
@@ -97,7 +97,7 @@ D2000000 00000000
 
 <CameraPresets kind="outdoor" />
 
-**Dentro de construções** (Poké Mart):
+**Dentro de construções** (Loja Pokémon):
 
 <CameraPresets kind="indoor" />
 
@@ -133,6 +133,6 @@ Escolha onde a câmera muda, comece de um preset e ajuste os controles deslizant
 
 ## Bom saber
 
-- Esses códigos foram testados em emulador (DeSmuME). Usam tipos padrão de Action Replay, mas ainda têm poucos testes em melonDS, DS real ou TWiLight Menu++. Se testar neles, [conte para a gente como foi](../contribute/).
+- Esses códigos foram testados em emulador (DeSmuME). Usam tipos padrão de Action Replay, mas ainda têm poucos testes em melonDS, DS real ou TWiLight Menu++.
 - Os códigos de interiores e presets alteram a câmera do mapa. Widescreen altera uma configuração 3D compartilhada, incluindo o modelo da Mochila.
 - A primeira linha dos códigos de construções e câmera personalizada (`521E9C54 B084B5F8`) é uma verificação de segurança: garante que o código só escreva enquanto você está no mapa. Mantenha-a.

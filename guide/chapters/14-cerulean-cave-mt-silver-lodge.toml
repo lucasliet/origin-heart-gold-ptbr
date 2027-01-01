@@ -1,15 +1,15 @@
 id = "ch14-cerulean-cave-mt-silver-lodge"
 order = 14
-title = "Capítulo 14: Cerulean Cave e o Chalé de Mt. Silver"
-summary = "Após sua primeira entrada no Hall da Fama: o duelo contra Giovanni na Cerulean Cave, sua reabilitação no chalé de Mt. Silver e o recado do Prof. Oak que abre Johto."
+title = "Capítulo 14: Caverna Cerulean e o Chalé do Monte Silver"
+summary = "Após sua primeira entrada no Hall da Fama: o duelo contra Giovanni na Caverna Cerulean, sua reabilitação no chalé do Monte Silver e o recado do Prof. Carvalho que abre Johto."
 kind = "story"
-hidden_items = ["Cerulean Cave", "Cerulean Cave 2F", "Cerulean Cave B1F", "Rota 28", "Mt. Silver, encosta das águas termais", "Mt. Silver"]
+hidden_items = ["Caverna Cerulean", "2º andar da Caverna Cerulean", "1º subsolo da Caverna Cerulean", "Rota 28", "Monte Silver, encosta das águas termais", "Monte Silver"]
 intro = """
-Sua primeira entrada no Hall da Fama encerra a história de Kanto. A continuação é uma sequência de três cenas: um duelo contra Giovanni na Cerulean Cave, um longo descanso no chalé das águas termais em Mt. Silver e uma visita ao Prof. Oak, que envia você a New Bark Town com três Pokédexes. Só depois disso o guarda da Rota 26 deixa você entrar em Johto.
+Sua primeira entrada no Hall da Fama encerra a história de Kanto. A continuação é uma sequência de três cenas: um duelo contra Giovanni na Caverna Cerulean, um longo descanso no chalé das águas termais no Monte Silver e uma visita ao Prof. Carvalho, que envia você a Cidade de New Bark com três Pokédexes. Só depois disso o guarda da Rota 26 deixa você entrar em Johto.
 
-**Missão principal neste capítulo:** vença o duelo contra Giovanni e Mewtwo na Cerulean Cave, passe pela reabilitação no chalé de Mt. Silver (falar com Sabrina, batalhar, tomar banho na fonte termal, repetir), depois volte para casa em Pallet Town e agradeça ao Prof. Oak.
+**Missão principal neste capítulo:** vença o duelo contra Giovanni e Mewtwo na Caverna Cerulean, passe pela reabilitação no chalé do Monte Silver (falar com Sabrina, batalhar, tomar banho na fonte termal, repetir), depois volte para casa na Cidade de Pallet e agradeça ao Prof. Carvalho.
 
-**Não confunda as conferências.** A Conferência de Indigo terminou com a sua entrada no Hall da Fama. A **Conferência de Silver** que as pessoas mencionam a partir de agora é um evento separado no topo de Mt. Silver. Ela começa muito mais tarde, depois que você tiver as Insígnias de Johto, e é o que inicia as investigações do QG da Liga. Você ainda não pode participar dela.
+**Não confunda as conferências.** A Liga Índigo terminou com a sua entrada no Hall da Fama. A **Liga Prateada** que as pessoas mencionam a partir de agora é um evento separado no topo do Monte Silver. Ela começa muito mais tarde, depois que você tiver as Insígnias de Johto, e é o que inicia as investigações do QG da Liga. Você ainda não pode participar dela.
 """
 
 [[steps]]
@@ -25,29 +25,29 @@ evidence = "guide/07 q-0197 (arquivo de script 822 primeira entrada L20-L316, a 
 id = "s02"
 main = true
 text = """
-**Cerulean Cave: o duelo contra Giovanni.** A Cerulean Cave fica atrás da cerca no lado oeste de Cerulean City. Misty e Brock também são convidados: uma carta misteriosa da Enfermeira Joy chama vocês para a arena escondida no fundo da caverna. Atravesse a caverna (os Pokémon lá dentro são bem fortes) e fale com a Enfermeira Joy, que leva os convidados até Giovanni.
+**Caverna Cerulean: o duelo contra Giovanni.** A Caverna Cerulean fica atrás da cerca no lado oeste da Cidade de Cerulean. Misty e Brock também são convidados: uma carta misteriosa da Enfermeira Joy chama vocês para a arena escondida no fundo da caverna. Atravesse a caverna (os Pokémon lá dentro são bem fortes) e fale com a Enfermeira Joy, que leva os convidados até Giovanni.
 
-Giovanni luta com o time completo dele no **Nv. 100**. Perder não faz você desmaiar, e se você **vencer**, Mewtwo usa Recover e a mesma batalha recomeça: o duelo só avança quando você perde. Você acorda "no fundo do lago" e desafia Giovanni novamente em uma **Batalha em Duplas** (**aqui uma derrota faz você desmaiar**, e você repete toda a cena). Se você escolheu Charmander e ainda carregar a Mystery Stone do Sr. Fuji, a pedra vira uma Charizardite. Após a vitória você liberta Mewtwo, Giovanni foge e você acorda em casa.
+Giovanni luta com o time completo dele no **Nv. 100**. Perder não faz você desmaiar, e se você **vencer**, Mewtwo usa Recuperar e a mesma batalha recomeça: o duelo só avança quando você perde. Você acorda "lá no fundo" e desafia Giovanni novamente em uma **Batalha em Duplas** (**aqui uma derrota faz você desmaiar**, e você repete toda a cena). Se você escolheu Charmander e ainda carregar a Pedra Misteriosa do Sr. Fuji, a pedra vira uma Charizardita. Após a vitória você liberta Mewtwo, Giovanni foge e você acorda em casa.
 """
 unlocks = ["q-0178", "q-0368"]
-evidence = "guide/07 q-0178 (arquivo de script 912: TrainerBattle 402 sem derrota em L4818/L4922, vitória entra em loop em L4855, batalha em duplas 402+402 em L2559 com WhiteOut L4849, Charizardite L5414-L5517; flag 1805 definida em L3807 após a história da caverna). Convite: carta de Dragonite para Bill no piquenique do Cabo (arquivo 216 @10948, define flag 783 que remove o aviso da cerca na porta da caverna, 216 @11134). As falas de Giovanni em 912 (@4231 'parabéns por se tornar Campeão da Liga', @4265 'lá no Ginásio de Viridian') situam o duelo após a Insígnia da Terra e a Conferência de Indigo. NÃO VERIFICADO: se o duelo pode começar antes; os objetos da arena ficam visíveis desde o início e nenhum script em 912, 139 ou 11 testa flag 2404 (veja arquivo de perguntas). Rechecagem do agente 4 (2026-10-13): arquivos 912, 139, 11 e 216 nunca testam flag 2404. As flags do portão do piquenique do Cabo 1494, 1495 e 1504 são limpas pela cena da Insígnia do Pântano em Saffron (arquivo 826 @912-@920), e o piquenique então roda a cena da carta (arquivo 216 @10948-@11134), então o convite pode ficar disponível logo após a Insígnia do Pântano, antes do primeiro Hall da Fama. A carta e as falas de Giovanni pressupõem o título de Campeão. Ainda NÃO VERIFICADO jogando; o capítulo mantém a ordem do guia."
+evidence = "guide/07 q-0178 (arquivo de script 912: TrainerBattle 402 sem derrota em L4818/L4922, vitória entra em loop em L4855, batalha em duplas 402+402 em L2559 com WhiteOut L4849, Charizardita L5414-L5517; flag 1805 definida em L3807 após a história da caverna). Convite: carta de Dragonite para Bill no piquenique do Cabo (arquivo 216 @10948, define flag 783 que remove o aviso da cerca na porta da caverna, 216 @11134). As falas de Giovanni em 912 (@4231 'parabéns por se tornar Campeão da Liga', @4265 'lá no Ginásio de Viridian') situam o duelo após a Insígnia da Terra e a Liga Índigo. NÃO VERIFICADO: se o duelo pode começar antes; os objetos da arena ficam visíveis desde o início e nenhum script em 912, 139 ou 11 testa flag 2404 (veja arquivo de perguntas). Rechecagem do agente 4 (2026-10-13): arquivos 912, 139, 11 e 216 nunca testam flag 2404. As flags do portão do piquenique do Cabo 1494, 1495 e 1504 são limpas pela cena da Insígnia do Pântano em Saffron (arquivo 826 @912-@920), e o piquenique então roda a cena da carta (arquivo 216 @10948-@11134), então o convite pode ficar disponível logo após a Insígnia do Pântano, antes do primeiro Hall da Fama. A carta e as falas de Giovanni pressupõem o título de Campeão. Ainda NÃO VERIFICADO jogando; o capítulo mantém a ordem do guia."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Mt. Silver: a reabilitação.** De volta a casa, o Prof. Oak diz que a Liga Pokémon deixará você subir até Mt. Silver para se recuperar. No portão de recepção da Rota 26 (o prédio entre a Rota 22 e o Indigo Plateau) o guarda agora manda você para oeste rumo à Rota 28, atravessando a Mt. Silver Cave e saindo pelo canto noroeste, onde fica o chalé das águas termais. Sabrina conduz o tratamento: **fale com Sabrina, batalhe, tome banho na fonte termal, fale com Sabrina de novo.** Os oponentes são Brock, depois Misty, depois Blue, depois a própria Sabrina, e na mesma visita Yellow entra e conclui o tratamento. Toda batalha que você perder faz você desmaiar; fale com Sabrina para repetir a rodada. Após Yellow, tome banho mais uma vez; Sabrina se junta a você na fonte, e você volta para casa em Pallet Town.
+**Monte Silver: a reabilitação.** De volta a casa, o Prof. Carvalho diz que a Liga Pokémon deixará você subir até o Monte Silver para se recuperar. No portão de recepção da Rota 26 (o prédio entre a Rota 22 e o Planalto Índigo) o guarda agora manda você para oeste rumo à Rota 28, atravessando a Caverna Silver e saindo pelo canto noroeste, onde fica o chalé das águas termais. Sabrina conduz o tratamento: **fale com Sabrina, batalhe, tome banho na fonte termal, fale com Sabrina de novo.** Os oponentes são Brock, depois Misty, depois Blue, depois a própria Sabrina, e na mesma visita Yellow entra e conclui o tratamento. Toda batalha que você perder faz você desmaiar; fale com Sabrina para repetir a rodada. Após Yellow, tome banho mais uma vez; Sabrina se junta a você na fonte, e você volta para casa na Cidade de Pallet.
 
-Mt. Silver em si continua fechado além do chalé: a trilha da montanha fica fechada por ordem do Presidente Goodshow até você ter a Insígnia Ascendente.
+Monte Silver em si continua fechado além do chalé: a trilha da montanha fica fechada por ordem do Presidente Goodshow até você ter a Insígnia Ascendente.
 """
 unlocks = ["q-0179", "q-0198"]
-evidence = "guide/07 q-0179 (arquivos de script 846 chalé, 844 fonte termal; var 0x4110 1 para 6, flag 609 vá tomar banho; fim @3126-@3242 leva a Pallet Town e define flag 1501). Portão: arquivo 213 script de coord 3 (var 0x4110 = 0): com flag 1805 definida o guarda diz 'Você veio se recuperar dos ferimentos... o chalé ao pé da montanha' e define 0x4110 = 1 (@750-@868); sem ela 'Ninguém pode passar sem permissão da Liga Pokémon' (@905). Arquivo 105 (guarda da entrada da caverna): flag 1501 limpa = bem-vindo ao chalé, flag 1501 definida e sem Insígnia Ascendente (CheckBadge 15) = 'fechado por ordem do Presidente Goodshow'. A Conferência de Silver em si só começa em var 0x40A2 = 8 (arquivo 31 script 10 @2845, após Blackthorn), então a cena do Giovanni na montanha (arquivo 844 coord em 23,139 em var 0x40A2 = 8) não toca agora."
+evidence = "guide/07 q-0179 (arquivos de script 846 chalé, 844 fonte termal; var 0x4110 1 para 6, flag 609 vá tomar banho; fim @3126-@3242 leva à Cidade de Pallet e define flag 1501). Portão: arquivo 213 script de coord 3 (var 0x4110 = 0): com flag 1805 definida o guarda diz 'Você veio se recuperar dos ferimentos... o chalé ao pé da montanha' e define 0x4110 = 1 (@750-@868); sem ela 'Ninguém pode passar sem permissão da Liga Pokémon' (@905). Arquivo 105 (guarda da entrada da caverna): flag 1501 limpa = bem-vindo ao chalé, flag 1501 definida e sem Insígnia Ascendente (CheckBadge 15) = 'fechado por ordem do Presidente Goodshow'. A Liga Prateada em si só começa em var 0x40A2 = 8 (arquivo 31 script 10 @2845, após Blackthorn), então a cena do Giovanni na montanha (arquivo 844 coord em 23,139 em var 0x40A2 = 8) não toca agora."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Em casa e com o Prof. Oak.** Você acorda em sua casa em Pallet Town. Sua mãe pede que você agradeça ao Prof. Oak antes de partir. No laboratório de Oak o Presidente Goodshow está esperando: enquanto você enfrentava Giovanni, a Equipe Rocket em Johto atacou várias cidades, e a Liga quer que você vá atrás deles lá. Oak entrega **três Pokédexes para o Prof. Elm** em New Bark Town. Caminhe até o portão do Indigo Plateau e siga a Rota 26 para o sul: o guarda da fronteira de Johto agora deixa você passar.
+**Em casa e com o Prof. Carvalho.** Você acorda em sua casa na Cidade de Pallet. Sua mãe pede que você agradeça ao Prof. Carvalho antes de partir. No laboratório de Oak o Presidente Goodshow está esperando: enquanto você enfrentava Giovanni, a Equipe Rocket em Johto atacou várias cidades, e a Liga quer que você vá atrás deles lá. Oak entrega **três Pokédexes para o Prof. Elm** na Cidade de New Bark. Caminhe até o portão do Planalto Índigo e siga a Rota 26 para o sul: o guarda da fronteira de Johto agora deixa você passar.
 """
 evidence = "arquivo de script 842 (fim da reabilitação, falas da mãe @5951-@6049, define flag 596 limpa e var 0x4119 = 0 que arma a cena do laboratório de Oak), arquivo 738 script 13 (ramo flag 1501 L2258 até L3149-L3617: Goodshow, Equipe Rocket foi para Johto, três Pokédexes, SetVar 0x408b = 2 @3591). Guarda da Rota 26: arquivo 218 script de coord 5 (var 0x408b = 1: 'Adiante fica a região de Johto... não é para lá que você deve ir agora')."
 
@@ -61,12 +61,12 @@ level_note = "O time de Giovanni está no Nv. 100."
 [[quests]]
 id = "q-0179"
 needs = ["q-0178"]
-available_note = "Você precisa ter vencido o duelo da Cerulean Cave: o guarda no portão da Rota 26 só libera o chalé depois disso."
+available_note = "Você precisa ter vencido o duelo da Caverna Cerulean: o guarda no portão da Rota 26 só libera o chalé depois disso."
 
 [[quests]]
 id = "q-0198"
-available_note = "Uma entrada mista. Os fotógrafos de Mt. Silver podem ser visitados a partir da ida ao chalé; Tuscany na Rota 29 (terças) e a venda de Poké Balls da Crystal em Cherrygrove pertencem aos próximos capítulos; a foto do Koga no portão de recepção da Liga só existe após a entrada final no Hall da Fama."
+available_note = "Uma entrada mista. Os fotógrafos do Monte Silver podem ser visitados a partir da ida ao chalé; Tuscany na Rota 29 (terças) e a venda de Poké Bolas da Crystal em Cherrygrove pertencem aos próximos capítulos; a foto do Koga no portão de recepção da Liga só existe após a entrada final no Hall da Fama."
 
 [[quests]]
 id = "q-0368"
-available_note = "Uma entrada mista. A bola de item Splash Plate em Cerulean Cave B1F fica disponível com o duelo; a Dawn Stone de Tohjo Falls é Capítulo 15, e o fotógrafo do Farol de Olivine e os buracos do Ice Path pertencem aos Capítulos 23 e 27."
+available_note = "Uma entrada mista. A bola de item Placa de Água no 1º subsolo da Caverna Cerulean fica disponível com o duelo; a Pedra Alvorada das Cataratas Tohjo é Capítulo 15, e o fotógrafo do Farol de Olivine e os buracos da Trilha de Gelo pertencem aos Capítulos 23 e 27."

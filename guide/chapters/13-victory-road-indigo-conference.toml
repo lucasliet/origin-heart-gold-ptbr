@@ -1,33 +1,33 @@
 id = "ch13-victory-road-indigo-conference"
 order = 13
-title = "Capítulo 13: Victory Road e a Conferência de Indigo"
-summary = "As eliminatórias na Victory Road, o torneio da Conferência de Indigo e a Elite dos Quatro, terminando no seu primeiro Hall da Fama."
+title = "Capítulo 13: Estrada da Vitória e a Liga Índigo"
+summary = "As eliminatórias na Estrada da Vitória, o torneio da Liga Índigo e a Elite dos Quatro, terminando no seu primeiro Hall da Fama."
 kind = "story"
-hidden_items = ["Victory Road", "Victory Road 2F", "Victory Road 3F", "Indigo Plateau", "Indigo Plateau (1ª fase da Conferência de Indigo)"]
+hidden_items = ["Estrada da Vitória", "2º andar da Estrada da Vitória", "3º andar da Estrada da Vitória", "Planalto Índigo", "Planalto Índigo (1ª fase da Liga Índigo)"]
 intro = """
-Com oito Insígnias de Kanto você pode entrar no portão de Victory Road e participar da **Conferência de Indigo**. Este é o fim da história de Kanto: após sua primeira entrada no Hall da Fama o jogo segue para Johto.
+Com oito Insígnias de Kanto você pode entrar no portão da Estrada da Vitória e participar da **Liga Índigo**. Este é o fim da história de Kanto: após sua primeira entrada no Hall da Fama o jogo segue para Johto.
 
-**Missão principal neste capítulo:** passe nas eliminatórias da Victory Road (descubra o funcionário da Liga disfarçado de competidor e consiga a senha), vença as lutas do torneio no Indigo Plateau e na praça do QG da Liga, derrote a Elite dos Quatro e a final contra Blue e entre no **Hall da Fama**.
+**Missão principal neste capítulo:** passe nas eliminatórias da Estrada da Vitória (descubra o funcionário da Liga disfarçado de competidor e consiga a senha), vença as lutas do torneio no Planalto Índigo e na praça do QG da Liga, derrote a Elite dos Quatro e a final contra Blue e entre no **Hall da Fama**.
 
-Você precisa da **Insígnia da Terra** para entrar (o guarda do portão só checa essa) e precisa ter vendido ou jogado fora todas as **Escape Ropes** antes que a recepcionista deixe você entrar na caverna.
+Você precisa da **Insígnia da Terra** para entrar (o guarda do portão só checa essa) e precisa ter vendido ou jogado fora todas as **Cordas de Fuga** antes que a recepcionista deixe você entrar na caverna.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**O portão de Victory Road e as eliminatórias.** Caminhe até o meio do salão: na cerimônia de abertura o apresentador explica as regras. Um funcionário da Liga está disfarçado como um dos competidores, e você precisa descobrir quem é para saber a senha. A recepcionista na porta da caverna ao norte do salão manda você voltar se ainda carregar Escape Ropes (venda-as ao vendedor ao lado dela). Derrote a Ninja Girl **Janine** em Victory Road 2F primeiro: só então o Treinador certo no 3F, escolhido conforme seu gênero, inicial e escolha na Rota 11 (veja a tabela da missão), revela a senha. Dê a senha ao funcionário na saída do 3F após derrotar os dois guardas em uma Batalha em Duplas.
+**O portão da Estrada da Vitória e as eliminatórias.** Caminhe até o meio do salão: na cerimônia de abertura o apresentador explica as regras. Um funcionário da Liga está disfarçado como um dos competidores, e você precisa descobrir quem é para saber a senha. A recepcionista na porta da caverna ao norte do salão manda você voltar se ainda carregar Cordas de Fuga (venda-as ao vendedor ao lado dela). Derrote a Garota Ninja **Janine** no 2º andar da Estrada da Vitória primeiro: só então o Treinador certo no 3º andar, escolhido conforme seu gênero, inicial e escolha na Rota 11 (veja a tabela da missão), revela a senha. Dê a senha ao funcionário na saída do 3º andar após derrotar os dois guardas em uma Batalha em Duplas.
 
-Em **Victory Road 1F**, no lado oeste, uma bola de item é na verdade um **Electrode selvagem Nv. 70**.
+No **1º andar da Estrada da Vitória**, no lado oeste, uma bola de item é na verdade um **Electrode selvagem Nv. 70**.
 """
 unlocks = ["q-0155", "q-0020"]
-evidence = "guide/06 q-0155 (arquivos de script 763 scripts 3, 4, 34, 110 scripts 8, 11, 13, 14, 18-21, 109 (Janine #564)); guide/01 q-0020 (arquivo de script 109 script 9: WildBattle 101 Nv. 70 Electrode, flag de ocultação própria 1241; a bola de item do 1F em 21,40 não tem outra flag de história: listagem da zona 124, marcos; os objetos de Blue e Yellow do capítulo final são ocultados pela flag 2311, a bola não). NÃO VERIFICADO: se todo jogador passa pelo 1F durante as eliminatórias (a porta sul do portão fica em 46,59 no 1F, a escada para cima fica em 19,4/19,5)."
+evidence = "guide/06 q-0155 (arquivos de script 763 scripts 3, 4, 34, 110 scripts 8, 11, 13, 14, 18-21, 109 (Janine #564)); guide/01 q-0020 (arquivo de script 109 script 9: WildBattle 101 Nv. 70 Electrode, flag de ocultação própria 1241; a bola de item do 1º andar em 21,40 não tem outra flag de história: listagem da zona 124, marcos; os objetos de Blue e Yellow do capítulo final são ocultados pela flag 2311, a bola não). NÃO VERIFICADO: se todo jogador passa pelo 1º andar durante as eliminatórias (a porta sul do portão fica em 46,59 no 1º andar, a escada para cima fica em 19,4/19,5)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**O torneio principal.** Seus amigos se reúnem um a um na encosta acima da saída de Victory Road; fale com Blue, Green/Red, Misty, Cynthia e Steven, depois com o apresentador no topo. A primeira rodada é uma luta contra Goh no Campo de Água (Nv. 80). Blue então pergunta se você vai torcer por Misty ou por Steven: **essa escolha importa para a rota do romance** (torcer por um fecha a rota do outro; pular ambos fecha os dois). O torneio então segue para a praça do QG da Liga: uma batalha contra **Steven** e uma semifinal contra **Karen**.
+**O torneio principal.** Seus amigos se reúnem um a um na encosta acima da saída da Estrada da Vitória; fale com Blue, Green/Red, Misty, Cynthia e Steven, depois com o apresentador no topo. A primeira rodada é uma luta contra Goh no Campo de Água (Nv. 80). Blue então pergunta se você vai torcer por Misty ou por Steven: **essa escolha importa para a rota do romance** (torcer por um fecha a rota do outro; pular ambos fecha os dois). O torneio então segue para a praça do QG da Liga: uma batalha contra **Steven** e uma semifinal contra **Karen**.
 """
 unlocks = ["q-0156"]
 evidence = "guide/06 q-0156 (arquivo de script 923 apresentador da encosta script 7; arquivo 900 script 1/7 L985 TrainerBattle 986 (Goh), L2778 define 2155 (Steven fechado), L3867 define 2142 (Misty fechada), 'Não' define ambos; arquivo 899 segunda fase TrainerBattle 635, 636)."
@@ -45,13 +45,13 @@ evidence = "arquivos de script 899 (L4996-L5013: Goodshow, 'a final será decidi
 id = "s04"
 main = true
 text = """
-**Fim da história de Kanto.** A entrada no Hall da Fama marca o jogo como concluído. Vários extras repetíveis abrem: as batalhas de treino da Elite dos Quatro e de Blue, as revanches contra Sabrina e Blaine, e para iniciais de Pikachu o Pidgeot que você emprestou na Viridian Forest já pode ser buscado. O duelo contra Giovanni na Cerulean Cave vem em seguida, depois Mt. Silver, New Bark Town e Johto (os próximos capítulos).
+**Fim da história de Kanto.** A entrada no Hall da Fama marca o jogo como concluído. Vários extras repetíveis abrem: as batalhas de treino da Elite dos Quatro e de Blue, as revanches contra Sabrina e Blaine, e para iniciais de Pikachu o Pidgeot que você emprestou na Floresta de Viridian já pode ser buscado. O duelo contra Giovanni na Caverna Cerulean vem em seguida, depois Monte Silver, Cidade de New Bark e Johto (os próximos capítulos).
 """
 evidence = "guide/07 q-0197 'O Hall da Fama: o que suas duas entradas liberam' (primeira entrada, flag 2404); guide/01 q-0015 (devolução do empréstimo exige flag 2404, arquivo de script 115 L5794); guide/05 q-0131 (arquivo de script 15 L873, L1140-L1811, flag 2404), q-0120 (arquivo 826 script 11, flag 2404)."
 
 [[quests]]
 id = "q-0155"
-available_note = "O guarda do portão só deixa entrar com a Insígnia da Terra. Você não pode ter nenhuma Escape Rope na Mochila para entrar na caverna."
+available_note = "O guarda do portão só deixa entrar com a Insígnia da Terra. Você não pode ter nenhuma Corda de Fuga na Mochila para entrar na caverna."
 level_note = "Os Treinadores das eliminatórias estão no Nv. 73-75."
 
 [[quests]]

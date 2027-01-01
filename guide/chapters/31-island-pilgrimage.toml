@@ -1,90 +1,90 @@
 id = "ch31-island-pilgrimage"
 order = 31
 title = "Capítulo 31: A Peregrinação das Ilhas"
-summary = "Inscreva-se em Seven Island, conclua as provas de todas as seis ilhas e depois siga a Equipe Rocket do Ritual Shrine até as Ruins of Alph."
+summary = "Inscreva-se na Ilha Sete, conclua as provas de todas as seis ilhas e depois siga a Equipe Rocket do Santuário Ritual até as Ruínas de Alph."
 kind = "story"
-hidden_items = ["Alto Mare Waters", "Island Cave", "Ruins of Alph"]
+hidden_items = ["Águas de Alto Mare", "Caverna da Ilha", "Ruínas de Alph"]
 intro = """
-Após a 4ª rodada, o Presidente Goodshow manda você às Ilhas de Alto Mare (Sevii): inscreva-se na **Peregrinação das Ilhas** em Seven Island como disfarce e fique de olho na Equipe Rocket. A peregrinação é uma prova em cada ilha, em qualquer ordem. Quando terminar, o Ritual Shrine em Seven Island abre, **Giovanni pega a Azure Flute** lá, e a trilha segue para as Ruins of Alph.
+Após a 4ª rodada, o Presidente Goodshow manda você às Ilhas de Alto Mare (Sevii): inscreva-se na **Peregrinação das Ilhas** na Ilha Sete como disfarce e fique de olho na Equipe Rocket. A peregrinação é uma prova em cada ilha, em qualquer ordem. Quando terminar, o Santuário Ritual na Ilha Sete abre, **Giovanni pega a Flauta Celeste** lá, e a trilha segue para as Ruínas de Alph.
 
-**Missão principal neste capítulo:** relatar a 4ª rodada, inscrever-se com o chefe de Seven Island, concluir as provas de One a Six Island, enfrentar a batalha de plateia em Seven Island, seguir a Equipe Rocket do Ritual Shrine até as Ruins of Alph e se reportar a Goodshow.
+**Missão principal neste capítulo:** relatar a 4ª rodada, inscrever-se com o chefe da Ilha Sete, concluir as provas da Ilha Um à Ilha Seis, enfrentar a batalha de plateia na Ilha Sete, seguir a Equipe Rocket do Santuário Ritual até as Ruínas de Alph e se reportar a Goodshow.
 
-**Antes da sua entrada final no Hall da Fama (Capítulo 32):** a prova do chefe de Six Island. As balsas para Four a Seven Island saem da agência de viagens de One Island ($500).
+**Antes da sua entrada final no Hall da Fama (Capítulo 32):** a prova do chefe da Ilha Seis. As balsas para as Ilhas Quatro a Sete saem da agência de viagens da Ilha Um ($500).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Relate a 4ª rodada e inscreva-se.** Relate a 4ª rodada na mesa de Assuntos de Treinadores para receber a ordem da peregrinação. Em Seven Island, o chefe (um senhor no meio da vila, alguns passos a oeste da enfermeira com Blissey) lista os chefes: o diretor da biblioteca de One Island, Granny Mae em Two Island, o engenheiro da Liga em Three Island, o homem de chapéu de palha em Four Island, o Ancião dos monges em Five Island e o Treinador mais velho em Six Island. Diga que você vai participar. Bianca agora também fica na Biblioteca de Alto Mare.
+**Relate a 4ª rodada e inscreva-se.** Relate a 4ª rodada na mesa de Assuntos de Treinadores para receber a ordem da peregrinação. Na Ilha Sete, o chefe (um senhor no meio da vila, alguns passos a oeste da enfermeira com Blissey) lista os chefes: o diretor da biblioteca da Ilha Um, Vó Mae na Ilha Dois, o engenheiro da Liga na Ilha Três, o homem de chapéu de palha na Ilha Quatro, o Ancião dos monges na Ilha Cinco e o Treinador mais velho na Ilha Seis. Diga que você vai participar. Bianca agora também fica na Biblioteca de Alto Mare.
 """
 unlocks = ["q-0161"]
-evidence = "guide/06 q-0161 (o chefe só diz que a peregrinação vai começar em breve até a ordem; as balsas para Four a Seven Island saem da agência de viagens de One Island, $500), guide/07 q-0192 ('Após a 4ª rodada, Goodshow manda você às Ilhas de Alto Mare'). Ordem: arquivo 31 script 29 @4416 SetVar 0x40a2 = 19, @3322 e @3854 SetVar = 20 (a ordem da peregrinação)."
+evidence = "guide/06 q-0161 (o chefe só diz que a peregrinação vai começar em breve até a ordem; as balsas para as Ilhas Quatro a Sete saem da agência de viagens da Ilha Um, $500), guide/07 q-0192 ('Após a 4ª rodada, Goodshow manda você às Ilhas de Alto Mare'). Ordem: arquivo 31 script 29 @4416 SetVar 0x40a2 = 19, @3322 e @3854 SetVar = 20 (a ordem da peregrinação)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**One Island: a Floresta Secreta.** Fale primeiro com Bianca na Biblioteca de Alto Mare; ela então aparece em One Island. Siga "Bianca" (na verdade **Latias**) através de uma árvore ilusória até o jardim escondido. Na fonte, Latios aparece, depois o chefe de One Island e a verdadeira Bianca chegam e Latias se revela. Will, Karen e Goh invadem: uma Batalha em Dupla contra Will e Karen (Nv. 90), depois Goh. Diga Sim quando o chefe oferecer **Latios e Latias** (Nv. 80) e pegue o **Soul Dew**: você precisa de dois espaços livres na equipe. Isso conta como a prova de One Island. Com Latios ou Latias na equipe, um turista ao sul do Centro Pokémon dá a você uma foto e **Black Glasses**.
+**Ilha Um: a Floresta Secreta.** Fale primeiro com Bianca na Biblioteca de Alto Mare; ela então aparece na Ilha Um. Siga "Bianca" (na verdade **Latias**) através de uma árvore ilusória até o jardim escondido. Na fonte, Latios aparece, depois o chefe da Ilha Um e a verdadeira Bianca chegam e Latias se revela. Will, Karen e Goh invadem: uma Batalha em Dupla contra Will e Karen (Nv. 90), depois Goh. Diga Sim quando o chefe oferecer **Latios e Latias** (Nv. 80) e pegue o **Orvalho da Alma**: você precisa de dois espaços livres na equipe. Isso conta como a prova da Ilha Um. Com Latios ou Latias na equipe, um turista ao sul do Centro Pokémon dá a você uma foto e **Óculos Escuros**.
 """
 unlocks = ["q-0147", "q-0169"]
-evidence = "guide/05 q-0147 (4ª rodada mais a inscrição em Seven Island; Bianca na Biblioteca de Alto Mare; conta como a prova da peregrinação de One Island), q-0169 (coloque Latias ou Latios na liderança e fale com o turista)."
+evidence = "guide/05 q-0147 (4ª rodada mais a inscrição na Ilha Sete; Bianca na Biblioteca de Alto Mare; conta como a prova da peregrinação da Ilha Um), q-0169 (coloque Latias ou Latios na liderança e fale com o turista)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Two Island e Three Island.** Em Two Island, Granny Mae e Dana enfrentam você um contra dois em uma Batalha em Dupla (Nv. 81-82). Em Three Island, o engenheiro da Liga (a porta norte das duas portas de casa) passa a prova de ajudar um turista: o pai no lado sul da ilha (alguns passos a sudeste da entrada das Shipyard Ruins) diz que a filha está na **Island Forest** em Six Island. Encontre-a no noroeste da floresta, resolva o **Hypno** selvagem (Nv. 30; capturá-lo conta como vitória), leve-a para casa e avise o engenheiro. O pai só fica lá depois que você concluiu a Dragon's Den (a Insígnia da Ascensão).
+**Ilha Dois e Ilha Três.** Na Ilha Dois, Vó Mae e Dana enfrentam você um contra dois em uma Batalha em Dupla (Nv. 81-82). Na Ilha Três, o engenheiro da Liga (a porta norte das duas portas de casa) passa a prova de ajudar um turista: o pai no lado sul da ilha (alguns passos a sudeste da entrada das Ruínas do Estaleiro) diz que a filha está na **Floresta da Ilha** na Ilha Seis. Encontre-a no noroeste da floresta, resolva o **Hypno** selvagem (Nv. 30; capturá-lo conta como vitória), leve-a para casa e avise o engenheiro. O pai só fica lá depois que você concluiu a Toca do Dragão (a Insígnia da Ascensão).
 """
 unlocks = ["q-0162", "q-0163", "q-0137"]
-evidence = "guide/06 q-0162 (Granny Mae e Dana, Batalha em Dupla), q-0163 (a prova do engenheiro), guide/05 q-0137 (o pai só fica em Three Island após a Insígnia da Ascensão; Hypno selvagem Nv. 30 na Island Forest; Red Flute)."
+evidence = "guide/06 q-0162 (Vó Mae e Dana, Batalha em Dupla), q-0163 (a prova do engenheiro), guide/05 q-0137 (o pai só fica na Ilha Três após a Insígnia da Ascensão; Hypno selvagem Nv. 30 na Floresta da Ilha; Flauta Vermelha)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Four Island e Sky Pillar Peak.** Um guarda fica perto da entrada de caverna mais ao norte na parte alta da cidade: derrote **Guitarist Brian** (Nv. 81-82), depois suba **Sky Pillar Peak** pela Island Cave. No topo, uma cena da Equipe Rocket substitui a prova do chefe: dois Recrutas, depois o **Executivo Proton** e um Recruta juntos. **Ariana captura Rayquaza** com a Jade Orb e foge mesmo assim. A cena conta como sua aprovação em Four Island.
+**Ilha Quatro e Topo do Pilar Celeste.** Um guarda fica perto da entrada de caverna mais ao norte na parte alta da cidade: derrote **Guitarrista Brian** (Nv. 81-82), depois suba **Topo do Pilar Celeste** pela Caverna da Ilha. No topo, uma cena da Equipe Rocket substitui a prova do chefe: dois Recrutas, depois o **Executivo Proton** e um Recruta juntos. **Ariana captura Rayquaza** com o Orbe de Jade e foge mesmo assim. A cena conta como sua aprovação na Ilha Quatro.
 """
 unlocks = ["q-0164", "q-0165"]
-evidence = "guide/06 q-0164 (o guarda do caminho, Guitarist Brian), q-0165 (cena de Sky Pillar Peak durante a peregrinação, após a inscrição em Seven Island)."
+evidence = "guide/06 q-0164 (o guarda do caminho, Guitarrista Brian), q-0165 (cena do Topo do Pilar Celeste durante a peregrinação, após a inscrição na Ilha Sete)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Five Island: os monges.** Derrote o monge na entrada sul, mostre a outro monge um **Cherubi** capturado na ilha, suba a montanha nevada passando por mais dois sábios e fale com o **discípulo congelando** no topo. Na cabana dos monges, o Ancião faz cinco perguntas (as respostas estão na missão) e depois enfrenta você (Nv. 81-82). Após vencer, fale com ele de novo e escolha "O homem na montanha nevada?": ele perdoa o discípulo, e você sobe de novo para avisar que ele pode descer. Libertar o discípulo é opcional para a peregrinação, mas inicia a longa **caça ao Mew**: leia os quatro registros na mesa do laboratório de Cinnabar, então Mew aparece na Rota 1, na Mt. Moon Square, na Rota 27 e por fim em Five Island, onde você o enfrenta no Nv. 90. Se você respondeu Não para o trevo de quatro folhas do dono do Turtwig em Five Island, ele se muda para o pé de Mt. Silver: leve Mew até lá para ganhar 3 Revival Herbs.
+**Ilha Cinco: os monges.** Derrote o monge na entrada sul, mostre a outro monge um **Cherubi** capturado na ilha, suba a montanha nevada passando por mais dois sábios e fale com o **discípulo congelando** no topo. Na cabana dos monges, o Ancião faz cinco perguntas (as respostas estão na missão) e depois enfrenta você (Nv. 81-82). Após vencer, fale com ele de novo e escolha "E o homem no monte nevado?": ele perdoa o discípulo, e você sobe de novo para avisar que ele pode descer. Libertar o discípulo é opcional para a peregrinação, mas inicia a longa **caça ao Mew**: leia os quatro registros na mesa do laboratório de Cinnabar, então Mew aparece na Rota 1, na Praça do Monte Moon, na Rota 27 e por fim na Ilha Cinco, onde você o enfrenta no Nv. 90. Se você respondeu Não para o trevo de quatro folhas do dono do Turtwig na Ilha Cinco, ele se muda para o pé do Monte Silver: leve Mew até lá para ganhar 3 Ervas da Vida.
 """
 unlocks = ["q-0141", "q-0166", "q-0145", "q-0193"]
-evidence = "guide/05 q-0141 (provas dos monges em ordem fixa), guide/06 q-0166 (o quiz e batalha do Ancião; 'você só pode falar sobre o discípulo congelando após derrotá-lo'), guide/05 q-0145 (caça ao Mew após o discípulo ser libertado; cada avistamento exige o anterior), guide/07 q-0193 (dono do Turtwig ao pé de Mt. Silver, apenas se respondeu Não em Five Island, exige Mew na liderança; arquivo de script 945 script 17)."
+evidence = "guide/05 q-0141 (provas dos monges em ordem fixa), guide/06 q-0166 (o quiz e batalha do Ancião; 'você só pode falar sobre o discípulo congelando após derrotá-lo'), guide/05 q-0145 (caça ao Mew após o discípulo ser libertado; cada avistamento exige o anterior), guide/07 q-0193 (dono do Turtwig ao pé do Monte Silver, apenas se respondeu Não na Ilha Cinco, exige Mew na liderança; arquivo de script 945 script 17)."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**Six Island.** Atrás da porta da casa leste o chefe impõe sua regra: derrote-o usando exatamente **Sharpedo, Whiscash e Crawdaunt**, ou pague **$50.000**. De qualquer jeito um homem entra correndo: uma gangue está roubando a **Fallen Red Star** ao norte da porta. Executivo Marauder e Executivo Petrel enfrentam você em uma Batalha em Dupla enquanto Maxie e Archie apontam as Red e Blue Orbs para a pedra, e a pedra desperta **Deoxys**; Petrel o captura e eles fogem. O chefe só continua oferecendo essa prova **antes da sua entrada final no Hall da Fama**.
+**Ilha Seis.** Atrás da porta da casa leste o chefe impõe sua regra: derrote-o usando exatamente **Sharpedo, Whiscash e Crawdaunt**, ou pague **$50.000**. De qualquer jeito um homem entra correndo: uma gangue está roubando a **Estrela Vermelha Caída** ao norte da porta. Executivo Saqueador e Executivo Petrel enfrentam você em uma Batalha em Dupla enquanto Maxie e Archie apontam os Orbes Vermelho e Azul para a pedra, e a pedra desperta **Deoxys**; Petrel o captura e eles fogem. O chefe só continua oferecendo essa prova **antes da sua entrada final no Hall da Fama**.
 """
 unlocks = ["q-0167"]
-evidence = "guide/06 q-0167 ('apenas antes da sua entrada final no Hall da Fama. Depois disso ele não oferece mais a prova'; a regra do chefe e a cena da Fallen Red Star)."
+evidence = "guide/06 q-0167 ('apenas antes da sua entrada final no Hall da Fama. Depois disso ele não oferece mais a prova'; a regra do chefe e a cena da Estrela Vermelha Caída)."
 
 [[steps]]
 id = "s07"
 main = true
 text = """
-**Seven Island, o Ritual Shrine e as Ruins of Alph.** De volta a Seven Island, o chefe reúne uma plateia: uma **Batalha em Dupla** contra **Elder Donglai e Camper Penn** (Nv. 81-82; leve pelo menos dois Pokémon). A peregrinação está concluída. No santuário na borda norte da vila, fale com a guardiã do santuário (com seu Vaporeon): Giovanni, Cyrus e Archer aparecem, você enfrenta o **Executivo Archer** (Ho-Oh Nv. 95), e Charon pega a **Azure Flute**. A Equipe Rocket se teleporta para as **Ruins of Alph**: reabra a parede do fundo de qualquer uma das quatro câmaras, caminhe até as estátuas réplicas de pedra a oeste da porta do templo e vença três batalhas sem cura no meio (Cyrus, Charon, depois Archer em uma Batalha em Dupla). Giovanni chama Dialga, Palkia e Giratina e captura **Arceus**. Saia do templo e reporte a Goodshow no Quartel-General da Liga.
+**Ilha Sete, o Santuário Ritual e as Ruínas de Alph.** De volta à Ilha Sete, o chefe reúne uma plateia: uma **Batalha em Dupla** contra **Ancião Donglai e Campista Penn** (Nv. 81-82; leve pelo menos dois Pokémon). A peregrinação está concluída. No santuário na borda norte da vila, fale com a guardiã do santuário (com seu Vaporeon): Giovanni, Cyrus e Archer aparecem, você enfrenta o **Executivo Archer** (Ho-Oh Nv. 95), e Charon pega a **Flauta Celeste**. A Equipe Rocket se teleporta para as **Ruínas de Alph**: reabra a parede do fundo de qualquer uma das quatro câmaras, caminhe até as estátuas réplicas de pedra a oeste da porta do templo e vença três batalhas sem cura no meio (Cyrus, Charon, depois Archer em uma Batalha em Dupla). Giovanni chama Dialga, Palkia e Giratina e captura **Arceus**. Saia do templo e reporte a Goodshow no Quartel-General da Liga.
 """
 unlocks = ["q-0168", "q-0228"]
-evidence = "guide/06 q-0161 (a batalha da plateia; o fim da peregrinação), q-0168 (o Ritual Shrine só abre após a peregrinação; luta de Archer; Charon pega a flauta), guide/08 q-0228 (salão das Ruins of Alph depois que a parede de fundo de Kabuto fechou de novo; três batalhas sem cura; Giovanni captura Arceus)."
+evidence = "guide/06 q-0161 (a batalha da plateia; o fim da peregrinação), q-0168 (o Santuário Ritual só abre após a peregrinação; luta de Archer; Charon pega a flauta), guide/08 q-0228 (salão das Ruínas de Alph depois que a parede de fundo de Kabuto fechou de novo; três batalhas sem cura; Giovanni captura Arceus)."
 
 [[quests]]
 id = "q-0161"
 needs = ["q-0192"]
 available_note = "Apenas após a 4ª rodada. Leve pelo menos dois Pokémon para a batalha final da plateia."
-level_note = "Elder Donglai e Camper Penn são Nv. 81-82."
+level_note = "Ancião Donglai e Campista Penn são Nv. 81-82."
 
 [[quests]]
 id = "q-0147"
 needs = ["q-0161", "q-0351"]
-available_note = "Exige dois espaços livres na equipe. Faça após a inscrição em Seven Island e a cena de Lake of Rage."
+available_note = "Exige dois espaços livres na equipe. Faça após a inscrição na Ilha Sete e a cena do Lago da Fúria."
 level_note = "Will e Karen são Nv. 90; o líder de Goh é Nv. 85."
 
 [[quests]]
@@ -95,7 +95,7 @@ available_note = "Exige Latios ou Latias liderando sua equipe."
 [[quests]]
 id = "q-0162"
 needs = ["q-0161"]
-level_note = "Granny Mae e Dana são Nv. 81-82."
+level_note = "Vó Mae e Dana são Nv. 81-82."
 
 [[quests]]
 id = "q-0163"
@@ -104,13 +104,13 @@ needs = ["q-0161"]
 [[quests]]
 id = "q-0137"
 needs = ["q-0163"]
-available_note = "O pai só fica em Three Island após a Insígnia da Ascensão. Um espaço livre na equipe ajuda se você capturar o Hypno."
+available_note = "O pai só fica na Ilha Três após a Insígnia da Ascensão. Um espaço livre na equipe ajuda se você capturar o Hypno."
 level_note = "O Hypno selvagem é Nv. 30."
 
 [[quests]]
 id = "q-0164"
 needs = ["q-0161"]
-level_note = "Guitarist Brian é Nv. 81-82."
+level_note = "Guitarrista Brian é Nv. 81-82."
 
 [[quests]]
 id = "q-0165"
@@ -121,12 +121,12 @@ level_note = "A equipe do Executivo Proton é Nv. 86-87."
 id = "q-0141"
 needs = ["q-0161"]
 available_note = "As provas dos monges seguem uma ordem fixa."
-level_note = "Os sábios de Five Island são cerca de Nv. 62."
+level_note = "Os sábios da Ilha Cinco são cerca de Nv. 62."
 
 [[quests]]
 id = "q-0166"
 needs = ["q-0141"]
-level_note = "Elder Huguo é Nv. 81-82."
+level_note = "Ancião Huguo é Nv. 81-82."
 
 [[quests]]
 id = "q-0145"
@@ -137,14 +137,14 @@ level_note = "Mew é Nv. 90."
 [[quests]]
 id = "q-0193"
 needs = ["q-0145"]
-available_note = "Apenas se você não ganhou o trevo de quatro folhas em Five Island. Lidere com Mew."
+available_note = "Apenas se você não ganhou o trevo de quatro folhas na Ilha Cinco. Lidere com Mew."
 
 [[quests]]
 id = "q-0167"
 missable = true
 needs = ["q-0161"]
 available_note = "O chefe para de oferecer a prova após sua entrada final no Hall da Fama. Derrote-o exatamente com Sharpedo, Whiscash e Crawdaunt, ou pague $50.000."
-level_note = "Elder Wensha é Nv. 81-82."
+level_note = "Ancião Wensha é Nv. 81-82."
 
 [[quests]]
 id = "q-0168"

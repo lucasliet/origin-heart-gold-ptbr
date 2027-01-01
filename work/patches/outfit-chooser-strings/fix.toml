@@ -16,14 +16,14 @@ message NARCs.
 """
 what = """
 Old: 确认 / 形象1 / 形象3 / 形象2 in overlay 58.
-New: 'OK' is written in place. 'Outfit 1/2/3' do not fit their 3-character slots, so the armips source
-(outfit-chooser-strings.asm) appends them to the end of overlay 58 (the overlay grows by 56 bytes, at most the
+New: 'OK' is written in place. 'Traje 1/2/3' do not fit their 3-character slots, so the armips source
+(outfit-chooser-strings.asm) appends them to the end of overlay 58 (the overlay grows by 48 bytes, at most the
 [[grow]] max of 64; the build updates its y9 ramSize), repoints the pointer words at +0x7C0/+0x7C4/+0x7C8 and
 fills the old slots with 0xFFFF. The code copies each label into a String of capacity 16, so up to 15
-characters are safe. The English lives in the asm and in the [[string]] `en` below (translators and the text
-checks read it here); fixes.py check and the build refuse if they differ. The build also refuses if the ROM
-no longer holds the Chinese, the growth passes the [[grow]] max, the overlay has .bss or another overlay starts
-in the grown range.
+characters are safe. The localized text lives in the asm and in the [[string]] `en` below (translators and
+the text checks read it here); fixes.py check and the build refuse if they differ. The build also refuses if
+the ROM no longer holds the Chinese, the growth passes the [[grow]] max, the overlay has .bss or another
+overlay starts in the grown range.
 """
 evidence = [
   "work/notes/hardcoded_text.md: 'Survey' and 'Pipeline'",
@@ -55,19 +55,19 @@ id = "overlay58:0x6F6"
 file = "overlay58"
 offset = "0x6F6"
 zh = "形象1"
-en = "Outfit 1"
+en = "Traje 1"
 max_units = 3
 pointers = ["0x7C0"]
 reloc_max_units = 15
 context = "Outfit chooser: first outfit (list item 1)"
-notes = "Pointer table at overlay58+0x7C0 (items 1,2,3). The chooser shows 3 outfits, or 2 when a save flag is set. 3 characters in place, so 'Outfit 1' is relocated to the end of the overlay. Lead-in text: a027/0216#40 'Now, choose how you look...'."
+notes = "Pointer table at overlay58+0x7C0 (items 1,2,3). The chooser shows 3 outfits, or 2 when a save flag is set. 3 characters in place, so 'Traje 1' is relocated to the end of the overlay. Lead-in text: a027/0216#40 'Now, choose how you look...'."
 
 [[string]]
 id = "overlay58:0x6FE"
 file = "overlay58"
 offset = "0x6FE"
 zh = "形象3"
-en = "Outfit 3"
+en = "Traje 3"
 max_units = 3
 pointers = ["0x7C8"]
 reloc_max_units = 15
@@ -79,7 +79,7 @@ id = "overlay58:0x706"
 file = "overlay58"
 offset = "0x706"
 zh = "形象2"
-en = "Outfit 2"
+en = "Traje 2"
 max_units = 3
 pointers = ["0x7C4"]
 reloc_max_units = 15

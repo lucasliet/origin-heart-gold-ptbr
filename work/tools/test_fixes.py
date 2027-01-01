@@ -898,7 +898,7 @@ class RealRegistry(unittest.TestCase):
         self.assertEqual({f["id"] for f in act}, {f["id"] for f in self.fixes if f["enabled"]})
         with self.assertRaises(F.FixError):
             F.select(self.fixes, without="naming-keyboard")
-        self.assertEqual(F.font_spec(act), ("a/0/1/6", (0, 1, 2, 4), (0x01AF, 0x01B4, 0x01B5)))
+        self.assertEqual(F.font_spec(act), ("a/0/1/6", (0, 1, 2, 4), (0x0162, 0x0174, 0x0194, 0x01AF, 0x01B4, 0x01B5)))
 
     def test_generated_docs_are_current(self):
         md = (F.PATCHES_DIR / "FIXES.md").read_text(encoding="utf-8")

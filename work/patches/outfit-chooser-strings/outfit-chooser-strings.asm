@@ -6,9 +6,9 @@
 ; String of capacity 16 (String_New(0x10) + CopyU16ArrayToString), so a label may have 15 characters.
 ;   确认   confirm, last list item   slot of 2 characters   loaded from the literal pool at +0x4E4
 ;   形象1/3/2  outfit 1, 3, 2         slots of 3 characters  read through the pointer table at +0x7C0
-; 'OK' fits its slot and is written in place. 'Outfit 1/2/3' do not fit, so they are appended to the end of
+; 'OK' fits its slot and is written in place. 'Traje 1/2/3' do not fit, so they are appended to the end of
 ; the overlay, the pointer table is repointed and the old slots are blanked. The overlay grows from 0x7E0 to
-; 0x818 bytes; fix.toml [[grow]] allows 64, and the build updates its ramSize in the y9 overlay table.
+; 0x810 bytes; fix.toml [[grow]] allows 64, and the build updates its ramSize in the y9 overlay table.
 ;
 ; The English here must equal `en` of the [[string]] entries in fix.toml (translators and the text checks
 ; read it there): fixes.py check compares the literals, the build compares the bytes.
@@ -61,11 +61,11 @@ expect32_abs OutfitChooser_ConfirmLabelRef, OutfitChooser_ConfirmLabel
 .area 64                                          ; fix.toml [[grow]] max
     expect_end
 Outfit1Label_EN:
-    .string "Outfit 1"
+    .string "Traje 1"
 Outfit3Label_EN:
-    .string "Outfit 3"
+    .string "Traje 3"
 Outfit2Label_EN:
-    .string "Outfit 2"
+    .string "Traje 2"
     .align 4, 0xFF                                ; the overlay stays a multiple of 4 bytes
 .endarea
 

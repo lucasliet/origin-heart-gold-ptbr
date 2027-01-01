@@ -308,6 +308,43 @@ class LocaleCoreTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 loc.source_entries(source.parent)
 
+    def test_ptbr_registration_and_init_locales(self):
+        self.assertIn("pt-br", loc.LOCALE_CODES)
+        loc.init_locales()
+        cfg = loc.load(self.locale_root / "pt-br/locale.json")
+        self.assertEqual(cfg["locale"], "pt-br")
+        self.assertEqual(cfg["name"], "Brazilian Portuguese")
+        self.assertTrue((self.locale_root / "pt-br/glossary.json").is_file())
+        self.assertTrue((self.locale_root / "pt-br/voices.json").is_file())
+        self.assertTrue((self.locale_root / "pt-br/decisions.jsonl").is_file())
+
+    def test_workspace_source_entries_preserves_redacted_sha256_and_auto_fails_closed_with_rom(self):
+        lyric_hash = "d" * 64
+        marker = f"[zh redacted: song lyrics; sha256:{lyric_hash}]"
+        loc.atomic_json(self.en_root / "a027/0048.json", {
+            "narc": "a027", "bank": 48,
+            "strings": [
+                {"id": 0, "zh": "你好", "en": "Hello", "status": "reviewed"},
+                {"id": 1, "zh": marker, "en": "La la la", "status": "reviewed"},
+            ],
+        })
+        cat = loc.workspace_source_entries(self.en_root)
+        self.assertEqual(cat["a027/0048#0"]["source_sha256"], loc.sha256_text("你好"))
+        self.assertEqual(cat["a027/0048#1"]["source_sha256"], lyric_hash)
+        self.assertNotEqual(cat["a027/0048#1"]["source_sha256"], loc.sha256_text(marker))
+        with patch.object(loc, "ROOT", self.root), \
+             patch.object(loc, "SOURCE", self.root / "work/extract/v4"), \
+             patch.object(loc, "EN_BANKS", self.en_root):
+            auto_cat = loc.resolve_source_entries("auto")
+            self.assertEqual(auto_cat["a027/0048#1"]["source_sha256"], lyric_hash)
+            with self.assertRaisesRegex(ValueError, "Chinese reference ROM is required"):
+                loc.resolve_source_entries("rom")
+            cn_rom = self.root / "work/rom/origin_v4.0.3_cn.nds"
+            cn_rom.parent.mkdir(parents=True)
+            cn_rom.write_bytes(b"synthetic ROM")
+            with self.assertRaises(FileNotFoundError):
+                loc.resolve_source_entries("auto")
+
 
 if __name__ == "__main__":
     unittest.main()

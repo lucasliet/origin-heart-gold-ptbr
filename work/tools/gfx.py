@@ -1044,7 +1044,21 @@ DEX_HDR_COLUMN_EDGE = 7   # overlay 7/8 column: the banner's dark column outline
 # Every screen that shows #4 must be listed, or retile() hands its tiles out as free (D-1505).
 DEX_BTN_NCGR, DEX_BTN_SCREENS = 4, (5, 6, 9, 10, 11, 69, 70, 71)
 DEX_BTN_US_SCREENS = (5, 6, 71)   # same geometry and palette rows as the USA screens: show the USA buttons
-DEX_BTN_WORDS = ["AREA", "DATA", "SIZE", "FORMS", "BACK"]  # hack's 5-button area page 分布 详细 大小 样子 返回 (D-1542)
+DEX_BTN_WORDS = ["ÁREA", "DADOS", "TAM.", "FORMA", "VOLTAR"]  # hack's 5-button area page 分布 详细 大小 样子 返回 (D-1542)
+DEX_LABELS = {
+    "header": ("JOHTO", "NACIONAL", "POKéDEX"),
+    "buttons": tuple(DEX_BTN_WORDS),
+}
+
+
+def _font0_button_glyph(font: bytes, cm, ch: str):
+    """8-row [0/1] bitmap from font 0 for a button character absent from the USA button tiles."""
+    adv, px = font_glyph(font, cm.enc[ch])
+    cols = [x for x in range(max(adv, len(px[0]))) if any(r[x] == 1 for r in px)]
+    if not cols:
+        return [[0] * max(1, adv - 1) for _ in range(8)]
+    x0, x1 = min(cols), max(cols) + 1
+    return [[1 if px[y][x] == 1 else 0 for x in range(x0, x1)] for y in range(4, 12)]
 
 
 def _word_spans(img, rows, x0, x1, ink, min_gap):
@@ -1074,8 +1088,10 @@ def make_dex_labels(us_path, cn_path, out_dir):
       (labels are text) stay as they are, but their tiles must not be reused.
     Only tiles not referenced by the NCGR's own screens are overwritten (retile()).
     Writes <out_dir>/a068_<member>.bin for the changed members; returns {member: path}."""
-    cnf = m.Narc.parse(m.get_file(m.load_rom(cn_path), DEX)).files
+    cn_rom = m.load_rom(cn_path)
+    cnf = m.Narc.parse(m.get_file(cn_rom, DEX)).files
     usf = m.Narc.parse(m.get_file(m.load_rom(us_path), DEX)).files
+    font_cache = None
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     written = {}
@@ -1182,7 +1198,17 @@ def make_dex_labels(us_path, cn_path, out_dir):
                     bg = t[y][bx + 1]
                     for x in range(bx + 2, bx + 38):
                         t[y][x] = bg
-                w = sum(len(letters[ch][0]) for ch in word) + len(word) - 1
+                w = 0
+                for ch in word:
+                    if ch not in letters:
+                        if font_cache is None:
+                            font_cache = (
+                                m.Narc.parse(m.get_file(cn_rom, m.FONT_NARC_PATH)).files[0],
+                                m.Charmap.load([str(TOOLS / "charmap_en.tsv")]),
+                            )
+                        letters[ch] = _font0_button_glyph(font_cache[0], font_cache[1], ch)
+                    w += len(letters[ch][0])
+                w += len(word) - 1
                 x = bx + (40 - w) // 2
                 for ch in word:
                     gl = letters[ch]
@@ -1298,9 +1324,9 @@ def make_title_subtitle(cn_path, out_dir):
 WEATHER_NARC = "battle/battle_graphics.narc"
 # member -> (hg-engine PNG with the English label, or None, English label drawn with font 0 glyphs)
 WEATHER_BANNERS = {
-    33: ("8_346_sun", None), 35: ("8_349_rain", None), 37: ("8_351_sandstorm", None),
-    39: ("8_353_hail", None), 41: ("8_355_fog", None),
-    43: (None, "SNOW"), 45: (None, "DOWNPOUR"), 47: (None, "HARSH SUN"), 49: (None, "WINDS"),
+    33: (None, "SOL"), 35: (None, "CHUVA"), 37: (None, "AREIA"),
+    39: (None, "GRANIZO"), 41: (None, "NÉVOA"),
+    43: (None, "NEVE"), 45: (None, "DILÚVIO"), 47: (None, "SOL INT."), 49: (None, "VENTOS"),
 }
 WEATHER_LABEL_ROWS = range(27, 39)       # label band inside each 64x64 frame (2 frames per member)
 
@@ -1394,8 +1420,8 @@ TCARD_UNITS = {
          ((209, 13, 215, 21), "/"),      # 月
          ((233, 13, 239, 21), ""),       # 日
          ((234, 54, 241, 61), ""),       # 回 TIMES LINKED
-         ((131, 69, 139, 79), "W"),      # 胜 LINK BATTLES
-         ((189, 69, 207, 79), "L"),      # 负
+         ((131, 69, 139, 79), "V"),      # 胜 LINK BATTLES (Vitórias)
+         ((189, 69, 207, 79), "D"),      # 负 (Derrotas)
          ((234, 86, 241, 93), "")],      # 回 LINK TRADES
 }
 
@@ -1454,9 +1480,9 @@ LINKCAP_NCGR, LINKCAP_SCREEN = 26, 25
 LINKCAP_LOADED_TILES = 48  # ov28 0x0225FE30: only 0x600 bytes of 4bpp character data are loaded
 # (erase box x0, y0, x1, y1, background index, text, text x, text colour, shadow colour)
 LINKCAP_LABELS = [
-    ((12, 9, 58, 19), 4, "DETAILS", 16, 7, 8),     # align to tiles so the letters fit the runtime allocation
+    ((12, 9, 58, 19), 4, "DET.", 16, 7, 8),         # align to tiles so the letters fit the runtime allocation
     ((162, 9, 191, 19), 4, "INFO", 162, 7, 8),      # (X):信息
-    ((224, 9, 251, 19), 5, "EXIT", 228, 7, 9),      # (Y):退出
+    ((224, 9, 251, 19), 5, "SAIR", 228, 7, 9),      # (Y):退出
 ]
 
 
@@ -1510,7 +1536,7 @@ BPANEL_NCGR, BPANEL_NCER = 18, 19
 # extent so each glyph's shadow column is the only gap, as in the game's text. Room: 22 px after the
 # circle ("EXIT" = 22), 24 px after the crosses: "SWITCH" (34 px) and "Switch" (31 px) do not fit, so
 # the switch label is "SWAP" (24 px). Other 24-px options: "NEXT"; "VIEW" (22).
-BPANEL_LABELS = {0: (10, "EXIT", 10), 1: (16, "SWAP", 16)}
+BPANEL_LABELS = {0: (10, "SAIR", 10), 1: (16, "MUD.", 16)}
 BPANEL_FG, BPANEL_SHADOW = 3, 4
 
 

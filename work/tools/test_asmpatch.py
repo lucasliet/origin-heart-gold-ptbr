@@ -84,6 +84,8 @@ ASM_FIXES = ('outfit-chooser-strings',
  'battle-message-variant',
  'pryce-weather-rule')
 # SHA-1 of every binary each fix changes (alone, and all together as "all") and of the y9 overlay table
+# TODO(Phase 5): recompute GOLDEN['outfit-chooser-strings'], GOLDEN['all'], and GOLDEN['rc7-combined']
+# once armips v0.11.0 and work/rom/origin_v4.0.3_cn.nds are available for PT-BR ('Traje 1/2/3').
 GOLDEN = {'outfit-chooser-strings': {'overlay58': '8fb5f17c824265a0e8da07803410d5d4999b84a4',
                             'y9': '90ebb4a7ba151c4e4d3ae19a06be6f06451dabb1'},
  'namelen': {'arm9': '4f353f1e220d6ef9ac9ff967c3f7f3fbdd5ba68d',
@@ -826,13 +828,13 @@ class RealFixes(unittest.TestCase):
         rom, rep = self.check_golden("all", ASM_FIXES)
         self.assertEqual(len(rep["code_regions"]), 94)
         self.assertEqual([(r["id"], r["mode"], r["en"]) for r in rep["strings"]],
-                         [("overlay58:0x6F0", "in-place", "OK"), ("overlay58:0x6F6", "relocated", "Outfit 1"),
-                          ("overlay58:0x6FE", "relocated", "Outfit 3"), ("overlay58:0x706", "relocated", "Outfit 2")])
+                         [("overlay58:0x6F0", "in-place", "OK"), ("overlay58:0x6F6", "relocated", "Traje 1"),
+                          ("overlay58:0x6FE", "relocated", "Traje 3"), ("overlay58:0x706", "relocated", "Traje 2")])
         self.assertEqual(rep["armips"]["version"], A.PINNED_VERSION)
         self.assertEqual(A.verify(rom, rep), "ok (4 strings, 94 code regions)")
         view = self.hc.RomView(rom)
-        self.assertEqual(view.table_ram_size(58), 0x818)
-        self.assertEqual(rep["grown"], {"overlay58": {"from": 0x7E0, "to": 0x818},
+        self.assertEqual(view.table_ram_size(58), 0x810)
+        self.assertEqual(rep["grown"], {"overlay58": {"from": 0x7E0, "to": 0x810},
                                         "overlay50": {"from": 0x1600, "to": 0x171C},
                                         "itcm": {"from": 0x620, "to": 0xFC0}})
         # a y9 ramSize that does not follow the grown overlay is caught
@@ -899,12 +901,12 @@ class RealFixes(unittest.TestCase):
 
 
     def test_real_strings_source_differing_from_toml_fails(self):
-        fx = self.copy_fix("outfit-chooser-strings", lambda t: t.replace('.string "Outfit 3"', '.string "Outfit 4"'))
+        fx = self.copy_fix("outfit-chooser-strings", lambda t: t.replace('.string "Traje 3"', '.string "Traje 4"'))
         rom = self.m.load_rom(ROM_CN)
         before = self.images(rom)
         with self.assertRaises(A.AsmError) as cm:
             A.apply(rom, [fx], ARMIPS)
-        self.assertIn("overlay58:0x6FE: overlay58.bin+0x7f2 does not hold fix.toml en 'Outfit 3'", str(cm.exception))
+        self.assertIn("overlay58:0x6FE: overlay58.bin+0x7f0 does not hold fix.toml en 'Traje 3'", str(cm.exception))
         self.assertEqual(self.images(rom), before)
 
 

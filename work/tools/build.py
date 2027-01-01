@@ -100,6 +100,8 @@ sys.path.insert(0, str(TOOLS))
 import asmpatch  # noqa: E402
 import fixes as fixreg  # noqa: E402
 import gfx  # noqa: E402
+import localization as loc  # noqa: E402
+import localization_build as lb  # noqa: E402
 import msgtool as m  # noqa: E402
 import narcpatch  # noqa: E402
 import text_speed_patch  # noqa: E402
@@ -419,17 +421,31 @@ def verify_rom(out_rom: Path, export_dir: Path, us_font_narc: bytes, fonts, cm, 
 
 # --------------------------------------------------------------------------------------
 
-def build_paths(work_dir, out=None, patch=None):
+def build_paths(work_dir, out=None, patch=None, locale="en"):
     """All generated state belongs to the selected work directory."""
     directory = Path(work_dir)
+    rom_name = "origin_hg_v4.0.3_ptbr_wip.nds" if locale == "pt-br" else OUT_ROM.name
+    patch_name = "Origin_HeartGold_v4.0.3_PTBR_wip.xdelta" if locale == "pt-br" else OUT_PATCH.name
     return {"work": directory, "export": directory / "export",
             "report": directory / "build_report.json",
-            "rom": Path(out) if out is not None else directory / OUT_ROM.name,
-            "patch": Path(patch) if patch is not None else directory / OUT_PATCH.name}
+            "rom": Path(out) if out is not None else directory / rom_name,
+            "patch": Path(patch) if patch is not None else directory / patch_name}
+
+
+def prepare_locale_workspace(locale: str, default_ws: Path) -> tuple[Path, dict | None]:
+    """Resolve the compiler workspace for the requested locale."""
+    if locale == "en":
+        return default_ws, None
+    sources = loc.resolve_source_entries("auto")
+    staged = lb.prepare(locale, sources)
+    ws_dir = lb.ROOT / staged["stage"] / staged["manifest"]["workspace"]
+    return ws_dir, staged
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--locale", default="en", choices=("en", "pt-br"),
+                    help="target locale to build (default: en)")
     ap.add_argument("--status", default="tm,draft,reviewed")
     ap.add_argument("--ws", default=str(ws.DEFAULT_WS))
     ap.add_argument("--extract", default=str(ws.DEFAULT_EXTRACT))
@@ -463,11 +479,18 @@ def main(argv=None):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(errors="backslashreplace")
 
-    paths = build_paths(a.work_dir, a.out, a.patch)
+    paths = build_paths(a.work_dir, a.out, a.patch, locale=a.locale)
     out_rom, patch, base = paths["rom"], paths["patch"], Path(a.base)
     paths["work"].mkdir(parents=True, exist_ok=True)
     statuses = tuple(s.strip() for s in a.status.split(",") if s.strip())
-    report = {"statuses": statuses}
+    report = {"locale": a.locale, "statuses": statuses}
+    try:
+        ws_dir, staged = prepare_locale_workspace(a.locale, Path(a.ws))
+    except (lb.LocaleBuildError, ValueError, OSError, json.JSONDecodeError) as ex:
+        sys.exit(str(ex))
+    if staged is not None:
+        report["locale_stage"] = staged["stage"]
+        log(f"staged {a.locale} workspace -> {ws_dir}")
 
     # 0. fixes: everything the build changes besides the message text
     without_kinds = (("font",) if a.no_glyphs else ()) + (("graphics",) if a.no_graphics else ()) + \
@@ -487,7 +510,7 @@ def main(argv=None):
     # Full names require their matching formatter; never emit visible opaque keys
     # from a --no-hardcoded build or silently fall back under --lenient.
     try:
-        trainer_aliases = trainer_display.plan(Path(a.ws))
+        trainer_aliases = trainer_display.plan(ws_dir)
         if trainer_aliases and a.no_hardcoded:
             raise ValueError("full trainer names require native display support")
     except (ValueError, asmpatch.AsmError) as ex:
@@ -524,7 +547,7 @@ def main(argv=None):
         shutil.rmtree(export_dir)
     log(f"export workspace ({','.join(statuses)}) -> {export_dir}")
     counts, problems = ws.export(
-        Path(a.ws), Path(a.extract), export_dir, statuses, a.lenient, trainer_aliases=trainer_aliases)
+        ws_dir, Path(a.extract), export_dir, statuses, a.lenient, trainer_aliases=trainer_aliases)
     unenc = [p for p in problems if p[3].startswith("unencodable")]
     for p in problems[:20]:
         print("  %s/%04d #%d: %s" % p, file=sys.stderr)

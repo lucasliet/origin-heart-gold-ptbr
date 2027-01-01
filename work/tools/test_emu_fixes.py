@@ -403,8 +403,10 @@ class Judges(unittest.TestCase):
         self.assertEqual(F.judge_antipiracy("antipiracy", obs)[0], "unclear")      # an entry never reached
 
     def test_font(self):
-        fixed = {"fonts": {"0": {"widths": [[6, 6, 6]]}, "1": {"widths": [[6, 6, 6]]}, "4": {"widths": [[7, 7, 7]]}}}
-        original = {"fonts": {"0": {"widths": [[12] * 3]}, "1": {"widths": [[12] * 3]}, "4": {"widths": [[13] * 3]}}}
+        fixed = {"fonts": {"0": {"widths": [[6] * 6]}, "1": {"widths": [[6] * 6]}, "4": {"widths": [[7] * 6]}}}
+        original = {"fonts": {"0": {"widths": [[6, 6, 6, 12, 12, 12]]},
+                              "1": {"widths": [[6, 6, 6, 12, 12, 12]]},
+                              "4": {"widths": [[0, 0, 0, 13, 13, 13]]}}}
         self.assertEqual(F.judge_font("font", fixed)[0], "fixed")
         self.assertEqual(F.judge_font("font", original)[0], "original")
         self.assertEqual(F.judge_font("font", {"fonts": {"0": {"widths": []}, "1": {"widths": []},

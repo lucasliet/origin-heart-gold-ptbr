@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 197,
+  "source_bank_sha256": "440450e96a7afb69a05bab1412b37986f5a8913fbe852d6dce21866e5ac420ce",
+  "strings": [
+    {
+      "ref": "a027/0197#0",
+      "source_sha256": "71cf4310e09e610c03b33f70fb25c765a2d694dc0c57d67567b1286779a6fe4f",
+      "text": "{VAR:0103:0} recebeu {VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#1",
+      "source_sha256": "c0d8b1779d7bbdc54b15340137e10fcd7619b75a02df04b0d57c340b648d4e17",
+      "text": "A Mochila está cheia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#2",
+      "source_sha256": "f50df5a34a92b13e4182e7f68d9b6fd225b2c9bf290137346f64a0cf913d0216",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1} no{NEWLINE}Bolso {VAR:0108:2}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#3",
+      "source_sha256": "388b5cbda10297d6e28bf63dad444411e73ce3f1f54e7423407b86c832a75120",
+      "text": "{VAR:0103:0} encontrou {VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#4",
+      "source_sha256": "6276a291e1d0bc88bb77c50a6509c0b05d9828f903be5297d8c7b0ab0487086e",
+      "text": "{VAR:0108:0} obtido!{SCROLL}Que pena! A Mochila está cheia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#5",
+      "source_sha256": "8c7540c8549cb61df830842b4008b3e79eac2db6119f227e03735eced235de38",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1}{NEWLINE}na Mochila!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#6",
+      "source_sha256": "81e1697d659bad16add75a6f4608159162cf61825e2969006d910983ca2a895a",
+      "text": "{VAR:0103:0} encontrou{NEWLINE}{VAR:0108:1} {VAR:0106:2}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#7",
+      "source_sha256": "e261536f0ff56cf3ec79681733585373ea4e2e5d6cf0bb2c26efe30fd711b432",
+      "text": "{VAR:0103:0} conseguiu:{NEWLINE}{VAR:FF00:2}{VAR:0108:1}{VAR:FF00:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#8",
+      "source_sha256": "a6f19185d39aba2c27dec96ab1d24e0de2fd1cb57793da3e0e304d1ef9bade32",
+      "text": "{VAR:0103:0} conseguiu:{NEWLINE}{VAR:FF00:1}{VAR:0108:1}{VAR:FF00:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0197#9",
+      "source_sha256": "d675949ffe45ce4382b27db3742fed766c60d113d4a1ed26f0f2cb58dcb754b3",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1} no{NEWLINE}Bolso {VAR:FF00:2}{VAR:011F:2}{VAR:FF00:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 691,
+  "source_bank_sha256": "181f5115f54a834a6850020cae616eec2b912d63582f808debb6bc07623187a4",
+  "strings": [
+    {
+      "ref": "a027/0691#0",
+      "source_sha256": "22d9dad798c7d4e18b7abeba4ee4c44a63fb34a43bed940343fc7d257f09f99a",
+      "text": "Dana",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#1",
+      "source_sha256": "263ee2cea27e122c9b8e92aaaf57df89786f0d6450fec2fbe8379d99da1295e6",
+      "text": "Os seus Pokémon são muito fortes!{SCROLL}...Às vezes, os meninos me dão uns{NEWLINE}itens depois das batalhas. Mas não é{CLEAR}sempre, viu?{SCROLL}Da próxima vez que eu ganhar{NEWLINE}algum, dou para você. Então me{CLEAR}passa o seu número!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#2",
+      "source_sha256": "74ba178c26acda26773bea5ce4cfd378b281c1b6d76635f945a8e7a598408b4a",
+      "text": "Quando eu ganhar alguma coisa, dou{NEWLINE}para você.{SCROLL}Não sou uma menina má como você{NEWLINE}está pensando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#3",
+      "source_sha256": "ee9e769054bf32ce650578a3323f45971c1d5d628c7fc560da28afee89a5ed8b",
+      "text": "Ah, não quer? E olha que é raro eu{NEWLINE}querer dar alguma coisa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#4",
+      "source_sha256": "562f133e7a746241ce75a0eabffd05eb0ae0688720a719c8abd14fb899ea1ab7",
+      "text": "Vou dividir os meus presentes{NEWLINE}com você.{SCROLL}Me passa o seu número de telefone?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#5",
+      "source_sha256": "1db6314a41e57f8de4e4994d08e7d3f027e3c9fad2a53949ea167a8b645daec8",
+      "text": "Veio buscar o presente?{SCROLL}Acho que isto vai ajudar{NEWLINE}bastante! Tome!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#6",
+      "source_sha256": "0c9485aa7ec8ab9d0b5256d78962f65f4854fe884f0aecdb3d7813c07d2564e0",
+      "text": "Me diga, você não acha que uma garota{NEWLINE}ao telefone tem muito charme?{SCROLL}Não?{SCROLL}He-he, você está aqui por perto me{NEWLINE}espiando, não está? Por que não vem{CLEAR}falar comigo pessoalmente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#7",
+      "source_sha256": "50e25a3c97f5cdf30fa3291b2da5b15bb1f5275fb1cc9446f99aff815b0a6292",
+      "text": "O meu {VAR:0100:10} está cada vez mais{NEWLINE}fofo. Já tenho um montão de fotos dele!{SCROLL}E sabe da maior? Outro dia, vencemos um{NEWLINE}{VAR:0100:11} em um instante!{SCROLL}Acho que estou batalhando cada vez{NEWLINE}melhor, não é?{SCROLL}Tchauzinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#8",
+      "source_sha256": "1d79277898fbce41452b1da099d4d002549738da5602adcd91c3f690d8c78d08",
+      "text": "O meu {VAR:0100:10} está cada vez mais{NEWLINE}fofo! Já tirei um montão de fotos dele!{SCROLL}E sabe da maior? Outro {VAR:0100:11}{NEWLINE}escapou de mim.{SCROLL}Que pena! Faltou só um pouquinho assim!{SCROLL}Tchauzinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#9",
+      "source_sha256": "56b7cbfc3d41c9544eb336ad87dbc3e0cc5ce611fa8838bcd3d5e33e13c4d444",
+      "text": "Agora estou na {VAR:0104:3}.{SCROLL}Se você passar por perto, vamos{NEWLINE}batalhar! Estou esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#10",
+      "source_sha256": "ba9074bab3e9d53aec332613fafa0b1a4fcac615321d59c18109874aaf275a60",
+      "text": "Oi! Não esqueceu que prometeu batalhar{NEWLINE}comigo, não é?{SCROLL}Estou esperando na {VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#11",
+      "source_sha256": "d32e80e1068735466c9d208ea90ef9996e8cc563ce8231e76e420039b3c8ba1e",
+      "text": "Ah! Você queria um presente, não é? Até{NEWLINE}ganhei um, mas quero ficar com ele.{SCROLL}Pode esperar mais um pouco?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#12",
+      "source_sha256": "0edda70389dbfdf861cd77e6e7c2881ff9d9e81bf8aae19a4a9628dddeba05aa",
+      "text": "Sabe da maior? Ganhei uma coisa boa!{NEWLINE}Como prometi, é sua!{SCROLL}He-he, se quiser mesmo, venha buscar{NEWLINE}na {VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0691#13",
+      "source_sha256": "6b74b0fff09612fc8f3990eb4cc825eaadb5a7f2eace5142483caf07d65dd95f",
+      "text": "Alô?{SCROLL}Se não vier logo buscar o presente, vou{NEWLINE}dar para outra pessoa, viu?{SCROLL}Estou esperando na {VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 389,
+  "source_bank_sha256": "da1c7d85df8f69c35ee5c16a49bee881201de89ed9762439fd5e0c728e366778",
+  "strings": [
+    {
+      "ref": "a027/0389#0",
+      "source_sha256": "67855067816507d2cadf9de1b339396b6e0f853122212c05a8296b64a19e714e",
+      "text": "Rota 39{NEWLINE}Olivine, a cidade de todos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#1",
+      "source_sha256": "87ce42d00fa3e770e4f11bcc3097ab20a20af9c8dfacb684a858c7a4f142387c",
+      "text": "Fazenda MooMoo{NEWLINE}Aproveite o nosso leite delicioso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#2",
+      "source_sha256": "46117e357023579e65bb49ab48914eb4680758a2b1e574a6b81d5cb4335f0dac",
+      "text": "Dicas para Treinadores{SCROLL}Use Cabeçada nas árvores para{NEWLINE}derrubar Pokémon.{SCROLL}Pokémon de vários tipos caem{NEWLINE}das árvores.{SCROLL}Use Cabeçada em toda árvore{NEWLINE}que encontrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#3",
+      "source_sha256": "670c912825ecd300fc4debcbb435699a860f125411844674da1624e93626aa91",
+      "text": "Miltank: Miiii-tan!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#4",
+      "source_sha256": "56577daafac7984cf8c386e2fc8d12310c3b0c10d55343bcfd4ac9d6c4fc6122",
+      "text": "Vazio: script sem uso",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#5",
+      "source_sha256": "121c6130a0131708f1b0beae77230acd0e43ee5a902f3234bb6da07992ad1d46",
+      "text": "Ei, sou um recruta malvado da Equipe{NEWLINE}Rocket! Passe todo o dinheiro que{CLEAR}tiver, ou vamos dar uma surra em você!{SCROLL}Entregar $10.000 para não{NEWLINE}se machucar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#6",
+      "source_sha256": "048029152770165d68dfff767bf82f7f1fb81a03aa4ecbcfd335d8557d3b4fdc",
+      "text": "Hã? Vai mesmo me dar dinheiro? É... não{NEWLINE}precisa pagar de verdade.{SCROLL}Só lembre como eu sou o máximo e{NEWLINE}espalhe por toda parte como sou{CLEAR}o máximo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#7",
+      "source_sha256": "0201f3017ce7f6d2683e743b1057cc8f090266f108588575ac5d99e046266320",
+      "text": "Já recusou, assim tão rápido?! Será que{NEWLINE}não sou Equipe Rocket o bastante para{CLEAR}assustar você...?{SCROLL}Tá. Então vou mostrar na força o que é{NEWLINE}ser o máximo de verdade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#8",
+      "source_sha256": "c90954289a866afbd547f54efc75f6347823f0a4a5f05bdf67b49d95cfb27dac",
+      "text": "Perdi mesmo com o poder do uniforme da{NEWLINE}Equipe Rocket...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#9",
+      "source_sha256": "8c8c1e21f80ce397011dd86c1bb2b06e10b7d42b994ce9ab9818bb7953194855",
+      "text": "{VAR:0103:0}: Você sabe que perdeu, então{NEWLINE}venha quietinho comigo até uma cidade{CLEAR}próxima e se entregue.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#10",
+      "source_sha256": "7af918d413b6d7fba228601c951352274348409089b372542ee0b0edecf6c414",
+      "text": "Lt. Surge: Ei! {VAR:0103:0}! Também{NEWLINE}veio atrás do Leite Moomoo?{CLEAR}Comer bastante carne, ovos e{CLEAR}leite é mesmo o que garante um{CLEAR}corpo forte!{SCROLL}Lt. Surge: Antes de abastecer, que{NEWLINE}tal uma foto comigo para lembrar{CLEAR}este reencontro? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#11",
+      "source_sha256": "00c9cc8c3e961b707ca6e7b347382de97641a5f8949c8168944daf3eea7858b0",
+      "text": "Lt. Surge: Isso aí! Quero ver{NEWLINE}esses sorrisos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#12",
+      "source_sha256": "410ac2931cd694a0f66134098eaf251b7b6858e857a6f7b8d1b57efa3320864d",
+      "text": "Lt. Surge: É! Ficou uma bela foto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#13",
+      "source_sha256": "ea7fdfb932a33d3b281726d4c798116fb483233f096a52ae735e34f73b55ae29",
+      "text": "Lt. Surge: Está de brincadeira...{SCROLL}Bom, volte quando mudar de ideia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#14",
+      "source_sha256": "8634762d9cbbe081fc9b8c5be7eed548a0a735b7322f57e3a459dfb512c22647",
+      "text": "O seu álbum parece cheio.{SCROLL}Use um PC para organizar as fotos do{NEWLINE}álbum, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#15",
+      "source_sha256": "89cc5d54c9d1d9ed0315f9f0d4874a044704c8734564f24b4b626b610fd3df33",
+      "text": "O Machoke e eu estamos carregando{NEWLINE}vigas de aço para reformar o porto.{CLEAR}São bem pesadas, então até o Machoke{CLEAR}vai devagar.{SCROLL}Que tal conhecer outro lugar primeiro?{NEWLINE}A Fazenda MooMoo, na Rota 39, é um{CLEAR}ponto famoso daqui.{SCROLL}Quando terminarmos de levar o aço, o{NEWLINE}caminho fica livre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#16",
+      "source_sha256": "a88185de9379d5f3c90feaf6eb16f4cc90cefe11bf0e02a842f95105fdee0003",
+      "text": "Machoke: Maaa-cho!{SCROLL}Machoke retesou todos os músculos{NEWLINE}do corpo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#17",
+      "source_sha256": "c39746a99d8843e0ccc048c3e5d0ebfc6c96ca0d491338512d0ed0cb9f85c38c",
+      "text": "Vigas de aço enormes. Muito,{NEWLINE}muito pesadas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#18",
+      "source_sha256": "c42d4bc9e917643ec0f17ab2c289581cfed469807e79f1386455f21287661c66",
+      "text": "O Machoke e eu estamos carregando{NEWLINE}vigas de aço para reformar o porto.{CLEAR}São bem pesadas, então até o Machoke{CLEAR}vai devagar.{SCROLL}Que tal conhecer outro lugar primeiro?{NEWLINE}A Torre Queimada e a Torre dos Sinos,{CLEAR}em Ecruteak, são pontos famosos daqui.{SCROLL}Quando terminarmos de levar o aço, o{NEWLINE}caminho fica livre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#19",
+      "source_sha256": "761089275074804b48cc34d54f1fa75153fefbe9c81b861c84e56c8615fec00f",
+      "text": "M-me entregar? Do que está falando?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#20",
+      "source_sha256": "e8dc93e1716b2494e4d4392f6c1b770c6c0898e120980cc0ccaf7dbf67637be2",
+      "text": "{VAR:0103:0}: Estava pronto para aprontar,{NEWLINE}mas não para ir para a cadeia? Pois hoje{CLEAR}você não tem escolha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#21",
+      "source_sha256": "5ccc3a6ee2da1b16b0b97462d1c91522ab1836a3a48fd843cc469d3b415f7dac",
+      "text": "Espere! Espere! Acho que houve{NEWLINE}um mal-entendido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#22",
+      "source_sha256": "9bc313ea8da5fcadde6122717d083f300d04b7da184893f361443bd1ecfeec6a",
+      "text": "{VAR:0103:0}: Mal-entendido?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#23",
+      "source_sha256": "82cbab1d014b54c367af9855a5687568d033c22b7ef4186fd4598eb5248ffbcd",
+      "text": "Não sou recruta da Equipe Rocket de{NEWLINE}verdade! Só acho o máximo o jeito como{CLEAR}a Equipe Rocket assusta todo mundo.{SCROLL}Então comprei um uniforme falso para{NEWLINE}imitar. É só isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#24",
+      "source_sha256": "a55798578a9366eba3886692ee30ab5c9c15a6b63a600f234eff5225e6cf3de7",
+      "text": "{VAR:0103:0}: Por que eu acreditaria{NEWLINE}em você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#25",
+      "source_sha256": "7d17cdc5209f04959a0ac121eea7d767f5b659a4189acbffa17c64c2c2874936",
+      "text": "Aff, tá, vou tirar o uniforme{NEWLINE}agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#26",
+      "source_sha256": "0650e9804c11eb479c9efbcde9cfcf42819279a3f720ba067e3663a28d3b1fa0",
+      "text": "Viu? Nenhum recruta da Equipe{NEWLINE}Rocket usa uma coisa destas por{CLEAR}baixo do uniforme.{SCROLL}Eu só estava de brincadeira por aqui.{NEWLINE}Não me prenda, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#27",
+      "source_sha256": "c14eda63205d7e5d9ef85a95cd88397e712fab1e94df0a4c936e08d19de7501b",
+      "text": "{VAR:0103:0}: Certo. Pela idade, pelo jeito{NEWLINE}e pela roupa, você não parece mesmo{CLEAR}da Equipe Rocket. Desta vez vou{CLEAR}deixar passar.{SCROLL}Mas entenda uma coisa: a Equipe Rocket{NEWLINE}causou muita dor às pessoas daqui.{SCROLL}{VAR:0103:0}: Uma coisa é vestir um uniforme{NEWLINE}falso por diversão e tirar fotos.{SCROLL}Mas você saiu com ele para assustar as{NEWLINE}pessoas e usou violência contra quem{CLEAR}não se assustou.{SCROLL}Isso rebaixa você, apavora quem passa{NEWLINE}e reabre as feridas de quem já sofreu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#28",
+      "source_sha256": "ec8048c88fe6ce5064dbdfe1a176cb5fa7105caad02340637ab76620431433c5",
+      "text": "Buááá... Desculpe. Eu não sabia que ia{NEWLINE}fazer tanto mal. Nunca mais faço isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#29",
+      "source_sha256": "2784969dbc455dd912ca43cc99604c1dbdd222e8c4a4777ac3eb83f754849bdc",
+      "text": "{VAR:0103:0}: Que bom que entendeu.{NEWLINE}Espero que, de agora em diante, você{CLEAR}saiba separar o certo do errado e siga{CLEAR}bons exemplos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#30",
+      "source_sha256": "a3f50ad10ea130e79e82c73aca4ff0859356ad5d959b078b6d34272567d160b5",
+      "text": "Pode deixar, de agora em diante vou ser{NEWLINE}uma boa pessoa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#31",
+      "source_sha256": "d1c78c03baf393629c4bc6e97cc8ba25e2109bfa219ca70069a8c75590dd70eb",
+      "text": "Prender primeiro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#32",
+      "source_sha256": "7a2c8584399677b1d1bf720d74dac3dbd7e77b6eca795a20681f3f50e6a31928",
+      "text": "Só dar uma bronca",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#33",
+      "source_sha256": "439c6f10bcb4e8499713a9e48dcf3373d763e5d959171676d81afc15d734bf22",
+      "text": "{VAR:0103:0}: Não tenho como saber se você{NEWLINE}é ou não da Equipe Rocket. Vou prender{CLEAR}você primeiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#34",
+      "source_sha256": "f9b0331317f0d52928a5197ac42a06ed5d87892923a57908103404f39e368d5d",
+      "text": "Buááá... Não! Mãe! Pai! Venham{NEWLINE}me salvar!!!{SCROLL}Não me leve, por favor! Por favor,{NEWLINE}por favor, por favor, eu imploro, não{CLEAR}me prenda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#35",
+      "source_sha256": "af6ec8acae601609035fe0b82304e8500bfd3d520ed87870b230f977be2b5fa4",
+      "text": "De agora em diante, vou ajudar os{NEWLINE}outros o máximo que puder, para{CLEAR}compensar o que fiz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#36",
+      "source_sha256": "5c609be3baca5411d2198fc1992c001205de7925be5714aece854cec8eee1475",
+      "text": "Lickilicky: Liiiii-ki!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#37",
+      "source_sha256": "c86595a6951f3a73c814ec44793d77a4c38db52665512cf6e8f24caee1e2a677",
+      "text": "Sunflora: Suuuu-flo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#38",
+      "source_sha256": "c7407783748a8132fce41d1ce3585174cf1ab9eb2ce85a9862f10a52359dc335",
+      "text": "Estou procurando um bom oponente por{NEWLINE}aqui. Quer disputar uma partida comigo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#39",
+      "source_sha256": "88c84996a2eb398ebf4c019194ed092c06aa576b0b9314c64b0dd4e5d6bc58f1",
+      "text": "Prefere batalha individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#40",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#41",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#42",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#43",
+      "source_sha256": "2d3c59ff8730ecc2ec9b0bfd2545a1d48264105749bc758394eb24674af0a182",
+      "text": "Sem problema, encaro qualquer uma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#44",
+      "source_sha256": "78b234342d684f36b0f4174d9fc3119dedbc71550c9c301fbc8100681fa1390d",
+      "text": "Ha-ha-ha, perdi, mas batalhar com{NEWLINE}quem entende do assunto como você foi{CLEAR}muito divertido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#45",
+      "source_sha256": "9cd77d6863c4504972a1c151e48012265619320087ad2a1dc01a4c4d96eb361c",
+      "text": "Você só tem um Pokémon. Uma Batalha em{NEWLINE}Dupla exige pelo menos dois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#46",
+      "source_sha256": "bc3b5bf90b74e844e1d44709e71f9a0df6659dd69f72aa90e7983d9e28137fa9",
+      "text": "Donphan: Doo...{SCROLL}Donphan parece meio desanimado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#47",
+      "source_sha256": "88090ae406966fa136ee5831c7725c41aa3f82ceaecdca7a43733f69b27f293e",
+      "text": "O meu Donphan é supercarinhoso. Quando{NEWLINE}era um Phanpy pequenininho, vivia{CLEAR}pulando direto nos meus braços.{SCROLL}Mas, agora que evoluiu para Donphan,{NEWLINE}não aguento mais ele correndo para cima{CLEAR}de mim.{SCROLL}E, sempre que eu o impeço, ele fica{NEWLINE}muito chateado.{SCROLL}Ouvi dizer que existe um item bem grosso{NEWLINE}chamado Protetor. Se eu tivesse um,{CLEAR}acho que não precisaria mais me{CLEAR}preocupar com as trombadas dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#48",
+      "source_sha256": "2f34e0e37b1d1cf8f2a6d3819957c643cc8662d93e08c02ac1d64c878bc4eb2e",
+      "text": "Dar o Protetor a ele?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#49",
+      "source_sha256": "f9550d5048271dc71534560931db446d6cc48a0b97542c9504b785ad7ae4fbf7",
+      "text": "Vai me dar um Protetor?! Uau, que{NEWLINE}presentão. Preciso muito de um destes.{CLEAR}Muito obrigado.{SCROLL}Mas não posso aceitar de graça. Tome,{NEWLINE}fique com este equipamento que comprei{CLEAR}há um tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#50",
+      "source_sha256": "418f230be70a28bb6e193cd276c677c3a85e535fce039cbb7a6f6d066975715f",
+      "text": "Valeu pelo Protetor. Agora o{NEWLINE}Donphan pode correr para os meus{CLEAR}braços sem preocupação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#51",
+      "source_sha256": "84e23fd01bc542a70cbfa9bb2f41c2b236349efa016c8badde6760e9af343574",
+      "text": "Donphan: Doooo-phan!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#52",
+      "source_sha256": "193b012d53c8702c7ca3131d5a610c6ab555eca72ff5896230bfdd4bdc5f261d",
+      "text": "Venha, Donphan! Me dê um abraço!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#53",
+      "source_sha256": "94c19ce7d648d592e6d20b6f631dbbe4ab5bd891b1b10e717e483ae30ff5e650",
+      "text": "Ha-ha, bom garoto, bom garoto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#54",
+      "source_sha256": "0e1565e87be530ab6cfccfcc4861789917ddcd95916ab8ecfd97075e6e1192f6",
+      "text": "Como pode ver, crio um bocado de{NEWLINE}Sunflora aqui.{SCROLL}Na verdade, há uma história por trás{NEWLINE}delas. Quer ouvir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#55",
+      "source_sha256": "5a847bf8dd7794284d621981031311ef3ec1452f55fb1a5c15412f74ff9cfb8b",
+      "text": "Puxa, você não quer ouvir...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#56",
+      "source_sha256": "8e93f62b217437891399a571a2464611cd76cc58f67bf1ba0c9f4ba752a92bf4",
+      "text": "Isto foi há mais de cinquenta{NEWLINE}anos, antes mesmo de a{CLEAR}Liga Pokémon ser fundada.{SCROLL}O meu amado Marcel partiu sozinho numa{NEWLINE}jornada Pokémon para se aprimorar{CLEAR}como Treinador.{SCROLL}Mas, no dia em que tinha{NEWLINE}prometido voltar, o meu querido{CLEAR}Marcel não apareceu.{SCROLL}Acontece que ele sofreu um acidente na{NEWLINE}viagem e perdeu a memória por um tempo.{SCROLL}Mas eu não sabia do acidente. Quando já{NEWLINE}estava prestes a desistir de esperar,{CLEAR}recebi uma carta dele.{SCROLL}Dizia: “Sinto muito, de verdade, por não{NEWLINE}ter voltado para você como prometi.{SCROLL}Se já se casou e vive feliz, não{NEWLINE}vou voltar.{SCROLL}Mas, se ainda espera por mim, ponha{NEWLINE}Sunflora amarelas na fazenda.”{SCROLL}Então comecei a aprender a pegar e{NEWLINE}treinar Pokémon.{SCROLL}E, depois de sei lá quantos quilômetros{NEWLINE}e machucados, enfim peguei estas{CLEAR}quatro Sunflora.{SCROLL}Quando o Marcel voltou, viu as Sunflora{NEWLINE}que eu tinha posto lá fora e criou{CLEAR}coragem para vir me ver.{SCROLL}No fim, vivemos felizes juntos.{SCROLL}Mas a felicidade durou pouco. As velhas{NEWLINE}feridas do Marcel voltaram, e, não muito{CLEAR}depois, ele se foi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#57",
+      "source_sha256": "ea170f13647fb71e4cf39205fa1a37cbedf12f4160e7d5e96d2894ee84e0b2b7",
+      "text": "{VAR:0103:0}: Vovó...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#58",
+      "source_sha256": "0d65264194945acb847bd2a47b336851885c6200a1d3847f1c12e489dd65b63f",
+      "text": "Hoje fazemos cinquenta anos de{NEWLINE}casados. Será que estas Sunflora podem{CLEAR}trazer o Marcel de volta para o meu{CLEAR}lado mais uma vez?{SCROLL}Se eu pudesse, adoraria comemorar esta{NEWLINE}data com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#59",
+      "source_sha256": "7511de3342f0453669035e12445f811415e1b0ed4e53dbc2de9e461c17782e1f",
+      "text": "{VAR:0103:0}: Então estas Sunflora guardam{NEWLINE}tantas lembranças da senhora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#60",
+      "source_sha256": "e8db77e775a3cde45ff037896d34cac434a98360056b77c50aa528a1ea80daed",
+      "text": "{VAR:0103:0}: Snif... Vovó, a sua história é{NEWLINE}tão comovente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#61",
+      "source_sha256": "52fcd1ad1c56184fd130690c8f603d7968759cfeae3fcc7bdeb6ac85dc310a38",
+      "text": "Desculpem estragar o clima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#62",
+      "source_sha256": "513436f986fdd0ba29d8196f674cdeea834b2482257c718e767cbd4d492ffb88",
+      "text": "Essa história que a velhinha acabou de{NEWLINE}contar é toda inventada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#63",
+      "source_sha256": "b9abb5f98010101334b4ed17678b44a7ff299a2464fba60dc285cef74a03ec61",
+      "text": "{VAR:0103:0}: Hã...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#64",
+      "source_sha256": "b6026b2c3f640ae8f4c70fbcf0011e62ed92161e941f31cf74dbd6a54233fb80",
+      "text": "Eu sou o Marcel da história dela. Como{NEWLINE}pode ver, estou vivinho da silva.{SCROLL}A minha esposa adora ver filmes, então{NEWLINE}vive contando histórias inventadas. É{CLEAR}só curtir, não leve muito a sério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#65",
+      "source_sha256": "5f2e529b70c54a92a24951e6942a37bcd8ef0fecc31770d93742a3c1afb676dc",
+      "text": "E então, a minha história de hoje{NEWLINE}funcionou muito bem, não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#66",
+      "source_sha256": "73ee017fcde5827042380791b4dab44db65d9459541fa1dbebec259c6ffc3756",
+      "text": "{VAR:0103:0}: É...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#67",
+      "source_sha256": "49697ab79539ff3f9cdb7f690b2bec9937921e31bf62fde80ae25e37a5e94acf",
+      "text": "{VAR:0103:0}: Vovó, que maldade! Devolva as{NEWLINE}minhas lágrimas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#68",
+      "source_sha256": "6d99cec510d783d517a9906dfb59951cfe2bda01db50b4cd4718390857391e2e",
+      "text": "Ha-ha-ha, desculpe, desculpe. Mas{NEWLINE}muito obrigada por ouvir a minha{CLEAR}história inteira.{SCROLL}Aceite isto como pedido de desculpas{NEWLINE}pela brincadeira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#69",
+      "source_sha256": "3e76752e0bd1e8c536d3243f5e0e8b43a659bb34452aa3fc691f694fe7cdf800",
+      "text": "Preciso ver mais uns filmes para{NEWLINE}inventar uma história ainda melhor para{CLEAR}quem passar por aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#70",
+      "source_sha256": "7e95e6de650d5ae4c0dea0867a7ca81a003a812b4421cc44417730da5ac51b8f",
+      "text": "Construí esta fazenda quando era{NEWLINE}jovem. Agora é o meu filho que cuida{CLEAR}dela. O meu trabalho hoje é só{CLEAR}aproveitar a vida, ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#71",
+      "source_sha256": "cb9d67b8f41537db5b7049b20a55c75a03ff9fb96a57f10661491f5108304327",
+      "text": "Quanto mais velha a minha velhinha fica,{NEWLINE}mais adora contar histórias. Sempre tem{CLEAR}um turista de passagem que ela faz{CLEAR}chorar, ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#72",
+      "source_sha256": "e4c96920898eed02831313634cf464accf6ad83bad1a89c7f1d81cfe36f56f7f",
+      "text": "Boas-vindas à Fazenda MooMoo! O nosso{NEWLINE}Leite Moomoo é nutritivo, saboroso e{CLEAR}todo natural. Quer um pouco?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#73",
+      "source_sha256": "ae45befe6d3054a0ebd20d5e3d4e473f2594279c4c2c64b99efa03fb134b3436",
+      "text": "1 Leite Moomoo{NEWLINE}$1000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#74",
+      "source_sha256": "162362341f127f62dcbfa54232464123be53b8292c4b39c4fb0d7f4c868731a9",
+      "text": "3 Leite Moomoo{NEWLINE}$3000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#75",
+      "source_sha256": "fc84bbe57e1ca1519af8302e3a1e08b43e6b87f8c857ed4cb9abfa0f047f1f9f",
+      "text": "8 Leite Moomoo{NEWLINE}$8000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#76",
+      "source_sha256": "7cc83c57f7afa7b2a1ac95e35214a9fc0a8fe641157a3b610de315a4da3e7e90",
+      "text": "12 garrafas{NEWLINE}$12000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#77",
+      "source_sha256": "c0d71e880bd347c1260c0d9af2db078e68b01afdd5b1579adccec9188d9f634a",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#78",
+      "source_sha256": "a25f24d3a1873238126a3644ea63cec7be41ce16dc2f188f14a0444a154765f1",
+      "text": "É daqui que vem o Leite Moomoo, então{NEWLINE}vendemos mais barato do que em{CLEAR}qualquer outro lugar. Volte quando{CLEAR}precisar de mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#79",
+      "source_sha256": "13c924a4e7830527cfa344a3d3938629b8480bcb993634bd239323b12c7139b0",
+      "text": "Obrigada! Aqui está o seu leite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#80",
+      "source_sha256": "ccb8d874355be5399a1baf7618593bcb92e3cb078b17f327229cb6cac7a4c1b4",
+      "text": "Puxa, falta dinheiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#81",
+      "source_sha256": "5c128b3d9bc4e0bdf37ab31ea8745c879a671236e9b9b2b80f150ecc433c99db",
+      "text": "Quer comprar mais?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#82",
+      "source_sha256": "a87336595b67e30c022b92eb4e60da7d1ef99338436cc4cdb2d57e3766dc6aec",
+      "text": "As nossas Miltank estão doentes, então{NEWLINE}não dão leite ultimamente.{SCROLL}A mamãe e o papai estão morrendo{NEWLINE}de preocupação. Ai, ai... O que{CLEAR}vamos fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#83",
+      "source_sha256": "884d1519afa6343a591617f1e9242a152d22eadf05372490fbacc0be73a12185",
+      "text": "Ouvi dizer que as Miltank não andam bem{NEWLINE}ultimamente. Tomara que melhorem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#84",
+      "source_sha256": "acab618f288557d13716d133733351e3540c520d63b20bc701a52309a78eae33",
+      "text": "Trabalhei nesta fazenda a vida inteira e{NEWLINE}nunca vi as Miltank adoecerem assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#85",
+      "source_sha256": "0c4976486ec71aefbe30a31f9c6d0872efa689b072560e5a4b8076fc30fc5ff0",
+      "text": "{VAR:FF01:200}Gold: Ídolo!!!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#86",
+      "source_sha256": "6e46ea46e2a43e9319f051e76a8c947d6800cd7b57bc69073e223ebcc4cf41fd",
+      "text": "Gold: Ganhei a Insígnia da Névoa{NEWLINE}e agora sou oficialmente{CLEAR}Treinador Intermediário!{SCROLL}Os meus parceiros e eu crescemos tanto{NEWLINE}desde que saímos da Cidade de New Bark.{SCROLL}Gold: Quero batalhar com você agora{NEWLINE}mesmo, Ídolo, e ver em que pé estou.{SCROLL}Não ouse dizer não, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#87",
+      "source_sha256": "44c60febbe51afec3305cdadbda5e8ae8b59ca1c42206febba4473d283d388d5",
+      "text": "Gold: Só podia ser o meu ídolo! Achei{NEWLINE}que já dava para ver as suas lanternas{CLEAR}na estrada dos Treinadores, mas a{CLEAR}distância ainda é enorme.{SCROLL}Gold: Mas não vou ficar para trás na{NEWLINE}corrida pelas Insígnias de Johto!{SCROLL}Quando nós dois tivermos as oito{NEWLINE}Insígnias de Johto, desafio você de{CLEAR}novo, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#88",
+      "source_sha256": "41759a6adc0df24741a2f168b7c4aa89b4db4ec6f32051a0977305d1d546617f",
+      "text": "Crystal: Senpai, você e o Gold vão{NEWLINE}tão rápido. É muito difícil{CLEAR}acompanhar vocês.{SCROLL}Ouvi dizer que o porto de Olivine abriu e{NEWLINE}que a temporada de maré alta nas Ilhas{CLEAR}de Alto Mare acabou.{SCROLL}Se pegássemos um navio para as Ilhas de{NEWLINE}Alto Mare agora, daria para pegar{CLEAR}vários Pokémon raros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0389#89",
+      "source_sha256": "0f2c0a670c8c3b1b115bee261d064f86b43b70faa7c8c173b3792a475ce3afbb",
+      "text": "Crystal: Mas, por enquanto, quero me{NEWLINE}concentrar em pegar os Pokémon de{CLEAR}Johto primeiro.{SCROLL}Vale a pena explorar as águas em volta{NEWLINE}de Olivine, então vou dar uma olhada{CLEAR}por lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

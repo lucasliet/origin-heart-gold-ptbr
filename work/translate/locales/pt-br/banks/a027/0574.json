@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 574,
+  "source_bank_sha256": "849d2307aab5efd35217bc9c4d2a99e8741c0f2425902785f22109a20ebeb939",
+  "strings": [
+    {
+      "ref": "a027/0574#0",
+      "source_sha256": "5e61e3aef31b8b4bbc7cf8157be88d6257ef6ea8eb080ab06e4d1050ae55d2e1",
+      "text": "Whitney: Oi! Também veio desafiar o{NEWLINE}Ginásio de Goldenrod por uma insígnia?{CLEAR}Nunca pensei que alguém que já tem o{CLEAR}título de Campeão viria buscar a nossa.{CLEAR}Para estar à altura desse elogio, vou{CLEAR}dar tudo o que tenho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#1",
+      "source_sha256": "80032784311e4285a31999b0303c48aa5e73a31d5166942ec8c1c63bd3f6704e",
+      "text": "Whitney: Buááá! Eu esperava perder{NEWLINE}para você, mas perder tão feio ainda{CLEAR}magoa um pouquinho.{SCROLL}Whitney: Mas, depois da batalha,{NEWLINE}entendo ainda melhor por que a rádio{CLEAR}fez questão de você no primeiro{CLEAR}episódio de “O Treinador Mais Forte”. É{CLEAR}uma honra para o nosso Ginásio dar a{CLEAR}Insígnia da Planície a um Treinador tão{CLEAR}talentoso e de bom coração. Aceite,{CLEAR}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#2",
+      "source_sha256": "f1f470dba934937bd9c180e2b3c1ded121b7e655cccf5c6c5be00cfb71fb9e53",
+      "text": "Whitney: Quando eu treinar e ficar mais{NEWLINE}forte, vamos fazer outra partida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#3",
+      "source_sha256": "496dc49e6a79625c21a0f0c851cfa77339ce9a0ad76f965a7cc42b557cbdc664",
+      "text": "Whitney: Para comemorar a sua Insígnia{NEWLINE}da Planície, leve também estes Balões{CLEAR}de Ar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#4",
+      "source_sha256": "c9ca3ce3e1c1f566091709f75b9ebf6ed32622a099b5b9e45e37a1d67f801b1d",
+      "text": "{VAR:0103:0} recebeu a Insígnia da Planície{NEWLINE}de Whitney.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#5",
+      "source_sha256": "48274a2122716af8c0b66b146c1e9758934d7b540f85bc8b7a5e0fe782e43f9e",
+      "text": "Gold: Ídolo, já desafiei a Whitney{NEWLINE}e ganhei a Insígnia da Planície.{CLEAR}Com só mais uma insígnia, viro{CLEAR}Treinador Intermediário.{SCROLL}Gold: Depois de um descansinho,{NEWLINE}vou para Ecruteak ganhar a minha{CLEAR}4.ª insígnia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#6",
+      "source_sha256": "a5fa7e415c4aaeb7dd754aedd62b2c329aadffc88374988959f5aee866f35e63",
+      "text": "Gold: Ídolo, não sei que bicho mordeu{NEWLINE}essa Whitney, mas ela recusou o meu{CLEAR}desafio, toda brava. Que mulher mimada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#7",
+      "source_sha256": "c4ac68e47651a184ca9a31f81fa39f6103a8f25c444445e18d8cbd244e7c3dcf",
+      "text": "Desafiar a Whitney em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#8",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#9",
+      "source_sha256": "cca47fd5583f25daea7f587a00aaadecd36502031c8e31fda5692b2f49ae00cd",
+      "text": "{VAR:0103:0}: A Whitney disse que tenho que{NEWLINE}me juntar a você para um desafio de{CLEAR}Ginásio de 2 contra 2 contra ela. Topa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#10",
+      "source_sha256": "1ec6eab4fdf4825b8014981e44e10b400cd61a130bad0e8939b2112674282655",
+      "text": "Oh! É você, do título de Campeão!{SCROLL}Este Ginásio de Goldenrod reúne{NEWLINE}Treinadores que usam Pokémon do{CLEAR}tipo Normal!{SCROLL}Se for batalhar com eles, recomendo{NEWLINE}Pokémon do tipo Lutador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#11",
+      "source_sha256": "698cea330c12070a443ba604a9575ed3f4c887df5b7f448e04e2d799a1c472b2",
+      "text": "Para falar a verdade, as moças deste{NEWLINE}Ginásio me fascinam bem mais do que as{CLEAR}batalhas Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#12",
+      "source_sha256": "967267f761be37ffd503a60d1372f7586aa1e259d2eaea32ad77c80a44d08f70",
+      "text": "Ginásio Pokémon da Cidade de Goldenrod",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#13",
+      "source_sha256": "848607358944ef89c1d58ff691ff23411a33a644f181f739927338b7aa36b185",
+      "text": "Ginásio Pokémon da Cidade de Goldenrod{SCROLL}Líder: Whitney{NEWLINE}Treinadores certificados:{CLEAR}{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#14",
+      "source_sha256": "ff337d884ebf8a124475111d2f1e17e8f172bf26d70f6cd1f5b9f0af8f6d5af2",
+      "text": "Whitney: Ora, ora, se não é {VAR:0103:0}, do{NEWLINE}título de Campeão, que adora implicar{CLEAR}com os outros. O quê, quer a minha{CLEAR}Insígnia da Planície?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#15",
+      "source_sha256": "2f21e19adf6cc14dbe2ea39af2825560f1fdfcea4635a5ad5a918a2dfaecf9b3",
+      "text": "Whitney: Se não tem interesse na{NEWLINE}insígnia, então suma daqui. Não quero{CLEAR}ver a sua cara!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#16",
+      "source_sha256": "72c89a2d29ef14c992fee06834b2628de71c5ad20cd5601bfed2e29264206fbb",
+      "text": "Whitney: Quer a Insígnia da Planície? É{NEWLINE}muita cara de pau até pedir!{SCROLL}Whitney: Você roubou o meu lugar de{NEWLINE}convidada, então hoje estou de péssimo{CLEAR}humor. Eu nem queria aceitar desafios.{CLEAR}Mas dar uma surra em você para{CLEAR}descontar a raiva pode ser divertido.{SCROLL}Whitney: Só não ache que vai ser fácil.{NEWLINE}Vai ser uma Batalha em Dupla, 2 contra{CLEAR}2. Vá à casa no sudoeste de Goldenrod e{CLEAR}traga um homem chamado Norman. Quero o{CLEAR}Norman como parceiro.{SCROLL}Whitney: Já o seu parceiro... Hoje um{NEWLINE}garoto com um Quilava veio desafiar o{CLEAR}Ginásio, e eu recusei. Você pode se{CLEAR}juntar a ele.{SCROLL}Whitney: Quando reunir todo mundo,{NEWLINE}aceito o seu desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#17",
+      "source_sha256": "3ae23c50e19ab1dfd01e115c59658e8a4d74adedd1c669faa716c38a396e9dd9",
+      "text": "Whitney: Se quer desafiar o Ginásio de{NEWLINE}Goldenrod, vá à casa no sudoeste da{CLEAR}cidade e traga um homem chamado{CLEAR}Norman. Quero o Norman como parceiro.{SCROLL}Whitney: Já o seu parceiro... Hoje um{NEWLINE}garoto com um Quilava veio desafiar o{CLEAR}Ginásio, e eu recusei. Você pode se{CLEAR}juntar a ele.{SCROLL}Whitney: Quando reunir todo mundo,{NEWLINE}aceito o seu desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#18",
+      "source_sha256": "0e32fa224310b97720af6d717d77080e8b172d919ca32b745a2a4a42b37f1ff2",
+      "text": "Whitney: Não vá só arranjar parceiro{NEWLINE}para você! Se quer desafiar o Ginásio de{CLEAR}Goldenrod, vá à casa no sudoeste da{CLEAR}cidade e traga um homem chamado{CLEAR}Norman. Quero o Norman como parceiro.{SCROLL}Whitney: Quando o Norman chegar, faço a{NEWLINE}nossa partida de 2 contra 2.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#19",
+      "source_sha256": "82b8e7d5afe8c00d89ce47b5bf1f73a75439511ce26e8b6f476bbf5be68b2d85",
+      "text": "Whitney: O meu parceiro, o Norman, já{NEWLINE}chegou. Para ninguém dizer que venci{CLEAR}você em bando, vá buscar aquele{CLEAR}desafiante do Quilava. Vai ser uma{CLEAR}Batalha em Dupla, 2 contra 2.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#20",
+      "source_sha256": "c7f0033fba19caf2f14dff3a03485c00521e997c71028878d2126ec90fe42031",
+      "text": "Whitney: Não venha por trás de mim para{NEWLINE}falar comigo! Se tem algo a dizer, fique{CLEAR}na minha frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#21",
+      "source_sha256": "fc57d64d8a76694c37d5923d3c115de1655000dcd3e09c72bd4319f0714016ce",
+      "text": "Whitney: Você se deu mesmo ao trabalho{NEWLINE}de reunir todo mundo para este{CLEAR}desafio. Já que mostrou alguma{CLEAR}sinceridade, aceito.{SCROLL}Whitney: Só não ache que vamos ter medo{NEWLINE}do seu título de Campeão. O Norman e eu{CLEAR}somos muito fortes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#22",
+      "source_sha256": "7f9c86100db318bd1f60e2a1a410b05e8b8cd9c442d363bb7201eb765ef96461",
+      "text": "Whitney: Você venceu nós dois{NEWLINE}carregando um Treinador Júnior nas{CLEAR}costas?! Que força mais absurda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#23",
+      "source_sha256": "5cf46a578d4deda732c5bca1b00455be9b1d3ef80a98c3955e781216de30306a",
+      "text": "Gold: Ei! Que grosseria, hein? De quem{NEWLINE}você está fazendo pouco?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#24",
+      "source_sha256": "eedfbd1f7a67e54f78365ac4da0e30f94545fb6c6ba9b566f2ad3cd85a33a51a",
+      "text": "Whitney: Desculpe, falei besteira. É{NEWLINE}que a força dele me surpreendeu.{CLEAR}Nunca pensei que um Campeão pudesse{CLEAR}ser tão forte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#25",
+      "source_sha256": "dabe017a68d74cca05a7e1c22343b099f0ee40e1680cf3dbddbbb8b016f1d3fa",
+      "text": "Whitney: Desculpe, falei besteira. É{NEWLINE}que a força dela me surpreendeu.{CLEAR}Nunca pensei que uma Campeã pudesse{CLEAR}ser tão forte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#26",
+      "source_sha256": "0d87cf74df10ae41dadf5d5f8d1962fbafbed3574314408fc312af94fc05f380",
+      "text": "Norman: Ha-ha, Whitney, na Liga{NEWLINE}Índigo de que participamos, {VAR:0103:0}{CLEAR}venceu a Elite dos Quatro de uma vez{CLEAR}só. É natural a gente ter perdido{CLEAR}para ele hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#27",
+      "source_sha256": "c530e459c36a44347b4e896ff8e489fbd1f55ade23520a5586d067f9ffa8ac34",
+      "text": "Norman: Ha-ha, Whitney, na Liga{NEWLINE}Índigo de que participamos, {VAR:0103:0}{CLEAR}venceu a Elite dos Quatro de uma vez{CLEAR}só. É natural a gente ter perdido{CLEAR}para ela hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#28",
+      "source_sha256": "83b5f7933ce193167fdad728ac6eb7a2ca8d13130c35aa5a17cf9eb31cd5d25f",
+      "text": "Whitney: Hmm... Acho que começo a{NEWLINE}entender por que a rádio fez questão de{CLEAR}você no primeiro episódio de “O{CLEAR}Treinador Mais Forte”. No fundo ainda{CLEAR}estou um pouco chateada, mas respeito{CLEAR}a sua força. Tomem estas duas Insígnias{CLEAR}da Planície!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#29",
+      "source_sha256": "7dfe794baf04348ca23a1ae268496dedbe006fe82e8f9c7cd1379d5c8a7d461d",
+      "text": "Whitney: E anote o meu número de{NEWLINE}telefone também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#30",
+      "source_sha256": "35afc80dd378cc821881ff4e45c7e21b0f322e0bc1d5afddd4e3e70be8909589",
+      "text": "{VAR:0103:0} registrou o número de Whitney{NEWLINE}no telefone.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#31",
+      "source_sha256": "f1f470dba934937bd9c180e2b3c1ded121b7e655cccf5c6c5be00cfb71fb9e53",
+      "text": "Whitney: Quando eu treinar e ficar mais{NEWLINE}forte, vamos fazer outra partida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#32",
+      "source_sha256": "a5a4a15c115a4928e88cfe76bf4dc5fabb63d0cce3acb2d5d1c34639a2df7f08",
+      "text": "Gold: Ídolo, ganhei a minha 3.ª insígnia!{NEWLINE}Mais uma e viro Treinador Intermediário.{CLEAR}Agora vou para Ecruteak ganhar a 4.ª!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#33",
+      "source_sha256": "7ceeacab96664e817f9d65775424d9ddb9f36e1e423a87306f25a052175a8c49",
+      "text": "Norman: Sobre o mal-entendido da{NEWLINE}Whitney com você por causa da rádio,{CLEAR}acabei de explicar tudo a ela. É só{CLEAR}uma mocinha um pouco orgulhosa. Não{CLEAR}leve a mal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#34",
+      "source_sha256": "0a5b41e420c5cf4c8a999508ac459794b596629fb573c7d5173caec4e8484bfe",
+      "text": "Whitney: Ei! Ei! Norman! Estou ouvindo,{NEWLINE}viu?! Quem você está chamando de{CLEAR}mocinha orgulhosa?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#35",
+      "source_sha256": "faaef350245ea21f2442e3ffd00e5dbcaf2966021d18dcb7ebf139cedf055729",
+      "text": "Norman: He-he, desculpe, Whitney.{NEWLINE}Falei besteira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#36",
+      "source_sha256": "c4152a07c6bb965fea0ffba0e9121aeff913684813292f44f021adfc68fc9023",
+      "text": "Norman: Então vou para casa. Venha nos{NEWLINE}visitar quando tiver tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#37",
+      "source_sha256": "9b34183369827b2d79c37a0b1cf8ea8edc6553e47fdb5a8c81ecbbe6706aad20",
+      "text": "Gold: Mas é claro! Nunca fiz um desafio{NEWLINE}de Ginásio de 2 contra 2! Vamos agora{CLEAR}mesmo falar com a Whitney.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#38",
+      "source_sha256": "06f4b4324915ec9248dd96f2f65abaaad5ad705268a304260c6e0d1e39a656d6",
+      "text": "Gold: Não se preocupe, Ídolo. Eu cresci{NEWLINE}muito. Não vou atrapalhar você nesta{CLEAR}Batalha em Dupla!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#39",
+      "source_sha256": "2befcedf6b37849e8840802f3cf6e729a6ac43bb5f668ce2f4722430116c4b42",
+      "text": "Whitney: Ah, é {VAR:0103:0}! Veio gravar um{NEWLINE}programa na rádio de novo?{SCROLL}Whitney: Olha, quase não têm vindo{NEWLINE}desafiantes. Estou morrendo de tédio.{CLEAR}Já que está aqui, que tal uma batalha de{CLEAR}alto nível comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#40",
+      "source_sha256": "8dca3fbe39c33c013aa3173ec6182fe3d986fe98ba09be89401a7251f085f8a7",
+      "text": "Whitney: Prefere individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#41",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#42",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#43",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#44",
+      "source_sha256": "61e37f0eaea324a5d50c89b25dbd6402bb36e036a6a46a956e7c33f380b9aa5f",
+      "text": "Whitney: Você só tem 1 Pokémon aí. Assim{NEWLINE}não dá para fazer uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#45",
+      "source_sha256": "80fb441c2bd6775860115aacb496b2165eff3a6f06d47139f118f0b83a2152ea",
+      "text": "Whitney: He-he, pode não haver{NEWLINE}ninguém mais forte que você, mas não{CLEAR}tenho medo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#46",
+      "source_sha256": "9141880b5c7c8d732ebb6af0412861d038148f628ce250e7296c21eddb18870e",
+      "text": "Whitney: Ai, ai, perdi. Acho que ainda{NEWLINE}estou longe do topo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#47",
+      "source_sha256": "9ae1507b5075587a98a6dff9d75115073a48f23416ec28ba22e8eff282d3ce1e",
+      "text": "Exbo: Quiii-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#48",
+      "source_sha256": "c147771be4e4c2d58691dcbc0312cb8f3746538e75b359e579f263477130a2ef",
+      "text": "Miltank: Miii-tank!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0574#49",
+      "source_sha256": "18cdebfd1ba2c6eca9967498b2ccecb13813c106382a2adc9c574a2827975179",
+      "text": "Norman: Se tudo estiver pronto para o{NEWLINE}desafio de Ginásio, fale com a Whitney.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

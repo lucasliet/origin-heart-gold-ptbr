@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 788,
+  "source_bank_sha256": "2afd007ae89a6c770d6fc484b1c3ac1bee3df5ecbbed2213f14bd19be77c7415",
+  "strings": [
+    {
+      "ref": "a027/0788#0",
+      "source_sha256": "e6caa464def9f61aa705dd5acd3d296c9ea60f219d8e69cdb60104f5c26a4c3d",
+      "text": "Não foi possível conectar à{NEWLINE}Conexão Nintendo Wi-Fi.{NEWLINE}{NEWLINE}Para saber mais, consulte o{NEWLINE}Manual de Instruções.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#1",
+      "source_sha256": "79b654e23c692e1305cfe98559b8763b1831a515c0fd5d979d0613aea1be748b",
+      "text": "A Conexão Nintendo Wi-Fi está{NEWLINE}ocupada ou fora do ar, e não é{NEWLINE}possível conectar.{NEWLINE}Tente de novo mais tarde.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#2",
+      "source_sha256": "f46d7826aec886dd9775a438d22d2500e4a9aef90a8f1fa2a22f3cd2aeeae547",
+      "text": "A sua ID da Conexão Nintendo{NEWLINE}Wi-Fi foi apagada por falta de{NEWLINE}uso.{NEWLINE}{NEWLINE}Para saber mais, consulte o{NEWLINE}Manual de Instruções.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#3",
+      "source_sha256": "b9ffd73ef1fd48fa67710d97b11f550818532204a21460a77ac07d201cb23647",
+      "text": "O serviço Conexão Nintendo Wi-Fi{NEWLINE}para este jogo foi encerrado.{NEWLINE}{NEWLINE}Agradecemos por jogar.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#4",
+      "source_sha256": "b278a933562aa661b6a8a9d3daf05661cfe940c816192d79aa2a74ea22c0fd13",
+      "text": "O ponto de acesso está ocupado.{NEWLINE}Não foi possível conectar.{NEWLINE}{NEWLINE}Tente de novo mais tarde.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#5",
+      "source_sha256": "0c1e92c138a5d3d7949880c42d016a3210b7f954262cece8fc820418dbd9c1a5",
+      "text": "Nenhum ponto de acesso foi{NEWLINE}encontrado.{NEWLINE}{NEWLINE}Aproxime-se de um e tente{NEWLINE}de novo.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#6",
+      "source_sha256": "1796b3dbbacad11dd3ff0e91f55d1a639ab40e0ad20ec83b7a630aadf2f1102c",
+      "text": "Nenhum ponto de acesso{NEWLINE}compatível foi encontrado.{NEWLINE}{NEWLINE}Verifique as configurações de{NEWLINE}conexão no ajuste de Wi-Fi.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#7",
+      "source_sha256": "6678c6dc40a920872396c5ab1e85316d93c1e8f532638203f99ba0ecfc73d571",
+      "text": "Não foi possível conectar à{NEWLINE}Conexão Nintendo Wi-Fi.{NEWLINE}{NEWLINE}Verifique as configurações da{NEWLINE}Conexão Nintendo Wi-Fi nos{NEWLINE}seus ajustes de Wi-Fi.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#8",
+      "source_sha256": "17f4d4e59cdcc3f9d4e8432e3b2e5d389e5e7f025bec93541da2bdf2dab3e3d2",
+      "text": "Não foi possível conectar à{NEWLINE}Conexão Nintendo Wi-Fi.{NEWLINE}{NEWLINE}Verifique as configurações de{NEWLINE}conexão no ajuste de Wi-Fi.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#9",
+      "source_sha256": "7fed8ac8215b937e5301ff70f8de217486c53c0b8e02846428dc077cae2575e6",
+      "text": "Sem resposta.{NEWLINE}A outra pessoa pode não estar{NEWLINE}conectada ou ter tirado você da{NEWLINE}lista de amigos dela.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#10",
+      "source_sha256": "c00ad8bb28f57b2c02c6f97b9f0becce6719190877dfdbbe5dbcc222d255a307",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}A Conexão Nintendo Wi-Fi foi{NEWLINE}interrompida.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#11",
+      "source_sha256": "9d6b14da24d7d6f94271352e86fa164dda18d26ac2163c1c192cb29c9a4b17ee",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#12",
+      "source_sha256": "e5f5befaccb7cbb311844ed59c2e1ab1e9ff924369a934cb3abfba0e7d87366d",
+      "text": "Falha no download.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#13",
+      "source_sha256": "a6a3e115a1df39972361d2254185fea5532639e38a360164bfd578f0afd179ed",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}A Conexão Nintendo Wi-Fi foi{NEWLINE}interrompida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#14",
+      "source_sha256": "065dbc27bea771f7321f3d0411417d79581a122f841962012321c17217f48d90",
+      "text": "Erro de comunicação...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#15",
+      "source_sha256": "8d7d776c85b38c9f8ac6d2d2ef80f6992601f229dbe5c25677bb3b542ced0522",
+      "text": "Por causa de um erro de{NEWLINE}comunicação, não dá para usar{NEWLINE}o Wi-Fi. Desligue o console e{NEWLINE}tente de novo.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#16",
+      "source_sha256": "23b39acfa12c08a24631ae22ac6966c658545608db87dd41a38285cbbbed7795",
+      "text": "As suas Informações de Usuário{NEWLINE}da Conexão Nintendo Wi-Fi podem{NEWLINE}ter sido apagadas. Verifique a{NEWLINE}configuração da Conexão Nintendo{NEWLINE}Wi-Fi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#17",
+      "source_sha256": "6cb4cfc55977fc75fa5db3ef9763244335ae95899fdfa91a02b131df2303fecb",
+      "text": "Conectar à Conexão Nintendo Wi-Fi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#18",
+      "source_sha256": "4f9081ceacf5f57a5e52a460c03ac172e234cafa1c1efebacc99e3d8e414f469",
+      "text": "A Conexão Nintendo Wi-Fi trata{NEWLINE}o cartucho e o Nintendo DS como{NEWLINE}um conjunto. Salvar neste{NEWLINE}cartucho as Informações de{NEWLINE}Usuário da Conexão Nintendo{NEWLINE}Wi-Fi deste console e conectar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#19",
+      "source_sha256": "6d86140930497b5ab761640eda8ff24ee18a96669d5963781fcddfcec139e2bd",
+      "text": "As Informações de Usuário da{NEWLINE}Conexão Nintendo Wi-Fi deste{NEWLINE}console foram salvas no{NEWLINE}cartucho. A partir de agora, use{NEWLINE}este console para se conectar à{NEWLINE}Conexão Nintendo Wi-Fi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#20",
+      "source_sha256": "76ddaecba030e6cdf73fa7fe2edcbdd7792fbbded55333e87714ed59fb1d507f",
+      "text": "Não foi possível conectar porque{NEWLINE}as Informações de Usuário da{NEWLINE}Conexão Nintendo Wi-Fi do{NEWLINE}console e do cartucho são{NEWLINE}diferentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#21",
+      "source_sha256": "95811e87d91dba6ce3ee2b239cb7e8cff0597dd09ff1557290a2fb179087b32e",
+      "text": "Atualizar as Informações de{NEWLINE}Usuário da Conexão Nintendo{NEWLINE}Wi-Fi salvas no cartucho?{NEWLINE}Se atualizar, você perderá todos{NEWLINE}os dados usados para se{NEWLINE}conectar à Conexão Nintendo{NEWLINE}Wi-Fi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#22",
+      "source_sha256": "4564ff4d93a6e37ba239dde1037a87ff52511cb74fdebeecd3e9223a126c13a0",
+      "text": "Tem certeza de que quer{NEWLINE}atualizar?{NEWLINE}{NEWLINE}Atenção: todos os amigos do seu{NEWLINE}Caderno de Amigos serão{NEWLINE}apagados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#23",
+      "source_sha256": "81b217f1637f5b969c7e768ae405d21db684db649f40a082feabc0cf91873bf5",
+      "text": "Conectando à Conexão Nintendo{NEWLINE}Wi-Fi... Aguarde um pouco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#24",
+      "source_sha256": "a38f04568ff9750351295dc9d88442267e71c59366e1fccad3c70dcc6fee0c4a",
+      "text": "Não dá para usar a Conexão{NEWLINE}Nintendo Wi-Fi com este nome{NEWLINE}de usuário.{NEWLINE}{NEWLINE}Mude o nome de usuário e{NEWLINE}conecte-se de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#25",
+      "source_sha256": "5345d9fb1952a321b2f1d5f59c5db255f2a6756568b8b0a69a3ab05cfab93a1b",
+      "text": "Desconectar da Conexão Nintendo{NEWLINE}Wi-Fi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#26",
+      "source_sha256": "47ec5cd892b4939fe8784703cf5b9534f63928828accc443684dabaabd254e29",
+      "text": "Desconectando da Conexão{NEWLINE}Nintendo Wi-Fi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#27",
+      "source_sha256": "a95c4c5806f51d7808011006177ba423e8e47801b9e455c04f99b640e231c4ff",
+      "text": "A Conexão Nintendo Wi-Fi foi{NEWLINE}encerrada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#28",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#29",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#30",
+      "source_sha256": "363e1ecc553532cf5397ef31ce2af311fba3433c7fbe99a50b52c309b75a435a",
+      "text": "Salvando...{NEWLINE}Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#31",
+      "source_sha256": "8995dfe0fbdbbf18356d9c88afb107f858f052220d505140291d1a6b64c891f5",
+      "text": "Cancelando o pedido.{NEWLINE}Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0788#32",
+      "source_sha256": "af97c27b3bdb062ff2421053b6561cddefc864a2c755541894d3fcffa3ed4a94",
+      "text": "Houve um erro de comunicação{NEWLINE}na Praça Wi-Fi.{NEWLINE}Código de erro: {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 193,
+  "source_bank_sha256": "19bd39c66d39943fdcc1922e54077be7b2274de8225c80267ed77b31b0725e91",
+  "strings": [
+    {
+      "ref": "a027/0193#0",
+      "source_sha256": "6b1befb6a75cd6c5a338d89e2feef998dc12b42e5a006ffef3feb9a763882cd4",
+      "text": "Primeiro, vamos guardar os seus{NEWLINE}Pokémon e depois alugar outros{CLEAR}para você!{SCROLL}Pense bem antes de escolher!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#1",
+      "source_sha256": "f728171b0f50d7d01052448c8e24fa999e28eea69d05ebff58b542479ec28df1",
+      "text": "Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#2",
+      "source_sha256": "084005ad93524a7e4524c462bf11b63d45464047f3cddf7ba368791d3f5bc831",
+      "text": "Pode entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#3",
+      "source_sha256": "69a756637e782ea7d57fe3c516d2505305f91bad5e4eab68a3fb0bf66668cf1f",
+      "text": "Bom trabalho! Vamos recuperar as{NEWLINE}energias dos seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#4",
+      "source_sha256": "08bda8e39d6150b5f4d80e0712ab4269054b4ee90ba0ce76cd3eb0339f4d1aa2",
+      "text": "A seguir, a batalha nº {VAR:0135:0}!{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#5",
+      "source_sha256": "0fd03f6a8df9572469777023f41c2d30064b419b517967ea6587a94334c449b6",
+      "text": "Antes da batalha, quer trocar{NEWLINE}de Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#6",
+      "source_sha256": "74899fc69851105a0cfd83fdfa8f6667153f0319e6a01b7bf172588dd89e6763",
+      "text": "Quer salvar a última batalha como Vídeo{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#7",
+      "source_sha256": "7f6ed3a4bbae03f677272edde2d71cddcff3e0460d55c27aa0394b33b993727f",
+      "text": "A batalha de {VAR:0103:0} foi salva como{NEWLINE}Vídeo de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#8",
+      "source_sha256": "d2380e6477394f87f88beec392e1c592c739c56a59d4eb9d1233b880677ae6c2",
+      "text": "Os dados não batem, e a batalha não{NEWLINE}pôde ser gravada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#9",
+      "source_sha256": "95597ab872b58e1e8f6c51176f60f51498168ccc2f5a64c5c83c46d1ff67aedd",
+      "text": "Apagar o Vídeo de Batalha atual e{NEWLINE}salvar a última batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#10",
+      "source_sha256": "3193955144a5e9df6485ef1403d9509330578119a6fe987f88143d3fb00e1626",
+      "text": "Salvando... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#11",
+      "source_sha256": "223cff94439701e7ad422daaf12c0b4673e678735a01623a9dd202db6f2afe8d",
+      "text": "Tudo salvo. Quer parar por aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#12",
+      "source_sha256": "cbc7a3d2375ab4a35bef001cab4069c21f68331f2086e082f979e5275c1fa82e",
+      "text": "Quer desistir do desafio da Fábrica{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#13",
+      "source_sha256": "190f9080c0acc96166aafb85dca5c23b2a0cd40ddeef41fb480c7670165a832d",
+      "text": "Espere a escolha{NEWLINE}de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#14",
+      "source_sha256": "1d7a4cf0cc18b5948bc984cfc3c841d2321b2b303e62c318b1e836cf4fc9b43f",
+      "text": "{VAR:0103:0} escolheu descansar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#15",
+      "source_sha256": "14490c100345708e936b6ab45c1e634829fe62c51e83631fc25994788461d7bc",
+      "text": "{VAR:0103:0} escolheu desistir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#16",
+      "source_sha256": "dacfbb3d1bd324f9fa2c0fe06b76ff9f8bbdd1ef9fce0df3ac24108b6b302032",
+      "text": "Você venceu 7 partidas da Fábrica de{NEWLINE}Batalha! Parabéns, parabéns!{SCROLL}Que conhecimento! Receba os seus{NEWLINE}Pontos de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#17",
+      "source_sha256": "b6de2819d8596caa6546243bef98da2636e4a2a0daf81b3f0c54d582ccc3eb1f",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#18",
+      "source_sha256": "005c460727162bb7d99d1e03e180883c72df8f131a95b56d90abf59630b0b702",
+      "text": "Vamos trocar os Pokémon alugados pelos{NEWLINE}que ficaram guardados.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#19",
+      "source_sha256": "82271eca6c095f4a580d38dddfbce57b9580936d5855873b221c5442de5337c8",
+      "text": "Salvando... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#20",
+      "source_sha256": "d63f396b7631fe2da1f5cab77b52884c2960d7e8dd4db99b2dced0f4381c477d",
+      "text": "Bom trabalho!{SCROLL}Os Pokémon alugados foram devolvidos, e{NEWLINE}os seus estão de volta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#21",
+      "source_sha256": "377535be29e21a0134b8bed44bc39036e62ed9d6cae51f4e4c96a687513b2265",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai usar {VAR:0100:1}, {VAR:0100:3}{NEWLINE}ou {VAR:0100:5}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#22",
+      "source_sha256": "050c9f7023a6b192812f7f480e0f87fc4eaec0614cf532755aac68cfe04868a7",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai usar {VAR:0100:1}{NEWLINE}ou {VAR:0100:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#23",
+      "source_sha256": "1501757f7987456cba0a7fb941ce23ff83eb99eb9c1b87e76396052d3e3b14d0",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}deve começar com um {VAR:0100:1} que{NEWLINE}conhece {VAR:0106:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#24",
+      "source_sha256": "96be2e98df645d2abd29c3b66835893bdb08e8e77b690f6554dd4819d55aa8bd",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai começar com um Pokémon que{NEWLINE}conhece {VAR:0106:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#25",
+      "source_sha256": "b010ef015910ebb47743306118e8dbcd3b2e56e4b4a49e32553d041152aff2b7",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}é especialista no tipo {VAR:010F:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#26",
+      "source_sha256": "a0e625a92a8636de544c99349a110d53c973ed61d5887ffa092bb75b2ffb31de",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}Os tipos dos Pokémon eu não{NEWLINE}posso contar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#27",
+      "source_sha256": "60e00b1654facc9615f9288ae145f4adb50ba64f8774f8526341d2342371d129",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai usar {VAR:0100:1} ou {VAR:0100:2},{NEWLINE}{VAR:0100:3} ou {VAR:0100:4}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#28",
+      "source_sha256": "25c481182b9e68b55ee1f1c3c89c8b8f33bc1de76bb47db305cb54db44bcc91d",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai começar com {VAR:0100:1}{NEWLINE}ou {VAR:0100:2}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#29",
+      "source_sha256": "ae347544c88d65cbbfd4f58147bfc902b1e04f70a229041b2c503b9d8697c6e8",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai começar com um Pokémon que conhece{NEWLINE}{VAR:0106:0} ou {VAR:0106:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#30",
+      "source_sha256": "96be2e98df645d2abd29c3b66835893bdb08e8e77b690f6554dd4819d55aa8bd",
+      "text": "Atenção, atenção! Segundo a minha{NEWLINE}pesquisa, o próximo adversário...{SCROLL}vai começar com um Pokémon que{NEWLINE}conhece {VAR:0106:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#31",
+      "source_sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "text": "CONTINUAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#32",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "GRAVAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#33",
+      "source_sha256": "fff33732fc978a09a1bbdd36973dcd593ace255840e33b34b0996a436bfe4201",
+      "text": "DESCANSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#34",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "DESISTIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#35",
+      "source_sha256": "8e6ca1f17a7e58826ecd0a53d672547a47ecd6983f81f177be181f488e1db4af",
+      "text": "Parabéns!{SCROLL}Chegar até aqui prova a sua grande{NEWLINE}habilidade. O nosso consultor está{CLEAR}louco para batalhar com você!{SCROLL}Mas, primeiro, enfrente o Chefe da{NEWLINE}Fábrica! Já se preparou para isso?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#36",
+      "source_sha256": "63830143a3f958ab876f3841bd4ac5e34129824fffde148f3b15dad53aea7992",
+      "text": "Thorton: Bzzzip!{SCROLL}Thorton: Ah, não ligue. Estou usando a{NEWLINE}máquina de análise que eu mesmo fiz.{SCROLL}Entendi! Você alugou {VAR:0100:0},{NEWLINE}{VAR:0100:1} e {VAR:0100:2}. Entendi! Que{CLEAR}bela combinação!{SCROLL}Hum, {VAR:0133:3} por cento, é? Ah, esqueça{NEWLINE}esse número!{SCROLL}Thorton: Certo, lá vou eu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#37",
+      "source_sha256": "a4abd1c34e5750c00716a3d471c73b38ea34f2014414098b5655e059070831c5",
+      "text": "Thorton: Bzzzzip!{SCROLL}O que vejo nesta máquina de{NEWLINE}análise é...!{SCROLL}Entendi! Você alugou {VAR:0100:0},{NEWLINE}{VAR:0100:1} e {VAR:0100:2}. Entendi! Que{CLEAR}bela combinação!{SCROLL}É uma equipe cheia de amizade, em que um{NEWLINE}ajuda o outro.{SCROLL}Hum, {VAR:0133:3} por cento, é? Ah, esqueça{NEWLINE}esse número!{SCROLL}Certo, lá vou eu! Desta vez, eu{NEWLINE}não perco!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#38",
+      "source_sha256": "44cf01434bbccab40595a30361389959346b0be8502f052b83e81775b2493020",
+      "text": "Thorton: Ai, perdi... Que raiva! Fiz{NEWLINE}questão de que o Campeão não usasse os{CLEAR}próprios Pokémon e, mesmo assim, perdi.{SCROLL}Thorton: Mas você emendou uma{NEWLINE}vitória na outra nessas condições...{CLEAR}Essa habilidade fora do comum me abriu{CLEAR}os olhos.{SCROLL}Thorton: Então, da próxima vez, alugue{NEWLINE}outros Pokémon e me surpreenda!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0193#39",
+      "source_sha256": "06bec577992c85e9f28a965d527b8a1f14b1abbc1ca6b64581e9a291e720cd94",
+      "text": "Thorton: Ai, perdi de novo!! Aaah!! Que{NEWLINE}raiva!! Aprendi tanto com as suas{CLEAR}batalhas, usei os meus próprios Pokémon{CLEAR}contra os seus, alugados, tinha todas{CLEAR}essas vantagens e, mesmo assim, perdi.{SCROLL}Thorton: ......!{SCROLL}Thorton: Entendi. Aqueles Pokémon{NEWLINE}alugados olhavam para você com amizade{CLEAR}e confiança. Até os que você acabou de{CLEAR}alugar já gostam de você. Talvez seja{CLEAR}esse dom de se entender com os Pokémon{CLEAR}que eu mais precise aprender.{SCROLL}Thorton: Da próxima vez, alugue outros{NEWLINE}Pokémon e me deixe aprender como você{CLEAR}se entende com eles!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

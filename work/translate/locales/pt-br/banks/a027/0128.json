@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 128,
+  "source_bank_sha256": "c735f1e3702c5fb0f34ceabf693bc82c121667ca8b2c44fa4331003c505c34f8",
+  "strings": [
+    {
+      "ref": "a027/0128#0",
+      "source_sha256": "ef4dfe361e8dffbdfecfd1a45fa18d4f1071b09e5af064e423e8784e953ea2f9",
+      "text": "Hm... Então você veio.{SCROLL}Não precisa dizer nada. Eu já sei de{NEWLINE}tudo! Você veio por causa de algo que a{CLEAR}Clair disse, não é? Aquela menina só me{CLEAR}dá dor de cabeça.{SCROLL}Pois bem, quero conhecer você melhor.{NEWLINE}Não se assuste. Só quero ver se faz jus{CLEAR}ao que ouvi dizer.{SCROLL}Vamos começar...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#1",
+      "source_sha256": "6ee776698e3c06e08b7907fff0fe54a79e96438e41e652cfe26fd9e6d567d340",
+      "text": "O que os Pokémon são para você? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#2",
+      "source_sha256": "2ee4d6f50ad06d7a915db9aad35faa9a61cb910984d4c3f74717bee0db72200f",
+      "text": "O que é preciso para vencer{NEWLINE}batalhas Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#3",
+      "source_sha256": "4cfe8eddfe8980481cb3e19d82a75ef5ad8ed5daca0fad14b7a0bb7201808426",
+      "text": "Que tipo de Treinador você{NEWLINE}quer enfrentar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#4",
+      "source_sha256": "0e12a3a26f58cc7b927c0bb289c957d5d020da17576e1f3174e1cf73d678b0e8",
+      "text": "O que é mais importante ao criar{NEWLINE}um Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#5",
+      "source_sha256": "269f326665d2c9ea82e8c23fb39b1e6f542d79041a0a91ef748ea13b4df8f720",
+      "text": "Pokémon fortes e Pokémon fracos.{NEWLINE}Quais são mais importantes? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#6",
+      "source_sha256": "ad2cd72241b5062958c2f661e06d18be497c042ea8c9cedc5bd590ea14756810",
+      "text": "Hm, entendo... Nas suas respostas,{NEWLINE}sinto o quanto você compreende,{CLEAR}respeita e ama os Pokémon.{SCROLL}Com isso e com uma força que superou{NEWLINE}até a do Giovanni, não tenho dúvida de{CLEAR}que o futuro das pessoas e dos Pokémon{CLEAR}está em boas mãos.{SCROLL}Mas você confia em si?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#7",
+      "source_sha256": "d13a4b06d56a05f41a3a0c824c6defb2e335643b61a06faa3fe9e8deb78fd7cc",
+      "text": "Hã? Não ouvi direito...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#8",
+      "source_sha256": "6b7c41e56ce4a737d3f6eefbed2200363cda3ff5df1b08a8bc1b275efab7ee68",
+      "text": "O que foi que você disse?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#9",
+      "source_sha256": "faf993378fd1769db374dde688f4cca7a4ce4a59859ee2b4dd4817a95b486854",
+      "text": "Hm, entendo...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#10",
+      "source_sha256": "080684a26706564c1024cc25a7b2f2dec71dac640afe795437bc9b60cb2d6cdb",
+      "text": "É verdade. Quem usa a coroa aguenta o{NEWLINE}peso dela. Ao aceitar o título da Liga,{CLEAR}você abriu mão para sempre da vida{CLEAR}tranquila de uma pessoa comum.{SCROLL}Gente da região inteira admira, respeita{NEWLINE}e observa você o tempo todo.{SCROLL}Mas não precisa se preocupar tanto. A{NEWLINE}Elite dos Quatro e os Líderes de Ginásio{CLEAR}são companheiros que compartilham do{CLEAR}seu ideal.{SCROLL}Eles serão o seu braço direito e o seu{NEWLINE}braço esquerdo, e vão dividir essa{CLEAR}responsabilidade com você.{SCROLL}Nem todo mundo pode ser herói, mas, no{NEWLINE}caminho de proteger pessoas e Pokémon,{CLEAR}você nunca estará só.{SCROLL}Por isso pergunto outra vez: você{NEWLINE}confia que, com o seu amor pelos{CLEAR}Pokémon e a sua força sem igual, pode{CLEAR}proteger o futuro de todos?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#11",
+      "source_sha256": "1e38ccca9b10edf4403af6e28628a0828ae74b85b1a071a5328ca0898634876c",
+      "text": "{VAR:0103:0}: Confio. Aconteça o que{NEWLINE}acontecer, vou proteger as pessoas e{CLEAR}os Pokémon desta terra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#12",
+      "source_sha256": "fa5423af79525e8d5c265b9301a50c8980b943b673cc586a0b05db7fda6fb340",
+      "text": "Hm. Para você, essa confiança é o mais{NEWLINE}importante. Espero que nunca a perca e{CLEAR}que seja sempre uma bandeira de pé para{CLEAR}todos os Treinadores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#13",
+      "source_sha256": "7b250ff44eaea8d27b222e498bdaf98a9f6c9abf3b073e4d9e88b1a6c0bb16e1",
+      "text": "Ora, Clair! Você sabe que o título da{NEWLINE}Liga é desta pessoa, não sabe? Até o{CLEAR}Lance mostra respeito. Tenha modos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#14",
+      "source_sha256": "20a89cdc7f30488b75c7a858af17ef5a5c4d9040fc01d9e17789b01d7014cdcd",
+      "text": "Ora, Clair! Você sabe que o título da{NEWLINE}Liga é desta pessoa, não sabe? Até o{CLEAR}Lance mostra respeito. Tenha modos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#15",
+      "source_sha256": "8be2d02dc89aa01a2c6e8989b447be88bb58d98f5a227c30992bfcbf8e7cac97",
+      "text": "Clair: Aqui é a Cidade de Blackthorn, a{NEWLINE}terra dos dragões. A maior honra é ter{CLEAR}a sua aprovação. Não quero nem saber{CLEAR}de título da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#16",
+      "source_sha256": "5b01647250754ce5197954021dc38544e58b03a5bfab934522fd909922007e77",
+      "text": "{VAR:0103:0} recebeu a Insígnia da Ascensão{NEWLINE}de Clair!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#17",
+      "source_sha256": "75a3f3a464b254f2f5fd6565192677b42b0c81ba3edb629d7fa5c64006831590",
+      "text": "{VAR:0103:0} acaba de passar no meu teste.{NEWLINE}Reconheço a sua mente e a sua força. É,{CLEAR}sem dúvida, o Treinador mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#18",
+      "source_sha256": "0ec10f0776feeaf7ecbc79f5ac51899779ddb6bd319d0feeef9cd8c0d22a44d8",
+      "text": "{VAR:0103:0} acaba de passar no meu teste.{NEWLINE}Reconheço a sua mente e a sua força. É,{CLEAR}sem dúvida, a Treinadora mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#19",
+      "source_sha256": "03cf6ab6333f11024165bbdc2bfd0eeb5cf255366985df49c20ae8ec2e0b4c38",
+      "text": "Clair: Como assim?! De todos os jovens{NEWLINE}de Blackthorn, só o meu primo Lance{CLEAR}tinha conseguido a aprovação do Ancião.{SCROLL}Nem eu consegui ainda...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#20",
+      "source_sha256": "df04119c8b8a1afd2ac798df22204cf4f0469b56c1bc7a8aef8037056c4a4c42",
+      "text": "Clair, você precisa aceitar que sempre{NEWLINE}existe alguém melhor. Só aprendendo com{CLEAR}humildade com Treinadores mais fortes é{CLEAR}que se cresce como o Lance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#21",
+      "source_sha256": "c242958d1cd693584ef2539e2eabb3c40d2052c23d0bb295ed4c91af87b6be35",
+      "text": "Clair: Hum...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#22",
+      "source_sha256": "c13026fe2dd112195b41583bda55dbfc93e7ada0a14170b65522496a98f05f2b",
+      "text": "Muito bem, Clair. Você não prometeu a{NEWLINE}Insígnia da Ascensão a {VAR:0103:0} em{CLEAR}troca da minha aprovação? É hora de{CLEAR}cumprir a palavra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#23",
+      "source_sha256": "c3a65ad192ea93589d59d85127b05956dd57b8dae44a14db6262d18e7fba5d32",
+      "text": "Clair: Sim, Ancião.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#24",
+      "source_sha256": "7f84bb71e8ece61d76752cf65562bfaa73dceb0b2393a91e56cac8d203fcbe20",
+      "text": "Fazia muito tempo que ninguém além do{NEWLINE}Mestre Lance conseguia a aprovação{CLEAR}do Ancião.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#25",
+      "source_sha256": "57decd4983b4b908fea9811f44d831c3b9cb884c7d1ae76829cc613eca555328",
+      "text": "Você conhece o Mestre Lance?{SCROLL}Ele é a cara do Ancião quando jovem.{NEWLINE}Afinal, os dois têm o mesmo sangue...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#26",
+      "source_sha256": "58ec1758aa5bbcacd781f039c87f1de67befaf9406cc84fc2f0b8d452c54f282",
+      "text": "Clair: Com a Insígnia da Ascensão, você{NEWLINE}pode escalar paredões que tenham{CLEAR}apoio. Agora dá para ir a muitos lugares{CLEAR}que você não conseguia explorar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#27",
+      "source_sha256": "5e9760b37a975755173d64022db7e6f9f26a57b16879e81249a78dbbf7c61b01",
+      "text": "Clair: E este é o meu número.{NEWLINE}Anote também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#28",
+      "source_sha256": "3143fa55daa37d5fd6e9ddb2241ccb0e710cae35076bf8948bd7bb5b9cdaadde",
+      "text": "{VAR:0103:0} registrou Clair no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#29",
+      "source_sha256": "2e4c4ef7a34e34bc95ed2ff2fe5a85d4df0a39f44fa0d1a7d81f9f1f7d9584eb",
+      "text": "Clair: Quando tiver tempo, venha me ver{NEWLINE}no Ginásio de Blackthorn. Ainda quero{CLEAR}descobrir até onde vai a sua força sem{CLEAR}nenhum limite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#30",
+      "source_sha256": "11b05939fec515f808b296ac71a663a60d5e8412493cded6ae03b3cd212074ef",
+      "text": "{VAR:0103:0}, aqui na Cidade de Blackthorn{NEWLINE}passamos de geração em geração uma{CLEAR}técnica secreta do tipo Dragão,{CLEAR}chamada Avanço Dragão.{SCROLL}É um golpe supremo, que os Pokémon do{NEWLINE}tipo Dragão não aprendem por conta{CLEAR}própria. Só um Treinador em sintonia com{CLEAR}eles pode ensiná-lo.{SCROLL}E só alguns dos dragões mais fortes{NEWLINE}de cada região conseguem aprender.{CLEAR}Quer que o seu Pokémon aprenda{CLEAR}Avanço Dragão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#31",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#32",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#33",
+      "source_sha256": "15cf809c732f8fe9a9f835198e6618fa845daee0114df2150d81e4d5390ab595",
+      "text": "Clair: E aí, como foi? Eu sei que era um{NEWLINE}pouco difícil para você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#34",
+      "source_sha256": "3d7d958829a327c00af240aef622aaa6935207a43176ab2f9049c0298d5ce1ca",
+      "text": "Clair: Me desculpe, {VAR:0103:0}. Desde{NEWLINE}pequena admiro o meu primo Lance.{CLEAR}Quando soube que ele tinha perdido na{CLEAR}Liga Índigo para dois jovens de{CLEAR}Pallet, um atrás do outro, não{CLEAR}consegui aceitar.{SCROLL}Mas, se o Ancião reconhece a sua{NEWLINE}mente e a sua força, e até o Lance{CLEAR}vive elogiando você, não tenho mais{CLEAR}nada a dizer.{SCROLL}Esta é a Insígnia da Ascensão, que já{NEWLINE}devia ser sua há muito tempo. Aceite,{CLEAR}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#35",
+      "source_sha256": "f7d3f28a07e231751169fcde6f9a16f21cf98bc29bac35aa4a9efa1e36abc2d9",
+      "text": "{VAR:0103:0}: Para falar a verdade, a{NEWLINE}pressão é grande. Só de ter o título da{CLEAR}Liga e todos os olhos em mim, já fico{CLEAR}meio sem ar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#36",
+      "source_sha256": "a07117a83e6d61844cb7deeb283f315ffe9346a1e7f7699007751752a443dc52",
+      "text": "Que força insondável. Não é à toa que{NEWLINE}nem o Giovanni é páreo para você.{SCROLL}Mas um Treinador precisa de mais do{NEWLINE}que saber batalhar. Diga-me como{CLEAR}você entende o laço entre pessoas{CLEAR}e Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#37",
+      "source_sha256": "a4d33ce277cd5db8816dc2bd5cf2232e9ce72249f997887ebd06a4fa2c99ffac",
+      "text": "Lamento... Este Pokémon não pode{NEWLINE}aprender Avanço Dragão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#38",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#39",
+      "source_sha256": "54a538f779fb41ed6938e21d1425ef98119338d9849da87c0af039050c4e1382",
+      "text": "{VAR:0100:0} já sabe Avanço Dragão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#40",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#41",
+      "source_sha256": "e19cf6ef8b596799ee70638e69fc563cee69cae48146243ac70bebc08b8d5d5c",
+      "text": "{VAR:0101:0} aprendeu Avanço Dragão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#42",
+      "source_sha256": "752c529dd7b871717746c4a0eed92abb69979dbfc66ce60e1d0f3dfc5d4192cb",
+      "text": "Pronto! {VAR:0100:0} aprendeu{NEWLINE}Avanço Dragão!{SCROLL}Espero que este golpe traga muitas{NEWLINE}vitórias nas suas próximas batalhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#43",
+      "source_sha256": "545ee90e16ccb41bd50a50d29a7ffea422e3182e05b2705d9c37eeea16d234ca",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Avanço Dragão...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Esquecer um golpe para aprender{NEWLINE}Avanço Dragão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#44",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#45",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#46",
+      "source_sha256": "c1b12de91d11b923283c78d47cad9f003861b92538e8dd5a938d1da4c54ed0cd",
+      "text": "Desistir de ensinar Avanço Dragão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#47",
+      "source_sha256": "322146a42c3371bab988a287856a387072857c5fe013b1efba1752fe5da722ad",
+      "text": "{VAR:0103:0}, sinto que você carrega{NEWLINE}algo redondo, que emana de leve um{CLEAR}poder misterioso.{SCROLL}Tem ideia do que seja?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#48",
+      "source_sha256": "717580bc11fd7723879f24ac32cce592f748a17d1476cb23d14604a98f0fca63",
+      "text": "{VAR:0103:0}: É esta Pedra Misteriosa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#49",
+      "source_sha256": "8900dca6a758304efb83771975c07786408a4e499fcf6e6070c185e599409c4f",
+      "text": "Hm, deixe-me ver...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#50",
+      "source_sha256": "f20a6521ec39367a4192a8b5add65ab2291ad3c00929401a9a61d7dd2cff17e1",
+      "text": "Sim, é ela! Onde você conseguiu{NEWLINE}esta pedra?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#51",
+      "source_sha256": "e7604ad02f9e99f157a811c673484905e9bef115d2df1bcde97d95ec8ad68e63",
+      "text": "{VAR:0103:0}: Foi o Sr. Fuji que me deu, na{NEWLINE}Cidade de Lavender. Parece que a Equipe{CLEAR}Rocket também quer esta pedra, mas não{CLEAR}vejo nada de especial nela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#52",
+      "source_sha256": "bccd14cee506b9edb72b1680746dc04ed7a546ac25c608679599e31ae1886c9b",
+      "text": "Sinto uma energia enorme guardada{NEWLINE}nesta pedra. Só que ela ainda não{CLEAR}despertou. Se não se importar, vamos{CLEAR}buscar juntos um jeito de despertar{CLEAR}esse poder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#53",
+      "source_sha256": "03590702d3f874f54eac6c500040cfe9f62235e0a44200ad666909f5e3734d2a",
+      "text": "{VAR:0103:0}: Claro, mas como?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#54",
+      "source_sha256": "bd9462b60058d5f2e71b6d254a544020f8053e02e16597d54bf63de0c0e78488",
+      "text": "Venha, ponha a mão sobre a pedra.{NEWLINE}Depois, feche os olhos e pense no que{CLEAR}eu disser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#55",
+      "source_sha256": "c1c5e7a90ab7dfd4ebb789483742b8c6a89dfc209f95d210b5660eadd4f4cb0a",
+      "text": "Lembre-se do momento em que conheceu o{NEWLINE}seu primeiro Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#56",
+      "source_sha256": "30dd29bfb5415092a2f732cd8458531ff5edfbcb92090cffef2c8d065c0ca667",
+      "text": "Lembre-se da sua primeira vitória em{NEWLINE}uma batalha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#57",
+      "source_sha256": "11a3cc82d792033b05761c6ac4eede99ba2a9ae96502f6a8a00f06f29fe137b1",
+      "text": "Lembre-se dos momentos mais felizes com{NEWLINE}os seus Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#58",
+      "source_sha256": "56feeb31b174003aebd12bf1d43026b6e7e7e0a42b467664528502a186601259",
+      "text": "Lembre-se de como os seus parceiros{NEWLINE}cresceram ao longo do caminho...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#59",
+      "source_sha256": "448b0ff152e75e350d3ef5529053e354a808926454bb73824cd0d1633c0edd0a",
+      "text": "Lembre-se da batalha mais difícil que{NEWLINE}você já enfrentou...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#60",
+      "source_sha256": "3f8b248c66333a8aefcac7ecc743b6f98936e2df605797c987bec6a30fff7d12",
+      "text": "A Pedra Misteriosa mudou e virou{NEWLINE}uma Charizardita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#61",
+      "source_sha256": "8ecb48c1684c380c69ff07d85d76339325854f5e6ed34310b4f0e89075183ce1",
+      "text": "{VAR:0103:0}: Uau, que incrível!{NEWLINE}Aquela pedra desconhecida mudou{CLEAR}mesmo de forma?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#62",
+      "source_sha256": "f03a32663ddb425e8662adb83b326bb9f313d7155563c339b9c5aa3262d3d87e",
+      "text": "Então, quando o Pokémon e o Treinador{NEWLINE}são um só coração, a pedra muda de{CLEAR}forma. Agora dê a pedra para o seu{CLEAR}Pokémon segurar e veja o que acontece.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#63",
+      "source_sha256": "d987e0d08235535d4518a2e234520696607365f6a91db6e1904c4b0a5f8225f9",
+      "text": "Há uma Pedra Misteriosa na Mochila",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#64",
+      "source_sha256": "7c2c0e43bd7f8384c6597ee540ec5a280270c73e3aba069d18de5ec74ab10629",
+      "text": "Não sei o que é isso",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#65",
+      "source_sha256": "4d4f283e363f4fb31ac6ed8188c23e5cccbce7c619ac220737216cdc3d9ff192",
+      "text": "{VAR:0103:0}: Acho que não tenho nada com{NEWLINE}um poder misterioso na Mochila.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#66",
+      "source_sha256": "d1994136579d69ae63c40f48ccafb770539de61ff54bc6499f95b9b924c995d5",
+      "text": "Entendo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0128#67",
+      "source_sha256": "4f2304110897f460a2ecb67c0b3c5fbe2f313f3d35483bef1080b96496154ea7",
+      "text": "Clair: Aceite isto como o meu pedido{NEWLINE}de desculpas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

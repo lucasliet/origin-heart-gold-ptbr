@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 204,
+  "source_bank_sha256": "132b205ae5f56d0a91445699771b436c774565c68cf4ecab737c6ebe98e6596f",
+  "strings": [
+    {
+      "ref": "a027/0204#0",
+      "source_sha256": "f728171b0f50d7d01052448c8e24fa999e28eea69d05ebff58b542479ec28df1",
+      "text": "Aguarde um momento...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#1",
+      "source_sha256": "046c5e4f68079979ade58bc7bc607245d7f1bb941ad1a9e85dc6a8f1d9016bf2",
+      "text": "{VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#2",
+      "source_sha256": "6c28e273a57b97f54dfbe60e032a5fecf2467cc4382a5a1a9e62aac478a9c678",
+      "text": "{VAR:0101:1} recebeu{NEWLINE}o Ovo de {VAR:0101:2}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#3",
+      "source_sha256": "d9e61593ae3d124f359a3a3af42dfb420cf8131904a470fb9d0590cba77812b6",
+      "text": "Após um tempinho na Área Bônus,{NEWLINE}você recebeu {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#4",
+      "source_sha256": "2ff0ced9b684de42be88a9579463ca4cbf321783b5f6807c30d7e5a4c1a4f820",
+      "text": "Ah, não. A Mochila está cheia...{NEWLINE}A fruta teve que ser recusada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#5",
+      "source_sha256": "1840f03216cdc3dc214852856b3efa15c7163503f0af9f238383571c7f5dac98",
+      "text": "Aguardando comunicação.{NEWLINE}Espere um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#6",
+      "source_sha256": "ac69ce93a45c992667f9c26e3b8a9114f467965abbde14b2a38908eb760d6004",
+      "text": "Não há ninguém para conectar.{NEWLINE}Comunicação cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#7",
+      "source_sha256": "9ebc737c9e764dc4d7a41899b98d83f53c6ac192c696db65c73bfb4925110a74",
+      "text": "Sem conexão com o líder.{NEWLINE}Comunicação cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#8",
+      "source_sha256": "30435ad9049180ea95ba0f41ae63f5c90492ffd897922f52ee9551d466d8f59d",
+      "text": "Erro de comunicação.{NEWLINE}Comunicação cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#9",
+      "source_sha256": "d274cc76daf7b41dada8cde3533a664e5ecf4057c3e930b778f72746d2e261f8",
+      "text": "Tempo esgotado ou grupo cheio.{NEWLINE}Comunicação cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#10",
+      "source_sha256": "6affcfc18494c2332b6dba6b16c14b87bbeef96235be7c4a9b38aaa60f89c49d",
+      "text": "Aguardando comunicação.{NEWLINE}Espere um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#11",
+      "source_sha256": "c900265c7646c37cab5b86bcdf0946cefa43d23f35057a2f3998062e9a666ae4",
+      "text": "Salvando...{NEWLINE}Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0204#12",
+      "source_sha256": "b92e29ff9b269a504143f9c9957843a98354283b7c474aad7963152ac9f08e46",
+      "text": "Há um Ovo que não pode ser trocado.{NEWLINE}Comunicação cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

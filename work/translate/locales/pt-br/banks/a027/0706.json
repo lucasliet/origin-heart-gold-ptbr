@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 706,
+  "source_bank_sha256": "7b44965b915ac8c798b03a639ff687cd47b3386db8ad72270e7cda9084b3b212",
+  "strings": [
+    {
+      "ref": "a027/0706#0",
+      "source_sha256": "1232c860ce11486c94e772e264ed5dd42b6d57993d11b41d87e0f387d052efee",
+      "text": "Krise",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#1",
+      "source_sha256": "02d86e98f13992b5aed55dddd462bdc9e97bbca386ca84c7cb444e9f12606342",
+      "text": "Você se interessa por mim, não é?{SCROLL}Então vamos trocar telefones? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#2",
+      "source_sha256": "54d50a60b1041765a9c3580e2fc242a9a46bc09d564224b59fc8b32ed8a9ab77",
+      "text": "Pode me ligar quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#3",
+      "source_sha256": "1eac7cb5a98f96a76a748afd1f797154d8a8a49f21e77d58a1de92f5edb5d529",
+      "text": "Ah, é? Acho que foi impressão minha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#4",
+      "source_sha256": "d2f43befe52c1646c47e874271d722b97c7ccbce5daa17dcc35c0e209c544902",
+      "text": "Eu sabia! Você se interessa mesmo{NEWLINE}por mim!{SCROLL}Então vamos trocar telefones? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#5",
+      "source_sha256": "65cfac688e24acb6e06d6fd099f3a2fdc1ac2fdd705a699e30b1e6456d9f3fbb",
+      "text": "Que timidez! Veio até aqui perto e não{NEWLINE}tem coragem de falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#6",
+      "source_sha256": "0001e515710bf87ed2eaec921dac896183322d04423f30eff8168f2024d49422",
+      "text": "O meu {VAR:0100:10} se esforça muito.{SCROLL}De que tipo de Pokémon você mais gosta?{NEWLINE}Traga para eu ver qualquer dia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#7",
+      "source_sha256": "27546f60532469f56674246df317639e3f169a09048a7df07e802ca78bef6276",
+      "text": "Escute só! Ontem, batalhei contra{NEWLINE}um {VAR:0100:11}.{SCROLL}Perdi a hora de usar a Poção e quase{NEWLINE}levei a virada. Mas os meus Pokémon{CLEAR}se esforçaram tanto que ganhamos{CLEAR}por um triz!{SCROLL}Que emoção!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#8",
+      "source_sha256": "cebc5607c3b130756919f0e5a2fe2201d5c31bc8442a76174ea537e6d860fdd8",
+      "text": "Você guarda nas Caixas todos os{NEWLINE}Pokémon que captura?{SCROLL}Eu costumo soltar os meus.{SCROLL}Ah, sim! Outro dia, um {VAR:0100:11} fugiu{NEWLINE}de mim.{SCROLL}Que pena que me deu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#9",
+      "source_sha256": "306dec83dd2d2e8f3a4099cdaf56fbd2842cce2e2e4c579ee8e63770964b2359",
+      "text": "Ei, já não está com vontade de{NEWLINE}batalhar comigo?{SCROLL}Local: {VAR:0104:3}! Tem que{NEWLINE}vir, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#10",
+      "source_sha256": "95b201600c2e5c1efc1c2385c1a0dfe52e47cca89ca04a3f35dd5fc43ae4f59d",
+      "text": "Alô? Lembra do nosso combinado?{SCROLL}A gente vai batalhar! Local:{NEWLINE}{VAR:0104:3}! Venha logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0706#11",
+      "source_sha256": "eb951bdb7b1bec0e2ce62ff5a1aabe3ceb8116f7015cb52bdad60ad8a61e44ad",
+      "text": "Vir de minissaia ao parque foi uma{NEWLINE}péssima escolha.{SCROLL}A grama fica arranhando as{NEWLINE}minhas pernas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 101,
+  "source_bank_sha256": "89038507afdf2895b1b7e2d294ed27be7c9d4b4974e9b64913b5492e1f37ac17",
+  "strings": [
+    {
+      "ref": "a027/0101#0",
+      "source_sha256": "5cc89bffb2e9d334b6db20300887cfa0da1d1f0d32168a953caf33dbddfddae1",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}É a sua primeira vez aqui, não é? Por{NEWLINE}aqui, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#1",
+      "source_sha256": "b91c6bde62dc18fbe7ca5fe5eb150f770b52c7ec66170ed21e352336e5b4fc46",
+      "text": "Oh! Você tem um Gravador VS!{NEWLINE}Que ótimo!{SCROLL}Quem vem pela primeira vez ganha a{NEWLINE}versão da Fronteira de Batalha no{CLEAR}Gravador VS.{SCROLL}Deixe-me ver um instante.{SCROLL}Hmm, é só dar uma mexidinha aqui...!{SCROLL}Pronto! Tome!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#2",
+      "source_sha256": "ccd0708772728c3551404a5c3bac204afaa970dcbbe2c483eecd0f9e81b161b2",
+      "text": "O Gravador VS de {VAR:0103:0}{NEWLINE}foi atualizado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#3",
+      "source_sha256": "50f6275d9e87e81c3ffe236127bb3291d4937fc332137d614838f99d523266e9",
+      "text": "As instalações da Fronteira de{NEWLINE}Batalha são explicadas por{CLEAR}outros funcionários.{SCROLL}Eu respondo às perguntas gerais.{SCROLL}Quer perguntar alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#4",
+      "source_sha256": "bbe4549b20017939a4616625dbeba8fb4d295f7d69689b13ad429db619b501f6",
+      "text": "Sobre qual assunto devo explicar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#5",
+      "source_sha256": "6b4d3b2fb3cf1095c9f66cd298369e79e0e7e794293d5ebbcf3734c096292705",
+      "text": "A Fronteira de Batalha tem{NEWLINE}cinco instalações.{SCROLL}A Torre de Batalha, onde você{NEWLINE}enfrenta sete equipes de Treinadores{CLEAR}em sequência.{SCROLL}O Palco de Batalha, onde os seus{NEWLINE}Pokémon deixam os seus recordes.{SCROLL}A Fábrica de Batalha, onde você luta{NEWLINE}com Pokémon alugados.{SCROLL}O Castelo de Batalha, que você{NEWLINE}conquista com os pontos que{CLEAR}for juntando.{SCROLL}E a Roleta de Batalha, onde{NEWLINE}acontecem reviravoltas de todo tipo,{CLEAR}conforme a situação.{SCROLL}Uma delas com certeza vai{NEWLINE}agradar você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#6",
+      "source_sha256": "6823c078311fd43c5ca73ff06df81974ce04184b65757d67ab8b8a925360e5a3",
+      "text": "As batalhas das cinco instalações{NEWLINE}da Fronteira de Batalha seguem{CLEAR}regras especiais.{SCROLL}Antes de tudo, não há pontos de Exp.{SCROLL}Por isso, os Pokémon não sobem de{NEWLINE}nível, por mais que batalhem.{SCROLL}Na regra de nível 50, os Pokémon acima{NEWLINE}do Nv. 50 têm as habilidades ajustadas{CLEAR}para esse nível.{SCROLL}Os que estão abaixo do Nv. 50 mantêm o{NEWLINE}nível que têm.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#7",
+      "source_sha256": "ee12e079eeec03ef7ffe59ba041c4ad35eaabc01dcc304a3200ee1d03ed72691",
+      "text": "Pontos de Batalha... ou BP, como todo{NEWLINE}mundo chama.{SCROLL}Os BP são pontos que podem ser usados{NEWLINE}dentro da Fronteira de Batalha.{SCROLL}Você os ganha ao cumprir certas{NEWLINE}condições em cada instalação.{SCROLL}Os BP podem ser trocados por prêmios{NEWLINE}no Balcão de Troca de Pontos da{CLEAR}Fronteira de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#8",
+      "source_sha256": "ae1f67e3aa86d0cb72205824eea5e8d692474d562b215374bb0ab07e042ea4be",
+      "text": "O Balcão de Troca de Pontos fica{NEWLINE}logo adiante, passando por aqui. É{CLEAR}uma tenda.{SCROLL}Lá você troca os seus BP por todo tipo{NEWLINE}de prêmio. Aproveite bem!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#9",
+      "source_sha256": "632379333b96a9038c117f422e16abf1ebe582016888b86d48401a7cceec5787",
+      "text": "Há uma tela de Resultados perto{NEWLINE}da recepção de cada instalação{CLEAR}da Fronteira.{SCROLL}Ela mostra os seus últimos resultados e{NEWLINE}os seus melhores recordes até agora.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#10",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#11",
+      "source_sha256": "bab8f569bb408d6d7ae75367f20ea0049e4f763c6e29eaa4e84e68306840d3f0",
+      "text": "FRONTEIRA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#12",
+      "source_sha256": "4725f0731e9f535361f244764bea885ee8fe7c2221d6156b424dd5d4c11f6e91",
+      "text": "PONTOS DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#13",
+      "source_sha256": "3a0d200f2844a1b8ae85d2b68c4426e073f8a960c98861eeb3764457e608637d",
+      "text": "BALCÃO DE TROCA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#14",
+      "source_sha256": "bf3f48427cf3f7e340ae30cb2960575219a25b2bcba4120148c270cd070aaeb7",
+      "text": "RESULTADOS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#15",
+      "source_sha256": "c7b24e7997e96eaa17a73b054f63dab3bf3ce8e38b2e1ab1d87a68cca5d09f4a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#16",
+      "source_sha256": "d6aefc13c6967033c1c192d5be763321bcb9ed474bd81c8fcea9f9d21c974b94",
+      "text": "REGRAS BÁSICAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#17",
+      "source_sha256": "1851a125bbd0762fd96911d85d6ef5868659a76de5508474a16acadffb866444",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}Quer que eu explique como funciona a{NEWLINE}Torre de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#18",
+      "source_sha256": "d22f4a0f98b38e92def9a283c93e083be939dd7eab94731e52f1dfb3621d9f89",
+      "text": "A Torre de Batalha é a construção em{NEWLINE}frente, logo que se entra na Fronteira{CLEAR}de Batalha.{SCROLL}Lá você enfrenta um Treinador atrás do{NEWLINE}outro com vários Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#19",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#20",
+      "source_sha256": "2fb6a874d47d935a80a4e68bcb00046dd6e178c9e017c3a2b51152d4f355ae93",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}Quer que eu explique como funciona a{NEWLINE}Fábrica de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#21",
+      "source_sha256": "1e935f0df8e4ddce345159046830df35bb54181f3a35b5b95d56b9a27c9c4691",
+      "text": "A Fábrica de Batalha é a construção à{NEWLINE}frente, à direita de quem entra na{CLEAR}Fronteira de Batalha.{SCROLL}Lá você enfrenta um oponente atrás do{NEWLINE}outro com Pokémon alugados.{SCROLL}Quando vence, pode trocar um dos seus{NEWLINE}Pokémon por um do oponente.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#22",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#23",
+      "source_sha256": "a53776a2451800a1c3c542fd3f8390ea42c2d5e93908706b68bfcea7d8d8580f",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}Quer que eu explique como funciona o{NEWLINE}Palco de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#24",
+      "source_sha256": "53dea8088729266e5c5e00b476845b34050ab36dff62f17b38e3035eb12020dd",
+      "text": "O Palco de Batalha é a construção à{NEWLINE}frente, à esquerda de quem entra na{CLEAR}Fronteira de Batalha.{SCROLL}Lá você usa um Pokémon de que gosta em{NEWLINE}batalhas de um contra um.{SCROLL}Veja até que batalha consegue chegar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#25",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#26",
+      "source_sha256": "2c7405aa3df817b9414301a749e36fdae675cfb40dc041dc4871a0908b10aa3c",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}Quer que eu explique como funciona o{NEWLINE}Castelo de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#27",
+      "source_sha256": "d212b521fdf9188fd16c9a6792df07eb6c2bdd1592bd02658a2071e61e6ec982",
+      "text": "O Castelo de Batalha é a construção ao{NEWLINE}fundo, à esquerda de quem entra na{CLEAR}Fronteira de Batalha.{SCROLL}Lá, com os Pontos do Castelo que ganha{NEWLINE}ao vencer...{SCROLL}...você cura os seus Pokémon e{NEWLINE}aluga itens e frutas, para{CLEAR}continuar enfrentando um oponente{CLEAR}atrás do outro.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#28",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#29",
+      "source_sha256": "d21ec004bf61cb9c8b0d1b1b9ca9158687dab37676455ad6259554d16f66eaea",
+      "text": "Boas-vindas à Fronteira de Batalha!{SCROLL}Quer que eu explique como funciona a{NEWLINE}Roleta de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#30",
+      "source_sha256": "2e32bd8ab4b60cb3465fcc189dbc1c0493c2655885cacd5af1e0cb5c6f4b0bb5",
+      "text": "A Roleta de Batalha é a construção ao{NEWLINE}fundo, à direita de quem entra na{CLEAR}Fronteira de Batalha.{SCROLL}Lá, uma roleta gira antes de{NEWLINE}cada batalha!{SCROLL}Às vezes ela ajuda, às vezes{NEWLINE}atrapalha... e às vezes você{CLEAR}até avança direto. Até onde{CLEAR}consegue chegar, lidando com{CLEAR}tudo o que aparecer?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#31",
+      "source_sha256": "ff02048b5ad7daaa9bae3088b16bde4c8420dd00b0cebf76a2de7926d08a811e",
+      "text": "Divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#32",
+      "source_sha256": "3242044c97161295ecada3a422f012cfa531b26b0f5f780ab6b9c9ff569fddf0",
+      "text": "A Fronteira de Batalha fica logo{NEWLINE}adiante! Já me aventurei pelo mundo{CLEAR}inteiro, mas é a primeira vez que sinto{CLEAR}uma empolgação destas!{SCROLL}Que tipo de Treinadores e de batalhas{NEWLINE}será que esperam por mim?{SCROLL}É um desafio cheio de surpresas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#33",
+      "source_sha256": "6de1cee985109f199f2815169af8d0a38deda1556e194c60a49ba3874905db0f",
+      "text": "As cinco instalações da Fronteira{NEWLINE}de Batalha...{SCROLL}A Torre e a Fábrica...{SCROLL}O Palco, o Castelo, a Roleta...{SCROLL}Todas existem para levar os Treinadores{NEWLINE}a forjar poder e técnica.{SCROLL}Poder, é claro, quer dizer força!{NEWLINE}Técnica quer dizer habilidade!{SCROLL}Ohh! Que resumo certeiro da essência{NEWLINE}das batalhas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#34",
+      "source_sha256": "8eff4ef16580b6f5139acf8f2bc03909638881aa8c80b8eb83734eb6a7bcad69",
+      "text": "O Gravador VS é uma maravilha!{SCROLL}É só ver o Registro da Fronteira para{NEWLINE}saber quantos BP você tem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#35",
+      "source_sha256": "d12f151f71165bddc136dfcc4949311d2ab4b71ce93564dc682078e419831648",
+      "text": "O meu sonho é gravar no Gravador VS{NEWLINE}uma batalha contra o Palmer, da Torre{CLEAR}de Batalha.{SCROLL}Mas...{SCROLL}esqueci o Gravador VS em casa...{NEWLINE}Que tragédia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0101#36",
+      "source_sha256": "074a1deb0ba48ddaae049e35373a3d026b8f932e5ad6b4d29398e0ed02f4ba58",
+      "text": "É a sua primeira vez na Fronteira de{NEWLINE}Batalha? Sem um Gravador VS, isto aqui{CLEAR}fica muito inconveniente.{SCROLL}Para você também aproveitar a{NEWLINE}Fronteira de Batalha, tome este{CLEAR}Gravador VS!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

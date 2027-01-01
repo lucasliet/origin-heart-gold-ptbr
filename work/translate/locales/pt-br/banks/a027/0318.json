@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 318,
+  "source_bank_sha256": "110d561c126d289c2fd2074588c09b462e6df9c53d111686beac654f360a7692",
+  "strings": [
+    {
+      "ref": "a027/0318#0",
+      "source_sha256": "deaa4bd210db38e8b246774b00fca42576ce9cae7e0a89879109bf7a295db865",
+      "text": "Siga para o sul, até a Floresta de{NEWLINE}Viridian, e será como entrar em um{CLEAR}labirinto de árvores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#1",
+      "source_sha256": "8b18bd4fa2ee33896b99632486efca26cce2ad197c5bab4e3085c3872f7800e6",
+      "text": "Siga para o norte, rumo ao Monte{NEWLINE}Moon, e será como receber o abraço{CLEAR}das montanhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#2",
+      "source_sha256": "ef29f03745b4bf320da5da99bd964297bf263090dee596d4f3c57b64c1783c7b",
+      "text": "Estudei a fundo os hábitos alimentares{NEWLINE}dos Pokémon do tipo Inseto na Floresta{CLEAR}de Viridian.{SCROLL}A partir do jeito que eles comem, criei{NEWLINE}um golpe Pokémon: Picada.{SCROLL}Se você tiver um Pokémon que queira{NEWLINE}aprender, é só me dar uma Bola{CLEAR}Repetição que eu ensino.{SCROLL}E aí, quer aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#3",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#4",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me ver{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#5",
+      "source_sha256": "53034dfa4f8203bfd04712b8517a18e64d3e1b3e22e82f0af7e9d4a7b8e5f897",
+      "text": "Você não tem uma Bola Repetição. Volte{NEWLINE}quando tiver uma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#6",
+      "source_sha256": "74a778a6dde4d8f1a41778a73df37ee970e6c66b1aec5abcfc78ac635921cbc3",
+      "text": "Sinto muito... Este Pokémon não{NEWLINE}consegue aprender Picada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#7",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#8",
+      "source_sha256": "032b5ad36140bf83c598387009c19a368be9e42ebaccfa7bacf8dd38286da3b4",
+      "text": "{VAR:0100:0} já sabe Picada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#9",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#10",
+      "source_sha256": "84837b4c209510b3ef113843e0cb2ae282544f32ce22b3eb0168eeecbbe47362",
+      "text": "{VAR:0101:0} aprendeu Picada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#11",
+      "source_sha256": "a02515d2a0e2c34cbd8a9b298536e1c8439cdc02870077f4ed407e3a1b63a22b",
+      "text": "Pronto! {VAR:0100:0} aprendeu Picada!{SCROLL}Como combinado, vou ficar com 1{NEWLINE}Bola Repetição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#12",
+      "source_sha256": "0645a33a8944d66e3204e6ca63cc55d48dc5d2b9b6fc557f1f27ae4746232416",
+      "text": "{VAR:0101:0} quer aprender o novo{NEWLINE}golpe Picada...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Picada?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#13",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "O golpe {VAR:0106:1} será{NEWLINE}esquecido. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#14",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#15",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu completamente{NEWLINE}como usar {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#16",
+      "source_sha256": "84837b4c209510b3ef113843e0cb2ae282544f32ce22b3eb0168eeecbbe47362",
+      "text": "{VAR:0101:0} aprendeu Picada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#17",
+      "source_sha256": "858686f8a1c768596f39600bb8d2d3b401ae202cea46b2a72d2095172c730f19",
+      "text": "Desistir de ensinar Picada? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#18",
+      "source_sha256": "1611c64b3664f98830191af0e024fbde8351333e7f09c8a7691bc2900d5d8f4f",
+      "text": "Você já capturou um Pidgeotto?{SCROLL}A primeira Habilidade do Pidgeotto é{NEWLINE}Asas de Vendaval. Com ela, o Pidgeotto{CLEAR}usa qualquer golpe do tipo Voador antes{CLEAR}do adversário!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0318#19",
+      "source_sha256": "ae6c785509e8c6a6c30692c3643c8a919b5071910cd20c555f847996634f66e4",
+      "text": "Pidgeotto: Pi-Pi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

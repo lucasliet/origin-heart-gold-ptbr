@@ -1,0 +1,2253 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 126,
+  "source_bank_sha256": "4afece3b33f45a3cad3fa5d4ef3612e1ba4df7a68ad9ac19c0118d4d9ada403c",
+  "strings": [
+    {
+      "ref": "a027/0126#0",
+      "source_sha256": "347c5703414826e197b3e844083e759ef482c4bedbc166bba5d14a5813c2a2eb",
+      "text": "É você o membro da equipe aqui? Me diga{NEWLINE}a senha, rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#1",
+      "source_sha256": "149cce26b6835af5c2c0266313c7116d3f2a5ba0649a6556de4bbb37eed5bb20",
+      "text": "Já batalhei com tanta gente e ainda não{NEWLINE}achei o membro da equipe.{SCROLL}Não me diga que não tem nenhum{NEWLINE}aqui dentro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#2",
+      "source_sha256": "c500965b78915bcf851210c84d1357d7f45189c4d96840186d545d606b67f470",
+      "text": "Cof, cof...{SCROLL}Uau! Há vestígios de ruínas antigas na{NEWLINE}Estrada da Vitória!{SCROLL}Não me atrapalhe enquanto eu{NEWLINE}os estudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#3",
+      "source_sha256": "fd70196c25ece961ef2421124295ce46bf4867cfdc53d2da63c79603d287e0da",
+      "text": "Ah, perdi para você de novo, {VAR:0103:0}.{SCROLL}O quê, não reconheceu a minha voz? Sou{NEWLINE}eu! A Janine!{SCROLL}Janine: Hi-hi, na verdade, sou o{NEWLINE}membro da Liga Pokémon escondido{CLEAR}entre os competidores.{SCROLL}No começo, este trabalho era para o{NEWLINE}meu pai.{SCROLL}Mas a Liga achou que, com ele, pouca{NEWLINE}gente passaria na classificatória.{SCROLL}Então passaram para mim!{SCROLL}Janine: Já que você me venceu, tenho{NEWLINE}que dizer a senha.{SCROLL}A sua senha é 570819. Vá logo confirmar{NEWLINE}com a equipe na saída.{SCROLL}Janine: Preciso continuar fingindo ser{NEWLINE}competidora, então não conte a ninguém,{CLEAR}está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#4",
+      "source_sha256": "b4a1fbee16eb5b7005fdb9f32cc7db7cc39fc080523b34fc376b2ae16087eb9d",
+      "text": "Janine: {VAR:0103:0}, só fale comigo se for{NEWLINE}preciso. Estou trabalhando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#5",
+      "source_sha256": "c76c7427d59158f49aff1b27575851fa2a52ca701508e0c2e06858b21ef5309a",
+      "text": "Misty: {VAR:0103:0}, ainda não faço ideia de{NEWLINE}quem é o membro da equipe.{SCROLL}A Green até me deu uma dica agora{NEWLINE}há pouco:{SCROLL}“Só porque você já viu alguém não quer{NEWLINE}dizer que seja quem você viu.”{SCROLL}Misty: Mas o que será que isso{NEWLINE}quer dizer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#6",
+      "source_sha256": "c97255d4580f716d0ea2122cbc1852cc1619134556b339f244158df959a31eac",
+      "text": "Misty: {VAR:0103:0}, ainda não faço ideia de{NEWLINE}quem é o membro da equipe.{SCROLL}O Red até me deu uma dica agora{NEWLINE}há pouco:{SCROLL}“Só porque você já viu alguém não quer{NEWLINE}dizer que seja quem você viu.”{SCROLL}Misty: Mas o que será que isso{NEWLINE}quer dizer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#7",
+      "source_sha256": "4f1b9cd657c0c35a0bc4bdd232138a0c2843caf975124f5003a4ddc7643ba198",
+      "text": "Misty: Será que “alguém que você já viu”{NEWLINE}são os adversários que já enfrentei?{SCROLL}Será que devo batalhar com eles{NEWLINE}de novo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#8",
+      "source_sha256": "a635fab34320b64387ea58d7364f7df3ee9217e58d5b086cd60f07d1493a2aae",
+      "text": "Starmie: Sta-mi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#9",
+      "source_sha256": "62f8ba9e6dd262ad847968a3173684f6f69920a2e9ae4c0768da8f6ef5e409e9",
+      "text": "Está me encarando? Isso quer dizer...{NEWLINE}que você quer batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#10",
+      "source_sha256": "92949fe8c34991508fdf5c7898072ab94dd77c15c52b9d989ac32a95bfa2ff18",
+      "text": "Já perdi a esperança de passar{NEWLINE}na classificatória.{SCROLL}Agora só quero testar os meus{NEWLINE}limites e ver quanto aguento na{CLEAR}Estrada da Vitória.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#11",
+      "source_sha256": "8099986c13fea73cd1f8a0f821715ec4a5f4d016e3170183cc5a1e5d9858ce93",
+      "text": "Hi-hi! Você veio porque sentiu o{NEWLINE}meu perfume?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#12",
+      "source_sha256": "1d2566cc57599e070330dfaed407ab854a600dcab29c7536cdb25bd3a17f70be",
+      "text": "Eusine: Oh? Você veio treinar aqui lá de{NEWLINE}Kanto? Já ouviu a lenda de Suicune?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#13",
+      "source_sha256": "7f5539e19b4897ce85adae8beac39a0557ee3f23527606038526579e26a92ae2",
+      "text": "Eusine: Ai, ai... Não acho um jeito de{NEWLINE}quebrar o selo de Suicune, nem acho{CLEAR}a senha.{SCROLL}Parece que ainda tenho um longo caminho{NEWLINE}pela frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#14",
+      "source_sha256": "e4533c7dace7aa536c4d5fc6846cf6d2c876e8a64790ede83815db985964e35e",
+      "text": "Eu cuspo o álcool que tenho na boca no{NEWLINE}meu número de cuspir fogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#15",
+      "source_sha256": "12791d8e8f3cb742e0a17229ec77379d9e3f49ebbc96f5786de992558e3ee8be",
+      "text": "He-he. Para gente que vive lidando com{NEWLINE}álcool, falar uma bobagem de bêbado de{CLEAR}vez em quando é natural.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#16",
+      "source_sha256": "283dfaa40f3fb5ebdf98f30e34111fc9f6c947023fc5e67b74eb40cb0aa4f121",
+      "text": "He-he! Contemple o meu Estilo Fogo:{NEWLINE}Jutsu Bola de Fogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#17",
+      "source_sha256": "3700379bce529c5f0ea662c7f2363269f698d95c7bcc53b02b20178bbe130543",
+      "text": "Hmm... Aqui tem duas aberturas. Qual{NEWLINE}será que pego?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#18",
+      "source_sha256": "701aa04d6580f1c3de6e83dfb61f69215bea89ed5313c2caa8083b1080e828d6",
+      "text": "Quando não dá para decidir, só resta{NEWLINE}confiar na intuição feminina.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#19",
+      "source_sha256": "fae6659074c1451f78051d8e12d66194ecccb0f7c76e21b1cdbf8ca5fc647616",
+      "text": "É a primeira vez que uso um vestido{NEWLINE}branco esvoaçante assim. Ficou bonito?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#20",
+      "source_sha256": "97781400c03807da944f0ea3a2dada0c0e83c469b84ffafc897b8bbfa434c6c3",
+      "text": "Gallade: Gaaa-lad!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#21",
+      "source_sha256": "8467ee3907096452d03158daffb271aac9a6122032d861487f4c22daf007a722",
+      "text": "Tyranitar: Tyyy-ran!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#22",
+      "source_sha256": "140e69e1dbecec7943c2ed06e0f8401a573bd0c98846ea6d7aa6f0e276fb02aa",
+      "text": "Yuri: Estou procurando há séculos e{NEWLINE}ainda não achei o membro da equipe.{SCROLL}Não me diga que é você, {VAR:0103:0}?{SCROLL}Yuri: Ha-ha, brincadeira. Mesmo que{NEWLINE}fosse, eu não conseguiria vencer você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#23",
+      "source_sha256": "a3326deeeaf9fb1cdd4ebdf7905092dc02b1166f39f56644134fc7d6adb9ebb4",
+      "text": "Este velho aceita qualquer{NEWLINE}jovem desafiante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#24",
+      "source_sha256": "5277f37e95f3efa325f83be6bc1e7237be2b7d690aad05c00d9346b5355089f9",
+      "text": "Um velho guerreiro no crepúsculo da{NEWLINE}vida ainda tem coração de herói!{SCROLL}Nem que eu queime o que me resta de{NEWLINE}vida, vou passar nesta classificatória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#25",
+      "source_sha256": "6c2f4428646c0bcddf51ddca5aa8abf2e9174b0e5e2fb5b2e36c6b871d38fbaf",
+      "text": "Se você chegou até aqui, é porque já{NEWLINE}tem a senha? Não acredito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#26",
+      "source_sha256": "38e203027ef0597aa12756a1e38c92228e105a4d5e93f8a57e2777a20b6f2ea1",
+      "text": "Você ainda não sabe a sua senha, não é?{SCROLL}Quem nem sabe a senha não merece falar{NEWLINE}com a gente.{SCROLL}Some daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#27",
+      "source_sha256": "ffab5e168d98ae1caf8744f583561367110bf7f8763b1aab0b9246c606a6b9d4",
+      "text": "Já que você me venceu, vou dizer{NEWLINE}a senha.{SCROLL}A sua senha é “Ilusória”.{SCROLL}Vá dizê-la à equipe na saída da caverna!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#28",
+      "source_sha256": "53877318e839db9c793a9a33cb4ab2fbcc6b415befc7c55680368131abad7b5e",
+      "text": "Oh? Quer passar por nós? Então já sabe{NEWLINE}a senha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#29",
+      "source_sha256": "4ce0a1ff1f79ef6f860153fae8ea7ac11275fa02143c929012f2ad4aa0eb69d7",
+      "text": "{VAR:0103:0}: Claro! A minha senha{NEWLINE}é “Ilusória”.{SCROLL}Por favor, abram caminho. Preciso{NEWLINE}confirmar a minha senha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#30",
+      "source_sha256": "34ad70a5215998df24400996ef98cc7c9d5ebadc9ee4099ead60a6a8566eeea6",
+      "text": "{VAR:0103:0}: Claro! A minha senha{NEWLINE}é “Ilusória”.{SCROLL}Agora saiam da frente. Não me impeçam{NEWLINE}de confirmar a minha senha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#31",
+      "source_sha256": "65d2d4bc2df1f8c1515f6a7627fabb2bcf682603c181a8f16b9e390026640f58",
+      "text": "Ha-ha-ha-ha! É essa a sua senha?{SCROLL}Aquele bêbado imprestável inventou uma{NEWLINE}bobagem, e você acreditou mesmo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#32",
+      "source_sha256": "9fbd7804d5177383738d01e2ee35a911040d8e3703cdb2769204573716374a1e",
+      "text": "Oh? Pela sua cara, você já sabe a{NEWLINE}senha verdadeira.{SCROLL}Mas, se quiser confirmá-la na saída, vai{NEWLINE}ter que nos vencer primeiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#33",
+      "source_sha256": "403fbde5529dc5754c780df2b237599765e5069109bcec6d3d53f04a4998703d",
+      "text": "{VAR:0103:0}: Este é outro teste da{NEWLINE}Liga Pokémon para os competidores?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#34",
+      "source_sha256": "f75beb4dc87053840f14c0f0686fe82388edd4c6b66fd233202a55ec2c267743",
+      "text": "Não, não, não. Só queremos eliminar logo{NEWLINE}alguns rivais ameaçadores, mais nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#35",
+      "source_sha256": "080fe4541280c5f194a8af9859e14a2d45984a9b75466690186240e8140c082e",
+      "text": "Droga... Perdemos...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#36",
+      "source_sha256": "83bcbd5d287e11e655e19419cd3e774d56b69fc8eadc12035dbd82cb3363c0c4",
+      "text": "Depois de perder para você, não tenho{NEWLINE}nada a dizer. Pode passar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#37",
+      "source_sha256": "5375e28c2d10988fd952c10d9deae430b6a0989ee3a5fa1858e7fe2909fea8f2",
+      "text": "Olá. Se deseja passar por aqui, informe{NEWLINE}primeiro a sua senha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#38",
+      "source_sha256": "d1d96cff5df49fdaed182a09c46b4a7d5b23ca5da050fcad36732eff9d2ee6c2",
+      "text": "{VAR:0103:0}: A minha senha é 570819.{NEWLINE}Está certa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#39",
+      "source_sha256": "4b71c32ef11773298aa628bd7d9f182187ad8f5030af34a6ce3ab7c37b1ce47a",
+      "text": "Parabéns por passar na classificatória{NEWLINE}da Liga Índigo deste ano!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#40",
+      "source_sha256": "7c50dadb85d7e0e53e69568b641338e73bdd8f9d632f4854ab7f9e78e2b0f66d",
+      "text": "Saia por aqui, por favor. Boa sorte no{NEWLINE}torneio principal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#41",
+      "source_sha256": "70f6476304104d4fd639ab78ae5d055daad406d2c6218720f629664f7a1b7841",
+      "text": "Silver: Feraligatr, Presa de Gelo!{NEWLINE}Força total!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#42",
+      "source_sha256": "f87a2a3fad3b3c649c3a51d3a0671fee509eefbbf2d6b088dc788495a3d2aa89",
+      "text": "Feraligatr: Feeee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#43",
+      "source_sha256": "7eef4aef55122fe047bff2419ca13cbac2c68edc86207071c7b54a9f9f29437a",
+      "text": "Carnivine: Caaaa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#44",
+      "source_sha256": "065def95c7e305de97bf2771a88b44ab99db5c57b0d1ffc6ba6e5bff7ca0b632",
+      "text": "Ah... O meu trunfo, Carnivine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#45",
+      "source_sha256": "0fd75f1bf0834936561e883652ec449ef2a76c6657f5f91d5cd056c769d8c1cf",
+      "text": "Silver: Você tinha a vantagem de tipo o{NEWLINE}tempo todo, e é só isso que sabe fazer?{SCROLL}A Equipe Rocket está mesmo cheia{NEWLINE}de lixo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#46",
+      "source_sha256": "0ff3fc9e9a98ba7d271457e67df64bd7d2b32135c56d2751c97e7d6108fc7d30",
+      "text": "Pare de se achar o tal! O Chefe Giovanni{NEWLINE}não vai deixar isso barato!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#47",
+      "source_sha256": "918bb1c6aeb312c09b86ba61eba6f02e136ee29da3dec7a39864243745b8b80a",
+      "text": "Silver: Pai...{SCROLL}Silver: Eu vou impedir você, custe o{NEWLINE}que custar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#48",
+      "source_sha256": "2b4b94bc48b7fafea0b7c8a99a112b6f51d7effce6ad11fd02c3d58eae1d14d6",
+      "text": "Giovanni: Você quer me impedir? Parece{NEWLINE}que o deixei solto por tempo demais{CLEAR}nestes últimos anos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#49",
+      "source_sha256": "484659e1a34a55f1a93693519ce3eea1ac1b5066d487fe06c16f049ba50b61e2",
+      "text": "Silver: Pai!? De onde você surgiu{NEWLINE}de repente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#50",
+      "source_sha256": "0a8176ed78971e7a9d64810f8cc5c614573b2a10eda752d43ec3145f6296fbc5",
+      "text": "Giovanni: Sou um clone, criado pelo{NEWLINE}poder de Arceus.{SCROLL}Pare de pensar em resistir à{NEWLINE}Equipe Rocket.{SCROLL}Volte comigo ao prédio da sede da Liga,{NEWLINE}como um bom menino.{SCROLL}Torne-se uma força que protege os{NEWLINE}frutos da vitória da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#51",
+      "source_sha256": "11fd4675867d3bd04b2ad0fa7d8dc4c0a0ddd9fc124b31a6b446513d949c3c98",
+      "text": "Silver: Um mero clone acha que pode{NEWLINE}mandar em mim? Ridículo.{SCROLL}Diga ao meu pai de verdade para vir{NEWLINE}falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#52",
+      "source_sha256": "666bf10beb3eab240314452777cb29a323ebea9dbbef96f6390bcd926219c396",
+      "text": "Giovanni: O clone e o original partilham{NEWLINE}uma só vontade. Eu sou o seu pai.{SCROLL}Se insiste em se opor a mim, não terei{NEWLINE}escolha a não ser levá-lo à força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#53",
+      "source_sha256": "bad4a852548d59845994c831d759ac67f01cf5e992d89f6feec69122c1d57af3",
+      "text": "Silver: Vamos ver se consegue!{NEWLINE}Feraligatr, Aqua Jato!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#54",
+      "source_sha256": "fead74be5e25e762801eb6fa28cc84eadd55e91ce63b16606099f24b55f3def4",
+      "text": "Arceus: Aaaaaa-ceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#55",
+      "source_sha256": "b1c9e848bd3a26eaaa63a6eae073aa065bc06cd996088f45f725ee98f1af97c8",
+      "text": "Silver: Esse é o Pokémon{NEWLINE}lendário Arceus!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#56",
+      "source_sha256": "62bb7f1272356734533cf8f5160b2bc08b1106489bfba229101b5f51d4b3471f",
+      "text": "Giovanni: Diante de Arceus, onisciente e{NEWLINE}onipotente, nenhum Pokémon merece{CLEAR}sequer atenção.{SCROLL}Destrua o Feraligatr!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#57",
+      "source_sha256": "c40511cb011251a817ebae8fb4212599b58a16383b42f17eccab5b78808b0a47",
+      "text": "Silver: Feraligatr!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#58",
+      "source_sha256": "ef1e833a2366a58402b53d79554e4d6932b38098825490755a036342c2a8afb3",
+      "text": "Giovanni: O Feraligatr é o seu Pokémon{NEWLINE}mais forte, não é?{SCROLL}Agora que viu o seu trunfo esmagado com{NEWLINE}tanta facilidade, ainda quer resistir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#59",
+      "source_sha256": "eb926c16f37931e01f991ec84642da65397883de66ad79c0476e6e2f41025825",
+      "text": "Silver: Tsc. Você não é o único com um{NEWLINE}Pokémon lendário!{SCROLL}É a sua vez, Entei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#60",
+      "source_sha256": "a43a297476298ef0c4d62251e56a6531cecd4acb68443394ec5da4c3097fd180",
+      "text": "Entei: Eeeee-te!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#61",
+      "source_sha256": "2f3f3358d0c231020431aedfa44d7097011352da1a4ef151ee690fb0d31370e9",
+      "text": "Giovanni: Então Entei está nas suas{NEWLINE}mãos. É mesmo meu filho. Tem lá os{CLEAR}seus truques.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#62",
+      "source_sha256": "fd7ddb332eba8aa8c93205082950f9b0f9ebe4e94e7332774bb51c5937dd093e",
+      "text": "Silver: Você nem sabia que eu tinha o{NEWLINE}Entei. Pelo jeito, não é tão onisciente{CLEAR}nem onipotente assim.{SCROLL}Vai, Entei! Fogo Sagrado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#63",
+      "source_sha256": "36d68168a4b7f940e03ddf788f88afda6e1b4f5e8d118ccaba271126fdde28b4",
+      "text": "Entei: Eeeee...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#64",
+      "source_sha256": "b5b9a2db712278128c0f3441e356e646b3a43b6ee392da83431daa9ec1740b0c",
+      "text": "Silver: Entei! Você está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#65",
+      "source_sha256": "6e278c55d40a954b4d5260aaf7f8fd1f04984e4afeb4b1ca4deffdcb3b29babd",
+      "text": "Giovanni: Não desperdice o seu{NEWLINE}esforço. Até entre os Pokémon{CLEAR}lendários há hierarquia.{SCROLL}Diante de Arceus, Entei não passa de{NEWLINE}mercadoria de segunda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#66",
+      "source_sha256": "68be354943e922df6e6c108840b733e644a40716620d508f34e214389df29193",
+      "text": "Silver: Desde pequeno, você me ensinou{NEWLINE}que só os mais fortes sobrevivem e que{CLEAR}quem manda é o forte.{SCROLL}Mas só depois de viajar por conta{NEWLINE}própria eu entendi...{SCROLL}Que todo Pokémon tem inteligência,{NEWLINE}sentimentos e dignidade.{SCROLL}Se nem isso você entende, pai, não{NEWLINE}merece ser chamado de o Treinador{CLEAR}mais forte!{SCROLL}Silver: Mesmo que eu morra lutando aqui{NEWLINE}hoje, nunca vou me curvar a você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#67",
+      "source_sha256": "badb8655436dde86d26074b706dbce2bdcae771bf47b772daf4d24598dc307a8",
+      "text": "{VAR:0103:0}: Não faça nenhuma{NEWLINE}loucura, Silver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#68",
+      "source_sha256": "24840cf9c090717e7a1b6f3762e14a23a6e4df4a138e9f26faae48dba2824d5c",
+      "text": "Silver: Quem lidera a Liga?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#69",
+      "source_sha256": "031637da34c0b32b043a3b82bba425a586cc5d12d41e1d1a35130c53a14b629b",
+      "text": "Giovanni: Que rosto familiar.{SCROLL}O meu filho está rebelde assim... Em boa{NEWLINE}parte graças a você, imagino?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#70",
+      "source_sha256": "4c31c8ec960363a4a4c8a4101f6612251316a09d711e6f788448e241268b352c",
+      "text": "{VAR:0103:0}: Você só acha o Silver rebelde{NEWLINE}porque ele não é como você.{SCROLL}O coração dele é justo e bom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#71",
+      "source_sha256": "b1d6b9b09482f959283896d3eccb9c3fdd6e5b9d7b4c42861d4a420cb3b72133",
+      "text": "Giovanni: Eu detenho o maior dos{NEWLINE}poderes, portanto só eu tenho o direito{CLEAR}de definir a “justiça”.{SCROLL}Logo, a existência de gente como vocês{NEWLINE}é, sem exceção, o “mal”.{SCROLL}Giovanni: Vá, Arceus! Faça justiça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#72",
+      "source_sha256": "f682ad4b185271ace44b680d9dc285fa220b3d7c9524b292faeef3972aacc967",
+      "text": "Giovanni: Eu não esperava menos do{NEWLINE}meu maior inimigo... E pensar que{CLEAR}você derrotou os clones de Arceus e{CLEAR}de mim...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#73",
+      "source_sha256": "281a04bcc50de439fa49f8976b8c62399b43e90a266a1796a455497b0e59ac7a",
+      "text": "Silver: Você venceu até um Arceus{NEWLINE}tão forte?!{SCROLL}Ai, ai... Acho que ainda me falta muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#74",
+      "source_sha256": "31291b60b993c50888258a3e25b208d479ed36a567701b1c7fd7ba0e5a0cdd86",
+      "text": "{VAR:0103:0}: Você se manteve fiel à justiça{NEWLINE}do seu coração e veio até aqui desafiar{CLEAR}o seu pai.{SCROLL}Só isso já é uma enorme conquista{NEWLINE}para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#75",
+      "source_sha256": "d27a4efde806fa4def82fd17c16df1f13198081f945d5ab35066f919d28235eb",
+      "text": "Silver: Valeu por tentar me animar.{SCROLL}Mas a verdade é que os meus dois{NEWLINE}principais Pokémon estão feridos.{SCROLL}E, até agora, sem falar do meu pai,{NEWLINE}não venci nem um Executivo da{CLEAR}Equipe Rocket...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#76",
+      "source_sha256": "dc86b492aa14bf1649783d4f72a30c89172c45964456953dc938b858610d3d46",
+      "text": "{VAR:0103:0}: Não desanime. Derrotar a{NEWLINE}Equipe Rocket de vez nunca seria fácil.{SCROLL}Vencer esta guerra inteira exige o{NEWLINE}esforço de todos, e a sua força é uma{CLEAR}parte essencial.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#77",
+      "source_sha256": "161699ef9f1291c17acc25d0c7a60e666872ccde4705abf891d399c82551844a",
+      "text": "Silver: É... Certo, entendi.{SCROLL}Primeiro vou tratar do Feraligatr e do{NEWLINE}Entei aqui.{SCROLL}Quando os meus Pokémon se{NEWLINE}recuperarem, volto a arrebentar a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#78",
+      "source_sha256": "5ae2c62c48d44b447a33de29a3f9a22800f4c04b223e89da2e626f5121ad4ca4",
+      "text": "{VAR:0103:0}: Agora sim. Esse é o Silver que{NEWLINE}não se curva nem ao céu nem à terra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#79",
+      "source_sha256": "10d644e4c39e5171cb6d6c282854c0a75cd85ca6769817c5c15f71b938cf07c5",
+      "text": "Silver: {VAR:0103:0}... Irmãzona...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#80",
+      "source_sha256": "ecd36238a693cf8729495686df331ce73ae6ffe09c1abe4389b4333fc2a1cdfc",
+      "text": "{VAR:0103:0}: O que foi, Silver?{SCROLL}É a primeira vez que você me chama{NEWLINE}de irmãzona.{SCROLL}Antes você sempre me chamava de{NEWLINE}Campeã desgraçada, Campeã idiota,{CLEAR}essas coisas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#81",
+      "source_sha256": "c0d69312d8a2af27a7bdfa9d0aba926ac523695b432fc53a7aa39652dc163791",
+      "text": "Silver: É que... É que eu era imaturo.{SCROLL}Agora há pouco, você me defendeu{NEWLINE}diante do Líder de Ginásio Blue,{CLEAR}irmãzona {VAR:0103:0}...{SCROLL}Foi como se me puxassem para a luz{NEWLINE}do sol.{SCROLL}E n-não só desta vez. Nas Ruínas de{NEWLINE}Alph, na Torre Queimada, na Cidade de{CLEAR}Mahogany... Desde aquele tempo...{SCROLL}Você se esforça para me livrar da{NEWLINE}sombra da Equipe Rocket,{CLEAR}irmãzona {VAR:0103:0}...{SCROLL}Para eu não precisar mais me esconder{NEWLINE}nem ter vergonha de ter nascido filho{CLEAR}do Giovanni...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#82",
+      "source_sha256": "141317bdceac708d5783c33142658cfa441381ba9908b9d52ccd10c518db933c",
+      "text": "{VAR:0103:0}: Silver...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#83",
+      "source_sha256": "c878d2a5b6db06dbb681581f9307f685cf1d3280e8ea9017b9c3db27dbcec09b",
+      "text": "Silver: Eu devia ter percebido há{NEWLINE}muito tempo.{SCROLL}Mas só hoje, diante de uma batalha de{NEWLINE}vida ou morte, tive coragem de encarar{CLEAR}o meu coração com sinceridade.{SCROLL}Você... Você é muito importante para{NEWLINE}mim, {VAR:0103:0}.{SCROLL}Tão importante que quero passar a{NEWLINE}vida toda cuidando de você e{CLEAR}protegendo você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#84",
+      "source_sha256": "e2506ba7a9f61afe4d805ade0601ce7a3085bb47dfd869e8c00d5c8c31f0ec52",
+      "text": "{VAR:0103:0}: Quem diria que o nosso Silver{NEWLINE}teimoso conseguiria dizer isso? Dá para{CLEAR}ver o quanto é sincero.{SCROLL}Vou guardar essas palavras com{NEWLINE}carinho. E você também é importante{CLEAR}para mim. Não se esqueça disso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#85",
+      "source_sha256": "e06d867160daa99da64901734acc190bfe8c30b636aba71d24d184e6714d3562",
+      "text": "Silver: O-obrigado, irmãzona{NEWLINE}{VAR:0103:0}! E-eu vou proteger você com{CLEAR}a minha vida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#86",
+      "source_sha256": "70f44783f1cd5e08c8a7eef4f0941be4d7395780f9d46e442b0254d0668b15a1",
+      "text": "{VAR:0103:0}: Não sou só eu que preciso de{NEWLINE}proteção. É a região inteira que a{CLEAR}Equipe Rocket tem na mira.{SCROLL}Então cure logo os seus Pokémon.{SCROLL}Depois, vamos arriscar tudo para{NEWLINE}proteger esta região!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#87",
+      "source_sha256": "f32b101d1ea2585c192a7e7319e9b7ad3bee896fed5ac39ae03d574589f1d5e2",
+      "text": "Silver: Certo, irmãzona {VAR:0103:0}! Vou{NEWLINE}tratar logo do Feraligatr e do Entei.{SCROLL}Quando os meus Pokémon se{NEWLINE}recuperarem, vou com você, e vamos{CLEAR}derrotar a Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#88",
+      "source_sha256": "a1b45b2da207e74a82ea1ad469a382cdae0df088e94524c11a07a39c6dbf1cb3",
+      "text": "Silver: Primeiro vou tratar do{NEWLINE}Feraligatr e do Entei aqui.{SCROLL}Quando os meus Pokémon se{NEWLINE}recuperarem, volto a arrebentar a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#89",
+      "source_sha256": "d78265b74e539bf342cca81a6521baf8a614bc3864cf8141f5fa75672dbdf231",
+      "text": "Silver: Irmãzona {VAR:0103:0}, vou tratar{NEWLINE}logo do Feraligatr e do Entei.{SCROLL}Quando os meus Pokémon se{NEWLINE}recuperarem, vou com você, e vamos{CLEAR}derrotar a Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#90",
+      "source_sha256": "b6c39664e99100975bedeb7eb23850ef2ca5c33fb2489e353af9f2d850d28995",
+      "text": "Crystal: Muito bem, Megaree.{SCROLL}É a nossa primeira vez na Estrada da{NEWLINE}Vitória, mas, com os nossos parceiros{CLEAR}dando cobertura, parece que já estamos{CLEAR}quase na saída.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#91",
+      "source_sha256": "561fbd38a4662c79337c7a04bd92bc93f6750cd63c24fe9c3af6526bcbfcffce",
+      "text": "Megaree: Meeeee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#92",
+      "source_sha256": "a8e7b8574c9d62f4be1b4f6936768918ac52f385e1ba00e2633379f0c2771467",
+      "text": "Socorro! Alguém me ajude!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#93",
+      "source_sha256": "08ac87914b16789e396ba31d3f04c4cfd986685efe15cb2dd6aee82dae338e86",
+      "text": "Crystal: Quem é você...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#94",
+      "source_sha256": "06ae0758fdbcb209a013c395f802ba30dd210b5e9a83addd8c690e29298c9497",
+      "text": "Mocinha, sou um funcionário da{NEWLINE}Liga Pokémon! A Equipe Rocket quer me{CLEAR}matar. Por favor, eu imploro, me salve!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#95",
+      "source_sha256": "1711fef73946a6d389da4e357462a57977d401b223f229d3013fc2a35dad3af8",
+      "text": "Os Treinadores que invadiram a Estrada{NEWLINE}da Vitória já chegaram até aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#96",
+      "source_sha256": "b9548f52ceda8a2e93ff597c3eb9f4553a95a9ee34830592ed6f00e1835b8770",
+      "text": "Parece que ela está sozinha. Então o{NEWLINE}nosso pessoal lá na frente até que{CLEAR}segurou bem os outros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#97",
+      "source_sha256": "41b58c89eab92f82aa8ae5e7d896e84702e31cc07921f59e5ef36abb98519148",
+      "text": "Crystal: Entendi. Não vou deixar que{NEWLINE}machuquem o senhor. Megaree!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#98",
+      "source_sha256": "6ec331ea4482493716f47cd0e7040be814e4daa9710a8d80173e1a543656bb90",
+      "text": "Obrigado... Obrigado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#99",
+      "source_sha256": "44ed7a3cc3b1ad22796071d622e1ed7a671a848f5ce522d34ad1013d983d1ce2",
+      "text": "Você é uma menininha tão prestativa.{NEWLINE}Pena que hoje em dia as boas ações não{CLEAR}têm recompensa, ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#100",
+      "source_sha256": "9afad73feea9e74f37e4a9d19cb6f41116c5f22e0104e8257e9e1f288e0bb52b",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#101",
+      "source_sha256": "6718b9ed049a122f665b9c8b052ee4fc9cb01462d9c094d5f74f6a522a84a410",
+      "text": "Crystal: Os meus parceiros chegam a{NEWLINE}qualquer segundo. Se vocês são{CLEAR}espertos, rendam-se agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#102",
+      "source_sha256": "6d0212cb1ec9201ff17e6acf0ea2d70e06cf290b6bc356f0e84aed5329a8a9e7",
+      "text": "He-he.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#103",
+      "source_sha256": "d70890470d4b324298e07d18cb0857e26f9e2bbc6d959445ab457c8ed63fb60c",
+      "text": "Vai, Charizard!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#104",
+      "source_sha256": "79e7f34d2b0d7641bde6faec04451d4589bf38dc21120628db19a5a22a82102e",
+      "text": "Crystal: Ah!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#105",
+      "source_sha256": "d711aaf8627e927da344f92678c9ddea59bfa04fe68bc76d21b2779364bd6115",
+      "text": "Crystal: Você não é funcionário da{NEWLINE}Liga Pokémon... É da Equipe Rocket!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#106",
+      "source_sha256": "4524681dc08f9cd3f5a21acb6fae34cd73b019b46d60e74b772f8e6f0150419e",
+      "text": "He-he. Eu trabalhava na sede da Liga.{SCROLL}Mas, agora que a Equipe Rocket chegou{NEWLINE}como um exército dos céus, vi a luz e{CLEAR}mudei de lado, ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#107",
+      "source_sha256": "a96fd37eddbdc184c2725af43981763f67efb80358503709cb1b772ce95c8843",
+      "text": "Crystal: Nunca imaginei que houvesse um{NEWLINE}traidor até na sede da Liga...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#108",
+      "source_sha256": "17d119f3e89570db64890101e7328cc6bea3bcc7303c684b49bc35e2eb45542d",
+      "text": "Vocês, pirralhos com a cabeça cheia de{NEWLINE}verdade, bondade e beleza, caem em{CLEAR}qualquer coisa.{SCROLL}Agora pague o preço da sua estupidez.{SCROLL}Charizard, Lança-chamas! Queime essa{NEWLINE}garota até a morte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#109",
+      "source_sha256": "3a3e031d130cbfe484cdbfed225153423ef0deee8f409adcf8580efef3d4f0f9",
+      "text": "Charizard: Chaaa-ri!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#110",
+      "source_sha256": "90bcabe11711a092b43984c68f4dd17f60ca68bc9596e9bc527a36d244d1281c",
+      "text": "Suicune: Suiiii-cune!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#111",
+      "source_sha256": "916043825eb72a3497cf1050143d9549f61aa01e41f7d19b1331c51ac1163c25",
+      "text": "Crystal: Obrigada, Suicune. Eu teria me{NEWLINE}dado muito mal agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#112",
+      "source_sha256": "46df21b2e55bd12d390cf1711b5fd426fc43dab8d193f7f2b57e22f2acc8b67b",
+      "text": "Esse é o Pokémon lendário Suicune!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#113",
+      "source_sha256": "f81cfc27f7ab817cfe011e8667a2ea6a7574550720cba5e9c3eba1350f239d0c",
+      "text": "Esta garota tem um Pokémon lendário?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#114",
+      "source_sha256": "d1dfcfab5f285dbfb678b5248c0598e1b821ef84e464c0b3b9edc06890934fb3",
+      "text": "Isso não estava nas nossas{NEWLINE}informações... Ela não usa sempre{CLEAR}a Megaree?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#115",
+      "source_sha256": "ca36080ef5eb0ca56ec30fc1908d54f70da93a970f8a704abcaad251e1bc75ec",
+      "text": "Crystal: Agora é a nossa vez! Suicune,{NEWLINE}use Surfar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#116",
+      "source_sha256": "653dfecde31733d5a3b6e5225627353a75ff290cac72cb0027ee31db68fa71fc",
+      "text": "Aaargh! Charizard!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#117",
+      "source_sha256": "4d4242abc21b73dd24896fd2dd9fbdef997e0dc1fce2cee72f8d638b0c533f69",
+      "text": "Senhores da Equipe Rocket, o meu{NEWLINE}Pokémon está em desvantagem de tipo.{SCROLL}Vamos todos juntos para cima dela e{NEWLINE}acabar com essa pirralha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#118",
+      "source_sha256": "16350c5ce057a2330119a642291c8332595b5e8ab5cc7f6e97f9e99bf0f11b28",
+      "text": "Abram caminho para o Chefe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#119",
+      "source_sha256": "4d830acffbdbd0b09df92fd6c0d53b4f9ed16b5e7f57433ae3b1c27329c48cf0",
+      "text": "Electivire: Eleee-ti!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#120",
+      "source_sha256": "6be1c7e92fffce5d2e690f5685d97d52216476c825ebc1c24edbdbd75b1b8b44",
+      "text": "Peguem o Suicune!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#121",
+      "source_sha256": "35603ed80cf6db72eeb0abb3b136addd865ad085a5ae3913edaa6e0dff8ccb78",
+      "text": "Tropius: Troooo-piu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#122",
+      "source_sha256": "142d36dba56c50b29cc59c929727d67d634ee284e93864d0fcd55b39dd27dabe",
+      "text": "Trair a Liga Pokémon foi o meu{NEWLINE}investimento no futuro. Não vou deixar{CLEAR}esse investimento ir pelo ralo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#123",
+      "source_sha256": "7133ca0cc8300e61b6710495d579123066ed259f806fce54cd244efd66fcd247",
+      "text": "Typhlosion: Tyyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#124",
+      "source_sha256": "173c3daf34a96086abbcf9f6a8f307e19ba6a1d60a9f5b7cdf279fa947cf42ad",
+      "text": "Crystal: Isso não é nada bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#125",
+      "source_sha256": "6c95d09b56441b255733b55d4737f9b2d65536485267ade40e88d8e2a4a6562e",
+      "text": "{VAR:0103:0}: Não tenha medo, Crystal. Eu{NEWLINE}vim ajudar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#126",
+      "source_sha256": "a8ad9a5a969c164295064bc3195be878c96563d9cf216b26ac6f2b0c433e501e",
+      "text": "Crystal: {VAR:0103:0}!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#127",
+      "source_sha256": "78e9625bf5a354e67912c2aa61be7488b945ee31b6221d8e07b910fc3658fdf3",
+      "text": "{VAR:0103:0}, da Liga!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#128",
+      "source_sha256": "774f155bcef0c156ff495b448e09d5dc14c2e7d5fccd92fea5d89ef003c62b11",
+      "text": "Que rapidez... O desgraçado do Campeão{NEWLINE}já chegou até aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#129",
+      "source_sha256": "af2d96fb1455c811879e7530e27cdad5938351e521768a55ba6356edc83cc5a4",
+      "text": "O que a gente faz? Não foi isso que{NEWLINE}planejamos. Recuamos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#130",
+      "source_sha256": "4d0e8e3eac61684aba4a84bbb548570c2afa2f8d0c30fab94bf8d0bae6426bd3",
+      "text": "Ei, velhote! Segure esse Campeão{NEWLINE}intrometido. A gente pega o{CLEAR}Suicune primeiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#131",
+      "source_sha256": "5a76ee317c4e7c60d2c40ab4a20ad511593683c79ff4c972010e331a2c535bbb",
+      "text": "Ah... É... Está bem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#132",
+      "source_sha256": "41f2afa6acfe4ebee305ee9023e89703e3f2f32ec71675f958071e8a7142873e",
+      "text": "Sinto muito. Não tem como você vencer o{NEWLINE}Giovanni de agora.{SCROLL}A gente precisa pensar um pouco em si{NEWLINE}mesmo, não é?{SCROLL}Então perdoe a minha ousadia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#133",
+      "source_sha256": "11a49077739f772e9663d004ed1ed872ad9d2c4e8d28c29b02cd57bc60328114",
+      "text": "Mesmo que você vença, vença e vença{NEWLINE}aqui, no instante em que topar com o{CLEAR}Giovanni, estará perdido...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#134",
+      "source_sha256": "b0ea24630306073217fb0045bdd05d0cdf4f03722a0b188d08ec817239587c41",
+      "text": "{VAR:0103:0}: Eu não sou um covarde como{NEWLINE}você, que treme diante dos fortes,{CLEAR}tem medo de morrer e se ajoelha para{CLEAR}se render.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#135",
+      "source_sha256": "36fce61758fe99f849b7937cab8c0c6a8d0e21c000cb5cfa9d92c6a0dd21a581",
+      "text": "Parece que o Suicune está ficando{NEWLINE}mais lento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#136",
+      "source_sha256": "d283317c207171f2f78a74087ec5fa4c315ff5676d66d9788404d0e93d742ef7",
+      "text": "Está funcionando! Continuem dando{NEWLINE}choque nele, com força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#137",
+      "source_sha256": "f1aa1923eee5b0d173ec3a58f68f5b9746062ae0546232d7fb94b8365e8c4ea1",
+      "text": "Suicune: Suiiii...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#138",
+      "source_sha256": "d934c16330ec07138764281b2149a736a83a7d62131205192102d245edefa72f",
+      "text": "Crystal: Aguente firme, Suicune. Não{NEWLINE}podemos cair assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#139",
+      "source_sha256": "4f5c774e4a94211dee48c6d13a51b18b4f3ed78fab04c5aaa3a1637377465055",
+      "text": "{VAR:0103:0}: Enquanto eu estiver aqui,{NEWLINE}vocês não encostam um dedo na Crystal{CLEAR}nem no Suicune!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#140",
+      "source_sha256": "282e2aec42bbad9e371613bd7d0e4e42f2990655060740f08db374fccaced994",
+      "text": "Era para ser o plano perfeito para{NEWLINE}caçar os pirralhos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#141",
+      "source_sha256": "982ddcca41265a3204f856c78c8780d7057630f2c9c0fe51d688dda86389269b",
+      "text": "Ah! Aquele velho caduco fugiu sozinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#142",
+      "source_sha256": "f3b115b002759927551cc57c4bf9fafcefeb492fd5f2fcbaf4b4356c97fc916c",
+      "text": "Tsc, vamos cair fora também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#143",
+      "source_sha256": "b52f09774fbc6097e6153a68a11dc2e31881acf203813446b6bd0c6127eeb106",
+      "text": "Crystal: Ufa... Obrigada por vir ajudar,{NEWLINE}Senpai {VAR:0103:0}.{SCROLL}Lutar com você ao meu lado me dá{NEWLINE}tanta segurança.{SCROLL}Senão, talvez eles tivessem mesmo me{NEWLINE}derrotado com esses truques sujos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#144",
+      "source_sha256": "4703cde7467a9cc6a205a6b65386e98e4d3319b3d8a739ac1ee85622ef9e91f9",
+      "text": "{VAR:0103:0}: Não precisa agradecer. Você e{NEWLINE}o Suicune estão bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#145",
+      "source_sha256": "b6049b8c6cda61976cfb320ce8cdad988d069c2dcf90793cd33bc436e543bb92",
+      "text": "Crystal: O Suicune e eu estamos bem,{NEWLINE}mas a Megaree sofreu queimaduras{CLEAR}muito graves.{SCROLL}Se não for tratada logo, pode correr{NEWLINE}risco de vida.{SCROLL}Então preciso parar aqui para passar{NEWLINE}remédio e cuidar dela.{SCROLL}Não se preocupe comigo, Senpai{NEWLINE}{VAR:0103:0}. Siga em frente como{CLEAR}planejado, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#146",
+      "source_sha256": "3d6749621772f03261ab863bcbc9f373163cad0809821ee787b2847e9b695246",
+      "text": "{VAR:0103:0}: Certo, então vou na frente.{SCROLL}Quando a Megaree melhorar, venha o mais{NEWLINE}rápido que puder. Lutando juntos,{CLEAR}temos mais chance de vencer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#147",
+      "source_sha256": "7e2bac114c94a5b8b9e46da229580e61049500f7f941bb072f813e56f0491311",
+      "text": "Crystal: Sim, Senpai {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#148",
+      "source_sha256": "770b7c089b3004308231031bd39d2ff54912c63688aeb1cf4aaf1c5485a3df62",
+      "text": "Crystal: Senpai {VAR:0103:0}? Você não{NEWLINE}seguiu em frente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#149",
+      "source_sha256": "9c62487842ccf5049a100e448f09d4eb84727acb61792a6308e7ca6e20d9eddd",
+      "text": "{VAR:0103:0}: Tenho a sensação de que esta{NEWLINE}caverna está cheia de perigos.{SCROLL}Fiquei com um pouco de preocupação{NEWLINE}por você, então quis ficar mais um{CLEAR}tempinho aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#150",
+      "source_sha256": "ae21baf404c80fb6d8c0719bc20ecc2849d053e2f171bbe5bf58c25c19b93d9a",
+      "text": "Crystal: Senpai {VAR:0103:0}... Esta batalha{NEWLINE}pode ser perigosa de verdade.{SCROLL}Então eu... também tenho medo de que,{NEWLINE}se eu não disser certas coisas agora,{CLEAR}talvez nunca mais tenha a chance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#151",
+      "source_sha256": "7b0d230ac96f315bb65eb4e8c20b6964cc6a0d4dbfcd3743ce136c4757a6a801",
+      "text": "{VAR:0103:0}: Crystal...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#152",
+      "source_sha256": "37e78a00a6cd28be9af21c59fd9aff759578dedc26637c17828d37289d842622",
+      "text": "Crystal: Eu me lembro de quando conheci{NEWLINE}você, na Cidade de Cherrygrove.{SCROLL}Você estava no orfanato, contando às{NEWLINE}crianças as histórias das suas viagens,{CLEAR}e eu, sentada ao seu lado, só escutava.{SCROLL}Era como se... como se...{SCROLL}Como se fosse um pai carinhoso contando{NEWLINE}histórias para os filhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#153",
+      "source_sha256": "3be91c3064a493c35014fc759139551c64d4ef14152957541512df4992cea9e7",
+      "text": "{VAR:0103:0}: Então, para você, eu tenho{NEWLINE}cara de pai velho, Crystal?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#154",
+      "source_sha256": "ffac3649ca8a528b6b980c3f099b0b9feb048049d79272c793d03ec6077c42ba",
+      "text": "Crystal: N-não, não é isso! O que eu{NEWLINE}quero dizer é que...{SCROLL}Se um dia eu tiver uma família, quero{NEWLINE}alguém gentil e forte como você ao{CLEAR}meu lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#155",
+      "source_sha256": "5715851967b771edb64b52241f66ceff486fb4385556f9ee2badc589fb3675c7",
+      "text": "{VAR:0103:0}: Obrigado por pensar isso de{NEWLINE}mim. Você também é uma garota muito{CLEAR}gentil, Crystal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#156",
+      "source_sha256": "af66d3cae5d501a870cfdb86a932d93a38dc9ef24381b62fa771cef5b3183834",
+      "text": "Crystal: Obrigada pelo elogio... Na{NEWLINE}verdade, viajando com você, eu sempre{CLEAR}sentia o seu calor, como o do sol.{SCROLL}Mas, depois que nos despedimos na{NEWLINE}Cidade de Blackthorn, fiquei como um{CLEAR}girassol sem o sol, sem saber para{CLEAR}onde olhar.{SCROLL}Hoje, que finalmente reencontrei{NEWLINE}você, quero encarar o sol que um dia{CLEAR}me iluminou...{SCROLL}E dizer... que eu gosto de você,{NEWLINE}Senpai {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#157",
+      "source_sha256": "d9878f7584309a9a116312437b5a1f5ff133009b9e269d5baec13fa310f04687",
+      "text": "{VAR:0103:0}: Fico muito feliz que uma garota{NEWLINE}como você goste de mim, Crystal.{SCROLL}Se um dia eu tiver uma família com alguém{NEWLINE}como você, tenho certeza de que também{CLEAR}vou ser muito feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#158",
+      "source_sha256": "ab622cf60dd68dc54c0f3e5c6d5bfb9768270385a82ecd7ae51f25fc06a0e223",
+      "text": "Crystal: Senpai...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#159",
+      "source_sha256": "a3e6fd323171a59641e1c938313e7f837cac37fef28ba7b1c4675dad7fda5687",
+      "text": "{VAR:0103:0}: A batalha daqui para a frente{NEWLINE}vai ser intensa. Aconteça o que{CLEAR}acontecer, cuide-se bem, está certo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#160",
+      "source_sha256": "e07087f70eb3141634e97dda85f78a1d9ba928007a1b7634d438694558d76fa1",
+      "text": "Crystal: Está bem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#161",
+      "source_sha256": "72479cedf8790426e294b037a4f985ba09d4b1eb658efa95e8def0eae5c06241",
+      "text": "{VAR:0103:0}: Agora preciso seguir{NEWLINE}em frente.{SCROLL}Quando terminar de tratar da Megaree,{NEWLINE}venha o mais rápido que puder, Crystal.{SCROLL}Vamos lutar lado a lado e derrotar a{NEWLINE}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#162",
+      "source_sha256": "ea397ff18c5a4f9e038b378540102580e24cb43d41e61a4fb630eacb7fc372f3",
+      "text": "Crystal: Uhum. Vá na frente,{NEWLINE}Senpai {VAR:0103:0}. Eu alcanço você{CLEAR}assim que puder.{SCROLL}Aí vamos lutar lado a lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#163",
+      "source_sha256": "f0aaf12b1585e5954c611cabf07da16cddf20c9e43efd6009b6a9858b16a69f4",
+      "text": "Crystal: Vá na frente, Senpai {VAR:0103:0}.{NEWLINE}Eu alcanço você assim que puder.{SCROLL}Aí vamos lutar lado a lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#164",
+      "source_sha256": "8539f5c661ffdead9c55c466cdcc73b49dc68c13a217f20ec13d302fe72b4b03",
+      "text": "{VAR:0103:0}: Não esperava que fossem vocês{NEWLINE}a guardar este lugar.{SCROLL}Se não querem apanhar de novo, saiam{NEWLINE}da frente.{SCROLL}Quando a Equipe Rocket acabar, talvez{NEWLINE}vocês peguem uma pena mais leve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#165",
+      "source_sha256": "92f99c944023c718c0017e3a1c650325b737815637228a40ae748af3cd27131c",
+      "text": "Cassidy: Ouviu essa, Jessie? O fedelho{NEWLINE}ainda acha que lidera a Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#166",
+      "source_sha256": "90acf967b5aa7d46376484aecb940faabf29800faab5604ef045ebdfb5b21fd1",
+      "text": "Jessie: Escute aqui, fedelho. O Chefe{NEWLINE}Giovanni já acabou com a Liga Pokémon.{SCROLL}Então é claro que esse título de{NEWLINE}Campeão da Liga não existe mais.{SCROLL}Se você é esperto, renda-se logo, e{NEWLINE}quem sabe a gente não te aceita{CLEAR}como capacho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#167",
+      "source_sha256": "3dc1efacf03bc04b57ef6dc440663ec598e59c0f2708f3cc1eb19949fb54c820",
+      "text": "Butch: Capacho? Que bobagem é essa?{SCROLL}Melhor arrancar os braços e as pernas{NEWLINE}dele e deixar só o toco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#168",
+      "source_sha256": "8bb57a7af45dc3c016b7207d9df0c85e48f2432b8d8a5ea68f4fe15f9430c036",
+      "text": "Butch: Capacho? Que bobagem é essa?{SCROLL}Melhor arrancar os braços e as pernas{NEWLINE}dela e deixar só o toco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#169",
+      "source_sha256": "9f2a2ed4ac90df1e91a2a7fabd5123999beb1c728a6265e6d7c66625f019046c",
+      "text": "James: Só o toco? Isso já é cruel{NEWLINE}demais, não?{SCROLL}Não seria melhor ter um ajudante para{NEWLINE}nos servir chá todo dia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#170",
+      "source_sha256": "94de27eedba522f44d10b6045c48425ef79c1dfd99965cce7b2b11af464245b0",
+      "text": "Meowth: Eu quero que o fedelho coce as{NEWLINE}minhas costas todo dia, miau.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#171",
+      "source_sha256": "765f3ee61ce36aad7f41a1485d73af19e5d43acedd8ffa427d36e6755bd4dab1",
+      "text": "{VAR:0103:0}: Pelo visto, vocês não vão sair{NEWLINE}da frente. Então chega de conversa.{SCROLL}Preparem-se para apanhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#172",
+      "source_sha256": "b7f9a9ffb68c3a1b3dfb8bc00e98bb856e1361247ca9d3043688fb7bcf8a4bf5",
+      "text": "Cassidy: Com a força dos Pokémon{NEWLINE}lendários, não somos mais os mesmos{CLEAR}de antes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#173",
+      "source_sha256": "a3ca4a352ea2b46559f32b79f3730c7f2bff2ce3c91eed4bcc7b8920e378e904",
+      "text": "Butch: Vamos juntar forças, acabar{NEWLINE}com você e levar a maior honra da{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#174",
+      "source_sha256": "b5e95e03947264d5c75efb999b3cdb0d36a7d5c238a9d758abc0af3ad6ca0197",
+      "text": "Cassidy: Ah! Por que é que termina igual{NEWLINE}a sempre...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#175",
+      "source_sha256": "6a9bc1d52cbbaf4a1c047ad353910019e9a11adfb4bd5e7f1de11c7a12ecc621",
+      "text": "Butch: Isso não é nada bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#176",
+      "source_sha256": "21e2bbb860136d78881dd20d6557dcf93a6d6a5c208465b582745d8c9daae0da",
+      "text": "Jessie: Cassidy, sua tonta, valeu por{NEWLINE}cansar o fedelho para a gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#177",
+      "source_sha256": "62d4be8952c55b2feadb4e0e030007e68be7e41304282d80e5bfdd4d6c75ab6b",
+      "text": "James: O mérito de derrotar o fedelho{NEWLINE}vai ser nosso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#178",
+      "source_sha256": "fd050818633eca3c4ec63e6509124379bf67de383690f6a66c8f8ecc028d09f5",
+      "text": "Meowth: Fedelho, fique aqui e coce as{NEWLINE}minhas costas, miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#179",
+      "source_sha256": "2cc3b779d2011a77c8cf5929cb2706f30f1116ac4185188a4f0c030737a24bac",
+      "text": "Jessie: Parece que a Equipe Rocket está{NEWLINE}decolando de novo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#180",
+      "source_sha256": "c575ff0359cabdafcb0cfc654ac7d36e081d340a00d2014fd7c8d7fff161cf66",
+      "text": "James: Quantas vezes a gente já{NEWLINE}perdeu, mesmo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#181",
+      "source_sha256": "ad2490a2d193c8edca11e4f42d2e517a173685153824df736a67b3b70ce815d0",
+      "text": "Meowth: Lá se vai o capacho do{NEWLINE}gato, miau.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#182",
+      "source_sha256": "8f5bcf1bc2ea9e4a571398c88d6aa77da34b09a701550e9bb557e1c6ad2fbdc8",
+      "text": "{VAR:0103:0}: Tenho pressa de chegar ao{NEWLINE}Planalto Índigo. Saiam da frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#183",
+      "source_sha256": "4472b238ca85a838eac2c99d63ce2c070e85b1dd5c949fa1e2228cc5ed0f93d2",
+      "text": "Cassidy: Fiz os meus Pokémon{NEWLINE}sofrerem tanto...{SCROLL}Por que ainda não consigo vencer você,{NEWLINE}igual a sempre...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#184",
+      "source_sha256": "ce6ac1b4f1e9a406aed0ad3bf3f9e5357ec54f1da72a15b823f7085576e78348",
+      "text": "Jessie: Perder é horrível, mas por que{NEWLINE}é que estou sentindo um certo alívio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#185",
+      "source_sha256": "c0668c5d820940e5f965be7d992904ee416cb71690a426aa480249c98d7caeee",
+      "text": "James: A gente devia estar vibrando{NEWLINE}por aprontar algo tão grande com a{CLEAR}Equipe Rocket.{SCROLL}Mas, agora que estamos prestes a{NEWLINE}tomar o lugar da Liga Pokémon, comecei{CLEAR}a tremer.{SCROLL}Ai, ai... O que está acontecendo comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0126#186",
+      "source_sha256": "cd87efea1a5751b996c72ca5b6093085f3927184d16826988fc519925acf3c37",
+      "text": "Meowth: Será que a nossa história acaba{NEWLINE}aqui, miau?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

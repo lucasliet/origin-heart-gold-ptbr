@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 155,
+  "source_bank_sha256": "631c0e87e0bf294a62993edc449304f1cafb53d59a473737e580c17670061728",
+  "strings": [
+    {
+      "ref": "a027/0155#0",
+      "source_sha256": "1dbb7aa8c2a3c3f221adecd8e47b02bb3da7619030378c1c56494f87443e248e",
+      "text": "Alvo {VAR:0132:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#1",
+      "source_sha256": "98e5f8d53c9e4b5957f22b87bd5b72b5c9e6f0bec0926d138f8adf4902963409",
+      "text": "Efeito sonoro n.º {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#2",
+      "source_sha256": "d5669c7208dfe48e349a6720fc3fa6e3b1691f8a3323398170e994bfe4c3ec4d",
+      "text": "Nome do efeito {VAR:0106:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#3",
+      "source_sha256": "bea845b807b2ec873428c5c739c1e05c8d304f7d9e8386004289562bedf59686",
+      "text": "Vezes {VAR:0133:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#4",
+      "source_sha256": "7caf6c2a33d64980aa513929e5d3cf7c70c8e466d19aa84bc4109825dca1c9e8",
+      "text": "Projeção perspectiva",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#5",
+      "source_sha256": "9004db8af75c424bd1d883b20bcf93cbedfcbf0365dcfb6ed09a20d43e7a1c28",
+      "text": "Projeção estática",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#6",
+      "source_sha256": "de345a2bd22f5cd4966928f2cdd5cbea43e3722cb66ec436e959ff8c15e85beb",
+      "text": "Projeção básica",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#7",
+      "source_sha256": "e83755bbc5a7508e1dbbcc875cb0137346c2fbadad9c53aa76323998322a7d22",
+      "text": "AA para BB",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#8",
+      "source_sha256": "06796f8ac6d9a70d4488bfc7c2f647635237e11aba62c44f14062ac971798892",
+      "text": "BB para AA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#9",
+      "source_sha256": "2045a7edd2f944a7ec864ffb4581eb9d58b0be7949ec7048cabe6cde312f91ba",
+      "text": "A para B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#10",
+      "source_sha256": "a131b3677f84f5ea310844fd6c3ae3f3a62bad8a2368b747b8f2e277aa2cdfe4",
+      "text": "A para D",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#11",
+      "source_sha256": "3ceac1f7cdfa88b0fe68ff862d40475d9ee7d985a4ed1bd10ef28a590ee65c17",
+      "text": "C para B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#12",
+      "source_sha256": "1d1174f0c5352af92d916fce85e4a1697db9f69a88c9ddedfc77dd81403ae45a",
+      "text": "C para D",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#13",
+      "source_sha256": "b309fdc999926565829e251d5aa49a3b0ce5ad2847067207e4fedae162929041",
+      "text": "B para A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#14",
+      "source_sha256": "5c82c8d5c34879bc81e5f06c237367cd976c6b943e40a4fea02f6a0e8f96c087",
+      "text": "B para C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#15",
+      "source_sha256": "17e4824d0bf005853150127eb0037308340835a0e4f82752826eec2eef33f7b4",
+      "text": "D para A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#16",
+      "source_sha256": "ef3c343317f3e961e7f7962c69d7c62e8606f27a15c616d393091c1e30e9c196",
+      "text": "D para C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#17",
+      "source_sha256": "7f5bb3d5766dedd8bb27dd0d4337f3e550544b611406eceb2bc2902f821429df",
+      "text": "A para C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#18",
+      "source_sha256": "6659a4880870cf604f426d6058f7ba0f8c14b6c45833cb6d9dc366e01f5c3430",
+      "text": "C para A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#19",
+      "source_sha256": "309cdacba950c32a26535b9066027d4792134de461c5bdbe47cde12d2c4838c2",
+      "text": "B para D",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#20",
+      "source_sha256": "f4702138dbdb0364f2dc6de137a062dc3087e81733022447bb4a88cbef716529",
+      "text": "D para B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#21",
+      "source_sha256": "6813f6d8e7e4633bb3c6b44863bf3def90c63616f92e0a3f163ee28f8e0b4b76",
+      "text": "Cápsula: PC",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#22",
+      "source_sha256": "4dac0066588ef430fb3f8ba0d9e01212f2026ecd608a15935b145cc9d41f616c",
+      "text": "Cápsula: cheia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#23",
+      "source_sha256": "7706d0f63982a0ed789b52bcf162a1953854aade55d1ab4f6a9e1b856cdf00ba",
+      "text": "Cápsula: poucas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#24",
+      "source_sha256": "f8705e550d37adba2bec75f5eec46731fdb02f5c41176e40698838aa71efabf0",
+      "text": "Cápsula: vazia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#25",
+      "source_sha256": "06ec39531d683e6b3816ac2c97deac53d334c0ef568e836864bc78d3016a5559",
+      "text": "Ovo Normal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#26",
+      "source_sha256": "1ec76e33142f6a21f876785ab019429f580f3987effe8ce7e83903688e88f4ee",
+      "text": "Ovo de Manaphy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#27",
+      "source_sha256": "c98e118e0a43f078bac8043a1ac8ccac8a554f8e8bca6a7c57de386a7970c71f",
+      "text": "Teste",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#28",
+      "source_sha256": "01324e540d059cfc7acd971b6e2def26391371114fae2ab5a4b3c52c85684725",
+      "text": "Sono",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#29",
+      "source_sha256": "3af01c498fe41db0acebedaf95e2414ec01ada1e1df9168e964eb88853938d03",
+      "text": "Veneno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#30",
+      "source_sha256": "1ad366f4b28037470c4db588b2ff93af12687f12b8763e3139576e28c410da20",
+      "text": "Queimado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#31",
+      "source_sha256": "e8399f36630b8da4c053de0c234582bf2c5eda5fc85b6a48ba40496686471146",
+      "text": "Congelado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#32",
+      "source_sha256": "f6f37d69c0574cc03d9fec57e487c7bd77253f006ee12366399f3c0a1dbf18c5",
+      "text": "Paralisado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#33",
+      "source_sha256": "ff839e93c6e6212564517094f974b1cedc4dcc9cba3a08bc120da0f6db1e9437",
+      "text": "Confusão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#34",
+      "source_sha256": "922cc0a34e1105e1625fd2b14dcd6d39e98aec5d0270beff2872dd4c9a59b719",
+      "text": "Paixão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#35",
+      "source_sha256": "94996ca6223321c156e83152ae72de3f3daa7ccc49a1f68aaedb14d835917eb6",
+      "text": "Subir de Nível",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#36",
+      "source_sha256": "e024a4ed05386ede5d0667adfde2bbd4c36705d37c1d8b705102f5565ce2284d",
+      "text": "Item de Treinador",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#37",
+      "source_sha256": "2be1451925f3c8616d2400489d76b0d8298cd1e8e0ee33c925540ba7a4df1f12",
+      "text": "Fruta do Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#38",
+      "source_sha256": "b015037cfc6f226428a3d89a8f8033b33c6a372f456213c6ceaf75f9037375b6",
+      "text": "Efeito raro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#39",
+      "source_sha256": "13a33ae5bd1ea1b383fff45f042320b3b60d29d3ca15de9bf8900642f3c5576d",
+      "text": "Subir",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#40",
+      "source_sha256": "c55c5b03e585d2c0fda8b98482b75904120c717178601d6537990dbc6d824186",
+      "text": "Processar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#41",
+      "source_sha256": "e0534b8a4e46a0cb5601d4da01910450a4ef2ffd6eacdc29c7312dcf7cfe0930",
+      "text": "Recuperar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#42",
+      "source_sha256": "0135a0a1b41f923c3d4a89bea49f64a7297a97943f49681f9da8b4bc0c2b78ce",
+      "text": "Fora da tela",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#43",
+      "source_sha256": "a83693b58f1a4c7118680dff6dbde7c7dbd333868e56c05bf080d847759ccb33",
+      "text": "Na tela",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#44",
+      "source_sha256": "552102e1790a9de843cfdd14fb3ae2ee7fbf1ce11852a3ba024909344bb79450",
+      "text": "Bolsa de itens",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#45",
+      "source_sha256": "4c2f51e744a055fd8edf456822b80c61b9b9b789a1db0a5be3e3cbdeaed2919a",
+      "text": "Clima: neblina",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#46",
+      "source_sha256": "926bcf397ef67155ec55f62bab6b0c061a6286b34cfbdb1501ec27a7d5c11257",
+      "text": "Clima: chuva",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#47",
+      "source_sha256": "f4563637d6d1402d0e435b4fc17e9385d70fb307644742435ac9f53e31a85abc",
+      "text": "Clima: granizo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#48",
+      "source_sha256": "4a391f306107dfe7ee7f9689992f8835695c31abcc4d310697f15e4e699431e8",
+      "text": "Clima: tempestade de areia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#49",
+      "source_sha256": "6f6e7d63ac2c575eccd8ccf9319cf039631814b4eaf9c178b94e18a479cab7c1",
+      "text": "Clima: sol",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#50",
+      "source_sha256": "7c0037eb0d6e5155cce2b2cd46bc5289d3ef98f9a0fcd97e04f9d8b773ab4b92",
+      "text": "Vazio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#51",
+      "source_sha256": "7c0037eb0d6e5155cce2b2cd46bc5289d3ef98f9a0fcd97e04f9d8b773ab4b92",
+      "text": "Vazio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#52",
+      "source_sha256": "331bfa958427f358958a0595f5d6b0a23a39cf4f7a8376509ef90619f332ffcc",
+      "text": "Solte a isca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#53",
+      "source_sha256": "528df5cc1641904b8ac6e94377591023f5b326e6b0732b796932bd8d8792f53e",
+      "text": "A isca sumiu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#54",
+      "source_sha256": "21183b8eaf49688d94c864ef48728ce0bc83f21ffc2d2133b5b6e930ab4676ba",
+      "text": "Isca: feliz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#55",
+      "source_sha256": "b9c84ab57886823ec58a2265e56a19cedbc9ce91c3ecee0dac4c2e45ffcb33a8",
+      "text": "Isca: comer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#56",
+      "source_sha256": "1080332a28b0e0820dc19408bd74d21d523ba1f8c5f8692f27abc316748248f2",
+      "text": "Raiva",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#57",
+      "source_sha256": "51dc97d80e5d9f1c511e6a7b4ae75e4576c0590a2ea8828fda2016538a4503a3",
+      "text": "Turno: Maldição",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#58",
+      "source_sha256": "acab212637982c6480e2c66df78e202a8d53daefe5c333dbe1f35353119ab0ff",
+      "text": "Turno: Pesadelo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#59",
+      "source_sha256": "2cfd4b2f33103c0ab8c0c8e994f80675783837f47b72d71fa15cdce94aef61e8",
+      "text": "Turno: Semente Dreno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#60",
+      "source_sha256": "b81808caf469c9846bb688dd62aca211a1f45e33e85f2137f5e84d9ca576db35",
+      "text": "Turno: Amarrar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#61",
+      "source_sha256": "11dda21bf43209c5e7f7cbca33be3371db4af133efc39a0de24183ee28f70faf",
+      "text": "Turno: Embrulho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#62",
+      "source_sha256": "91e293c86a91da031d20d5eadf0311cd8cdfb5568dab4749146fefd8069c173a",
+      "text": "Turno: Chama Furacão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#63",
+      "source_sha256": "280eba8b8e763ec1f8959eda0c07212e4d9e03769cb52280302cec346c926029",
+      "text": "Turno: Tempestade de Magma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#64",
+      "source_sha256": "9b3226c1a5690008ab2881da37c03f569fd540b0c70564323e6f9e51a9cba688",
+      "text": "Turno: Aperto Concha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#65",
+      "source_sha256": "780a0263877e345eaf952e8f9953554b3d47def5fdf30be72b3cf0e937da263e",
+      "text": "Turno: Redemoinho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#66",
+      "source_sha256": "4192af13c8f7431f8d002f8f01698c7552a92328bc1866db327e10fabef8609a",
+      "text": "Turno: Fosso de Areia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0155#67",
+      "source_sha256": "1127f257d0fa9f6afe6764a7c709b98f30588042df16c4620a10a1c2ec2bc430",
+      "text": "Turno: Enraizar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

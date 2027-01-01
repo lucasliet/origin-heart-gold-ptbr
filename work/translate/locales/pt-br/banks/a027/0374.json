@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 374,
+  "source_bank_sha256": "9d8fea2c03a918ba46ba66dbe09d6d7f3eb427da65b8ce221ac1eca948aa6a08",
+  "strings": [
+    {
+      "ref": "a027/0374#0",
+      "source_sha256": "897a8a39c1092694f66aea948a4e11bec68e7dee6421b93010791f3df53cb1fb",
+      "text": "Joy: Há alguns dias, uma tempestade{NEWLINE}feroz atingiu a Rota 32, e muitos{CLEAR}Pokémon dos Treinadores daqui se{CLEAR}feriram. Não paro um segundo, cuidando{CLEAR}de todos.{SCROLL}Joy: Se não estiver com pressa, pode me{NEWLINE}ajudar a tratar os Pokémon feridos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#1",
+      "source_sha256": "34df4710ed41f99e87f5eb4c3c4bf112a966d482d9c3ef58e32bf0de60559885",
+      "text": "A tempestade levou o meu Cubone para o{NEWLINE}céu e, na queda, ele rachou o crânio.{SCROLL}Isso também acontece em batalha. Em{NEWLINE}geral, se o Cubone comer algo nutritivo,{CLEAR}sara sozinho.{SCROLL}Mas não há nada nutritivo que preste{NEWLINE}por aqui. O que é que eu vou fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#2",
+      "source_sha256": "e7b50fb41c583c0a4682d9c2bdaf1b55bfdfabb12ab8875a4274bfdbd183cb47",
+      "text": "A tempestade jogou o meu Bonsly contra{NEWLINE}uma rocha, e agora ele tem uma{CLEAR}rachadura no corpo.{SCROLL}Se a ferida dele fosse preenchida com{NEWLINE}pedra dura, a dor deveria passar. Mas{CLEAR}não tenho nada assim...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#3",
+      "source_sha256": "3e26e08fdbe32c77084bb10906ba89c49aed4dd4c1ff79a01ada709fb05826f8",
+      "text": "Cubone: Cuuu... uu...{SCROLL}Cubone está chorando muito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#4",
+      "source_sha256": "5e10a9a4a7486c1890ac1a4aabbf75da1aa61e23531ba8665649ebdbc299ef81",
+      "text": "Bonsly: Bon... boo...{SCROLL}Bonsly está chorando de dor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#5",
+      "source_sha256": "8f27ee60dc4fb2c833c4d8af17da6eaaabc3ee810662e9acd1b4a4af0668be2d",
+      "text": "Snorlax: Sss...{SCROLL}Snorlax não consegue emitir som...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#6",
+      "source_sha256": "245b801789e2f74b65c0f454c4bee06580554d37b5b09b812f1c78a9055eeed0",
+      "text": "Obrigado por ajudar a curar o{NEWLINE}meu Cubone.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#7",
+      "source_sha256": "9a352650b6979e291ba79ecac98784ff0e919d8a5c5d2dbf1b1f270ad6255153",
+      "text": "Você tem Leite Moomoo. Dar ao Cubone?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#8",
+      "source_sha256": "bd0feeaf46510aa5b14fc41e609c682d42f4f4240f3d57bf04d0f580783f176e",
+      "text": "{VAR:0103:0}: Cubone, tenho Leite Moomoo{NEWLINE}aqui. Vai ajudar você a sarar. Tome{CLEAR}um copo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#9",
+      "source_sha256": "6c29ce9bc70996facef26810fcd566211921da38ca38c17dfa2aaa5652b57606",
+      "text": "{VAR:0103:0}: Cubone, tenho Leite Moomoo{NEWLINE}aqui. É só beber que não vai doer mais.{CLEAR}Que tal um copo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#10",
+      "source_sha256": "c4997603f39fec2c9fc8e29ab4d5889fffffe425d5ee491a6589b3c940948293",
+      "text": "Cubone: Cuuu-bon!{SCROLL}Os ferimentos de Cubone{NEWLINE}melhoraram bastante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#11",
+      "source_sha256": "fef9d9337311e1bae42122aa4788a48997c2b2d31459ef4fd3e4ae6ab4d00504",
+      "text": "Obrigado por dar o leite ao Cubone.{NEWLINE}Agora a ferida deve sarar aos poucos.{CLEAR}Aceite isto como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#12",
+      "source_sha256": "32885e9c2bb5f9552e4a0f425a99d30139bb2a13b66e5f14b3705c4a5299f91b",
+      "text": "Você tem uma Pedra Dura na{NEWLINE}Mochila. Usá-la para remendar o{CLEAR}corpo do Bonsly?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#13",
+      "source_sha256": "498ce7cecf41c135b2391d2ca64962e0dc84cc8a3b4f7c282129473498e4df39",
+      "text": "{VAR:0103:0}: Bonsly, tenho uma Pedra Dura{NEWLINE}aqui. Ela pode preencher a sua ferida.{CLEAR}Aguente só mais um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#14",
+      "source_sha256": "bd59bcd75c96614a6eeacf46c87772eb2006b47f1388542d974c4ff275df2d28",
+      "text": "{VAR:0103:0}: Bonsly, tenho uma Pedra Dura{NEWLINE}aqui. Ela pode preencher a sua ferida.{CLEAR}Aguente só mais um pouquinho, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#15",
+      "source_sha256": "cd087b520271f06a933551badef49a655cfd69ec1b1c9f17cae56c0912111e97",
+      "text": "Bonsly: Bons-ly!{SCROLL}Bonsly se sente bem melhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#16",
+      "source_sha256": "9a98708cd527c29a2e194b62369d0a904d3854aee1d0e8119788b2d3f18d36f7",
+      "text": "Graças a você, o Bonsly parece não{NEWLINE}sentir mais tanta dor. Nem sei como{CLEAR}agradecer... Tome, fique com isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#17",
+      "source_sha256": "3cd533b19a0d21c51897a61d48b347ed4c026f0726f4ce2417f62f3a6cddab1b",
+      "text": "Joy: Oh! É você... do título de{NEWLINE}Campeão da Liga! Nunca pensei que{CLEAR}viria a um Centro Pokémon tão{CLEAR}afastado quanto o nosso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#18",
+      "source_sha256": "b8df0d852d7f2796e0517861734980a36de8414a3437cfe447c57bd8e7367459",
+      "text": "{VAR:0103:0}: Encontrei um Igglybuff muito{NEWLINE}ferido na Rota 32. É perigoso movê-lo,{CLEAR}então gostaria que você fosse até lá{CLEAR}cuidar dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#19",
+      "source_sha256": "0c78d006416abbfc701cfaa348a96c0c0a294e764c27dae65b9c418cebff1c9d",
+      "text": "Joy: Entendo, mas este Centro Pokémon{NEWLINE}está cheio de Pokémon feridos pela{CLEAR}tempestade. Preciso tratá-los antes de{CLEAR}ir ver o Igglybuff.{SCROLL}Joy: Se tiver tempo, me ajude com{NEWLINE}os feridos, por favor. Assim que eu{CLEAR}terminar aqui, vou com você salvar{CLEAR}o Igglybuff.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#20",
+      "source_sha256": "475b9844f989141c86e9e8dd3ca0887876abe9d004836687c6d6d7c304bf3462",
+      "text": "{VAR:0103:0}: Eu só estava de passagem na{NEWLINE}minha jornada. Não esperava tanta{CLEAR}gente aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#21",
+      "source_sha256": "f4d5d1c7096c1dce56e1e4d6f1092220697991b3342f5f7fa3843bfc606536a4",
+      "text": "{VAR:0103:0}, os pacientes daqui já estão{NEWLINE}quase todos tratados. Por favor, me{CLEAR}leve ao Igglybuff ferido lá fora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#22",
+      "source_sha256": "ad37436048751ba9b19867493352cd3f3f6c48c7b350558cf18cff4ac68abd2c",
+      "text": "Crystal: Este é um pó especial contra a{NEWLINE}dor, feito com esporos dos cogumelos da{CLEAR}Parasee. É só tomar que não vai doer{CLEAR}mais. Vamos, Tyrogue, experimente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#23",
+      "source_sha256": "1294be1b137debed97200be6f2779f0f090536a6af80a3cf80e6293c7f1785c0",
+      "text": "Tyrogue: Tyy...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#24",
+      "source_sha256": "d4ef95e5f218df51817f9a313e81bfca8c4354da3ac6606ddb119bef6d672b42",
+      "text": "Tyrogue tomou o pó.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#25",
+      "source_sha256": "dbffbcef5eac2480d0c8f6b9996e991e9a943d533217e27515d8f0459bd22e33",
+      "text": "Tyrogue: Tyyyy-rog!{SCROLL}Tyrogue parece bem melhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#26",
+      "source_sha256": "42978883d777442c5056962110bfde96196b915ad3ad115c3cf7b13a37263f70",
+      "text": "Uau, que incrível! Obrigado por curar{NEWLINE}o Tyrogue!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#27",
+      "source_sha256": "bd75af8e81870b0ea23cdb1f65ad71ae821d0b464a797964f97fcde29f9288cf",
+      "text": "Crystal: Hi-hi, de nada. Não foi nada{NEWLINE}de mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#28",
+      "source_sha256": "19607e3b28b946434582b9e4050ae990afefbedba823107277b6dc8eb1dc741a",
+      "text": "Gold: Catei umas folhas aqui. Cole no{NEWLINE}Burmy que ele deve ficar bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#29",
+      "source_sha256": "6688b972a6b343ffb11c42d5ff3b7b2811eb92936a699a851a8128e455862c5e",
+      "text": "Ah, tem certeza de que esse tratamento{NEWLINE}funciona mesmo...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#30",
+      "source_sha256": "dd38286196379e085825e091098c378839f451466dae8472675092d9f7a956d7",
+      "text": "Gold: Ah, qual é, confia em mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#31",
+      "source_sha256": "2e477890341f03a1e712e0f4f3ce71ff2985a9aba6df9b28a00fc13ebab63a24",
+      "text": "Gold: Aqui, Burmy. Experimente a roupa{NEWLINE}nova de folhas que fiz para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#32",
+      "source_sha256": "28c5cbf77257f6b003ad6780a2bba039175750ff03e3754d5547a5296c89c2f2",
+      "text": "Burmy: Buu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#33",
+      "source_sha256": "17d6263d553e7c4fbaf3a099d7411219be335a2b5343c20348150e675b47a2df",
+      "text": "Burmy: Buuuu-my!{SCROLL}Burmy parece bem mais calmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#34",
+      "source_sha256": "b2165b340a0bf87d20dc9e22a8584b37d43804d367146a1e9ae1fe17276fb813",
+      "text": "Uou! E não é que deu certo? Você é{NEWLINE}uma figura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#35",
+      "source_sha256": "6903c3d3286992e587ecee65f2751f22d20facb2b3323c17e9d6c66696d6fb6a",
+      "text": "Gold: He-he, claro! Eu sou o Gold de{NEWLINE}New Bark!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#36",
+      "source_sha256": "f4afa9e2f432d97040080a34554d1d57ea4c801fe6842db79e6a453316ea4e14",
+      "text": "Joy: O seu Snorlax não conseguia emitir{NEWLINE}som porque comeu demais e ficou com{CLEAR}algo preso na garganta. Acabei de{CLEAR}tirar, então ele já está bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#37",
+      "source_sha256": "4db570be43a771f346b8adb4a2cd6a1ee723e9678dcdd20442b3bc3390ecc43e",
+      "text": "Obrigado, Enfermeira Joy.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#38",
+      "source_sha256": "005987a4a9c74b4990fc2391f3ff8c07ca08ef3402764ec54f6f8eac202d95ac",
+      "text": "Enfermeira Joy, dê uma olhada no meu{NEWLINE}Remoraid, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#39",
+      "source_sha256": "8225bdf87a5e92c367238826170f844a94b4cb51daf1305e1287e11c76f4f913",
+      "text": "Joy: Hmm... As feridas do Remoraid são{NEWLINE}extensas, mas superficiais. Uma{CLEAR}Superpoção comum resolve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#40",
+      "source_sha256": "08386b7e055f36f7f8eaf87fbba5787d299461f999ba186e5e46c3d73b68ff43",
+      "text": "Remoraid: Reee-mo!{SCROLL}As feridas de Remoraid estão começando{NEWLINE}a sarar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#41",
+      "source_sha256": "666b6fd81551a086ecf0bd0adf64f68d1ca112b525347463747d93c7c0d247de",
+      "text": "Joy: O Remoraid vai ficar bem. Mas{NEWLINE}lembre-se: deixe-o o mais quieto{CLEAR}possível até as feridas sararem. E nada{CLEAR}de batalhas, entendeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#42",
+      "source_sha256": "c389830236b9da442b93b238adc0fa00a2c83a366d37120ed2fc77ed618d9f49",
+      "text": "Tá bom, Enfermeira Joy. Vou cuidar bem{NEWLINE}do Remoraid.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#43",
+      "source_sha256": "aa7987e16ad1193649579c654fbcbd016368288fdce6dc3e2da90b4a32e59258",
+      "text": "Hã... Enfermeira Joy, o{NEWLINE}meu Dunsparce...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#44",
+      "source_sha256": "e5820a82b137f9c21968ed3f171815b70f3c9124b1ded240b0f81c22b8a69105",
+      "text": "Joy: Eu já disse, o seu Dunsparce não{NEWLINE}tem ferimento nenhum. O Centro Pokémon{CLEAR}está muito cheio, então, por favor, não{CLEAR}venha me dar mais trabalho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#45",
+      "source_sha256": "405ad4f877f49ce17984633fba192d8b1f60d38176f7146684fb6b3056df19d2",
+      "text": "Então, quando você terminar, quer{NEWLINE}sair comigo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#46",
+      "source_sha256": "8358ea5577c45921a117fe01cc08ef212d340cda56c9c41aee663f10dd73d52f",
+      "text": "Joy: DE JEITO NENHUM!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#47",
+      "source_sha256": "18012aa7bb46871c29ad10671fd3bc276327c17879c7d85858fa8fd113cf41b2",
+      "text": "Ai, ai... Tá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#48",
+      "source_sha256": "764436378c14a27375ebd77443d348dbab380aecb097b55fb9045da75376ce5b",
+      "text": "Joy: Obrigada. Com a sua ajuda e a de{NEWLINE}alguns Treinadores de bom coração,{CLEAR}este grupo de pacientes parece quase{CLEAR}todo tratado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#49",
+      "source_sha256": "ae7b1644fce64f1e69b81983765e2668b236fedf21203cae5be7f142081dbb2d",
+      "text": "Joy: Oh? Há outro Pokémon ferido pela{NEWLINE}tempestade? Então, por favor, me leve{CLEAR}até ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#50",
+      "source_sha256": "ac0fe479cf2b06a4e5ddcb92203b85b8fd3f2372e452965bdd18038e603c70b9",
+      "text": "Joy: Os ferimentos do Igglybuff são{NEWLINE}mesmo graves. Só uma Superpoção não{CLEAR}vai bastar. Por sorte, tenho um pouco{CLEAR}de Cinza Sagrada, que nos vem da Torre{CLEAR}dos Sinos. Misturada com água para ele{CLEAR}beber, deve funcionar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#51",
+      "source_sha256": "268f661bf5ef9cf2fb21eff76929b84851c24521eb39ec0acadc428855138bce",
+      "text": "Joy: Aqui, Igglybuff, beba esta água{NEWLINE}com Cinza Sagrada. Você vai melhorar{CLEAR}num instante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#52",
+      "source_sha256": "32c003a04694a913ad6825b9fa9157e67712764b7baa2a07f78154b2ff73c4fc",
+      "text": "Igglybuff: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#53",
+      "source_sha256": "db288c15b4d705b560b158cb9ca89274b3739702926800a6d37c87191bea7f5f",
+      "text": "Igglybuff: Iii-ly!{SCROLL}Igglybuff está cheio de energia{NEWLINE}de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#54",
+      "source_sha256": "8a5bf98caa80dc48c2d7dd2ad87e34e5798e4bc5be3ad186fa94fff6cfdfba28",
+      "text": "Uau, Igglybuff, você está bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#55",
+      "source_sha256": "9bf5979fffea303eaf005ecf7744b849c13609a4646b6ef95df04f13744a4e6d",
+      "text": "Então é você, {VAR:0103:0}, do título de{NEWLINE}Campeão! Desculpe, nem reconheci. E eu{CLEAR}mandando alguém tão importante fazer{CLEAR}favor para mim... Que vergonha...{SCROLL}Aceite este item, com as minhas{NEWLINE}desculpas e o meu agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#56",
+      "source_sha256": "02c88dd2b323fff16f525970760e1779341e303c09e4d316815a46aaea06a809",
+      "text": "Joy: Obrigada pela ajuda. Agora todos{NEWLINE}os Pokémon feridos na tempestade devem{CLEAR}ter sido tratados a tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#57",
+      "source_sha256": "dc835ae42edc3149a886bb9ec6f0eb1dc7a753cea509ef07b0cd148f147787fc",
+      "text": "Que alívio! Achei que o Igglybuff não ia{NEWLINE}resistir! Obrigado, Enfermeira Joy.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#58",
+      "source_sha256": "972df08755aafbd2647069c806ef4c7defc97a5802d675ba9a32d3b0cac2eaf8",
+      "text": "Joy: É tudo graças a {VAR:0103:0}, do título{NEWLINE}de Campeão da Liga, que foi me avisar do{CLEAR}Igglybuff ferido para eu vir tratá-lo a{CLEAR}tempo. Agradeça direitinho também, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#59",
+      "source_sha256": "987099b68e138076e3f813857c290c9d608455b3d6c4791caa7665be80cb65e5",
+      "text": "Joy: Se os seus Pokémon precisarem{NEWLINE}descansar da viagem, será um prazer{CLEAR}cuidar deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#60",
+      "source_sha256": "499d130b77edea75b211dadfe50d130f71e8901c9a84c58f296197ad4e032bea",
+      "text": "A tempestade daquele dia foi fortíssima,{NEWLINE}mas o meu Snorlax nem ligou. A mania{CLEAR}dele de comer tudo que acha faz bem{CLEAR}mais mal à saúde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#61",
+      "source_sha256": "c9898d642803cdb0acbe02c482fd80b7416cc681dfd0389b68347de9b2083a48",
+      "text": "O meu Snorlax perdeu a voz de repente,{NEWLINE}então tive que vir pedir ajuda à{CLEAR}Enfermeira Joy.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#62",
+      "source_sha256": "f3d97b6e78ddeb76fba4884df1a6d4e903ee666ea4afb1a2b377fe64c95d75dd",
+      "text": "Snorlax: Snoo-la!{SCROLL}Snorlax sorriu, feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#63",
+      "source_sha256": "b61004f58881aae7b1bd10fd61952343786c50148a68b6671dcd56ae2e3d0db7",
+      "text": "Ai, ai... Será que incomodei a Enfermeira{NEWLINE}Joy chamando-a para sair...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#64",
+      "source_sha256": "9cdc65484eae0d266773df35d374f34025629cf897790744e642374e57668090",
+      "text": "Daqui a pouco vou pedir para a{NEWLINE}Enfermeira Joy olhar o meu Dunsparce.{CLEAR}Quando ela terminar, vou convidá-la{CLEAR}para comer com a desculpa de{CLEAR}agradecer. Isso! Esse é o plano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#65",
+      "source_sha256": "41a4f013d1b6ef1d826e2b41599b843affda366fab109be374672e2cd0399392",
+      "text": "Dunsparce: Dun-pa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#66",
+      "source_sha256": "1733de3ea4c03deb1c7cd6a34feb398690e4bd60cb92ba68b17aa95764900934",
+      "text": "A tempestade levou mais da metade das{NEWLINE}folhas do meu Burmy. Desde então ele{CLEAR}anda estranho, como se tivesse levado{CLEAR}um baita susto.{SCROLL}Como se trata uma coisa dessas...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#67",
+      "source_sha256": "0acc702aa6a3c11089d7d421957a47ee473e93ceeb4684b2065a8cfb09499e75",
+      "text": "Oba, o Burmy enfim voltou a ser{NEWLINE}tranquilo e sossegado como antes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#68",
+      "source_sha256": "d562a3a79b1279ec35130466288bf87e8edd7cfb74ccf81cecf773049f7bcee9",
+      "text": "O meu Remoraid foi arrancado da água,{NEWLINE}voou pelo céu e despencou com tudo.{CLEAR}Ver aquilo partiu o meu coração...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#69",
+      "source_sha256": "61d0fafa05902b8cd4486a5953245d584fae3c5dc1e38341da83eee5bf489763",
+      "text": "O Remoraid está bem. Que alívio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#70",
+      "source_sha256": "e9ab978f9c88a2961f1194780940ee37024baf6678c38be860229ae5ccbda2c3",
+      "text": "Remoraid: Reee----",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#71",
+      "source_sha256": "03bfde0f44cb0269d7f2e3cca29dbe82451eae86c09219eb4a0dbc13ac03ac72",
+      "text": "Crystal: {VAR:0103:0}, quando o Gold e eu{NEWLINE}passamos por aqui, achamos muitos{CLEAR}Pokémon feridos, então decidimos{CLEAR}ficar e ver se podíamos ajudar a{CLEAR}Enfermeira Joy.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#72",
+      "source_sha256": "b1402505b66c11a3c074781703dfde4668785cec501a96458b9bf5809d459bec",
+      "text": "Crystal: Também fico feliz de ver os{NEWLINE}Pokémon feridos melhorarem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#73",
+      "source_sha256": "e3d996a05ee144bc50d3055aaf73ef354e4cb36208ad271ea210098d48c7d133",
+      "text": "Baylee: Bayy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#74",
+      "source_sha256": "a5e2a71f7dde8b919029a90ae6deda4b48c53fecebae7ca5190a2e047060c47e",
+      "text": "Parasee: Para-sec!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#75",
+      "source_sha256": "98cfc0d453e9fccb5a7071a4156ff4b3d384453f4b8e6266e7a14ed36486ed26",
+      "text": "O Tyrogue se feriu porque não o treinei{NEWLINE}direito. A culpa é toda minha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#76",
+      "source_sha256": "b6e08be52dd35438adf7f54c111c877a65904b91291c449d985d2de4309b0f6e",
+      "text": "Aquela Treinadora é incrível. Curou o{NEWLINE}Tyrogue com uma espécie de pó mágico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#77",
+      "source_sha256": "b5cdaa28b8ff3cb53ec029624042d0368657a28f7e3b57ab363bf7bd7233abfb",
+      "text": "Gold: Ídolo, este Burmy não tem nenhuma{NEWLINE}ferida por fora, mas parece que tem{CLEAR}algo errado com a cabeça dele. Será{CLEAR}algum tipo de reação de estresse...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#78",
+      "source_sha256": "735cd00f6aea7d4159ce8b29619ae6db7de730c8afd40e2683e991d7dae9399e",
+      "text": "Gold: Então ele só precisava de umas{NEWLINE}folhas, é? Não me diga que o Burmy só{CLEAR}estava com vergonha porque não tinha{CLEAR}nada para se cobrir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#79",
+      "source_sha256": "910409aab8406aacd157af50e3c690af1e6583b95ac37a08bce01bef1a714850",
+      "text": "Quilava: Quii-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#80",
+      "source_sha256": "395546e437051b90f3dc46e6eb4049c97aa4ada058fd13cf1e074101f781a1d5",
+      "text": "Não há lugar mais seguro do que{NEWLINE}um Centro Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#81",
+      "source_sha256": "6d6f018848f05d2096f856b8798b366d8347cfb2fb794545e7892daa39d29a86",
+      "text": "Cubone: Cuuu-bon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#82",
+      "source_sha256": "2023807613b628a19fbec667a0152f992762a842136caa3365be07ad568d071c",
+      "text": "Bonsly: Bons-ly!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0374#83",
+      "source_sha256": "b91c69f49b8b5bac763f745e63b121c64221de3f784ac5f94507d2e8f71db67a",
+      "text": "De agora em diante, vou cuidar bem do{NEWLINE}Bonsly. Não vou deixar que ele se{CLEAR}machuque de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

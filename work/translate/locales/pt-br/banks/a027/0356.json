@@ -1,0 +1,2385 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 356,
+  "source_bank_sha256": "c5749a4e8953e0a91c2c42adb3b79e149a74991d5f7953e1718b7aac5ccfc073",
+  "strings": [
+    {
+      "ref": "a027/0356#0",
+      "source_sha256": "1a468a779fb19d3e6eb01b4bcfdda1e6a07048fe27ab8879bf7dbb5fc5f33957",
+      "text": "Ah, olá! Estamos preparando o Festival{NEWLINE}de Batalhas no Cabo de Cerulean, então{CLEAR}a passagem está fechada por enquanto.{SCROLL}Se quiser participar, volte um pouco{NEWLINE}mais tarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#1",
+      "source_sha256": "0087d4dd94223c9270101e0f2f9428df0db66527fd8d82ed77f12770ce667a2a",
+      "text": "{VAR:0103:0}: O festival ainda não acabou.{NEWLINE}Não posso ir embora agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#2",
+      "source_sha256": "266f6a0484ed5b41dda7b3b96947f1b26943d3c604f64ef9813ad005582c5023",
+      "text": "Misty: Eu sabia que você viria, {VAR:0103:0}!{NEWLINE}O festival já vai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#3",
+      "source_sha256": "a639efa0cd7c2b7188fe1fa8518a7b1e85e03b1a50d1d64e8419fd3dade769a8",
+      "text": "Misty: Até que enfim, {VAR:0103:0}! O{NEWLINE}festival já vai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#4",
+      "source_sha256": "55b8207091e640fba8241a8ccf0163371357c1beb665d88aa39a136f563085f4",
+      "text": "{VAR:FF01:200}Atenção, Treinadores!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#5",
+      "source_sha256": "21a5330d69a1c20001142d40e86dbec350f85cc532dafa3e0dda07ac3e81d929",
+      "text": "O nosso Festival de Batalhas do Cabo de{NEWLINE}Cerulean já vai começar!{SCROLL}O patrocínio deste ano é da{NEWLINE}estilosa, prática e completíssima{CLEAR}Loja de Cerulean.{SCROLL}Loja de Cerulean: a sua melhor escolha{NEWLINE}em compras!{SCROLL}Agora, as regras.{SCROLL}Quando ouvirem o sinal, partam daqui{NEWLINE}rumo ao Cabo de Cerulean.{SCROLL}No caminho, há postos de batalha.{SCROLL}Só segue em frente quem passar em cada{NEWLINE}um deles.{SCROLL}Quem chegar primeiro ao Cabo vence{NEWLINE}o festival!{SCROLL}A Loja de Cerulean, nossa{NEWLINE}patrocinadora, preparou um{CLEAR}ótimo prêmio.{SCROLL}Então deem tudo de si e mostrem o seu{NEWLINE}estilo e a sua habilidade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#6",
+      "source_sha256": "ac46c2206c88f7526b38807ec12b79dc1ea69ab6ff980fec4a2332c9a0f1688d",
+      "text": "E agora, a contagem regressiva{NEWLINE}para o Festival de Batalhas do Cabo{CLEAR}de Cerulean...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#7",
+      "source_sha256": "515a884be51302348ac70efe3f4e71dee77ac53f90c12aa22f4264aee5caaa4f",
+      "text": "Três...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#8",
+      "source_sha256": "c0417b0825465ed6e91444a7305e8f994b5733d7c42312ba8a7d415f35b28f87",
+      "text": "Dois...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#9",
+      "source_sha256": "0a6d38ae0de642a3f0297b41fb67706735245b507d284d0745a0cdca12716c6b",
+      "text": "Um...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#10",
+      "source_sha256": "1377454dd44613c4b238186016776ae0c24b225eee0b0e92485131d8e996919c",
+      "text": "{VAR:FF01:200}Valendo!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#11",
+      "source_sha256": "7be7fa330ebb26cc24f8156883c87ee595fb848f1d7ceb7f49ff9c6236946455",
+      "text": "Merda! Pare de me empurrar por trás!{NEWLINE}Não consigo nem andar direito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#12",
+      "source_sha256": "2b5345b8d48fd05dcd7516c151d6dfc1caefbec30fda1107c2db53c8f91f104d",
+      "text": "{VAR:0103:0}: Ah... Larguei rápido demais e{NEWLINE}acabei batendo em você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#13",
+      "source_sha256": "707888e3f735adfccec81830674e20784e544dc0dc70c3a2ec4a43cb508e250c",
+      "text": "{VAR:0103:0}: Era você que estava parado no{NEWLINE}meu caminho! E ainda reclama!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#14",
+      "source_sha256": "c42708b05e712cce4972ecd264ea7aa25eff57f9c99e6375d2414033485af103",
+      "text": "Tsc! Nem olha por onde anda.{SCROLL}Aqui mesmo, no festival, vou ensinar{NEWLINE}você a prestar atenção!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#15",
+      "source_sha256": "de0d3f5d8b69660f4bfa85a3a5cc84ee87bd4175a5fb01d40e0d0fef2823da8d",
+      "text": "Nada de atalhos! Isto é um festival{NEWLINE}de batalhas, então encare os{CLEAR}desafios direito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#16",
+      "source_sha256": "56fc6d5462c172c2358662a7f2c7a270d79abb5d949b1596029307ea5f147285",
+      "text": "Você é forte. Se acelerar agora, ainda{NEWLINE}dá para vencer.{SCROLL}Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#17",
+      "source_sha256": "1bcb47e3696bbcaa55a48b4902c828386788bcfa1dc394da43b59ed6a4cdd960",
+      "text": "Por aqui, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#18",
+      "source_sha256": "f75227eec0936c14f77f9ac2eedfe376b3cc75c3eaf45e21da89befe8f798e13",
+      "text": "Que raiva... Nunca pensei que perderia{NEWLINE}para uma criança dessas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#19",
+      "source_sha256": "d5ccb08a45d69674fe38b787ada7ebd42799dca46339a8817f00b6107c5bc709",
+      "text": "Misty: Como você é lento, {VAR:0103:0}!{SCROLL}Misty: Eu acertei todas as perguntas do{NEWLINE}quiz, sabia?{SCROLL}Se não se apressar, só vai ver as{NEWLINE}lanternas traseiras da Starmie até{CLEAR}a chegada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#20",
+      "source_sha256": "356679be1ffae6917b7664f3c85ff030ce09c15b42a1b051b5658c5846352bbe",
+      "text": "Misty: Você está meio devagar, {VAR:0103:0}.{NEWLINE}Já terminei o quiz daqui.{SCROLL}Vejo você na chegada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#21",
+      "source_sha256": "a22e8af76d782ea5cf18f2b04a79c8b73bae13c2541f21e6a296a534b68dba7e",
+      "text": "Muito bem, vou explicar as regras{NEWLINE}deste posto.{SCROLL}Você precisa responder às cinco{NEWLINE}perguntas do nosso quiz.{SCROLL}Se acertar todas, curamos os{NEWLINE}seus Pokémon.{SCROLL}Se errar alguma, vai ter que batalhar{NEWLINE}conosco como castigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#22",
+      "source_sha256": "f582b3362737417dd582e7ad559ab7155b4c40e5864f6f97e545fe7772b42fb5",
+      "text": "Aqui vai a primeira pergunta:{SCROLL}Qual é a precisão do golpe Onda{NEWLINE}de Trovão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#23",
+      "source_sha256": "32e48995f98ce3b76f2d3f5e2d2acddfeff6650b7b18628cfa739bfef4a03312",
+      "text": "100%",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#24",
+      "source_sha256": "e747bb4115cdd3296303e1512a718efcf382f81db9f88b19aea65cb3233095f0",
+      "text": "95%",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#25",
+      "source_sha256": "883caeb7ca1165a22441d8487203cc8aa9284ad7c0f5664c704f98ecb10849b4",
+      "text": "90%",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#26",
+      "source_sha256": "821343c8782b17473fc0ec391a7c2d66f648be47cb71d8455f81ebc84dd9f93c",
+      "text": "85%",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#27",
+      "source_sha256": "92df90aed0be39c9a3413a1fff15da77b3dcae0bb22579c48e4813634e48aa29",
+      "text": "Aqui vai a segunda pergunta:{SCROLL}Qual destes golpes do tipo Água não tem{NEWLINE}efeito adicional?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#28",
+      "source_sha256": "adba56394e496b47f3467c11c3da98d5a065a35fb161c230e60cbb41dbfefbc4",
+      "text": "Jato de Bolhas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#29",
+      "source_sha256": "d72648196b4bc7410319cb72c7ca363b4c3840527c9c4819d39005cffc0a8261",
+      "text": "Cachoeira",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#30",
+      "source_sha256": "0044c070f805c058d54c2fb2ba03b770d3402f680ffa293e5e43cdaf4138ce7f",
+      "text": "Aqua Cauda",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#31",
+      "source_sha256": "4a1e91f5e9d0bb419a6657ce28724fa2ae4ccc19d136cd559d44a19cc18f9b8e",
+      "text": "Pulso d’Água",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#32",
+      "source_sha256": "81f43eebe9e26387ff3a6269bc58ea1becb4af693529a5177987d4bcfcca8579",
+      "text": "Aqui vai a terceira pergunta:{SCROLL}O que faz o item Cachecol Escolha{NEWLINE}quando um Pokémon o segura?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#33",
+      "source_sha256": "61bccb249fc85712bae1a0352158996787a382f68d95008bd5a9736b9f0eaf35",
+      "text": "Aumenta Velocidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#34",
+      "source_sha256": "a4a51afbd74bfc4fcbdcbbf3a56acd6b1910df0bca6a67463dc7bfbd4597dd62",
+      "text": "Aumenta Ataque",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#35",
+      "source_sha256": "4b516c7cb8487931cf18697ad2048ca61f1f9cf962317eef1c854a17e4ec33d6",
+      "text": "Aumenta At. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#36",
+      "source_sha256": "bf6d0a997395262d5322a9e0f42f9a97b4865df500c6fad5356f12d94ea477e2",
+      "text": "Aumenta Defesa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#37",
+      "source_sha256": "83cb1e64eb0064fcda5921f281546de91ca7ef3ed807519b485bc43bc7eaf5b3",
+      "text": "Aqui vai a quarta pergunta:{SCROLL}Como a Natureza Atrevida afeta os{NEWLINE}atributos de um Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#38",
+      "source_sha256": "a358d0dde54a13d9d9290f23dcbda00f0e87b1fb6de021a2b893fc95d852de28",
+      "text": "+Ataque, -At. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#39",
+      "source_sha256": "e73fa25f81b31f26af459fc29eae2ca7e5dc960c521be2ed758db3cfaee1b598",
+      "text": "+Defesa, -Def. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#40",
+      "source_sha256": "188f0e7e42b08e19e113038be991e7d2219705c33919adb307d840b0bf28420b",
+      "text": "+At. Esp., -Ataque",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#41",
+      "source_sha256": "9b12287cd04d20ef9e86811b7498ab1c971baf2fcd5a92b4c8ae4d363cbae12d",
+      "text": "+Def. Esp., -Veloc.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#42",
+      "source_sha256": "7cef8777ca425702eeda9eea5ef1a560113f05d6d92996536dd1831591c89405",
+      "text": "Aqui vai a última pergunta:{SCROLL}Qual destas Habilidades não consegue{NEWLINE}ignorar o efeito de Intimidação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#43",
+      "source_sha256": "139214e02a878573fa01693ba27ac55958a87f85282d8be9208780962590bcc4",
+      "text": "Corpo Claro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#44",
+      "source_sha256": "4995e66fd731ee38b6b504e53b118208faf9787749dfcf2260ddb52be3c1eef7",
+      "text": "Mega Garras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#45",
+      "source_sha256": "824cb24596153ab23b540c1df17f2b12ca6d382f47f9ad25e55d10b981671b20",
+      "text": "Força Interior",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#46",
+      "source_sha256": "048ad60f993d8ef6e9a5dd66771370fd29867b5d966ae4533ea771cdc920fa5c",
+      "text": "Quebra-Molde",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#47",
+      "source_sha256": "7211dc4658f8293036a1d6139b104a7ca26b050be09dc89200d7b2697015a44f",
+      "text": "Acabaram as perguntas. Vamos ver como{NEWLINE}você foi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#48",
+      "source_sha256": "fc812a7583cd4c4412546749db3eac4c68ab0bb2089f0ca849f2527822e4793b",
+      "text": "Parabéns! Você acertou tudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#49",
+      "source_sha256": "5e9a889d6a98f79a259fd9fa09547fd2ed831918d057bcd570c1576d59f35f16",
+      "text": "Agora vou curar os seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#50",
+      "source_sha256": "4d0b358134abf59a1d5ad674c4ed66a3c20944f23dbe8807d92ef763c85a55f6",
+      "text": "Os seus Pokémon estão curados.{NEWLINE}Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#51",
+      "source_sha256": "9e64996eaa0a931b9c2b33137ff31905a4af051ba629b87bb14cc44cd7d921dd",
+      "text": "Sinto muito, mas você não acertou tudo!{SCROLL}Pelas regras, agora preciso{NEWLINE}desafiar você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#52",
+      "source_sha256": "93c99bcf7c4667bc034d1e2bcf4d3fee470ccfb3fe875f206e2d949137ff1537",
+      "text": "Você é mesmo fora de série. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#53",
+      "source_sha256": "c92ad589eb8a60671f5cf23d8b5eecb71f8e991152ba27376dad2e9f010d9b35",
+      "text": "Lá vem um, lá vem um! Finalmente, um{NEWLINE}competidor bonitão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#54",
+      "source_sha256": "331a77b68d8af568224f8f47517f44fddc3138acd6ef4f120dfe588f45bd475d",
+      "text": "Hã? Hoje, só garotas estão na frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#55",
+      "source_sha256": "16bf77875b3d453bc5186646aad4f75cbb8ffed5b51525612250935999294fb5",
+      "text": "Aaah, você é incrível, maninho! Virei sua{NEWLINE}fã! Que tal me dar um autógrafo?{SCROLL}Hi-hi, brincadeira. Continue assim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#56",
+      "source_sha256": "e2c5feaeae82412f1822b212b9ced90c069618c82602e90d88fd16026f62caec",
+      "text": "Você também manda muito bem, maninha!{NEWLINE}Virei sua fã!{SCROLL}Boa sorte no resto da corrida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#57",
+      "source_sha256": "67051c607323a980ce8ab803ae9fb81d60948f9139a476613345e937993e3288",
+      "text": "Não pode ficar enrolando assim!{SCROLL}Os competidores de trás estão{NEWLINE}alcançando você.{SCROLL}Se não se esforçar, talvez nem fique em{NEWLINE}segundo lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#58",
+      "source_sha256": "6020c959fbcc1edaf5b883fbfd814120e22ed1707fe4035242cfd5703eb504a4",
+      "text": "Sou o seu último desafio neste festival{NEWLINE}do Cabo. Aguente firme até o fim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#59",
+      "source_sha256": "8019d18b3c26f869f877cc6ebb7c12981705020d46a977bb7e40b4ce6c97ae2d",
+      "text": "Uau, uau, uau, uau! Você é incrível!{NEWLINE}Venceu todas as batalhas do festival{CLEAR}do Cabo!{SCROLL}Por favor, siga em frente! O glorioso{NEWLINE}pódio espera por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#60",
+      "source_sha256": "2cc0b56328f5cfba07a9a5ee7d31a0cf9d29c8770e2a23db273cbd3f316cd9dc",
+      "text": "Até que você manda bem!{SCROLL}Se correr agora, ainda pode conseguir o{NEWLINE}segundo lugar!{SCROLL}Não desanime. Chegar até aqui já é{NEWLINE}muito bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#61",
+      "source_sha256": "836150abb2359142de355a91afcbe05b5a65aa4a55e25243472391629efb85f6",
+      "text": "Que pena, cair no último obstáculo.{SCROLL}Aquela garota loira terminou as{NEWLINE}batalhas agora há pouco sem{CLEAR}nenhuma derrota.{SCROLL}Você não é ruim, mas acho que vai ter{NEWLINE}que se contentar com o segundo lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#62",
+      "source_sha256": "e1e711ed300ed6922e63433ba7dabd1ed94060c0af10d0cd59f5fca2d4eb91a7",
+      "text": "Perder duas seguidas não é lá um{NEWLINE}bom resultado.{SCROLL}Aquela garota ruiva acabou de{NEWLINE}vencer esta última batalha e foi para{CLEAR}a chegada.{SCROLL}Vá logo atrás dela. Talvez você ainda{NEWLINE}fique em terceiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#63",
+      "source_sha256": "6a27491b41793b415ec4b43236515cef5e0c2975c9e74d8f30be2c0415300885",
+      "text": "Oh, oh, oh, oh! Temos quem venceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#64",
+      "source_sha256": "977df537565bdac783382db0b10e278a66e82b4e2c4251cd999c60cb54501e0c",
+      "text": "Oh, oh! Chegou o segundo lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#65",
+      "source_sha256": "80a6213f495c06bf536701f2fd992de636b5cff54db34959eae011e091141c4f",
+      "text": "Chegou também o terceiro lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#66",
+      "source_sha256": "878506cb6f38353ac6605799635e4b16e9f71beed765d789ea2c3015d733ecaf",
+      "text": "Parabéns pela vitória! Por favor,{NEWLINE}espere um momento pelos outros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#67",
+      "source_sha256": "c1b7ab608fb8d856c0def5f09a0543cf780425ac148d580a602433d6d1249346",
+      "text": "Vocês dois podem esperar um momento{NEWLINE}pelos outros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#68",
+      "source_sha256": "15dd1f2a453c3dacfb3fc50409d274a9e9683a9360f151d11e75dd6ccb41b427",
+      "text": "Vocês três podem esperar um momento{NEWLINE}pelos outros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#69",
+      "source_sha256": "6d2b2d09db5b6b07129e31ffb5b7db8a61cd1005f1ae6a4d6863b9f11198085c",
+      "text": "E, com isso, todos chegaram.{SCROLL}Que comece a premiação do Festival de{NEWLINE}Batalhas do Cabo de Cerulean!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#70",
+      "source_sha256": "c9a6c1d49d7f4ab2354c8b2c2883540c64b859e08a4febe4fd3aeeb6e83b8031",
+      "text": "O primeiro lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}{VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#71",
+      "source_sha256": "4471be6b2ad12bdcbf32760df8727901827d124cd10f762ef19870793283570b",
+      "text": "O prêmio do primeiro lugar são quatro{NEWLINE}Doces Raros. Aqui estão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#72",
+      "source_sha256": "0f5bfaebb23a6906b6c117b89c0e7f1dfd99cd00bd3b65f2a1385e30c6d93a26",
+      "text": "O segundo lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}Cynthia!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#73",
+      "source_sha256": "1b007f79303c2e96b74d9262cb907b473969bf3be044ea9f7a2ed1079e077be8",
+      "text": "O prêmio do segundo lugar são dois{NEWLINE}Doces Raros. Aqui estão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#74",
+      "source_sha256": "8908fbcdd7f2d44af1079510487332571c4068821ca40f7bf78f2c3d29b69f2c",
+      "text": "O terceiro lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}Misty!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#75",
+      "source_sha256": "cf19a47478eada6edf035f9869da1af6b394b6e41bad96f51379cc8683827b86",
+      "text": "O prêmio do terceiro lugar é um Doce{NEWLINE}Raro. Aqui está!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#76",
+      "source_sha256": "88e270c092e3ecb4f1b935047de5a088f09f46ca70d7f0467e0f1085c1579c60",
+      "text": "Quem mais participou também ganha uma{NEWLINE}Bola Presenteada de lembrança.{SCROLL}Aqui está!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#77",
+      "source_sha256": "95baa468a24f9371aa028a35a79e5b77e5a85b82c99bd81afda1395b8646f722",
+      "text": "E assim termina o Festival de Batalhas{NEWLINE}do Cabo de Cerulean deste ano!{SCROLL}Continuem apoiando o crescimento da{NEWLINE}Cidade de Cerulean e comprando na Loja{CLEAR}de Cerulean!{SCROLL}Até a próxima, futuros Treinadores Ás!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#78",
+      "source_sha256": "25b76b8160fa9a643da9aa829b12ca7efd96c19463dff15d559d31515ee92e23",
+      "text": "O primeiro lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}Cynthia!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#79",
+      "source_sha256": "73f55a72be75340ce28f04811eb12c977bed086a9949af8069c29ab587aba5f7",
+      "text": "O segundo lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}{VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#80",
+      "source_sha256": "37e0818b758ecbf3c117a08511563dec7451808478f428f247dc037b95bb3009",
+      "text": "O segundo lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}Misty!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#81",
+      "source_sha256": "0f1698a4f2e0301b4dcad806a2370970d316e500d0bd34d1f145eb7b03806dfb",
+      "text": "O terceiro lugar do festival deste ano{NEWLINE}é de...{SCROLL}{VAR:FF01:200}{VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#82",
+      "source_sha256": "2400188dcd48bc1e7f85ae44e4e48668f606ee316f4aa041fb89057e3304be10",
+      "text": "Cynthia: Que bom ver você de novo{NEWLINE}aqui, {VAR:0103:0}.{SCROLL}Mas não é hora de relaxar.{NEWLINE}Vou continuar a minha viagem{CLEAR}de treinamento.{SCROLL}Não vá amolecer, hein, {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#83",
+      "source_sha256": "9c577489c96cec13599eee3cb7aa87fcfa327eaeff53dc31f848538909f5a921",
+      "text": "Misty: Respeito a sua força, {VAR:0103:0},{NEWLINE}mas ganhar uma Insígnia sem merecer{CLEAR}não é certo.{SCROLL}Agora que você mostrou a todos a sua{NEWLINE}força no festival do Cabo, podemos{CLEAR}voltar ao Ginásio e...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#84",
+      "source_sha256": "d00f710df895556135b454cda6c09bd63424e3e7a0bbc4ababcec00c4ae86170",
+      "text": "{VAR:FF01:200}Como pode?!!!!!!{VAR:FF01:100}{SCROLL}{VAR:FF01:200}Nãããão!!!!!!!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#85",
+      "source_sha256": "bcebdc33939a6db745cdaa0b29bf9410c9c5ab828ef07bf11cd64c2a6ef07f82",
+      "text": "Misty: Parece que tem alguém gritando{NEWLINE}na casa lá do Cabo! Será que aconteceu{CLEAR}alguma coisa?{SCROLL}Misty: Vamos, {VAR:0103:0}! Vamos ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#86",
+      "source_sha256": "12b1feec9f43830450c15705fca3e6f5e83610de013d039c65a870311ee9da80",
+      "text": "Uau, você venceu os cinco Treinadores{NEWLINE}da Ponte Pepita! Que talento!{SCROLL}Em homenagem a alguém tão excepcional,{NEWLINE}preparei um doce finíssimo.{SCROLL}Por favor, faço questão de que aceite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#87",
+      "source_sha256": "ce82fbd3c68de872d96d9b605a59cc6b7cd3b8634a422d93cd887ea3f7cb6529",
+      "text": "Aceitar o doce delicioso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#88",
+      "source_sha256": "103fddccf3a147b93e4f3e4ed8c6b370c3a6b54bcdb82320726508a72c85f156",
+      "text": "Tsc, não caiu na conversa. Então vou{NEWLINE}ter que tomar à força?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#89",
+      "source_sha256": "361898cb73171d426adc7f11bd549640e31d75c562cb4fa64a87807aeb7139ae",
+      "text": "Humpf, lembre-se disto! Um dia, a Equipe{NEWLINE}Rocket vai dominar o mundo.{SCROLL}Quando esse dia chegar, os seus{NEWLINE}Pokémon e o seu dinheiro vão ser{CLEAR}todos nossos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#90",
+      "source_sha256": "dd23d6cb342c2c6e201c22509e74c8ae36ef7ee576152c8e3fd3bd4d9c4a4773",
+      "text": "O tempo anda tão maluco{NEWLINE}ultimamente que o meu Pokémon{CLEAR}aprendeu um golpe especial.{SCROLL}O tipo e o poder dele mudam conforme{NEWLINE}o clima.{SCROLL}Quer aprender? Se quiser, eu ensino.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#91",
+      "source_sha256": "c184403122e34fa66914f5b068a6168a45a7fef7be5c0e18464d2f9d9b871b3c",
+      "text": "Não quer aprender...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#92",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "A qual Pokémon devo ensinar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#93",
+      "source_sha256": "3b2b64ffd7a76d79b1f9c07b73ad8c6afe541e4d0cd166059772f81e2b62ca19",
+      "text": "Desculpe... Esse Pokémon não consegue{NEWLINE}aprender Esfera Climática.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#94",
+      "source_sha256": "355a81cf06853934989a1f9c309eb4efc1a1dbd52d542b5a428319a330ad7d50",
+      "text": "Hum... Nem alguém genial como eu{NEWLINE}consegue ensinar golpes a um Ovo...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#95",
+      "source_sha256": "538357ba86c7a8d1be76f0fe7356dfa314d3a112896cf28c37eeb32468ad43a7",
+      "text": "{VAR:0100:0} já sabe Esfera Climática!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#96",
+      "source_sha256": "4022687fa2f75b80f628fc0771ae23cfeb98752c7d3c777bb0f6aec9b9453223",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Esfera Climática...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Esfera Climática?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#97",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#98",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#99",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#100",
+      "source_sha256": "f897cf88ba8c248209c63268a320bcdd98a0577ca182e47407fcd7a33488f06a",
+      "text": "{VAR:0101:0} aprendeu Esfera Climática!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#101",
+      "source_sha256": "e65bfabf0257cc5e47a4484f74875108042bbdce6f3d3c8d04e9202f1f208178",
+      "text": "Hum, hum! {VAR:0100:0} já parece ter{NEWLINE}mais força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#102",
+      "source_sha256": "7bb24233637c607889b45edf09fb14f848881f47abe84bac1b34c6c0a0039961",
+      "text": "Desistir de ensinar{NEWLINE}Esfera Climática?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#103",
+      "source_sha256": "f50fa1a8ac3e670cc775a4708427bb843ce5a0374ebd4f7c2c067e4a196e3de2",
+      "text": "{VAR:0103:0} aceitou o doce finíssimo e deu{NEWLINE}uma mordida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#104",
+      "source_sha256": "2f8005743b9ed56991f6289006e27ebceeab6e0d089fb1bff042c361d9f8366f",
+      "text": "{VAR:0103:0} sente um cansaço enorme!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#105",
+      "source_sha256": "8f7fd1f22344faecee15f34552d82141e09dc2d5f91e13df1417a76709a23e35",
+      "text": "Olá! O Festival de Batalhas do Cabo de{NEWLINE}Cerulean já vai começar.{SCROLL}Ainda estamos nos preparativos, então{NEWLINE}espere mais um pouco, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#106",
+      "source_sha256": "d7734fca8473f8813c3d3783d4a5086c2e320784c74ba3dc0e1930e37e5f2c0e",
+      "text": "O festival já começou. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#107",
+      "source_sha256": "6f474c60f8ec54a9b759343f9cfe2f4b611e5e7802795df21d639aa83c7d2635",
+      "text": "Até um Montanhista como eu se apaixonou{NEWLINE}pela vista do Cabo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#108",
+      "source_sha256": "c32d87014e0a07f4ec0bc4287a3febe39639aeb61011d35166581f901397968d",
+      "text": "Faz muito tempo que me preparo para{NEWLINE}esta batalha no Cabo.{SCROLL}Hoje eu não perco para ninguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#109",
+      "source_sha256": "94529459488293f5342fc2720363605d4cccbf00e122c0f9de8d33693065a575",
+      "text": "Cynthia: Você também vai participar da{NEWLINE}batalha do Cabo, {VAR:0103:0}?{SCROLL}O Blue estava aqui agora há pouco,{NEWLINE}mas parece que se cansou de esperar{CLEAR}e foi embora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#110",
+      "source_sha256": "a8fa9991726a533033d6ba9a8876abc566d2e66e7120717f842f1cdebe39bb03",
+      "text": "Batalhar aqui no Cabo... Isso, sim, é{NEWLINE}romantismo para um homem do mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#111",
+      "source_sha256": "4d9a04fd54cd7ab3e7b9506dcde1e9eb09d157518fe573d6fc145753c59c2fff",
+      "text": "Oh ha-ha-ha-ha! A batalha do Cabo já{NEWLINE}começa pegando fogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#112",
+      "source_sha256": "3309baa2b0c07bb36b522fb59249f1a7033281589da8f33d22c2375ce7086ec6",
+      "text": "Humpf. Você é um osso duro de roer, mas{NEWLINE}eu ainda dou conta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#113",
+      "source_sha256": "da6305cc316612b90719cddb9e71bdec92dedf717f8a693cddda017dd454e263",
+      "text": "Cynthia: É bem como eu esperava de{NEWLINE}você, {VAR:0103:0}.{SCROLL}Mas não vou desistir tão fácil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#114",
+      "source_sha256": "f75227eec0936c14f77f9ac2eedfe376b3cc75c3eaf45e21da89befe8f798e13",
+      "text": "Que raiva... Nunca pensei que perderia{NEWLINE}para uma criança dessas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#115",
+      "source_sha256": "91ec969179c6644850dd53b38f8da6da7bd0b3cd2772bcc40d3cfccf63172d1d",
+      "text": "O nosso trabalho é encarar{NEWLINE}cada batalha com seriedade{CLEAR}e responsabilidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#116",
+      "source_sha256": "27a253162461e0cc59dcb5a6f88b0036e99d2fdc0cf4ebacdf0b70609dbd53f3",
+      "text": "Vir aqui sentir a brisa do mar no tempo{NEWLINE}livre é tão relaxante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#117",
+      "source_sha256": "36bf0784fbf840c5fce0b00acc49c2949a0394fff40ac09897e0683def89087e",
+      "text": "Você já passou por este posto.{SCROLL}Por favor, siga para o próximo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#118",
+      "source_sha256": "8ab8e3ab516ff7e2874f6ec2e32b947b1a487f6bca55e9d36cc31c342bf1dfdf",
+      "text": "Ser examinadora na batalha do Cabo me{NEWLINE}faz sentir tão importante.{SCROLL}Hi-hi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#119",
+      "source_sha256": "a73e15fe7478b25e7f26df10d590d2827f9985ad87f8ee1d4ddcefcd3c4b4f78",
+      "text": "Estou avaliando outra pessoa agora.{NEWLINE}Por favor, não interrompa, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#120",
+      "source_sha256": "39fa88d87aff03f75e9b98262d40792496dd005c55b2bb8a9ae27fe42cd87298",
+      "text": "Se já terminou o seu desafio, siga logo{NEWLINE}para o próximo posto.{SCROLL}Pare de ficar no meu caminho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#121",
+      "source_sha256": "09611714d09291e8f664e254df48d362fb3180563c2d6ca4a1f9000c7b31b4fc",
+      "text": "Estou concentrado no quiz. Não{NEWLINE}fale comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#122",
+      "source_sha256": "ad2dc06b42d51ced7d39b671565dd3beb39a31b1de85b73cf5be673cdd96bc61",
+      "text": "Se já terminou o seu desafio,{NEWLINE}vá andando.{SCROLL}Não atrapalhe quem vem atrás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#123",
+      "source_sha256": "409b3f92b87bfe4c8ae0a17ebcf6a4156dcadf13be182ad0772ecd4c1c328284",
+      "text": "O seu desempenho no festival do Cabo{NEWLINE}foi simplesmente deslumbrante. Oh{CLEAR}ho-ho ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#124",
+      "source_sha256": "f49c139d7351498e60f5b0576f2d9d72b47e091a050f7cd1f74fd5993da77c76",
+      "text": "Você é tão boa, menina. Aposto que tem{NEWLINE}um monte de fãs, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#125",
+      "source_sha256": "4ce95e28bfde0dc7cce1cc7ace28ca78a23d01c0a3a30cb00789f4a03a64791e",
+      "text": "Humpf. Não vai ser tão fácil me vencer{NEWLINE}em batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#126",
+      "source_sha256": "df0be5a2e563d44f857558444f00ca408bee4c3a718b3cc11a9ff8811af1c570",
+      "text": "Misty: Pela honra do Ginásio de{NEWLINE}Cerulean, não vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#127",
+      "source_sha256": "b5b8ccfed2e3cfcaaf32a68baa4cb7e1e32bf7a03b7623e2844d5792a20d3491",
+      "text": "Cynthia: Quem diria que haveria um rival{NEWLINE}tão forte no festival do Cabo!{SCROLL}Fiz bem em viajar para treinar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#128",
+      "source_sha256": "de5e0a6a81a06f89122ae31a028fea6684cb927be3474255ac35441c4617438a",
+      "text": "Aquela Treinadora da batalha do Cabo{NEWLINE}era tão bonita e tão forte.{SCROLL}Não consigo tirá-la da cabeça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#129",
+      "source_sha256": "ae64eb3c95073279f4369a7b27d70341c83bd72292f0dc29bdea64ad875cc823",
+      "text": "Ha-ha! Batalhar com alguém tão{NEWLINE}elegante faz bem ao corpo e à alma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#130",
+      "source_sha256": "5da022052d4d8bc3dc6ad34643d15a470fceedf569fc34a42f862ca1a26a21ef",
+      "text": "Só falta mais um... Uf, uf,{NEWLINE}estou exausto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#131",
+      "source_sha256": "05e5d7f825783a742dd3b64767d3395d477cab22a075342e4ce2ec5365cc1146",
+      "text": "Saia da frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#132",
+      "source_sha256": "5da68b890a387d02159f77c185278d5400768d75fd71be9f2780218361c0becc",
+      "text": "Opa, quanto mais eu batalho, mais eu{NEWLINE}me animo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#133",
+      "source_sha256": "3333493c362c9ea6b8b9eb2440b115dec5cd2aa8f722c8a2c8a79bca67043a38",
+      "text": "Misty: Já me alcançou e me ultrapassou?{NEWLINE}Nada mal, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#134",
+      "source_sha256": "04dd67b9ce0204ee09cb291d2c4c7d1f3e9a692bb7bc674eaf36d69777e0dd4f",
+      "text": "Gabite: Gabiiiiii!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#135",
+      "source_sha256": "a635fab34320b64387ea58d7364f7df3ee9217e58d5b086cd60f07d1493a2aae",
+      "text": "Starmie: Sta-mi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#136",
+      "source_sha256": "e468733a41a0994ba2d6b3d4bb7f8fed7801cc6c10f9241771a81a4422980486",
+      "text": "O Cabo de Cerulean é um ponto de{NEWLINE}encontro famoso entre casais.{SCROLL}Você também veio aqui para se encontrar{NEWLINE}com alguém de quem gosta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#137",
+      "source_sha256": "db2512461e215f72043814975d00834948efa5f48563f3b2906130d3b829508b",
+      "text": "Você veio só?{SCROLL}Vir ao Cabo de Cerulean sem um par...{SCROLL}Não é meio solitário?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#138",
+      "source_sha256": "7a450b68aae59503d33939980188fae0a378af5c41de3eccfb6b32c0e5392b2f",
+      "text": "Enfermeira Joy: Encontrar você aqui de{NEWLINE}novo, que coincidência! Ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#139",
+      "source_sha256": "caf0e0da176efc506a31b2856bcadc57e2693a2f73818d8001446735ce0edc73",
+      "text": "Misty: {VAR:0103:0}, finalmente sou a Líder{NEWLINE}do Ginásio de Cerulean!{SCROLL}Não porque o meu pai era o Líder antes{NEWLINE}de mim, mas porque reconheceram a minha{CLEAR}própria força.{SCROLL}Misty: O meu sonho de tantos anos se{NEWLINE}realizou. Que sensação boa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#140",
+      "source_sha256": "a7b15e4ddba1909d46b699bed8eba2f81d8de376122ee3d41bc869e09820045b",
+      "text": "Bill: Ah, {VAR:0103:0}! Fiquei tão ocupado{NEWLINE}convidando todo mundo que ainda não{CLEAR}montei a churrasqueira do piquenique.{SCROLL}Bill: Converse um pouco com o pessoal.{NEWLINE}Fica pronta num instante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#141",
+      "source_sha256": "42cc1539841937804abd1de116b53f4403d7cbf9411435f30452257c5d0f06ca",
+      "text": "Curtis: Você é {VAR:0103:0}, do título de{NEWLINE}Campeão da Liga!{SCROLL}Não acredito que alguém tão jovem seja{NEWLINE}a maior força da atualidade.{SCROLL}Curtis: Adoro batalhas Pokémon. Pode{NEWLINE}me dar umas dicas aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#142",
+      "source_sha256": "a72d919e2825300b4ddbd642b24f03e0f83f4dcd53588c4f8dcbdce6df87eb2f",
+      "text": "Curtis: Uma chance rara de enfrentar o{NEWLINE}título da Liga... Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#143",
+      "source_sha256": "696cd26327c9dbe7d9ddf248264015e0f41fa3a5819b8c5e188b6038bc8d74b5",
+      "text": "Curtis: Que bom! Vou dar tudo de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#144",
+      "source_sha256": "13ce8253452dc6a99525649b9226d1df679673a4fec13d04e8ec41a59cd3e535",
+      "text": "Curtis: É a força da Liga{NEWLINE}mesmo. Impressionante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#145",
+      "source_sha256": "b0b4aca9ade9760f34cc5cc641a7586beef41dc7a6dfde992829e10a23743a89",
+      "text": "Curtis: Obrigado pela lição! Sinto que{NEWLINE}melhorei muito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#146",
+      "source_sha256": "ebed2c0d7f9c44df95cbf1b9441ed8a7c088950e7dbc56a8cb583da7d3374751",
+      "text": "Brock: A senhorita Daisy tem uma beleza{NEWLINE}de fazer inveja à lua e às flores!{SCROLL}Mas a senhorita Anemone, lá da Cidade{NEWLINE}de Pewter, também é adorável...{SCROLL}Brock: Ah, que dilema terrível...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#147",
+      "source_sha256": "e1bb9bfefcc977d8cd6fd284ce73307cb2c6d3ab291892f23d435ae629f2fc8e",
+      "text": "Curtis: Não consegui virar Líder de{NEWLINE}Ginásio, mas conhecer todos vocês{CLEAR}também foi uma bênção.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#148",
+      "source_sha256": "cff5b12f2fa0f4d5670c887c989fdee95076426bf102c34a3e7486e908e50147",
+      "text": "Dragonite: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#149",
+      "source_sha256": "078a045e601ce0b2d71fe8bb6140f366ebad0b3532e76bfdbea603c624073dc4",
+      "text": "Bill: Ué?! Este Dragonite...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#150",
+      "source_sha256": "99816dbf9c095aabc00105d8af975aa426f809b0f9b7f076d0f0487421869032",
+      "text": "Bill: Veio entregar uma carta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#151",
+      "source_sha256": "5739363248ce4d0483a5934d15edf8cf5d6573a0896f191cf28d188a589237ba",
+      "text": "Bill: Obrigado! Eu fico com a carta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#152",
+      "source_sha256": "a19f8cdcb815e801c71c0d2280b5d20fdff4648843dac3d44592cd6c84146088",
+      "text": "Bill: Vamos ver o que é isto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#153",
+      "source_sha256": "353a455af93c427b64cd37ff023358163be72d7731cdc402c9c9693735c9622c",
+      "text": "Bill: O destinatário é {VAR:0103:0}? Ah, não{NEWLINE}é para mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#154",
+      "source_sha256": "0198b4ffa76b3ebf93c385e11e861fd6b64e0742cc69f493ea0b059c04794bb0",
+      "text": "Bill: {VAR:0103:0}, mandaram uma carta{NEWLINE}para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#155",
+      "source_sha256": "c7e73a4be3ef95396a65fd8203003f357c82691ddceac61ccda4a9c0d1143628",
+      "text": "{VAR:0103:0}: Uma carta para mim? Por que{NEWLINE}mandariam para cá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#156",
+      "source_sha256": "97b1d0dc3526e11dd4fa644246cb6b4524a4452471059ae578653ae02d5f44ec",
+      "text": "Bill: Agora que você é Campeão, vai ver{NEWLINE}é de alguma fã maluca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#157",
+      "source_sha256": "cf28abe73ad25b99d40007fc9bd248ddfa09c41e351f89526a6cafd082e1b87d",
+      "text": "Bill: Agora que você é Campeã, vai ver é{NEWLINE}de algum fã maluco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#158",
+      "source_sha256": "eaea8ae07e0d479c008f5e7dc967c486a7e27784164b8bed94b6a12eba5b0340",
+      "text": "{VAR:0103:0}: Vou abrir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#159",
+      "source_sha256": "0f43ce9cdb6fccfae65886c18437a0aec6754d1dfaf349bfc6af9372ec614e0f",
+      "text": "{VAR:0103:0}: A carta diz...{SCROLL}Prezado Sr. {VAR:0103:0},{SCROLL}Perdoe-me por escrever tão{NEWLINE}de repente.{SCROLL}Soube que o senhor derrotou a Elite dos{NEWLINE}Quatro e se tornou o novo Campeão da{CLEAR}Liga, o Treinador Pokémon “mais forte”{CLEAR}de todos.{SCROLL}Acontece que eu acredito ser, agora, o{NEWLINE}Treinador Pokémon “mais forte”.{SCROLL}Por isso, eu o convido para um duelo que{NEWLINE}decidirá quem merece esse título.{SCROLL}Todos os que estão com o senhor podem{NEWLINE}vir como testemunhas.{SCROLL}O duelo será no andar mais profundo da{NEWLINE}Caverna de Cerulean, na arena{CLEAR}subterrânea que acabo de construir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#160",
+      "source_sha256": "6c8a7ef02709fa8490faea467b1b594ad39e0c04258dfc97f43952f7fd4b03b8",
+      "text": "{VAR:0103:0}: A carta diz...{SCROLL}Prezada Srta. {VAR:0103:0},{SCROLL}Perdoe-me por escrever tão{NEWLINE}de repente.{SCROLL}Soube que a senhorita derrotou a Elite{NEWLINE}dos Quatro e se tornou a nova Campeã{CLEAR}da Liga, a Treinadora Pokémon “mais{CLEAR}forte” de todas.{SCROLL}Acontece que eu acredito ser, agora, o{NEWLINE}Treinador Pokémon “mais forte”.{SCROLL}Por isso, eu a convido para um duelo que{NEWLINE}decidirá quem merece esse título.{SCROLL}Todos os que estão com a senhorita{NEWLINE}podem vir como testemunhas.{SCROLL}O duelo será no andar mais profundo da{NEWLINE}Caverna de Cerulean, na arena{CLEAR}subterrânea que acabo de construir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#161",
+      "source_sha256": "faa6969c7bdb51b631f942b237cf6ef8806d0a12be8fc0b6a224ac569cec8909",
+      "text": "Bill: Que ousadia! Sabe que {VAR:0103:0} tem{NEWLINE}o título da Liga e ainda diz ser o{CLEAR}Treinador “mais forte”.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#162",
+      "source_sha256": "ac01bcb0b7d09a8fa4d6cf761bf8e1555a7e41a9be1dc0bfa10b10d3d192d767",
+      "text": "Brock: Uma arena dentro da Caverna de{NEWLINE}Cerulean? Quem será...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#163",
+      "source_sha256": "96eae2b9196af39e69e61921e8c5ba1cf25e1c879a735b4f6ae5b7b1b7b6e31a",
+      "text": "Misty: {VAR:0103:0}, isso é uma provocação{NEWLINE}clara! Você vai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#164",
+      "source_sha256": "f2b8a861a09d08562abe2acd6d51de1c24f48dec5f884c4c1890a9a6f9ed8448",
+      "text": "{VAR:0103:0}: Hum... Estou com um{NEWLINE}péssimo pressentimento.{SCROLL}...{SCROLL}{VAR:0103:0}: É melhor vocês irem para casa.{NEWLINE}Eu mesmo posso ir ver o que é.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#165",
+      "source_sha256": "aa4883389203cd92764f9efe95f1ce9daeed1ad914cb6d9e35b06846fde98306",
+      "text": "Misty: De jeito nenhum!{SCROLL}Alguém está tramando algo na{NEWLINE}Caverna de Cerulean. Como Líder do{CLEAR}Ginásio da cidade, não posso ficar de{CLEAR}braços cruzados!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#166",
+      "source_sha256": "df7a1a721a6f8da3875153736a6a1fa7565e5176edf9fd0bd38640963266c176",
+      "text": "Brock: Seja qual for a intenção de quem{NEWLINE}mandou a carta, construir uma arena às{CLEAR}escondidas na Caverna de Cerulean é{CLEAR}muito suspeito.{SCROLL}Como Líder de Ginásio da Liga, agora que{NEWLINE}sei disso, tenho que investigar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#167",
+      "source_sha256": "9e249918de2be48ae91c43fd94cb622911c0ed1605aa73f3d18537aece2cd9eb",
+      "text": "Curtis: Afinal, sou um Treinador Ás que{NEWLINE}recebe auxílio da Liga.{SCROLL}É claro que vou com vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#168",
+      "source_sha256": "066802f0993f5ae3221f5a3b7faa749104dac0b1fd2264430f8356a4ffc497fb",
+      "text": "{VAR:0103:0}: Certo. Vamos nós quatro{NEWLINE}preparar os itens e os Pokémon e{CLEAR}depois nos encontramos na Caverna{CLEAR}de Cerulean.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#169",
+      "source_sha256": "f6baf048d7d26cc9d53518100c75fc1a1edf32811143001d75b0e7935692ad0e",
+      "text": "Misty, Brock e Curtis: Certo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#170",
+      "source_sha256": "15f5d1df7e51ba006dedecc6684cee78d7687e09a8a60710169aa8b4e97625c0",
+      "text": "Gyarados: Gyaa-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#171",
+      "source_sha256": "d29c0c88a1395d7eae48f700784b243fe0e50bd29bf274d15562226a69a2c71d",
+      "text": "Seel: Seee-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#172",
+      "source_sha256": "d4c79d64f48321f5eefe37af32119fc9592936a6d6b58358f60507d23529b601",
+      "text": "Que dia lindo e ensolarado no Cabo.{NEWLINE}Perfeito para um piquenique!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#173",
+      "source_sha256": "ba1bda6177b1ca5736e4d3bd66608c5f2fec3723402b5362bcfb9370dc489a5c",
+      "text": "Daisy: Ver a minha irmãzinha virar{NEWLINE}Líder de Ginásio me deixa feliz do fundo{CLEAR}do coração!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#174",
+      "source_sha256": "c395e3b2490337282eea1d5475a5fe44d77701fea8871824ede5266be70b96c2",
+      "text": "Cabo de Cerulean{NEWLINE}Casa do Bill",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#175",
+      "source_sha256": "90bcabe11711a092b43984c68f4dd17f60ca68bc9596e9bc527a36d244d1281c",
+      "text": "Suicune: Suiiii-cune!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#176",
+      "source_sha256": "7b12e4a4fb8ca925a9a308ba887a79c6f5c5beb0cfa208095f9d010b3031d598",
+      "text": "O Suicune está olhando para você. Ele{NEWLINE}quer lançar um desafio.{SCROLL}Batalhar com o Suicune?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#177",
+      "source_sha256": "1f18892b46ad78197e7c5e852e92d7702513e6a44fecd89501d7fe6cb15e04f7",
+      "text": "Misty: Ah, {VAR:0103:0}! Que coincidência,{NEWLINE}você também veio ao Cabo de Cerulean.{SCROLL}Que tal tirar uma foto comigo com esta{NEWLINE}vista linda?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#178",
+      "source_sha256": "c1fa67e806c373d32b0c61424648b285006baba25edc2de61cac1eb43bf38119",
+      "text": "Misty: Tsc~ Então esquece.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#179",
+      "source_sha256": "1dbf0e0cd031e14730306c1fe10f547db35ba6fa8fc6f689dc398434cccb4018",
+      "text": "O álbum de fotos está cheio.{SCROLL}Por favor, organize as fotos do seu{NEWLINE}álbum em um PC.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#180",
+      "source_sha256": "0f15fa2f0b472e01a079183c4f508cbc0c01859f73f90c8e0140cf53f752e980",
+      "text": "Misty: Estava só esperando você{NEWLINE}dizer isso!{SCROLL}Misty: Lá vai. Digam xis!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#181",
+      "source_sha256": "7ebda22dba0f763bfff91e38bb960ef5fd8642a1dffc620f34b6994ef00a9108",
+      "text": "Misty: He-he, essa sou eu. Ficou ótima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#182",
+      "source_sha256": "86f8ef5649d92d8e1e96b15edeb728c47ceabb13ad5f8c3fe75d42efe2586b04",
+      "text": "Misty: {VAR:0103:0}, o Cabo de Cerulean é{NEWLINE}famoso entre os casais.{SCROLL}Vamos tirar uma foto aqui!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#183",
+      "source_sha256": "6aff86b3af815dcca0d51d9687a26e4a87e16aeb22df7101f9917194192a1e85",
+      "text": "Misty: Deixa eu ver... Hum, ficou muito{NEWLINE}boa. Essa sou eu.{SCROLL}Mas... acho... que a gente podia ficar{NEWLINE}mais perto um do outro...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#184",
+      "source_sha256": "0ecc26200f62558557da2f03241dc0550998f169f04d590224f937a5ed2c87a7",
+      "text": "{VAR:0103:0}: Ainda dá tempo de chegar{NEWLINE}mais perto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#185",
+      "source_sha256": "10518de8206079cfe7082357ddbf15f17007f89d60083e4238fe5740eb63f35c",
+      "text": "Misty: Ah! {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#186",
+      "source_sha256": "55b46aa02cdb8ce375ebdc4daed5b3bcc823bc75a5f31521ff202c4357f1c647",
+      "text": "Misty: Que abraço apertado foi esse...{NEWLINE}Mas... eu gostei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#187",
+      "source_sha256": "664ff0eb4cca30edcba3b05e6dccd70f790e678842613679432df2d00abde0fc",
+      "text": "{VAR:0103:0}: Então que tal mais um abraço?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#188",
+      "source_sha256": "e84bb0ca52ba801e05ee975a53d7845b88d6ff739d00637c6d65fb469588ed7a",
+      "text": "Misty: {VAR:0103:0}... Meu coração{NEWLINE}está disparado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#189",
+      "source_sha256": "95be4fbfa1dc5fc44e6b03c2298144d5493050f1d092fef8a4d153f188da8235",
+      "text": "{VAR:FF01:200}Gold: Uau!{VAR:FF01:100}{SCROLL}Gold: Que brisa boa!{SCROLL}Vamos logo, Exbo, já estamos quase no{NEWLINE}Cabo de Cerulean!{SCROLL}Ué? Tem alguém ali? Parece... o{NEWLINE}meu ídolo?!{SCROLL}E abraçando alguém?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#190",
+      "source_sha256": "b5289d7271d529cc47cf3b3a9d0dbc3fe6026e5dd863bbee776e93a710c11d52",
+      "text": "Misty: Vem vindo alguém... Ele viu a{NEWLINE}gente se abraçando...{SCROLL}Aaaah!!! Que vergonha!!! Vamos!{NEWLINE}Vamos embora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#191",
+      "source_sha256": "a03ea6ddd2d998aa97a9d103b08f571d803fd60235c60727bc13df238c8682f3",
+      "text": "Gold: Ah ha-ha, é o meu ídolo mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#192",
+      "source_sha256": "4e05f79bcccc0e61046778b75f53ae971a65c5796c2dc5d2df01689225aed4dd",
+      "text": "Gold: Ué? Não tem mais ninguém aqui?{SCROLL}Achei que tinha visto alguém com você{NEWLINE}agora há pouco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#193",
+      "source_sha256": "48a00ca94f647a32c4aac9290d4883b866e34cc276615cb04eb1e71a834fd170",
+      "text": "{VAR:0103:0}: Ah... bom... Vai ver você se{NEWLINE}enganou, ha-ha.{SCROLL}Mas e aí, Gold, o que traz você à Cidade{NEWLINE}de Cerulean?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#194",
+      "source_sha256": "c0f51454374d35f531a85004b105dc6d9d745a001d144ab41b91ff2a6cd49dee",
+      "text": "Gold: Cansei de ficar na Cidade de New{NEWLINE}Bark e saí para passear.{SCROLL}Não esperava encontrar o meu{NEWLINE}ídolo aqui!{SCROLL}Desde o confronto no Planalto Índigo,{NEWLINE}venho treinando os meus Pokémon.{SCROLL}Já que nos encontramos, Ídolo, batalhe{NEWLINE}comigo e veja o quanto eu melhorei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#195",
+      "source_sha256": "d1f8cf5282729cbd39b0f7e2c756dd3a39530c216a8470e83a3b99eefc7ededf",
+      "text": "{VAR:0103:0}: Tá bom. Quero ver o quanto{NEWLINE}você evoluiu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#196",
+      "source_sha256": "96a06c2ca612b75b72c9bb16f548d5aed86a41ca3be13b6a400d1e7ef60dad6a",
+      "text": "Gold: É o meu ídolo mesmo. Preciso{NEWLINE}treinar ainda mais.{SCROLL}Vou conhecer outros lugares. Até{NEWLINE}mais, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0356#197",
+      "source_sha256": "d1f5f2f4c77ac4532cc111d30844f6ffdb9697832fbe258d7fad89cce1e5611c",
+      "text": "Gold: Ídolo, você pegou leve comigo de{NEWLINE}propósito, não foi?{SCROLL}Preciso treinar ainda mais.{SCROLL}Vou conhecer outros lugares. Até{NEWLINE}mais, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

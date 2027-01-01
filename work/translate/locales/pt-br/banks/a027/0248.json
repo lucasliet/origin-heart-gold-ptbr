@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 248,
+  "source_bank_sha256": "06cbdaabf28f318cdc08630423794609611176e3beddedabb16154119c527a5a",
+  "strings": [
+    {
+      "ref": "a027/0248#0",
+      "source_sha256": "e4c40d3fe1777e80c452d31b1b6a9bc287c822840e5ddb0561a9195c2b76c0ae",
+      "text": "Boas-vindas! Boas-vindas ao{NEWLINE}novo S.S. Anne!{SCROLL}...É o que eu queria dizer. Mas a{NEWLINE}manutenção do motor está demorando!{SCROLL}Ainda não temos nenhuma{NEWLINE}partida marcada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#1",
+      "source_sha256": "cd323287b264c651345f16fc03d98ae2a0abd8073f2c703822ac0a25579e6286",
+      "text": "Boas-vindas ao S.S. Anne, o navio{NEWLINE}veloz! Posso ver o seu Bilhete S.S.,{CLEAR}por favor?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#2",
+      "source_sha256": "e6946e5230967f9476cf123aefadfcf981293b200576ff4a5b5ebe9321df2a52",
+      "text": "{VAR:0103:0} tentou mostrar o{NEWLINE}Bilhete S.S....{SCROLL}...Mas não há bilhete nenhum!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#3",
+      "source_sha256": "ff9f9abe09f85ab0326600e34bf3879583428a8948b1ed4670a08388b5f5c396",
+      "text": "Entendo...{SCROLL}Eu adoraria deixar você viajar de{NEWLINE}graça, mas regra é regra. Espero{CLEAR}que compreenda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#4",
+      "source_sha256": "045b9173f80678072a0ed47d9ad31e9fbb1645a465fa6704ccda8685818c452c",
+      "text": "{VAR:0103:0} mostrou o Bilhete S.S.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#5",
+      "source_sha256": "04e0593713eade7debd0492326c314590c19d0a345fd7969cd1c475d60c64dc5",
+      "text": "Certo, bilhete conferido!{SCROLL}Já vamos zarpar. Suba logo a bordo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#6",
+      "source_sha256": "04d956268e31b5d46b9d86f3c033e30f8a59d89ea8802ee3a1ab617169721350",
+      "text": "O quê? Você já me mostrou o bilhete.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#7",
+      "source_sha256": "d6688996c3d6eed8f3f8908aed7bdf2b539f942e977048417ea7e272e3f412fa",
+      "text": "Boas-vindas ao S.S. Aqua!{SCROLL}O seu bilhete... Certo, está aqui.{NEWLINE}Pode entrar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#8",
+      "source_sha256": "b8a333f558228e604ddddd12174fda17b0b6d1c0efef96ad2c862002d8efd66a",
+      "text": "Navegar todo dia cansa até um navio!{NEWLINE}Hoje não há viagem.{SCROLL}Ele parte para a Cidade de Vermilion às{NEWLINE}segundas e sextas. Não se atrase!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#9",
+      "source_sha256": "173f53e5fb46c387d06ae21c0ff583ed6984eae31f405ba893cfdbd895cd99e2",
+      "text": "Prof. Carvalho: Olá! Você está com cada{NEWLINE}vez mais jeito de Campeão, {VAR:0103:0}!{SCROLL}Está na hora de a sua Pokédex ficar à{NEWLINE}sua altura. Deixe-me vê-la um segundo.{SCROLL}Vou melhorá-la com o Modo Nacional.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#10",
+      "source_sha256": "173f53e5fb46c387d06ae21c0ff583ed6984eae31f405ba893cfdbd895cd99e2",
+      "text": "Prof. Carvalho: Olá! Você está com cada{NEWLINE}vez mais jeito de... Campeã, {VAR:0103:0}!{SCROLL}Está na hora de a sua Pokédex ficar à{NEWLINE}sua altura. Deixe-me vê-la um segundo.{SCROLL}Vou melhorá-la com o Modo Nacional.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#11",
+      "source_sha256": "27366cee5d2a47f609548ce635148c0b9f5655e83e5eee5ff552df37e2cd842e",
+      "text": "A Pokédex de {VAR:0103:0} recebeu o{NEWLINE}Modo Nacional!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#12",
+      "source_sha256": "3af1e07b57511e99b5cbf00258adf25561646eb48f93d1691425e75aa7231d38",
+      "text": "Prof. Carvalho: Não vai ser fácil{NEWLINE}completar a Pokédex Nacional...{CLEAR}Continue se esforçando!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#13",
+      "source_sha256": "584990b7e91b1f1c932530eaf36395eae2fbabcd2230ebe3e052de8e1389e02d",
+      "text": "Nossa! Já é tão tarde assim?{SCROLL}Tenho que gravar um programa na rádio{NEWLINE}da Cidade de Goldenrod!{SCROLL}Você finalmente vai para Kanto, não é?{SCROLL}O meu laboratório fica em uma{NEWLINE}cidadezinha chamada Pallet. Se passar{CLEAR}por perto, me mostre a sua Pokédex!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#14",
+      "source_sha256": "8e122103273670919023b79781a358b3f6a74b18d9518f2d1b4eeb71f7201213",
+      "text": "O novo S.S. Anne é movido a jato, por{NEWLINE}isso cruza o mar em alta velocidade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#15",
+      "source_sha256": "dacaadb5dcac40ce43ad9166e19609a738db6022f6db7b8d4889fe7d7ec9ebb4",
+      "text": "Você veio de Kanto?{SCROLL}Dizem que tem um monte de Pokémon{NEWLINE}raros por lá!{SCROLL}Que sorte a sua~ Eu também queria ir~",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0248#16",
+      "source_sha256": "6e0c6ce421c2cb52d1a6506084ac3544369419d6934cfe7e90ea356c341a90a0",
+      "text": "Boas-vindas ao Porto de Olivine!{SCROLL}Para manter a navegação de Johto em{NEWLINE}dia, a Liga Pokémon reformou por{CLEAR}completo o Porto de Olivine.{SCROLL}Comece a sua viagem pelo mar neste{NEWLINE}porto novinho em folha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

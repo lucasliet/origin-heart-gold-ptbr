@@ -1,0 +1,1257 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 591,
+  "source_bank_sha256": "de80addf79cc6f9985fe65fd53650bade7f6f17a2d12b63f558549adb55ec915",
+  "strings": [
+    {
+      "ref": "a027/0591#0",
+      "source_sha256": "8b02f8686a3a903cc63df1a7f57cd3f5fc9e67362e619926af3baf82ba45a38a",
+      "text": "Boas-vindas! Aqui é o Cassino!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#1",
+      "source_sha256": "9676c9f6fc5cc0f19cc1831a69518010746b7439af52d071714cca760c7a214b",
+      "text": "Quer umas fichas?{SCROLL}Sinto muito, mas você não tem um{NEWLINE}Porta-Fichas para guardá-las!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#2",
+      "source_sha256": "e0a214ced843a650e77ee29e9cf77243323c0a1e59520868e614a44ee8f521bf",
+      "text": "Quer umas fichas?{SCROLL}São $500 por 50 fichas.{NEWLINE}Quer comprar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#3",
+      "source_sha256": "cd5c18ab08084ffee31f6b2a7a99e0ae9ba0345402318354a213859412647377",
+      "text": "Obrigada pela compra! Aqui estão as{NEWLINE}suas fichas! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#4",
+      "source_sha256": "9faccc7c4761d19a499e3821f43856928f1fd8c4b847e0f39ddf623692be8f55",
+      "text": "O seu dinheiro não dá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#5",
+      "source_sha256": "f0c710ed19e253620407c98de0cfa3c9eda1654e0e1335ffe079cf67655e8f7b",
+      "text": "O seu Porta-Fichas está cheio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#6",
+      "source_sha256": "67d0741fae889285daedc017f374a394376379bed4ffb0343d75ab36bcf751f9",
+      "text": "Não quer? Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#7",
+      "source_sha256": "0b45bda89a0bd8df38d4663ab58a3781e9a3cef66421e9c408e151cbc30ad58e",
+      "text": "Boas-vindas!{SCROLL}Aqui você troca as suas fichas pelo{NEWLINE}prêmio que quiser! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#8",
+      "source_sha256": "e71796298b5c4dcb46815dbfebae23690d9fd7b6a3d207b2d140caced64f86ad",
+      "text": "Entendi. Então junte bastantes fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#9",
+      "source_sha256": "cdac40e266aa71846cb3f1c4a9ac9af511674c5c1e3fdfc77e7963b6faca2522",
+      "text": "Você não tem fichas suficientes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#10",
+      "source_sha256": "166382307155fa2b0fd5209bc8017f42ae32ad04dab607fd0305ba4ed9dbea65",
+      "text": "{VAR:0108:0}. É isso mesmo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#11",
+      "source_sha256": "d6ab224ebe8845a4b2bf03dc1fa67d448ec85bfbef32c6f2d61e558a440a1b6a",
+      "text": "Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#12",
+      "source_sha256": "2dc8516eb78a379ff6b81804d7d57b7e591a52418fd67312e10099b99e1d104e",
+      "text": "A sua Mochila está cheia.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#13",
+      "source_sha256": "784e08dbab3e721e5d8e7076034755876d7c81bc3ee5c96e27684e8006bff213",
+      "text": "Você não pode levar mais Pokémon.{SCROLL}Guarde alguns dos que estão com você{NEWLINE}e volte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#14",
+      "source_sha256": "24afafe2ff1192ca638d5a09ceb965786477e9235ec71d0bcd2e9fbe2848cfdf",
+      "text": "Quer {VAR:0100:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#15",
+      "source_sha256": "d5f6d9e642afe21a64db563cc88d9741104c312965299c2f90244741cfd7884e",
+      "text": "{VAR:0103:0} recebeu {VAR:0100:1}! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#16",
+      "source_sha256": "d3361bc843de8a79778df082f019e2df429f3866da32e8492d322274083cfb75",
+      "text": "Boas-vindas!{SCROLL}Aqui você troca as suas fichas pelo{NEWLINE}Pokémon que quiser! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#17",
+      "source_sha256": "735e1d3d58b7f72b4aba5c2c089774889b67a5c5c38649361d826b63b112b5e8",
+      "text": "Você guardou {VAR:0108:0} no{NEWLINE}Bolso {VAR:0112:1}. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#18",
+      "source_sha256": "0268ed32f514eac5a0620360673510615e7e82565d8a3b8e3153afeb85b9e9a8",
+      "text": "Esta máquina paga bem mais fácil que{NEWLINE}as outras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#19",
+      "source_sha256": "46b2a3edab68e3e86e47976119a79ce53c557d921db6726de8030a4aacfac1cd",
+      "text": "Está se divertindo? As máquinas daqui{NEWLINE}são todas do último modelo!{SCROLL}Você não acha um Cassino tão moderno{NEWLINE}em nenhum lugar de Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#20",
+      "source_sha256": "3f890fe56bffd0fff68392a7f2a7928d15303be904e8cf505d3ec91acf388553",
+      "text": "A minha vida inteira depende desta{NEWLINE}rodada! Vamos, gire! Gire!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#21",
+      "source_sha256": "b82211c4e884dbccf81d0252766a7ae31d0d63b0bfa0c9968e0efc84b8137dfa",
+      "text": "Os rolos desta máquina param da{NEWLINE}esquerda para a direita.{SCROLL}Quando uma luz pisca, quer dizer que{NEWLINE}aquele rolo pode ser parado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#22",
+      "source_sha256": "17fbed71abbf0f6a35ddabf0e41ca450774dccacf679bddc308ee98ee091db19",
+      "text": "Não paro até ganhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#23",
+      "source_sha256": "578ec7847ff9f474a1e10fa5285677e3642e26c7ebda0607c8bd7216ee3a7394",
+      "text": "O meu Pokémon aprendeu{NEWLINE}Raio Congelante!{SCROLL}Levei uma eternidade para juntar as{NEWLINE}fichas, mas enfim valeu a pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#24",
+      "source_sha256": "3aa96c0a27bcb5e1d4196219b5cbe453e472940dd60af4909e26ec1eaea22c6a",
+      "text": "Olhar para a tela das máquinas o dia{NEWLINE}todo me deixou zonzo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#25",
+      "source_sha256": "4c0344339fdbe9972f271106ee9e494acb8c80560e4269db66058d344bc0c6d5",
+      "text": "Não dá para jogar sem um Porta-Fichas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#26",
+      "source_sha256": "787b90ac17eb63adb9629b226d6772e0e0dd334eec023eca131e89870b91f0a9",
+      "text": "Você não tem fichas suficientes{NEWLINE}para jogar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#27",
+      "source_sha256": "d4fdf03299e6124133d544fe8508c1c09461579311a0af90b2a22b81dcf90443",
+      "text": "Tenho uma história louca e comprida{NEWLINE}sobre caça-níqueis. Quer ouvir? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#28",
+      "source_sha256": "c1cd9867f34b0f84a4f263c47e2aefb50a21ebbc2e8650a7c096ab2d6f373d71",
+      "text": "Ainda quer ouvir a minha história{NEWLINE}louca e comprida? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#29",
+      "source_sha256": "a9256353a10457462d0346c693b5ae911edd755113f03349ec35767774ac5b28",
+      "text": "Quando quiser ouvir aquela história{NEWLINE}comprida, venha me ver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#30",
+      "source_sha256": "2668ae903d5054ea435460bc5d3cc7ef83fa55aefcfb35114146650f06edf335",
+      "text": "Depois de ouvir a minha história{NEWLINE}louca e comprida, não sente que{CLEAR}aprendeu muito?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#31",
+      "source_sha256": "7d9c62f158bfb559ae297cab7551e8ff8746d3aefac19dc797d0cc29d0510733",
+      "text": "Para ser bom nos caça-níqueis, você tem{NEWLINE}que pegar o jeito dos rolos.{SCROLL}Leia para onde eles vão e aperte um{NEWLINE}pouco antes. Assim é mais fácil acertar.{SCROLL}O “7” é fácil de ver, então fique de{NEWLINE}olho nele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#32",
+      "source_sha256": "32655b063c5a711818d8e403011ce501b4cfeb0c15708177bbf0738d517b36e9",
+      "text": "Se alinhar Pikachu, Marill, Bolota{NEWLINE}ou Repetir,{SCROLL}observe bem o Smeargle na tela.{SCROLL}Se ele estiver feliz, quando sair um “7”{NEWLINE}ou uma Poké Bola, as fichas que você{CLEAR}ganhar vão disparar!{SCROLL}Então, assim que os rolos se alinharem,{NEWLINE}fique de olho na expressão do Smeargle.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#33",
+      "source_sha256": "aafc52df3b99a830e8c042b64eda95b66667597d5c7afff4c9889360fc95fcf6",
+      "text": "O jogo tem três modos que mostram o{NEWLINE}humor do Smeargle.{SCROLL}O primeiro é o Modo Normal.{SCROLL}O jogo sempre começa nele.{SCROLL}O segundo é o Modo Tristonho.{SCROLL}Quando a área em volta do Smeargle{NEWLINE}ficar azul, você entrou nesse modo.{SCROLL}Nele é mais difícil sair um “7” ou uma{NEWLINE}Poké Bola,{SCROLL}mas é mais fácil sair Pikachu, Bolota,{NEWLINE}Marill ou Repetir.{SCROLL}O terceiro é o Modo Animado.{SCROLL}Quando a área em volta do Smeargle{NEWLINE}ficar vermelha, você entrou nesse modo.{SCROLL}Nele é mais fácil sair um “7” ou uma{NEWLINE}Poké Bola. É a sua grande chance{CLEAR}de enriquecer!!{SCROLL}Quando dominar os três modos, vai{NEWLINE}ver que ganhar é moleza. Vá{CLEAR}observar com atenção.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#34",
+      "source_sha256": "9468bdb2b2a3ecedab4e74dc427b357b29be3ddab2a49e65870606cf781cd3ec",
+      "text": "Quando o Smeargle faz cara de bravo,{NEWLINE}está de péssimo humor.{SCROLL}Se você perder um “7” ou uma Poké Bola,{SCROLL}ele fica furioso e pode até mudar o{NEWLINE}modo atual!{SCROLL}Quanto mais caras de bravo, mais rápido{NEWLINE}ele se irrita.{SCROLL}Quando o modo muda, o Smeargle já{NEWLINE}desabafou, e aparecem várias{CLEAR}carinhas sorridentes.{SCROLL}O modo não muda de novo por um tempo.{SCROLL}Mas, se você continuar errando, o{NEWLINE}humor dele volta a cair aos poucos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#35",
+      "source_sha256": "d32106ca16968ccb16993f317169f5b9631c5a5ed34a185f2eb83ca7d5447d7e",
+      "text": "Quando sai um “7” ou uma Poké Bola,{NEWLINE}você joga o bônus.{SCROLL}No bônus, a sua chance de ganhar{NEWLINE}aumenta. É outra grande oportunidade{CLEAR}de enriquecer.{SCROLL}Além disso, quando o bônus acaba, você{NEWLINE}sempre entra no Modo Animado.{SCROLL}Assim a sua maré de sorte continua!{SCROLL}Quanto mais você ganhar no bônus,{SCROLL}mais tempo dura o Modo Animado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#36",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#37",
+      "source_sha256": "326a25083efa44f488e1b3f2a3969e83bf741ee4859c0619e30a32749d365c8d",
+      "text": "MÁQUINA TÉCNICA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#38",
+      "source_sha256": "f35ffcf3c58a300ec81ab99016ff6c97b6ba9a221cb544788eb6a2cf8e84c9c3",
+      "text": "ITENS DE SEGURAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#39",
+      "source_sha256": "f1dcc3f7c5d01adfb3e612baf027bdee941e7c3295ed21bd6e4dc8e5861f7cd2",
+      "text": "Substituto{NEWLINE}2.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#40",
+      "source_sha256": "b4cb3754cc8aa9462db72bfda875cb472fd9e901b01603afa8b43d1b7cbb7a9c",
+      "text": "Dança Espada{NEWLINE}4.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#41",
+      "source_sha256": "af11cb831780db5a56b2df1ab5ac3bf950e4570c325dc38c72443296f085bbd0",
+      "text": "Descansar{NEWLINE}6.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#42",
+      "source_sha256": "8b1ebe709bd56d175e2411603b5d5e9d75d0ae96f025c30132afb48cc7ef7711",
+      "text": "Lança-chamas{NEWLINE}10.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#43",
+      "source_sha256": "e694572293ee71b9f19962de0527896fdfc08360857daab4c5ce7ee0b31fd638",
+      "text": "Raio Congel.{NEWLINE}10.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#44",
+      "source_sha256": "76326a59c7787b28e1aaef912a48aa23e20a83c0ac3d35c5d3d1e7baa862cbed",
+      "text": "Relâmpago{NEWLINE}10.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#45",
+      "source_sha256": "193a1d41fe5a9424504b5a89191927fe21489c6f66d81d84368351ffe7b598b2",
+      "text": "Cachecol Seda{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#46",
+      "source_sha256": "b8a6537fea67ce801aecda41b6fae2386fb2c847454e7e118510012f7621d377",
+      "text": "Lente Ampla{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#47",
+      "source_sha256": "95a08fd5748b72a1739389fa80b2ce045be7835615758e7a7dfff1b55ea5fd17",
+      "text": "Lente de Mira{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#48",
+      "source_sha256": "6393a30421e67c1457f6d8561f195daacc9730f86a4c2f30c017bfef8c3a43a0",
+      "text": "Metrônomo{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#49",
+      "source_sha256": "586d5b6c87527f103b46c13e9ba8bb8ddf2be2dd3f6f2c5ec31e564cc5cf675f",
+      "text": "Abra: 200 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#50",
+      "source_sha256": "85a98b6426351f8d3f9ccc77eb12aeb29ce5a9b6c652989c2775636a19d4dc0e",
+      "text": "Ekans: 700 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#51",
+      "source_sha256": "f7c4fe296d71b4a1fd684f29d4b405a3b5f314f98d11c20a6b2b58a297c9d408",
+      "text": "Dratini: 2.100 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#52",
+      "source_sha256": "a49cc05324442b0406c34fe23728f0236c78880721513d9993ee188adfddac4d",
+      "text": "Sandshrew: 700 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#53",
+      "source_sha256": "c559530673565f37f8d2d9237097c7745c6d1e08f690e07d8133ce68288f440f",
+      "text": "Gold: Vai! Vai! Vai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#54",
+      "source_sha256": "2f0bc7c86a254c1430b26fba528de111f0c998644b0429d4d09369e1769ae6cc",
+      "text": "Gold: Isso! Três Poké Bolas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#55",
+      "source_sha256": "e9d63c3a8923fb95c98c48d12b51b0c20e0b9af8e41b97be81c3cd296d785007",
+      "text": "Gold: Como vai por aí, Togepi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#56",
+      "source_sha256": "3554ccaa0383375d0d53787c7c6a97768ba9cf151cbc73c06a2278486a112f91",
+      "text": "Togepi: Tog-pi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#57",
+      "source_sha256": "d61b0130d8f2df732eb8a867d9b4fa34704299594d5dc3c7bbbc496e2024689a",
+      "text": "Gold: Caramba, três 7?! Você ganhou{NEWLINE}tudo isso?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#58",
+      "source_sha256": "f5a4aac16251fcd75fb2db488e0ba66f4342474138dc649a9fa829fd8f0435d0",
+      "text": "Gold: Ah, é você, Ídolo! Eu estava tão{NEWLINE}ligado nas máquinas que nem vi você do{CLEAR}meu lado, ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#59",
+      "source_sha256": "657bbbbd4b19c9784f7af796b61ff16b36785ee512e76051561cdf82007e75b2",
+      "text": "{VAR:0103:0}: Este Togepi é...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#60",
+      "source_sha256": "3db3d9fa513ed9bd68f1f2869a38c3749bea45f64701a41b621d19090b0f9269",
+      "text": "Gold: Ah, este carinha? Lá em Violet, o{NEWLINE}Professor Elm mandou o assistente me{CLEAR}dar um Ovo, e, depois de eu cuidar dele{CLEAR}direitinho, chocou.{SCROLL}Gold: Mal saiu do Ovo e já sabe muita{NEWLINE}coisa. Ganha nas máquinas até mais do{CLEAR}que eu. Ha-ha, puxou ao Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#61",
+      "source_sha256": "b8d0856502406f92a9e454c5aa7ff504af62c6c4c9b04dc48ecb340ceb8cc0a1",
+      "text": "Gold: O Togepi e eu ganhamos um monte{NEWLINE}de fichas aqui. E você também tem um{CLEAR}Porta-Fichas, Ídolo, então vou dividir{CLEAR}com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#62",
+      "source_sha256": "3793d81371368b6ffcc13fcd7703b8bd33f7ec3f14ce45802841475ff38cf29f",
+      "text": "Recebeu 1000 fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#63",
+      "source_sha256": "2b8273a27e91f97d682d984efe67d98006109a03cd06fc32ffd7866ad56457b1",
+      "text": "Gold: Os caça-níqueis são um barato.{NEWLINE}Jogue também, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#64",
+      "source_sha256": "54552e1d1e1f45a108910cf18a6157a80f0bc7a4029a268a35ec2e02ab878e54",
+      "text": "50 fichas por $500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#65",
+      "source_sha256": "c7f6e811a2aa65d0b69e34ee930c3c93778810c65af99ee8d221c589731d54cb",
+      "text": "500 fichas por $5000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#66",
+      "source_sha256": "77af2f337c1d4d74e01293481a94622cd25c2fc780fba19916c0115877e82b5c",
+      "text": "Não, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#67",
+      "source_sha256": "18cabe4aaea30fbb6ecf2b57c028b6a59b1a56773a427018d5a91a98d916d334",
+      "text": "He-he-he, ganho quanto eu quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#68",
+      "source_sha256": "1458fffe2daec5136d60ce1574200d333a2ae01db47e4ac7f0d770f031bdd4df",
+      "text": "Você tem um Magnemite?!{SCROLL}Fique longe de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#69",
+      "source_sha256": "f811007e9f1addf78d61a14ebcc170add599b2e444d6e40221f74c3eb33af224",
+      "text": "Magnemite parece feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#70",
+      "source_sha256": "e9a78567ca887c88c4f4ee849818448a472406480257fd5b2cf9fea8ef569e46",
+      "text": "Ei! Fique longe de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#71",
+      "source_sha256": "f601019d996dbc6b68ef4c08f6fbf22d694eb53c3f6104f26f2d1ce7d93eb5ab",
+      "text": "Magnemite puxou um ímã do casaco{NEWLINE}do homem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#72",
+      "source_sha256": "c67ac0d4a83687da125a09222ac122492e552ba665be912d0a5a9eab2adcaa95",
+      "text": "O que está fazendo?! Devolva o meu ímã!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#73",
+      "source_sha256": "3675c52373d427a83d37b3923802fd3531052f5daf74aecc6dc46bd2f10c3298",
+      "text": "Snif... Por favor, devolva o meu ímã.{NEWLINE}Conto com ele para os caça-níqueis. Se{CLEAR}devolver, dou 2000 fichas! Que tal?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#74",
+      "source_sha256": "24e8b9446c2123e3d3273b954255cc494bdba7ec514089f947ffc04dae1cca9c",
+      "text": "Tá bom, tome o seu ímã",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#75",
+      "source_sha256": "ce855ba731d397d60ddb1a622d24a78a0765dfb81a8a9d53ac62ee38b79a7cc7",
+      "text": "Vou denunciar a trapaça",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#76",
+      "source_sha256": "759dcf967d09fcbf3a66bf1eb0144d5719c3129011ada372bdc748a8bcc4161d",
+      "text": "{VAR:0103:0}: Trapacear com ímã é errado.{NEWLINE}Venha quietinho comigo ao balcão do{CLEAR}Cassino e aceite o castigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#77",
+      "source_sha256": "fa61638d992a539d470f76b30b1fa665719d8270eff77e1436efcf295731dd45",
+      "text": "Seu...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#78",
+      "source_sha256": "87c2c47443e7ae86c25409680f5b8339c1f9cbe773126944cbab516586d86434",
+      "text": "{VAR:0103:0}: Olá. Este homem estava{NEWLINE}trapaceando no Cassino com um ímã. Deve{CLEAR}ter ganhado muitas fichas assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#79",
+      "source_sha256": "548edf09186ef4f7ca3e0160d193062b4c7e54b2b9e8ee312401bc97117d1b4d",
+      "text": "Ele fez o quê?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#80",
+      "source_sha256": "a64947018041f77fbb7bac8686e2adb8622e8b237cff3b1b7e1c7eac33070632",
+      "text": "Então é você que anda trapaceando com{NEWLINE}um ímã para ganhar fichas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#81",
+      "source_sha256": "4a25358db8e1c9bef7707484ec61687d3eaa04b688de2db3bb720c680a3f2063",
+      "text": "Hã... ah... hum...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#82",
+      "source_sha256": "6eee20c850029e70cb44b2101adfceccdc9bfc90ef49406c0fe31878eae53a70",
+      "text": "S-sim...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#83",
+      "source_sha256": "4f00581977f950b3cb0c94bbea894028472b6961fea9d49df33571f37d8ba3b2",
+      "text": "Francamente, quem ainda dá um{NEWLINE}golpezinho desses hoje em dia?{CLEAR}Pelas regras da casa, além de{CLEAR}devolver as fichas que ganhou{CLEAR}trapaceando, você deve pagar o{CLEAR}mesmo valor de indenização.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#84",
+      "source_sha256": "2b53e31abafc118cdc3ebeed0166285ed4bca2b16e81783a1de318575f421522",
+      "text": "Ah... Eu... Eu não tenho dinheiro...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#85",
+      "source_sha256": "770b89e919a8e2c546ca85939f790ae2a88cb5a7b09fb75ad0afe75b7f3f0bc4",
+      "text": "Não tem dinheiro? Então fique e pague{NEWLINE}trabalhando aqui. Ou prefere ir para{CLEAR}a cadeia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#86",
+      "source_sha256": "f4e0001f3335bd76fdf2825e48ce8ce7d6dcf1b5b18286ef9812643f0c27a94e",
+      "text": "Eu trabalho! Eu trabalho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#87",
+      "source_sha256": "422b6fb3b9b40b23e9b0d94a9fc25d2c6762f938e930536a6dd61ee421967d64",
+      "text": "Obrigado por ajudar a pegar este{NEWLINE}sujeito. Você nos poupou de um belo{CLEAR}prejuízo. Aceite estas 50 fichas como{CLEAR}uma pequena lembrança!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#88",
+      "source_sha256": "311d7942f4368744831321f5b27defa6ffe5f491199651af4a1f315f457adef5",
+      "text": "{VAR:0103:0}: Já que tem fichas para mim{NEWLINE}nessa história, tome o seu ímã de volta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#89",
+      "source_sha256": "b5aca79715592ad76c3e1e1a4d2b7b6a43fde60617ea7705010a44604a8ebc1d",
+      "text": "He-he, valeu mesmo! Pegue estas fichas,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#90",
+      "source_sha256": "1fa6cef62085198d98dac678b384bd4a97a4beb0ab7fec2c1fa505f4e76cb2cf",
+      "text": "Não conte a ninguém que usei um ímã, tá?{NEWLINE}Por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#91",
+      "source_sha256": "2a1c3104f70210c23d2c2ff90889fa723996bd464a89215d15f14f8ed6011440",
+      "text": "Com os meus truques infalíveis,{NEWLINE}enriquecer da noite para o dia não é só{CLEAR}um sonho, ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#92",
+      "source_sha256": "7259d7280012b4b6237b2c9f0346b5f58e89e5d83666f3e9da9e1dd90c1d6336",
+      "text": "Sou o mais rico deste{NEWLINE}Cassino, ha-ha-ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#93",
+      "source_sha256": "9321731ab2dc4a5fedd67eb7c85751c231658f7ea4747949537c719f751b77aa",
+      "text": "Os clientes andam ganhando tanto{NEWLINE}que o preço das fichas subiu. São{CLEAR}$5000 por 50 fichas. Quer comprar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#94",
+      "source_sha256": "32dea200fc1e9f18540547eec62a3ed4f97b94c69c5d1fa513c4548d2df5680f",
+      "text": "50 fichas por $5000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#95",
+      "source_sha256": "b81755eabfa04a8244ca5f171cd2626906918a98b6752c026019f9ef29b86ab6",
+      "text": "500 fichas por $50000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#96",
+      "source_sha256": "b1b6270f0f79a5f1c79f54f499ec8e9c70af63bb1ad0227cf13d9ba0b5081936",
+      "text": "Tem alguém neste Cassino que ganha com{NEWLINE}uma frequência absurda...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#97",
+      "source_sha256": "6c26202a07f0bc1308b9082531c009aef829375bfe6f6457e55127c9d703e205",
+      "text": "Snif... Por que eu nunca ganho, e tem{NEWLINE}gente que se enche...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#98",
+      "source_sha256": "be9b8e9bd23f244c39bc3055edf7cf72eef28659e9d31a9790302ae87380b04e",
+      "text": "Vi umas pessoas ganhando feito loucas,{NEWLINE}então achei que a chance aqui devia ser{CLEAR}alta. Apostei tudo o que tinha nas{CLEAR}máquinas, mas não ganho nada. Agora{CLEAR}perdi quase tudo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#99",
+      "source_sha256": "9ce840118d8b7a343a99149f8af60aa96350abe0157c06868318adc6ca5c1a8d",
+      "text": "Tem ideia de como este trabalho{NEWLINE}cansa?! Como fui deixar você me{CLEAR}pegar... Que azar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#100",
+      "source_sha256": "1501e02b1bbef572fbbd875c4604c97232de7f35103b710b67ce234df2bf9685",
+      "text": "Exbo: Quii-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#101",
+      "source_sha256": "8304b2e7f188d02a434327b5e38c9007232d9a3f509aa52db74cc891aaa73528",
+      "text": "Magnemite: Maaa-ge!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#102",
+      "source_sha256": "33b381118018c054e708f6d78486512f52b9201a5f6612bad0aef6cb076e8b66",
+      "text": "Recebeu 2000 fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0591#103",
+      "source_sha256": "af54ef6c35c63751fb5ec677448f39cd4959bc13903106df24fa9efb0b55510f",
+      "text": "Recebeu 50 fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

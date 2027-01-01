@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 249,
+  "source_bank_sha256": "04d90f00ba452b194349c682b31bbf027c75eeb686334162c4328d8b0b84f568",
+  "strings": [
+    {
+      "ref": "a027/0249#0",
+      "source_sha256": "11858812f61617701b61b74eb8d24d777d25a39ded2294408be8876e85de8c4f",
+      "text": "Ei! Você é a última pessoa a{NEWLINE}embarcar hoje!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#1",
+      "source_sha256": "19b31705d4c565d769d2b3eb96a15181ed3b095a17aa4d6c77e0f81757ad3118",
+      "text": "O que você quer? Hoje não tem viagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#2",
+      "source_sha256": "6207a34bbe567eff51c9f81daef035e4ae0c734350249adfa774da50fd625d5a",
+      "text": "Se eu voltar com vida desta viagem e{NEWLINE}pisar de novo na Cidade de Olivine,{CLEAR}venha morar comigo! E então? Que tal?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#3",
+      "source_sha256": "bed3a632194fca04f15409f1289699ad85bf13770b26d57f8794221675b004d6",
+      "text": "Ele é só tripulante de um navio de{NEWLINE}passeio. Tem mania de exagerar{CLEAR}as coisas.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#4",
+      "source_sha256": "87e2ddd7ed49e70149b7e204ac0471f2b3608a151fd8f7ffb4c34171e7dbc20d",
+      "text": "Sabrina: De vez em quando, eu{NEWLINE}também quero ver... o mar...{SCROLL}Ah, é. Trocar telefones com você{NEWLINE}pode ser bem interessante...{SCROLL}Vamos tentar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#5",
+      "source_sha256": "a2606cd8e8a8ea905dda1b4068273e92744c8cbaf4df6519ba76290337405197",
+      "text": "{VAR:0103:0} registrou Sabrina no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#6",
+      "source_sha256": "82e78e4ed86c8552a72bc1067aae87459b55446f0c7a5ae242a7e674fcb9ecf1",
+      "text": "Sabrina: Se você me ligar em um domingo,{NEWLINE}durante o dia, teremos um compromisso{CLEAR}muito importante...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#7",
+      "source_sha256": "8bb0f972efb9d408c0e90b7ed479cecceb9dfc575fecf502a0cebcc1031e88c8",
+      "text": "Sabrina: Entendo... Achei que{NEWLINE}poderíamos ser boas companhias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#8",
+      "source_sha256": "2e2656d0c641b706c001dff3fa78a9c63d2dc5be661498b6ba73015b05d72c43",
+      "text": "Sabrina: Então agora quer saber o{NEWLINE}meu número? Afinal, eu sei o que{CLEAR}você está pensando... {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#9",
+      "source_sha256": "c7b5870751fabd27dc578e7bcdd85cf8aa8ce9f824370443d77de948200ffb69",
+      "text": "Sabrina: Hm? Você também gosta de{NEWLINE}navegar, {VAR:0103:0}? A brisa do mar é{CLEAR}agradável, não é?{SCROLL}Que tal uma foto com esta{NEWLINE}brisa gostosa?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#10",
+      "source_sha256": "3f70eda5ee3f499830068efa8a713a30ac80e49e11ce69d29ca3de3c4eaeb3b1",
+      "text": "Sabrina: Certo, lá vai!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#11",
+      "source_sha256": "aba30e51c59737a7db47982246f3463979f263c8cced4283f5045432b188f41d",
+      "text": "Sabrina: Nossa, que foto linda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#12",
+      "source_sha256": "e3a954261f88e53509a5deb22a265e2d45fb3d80a72afc9c80a14b2d10fca5be",
+      "text": "Sabrina: Ho-ho? Já está com pose de{NEWLINE}quem lidera a Liga?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#13",
+      "source_sha256": "5ade58e98e12e407b6878817207449754e368fd9319871ee6bfa3346c8e85eb6",
+      "text": "Parece que o seu álbum está cheio.{SCROLL}Organize as fotos do álbum em um PC.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#14",
+      "source_sha256": "a09305114b8f44e0ebfca34fc8bc3578913c2e73e73e57f5275c69ddedabe6c2",
+      "text": "Olá, boas-vindas ao novo S.S. Anne.{NEWLINE}Aonde deseja ir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#15",
+      "source_sha256": "3db151bc581cb5c55565018cfdea13b6eea7e6ae3f462b9047d48b7e400e10b2",
+      "text": "Cidade de Vermilion",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#16",
+      "source_sha256": "a9fd80edb7d9b6d6cf1d883b8a43c6451f57322ff2fc433feb8a562a355171ab",
+      "text": "Ilhas de Alto Mare",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#17",
+      "source_sha256": "ef35bd3855d4e1cbb13e3e214503f1cee962c242166ebb315c7cefda12e607f3",
+      "text": "Volto mais tarde",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#18",
+      "source_sha256": "c0b868e89cd67b494ec0ba376bece2143a80247c1a1ef9b9bf5391ffb9640c5f",
+      "text": "Muito bem. Destino: Cidade de Vermilion.{NEWLINE}Pode embarcar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0249#19",
+      "source_sha256": "c97a845ab24a5e3bd12d7f946b09aa5a3c20f3b829311856eb0c1a3fa268e635",
+      "text": "Muito bem. Destino: Ilhas de Alto Mare.{NEWLINE}Pode embarcar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

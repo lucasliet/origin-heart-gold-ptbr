@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 664,
+  "source_bank_sha256": "08686745c7c4c5efa162e5a8c102a6fc8099a7a8f2301984d98d6569964b97db",
+  "strings": [
+    {
+      "ref": "a027/0664#0",
+      "source_sha256": "67ff24a8c93623a43336e9d54f5c5191d25f185f0e6f542c2f8248f41707acbe",
+      "text": "Wendy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#1",
+      "source_sha256": "78824e0e185022cfec8afcbae3aa00a010e16254eb93a2c3dfe8e72e41202b38",
+      "text": "Na próxima vez que a gente se{NEWLINE}encontrar, vou me vingar. Tem que{CLEAR}batalhar comigo de novo!{SCROLL}Ah, já sei! Me dá o número do{NEWLINE}seu telefone!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#2",
+      "source_sha256": "4c54011474b0325dc984f4076e07a87e787fbfaa23dfc36a04049195d7058125",
+      "text": "Pronto, registrado! Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#3",
+      "source_sha256": "da3dc5f8aa8da3cb37b6f95fa7c29d1c16f9e5caf03d9511962da5b91e78658c",
+      "text": "Que pena...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#4",
+      "source_sha256": "2ba97c0811f69d4b9e828395097af1161f9139255a6fe3974ddb6abe0fb4639a",
+      "text": "Viu só? No fundo, você quer trocar{NEWLINE}telefones comigo, não quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#5",
+      "source_sha256": "e270c0430c66ebe4026cfd24bac7cb81eea37734885021c4321839903ea3fc58",
+      "text": "Hã? Estou ouvindo um moinho de vento...{SCROLL}Não me diga que você já está{NEWLINE}aqui perto?{SCROLL}Então venha falar comigo direito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#6",
+      "source_sha256": "aac6c7de48c02b80e7f38952b166a5c6c890ed3494d34b8ac9b4875df27b9db8",
+      "text": "O meu {VAR:0100:10} sempre se esforça{NEWLINE}por mim!{SCROLL}Qualquer golpe que aprendo na escola,{NEWLINE}ele já usa direitinho na hora.{SCROLL}Os seus Pokémon obedecem assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#7",
+      "source_sha256": "ad75a78fc126892a273f0b2999b3fa480dc8c8f3b3049c154f6c631c68adb334",
+      "text": "Ontem demos uma lição num {VAR:0100:11}!{SCROLL}Foi só usar os golpes que aprendi na{NEWLINE}escola, e ganhamos fácil!{SCROLL}Em que escola você se formou? O quê...{NEWLINE}nunca foi à escola?! Como pode?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#8",
+      "source_sha256": "fb81b264688b6375255e98941f76a5267a75a569bbe9196f782c5102f8339d2d",
+      "text": "Outro dia, um {VAR:0100:11} escapou de mim{NEWLINE}no último segundo!{SCROLL}Que pena!{SCROLL}Para não esquecer essa vergonha,{NEWLINE}anoto no caderno o nome de todo{CLEAR}Pokémon que foge.{SCROLL}Agora o meu caderno está cheio de{NEWLINE}nomes de Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#9",
+      "source_sha256": "4eda57dc5c13d2639d6541d8ca2b27bd930dcfb6540d7cc5a376acc10f93001b",
+      "text": "Já está na hora de batalhar comigo,{NEWLINE}não acha? Local: {VAR:0104:3}.{CLEAR}Estou esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#10",
+      "source_sha256": "c47b6478dcc1287142ed1fe7d9baf4f53bb4ecc3fb2b7eb720d92ee55242d1ab",
+      "text": "Alô? Lembra que a gente ia batalhar?{NEWLINE}Local: {VAR:0104:3}. Venha logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0664#11",
+      "source_sha256": "2ac81a2d94e81e319b35b6ae3341cf69f3dc6a3509d4362607991c37443b95be",
+      "text": "Hã? Você só me vê na saída da escola?{SCROLL}É mesmo...{SCROLL}É que, na ida, estou sempre com pressa{NEWLINE}para não chegar atrasada,{SCROLL}então não dá tempo de batalhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

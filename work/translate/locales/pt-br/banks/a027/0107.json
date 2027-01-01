@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 107,
+  "source_bank_sha256": "3286522d5af14b059a042ba76d121d8df3ddbf52538ec690c4e8d8bdd70e3d85",
+  "strings": [
+    {
+      "ref": "a027/0107#0",
+      "source_sha256": "85a35094734637e5a2496a34e5c01dd609df8455fc903509675c7683cb71a344",
+      "text": "Boas-vindas ao Castelo de Batalha!{SCROLL}Eu cuido das Batalhas Individuais e em{NEWLINE}Dupla, para jogar por conta própria!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#1",
+      "source_sha256": "7f573ce35b7aed90a4c56daa0d25997c6621c4faf7ea8ff161bb79a61ddd2792",
+      "text": "Qual desafio você quer encarar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#2",
+      "source_sha256": "132bdaea1e227f29c1a79ec48dcd5d78dd12632e34bae6e8e4c432a69b0455fb",
+      "text": "No Castelo de Batalha, você usa{NEWLINE}bem os Pontos do Castelo e vê até{CLEAR}onde aguenta.{SCROLL}Os Pontos do Castelo... ou CP, mudam{NEWLINE}conforme o jeito de vencer e o{CLEAR}andamento da luta!{SCROLL}Recomendamos usar os CP para{NEWLINE}recuperar os PS dos seus Pokémon{SCROLL}ou alugar itens para lutar.{SCROLL}Quem vence 7 batalhas seguidas{NEWLINE}ganha BP!{SCROLL}Além disso, se quiser interromper o{NEWLINE}desafio no meio,{SCROLL}não deixe de salvar, senão não vai{NEWLINE}poder continuar de onde parou!{SCROLL}Não se esqueça disso, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#3",
+      "source_sha256": "c284c11a676a599043abe02f3aea76886ee7a5ea9f7685d1d91a0fd99f5d4b39",
+      "text": "Boas-vindas ao Castelo de Batalha!{SCROLL}Eu cuido da Batalha Multi, que você pode{NEWLINE}jogar com um amigo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#4",
+      "source_sha256": "55275ed38b7606fc974e730fa144e11f63d8ebe5821892f39c50c5c6c7ab45de",
+      "text": "Quer encarar a Batalha Multi do{NEWLINE}Castelo de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#5",
+      "source_sha256": "350e5525cbef751d0da81ca1690d1a3098a98f35e7e5fbba295eda62bd62774f",
+      "text": "Aqui, duas pessoas se unem em Batalhas{NEWLINE}Multi contra Treinadores!{SCROLL}Cada uma ganha CP pela vitória!{SCROLL}Os CP servem não só para os seus{NEWLINE}Pokémon, mas também para os do{CLEAR}seu amigo.{SCROLL}Continue lutando e, se vencer 7{NEWLINE}seguidas, ganhe BP!{SCROLL}Atenção: a Batalha Multi não pode{NEWLINE}ser interrompida!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#6",
+      "source_sha256": "d2878191b69cbc5893e9b7474cd1a967be6abad7355133ce4c43f7a932cefd72",
+      "text": "Esperamos a sua próxima visita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#7",
+      "source_sha256": "d722845612a0964c134967a36816c4a91903b7e4dd689449b00d3f3b72e626bb",
+      "text": "Escolha os Pokémon que vão participar,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#8",
+      "source_sha256": "e77f5dc85a4d589df7e3add4b624c0a033cab3b0fa29ef033b0582b7e524e997",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:1} Pokémon{NEWLINE}de espécies diferentes!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#9",
+      "source_sha256": "daec53e6013d77748f0e4e64cc37de5f3217f33dae25cd1b205d183cc67052c6",
+      "text": "Além disso, Ovos não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#10",
+      "source_sha256": "852a98bf7c7102f7f20a6e3d4b148fc742d038917fe763d2967c745f860238ff",
+      "text": "Além disso, Ovos e {VAR:0100:1} não{NEWLINE}podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#11",
+      "source_sha256": "fccd30c729828506318dee02b2051b550c361b171aa282ea57ad37db025a6ebe",
+      "text": "Além disso, Ovos, {VAR:0100:1} e{NEWLINE}{VAR:0100:2} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#12",
+      "source_sha256": "978c3520d39e72b33437bb487c7906e0f840435fefa04dde42e56e7ca89ca612",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2} e {VAR:0100:3} não{CLEAR}podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#13",
+      "source_sha256": "f7cce2a09eee5c5d9d24416e292e4b2eb8abddc53ad8503c7716ab3be5830292",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3} e {VAR:0100:4}{CLEAR}não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#14",
+      "source_sha256": "4ae4a9a3cd96f47d49ba279578158c44920e49fa534d5d811ce4ae5d9a46878d",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4} e{CLEAR}{VAR:0100:5} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#15",
+      "source_sha256": "98fbe8008ddaa40c86b2de457e4eb49b916b891b62fb176dcb565b6d97ac9738",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3},{CLEAR}{VAR:0100:4}, {VAR:0100:5} e{CLEAR}{VAR:0100:6} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#16",
+      "source_sha256": "7d82472eb1cd19fbb92ccdda41987937d215433870433d5c63d891c506d33247",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6} e {VAR:0100:7}{CLEAR}não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#17",
+      "source_sha256": "3d0cba8e17d9a5c3c61765dd9daa95db16d43ea8c18a6f266aed3bdc32d35d30",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7} e{CLEAR}{VAR:0100:8} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#18",
+      "source_sha256": "c3e487bc5cb1b4f054f9152b2d7fff4df16a0cdbe70d1af179202c11693e041c",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3},{CLEAR}{VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8}{CLEAR}e {VAR:0100:9} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#19",
+      "source_sha256": "aa12706ed5f606b3c5db631c3c8265eb251608c94f90b9240c4d15d99190b1e0",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9} e {VAR:0100:10}{CLEAR}não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#20",
+      "source_sha256": "55f07fc52c6ecd18f1655243eb88aa37138783c6e819e8ac84f3e539b9604844",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10} e{CLEAR}{VAR:0100:11} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#21",
+      "source_sha256": "a2e293b754bcbae189cec56e7f715df30a2f894b20efbe7d5f3bbca75220500c",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11} e {VAR:0100:12} não podem{CLEAR}participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#22",
+      "source_sha256": "63d56cb4f392440735ea1bb5bc59c8deacedeee83bb4d277ad603742b42d4d24",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12} e {VAR:0100:13}{CLEAR}não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#23",
+      "source_sha256": "cd9c78df452d1826b5db1e463417a6addb572625936f564957d09c46a96e084c",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13} e{CLEAR}{VAR:0100:14} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#24",
+      "source_sha256": "8736c251e82bb6afe0e3e3960dd621d23816f91554f08a29c6d79b682dc7f6dd",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13},{CLEAR}{VAR:0100:14} e {VAR:0100:15} não podem{CLEAR}participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#25",
+      "source_sha256": "085f8b63541691b8de7ffc71f13bfc9b6d41f3e7bcd113c50ea2bb3737ce00a7",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13},{CLEAR}{VAR:0100:14}, {VAR:0100:15} e {VAR:0100:16}{CLEAR}não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#26",
+      "source_sha256": "b7e79fdd7b7982588a6711a8425062ba6450ba956770e643e06f818525044759",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13},{CLEAR}{VAR:0100:14}, {VAR:0100:15}, {VAR:0100:16} e{CLEAR}{VAR:0100:17} não podem participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#27",
+      "source_sha256": "1545062c14f07a789dbf09168099d9b766ac7a0d6073c64c28e9abcd8feed6ba",
+      "text": "Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13},{CLEAR}{VAR:0100:14}, {VAR:0100:15}, {VAR:0100:16},{CLEAR}{VAR:0100:17} e {VAR:0100:18} não podem{CLEAR}participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#28",
+      "source_sha256": "7cf52f8db8d314431e598fbeb355bd500e17103fb8d415b5e4b0c3201f45dd69",
+      "text": "Volte quando tudo estiver pronto,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#29",
+      "source_sha256": "2cb72869582681d43e8582920818c4b6f9b1fade6f331a27a5c8aef1c4ce1f99",
+      "text": "Vocês dois escolheram o mesmo{NEWLINE}Pokémon: {VAR:0100:0}!{SCROLL}Combine com o seu amigo e volte,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#30",
+      "source_sha256": "01daff540ef8358110d9e3c3d149d36c79bd9af2480e5ae73efd2b242a127b4f",
+      "text": "Vocês dois escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}!{SCROLL}Combine com o seu amigo e volte,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#31",
+      "source_sha256": "b9212a443328bf8813f97d885e95694936111cf7d7e0b9233fbd8899442893e5",
+      "text": "É preciso salvar o progresso antes{NEWLINE}da explicação. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#32",
+      "source_sha256": "d7df4050bc4b80b2cf0c606220763cf1b2bbf7f49a34e50bad520523f896465b",
+      "text": "Por aqui, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#33",
+      "source_sha256": "3352cdf672476e0dc5fd3b68977edcc41f60e491d7b145f8e6ca2d4f912932a3",
+      "text": "Esperamos muito tempo por você!{SCROLL}Vamos salvar o progresso antes de{NEWLINE}retomar o desafio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#34",
+      "source_sha256": "55811c62f592106d30e28c2ef62c9dd1ce1e121a3857dd924a347c1acf25038b",
+      "text": "Um momento, por favor!{SCROLL}Da última vez, você encerrou o desafio{NEWLINE}sem salvar.{SCROLL}Por isso, ele foi anulado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#35",
+      "source_sha256": "873d261e0a68c6f72304c418f8e54fdbf0fbfe24fc51d9fd00547688e27f30d6",
+      "text": "Meus parabéns!{SCROLL}Como prêmio pela vitória, oferecemos um{NEWLINE}selo comemorativo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#36",
+      "source_sha256": "efe6c042533e4d0e4bc4b1801d1fc961ba38a0dcf374c86f09daa5038385d003",
+      "text": "{VAR:0103:0} pôs o Selo de Ouro no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#37",
+      "source_sha256": "5e1f7d481f2b19aae3af12e776fdc2c3dd511b0a9a70017e911aae43470577df",
+      "text": "{VAR:0103:0} pôs o Selo de Prata no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#38",
+      "source_sha256": "be13aafa964652be85a69cbf324f309dfb19cdd81ca5382f31181d2d758c82a3",
+      "text": "INDIVIDUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#39",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "EM DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#40",
+      "source_sha256": "daa767a0845beeb62a77c29d0cd02de363b283e21db36c9a4c35591db7c04a55",
+      "text": "DESAFIAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#41",
+      "source_sha256": "bfe14f92290b2cb6520d9bb00c8240850a78e90e6267f1d2dcb3ab7e6db14709",
+      "text": "EXPLICAÇÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#42",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#43",
+      "source_sha256": "31355b9abbb9de05d6bb4029028719b69a6c96a89c3f55e93f3337938f143906",
+      "text": "Um de vocês deve{NEWLINE}escolher “LIDERAR”{SCROLL}e o outro, “ENTRAR NO GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#44",
+      "source_sha256": "554825f0ac8ee8def8fd71ff4197fd3feb2858c23f3094c40f6cab04fbc37a62",
+      "text": "Iniciar a comunicação sem fio DS? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#45",
+      "source_sha256": "66af38d413795adde2c24f32805cf9c418b3a2bafb8294c2c0c3a1ce58697fe3",
+      "text": "Vamos salvar o progresso antes{NEWLINE}da explicação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#46",
+      "source_sha256": "788ba31812ad2d8c16dc344fb8e07a620440a7ed8e66e45260ffcfbe6d91b0b1",
+      "text": "Abra bem os ouvidos e escute!{SCROLL}Se os seus Pokémon vencerem sem sofrer{NEWLINE}dano, você ganha uma montanha de{CLEAR}Pontos do Castelo!{SCROLL}Quanto mais, melhor. Olhe só o tio aqui:{NEWLINE}não consegue juntar um pontinho{CLEAR}sequer. Que vergonha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#47",
+      "source_sha256": "72a22f672f5691e047971f920ddd09098132193a7de5890f6eb67546e74bf105",
+      "text": "Se você aumentar o nível do oponente e{NEWLINE}mesmo assim vencer, ganha mais Pontos{CLEAR}do Castelo, os CP.{SCROLL}É o que chamam de quanto maior o risco,{NEWLINE}maior o ganho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#48",
+      "source_sha256": "1d54a328d02374f367fe3800279d1938aacbff79d7f8733e7dd80f9b0c20d2fc",
+      "text": "Antes da batalha, não seja mão de{NEWLINE}vaca com os CP. Investigue bem o{CLEAR}oponente aqui!{SCROLL}Como diz o ditado:{SCROLL}“Quem não entra na toca do tigre não{NEWLINE}pega o filhote.” ... ... ...{SCROLL}Ih, acho que não é assim que se usa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#49",
+      "source_sha256": "4800196393c15d1b8c1d7e6983c48d7c81e5290309be9924c3735bd48a148b6f",
+      "text": "O Darach, capaz de se sacrificar{NEWLINE}pela Caitlin...{SCROLL}Onde é que se acha um homem bom desses{NEWLINE}hoje em dia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#50",
+      "source_sha256": "886bb16625aca12f72856fa7fc34e9bad7369409961fdbc56c21bc54fc70ef40",
+      "text": "No começo, só dá para recuperar os PS{NEWLINE}dos Pokémon,{SCROLL}mas, conforme os CP aumentam e a sua{NEWLINE}classe sobe,{SCROLL}dá para recuperar até os PP!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#51",
+      "source_sha256": "fe9faa0cc6f0c2e18802312df6179fa5b166893dcf51db538363e5be0d9241f4",
+      "text": "Neste castelo, é bom se conformar:{SCROLL}ver uma única derrota jogar fora todos{NEWLINE}os CP que você suou para juntar é coisa{CLEAR}de todo dia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0107#52",
+      "source_sha256": "0f5fe8905c43a70dd167116260507e15066498bc7825dcf39bdddaff75c27f14",
+      "text": "O meu sonho é usar um vestido bonito e{NEWLINE}morar num castelo!{SCROLL}...Não, não, errei!{SCROLL}É dividir um castelo com alguém que use{NEWLINE}um vestido bonito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

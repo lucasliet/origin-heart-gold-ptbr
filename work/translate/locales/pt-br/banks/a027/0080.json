@@ -1,0 +1,1485 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 80,
+  "source_bank_sha256": "1c0905169e567ec5220311e1ed8502efcc4632cd18c4b0b70cdf850a21c39f9a",
+  "strings": [
+    {
+      "ref": "a027/0080#0",
+      "source_sha256": "512ea77afee6a516bdb33e0d99a8593619cd4851dc2bfde35ddfb457b2a576e0",
+      "text": "É uma réplica de um Pokémon antigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#1",
+      "source_sha256": "1eb76f5553c004851cfd4e9ab41ae46295ef1ccd8a40f22c39032bd367ca0df3",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Vocês, intrusos, saiam deste{NEWLINE}lugar agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#2",
+      "source_sha256": "bd27e1ca21a7fb4baf184eea4a77ffada82b1cdb943d0fab60d46ff79c0e962d",
+      "text": "Gold: Ei, ei, não é legal ficar bancando{NEWLINE}o pai dela e tirando vantagem desse{CLEAR}jeito! Já deu, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#3",
+      "source_sha256": "7a0fed61ed1c8bbd919df4591a82760025e437bf15b47af61288536932650bbe",
+      "text": "Crystal: Entei, não queremos fazer mal{NEWLINE}a ninguém. Por favor, nos deixe{CLEAR}conversar com a Molly.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#4",
+      "source_sha256": "2a5e02f536998f9b9b33fdb7a90b4e0aaf4cf5b4fe12a13c5fee424c6310ce8b",
+      "text": "Silver: Não ligo para quanto tempo você{NEWLINE}e essa pirralha vão ficar aqui. Só me{CLEAR}tire daqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#5",
+      "source_sha256": "c414efe8cd0a6b385b77116588930cb5dc794d045e372d4895c0b98c425972a2",
+      "text": "Gold: Seu babaca, você só pensa em si!{NEWLINE}Como é que a gente ia deixar uma{CLEAR}menininha num fim de mundo destes?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#6",
+      "source_sha256": "4ffb77af9a7ae2107765e135d9b9cdc58e8021d0f3aa34d648170bcee5423500",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Que bando barulhento. Pelo{NEWLINE}visto, terei de expulsá-los à força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#7",
+      "source_sha256": "d28b91ea13c5a2fe3bd6b0963388c088669ac7ff93ab0361cfe7920359390cb1",
+      "text": "{VAR:0103:0}: Calma, Entei! Queremos sair{NEWLINE}daqui junto com a Molly, e é para o{CLEAR}bem dela.{SCROLL}O lugar dela é no mundo humano lá fora.{NEWLINE}Você não pode prendê-la aqui com você{CLEAR}pelo resto da vida, pode?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#8",
+      "source_sha256": "4b50350aad92599ac396b959ce772d2aa0275d97fbeef9232d289732d60656b6",
+      "text": "Entei: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#9",
+      "source_sha256": "21bef17eb4df062504e6701214343346cde01c40b197ffc8bfecb98878f96526",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Molly, você gostaria de voltar lá{NEWLINE}para fora, para a vida que tinha antes?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#10",
+      "source_sha256": "0c6e501634c49e1e0156e15aabe5e600597ccc40055f7210767de9105be41aa9",
+      "text": "Molly: O papai também vem morar lá fora{NEWLINE}com a Molly?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#11",
+      "source_sha256": "f3ba602e46a608fc42bb22a04f5eccf047210591150711e025a5c30cfdb7bde5",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Se Molly for lá para fora, o papai{NEWLINE}não poderá ficar com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#12",
+      "source_sha256": "c97dc2167d5c1151b5c7c4a013a29a5250127e7d86029b0817576ae487efd329",
+      "text": "Molly: Então a Molly não quer ir lá{NEWLINE}para fora! A Molly esperou tanto o{CLEAR}papai voltar. A Molly não quer ficar{CLEAR}longe do papai.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#13",
+      "source_sha256": "3a59169993c898a7a72e4cc21d9537ce37c1b2d746755230eef4e879e63446c7",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Vocês ouviram. Molly não{NEWLINE}quer sair. Portanto, não vou deixar{CLEAR}que a levem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#14",
+      "source_sha256": "3d41764690845eb970763221e40db7285a00417ebad4512a86af7a59274aa558",
+      "text": "{VAR:0103:0}: Molly, os Unown chamaram{NEWLINE}o Entei para fazer o papel do seu{CLEAR}pai e realizar o seu desejo. O seu{CLEAR}pai de verdade, o Professor Hale,{CLEAR}continua desaparecido.{SCROLL}Se você se esconder da realidade aqui{NEWLINE}com um pai de mentira e abandonar o{CLEAR}verdadeiro à própria sorte, ele ficaria{CLEAR}de coração partido se soubesse.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#15",
+      "source_sha256": "4d315ee504a993ac26246053772f38a7d811c4de29f83f335a6da33896639c39",
+      "text": "Molly: O papai Entei... não é o papai...?{NEWLINE}O papai Entei... o meu papai... A Molly{CLEAR}está tão confusa. Tão confusa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#16",
+      "source_sha256": "e83bc51e7dff7d251506f4e8ebd344c30670c7e0722e3ec8db8fb78be33a4a30",
+      "text": "Crystal: Molly, quando enfrentamos os{NEWLINE}seus clones agora há pouco, senti o{CLEAR}quanto você quer companhia. O papai, os{CLEAR}amigos, os Pokémon... Você quer muito{CLEAR}todos eles, não é?{SCROLL}Crystal: Mas o papai, os amigos e os{NEWLINE}Pokémon daqui são todos ilusões. Venha{CLEAR}com a gente e saia deste lugar. A{CLEAR}companhia de verdade que você quer{CLEAR}está lá fora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#17",
+      "source_sha256": "4ffae45a39006af983d5a8b6a39394f4808bcd207dedf26d5784409b1ce389ba",
+      "text": "Molly: Ilusões... de verdade...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#18",
+      "source_sha256": "9f110813a7ce4595d45d52187d1885c58795f1a75a136347b5312d9d9491f6eb",
+      "text": "Gold: E eu senti pelo seu clone o quanto{NEWLINE}você quer ser Treinadora Pokémon. O{CLEAR}mundo lá fora é enorme. Está cheio de{CLEAR}Pokémon e Treinadores de todo tipo.{SCROLL}Só lá fora dá para conhecer mais{NEWLINE}Pokémon, enfrentar mais Treinadores e{CLEAR}virar uma grande Treinadora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#19",
+      "source_sha256": "3f923eaa60f6e5ba9b87fdc563047f38458863cab4692e5f50861ef89e8fbb17",
+      "text": "Molly: Ser Treinadora Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#20",
+      "source_sha256": "01a371062f3ec04c82c05613e7bf72c071220529664905bd502577ef4ff4b1d6",
+      "text": "Silver: Pirralhas inúteis como você são{NEWLINE}o que eu mais odeio. Sempre{CLEAR}choramingando “papai, papai”. Desse{CLEAR}jeito, quando é que vai crescer?{SCROLL}Quando é que vai largar do seu pai e{NEWLINE}andar com as próprias pernas?! Sua{CLEAR}pirralha inútil!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#21",
+      "source_sha256": "67b36baf0fa6571a37102c78f987b288c0ff03ae4b812d2d0c8a2e91501fc19a",
+      "text": "Gold: Ei, ruivo, não precisa pegar{NEWLINE}tão pesado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#22",
+      "source_sha256": "7c4f2a71ec85226d3deb2f8a8bb489bb39b22af219d2d504048b95716bb4d7af",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: O coração de Molly sofre por{NEWLINE}causa de vocês. Saiam deste lugar, já!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#23",
+      "source_sha256": "7f7615615b6f09c57e55475afe4b02c8a96d13b0eca953ae6600ebcdcc04b678",
+      "text": "{VAR:0103:0}: Entei, mesmo que você queira{NEWLINE}ser o pai da Molly, só mimá-la vai fazer{CLEAR}mal a ela. Então deixe a Molly sair daqui{CLEAR}com a gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#24",
+      "source_sha256": "55f0ac1ef42b993da05711273a3ea89678bc0bcdd684a3b135abfdc655c435bc",
+      "text": "Molly: Papai... O que... eu... faço...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#25",
+      "source_sha256": "486fc8d5ccbb9a25e4534e001d3e971901df6272bd318499a72ed02501fcbd3b",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Eu mandei saírem! Não{NEWLINE}me ouviram?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#26",
+      "source_sha256": "4180c557413932d56ea075dde122b9ec8f561d76c1e75a8dd8f7a21b7ef187c0",
+      "text": "Entei: Eeeen-tei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#27",
+      "source_sha256": "a3c92d071f12e98c85c7560cad26969399480b14c5e01863fe2c299ba9f35c4d",
+      "text": "Entei: Eeen...{SCROLL}Entei: Eu... realmente... perdi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#28",
+      "source_sha256": "eeb6220156f3cd75370fa066ce53fd930e754c04ba553343fe68198c230113a9",
+      "text": "Molly: Papai! Papai, você está bem?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#29",
+      "source_sha256": "499dc5e03573148c30722086c29a36a2e3fdbf676aaa9b2c04602fbbf991c5ee",
+      "text": "Entei: Eeen...{SCROLL}Entei: Molly...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#30",
+      "source_sha256": "81caf3c4a95e86b4797e61103d4fcb588de20b6e7f6266008e504a4badf66401",
+      "text": "Molly: Buááá... Papai... A Molly não quer{NEWLINE}ver você se machucar!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#31",
+      "source_sha256": "ecc7a07bd6d08558e332ee67ed3d206546ce863227d02a340c1eb5e4bef70406",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Obrigado, Molly. Graças ao desejo{NEWLINE}que você fez aos Unown...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#32",
+      "source_sha256": "0af629d657d5addb44124d5b743efc6d0f9a31ef7972f4a238c3c5c9f5117145",
+      "text": "{VAR:0103:0}: Cof, cof...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#33",
+      "source_sha256": "3e4039f1ba8e36441d7ab510cb2956817f89fdb568a86c9fd6fbfb0977437216",
+      "text": "Gold: Ídolo!{NEWLINE}Crystal: Você está bem?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#34",
+      "source_sha256": "ed9c558eb3362d29cb14742336109d2cb0e3ac6d1ab7cb6c7686a77d5025d142",
+      "text": "Gold: Exbo!{NEWLINE}Crystal: Chikoree!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#35",
+      "source_sha256": "e6bbd1a505e05a2542b60dd1a03cd8faf32fd2e210f0928db53bb7bacb86d0e1",
+      "text": "Exbo: Saaai-da!{NEWLINE}Chikoree: Chii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#36",
+      "source_sha256": "e7c4ce5e032ddab1957c968def26036bbbb172e6145caa1b67d7995ca671094e",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Dois míseros Pokémon iniciais{NEWLINE}acham que podem me deter!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#37",
+      "source_sha256": "3185a8dd84a7c8f187b4bc5535b675f1b6b8fbd9419af5900b156bad01d9b1f3",
+      "text": "Exbo: Saai...{NEWLINE}Chikoree: Chii...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#38",
+      "source_sha256": "e943ae6fe192935e36e0c832628d2a9f3268fb025f7682431ec441dc5ae3b407",
+      "text": "Gold: Não deixe ele fazer pouco de{NEWLINE}você, Exbo!{SCROLL}Crystal: Mostre garra, Chikoree!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#39",
+      "source_sha256": "a8bb9f68599198dfe78e323f310cfd6e3827e452fa5ca8d811ede0795b853f7b",
+      "text": "Exbo: Quiii-la!{NEWLINE}Chikoree: Bayyy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#40",
+      "source_sha256": "999b9ce27bcae40a7830471ffd0030a58c18c52344dbd77523bacd5f29ed494f",
+      "text": "Exbo: Quii...{NEWLINE}Chikoree: Bayyy...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#41",
+      "source_sha256": "ed9c558eb3362d29cb14742336109d2cb0e3ac6d1ab7cb6c7686a77d5025d142",
+      "text": "Gold: Exbo!{NEWLINE}Crystal: Chikoree!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#42",
+      "source_sha256": "be022b5d0a9d957614aa533e813fa46184347528f3fb8d010977e36c696c33e4",
+      "text": "Silver: Entei fedorento, sossegue, ou{NEWLINE}mando o Croconaw morder essa pirralha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#43",
+      "source_sha256": "0dd930bb10f870ebaaaee356b47756a456d52c03cc4a2efbb9d23b0e2e39354b",
+      "text": "Molly: Papai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#44",
+      "source_sha256": "873855e4360e33af1412e3b566d0e2e0986240101f8461bc22c7a57f2c2a573f",
+      "text": "Silver: Croconaw!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#45",
+      "source_sha256": "65b36b84ae1d84b0f332082a4bd97caebdd25bb02d06c17ff626557d38d9c7ae",
+      "text": "Silver: Maldito! Seu vira-lata raivoso!{NEWLINE}Você feriu o meu Croconaw!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#46",
+      "source_sha256": "12e2c0ad13f3da030930c7311ad86e8db747768d3fb4b87dd8fdd0abb3fa2afa",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Você é o próximo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#47",
+      "source_sha256": "92a9f6d364e3fa4daefbe9d99f6c03128c372dea74f10a09981462ebe5a42bd2",
+      "text": "Molly: Papai... já chega...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#48",
+      "source_sha256": "99e912bfb9f1f5a2c33aa6b31bc7c564c55a0cd81013c5e5e3191fc74c086fd6",
+      "text": "Sneasel: Nyy...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#49",
+      "source_sha256": "8264598118120b100d1d5044e0c1c4e5b6a54dc200fab21acaf4997bcadc3a31",
+      "text": "Silver: Seu vira-lata raivoso!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#50",
+      "source_sha256": "38d57bd756feb61db86c8e5eb37ff2420c1871b33006e68b2f067588bfd95c7a",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, detenha o Entei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#51",
+      "source_sha256": "3c48e1639d62740cb6d6fcd3c4a5d01cf7632fcc2f29bbcc014f8e587811c0d2",
+      "text": "Gold: Tudo bem, Ídolo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#52",
+      "source_sha256": "3982f78ddaf25a5c98aa52334821a65a2db1acae04607b373c5a5727863f9301",
+      "text": "Crystal: Você levou uma pancada bem{NEWLINE}forte agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#53",
+      "source_sha256": "8e92483d8607e3d2f027a4766cbc1e38e5ee2fa044d59c4653f96d4cc6b25300",
+      "text": "{VAR:0103:0}: Comparado aos ataques do{NEWLINE}Mewtwo, até que não foi tão ruim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#54",
+      "source_sha256": "6186a6803989e361b23ad1b6b7fbefd12fc51c7a1eccb5017882876e264979a3",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Você... dá trabalho... Não posso{NEWLINE}deixar que escape!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#55",
+      "source_sha256": "a6251dd8018f75d628067e5bbe2d7cf0c8b2c8dcb782b5dd8ffac43e831a0974",
+      "text": "{VAR:0103:0}: Usando Pokémon de ilusão{NEWLINE}de novo? Ainda não entendeu? Uma{CLEAR}ilusão nunca pode substituir uma{CLEAR}pessoa de verdade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#56",
+      "source_sha256": "17a870c4eb298aff544bb5264a34bef26176c140bb2a267fc9b7f865bc41c876",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Poupe-me dos sermões!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#57",
+      "source_sha256": "cf7573ef2ad447f937bb35c86f23ba10faf7e3bbb18302fc8a95b78b64e76bc0",
+      "text": "Entei: Eeen...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#58",
+      "source_sha256": "de2e52886772b2f9ab99fb0a3f8820f67b9f63d3ff70d040c511ee2cd52881d2",
+      "text": "Molly: Já chega, irmãozão! Não machuca{NEWLINE}mais o meu papai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#59",
+      "source_sha256": "ca8351e952a70fde361998b4953246ad5eee362ba20f291300b8c07ad791607b",
+      "text": "{VAR:0103:0}: Molly, não queremos ferir o{NEWLINE}Entei. Mas ele não é mesmo o seu papai.{CLEAR}Por favor, acredite em nós e saia daqui{CLEAR}com a gente, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#60",
+      "source_sha256": "dce5a7a62dd74428f3981eabc4e7e55e77846c1118f6f03d4b0ad1fc75b7826d",
+      "text": "Molly: Papai, é verdade o que eles{NEWLINE}dizem? Você não é mesmo... não é o{CLEAR}meu papai...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#61",
+      "source_sha256": "5b75109a4dd8dd7dc0d3d278b840eee9da2e7a4c7dc4cd6bbe22e3c4fdfcf448",
+      "text": "Entei: Eeen...{SCROLL}Entei: Molly, não quis esconder que sou{NEWLINE}um Pokémon de verdade. Quando os Unown{CLEAR}me tiraram do selo na Torre Queimada,{CLEAR}pediram que eu fosse o seu pai. Por isso{CLEAR}fiquei ao seu lado como pai.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#62",
+      "source_sha256": "dcd68c0e7599f80b64709e9a02355eea30c9d3e94534feb4ca0d65ad8ebdc7ea",
+      "text": "Molly: Papai...{SCROLL}Molly: A Molly também achou incrível{NEWLINE}demais o papai virar o Entei e voltar{CLEAR}para mim. Mas eu sentia tanta saudade{CLEAR}do papai que teimei em acreditar que o{CLEAR}papai Entei era o papai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#63",
+      "source_sha256": "32a91cf33957e0e40b6ffc3fabcc142c3962bdc9c7b6d58b8fba061af089bff8",
+      "text": "Molly: Desculpa, papai Entei. A Molly foi{NEWLINE}egoísta e deu tanto trabalho, e você{CLEAR}até se machucou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#64",
+      "source_sha256": "ae1fdb4c0a1b10f3ee02e15bcef9b7245ab5a3b93f9fdffcdf0203fe9c67bf18",
+      "text": "Molly: Desculpa, irmãozões e irmãzonas.{NEWLINE}Porque a Molly foi egoísta, vocês{CLEAR}acabaram brigando com o papai Entei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#65",
+      "source_sha256": "498abda9bf919e0e79bae616c090540f1a02fb1bf488819f9b6869102f5a9374",
+      "text": "{VAR:0103:0}: Então, Molly, você sai daqui{NEWLINE}com a gente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#66",
+      "source_sha256": "62fe2b752707a5814c14c69d0355323427372c2fea2db21aa7b756c9326ba09f",
+      "text": "Molly: Se o papai sumiu mesmo e não{NEWLINE}voltou, claro que a Molly tem que voltar{CLEAR}e esperar por ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#67",
+      "source_sha256": "b828196e6ad1b8b264fa46440734fe27460f0bdb0e969e3c0c70e54320233e06",
+      "text": "Molly: Mas o papai Entei...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#68",
+      "source_sha256": "54c802e4604983fe1ec1b14ea871e1c38b2ee2b9def0d5c901401f06c09c0b1d",
+      "text": "Entei: Eeen...{SCROLL}Entei: Molly...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#69",
+      "source_sha256": "696411032adc0dd91441d99ea60d3d033e038f8f9857e160e8b3df679c2dec25",
+      "text": "Molly: Obrigada por ficar comigo{NEWLINE}estes dias, papai Entei. A Molly acha{CLEAR}que o papai Entei também é papai da{CLEAR}Molly de verdade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#70",
+      "source_sha256": "499dc5e03573148c30722086c29a36a2e3fdbf676aaa9b2c04602fbbf991c5ee",
+      "text": "Entei: Eeen...{SCROLL}Entei: Molly...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#71",
+      "source_sha256": "79e7b1ff792f9bafb3a24035495a1396af29c17fa6f7aa01f347b352ba6fb61b",
+      "text": "Molly: Se a Molly for lá para fora, nunca{NEWLINE}mais vou ver o papai Entei... Buááá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#72",
+      "source_sha256": "294d134c30c9086e5d7a416fd2e82dda17cb01a7ce0163469e36173c08fb4c90",
+      "text": "Entei: Eeen...{SCROLL}Entei: Não se preocupe, Molly. Quando{NEWLINE}você sair daqui, voltarei ao meu selo na{CLEAR}Torre Queimada, em Ecruteak. Se sentir{CLEAR}saudade, pode me visitar no andar mais{CLEAR}baixo da torre.{SCROLL}Entei: Mesmo selado, sentirei que você{NEWLINE}está lá e ouvirei a sua voz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#73",
+      "source_sha256": "146deb280581c190a1b792529118b49e7def90c814e6c622e9e4fb9607ea5e07",
+      "text": "Molly: É sério? Então, quando a Molly{NEWLINE}achar o papai, vamos juntos a Ecruteak{CLEAR}ver o papai Entei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#74",
+      "source_sha256": "237c3491d830af38a00aa9fa277ad0c41b4a3c3707680570ba98c0b91beacf5f",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Está bem, Molly!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#75",
+      "source_sha256": "61c49be98f23f79bc85a6b4fb492103e109ac3249097d728fa000fb93f9906fa",
+      "text": "Molly: Irmãozões e irmãzonas, eu decidi.{NEWLINE}Vamos sair todos juntos daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#76",
+      "source_sha256": "009c0d07609d95e87a915d3697843befb0b0ec9b7be884ee60df07a022b08385",
+      "text": "Crystal: Molly, tomar essa decisão{NEWLINE}mostra como você já é grandinha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#77",
+      "source_sha256": "c2c97b25bd65daddaba6f3b96b00698afd62d7cd9628c8169bdfeaf8c3b9a5f7",
+      "text": "Gold: Ufa, até que enfim vamos sair{NEWLINE}deste fim de mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#78",
+      "source_sha256": "01d07e687a27a4f8f40ba5755c2c54a5e3a1616843837222eee30ea81dba3177",
+      "text": "Silver: Humpf. Que pirralha trabalhosa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#79",
+      "source_sha256": "bfde97ea7ddbee950776851e274f1352829365242e7652c172f43eb2cf86abda",
+      "text": "{VAR:0103:0}: E então, Molly, você sabe como{NEWLINE}sair daqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#80",
+      "source_sha256": "6655616f9b4dfb4a18162c18e1197f8a96d206fb3e7da398e5f4c03658219d22",
+      "text": "Molly: Aqui dentro, tudo que a Molly{NEWLINE}pensa vira verdade! Então, se a Molly{CLEAR}pensar em sair agora, a gente sai na{CLEAR}hora, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#81",
+      "source_sha256": "8d7a591de3615726af37d8aa24b26d37f1fa95dc879b1a339dcd0d47f96a98aa",
+      "text": "Gold: Demais, Ídolo! Aqui é fora das{NEWLINE}Ruínas de Alph. A gente saiu mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#82",
+      "source_sha256": "da8f4aad03dc48b472832518ff48b14bfebce720862c5bf527de82739fe64751",
+      "text": "Crystal: Os Unown podem realizar{NEWLINE}desejos... São mesmo incríveis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#83",
+      "source_sha256": "f3deec36a0f68985774b47fbf4d350b12449df20e697d65422b2968389157ae6",
+      "text": "Silver: Tsc. Então este é o poder de um{NEWLINE}Pokémon lendário. Se eu tivesse um{CLEAR}poder desses...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#84",
+      "source_sha256": "9e4441c1838b5b84c48bce73dfb97837c31b3f4fe13d94fa9f590033abad4f79",
+      "text": "Gold: Ei! Ladrão ruivo! Não fuja! Ainda{NEWLINE}não acertamos as contas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#85",
+      "source_sha256": "18e454f77826ae4ec9e7fff2f68cdeb569afaf40dfdc9121a5bb72b466990874",
+      "text": "{VAR:0103:0}: Já chega, Gold. Os nossos{NEWLINE}Pokémon estão todos exaustos. Desta{CLEAR}vez, não vamos atrás dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#86",
+      "source_sha256": "01786a05e0dc29b3fb88d781b86328fc99802b1d9b083fd6e3109e4df6d263e4",
+      "text": "Gold: É, acho que sim. O Entei bateu feio{NEWLINE}no Exbo. Se você não estivesse lá,{CLEAR}Ídolo, acho que a gente não sairia{CLEAR}inteiro das ruínas. Mas não posso ficar{CLEAR}me apoiando em você assim.{SCROLL}Gold: Já decidi. Minha próxima meta é o{NEWLINE}Ginásio de Azalea. Vou ralar muito e{CLEAR}ficar mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#87",
+      "source_sha256": "d1bf1135dbe2a7f353cd6d9c6fb869ab4cccc4c90d6fe84585692733c177b7f7",
+      "text": "Crystal: Eu não sabia que existiam{NEWLINE}Pokémon tão incríveis quanto os Unown.{CLEAR}Isso me dá ainda mais vontade de{CLEAR}completar a Pokédex e ver todos os{CLEAR}Pokémon que existem.{SCROLL}Crystal: Agora vou à Caverna União,{NEWLINE}ao sul, ver se pego uns Pokémon que{CLEAR}nunca vi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#88",
+      "source_sha256": "20b39e97fa84a31aca39857c634f50bcdc6cc554d7a951524e745b4b90b38d2f",
+      "text": "{VAR:0103:0}: Vamos, Molly. Levo você de{NEWLINE}volta ao Centro de Pesquisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#89",
+      "source_sha256": "31c70d061f617f1ef82985d0abf875b0fd0263b85248ccb430407b4936815427",
+      "text": "Molly: Obrigada, irmãozão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#90",
+      "source_sha256": "12b3457c437ccecb296316904d5d15d810cf70058e6bf97f8e8c915857d9150a",
+      "text": "Molly: Obrigada, irmãzona.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#91",
+      "source_sha256": "a5e8a88defa06f56d1e2e5366fd2f27946d8ded073fa6d0f771ea7e414f58efb",
+      "text": "Uau! Molly! É você mesmo! Graças aos{NEWLINE}céus que voltou! Onde é que você andou{CLEAR}esses dias todos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#92",
+      "source_sha256": "632a9a8319247b3595f5b80ae4b745f8206bcc4cdf87a93bc56d07a65d35a824",
+      "text": "Não acredito que trouxe mesmo a Molly{NEWLINE}de volta. Nem sei como agradecer.{CLEAR}Aceite esta pequena lembrança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#93",
+      "source_sha256": "e1cb8a56c88a23bc1aaf1c714fafcf29daa6ba5e4264a616b7878158d419f4c0",
+      "text": "Este é o Relatório Unown do nosso{NEWLINE}Centro de Pesquisa. Ele percebe os{CLEAR}Unown que você captura e os{CLEAR}registra sozinho.{SCROLL}É um caderno especializado que não se{NEWLINE}compra em lugar nenhum. Deve ser útil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#94",
+      "source_sha256": "8919017d3b2bfc67889f488199968d929e2422199e647c35f925bcc4753db6c5",
+      "text": "{VAR:0103:0}: O sumiço da Molly foi causado{NEWLINE}pelos Unown. Será que o do Professor{CLEAR}Hale também tem a ver com eles?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#95",
+      "source_sha256": "176eb0bf110e45afe09ebb3d49509122c7e759f1be2475b1874ca3cf2ad3af36",
+      "text": "Gold: He-he, e aí? Agora ficou com medo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#96",
+      "source_sha256": "f8da2237e2ba393d10775f66c597279ff486e53e13d4a56da3bf812517de06ac",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Como ousa ferir Molly...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#97",
+      "source_sha256": "4a3dea0720298397c5d1e4b909793afb4691c60df25474c090c40b5407b8c6a1",
+      "text": "Molly: Papai... não...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#98",
+      "source_sha256": "4287ea09b42c7b8062198252289c7943e4ea1a14b35a58d266f38c328a6d1776",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Prepare-se para morrer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#99",
+      "source_sha256": "c44a7b6538efe75ec4fbb83bce941bbbd61853c0e6075bdd64fbc981ee935c02",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Todos vocês, sumam da minha{NEWLINE}frente agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#100",
+      "source_sha256": "607ca2a6d9646b8e22c4c64ebb232e6f4610e431990285c429b28b9246d5a35b",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Evoluindo numa hora destas...{NEWLINE}Mas ainda lhes falta muita força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#101",
+      "source_sha256": "b88b28228774cf28e292edcfec8ae4b993440197392b4825a44415eeadfb90ad",
+      "text": "Entei: Eeen...{SCROLL}Entei: Será que este dano não{NEWLINE}tem cura...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#102",
+      "source_sha256": "4f05700ba9066cf21c4a89db49242a0433235b7032689b0772c44a8e6fd36b70",
+      "text": "{VAR:0103:0}: Até que enfim você se{NEWLINE}acalmou, Entei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#103",
+      "source_sha256": "9293ce921389fee2c9ab34a8f7e3306518462d65940977f035b8207c1b76a52c",
+      "text": "Molly: Já chega, irmãzona! Não machuca{NEWLINE}mais o meu papai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#104",
+      "source_sha256": "337fe6d679d5945cd136227c42928a94d03ed7313ebe18dac6e71ce2cb242efa",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Ainda posso lutar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#105",
+      "source_sha256": "601985cd544ed21ff1a32f3110a27c476f9566cb23419efcada2c82682d06d32",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei: Vou acabar com estes intrusos{NEWLINE}agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#106",
+      "source_sha256": "08d7828be2d1993099b6bced4a1ef960c90d1d855a3956c66c056f5b27707020",
+      "text": "Molly: A Molly voltou, moço. Desculpa{NEWLINE}mesmo por fugir tanto tempo sem avisar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#107",
+      "source_sha256": "b36ced026e34c9b23874ec908939a0a0d8771e20350f103ce59a3eed3fe1c9e1",
+      "text": "Molly: A Molly foi atrás do Entei, que os{NEWLINE}Unown chamaram, para dentro das Ruínas{CLEAR}de Alph. A Molly só voltou porque este{CLEAR}irmãozão foi me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#108",
+      "source_sha256": "7408a31440ec67e25acc22b47563898fa66383ac20a05e779cc2729723081c36",
+      "text": "Molly: A Molly foi atrás do Entei, que os{NEWLINE}Unown chamaram, para dentro das Ruínas{CLEAR}de Alph. A Molly só voltou porque esta{CLEAR}irmãzona foi me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#109",
+      "source_sha256": "30e256a7c59961744774fb41f191b4aefb33f46df53dfaee12bdd5fd90d1415e",
+      "text": "Não acho que tenha necessariamente a{NEWLINE}ver com os Unown.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#110",
+      "source_sha256": "58af67fcc7d358c9434c2591c4e1af190d81d6cd7b6f61fe68724593c59de313",
+      "text": "{VAR:0103:0}: Oh? Por que acha isso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#111",
+      "source_sha256": "50bcadc464f41929f8bb2c48595f8171fb45088521bfe6a40333eded1511a624",
+      "text": "Pouco antes do Professor Hale{NEWLINE}desaparecer, um homem de cara{CLEAR}fechada veio ao Centro de Pesquisa e{CLEAR}quis comprar a pesquisa dele. O{CLEAR}professor recusou.{SCROLL}Ao sair, o homem disse que teria a{NEWLINE}pesquisa de qualquer jeito. Dias depois,{CLEAR}o professor sumiu.{SCROLL}Por isso acho que aquele homem tem mais{NEWLINE}a ver com o caso do que os Unown.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#112",
+      "source_sha256": "e2c1e6fa97f5084ae2271e80973a4561427addeb9fb077471d599985ab20f221",
+      "text": "{VAR:0103:0}: Então esse homem é mesmo{NEWLINE}suspeito. Vou ficar de olho em qualquer{CLEAR}pista nas minhas viagens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#113",
+      "source_sha256": "ca019d8f2dbb26aa21a1259e5289cd5bd6cdebbbe316c7ade13c2bf0c14d6bcd",
+      "text": "Muito obrigado! Com você no caso, com{NEWLINE}certeza vamos achar o Professor Hale!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#114",
+      "source_sha256": "7b203ca52e5483df6318c47e904d900e86bb8fb6bf9cf1103d4f11c47e467b57",
+      "text": "Se encontrar o papai nas suas viagens,{NEWLINE}irmãozão, diz para ele que a Molly está{CLEAR}com muita saudade e que é para voltar{CLEAR}logo para casa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#115",
+      "source_sha256": "cb7cd7cdf15932d70e3133d3c300cc42c6da201caf0a7145e85fb079b1411f0d",
+      "text": "Se encontrar o papai nas suas viagens,{NEWLINE}irmãzona, diz para ele que a Molly está{CLEAR}com muita saudade e que é para voltar{CLEAR}logo para casa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#116",
+      "source_sha256": "ef4708adff75196623e4055143de2780d493ae4517a9b6bd24761dbb1abbde60",
+      "text": "{VAR:0103:0}: Pode deixar. Eu dou o recado{NEWLINE}ao Professor Hale.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#117",
+      "source_sha256": "9ae1507b5075587a98a6dff9d75115073a48f23416ec28ba22e8eff282d3ce1e",
+      "text": "Exbo: Quiii-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#118",
+      "source_sha256": "990db8c7af23d0abb388e76cd7915df07b247e640d297bd620b51b73a01f16c4",
+      "text": "Chikoree: Bayyy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#119",
+      "source_sha256": "bd6a970961f32433d7929ac63eb8571ab180cc9f1781ca0996371508176c8d46",
+      "text": "Croconaw: Crooo-co!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#120",
+      "source_sha256": "30ac42e15952a532d332762366e6a4cb1753dfc7320e75bbfd3f99285c4a2d20",
+      "text": "Unown: Uuu-now!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#121",
+      "source_sha256": "dbd80135debe8a14f4438607df5482f8e8079aa6a9142bce07a837927b5ffafe",
+      "text": "Uma energia misteriosa emana de leve da{NEWLINE}estátua. Tocar nela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0080#122",
+      "source_sha256": "05b55a03c378ddc21113b908b5a48c426f0cae4cb8c8538ea11681a399070acb",
+      "text": "Entei está encarando você. Parece{NEWLINE}querer um desafio.{SCROLL}Batalhar com Entei?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

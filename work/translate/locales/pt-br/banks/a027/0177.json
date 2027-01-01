@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 177,
+  "source_bank_sha256": "650ae52bfea5d466c0f856a3d17705d2ac995fdb5254b230b96a7717d358cd66",
+  "strings": [
+    {
+      "ref": "a027/0177#0",
+      "source_sha256": "5d2ac2d0adf62138c08c353303e202ffa6f5fe0672d7fc55a3782e8e0d31e01a",
+      "text": "{VAR:0100:0} vai para{NEWLINE}{VAR:0103:2}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0177#1",
+      "source_sha256": "f0f5d9123620225ce41f22419caecf966be34f3ff95961321c43651f560ed329",
+      "text": "Tchau, {VAR:0100:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0177#2",
+      "source_sha256": "495d96f067d47b9a0583075be91f4b5bf0f1b75222bd994ce3ad6104f5fb3981",
+      "text": "{VAR:0103:2} enviou{NEWLINE}{VAR:0100:1} para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0177#3",
+      "source_sha256": "0e13fef2dfe559f138d752569bfadb58d0b67e9b62ceb8f93c388db10700ee69",
+      "text": "Cuide bem de {VAR:0100:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0177#4",
+      "source_sha256": "d5e253c5f071c0a4ff42c3504b8b343ce3cca03cb32c09222e29141f540d581c",
+      "text": "Você guardou {VAR:0100:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0177#5",
+      "source_sha256": "3c29415faf670f4fbcdd02fddcf5e3548c898210d4635ae98a2ca84e85995e2f",
+      "text": "Você retirou {VAR:0100:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

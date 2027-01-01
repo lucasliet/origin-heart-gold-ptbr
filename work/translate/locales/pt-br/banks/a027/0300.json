@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 300,
+  "source_bank_sha256": "d6413679e737e0ccacbd5590494d671a96bf25de9b3c1b9f52b01ec0798336f3",
+  "strings": [
+    {
+      "ref": "a027/0300#0",
+      "source_sha256": "5ef5bd8399ee7a4731cf945774ce1041ea9c32450efbc18569de9f0fd9c1271d",
+      "text": "App {VAR:FF00:2}Relógio Digital{VAR:FF00:0}:{NEWLINE}mostra a hora atual.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#1",
+      "source_sha256": "e4566b4ff250528f9a68cddc9d602453c259089949f914ffb7c7b4c73f1e4fef",
+      "text": "App {VAR:FF00:2}Calculadora{VAR:FF00:0}:{NEWLINE}faz contas de até 10 dígitos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#2",
+      "source_sha256": "025e7f2aa9505b4e906046d860c7f74d5dddfcc01f7029e7db75c47b6566ace9",
+      "text": "App {VAR:FF00:2}Bloco de Notas{VAR:FF00:0}:{NEWLINE}serve para fazer anotações.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#3",
+      "source_sha256": "2a3ff68a18a88afb683a943c762721ff180e05e9f9e2597cc145ea92fc643cfc",
+      "text": "App {VAR:FF00:2}Pedômetro{VAR:FF00:0}:{NEWLINE}conta os seus passos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#4",
+      "source_sha256": "e063e950371ec4511057842a1602b50f63815cc67bdeb69842a042e08b42e65d",
+      "text": "App {VAR:FF00:2}Lista de Pokémon{VAR:FF00:0}:{NEWLINE}mostra como são os seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#5",
+      "source_sha256": "0a4ae858499a0f2cbaf0d1e31bb988538200cb1e3f3e71ed4ef44c381b7a5e9a",
+      "text": "App {VAR:FF00:2}Xadrez da Natsuki{VAR:FF00:0}:{NEWLINE}mostra a amizade dos Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#6",
+      "source_sha256": "5bdd59cd72613488c0d9cec0a6a1618465d5a43c50cc19df3a396d9693681d14",
+      "text": "App {VAR:FF00:2}Busca-Itens{VAR:FF00:0}:{NEWLINE}acha itens que não se veem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#7",
+      "source_sha256": "c56370a9c513c54f706c6fd0aa81948bc1bc50689b0223609bfdac326debe05c",
+      "text": "App {VAR:FF00:2}Busca-Frutas{VAR:FF00:0}:{NEWLINE}mostra onde há frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#8",
+      "source_sha256": "4fb606577f78e5793fedc719839337a669b0ab9a8b4dfe9341ce745c63b2beb4",
+      "text": "App {VAR:FF00:2}Monitor da Creche{VAR:FF00:0}:{NEWLINE}mostra os Pokémon da Creche.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#9",
+      "source_sha256": "36c197b8bbb518bae49438ff7c1e38e18a2d7f4b7ad3aca2706573492e57bcbd",
+      "text": "App {VAR:FF00:2}Histórico Pokémon{VAR:FF00:0}:{NEWLINE}mostra os Pokémon que você viu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#10",
+      "source_sha256": "6f5eceaba1e97772839c141194d096c6fefb193af97a2473e4f144eb0cbe982c",
+      "text": "App {VAR:FF00:2}Contador{VAR:FF00:0}:{NEWLINE}conta até 9999.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#11",
+      "source_sha256": "edbec1f80e4293d8ceb933a4c7f98765c6092f97cc3111b3e5c104b8b4937c86",
+      "text": "App {VAR:FF00:2}Relógio Analógico{VAR:FF00:0}:{NEWLINE}mostra a hora atual.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#12",
+      "source_sha256": "7298129cae38d37a4000296bcd671e5bc320ddcb3fb121b3477445afc4a738b4",
+      "text": "App {VAR:FF00:2}Mapa com Marcas{VAR:FF00:0}:{NEWLINE}permite pôr marcas no mapa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#13",
+      "source_sha256": "a8d773598f9639f9abf4a7b632260881518239a1bca275c8e0012831bfb691b5",
+      "text": "App {VAR:FF00:2}Busca-Conexão{VAR:FF00:0}:{NEWLINE}mostra o estado do sinal sem fio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#14",
+      "source_sha256": "e908d8e24a336b3d5d0d29620135d06dbfd5a0a3b711cf79ea342ead788d5bfc",
+      "text": "App {VAR:FF00:2}Cara ou Coroa{VAR:FF00:0}:{NEWLINE}decide qualquer disputa com estilo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#15",
+      "source_sha256": "2b95a0aa47d980fd9f2cbbd7a13edf9be6e173d8ee0d062e3074b4e4278da399",
+      "text": "App {VAR:FF00:2}Teste de Golpes{VAR:FF00:0}:{NEWLINE}mostra o efeito dos golpes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#16",
+      "source_sha256": "b5f9592a5492d47bb3d09ff009bf599b14bd180b56aec7790240e2d2bd46c9a2",
+      "text": "App {VAR:FF00:2}Calendário{VAR:FF00:0}:{NEWLINE}anota datas e eventos importantes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#17",
+      "source_sha256": "a8642d042ca96c05345e59a93d6bfa184c1a3ce4433d3674ebfbdac2908a8b89",
+      "text": "App {VAR:FF00:2}Bloco de Desenho{VAR:FF00:0}:{NEWLINE}serve para rabiscar à vontade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#18",
+      "source_sha256": "7480f228dc0e72520fdd42f3efc64f093c0e973094e16dd6b5f7bd228256f9e5",
+      "text": "App {VAR:FF00:2}Roleta{VAR:FF00:0}:{NEWLINE}cria a roleta que você quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#19",
+      "source_sha256": "1733aa7cd033476ba74d906695f3022c6ac2c8a62853c2d2a49be56bcbd36655",
+      "text": "App {VAR:FF00:2}Contador do Poké Radar{VAR:FF00:0}:{NEWLINE}calcula o nível do Poké Radar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#20",
+      "source_sha256": "8c25ff19625be4d1330c1e65f3fcdafe2f5c14a4a4c307b25aee705bc6bd64a0",
+      "text": "App {VAR:FF00:2}Timer de Cozinha{VAR:FF00:0}:{NEWLINE}é um timer de até 99 minutos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#21",
+      "source_sha256": "2e978fa7287c9b47594419c1fbd373df88c8dd07fc23a023c7da3bdd50391f6e",
+      "text": "App {VAR:FF00:2}Trocador de Cor{VAR:FF00:0}:{NEWLINE}muda a cor do seu Pokétch.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#22",
+      "source_sha256": "711c220a026d2eed8925710fd0e2715c169423b697c40c645d1cf76e47c289da",
+      "text": "App {VAR:FF00:2}Teste de Afinidade{VAR:FF00:0}:{NEWLINE}mostra se os Pokémon se dão bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#23",
+      "source_sha256": "9e35c601f9bdf1a181893a8e5a5c25cb62e49905111d91814658cae2895a47d1",
+      "text": "App {VAR:FF00:2}Cronômetro{VAR:FF00:0}:{NEWLINE}serve para marcar o tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0300#24",
+      "source_sha256": "f645a84a515f3d67221dd3695a4853be7b70edd7d0d28132b5c1cf5ad5f3262e",
+      "text": "App {VAR:FF00:2}Despertador{VAR:FF00:0}:{NEWLINE}lembra você do que é importante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

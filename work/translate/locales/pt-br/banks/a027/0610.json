@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 610,
+  "source_bank_sha256": "95b012bf92148488ba4b1905654147e94c7dd77e1ed9f4984a3a0eb00a3f45cf",
+  "strings": [
+    {
+      "ref": "a027/0610#0",
+      "source_sha256": "3d96e959872e7de654665ef02cd2f46249960db157e3fd21d54d774f0bb91f91",
+      "text": "Mr. Mime: Miiii-me!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#1",
+      "source_sha256": "a346e14e8bc439c3006787f198b61cf68d30de86d333d396197454f1042fc7ec",
+      "text": "Há um álbum de fotos na mesa...{SCROLL}Quer abrir e dar uma olhada? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#2",
+      "source_sha256": "a489b06db9cb4b6f2524cb048dd0765dbd039d8212840ed014fba683ff1f877b",
+      "text": "Todas as páginas do álbum têm fotos de{NEWLINE}uma garota com uma velhinha.{SCROLL}Umas foram tiradas na Torre de Rádio de{NEWLINE}Goldenrod, outras na Torre Sprout,{CLEAR}outras no vulcão da Ilha Cinnabar,{CLEAR}outras no porto de Alto Mare...{SCROLL}Continuar olhando?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#3",
+      "source_sha256": "25d45a2a0eec6e5f997bc1425e8c061a41d6898ed2edc49c67ad1d11a14ef741",
+      "text": "Na última página, ainda sem fotos,{NEWLINE}alguém escreveu:{SCROLL}Desta vez, a vovó e eu vamos de trem{NEWLINE}para Saffron, em Kanto, ver o prédio da{CLEAR}Silph S.A.!{SCROLL}Depois vamos pegar o S.S. Anne no{NEWLINE}Porto de Vermilion e voltar para o{CLEAR}Porto de Olivine.{SCROLL}Trem e cruzeiro! Esta viagem vai ser{NEWLINE}tão divertida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#4",
+      "source_sha256": "13ecf22b561d4fdc2300fa4e0e4d4f0123a396edfbb57788b0b1996d6a5b001e",
+      "text": "Uau! É {VAR:0103:0}, do título de Campeão da{NEWLINE}Liga! Desde que você nos salvou no{CLEAR}S.S. Anne, acompanho cada passo seu.{SCROLL}Depois ouvi dizer que você expulsou a{NEWLINE}Equipe Rocket de Saffron, ganhou o{CLEAR}título de Campeão na Liga Índigo e ainda{CLEAR}acabou de vez com o Giovanni, o chefe da{CLEAR}Equipe Rocket, na Caverna de Cerulean!{SCROLL}Oh, olha eu falando sem parar. Este é{NEWLINE}um presente de agradecimento que{CLEAR}preparei para você.{SCROLL}Eu ia mandar pelo correio para a Cidade{NEWLINE}de Pallet, mas nunca pensei que você{CLEAR}viria em pessoa à minha casa! Então já{CLEAR}entrego aqui mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#5",
+      "source_sha256": "106d83be83c638290b562f31af26edbf47002698d4a391a424761240346dc1ef",
+      "text": "Você derrotou mesmo aquele bando{NEWLINE}de brutamontes da Equipe Rocket.{CLEAR}É incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#6",
+      "source_sha256": "02da7b60525bd1e83d9e85cf214a4c1c4cff23a1a900d528befe2b693d96a8af",
+      "text": "Mr. Mime: Mii...{SCROLL}Mr. Mime está com o olhar perdido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#7",
+      "source_sha256": "8f20feb02c513c477fcadca44dd1c14f1a17177f84c3922e1096c1145feb2c9f",
+      "text": "A última página tem fotos das duas no{NEWLINE}trem de Goldenrod, na Silph S.A., no{CLEAR}S.S. Anne e...{SCROLL}uma do resgate no cais de Vermilion.{SCROLL}E, ao fundo dessa última foto, dá até{NEWLINE}para ver {VAR:0103:0} de costas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#8",
+      "source_sha256": "b42175b9273330d702871c934aa8e5dfa40a71029069764eb658474e597efdf7",
+      "text": "Da última vez que viajei, uns{NEWLINE}bandidos sequestraram o cruzeiro em{CLEAR}que eu estava.{SCROLL}Puxa, foi apavorante. Tomara que nunca{NEWLINE}mais aconteça nada parecido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#9",
+      "source_sha256": "bea15a231e9bb5b0cd04f1b08e943103a0176a707707cc80b5e2dea87d09d22f",
+      "text": "Um amigo me deu este Shellos, mas,{NEWLINE}como não tenho nenhuma Insígnia, ele{CLEAR}não me obedece.{SCROLL}Agora não sei se dou o Shellos para{NEWLINE}alguém ou se continuo com ele...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#10",
+      "source_sha256": "8a02b9982d5dabc6bb413d9387cf912c581df5557d767ff6155e904ff35b134e",
+      "text": "Então dê para mim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#11",
+      "source_sha256": "f937ef21381012b69124e467f7cd7e1f30a121cb4999b0787f75abf6c9a09f1a",
+      "text": "Não desista. Vão se entender",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#12",
+      "source_sha256": "654ea59ba86ff7a61aeaf9a0d77662acdcf4dbf0dda0228a2130805f4097f7d9",
+      "text": "Não é problema meu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#13",
+      "source_sha256": "f2595094f9c3b7ea83db0fa9590d4bfde31fdbcb5798ba5d3768ebd45a82f7cf",
+      "text": "Hã? Você... ficaria com o Shellos?{SCROLL}Hmm... Tudo bem. Talvez seja mesmo o{NEWLINE}melhor para nós dois.{SCROLL}Vou entregar o Shellos a você agora.{NEWLINE}Cuide bem dele, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#14",
+      "source_sha256": "86b31cfe1d15ce006a9190a768b503f7ae06688ed3b294f1c1e7d580c0057a92",
+      "text": "A sua equipe está completa. Organize{NEWLINE}e volte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#15",
+      "source_sha256": "c361b9a12c30f18ba683e57d9cae5114b0593d931b3dee67175af3e097015d6d",
+      "text": "Shellos entrou para a equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#16",
+      "source_sha256": "d782f3e5ebf1dfa617a3d74503041f5201735dfa34bf7d4de98e95be44014846",
+      "text": "Snif... Shellos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#17",
+      "source_sha256": "5f8d73960998dd5d037484148c3434a081a47345d3a0bd11b84181e9e18f14c2",
+      "text": "Shellos é um Pokémon da região de{NEWLINE}Sinnoh. É muito raro em Johto.{SCROLL}Ai, ai... Se o meu nível de Treinador{NEWLINE}fosse um pouco maior, eu não precisaria{CLEAR}dar o Shellos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#18",
+      "source_sha256": "32308356f752317f9cbe96472fb5b7e82c7f6d572cb9415a8facd48c8ee9f983",
+      "text": "{VAR:0103:0}: Se você gosta mesmo do{NEWLINE}Shellos, fique com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#19",
+      "source_sha256": "c3166ca8f96bf61c14605fdbb010ccf91a390b2ba6f25b548490604af34027c9",
+      "text": "Mas o meu nível de Treinador é baixo, e{NEWLINE}o Shellos quase não me obedece.{SCROLL}Quando tento treiná-lo, ele corre por{NEWLINE}toda parte e vive quebrando as coisas{CLEAR}em casa. É uma dor de cabeça para a{CLEAR}minha mãe também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#20",
+      "source_sha256": "c04cce414e944ed4851beea8f5ca76a04a43d8280d655585eb7e205839b7fa41",
+      "text": "{VAR:0103:0}: Se o seu nível de{NEWLINE}Treinador é baixo, treine e tente{CLEAR}ganhar umas Insígnias.{SCROLL}Se você se esforçar e ficar mais forte,{NEWLINE}o Shellos vai aceitar e obedecer você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#21",
+      "source_sha256": "0fb18a217b3c2b4c59dc5343fbde385cc3db4420c46033461dd7c9c905ff607c",
+      "text": "Tem razão. Nem tentei ainda, então como{NEWLINE}posso desistir tão fácil?{SCROLL}Vou treinar duro e virar um Treinador{NEWLINE}que o Shellos aceite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#22",
+      "source_sha256": "322511a8147bc5c19ce64623b1907d906ab1a0a774602af7e06e7842f99f5f34",
+      "text": "Vou treinar duro e virar um Treinador{NEWLINE}que o Shellos aceite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#23",
+      "source_sha256": "fe01f3ff3795e2fa0d6a09ff6be03b0a48f2f245887f013c8003fb41be55ed74",
+      "text": "Depois de tanto esforço, enfim ganhei{NEWLINE}duas Insígnias, em Violet e em Ecruteak,{CLEAR}e agora o Shellos me obedece!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#24",
+      "source_sha256": "405f6baa6a97a8fb0bca83b526548153a1c0d4333e18ad0ba544ea752d8a8be7",
+      "text": "Shellos: Sheee-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#25",
+      "source_sha256": "94c466ac8e1ec707c3b642b9f6fb0d3c9e4b8ef0c9644e37abfc1ab1f38f16ec",
+      "text": "O meu filho ganhou um Shellos do{NEWLINE}amigo, mas não tem muita experiência{CLEAR}como Treinador.{SCROLL}O Shellos não obedece nem um pouco{NEWLINE}e vive virando a casa de pernas para{CLEAR}o ar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#26",
+      "source_sha256": "8674a96db836b2128d675a5a661a480f0386efa8f94709acd64099e08a2f5973",
+      "text": "O Shellos enfim foi embora. Até que{NEWLINE}enfim, um pouco de sossego por aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#27",
+      "source_sha256": "9a828181aebe53b6e8977e3746f87cea0f52ad9ee58fd25180a26287ebf77039",
+      "text": "Olha, o meu filho mandou bem. Para poder{NEWLINE}comandar o Shellos, ganhou duas{CLEAR}Insígnias com o próprio esforço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#28",
+      "source_sha256": "6c9632b57d1f83b2403922d4fc39abcf7fc6ebc280ed58e0a4498fd3f42678e5",
+      "text": "Seja como for que as três bestas{NEWLINE}lendárias voltaram ao mundo, elas{CLEAR}deixaram o selo e retornaram.{SCROLL}Segundo as antigas lendas, um grande{NEWLINE}perigo, e o retorno de Ho-Oh, podem{CLEAR}estar próximos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#29",
+      "source_sha256": "8341d47075c524cc7024b3144eff39d17312b312adb3d9e7359aa2acafd27ddd",
+      "text": "Ouvi da garotinha ali que Entei{NEWLINE}apareceu nas Ruínas de Alph antes de o{CLEAR}selo da Torre Queimada ser quebrado.{CLEAR}Segundo Entei, foram os Unown que o{CLEAR}tiraram do selo.{SCROLL}Mas acho que não é tão simples assim. Os{NEWLINE}Unown não deviam ter tanto poder.{SCROLL}Uma força capaz de atravessar o selo{NEWLINE}de Ho-Oh e arrancar Entei de lá indica{CLEAR}que o dono dela pode ser ainda mais{CLEAR}forte do que Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#30",
+      "source_sha256": "888d1b33db8ba2806d0b53c634c59b25b5f908eef59dcf841e0538fa33dd3014",
+      "text": "Olá. Eu era pesquisador nas Ruínas de{NEWLINE}Alph. Agora estou aqui em Ecruteak,{CLEAR}estudando as lendas de Ho-Oh e das{CLEAR}três bestas lendárias.{SCROLL}Se você foi às Ruínas de Alph, deve ter{NEWLINE}ouvido falar do Prof. Hale, uma{CLEAR}autoridade em arqueologia Pokémon.{SCROLL}Ele se dedicou a lendas e Pokémon{NEWLINE}antigos. Aprendi muito com ele.{SCROLL}Mas, ultimamente, soube que o{NEWLINE}Prof. Hale desapareceu.{SCROLL}Se alguém o sequestrou para usar as{NEWLINE}pesquisas dele para o mal, nem quero{CLEAR}pensar nas consequências.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#31",
+      "source_sha256": "eee01eef9c6ec269b67aafdd8c65a78d8aa97d8d47bb137f90ec9c26db350ea2",
+      "text": "É um caderno de pesquisa.{NEWLINE}Quer ler? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#32",
+      "source_sha256": "90a9220458f18f4c2a1bee96dbace9fae56f7db54ea901ebaeec026a1d40b2f5",
+      "text": "Dizem que Ho-Oh retorna quando as{NEWLINE}pessoas correm perigo e escolhe um{CLEAR}Treinador de virtude e talento para{CLEAR}lutar ao seu lado.{SCROLL}Será que as três bestas lendárias,{NEWLINE}guardiãs de Ho-Oh, também vão{CLEAR}escolher Treinadores dignos para{CLEAR}lutar ao lado deles?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#33",
+      "source_sha256": "8a83965befc67a7a71dc424eacddb260097b8a98334da0f0a529b8de12d6c64e",
+      "text": "Crystal: Este pesquisador parece saber{NEWLINE}muito sobre as lendas de Ecruteak.{CLEAR}Quero aprender com ele sobre as três{CLEAR}bestas lendárias.{SCROLL}Pode ser útil da próxima vez que eu{NEWLINE}topar com Suicune ou Entei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#34",
+      "source_sha256": "59ec11da39e02bc56d95abf043de731c6622e4b96199171b40c7f2d2264db0ad",
+      "text": "Baylee: Bayyy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#35",
+      "source_sha256": "2ef0082c150ea55df2ef1c11a16cc33c54dda715a16b4d64347d55e9d46dd091",
+      "text": "O meu Pichu nasceu há pouco e ainda não{NEWLINE}consegue comer frutas nem outras{CLEAR}comidas. Mas a fórmula aqui em casa{CLEAR}está acabando.{SCROLL}Tenho que cuidar de tudo do Pichu,{NEWLINE}então não consigo sair para comprar{CLEAR}leite. Se tiver Leite Moomoo, pode me{CLEAR}dar 10 garrafas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#36",
+      "source_sha256": "25ea2915dd46002b7cb83b4526c1eaf788952f32dc74b641f87b6dad6b3e1e56",
+      "text": "Acho que pedir 10 garrafas de leite de{NEWLINE}uma vez é mesmo demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#37",
+      "source_sha256": "7f2ccf408e4f8349507054aaea9cc59f3aa31ee85293e7ddd08bf081aef16427",
+      "text": "Você não tem Leite Moomoo suficiente...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#38",
+      "source_sha256": "f5d1c661654637769d6163bb37859d878f0776f87bd8793cdc25fc98168986ae",
+      "text": "Vai me dar Leite Moomoo? Muito obrigada!{NEWLINE}Agora não preciso mais me preocupar com{CLEAR}a comida do Pichu.{SCROLL}Na verdade, desde que nasceu, o meu{NEWLINE}Pichu sabe um golpe Elétrico muito{CLEAR}poderoso, chamado Investida Trovão.{SCROLL}Se tiver algum Pokémon da família{NEWLINE}do Pichu que queira aprender,{CLEAR}posso ensinar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#39",
+      "source_sha256": "7f8ffdb52dafe76befa4adcc21cdabf20b3387beb24bfe55d5940e7a57bbd89e",
+      "text": "Pichu: Piiii-chu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#40",
+      "source_sha256": "6cd02e693fd4d3f6db2ada330674d884274bf3424d7ef200ad04c6a767b0fe57",
+      "text": "Pidgey: Pii-dgeeee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#41",
+      "source_sha256": "c4a32e2e20e87ecd48ec0e3f98c4e9d3cb09da7b0645a5b7637d22cec7679f0c",
+      "text": "Tem um Pokémon da família do Pichu que{NEWLINE}queira aprender Investida Trovão?{CLEAR}Posso ensinar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#42",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#43",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#44",
+      "source_sha256": "e862577c7d2a1c3017e78b3b8df3f4c0a10c061d16eecc988f1e223e0b8594e1",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Investida Trovão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#45",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#46",
+      "source_sha256": "d28613e1d121af71ad5e8ccfe8686eed83689c18cf265f2e18b6b37b3f062a83",
+      "text": "{VAR:0100:0} já sabe Investida Trovão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#47",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#48",
+      "source_sha256": "1ba76b98a63961e6fc7a92335245e9d5b27c53cc0a68d3f2398d048f96505e7c",
+      "text": "{VAR:0101:0} aprendeu Investida Trovão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#49",
+      "source_sha256": "aeae50a28e72211bc387642eaaab58beea5b0b9fae2c06a01c46ffce53120afe",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Investida Trovão!{SCROLL}É um golpe Elétrico exclusivo da família{NEWLINE}do Pichu. Com certeza vai ajudar você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#50",
+      "source_sha256": "13a37ec7e5833f8e9c2a40163f8a0677fcdb7066a9f4c73f931acb72b7b9568a",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Investida Trovão...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Investida Trovão? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#51",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#52",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#53",
+      "source_sha256": "c46f29f12e9a3d5eaa35758c1f29119d4840147fe72be5107b25990695f4745b",
+      "text": "Desistir de ensinar{NEWLINE}Investida Trovão? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#54",
+      "source_sha256": "e63542df6693ad376fcf27e98310a7835401490fa67667caf3f450b9049702e1",
+      "text": "O meu pequeno Pidgey saiu para entregar{NEWLINE}uma carta minha há séculos, mas ainda{CLEAR}não voltou. Tomara que não tenha{CLEAR}acontecido nada com ele...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#55",
+      "source_sha256": "52f34018fbc1277ef380b140c7b9873aef8abef234da39b15c18f4966364148a",
+      "text": "Você veio porque viu a carta que o{NEWLINE}Pidgey levava?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#56",
+      "source_sha256": "5193ec11179b6f58ce75a00195e51c497e3af92bf2a33c495c7b9381342404aa",
+      "text": "Não? Então quem leu a carta que o{NEWLINE}Pidgey levou...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#57",
+      "source_sha256": "8d056344cd766d54c2ac5375a1cf8e6f07c57dca2fd4ad5767b73479761bd3ae",
+      "text": "Obrigada por vir me ver depois de ler a{NEWLINE}minha carta. Uma vez, quebraram as{CLEAR}minhas duas pernas por eu ter{CLEAR}enfrentado a Equipe Rocket.{SCROLL}Sair de cadeira de rodas é muito difícil,{NEWLINE}então só pude pedir ao meu pequeno{CLEAR}Pidgey que levasse as minhas cartas e{CLEAR}me ajudasse a fazer amizades.{SCROLL}Você deve viajar por toda parte. Pode{NEWLINE}me contar umas histórias da sua viagem?{SCROLL}Como não posso sair, tenho muita{NEWLINE}curiosidade sobre o mundo lá fora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#58",
+      "source_sha256": "a51b001855cb2fb168db3fcfb557307c071b2ce43363922f0781b3b21d161598",
+      "text": "Sabrina tem poderes psíquicos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#59",
+      "source_sha256": "5c0eca99acc21513743c1a0f1cce85ae95c7ce8d3fd642a867a27d91a62bf562",
+      "text": "Monte Silver tem fonte termal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#60",
+      "source_sha256": "0dd11d5ba73abde3396b5d0856bc60c0ff6a13a366f7bbe5b8a0a9ef05589d36",
+      "text": "Acabei com a Equipe Rocket",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#61",
+      "source_sha256": "211af2a0f97dbbaa7b8cb6f770b0169f2e19b8682d1ba054e4c5de98da38e90c",
+      "text": "Tenho que ir agora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#62",
+      "source_sha256": "fce0aaa6aff4bddc96ae0f3dad542b72c9cd635378eaaf9554912ffabc84b35c",
+      "text": "Se um dia tiver tempo, venha me contar{NEWLINE}mais das suas aventuras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#63",
+      "source_sha256": "4f46590d9b61cb8b6da54cb12d98ccab63e328f98d2b3d786abd439b013c3fd3",
+      "text": "{VAR:0103:0}: A Sabrina, Líder de Ginásio{NEWLINE}de Saffron, em Kanto, nasceu com{CLEAR}poderes psíquicos.{SCROLL}Uma vez ela me teleportou direto para{NEWLINE}outra dimensão, feita por ela, e até{CLEAR}criou uma cópia de si mesma lá dentro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#64",
+      "source_sha256": "71224bfa68295ff226830bd985be1ac77d34dfb4a532cc436702b1dcd9140d05",
+      "text": "Existe gente assim no mundo?! Ela cria a{NEWLINE}própria dimensão e leva pessoas para{CLEAR}lá?! Isso parece coisa que nem a maioria{CLEAR}dos Pokémon consegue.{SCROLL}O mundo é mesmo muito grande. Sem{NEWLINE}viajar, é difícil topar com{CLEAR}maravilhas assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#65",
+      "source_sha256": "8203a0d95feb63866153bc574086f2a707b80f00e9a96ccb992e1b84a8c0bd58",
+      "text": "{VAR:0103:0}: Uma vez me feri feio e me{NEWLINE}mandaram para o Monte Silver para me{CLEAR}recuperar. Lá havia uma fonte termal, e{CLEAR}entrei nela muitas vezes.{SCROLL}O Monte Silver é coberto de neve, mas a{NEWLINE}fonte é bem quentinha. A Sabrina diz que{CLEAR}foi graças a ela que as minhas feridas{CLEAR}sararam tão rápido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#66",
+      "source_sha256": "ac8f8e1966f1f181ca918ec1064cdda8bbbe7462d934cdf533b055d7bda0ea71",
+      "text": "O Monte Silver... É a montanha sagrada{NEWLINE}de toda a região. Dizem que lá vivem{CLEAR}muitos Pokémon poderosos.{SCROLL}Gente comum como nós talvez nunca{NEWLINE}tenha a chance de pisar no Monte Silver{CLEAR}na vida.{SCROLL}Se a Liga Pokémon deixou você entrar,{NEWLINE}você deve ser incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#67",
+      "source_sha256": "5f1e535422b2c977c61f95cbced992063dd0da88c0f30bc5daca75fc424b3f58",
+      "text": "{VAR:0103:0}: Topei com a Equipe Rocket{NEWLINE}muitas vezes na minha jornada. Por{CLEAR}sorte, com a ajuda dos meus amigos e{CLEAR}dos meus Pokémon, botei todos para{CLEAR}correr de novo e de novo e acabei com{CLEAR}cada plano deles.{SCROLL}Depois, até derrotei o Giovanni, o chefe{NEWLINE}da Equipe Rocket, no Ginásio de Viridian{CLEAR}e na Caverna de Cerulean.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#68",
+      "source_sha256": "af800e3d4991b21d2294400b74ee92eb29176a68cb965eb8a2c8b319996cb8ff",
+      "text": "Ah! V-você é quem derrotou a Equipe{NEWLINE}Rocket: {VAR:0103:0}, do título de Campeão{CLEAR}da Liga!{SCROLL}Mil desculpas por não ter{NEWLINE}reconhecido. Comprei um monte de{CLEAR}cartões-postais com a sua foto e,{CLEAR}mesmo assim, não reconheci você em{CLEAR}pessoa. Ai, que vergonha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#69",
+      "source_sha256": "a50d514e0f1f0c44caf8e33df7fb69d4bbd658eb3062fc6d9b0ba0495a6d5ff5",
+      "text": "Obrigada por expulsar a Equipe Rocket{NEWLINE}por nós. É graças a você que Kanto e{CLEAR}Johto voltaram a ter paz.{SCROLL}Eu, eu... Snif... Obrigada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#70",
+      "source_sha256": "181701834ffc1803c69c1d7f96fd9f75e7d73669ee45a38738ea9c8e55f95280",
+      "text": "{VAR:0103:0}: Imagina. Só fiz o que devia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#71",
+      "source_sha256": "2d733775292cbb29bebe0cf099a67561aef321aca39b9ec5523bcec66c180a4e",
+      "text": "Eu também já fui Treinadora. A mãe do{NEWLINE}meu pequeno Pidgey, Pidgeot, era quem{CLEAR}lutava ao meu lado.{SCROLL}Mas ela também me deixou para sempre{NEWLINE}naquele levante da Equipe Rocket...{SCROLL}Este é o item que a minha Pidgeot{NEWLINE}costumava segurar. Quero que fique{CLEAR}com ele.{SCROLL}Espero que o leve com você ao seguir{NEWLINE}abrindo o seu caminho, e que a luz da{CLEAR}justiça brilhe em cada canto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0610#72",
+      "source_sha256": "8bf30ea38534a95e4b8f63dd6765dd980ccd61ae60151c6ec3c49e25f954c200",
+      "text": "Obrigada. Foi muito bom conversar{NEWLINE}com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

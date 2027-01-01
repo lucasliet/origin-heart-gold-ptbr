@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 500,
+  "source_bank_sha256": "c8e9a18099ded7d7503e1ed63e70d07d2b620be7ff0c39d0298cea52ce178c58",
+  "strings": [
+    {
+      "ref": "a027/0500#0",
+      "source_sha256": "81d34f6c59e0737f1029681aa2078e7f5e6902b578d05c839951876508b9372e",
+      "text": "Condomínio Celadon{NEWLINE}Este elevador vai direto para{CLEAR}a cobertura.{SCROLL}Quer subir até a cobertura? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#1",
+      "source_sha256": "6c15c693f8b94d6cf1bb0e58df7410d373e5fdce34dc5c2b3ab602902fac7462",
+      "text": "Condomínio Celadon{NEWLINE}Este elevador vai direto para o{CLEAR}2.º andar.{SCROLL}Quer descer até o 2.º andar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#2",
+      "source_sha256": "374e666fdcbf036a00e8340e605ce581a61240d841356062d0ef69ab0665ab61",
+      "text": "Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#3",
+      "source_sha256": "223e14cb961122b290a16181b70210f14838589a19487d0bd9444fa619dbed04",
+      "text": "Subindo até a cobertura.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#4",
+      "source_sha256": "53582aab78c62f61f33cdf84fe17b42f0689549ecad85869373385a7fc82d433",
+      "text": "Descendo até o 2.º andar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#5",
+      "source_sha256": "249c84b019ee8ac5cef531d2e5433cf73128d01cdce7b3fce6b851d9049eb2fc",
+      "text": "Você chegou à cobertura.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0500#6",
+      "source_sha256": "5d0edf32b3b9c66afbfa826ab0f1a939b12df73f65c99b6d5e543f05e1cc3aa7",
+      "text": "Você chegou ao 2.º andar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

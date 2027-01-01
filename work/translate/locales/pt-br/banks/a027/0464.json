@@ -1,0 +1,681 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 464,
+  "source_bank_sha256": "f988317d5f2659944f3aaaaad799b81e79a08dbedeaf8b673733b3df7a13a3e5",
+  "strings": [
+    {
+      "ref": "a027/0464#0",
+      "source_sha256": "b784dbd2513a32cda9bf84b8ee89951a55c5dd805464303eb385db1f8b828b8e",
+      "text": "Se alguém cobrisse os dentes com gelo{NEWLINE}duro e mordesse o adversário,{SCROLL}o estrago seria grande.{SCROLL}Para pôr essa ideia em prática, criei um{NEWLINE}golpe chamado Presa de Gelo.{SCROLL}Se me der 1 Bola Lunar, eu ensino ao{NEWLINE}seu Pokémon.{SCROLL}E aí, quer aprender Presa de Gelo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#1",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#2",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, volte{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#3",
+      "source_sha256": "753c0b186eeeb632aed6831a71a87c752aa65792f1199b8a3e6046bffe82d3ec",
+      "text": "Quem vence um desafio de Ginásio ganha{NEWLINE}uma Insígnia.{SCROLL}Cada Insígnia tem um efeito. Quer{NEWLINE}saber mais?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#4",
+      "source_sha256": "9dd63b1738177ce7c95bed856eda29606c96dd6ab041b411f0f10e9da01dbbfa",
+      "text": "Pewter{NEWLINE}Ins. da Rocha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#5",
+      "source_sha256": "ec53b4da596d7563b627d789e54abcf51cdc6d96952b3ebf171e1b5eecf2deaf",
+      "text": "Cerulean{NEWLINE}Ins. Cascata",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#6",
+      "source_sha256": "2ee45bd69ca392eee2f59fc4eb5255a9335b3089001779fd5d21273831bdc1dd",
+      "text": "Vermilion{NEWLINE}Ins. do Trovão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#7",
+      "source_sha256": "4714d0c66a15c4644fba250f1e54b5749cdb1eac844b0b40304b562835bd1825",
+      "text": "Celadon{NEWLINE}Ins. Arco-Íris",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#8",
+      "source_sha256": "deb4fe120b2c78e297789f5686a3db998900e9de59cf7c7cfbbbd29f36dee826",
+      "text": "Outras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#9",
+      "source_sha256": "6db112a20c58ff61ea28b94da54219d3f3012bd9e2d5f8c0098c40298b1ca4b1",
+      "text": "É só isso",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#10",
+      "source_sha256": "b73619e63af7c50c82481ce830d4b2625dbbde614575a4f6e8ad0245faeb2204",
+      "text": "Se quiser ouvir mais, me procure{NEWLINE}de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#11",
+      "source_sha256": "76b57c3c7ae9daa57632fb1acac0764d6553bf33754b58b8c320a53d64c4da4e",
+      "text": "Saffron{NEWLINE}Ins. Pântano",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#12",
+      "source_sha256": "58fef13b4f59db814c5a755b4c035d1e74121596d78e1cb4017c4a81c2f9b046",
+      "text": "Fuchsia{NEWLINE}Ins. da Alma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#13",
+      "source_sha256": "576f078ac03fa30e6a2eae571d03fb60086d8ebc7e7c3fa2f9b312b3fe90ce61",
+      "text": "Cinnabar{NEWLINE}Ins. do Vulcão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#14",
+      "source_sha256": "bd5a0d7643c7cd5bf8dcf47001812a178fdfac9f5c70e43a6abb52f3153703b4",
+      "text": "Viridian{NEWLINE}Ins. da Terra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#15",
+      "source_sha256": "f807ed8225e8cf36880836de0bd026970c55edfd85fec8b3e8481d258c00c309",
+      "text": "Com esta Insígnia, Pokémon até o Nv. 20{NEWLINE}recebidos de outras pessoas vão{CLEAR}obedecer a você.{SCROLL}Você também vai poder usar o golpe da{NEWLINE}MO Esmagamento de Pedras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#16",
+      "source_sha256": "a78cf99a317a904d3777e53312f00d9802f15afae56c4bc5f1678952ba4319dd",
+      "text": "Com a Insígnia da Cascata, Pokémon até{NEWLINE}o Nv. 30 recebidos de outras pessoas{CLEAR}vão obedecer a você.{SCROLL}E Pokémon que sabem Cortar vão poder{NEWLINE}usá-lo fora das batalhas também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#17",
+      "source_sha256": "533b89518f6dbf0c22f50218e1de28c6db5f2ca62dd7dd088eb21151b5374cf3",
+      "text": "Com a Insígnia do Trovão, você vai{NEWLINE}poder usar Força durante a viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#18",
+      "source_sha256": "21455f582767d104bf54878dcaa0b132eda716cd2dcaa1c3660f03ff600bfda0",
+      "text": "Com a Insígnia do Arco-Íris, todo{NEWLINE}Pokémon até o Nv. 50 vai obedecer{CLEAR}a você.{SCROLL}Você também vai poder usar Surfar{NEWLINE}durante a viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#19",
+      "source_sha256": "154ebaefecb97e130ab74d8b9c427c5c7116d7e94c505d6aaef7c2fa4804b1a7",
+      "text": "Com a Insígnia do Pântano, você vai{NEWLINE}poder usar Voar para ir a qualquer{CLEAR}cidade que já tenha visitado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#20",
+      "source_sha256": "56d87d114e34c78a42fe57fdca8bd5e9e0198baf61ea231c4bfed93a3c635304",
+      "text": "Com esta Insígnia, até os Pokémon{NEWLINE}recebidos de outras pessoas vão{CLEAR}obedecer a você, se forem do Nv. 70{CLEAR}ou menos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#21",
+      "source_sha256": "3578827632877af645aa2c83c29003e2df5a27ad50c88675b19f1c4d98795a75",
+      "text": "Com esta Insígnia, você vai poder usar{NEWLINE}Redemoinho para atravessar{CLEAR}redemoinhos furiosos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#22",
+      "source_sha256": "887d25071d043a72a1785d8164b9238577acd4213e6c9f0266a2006cd4f41705",
+      "text": "Com a Insígnia da Terra, você pode{NEWLINE}subir qualquer cachoeira.{SCROLL}Todos os Pokémon vão reconhecer a sua{NEWLINE}força e obedecer a qualquer ordem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#23",
+      "source_sha256": "f3e97ec1df45fefa27d6ff5d5cda2db2701c843c3cf19fb3e1d9ac08b43472f0",
+      "text": "A ilha onde essa lenda nasceu, Alto{NEWLINE}Mare, hoje é um balneário famoso.{SCROLL}Se tiver chance, pegue um barco e{NEWLINE}vá conhecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#24",
+      "source_sha256": "b6b7d04b09c7c5d42b4b6edd5f1eb035da74aab1e033433da8715ec1ea97a902",
+      "text": "A explosão dos Pilares Divinos... Aquilo{NEWLINE}sim foi uma grande explosão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#25",
+      "source_sha256": "0b0bedfcc93e5de0fe8b2aebef4a969b978e55c5fa3f1ac8b279888b1ba4eec3",
+      "text": "Diz a lenda que, há muito tempo, um{NEWLINE}bando de vilões saía matando,{SCROLL}incendiando e roubando. Não havia{NEWLINE}maldade que não fizessem.{SCROLL}Isso despertou três Pokémon{NEWLINE}adormecidos: o Pilar da Pedra,{SCROLL}o Pilar do Gelo e o Pilar do Aço.{SCROLL}Furiosos, eles usaram Explosão e{NEWLINE}acabaram com os vilões.{SCROLL}Para agradecer, o povo que eles{NEWLINE}salvaram passou a chamá-los de Pilares{CLEAR}Divinos da Pedra, do Gelo e do Aço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#26",
+      "source_sha256": "8559f373a7c1b0c8417eb927e4831a0a87a22a4ced3e36702d87aca1ab0988c0",
+      "text": "Há alguns anos, um menininho ruivo veio{NEWLINE}à nossa casa e trocou um Zubat pelo{CLEAR}Sneasel do meu marido.{SCROLL}Desde então, o meu marido adora trocar{NEWLINE}Pokémon com os outros.{SCROLL}Hoje em dia, para ele, trocar Pokémon é{NEWLINE}a própria felicidade.{SCROLL}Já eu, só de passar os meus dias com{NEWLINE}aquele meu velho, sou a mulher mais feliz{CLEAR}do mundo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#27",
+      "source_sha256": "76e9c8bdbff6d489cea889b59a03ea4c662c9a36a27066133412e69b4585d9f8",
+      "text": "Ah... Como eu sou feliz...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#28",
+      "source_sha256": "78ddbb0cff39e8916be25011bea722110972b1e73f25e67d231b1853c3e04360",
+      "text": "Kangaskhan: Kan-ga-han!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#29",
+      "source_sha256": "9f58647aecccf32a8f0e95fcee5004d1deda5d5f82d09cc3a0455262f872e887",
+      "text": "Aaah... Não resisto a{NEWLINE}trocar Pokémon...{SCROLL}Se você tiver um Shellder, não quer{NEWLINE}trocar pelo meu Mudkip?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#30",
+      "source_sha256": "7fc5cabf0f0ccede2f601e2982796a60140031b30f350c34a26e53dca0a3e215",
+      "text": "Maravilha!{SCROLL}Mais uma troca concluída! Pokémon{NEWLINE}recebidos em trocas crescem bem{CLEAR}mais rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#31",
+      "source_sha256": "2e2f8edc3d3ffbe8bf80351b18864bd6d6ab129ec6c01c9d45f615a60b66590d",
+      "text": "Eu quero um Shellder!{SCROLL}Nenhum outro Pokémon serve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#32",
+      "source_sha256": "32f9284c4d845c1f77c9d98ba84d3efad23e993e049cf97107b7538bafb18e35",
+      "text": "Não tenha vergonha! Quanto mais você{NEWLINE}troca, mais tipos de Pokémon conhece e{CLEAR}mais amigos faz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#33",
+      "source_sha256": "774c3638294eef77c533e3fa4820848408a660e4095c718241cfd08150aca4d9",
+      "text": "Ah, o Shellder que recebi na troca! Que{NEWLINE}troca feliz...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#34",
+      "source_sha256": "66d48299442c38cc7c338d1192ad98fff1a2258f2da628717f921a8d27a6d821",
+      "text": "Zubat: Zuuuuu-bat!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#35",
+      "source_sha256": "46f4b011a2453dc6d0e76f2c710d4a6aa457fb3b5ddf90200acd16c955d816c8",
+      "text": "Shellder: Sheee-der!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#36",
+      "source_sha256": "1e0d7185980a5742c915e7267aa23493bb0b0b59deef17a05101e779db6f50ea",
+      "text": "Eu vi! O ladrão pegou as coisas e fugiu{NEWLINE}pela janela do norte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#37",
+      "source_sha256": "e7920411c3cb16e55657203a488ba6e54b0e6fe6773cbe10822b0547d7417fe4",
+      "text": "Quando era jovem, o meu marido{NEWLINE}viajou por toda parte e juntou um{CLEAR}monte de MTs.{SCROLL}Agora o ladrão levou todas. Ai, ai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#38",
+      "source_sha256": "81f023e53105c31a407ae8d4c3edbae6a9868934a92b5b993c1dd73f5808a00f",
+      "text": "Herdier: Her-Diii-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#39",
+      "source_sha256": "660f4f19cc3778b467a515deddf1cfcdf733645893fa8afd3976c577f982f3ac",
+      "text": "Aquele ladrão safado roubou todas as{NEWLINE}MTs que juntei nas minhas viagens!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#40",
+      "source_sha256": "5d08b0027ef918b420f44b78dd371f4ad9d4e12f06bc3d97ddf46aa457699ba4",
+      "text": "Hoje em dia, dá para usar as MTs{NEWLINE}quantas vezes quiser!{SCROLL}É muito mais prático do que na{NEWLINE}minha juventude.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#41",
+      "source_sha256": "6dcf3fff0e4cab9a96a4342263f437f2c9c3306e9157c9f5d8536d847e8e35a2",
+      "text": "Isso aí na sua mão... não é o estojo{NEWLINE}onde guardo os discos das minhas MTs?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#42",
+      "source_sha256": "7f104175070d7d4aeddc5957529adb443f3ce9e67b4c8d211aaed22b0b10eb22",
+      "text": "Você teve todo esse trabalho para{NEWLINE}recuperá-lo para mim? Muito obrigado.{SCROLL}Aceite esta MT como agradecimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#43",
+      "source_sha256": "360ff25af3a90c1f06f517db0712f6ffda4968452810241405368c971dfaf26a",
+      "text": "Obrigada por recuperar o estojo de MTs{NEWLINE}do meu marido. É o grande tesouro dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#44",
+      "source_sha256": "12e896b60ab73ab2c94606d5ba08f9d3cac4b3023765bb4be0927f86ef79ca62",
+      "text": "O papai disse que hoje dá para usar os{NEWLINE}discos das MTs várias vezes.{SCROLL}Então o ladrão que roubou{NEWLINE}tantas MTs...{SCROLL}quer ensinar golpes a um montão{NEWLINE}de Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#45",
+      "source_sha256": "7d7f5bd6280de1b71da8288984abe7f32002dd576bec9f7390252c2e67707585",
+      "text": "Você não tem uma Bola Lunar. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#46",
+      "source_sha256": "666397acaf69fcbe62dbb45b433899ebd9e8443b2dec4e37429b00f0b226fea9",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Presa de Gelo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#47",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#48",
+      "source_sha256": "2c8ff210017063e28e32f962f4457cb9fb70f798840e553bdced57d7752981c5",
+      "text": "{VAR:0100:0} já sabe Presa de Gelo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#49",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#50",
+      "source_sha256": "4d78a1a1dedf2e0a161ec4d2cf37d89504ccfbeaf28c0bd5d2e2127decb970a1",
+      "text": "{VAR:0101:0} aprendeu Presa de Gelo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#51",
+      "source_sha256": "8c8f67f15d7e0207ff98438775aace7c1fe86a7d854db77d209c64e0969b5c99",
+      "text": "E, com isso, {VAR:0100:0} aprendeu Presa{NEWLINE}de Gelo!{SCROLL}Como combinado, vou ficar com 1{NEWLINE}Bola Lunar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#52",
+      "source_sha256": "48834eca4d1d678942ef9c4580e26e72203e80d92f9c9581b737a34982b746ca",
+      "text": "{VAR:0101:0} quer aprender Presa{NEWLINE}de Gelo...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Presa de Gelo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#53",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#54",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0464#55",
+      "source_sha256": "bf6c2b4ed3f43991f111245c69d55c0de63a5307b450e0f88a317d4ec1dabbec",
+      "text": "Desistir de ensinar Presa de Gelo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

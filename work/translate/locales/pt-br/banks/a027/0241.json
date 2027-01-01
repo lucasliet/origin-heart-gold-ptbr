@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 241,
+  "source_bank_sha256": "5078922cd06b0d1c8cd0964fe6b5992a9937e30245c4ffe19294270f74377ca7",
+  "strings": [
+    {
+      "ref": "a027/0241#0",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#1",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#2",
+      "source_sha256": "22f8fe6abe8667e4afcffcdb6175174b0b15bce60dea5fb3a63d6f341fd52e5b",
+      "text": "REGAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#3",
+      "source_sha256": "ac8dd60ee67c16f55d915e2adc076ffb16ee4a168c9bf824446c13e80664aa85",
+      "text": "PLANTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#4",
+      "source_sha256": "3b572113fc0e27acfc2915876d1949f085171fe6105486d5b88ff3a90785327e",
+      "text": "ADUBAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#5",
+      "source_sha256": "7eeeaa788b76ebcb4522fe476a4386bbfeeb93cc79816159849b5f506891b924",
+      "text": "COLHER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#6",
+      "source_sha256": "17da35d3ace94824cdd16fda817a287bcd8d2e084e896c2440f3c48568ca686d",
+      "text": "Toque num Vaso de Frutas.{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#7",
+      "source_sha256": "d51170fe84e76d1996d21fa8c3411f63a328568353c53ab0c7cb8d04b60b2eae",
+      "text": "Você não tem frutas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#8",
+      "source_sha256": "b91bfaeed2333a1abe2095d31b6705ccaf5237eb3ca4f1a429b00cb7dee7d7af",
+      "text": "Você não tem adubo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#9",
+      "source_sha256": "da29cadb74f4a01a9963105a21f9f933846da3d9d04552e39eb322727e67e1b8",
+      "text": "Use os botões esquerda e direita{NEWLINE}ou o toque para mover.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#10",
+      "source_sha256": "bea021bc73ef2c7e86f745596e722d08147862757a2b2ff8f3c76b12580c8ffa",
+      "text": "A terra está fofinha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#11",
+      "source_sha256": "763e26bc98e4735c5e480c06a76bf4304b5b8086d8f38d3a9344f0430cae512b",
+      "text": "Adubo usado: {VAR:0108:2}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#12",
+      "source_sha256": "c2583e944026da8eca7ded059bbf0bc53a35a401f27bbf9cad09837869c39544",
+      "text": "Fruta plantada: {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#13",
+      "source_sha256": "2240f0ed2ac2f50bb4c8cb06732ff9c3cf74a082fae3089c2aabb0bf85774d9b",
+      "text": "{VAR:0108:0}:{NEWLINE}já brotou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#14",
+      "source_sha256": "61a182fd9fca431b4744d53362af3cb84f671cdb75f8cdce17310ef6697d91c5",
+      "text": "{VAR:0108:0}:{NEWLINE}o pé cresceu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#15",
+      "source_sha256": "c1103f7e50f8ba7399dba5f98a6fe3e9c11b549a910ce1a5605180d9ea84f600",
+      "text": "{VAR:0108:0}:{NEWLINE}em flor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#16",
+      "source_sha256": "155d1640df1d36be83c588a3e39b71202401e86634cf45a954fbf4305acad515",
+      "text": "{VAR:0108:0}:{NEWLINE}{VAR:0133:1} no pé!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#17",
+      "source_sha256": "e9e27a0fe599bf37abaa34b94a00f8c9436a5b808d35647fb4e1c11b4b0e22ce",
+      "text": "{VAR:0108:2}:{NEWLINE}espalhado na terra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#18",
+      "source_sha256": "4391b33a1b1891dcb9cb109f8655d06fa6a207cbf9b1ee74f99e8cd45e320db0",
+      "text": "{VAR:0108:0}:{NEWLINE}plantada na terra fofinha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#19",
+      "source_sha256": "cfc8bf853f29e214b88d732cebabbfdb23666726c44320bbd1fcd997b4bf1a4c",
+      "text": "Parece que está adorando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#20",
+      "source_sha256": "460bf262525bfcf559f54559b6258118e53d3735f2e3b3b21c3726fa0d050a5e",
+      "text": "Você colheu {VAR:0108:0}:{NEWLINE}{VAR:0133:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#21",
+      "source_sha256": "dd7a3f58bbbbf46220eeed85e393667e2ed4c2dc87cd9fa1f882d910c3baf2d1",
+      "text": "{VAR:0108:0}: na Mochila!{NEWLINE}A terra ficou fofinha de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#22",
+      "source_sha256": "e91fab937438e58ed6a48230d959d8858c45882cf8b93d7e60dc2d46db2d342c",
+      "text": "A Mochila está cheia.{NEWLINE}{VAR:0108:0} ficou para trás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#23",
+      "source_sha256": "73be087e93080f9e436892b7d182df66394bc79dbf5df119d9357df61b1ebbfb",
+      "text": "-----",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#24",
+      "source_sha256": "f0e82ea271e332267761cc60ec5a57758855b524eeb11c22ca0275f40c617256",
+      "text": "N {VAR:0133:0}/{VAR:0133:1}/{VAR:0133:2} {VAR:0133:3}:{VAR:0133:4}:{VAR:0133:5} S {VAR:0133:6}/{VAR:0133:7}/{VAR:0133:8} {VAR:0133:9}:{VAR:0133:10}:{VAR:0133:11}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#25",
+      "source_sha256": "fb7d9c8c8a74103fd62092c9d29959694b952d21305a6aff6c7386fea6cf01a0",
+      "text": "D {VAR:0137:0}:{VAR:0133:1}:{VAR:0133:2} TIME-RATE {VAR:0134:3} times",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#26",
+      "source_sha256": "9826f558a1f3fda23bc8929f6b754ff06e40d0a8bd28ef5a338951828ab41843",
+      "text": "{VAR:0108:0}:{VAR:0108:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#27",
+      "source_sha256": "25a074b275117a878547425de71931894f9220e4c5bc15772889c156269550f3",
+      "text": "{VAR:0108:0}:{VAR:0108:1} ST{VAR:0132:2} CT{VAR:0133:3}{NEWLINE}N:{VAR:0135:4} D:{VAR:0135:5} SH:{VAR:0133:6} GH:{VAR:0134:7}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0241#28",
+      "source_sha256": "484d55613910eb8c0917fe308b499d474115ced993cd002a17d7cc75254330a4",
+      "text": "NENHUM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

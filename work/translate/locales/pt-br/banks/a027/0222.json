@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 222,
+  "source_bank_sha256": "fa2249bcdbbc3a448bfabb240737d7e2fa41fee4a4db8dea56f120aa8d6edc7b",
+  "strings": [
+    {
+      "ref": "a027/0222#0",
+      "source_sha256": "7ed065ce91d4a32ec8b49e180e3d43370e89bb8f23526dcfa41e62b6163e7699",
+      "text": "É uma terra bem fofinha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#1",
+      "source_sha256": "7c49807fe616e4ec67e9ea3330bedd61f9e023ebd10aeb77c1c0fc99fdeb2373",
+      "text": "{VAR:0108:0}: balançando ao vento.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#2",
+      "source_sha256": "ddae47cd178664f2fecb00fed8d954271f662f4daf01d902a3b0aff953ece03c",
+      "text": "ADUBAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#3",
+      "source_sha256": "670640b20e5e453759cdee60086d7508d934c73e31ba655e1212f013ccc19769",
+      "text": "PLANTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#4",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#5",
+      "source_sha256": "adf5bfb42ab4c7a78f6f24dc31bc6d8ed11da1ade9184c81d0b2abbe02ad4801",
+      "text": "Usar adubo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#6",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#7",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#8",
+      "source_sha256": "9b7551eee5893091ae88b8b636489bfdeedd106c69ad1136b38679d82b633a62",
+      "text": "Plantar uma fruta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#9",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#10",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#11",
+      "source_sha256": "398a4ba3428d527e47ea0fb656773ace152400c6d75b5537414fa2c5c8a557b0",
+      "text": "Você espalhou {VAR:0108:0} na terra!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#12",
+      "source_sha256": "2610c4d68500a4ce301b1a3b4545fcaf81085b2e9d13c678e658f35c82484508",
+      "text": "Você plantou {VAR:0108:0} na{NEWLINE}terra fofinha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#13",
+      "source_sha256": "7713b69202dbbfb3759d812f273275e62d3b680eaa81eae87f9fc1454e311f85",
+      "text": "Aqui foi plantada uma{NEWLINE}fruta: {VAR:0108:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#14",
+      "source_sha256": "f341c14568da1779677d06fefe4135e57f201abdd9e7d8f5f9fc4c1a0b5908b1",
+      "text": "{VAR:0108:0}:{NEWLINE}já brotou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#15",
+      "source_sha256": "adbe8a59c935174c51d03bd69f2b1698f9774b28c74debf28a61a43ea9fdcba7",
+      "text": "{VAR:0108:0}: o tronco cresceu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#16",
+      "source_sha256": "e5a1a9c2c59ff4fcc5e109ae22455bf062da1a4ce811de8e66a62ca1edb81ceb",
+      "text": "{VAR:0108:0}: em flor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#17",
+      "source_sha256": "c04e442a683ce5d5314a814e9bf60eaffc915780e3d5bbf1d2bc8a251b17290b",
+      "text": "Regar com o regador?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#18",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#19",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#20",
+      "source_sha256": "ef492ebe7504da4ee00e204ea8c81a6ce3cfdc94beb34d13e8e1b993fea6c51b",
+      "text": "Parece que está adorando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#21",
+      "source_sha256": "bda9085f5741cf058e664718b88e4d172c001fb2833f51893938d0149b23d6ee",
+      "text": "{VAR:0108:0}: deu {VAR:0133:1}! Quer colher?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#22",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#23",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#24",
+      "source_sha256": "5a16da1fbc5901b627953dd8e39fc77186b1c94b6e833b467cd35d9e040a3b8c",
+      "text": "{VAR:0103:0} deixou {VAR:0108:1}{NEWLINE}onde estava.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#25",
+      "source_sha256": "946b48261a7805d361fff9afc59a6c497ebae87751845e06e15bcfa67c0c6889",
+      "text": "Você colheu {VAR:0108:0}: {VAR:0133:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#26",
+      "source_sha256": "7da0fadbe831f89885d594e006448ebfb1c0335355ea2ded729024accaf75905",
+      "text": "A Mochila está cheia. {VAR:0108:0}:{NEWLINE}descarte feito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#27",
+      "source_sha256": "6ac413ac291320d92e0e629c73bffadfc7f4612f27540275ecebdb03e0ca676d",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1} no{NEWLINE}Bolso {VAR:0112:3}!{SCROLL}A terra voltou a ficar fofinha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#28",
+      "source_sha256": "7006c87aa71f66b5cc4b2aa5e4a44875063c9019e4a143445bb0e89afc37f1c1",
+      "text": "É uma terra bem fofinha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#29",
+      "source_sha256": "3922c618ab22dc64b3f7e77bdba25aabdb48509cc41614fb6bc19eb577c86405",
+      "text": "{VAR:0108:0}: balançando ao vento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#30",
+      "source_sha256": "48c305d39a297300d7aabc1edc1d6529b35fa237486b44ac464533dd74c99472",
+      "text": "Você espalhou {VAR:0108:0} na terra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#31",
+      "source_sha256": "7792a8c6b88a238cbf2b03eb9312ef6d67f3c1514237faccf7f9e02fe82b676b",
+      "text": "Aqui foi plantada uma{NEWLINE}fruta: {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#32",
+      "source_sha256": "ef987bb21e4259e2e79501ea979f963aeea749dcc568412db39e40f5501b7250",
+      "text": "{VAR:0108:0}: já brotou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#33",
+      "source_sha256": "cc642bd3b1868041a1390dbd38465d7153d1df9189c587e7815d2ce91fc6d97b",
+      "text": "{VAR:0108:0}:{NEWLINE}o tronco cresceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0222#34",
+      "source_sha256": "09bdec3cc95eed1a5eedfecc15873a4460f54be3b55576f1c7839c92667a995d",
+      "text": "{VAR:0108:0}:{NEWLINE}em flor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

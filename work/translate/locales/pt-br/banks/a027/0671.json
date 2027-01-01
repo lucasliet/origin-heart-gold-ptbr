@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 671,
+  "source_bank_sha256": "30f8e2b29713de6532bd1950b55d6d4b03044a8bd949df6139ec7b65f86a75de",
+  "strings": [
+    {
+      "ref": "a027/0671#0",
+      "source_sha256": "a75025f9777e072e73a0a1444442cf7a1c54c36ac63ca0d7b85d62a346609075",
+      "text": "Liz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#1",
+      "source_sha256": "6880348efa4ffffc625947a9993f50016094190ae954be2b744902a734fc06fd",
+      "text": "Hã? Você está em viagem? Então deve{NEWLINE}ver um monte de coisas...{SCROLL}Já sei! Quero ser sua amiga! Me dá o{NEWLINE}número do seu telefone?{SCROLL}Me conte tudo o que vir e ouvir{NEWLINE}por aí! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#2",
+      "source_sha256": "b04757366c9dda364da1f45cf8ef15f357ec5242db54b419d0868934c27c451d",
+      "text": "Se eu souber de algo interessante, ligo{NEWLINE}na hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#3",
+      "source_sha256": "6e6a796d8a5a8c41c23a1018e799d333b70e5c38fb33cdd163d8773c6a7718ac",
+      "text": "Ah... Não quer ser meu amigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#4",
+      "source_sha256": "3fab1a5d78f9f6023d527fc41ebca6b942a12f633ef5bffbe1d04d29a3fe6bb1",
+      "text": "Quero ser sua amiga! Me dá o número{NEWLINE}do seu telefone?{SCROLL}Me conte tudo o que vir e ouvir{NEWLINE}por aí! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#5",
+      "source_sha256": "889a10b8dc9745097f9e3224d4cd923b4f0dd4a074510fc1be512124a036ee63",
+      "text": "Estou pertinho de você. Venha falar{NEWLINE}comigo pessoalmente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#6",
+      "source_sha256": "eb07bdda12c5e62e7fe9c025d2791bb53a428fe46ba516c1b2920761b88ae411",
+      "text": "Escute só, escute só!{SCROLL}O meu {VAR:0100:10} vive esfregando a{NEWLINE}bochecha em mim. É fofo demais!{SCROLL}E tem mais! E tem mais!{SCROLL}Outro dia, ele derrotou um{NEWLINE}{VAR:0100:11} com um golpe só... Até{CLEAR}deu um pouco de pena.{SCROLL}Depois eu ligo de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#7",
+      "source_sha256": "dbd421d1dadc1c77e0f64bc47b522f5a3155bb46d5688e7ea3dd5114b529df6d",
+      "text": "Escute só, escute só! O meu{NEWLINE}{VAR:0100:10} vive me encarando com{CLEAR}aqueles olhões brilhantes!{SCROLL}É fofo demais! E tem mais! E tem{NEWLINE}mais! Outro dia, achei um{CLEAR}{VAR:0100:11} lindíssimo...{SCROLL}Só que eu estava ao telefone, e ele{NEWLINE}fugiu... Que arrependimento!{SCROLL}Bom, depois a gente se fala.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#8",
+      "source_sha256": "1d7c99f7222dd22efb0ad3c7fda4dcfb47a15bd1b69e0994078e8d047e588f50",
+      "text": "Escute só, escute só!{SCROLL}Outro dia, eu estava ouvindo rádio nas{NEWLINE}Ruínas de Alph e, de repente, entrou um{CLEAR}programa esquisito! O que será aquilo?{CLEAR}Que estranho!{SCROLL}Vou desligar, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#9",
+      "source_sha256": "50fae246ef68028a3ea9337168de291469f21c8afb753cd80f58f4b2d1d205d9",
+      "text": "Escute só, escute só!{SCROLL}Não acha o Falkner, do Ginásio de{NEWLINE}Violet, bonito e estiloso?{SCROLL}Mas dizem que o pai dele, que está{NEWLINE}viajando para treinar, é ainda mais{CLEAR}bonito e estiloso.{SCROLL}Queria tanto conhecê-lo!{SCROLL}Bom, depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#10",
+      "source_sha256": "848a2e8e66054cdaaf5f6328c6deb915581af6a66cb16f3248936bc0dc9355e1",
+      "text": "Escute só, escute só!{SCROLL}Conhece o Earl, o professor da escola{NEWLINE}Pokémon da Cidade de Violet?{SCROLL}Ele vive correndo de um lado para o{NEWLINE}outro pela cidade. Que figura!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#11",
+      "source_sha256": "35dd8c7100bbf1200d0bc37ea021e4cdaccbcdb59cae400b2dc45b4573188ebe",
+      "text": "Escute só, escute só!{SCROLL}As Garotas de Quimono da Cidade de{NEWLINE}Ecruteak não ficam só treinando dança!{SCROLL}Dizem que também fazem um ritual para{NEWLINE}trazer de volta um Pokémon lendário{CLEAR}que sumiu do mundo antes mesmo de{CLEAR}existirem pessoas!{SCROLL}Não é romântico?{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#12",
+      "source_sha256": "274bf2c4ff6cf1c096c6c7aed6058feed45f1c12198ad541bbf207079fee98b1",
+      "text": "Escute só, escute só!{SCROLL}Conhece o Leite Moomoo que vendem na{NEWLINE}Fazenda MooMoo?{SCROLL}Dizem que faz muito bem para a beleza e{NEWLINE}a saúde. Também quero provar. Deve ser{CLEAR}uma delícia!{SCROLL}Vou desligar, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#13",
+      "source_sha256": "9f28f9244ba3f60a9aa57a8ff46c8d702a96e9e8874735e25393c6aaada88515",
+      "text": "Escute só, escute só!{SCROLL}Não há dois irmãos cabeleireiros de{NEWLINE}Pokémon em Goldenrod?{SCROLL}O mais velho é muito bom, mas o mais novo{NEWLINE}é meio ruinzinho.{SCROLL}Só que ele é bem mais barato e, às{NEWLINE}vezes, até capricha.{SCROLL}Nunca sei qual dos dois vale mais a pena.{NEWLINE}Tchau, depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#14",
+      "source_sha256": "26395166393fee018f239657ae925b9104641633e8427c8dc6c9b130f2610368",
+      "text": "Escute só, escute só!{SCROLL}A Whitney, do Ginásio de Goldenrod,{NEWLINE}começou a batalhar com Pokémon há{CLEAR}pouco tempo!{SCROLL}E a Liga já a escolheu como Líder de{NEWLINE}Ginásio! Ela deve ter um talento fora{CLEAR}do comum.{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#15",
+      "source_sha256": "a5756256d85e3cd38b79c6ba294033e1504c9170c57a5756e993560d624627f4",
+      "text": "Escute só, escute só!{SCROLL}Já participou do Concurso de Insetos do{NEWLINE}Parque Nacional?{SCROLL}Eu participei uma vez...{SCROLL}mas só peguei um Caterpie.{SCROLL}Só que era um Caterpie muito bom! Até{NEWLINE}que também foi um feito e tanto!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#16",
+      "source_sha256": "1d1523e78067d2420c5449ed8502ba01f50a8ef21746e1f00b724c854fb316eb",
+      "text": "Escute só, escute só!{SCROLL}Outro dia, vi um{NEWLINE}{VAR:010E:4} lindíssimo!{SCROLL}Um dia, também quero ser bonita como{NEWLINE}aquele {VAR:010E:4}!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#17",
+      "source_sha256": "5a3a74909f204488cccd2fe2faacb21e07c279b91c8d920ebdb04ba878c4ec45",
+      "text": "Escute só, escute só!{SCROLL}Hum... O que é que eu ia dizer mesmo?{SCROLL}Ha-ha-ha, esqueci.{SCROLL}Tchauzinho! Ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#18",
+      "source_sha256": "7659ceda36958a26fdf68f21be0b2c002c557aa250c0a86561b98abdf3a75123",
+      "text": "Oi! Tem um tempinho agora?{SCROLL}Estou num tédio! Se estiver livre, que{NEWLINE}tal uma batalha comigo?{SCROLL}Local: {VAR:0104:3}. Quando{NEWLINE}chegar, me dê um oi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#19",
+      "source_sha256": "6f652f6b42147894e0422898f60198b1b304a5f1f6d5ac5b52bc7207227ab853",
+      "text": "Não aguento mais ficar à toa! Venha{NEWLINE}logo batalhar!{SCROLL}Local: {VAR:0104:3}.{NEWLINE}Estou esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#20",
+      "source_sha256": "f11b85dbe1e1d42c72bd462a5acd87cd01dbdbaa295fecee486df85b926cf81a",
+      "text": "Junko, como você está? Eu estou bem,{NEWLINE}só um pouco entediada!{SCROLL}Hã? Número errado? Ha-ha-ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#21",
+      "source_sha256": "8045942e856ff112331f43c273921f2bce21b5982de59d80b6ec519e30bd2989",
+      "text": "Escute só!{SCROLL}O meu {VAR:0100:10}... quer dizer...{NEWLINE}tipo... ...tão fofo... e também... ha...{CLEAR}...ha-ha... já... me assustou...{CLEAR}...então... ...é mesmo!... mas...{CLEAR}muito... ...ai!{SCROLL}...... será... parece que... ...não é...{NEWLINE}........ tão bonito... ...pare com{CLEAR}isso... ...... Hã? Já faz esse tempo{CLEAR}todo! Falei demais, não foi?{SCROLL}Desculpe por tomar tanto do seu tempo.{NEWLINE}Adoro ficar horas ao telefone!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#22",
+      "source_sha256": "80e40434b791cb985b136834a60d92fe52eb57ec694e4d52c72fc8bca28d6f8b",
+      "text": "Treinador Ás",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#23",
+      "source_sha256": "12e4cccb011f62c2cd6b10a311d336c571325cdf4a01eaf31d79c7795687d9d4",
+      "text": "Beldade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#24",
+      "source_sha256": "ad2c7f5e8406841ee140ae6ec34fa2a621051439b46440de953a56eaf16c5e11",
+      "text": "Equipe Rocket",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#25",
+      "source_sha256": "c9a31a3f670b7f9973f2004ed383fc8c50a20c8d595556b8d8c266630234d8ee",
+      "text": "Professora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#26",
+      "source_sha256": "0c28e9d84ebbb6d04fb4fcf057f2fe52aeecfa9abbd9613008537c863f00549b",
+      "text": "Nadadora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#27",
+      "source_sha256": "bb4ef9f5b8b8cdc5cd62bc9ba75ef60fe5c7c7dd6b3bcb21fa5a2f07328ab9d8",
+      "text": "Garota de Quimono",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#28",
+      "source_sha256": "283582127f3f06622bc440af63375be73068c686ca3036da5d99bcaa7383a457",
+      "text": "Esquiadora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#29",
+      "source_sha256": "ee952592b9e3dd6d53e9e45bc6da5c50d2d1ad77d1aeebc29a7c7ae52126b32b",
+      "text": "Médium",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0671#30",
+      "source_sha256": "10dc5049d554016e7c35e598f32a39ef38d1a607756b85ec59bf3e8308d73f25",
+      "text": "Pokéfã",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

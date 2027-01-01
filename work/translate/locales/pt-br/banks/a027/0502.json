@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 502,
+  "source_bank_sha256": "28c9941d2fa080175e8103d9852086b607f7194ff9b91727311dfaaa79e119ac",
+  "strings": [
+    {
+      "ref": "a027/0502#0",
+      "source_sha256": "7f4604702bc1ba5e34a4256226c1bf7c427627e1bc4dfb0dbd7f094071c24ed8",
+      "text": "Quero tanto o Porygon... Mas ainda{NEWLINE}faltam 100 Fichas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#1",
+      "source_sha256": "d9ca1fa6de142796d4d0285d81551e675036546f5f84f340d258be4c53377d5e",
+      "text": "Buááá...{SCROLL}Faça o que fizer, não aja por impulso...{SCROLL}Gastei todo o meu dinheiro, e a minha{NEWLINE}mulher me pôs para fora de casa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#2",
+      "source_sha256": "d72683be95f414297a461f8c5b9d3e9cfdaa7b453818a0bc0907939fb78ee275",
+      "text": "Tivemos um despertar!{SCROLL}Quer saber o que despertou em nós?{SCROLL}A gente consegue dizer de que tipo{NEWLINE}vai ser o Poder Oculto que um{CLEAR}Pokémon aprende!{SCROLL}Impressionante, né?{SCROLL}Quer que a gente veja o tipo do{NEWLINE}Poder Oculto do seu Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#3",
+      "source_sha256": "2a0d73d6c82a0961a9b0aa57a83ba98233d41309adf41fbb31217e1479468678",
+      "text": "Deixe a gente ver o tipo do Poder{NEWLINE}Oculto do seu Pokémon! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#4",
+      "source_sha256": "cd12606718a9279e51ef784d7d613038dd8e626a080df94f82903a04d254138f",
+      "text": "Se este Pokémon aprender Poder Oculto,{NEWLINE}o golpe vai ser do tipo {VAR:010F:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#5",
+      "source_sha256": "e3027cbd214c1320c95d6355d8ae515414c7e154171e65802a82fd67bfd3fc5a",
+      "text": "O Poder Oculto deste Pokémon é do{NEWLINE}tipo {VAR:010F:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#6",
+      "source_sha256": "d7e31cb1ec1373661a25ff45e7d011ef4f0e01ff93177f3138729edfa565032e",
+      "text": "Se quiser saber, pergunte a nós,{NEWLINE}os despertos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#7",
+      "source_sha256": "ee9f8cdd20df1fd8672be359be2d9c549c391d1ee50e0a1cf8b262de17ef46c7",
+      "text": "Ovos não aprendem golpes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#8",
+      "source_sha256": "3c80097db0be03b64ad7f34a314e20d5793ec20f7ceed5ab2692dac4fefc2454",
+      "text": "Ah, não. Este Pokémon nem consegue{NEWLINE}aprender o golpe Poder Oculto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#9",
+      "source_sha256": "1bb66a20d5b0e7c384c512d968e48286a11ccdb4e7528b7920325d35a0cd23f2",
+      "text": "Olá!{SCROLL}Aqui você troca as suas fichas por{NEWLINE}prêmios incríveis! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#10",
+      "source_sha256": "e7aea0be31193465be5eee92d4bb64e88ecdd59eb00a9b15a71b8a95f9d195e9",
+      "text": "Certo. Junte mais fichas e volte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#11",
+      "source_sha256": "8d82e1838e2b5bc484f267f5ba4b9b03f8b69257184ba8b6995adb8dcbc4358a",
+      "text": "Que pena! Faltam fichas. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#12",
+      "source_sha256": "3a6071ad4e8bd50f88226be54d56f0cf6ee49230d591ee782114c222aa71ede2",
+      "text": "{VAR:0108:0}. É isso mesmo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#13",
+      "source_sha256": "73b8decda954e07307f03fbf61b8599ca3dcbe6f7090c4cb21f5753c0f4d9ae7",
+      "text": "Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#14",
+      "source_sha256": "dc596efcec541bafd15edd59a7c181c135231584b6ad02bddf65432c452abf26",
+      "text": "Desculpe. Você não consegue levar{NEWLINE}mais nada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#15",
+      "source_sha256": "c90dc2b30bcb1ecb97c5db1283c742ee2e214bd05a0bbe209a66b04d1fe38b7d",
+      "text": "A sua equipe está cheia! Abra espaço{NEWLINE}antes de voltar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#16",
+      "source_sha256": "4fb6af41162f1a858b87149c8ddabb422f01360ed683a410bd9d56493fd87218",
+      "text": "Você quer {VAR:0100:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#17",
+      "source_sha256": "f6aab6125cfac28e91096a50b831e4736baf7c4222268140e5da5fc3278de8d6",
+      "text": "{VAR:0103:0} recebeu {VAR:0100:1}! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#18",
+      "source_sha256": "70045bf7affc601ebd605428def48932c9c87e9462c2610f8513f6531c93fd0c",
+      "text": "Olá!{SCROLL}Troque as fichas que ganhou aqui{NEWLINE}pelos Pokémon de que você gosta! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#19",
+      "source_sha256": "6a551cd13b92c5914dc5206fd31f788ce38a0cfaa7793df90401b13de5679193",
+      "text": "Você guardou {VAR:0108:0} no{NEWLINE}Bolso {VAR:0112:1}. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#20",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#21",
+      "source_sha256": "326a25083efa44f488e1b3f2a3969e83bf741ee4859c0619e30a32749d365c8d",
+      "text": "MÁQUINA TÉCNICA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#22",
+      "source_sha256": "f35ffcf3c58a300ec81ab99016ff6c97b6ba9a221cb544788eb6a2cf8e84c9c3",
+      "text": "ITENS DE SEGURAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#23",
+      "source_sha256": "d00f980efbc062e0930f3114bb4e980abeb42a7c17235aa75c013c0f8f8c1741",
+      "text": "Resistir{NEWLINE}2.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#24",
+      "source_sha256": "e29ac9d10825ee52348435acfb7f91c1790793bd528c8f6fd6c270aa1071eaea",
+      "text": "Cópia Ilusória{NEWLINE}4.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#25",
+      "source_sha256": "3f660642f63e379e9d860bab17666abe8fdfce445dc63fe6320e14c3f883e78f",
+      "text": "Poder Oculto{NEWLINE}6.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#26",
+      "source_sha256": "8a25f9a85a15bdc82c3d337edff901afa09e1e3043425f0b26c05c88bc733427",
+      "text": "Psíquico{NEWLINE}10.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#27",
+      "source_sha256": "d466be17da54066aca05c26e4172b4339ec26b432e3095c3bf811e1250e0e230",
+      "text": "Girobola{NEWLINE}10.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#28",
+      "source_sha256": "fc5c1faefcde840ffdde5bc89d5cdb4a1480267bd6e473bc8201ea762613b685",
+      "text": "Gigaimpacto{NEWLINE}15.000 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#29",
+      "source_sha256": "193a1d41fe5a9424504b5a89191927fe21489c6f66d81d84368351ffe7b598b2",
+      "text": "Cachecol Seda{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#30",
+      "source_sha256": "b8a6537fea67ce801aecda41b6fae2386fb2c847454e7e118510012f7621d377",
+      "text": "Lente Ampla{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#31",
+      "source_sha256": "95a08fd5748b72a1739389fa80b2ce045be7835615758e7a7dfff1b55ea5fd17",
+      "text": "Lente de Mira{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#32",
+      "source_sha256": "6393a30421e67c1457f6d8561f195daacc9730f86a4c2f30c017bfef8c3a43a0",
+      "text": "Metrônomo{NEWLINE}1.000 fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#33",
+      "source_sha256": "508a7aed0089321c7b620985ac3a41cf4c2e31f5187fffdfa1899fbdd3439430",
+      "text": "Mr. Mime, 3.333 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#34",
+      "source_sha256": "3f5f7b354586b264bfe3c8d611c63f43ea70d4f56f0f27d7da0413e899b645d3",
+      "text": "Eevee, 6.666 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0502#35",
+      "source_sha256": "abf7a84793c3480dc0acec3e46c09fe4328b88772f0af109c6c43480536c63b6",
+      "text": "Porygon, 9.999 Fichas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

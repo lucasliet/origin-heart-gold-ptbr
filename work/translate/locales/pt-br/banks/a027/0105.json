@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 105,
+  "source_bank_sha256": "d0550b543aa35b8e85697cc151a293839609a73ec20658e0edc60662c6858ed7",
+  "strings": [
+    {
+      "ref": "a027/0105#0",
+      "source_sha256": "fa87633fcaae36448d69065a8ca0ebc6fbcb254734b6135c4f86ddceb16a1146",
+      "text": "Boas-vindas à Fábrica de Batalha!{SCROLL}Eu cuido das Batalhas Individuais e em{NEWLINE}Dupla, para jogar por conta própria!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#1",
+      "source_sha256": "de0ac209925660f705a1d523e06f89455cde237ba38c4be1fe6d62a9b2dd98aa",
+      "text": "Qual desafio você quer encarar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#2",
+      "source_sha256": "5fe70793ba2e66c50cbe0ea6b0c102f38f65cf10f58aad23813e826bcc4f83e3",
+      "text": "Na Fábrica de Batalha, você luta com{NEWLINE}Pokémon alugados e vê até onde{CLEAR}consegue chegar.{SCROLL}Cada vez que vence com eles, pode{NEWLINE}trocar um Pokémon com o oponente!{SCROLL}Na classe Nv. 50, você começa com{NEWLINE}Pokémon de golpes mais fracos.{SCROLL}Na classe Nível Livre, já pode alugar{NEWLINE}desde o início Pokémon do Nv. 100 com{CLEAR}golpes mais fortes!{SCROLL}Quem vence 7 batalhas seguidas{NEWLINE}ganha BP!{SCROLL}Mas, se quiser interromper o desafio{NEWLINE}no meio,{SCROLL}não deixe de salvar, senão não vai{NEWLINE}poder continuar de onde parou!{SCROLL}Não se esqueça disso, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#3",
+      "source_sha256": "7e8f6634596395e9cbec7bc88bb45a6d34ac3364ad49d8137e8e1bb0558a1012",
+      "text": "Boas-vindas à Fábrica de Batalha!{SCROLL}Eu cuido da Batalha Multi, que você pode{NEWLINE}jogar com um amigo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#4",
+      "source_sha256": "9f57d0f95896739710f03c32f5ca3004594a1989d3dfd210a6720192415a8de4",
+      "text": "Quer encarar a Batalha Multi da{NEWLINE}Fábrica de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#5",
+      "source_sha256": "c7a56ccfaebec5ffc120cace0b8120cdb29783bb6c3f0a4f5550da18b9dd475e",
+      "text": "Aqui você faz Batalhas Multi com{NEWLINE}Pokémon alugados.{SCROLL}Primeiro, alugue 2 Pokémon!{SCROLL}Depois, lute com eles em Batalhas Multi!{SCROLL}A cada vitória, vocês podem fazer uma{NEWLINE}troca de Pokémon com os oponentes!{SCROLL}Só um dos dois, você ou o seu amigo,{NEWLINE}pode trocar.{SCROLL}Repita vitórias e trocas e, se vencer 7{NEWLINE}seguidas, ganhe BP!{SCROLL}Na classe Nv. 50, você começa com{NEWLINE}Pokémon de golpes mais fracos.{SCROLL}Na classe Nível Livre, já pode alugar{NEWLINE}desde o início Pokémon do Nv. 100 com{CLEAR}golpes mais fortes.{SCROLL}Atenção: a Batalha Multi da Fábrica de{NEWLINE}Batalha não pode ser interrompida!{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#6",
+      "source_sha256": "d2878191b69cbc5893e9b7474cd1a967be6abad7355133ce4c43f7a932cefd72",
+      "text": "Esperamos a sua próxima visita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#7",
+      "source_sha256": "4e23395e3ddae6a25f9e1f8cb824ec5a74aa89843f27fb256e2eaa8320a54e6e",
+      "text": "Qual classe você quer desafiar:{NEWLINE}Nv. 50 ou Nível Livre? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#8",
+      "source_sha256": "76a623920ac776e5f5fde13568e0b592ebd7be11cf707e07ddfd9dc6d84472f8",
+      "text": "Antes disso, é preciso salvar o{NEWLINE}progresso. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#9",
+      "source_sha256": "d7df4050bc4b80b2cf0c606220763cf1b2bbf7f49a34e50bad520523f896465b",
+      "text": "Por aqui, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#10",
+      "source_sha256": "a6a766799f5aaaed16a85754f2c8841b425e90ca684a11ff90164f6613c01ca5",
+      "text": "Esperamos a sua próxima visita!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#11",
+      "source_sha256": "35c6c537d34e7e496d752bf25584b12f5f69d5fc6f7be282a4501864f52b4bae",
+      "text": "Esperamos muito tempo por você!{SCROLL}Vamos salvar o progresso antes de{NEWLINE}retomar o desafio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#12",
+      "source_sha256": "1449503df34f72d91eb0cad4020369561b52514bdee44e785bcd577dbb224e42",
+      "text": "Um momento, por favor!{SCROLL}Da última vez, você encerrou o desafio{NEWLINE}sem salvar.{SCROLL}Por isso, ele foi anulado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#13",
+      "source_sha256": "4db5e78a6d13915f3be7332818b4ed564ebed71dce099e471b66a6449414b826",
+      "text": "Meus parabéns!{SCROLL}Como prêmio pela vitória, oferecemos um{NEWLINE}selo comemorativo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#14",
+      "source_sha256": "5f41a184af3d74105b626d6b44f7e2805b75726f0c53b8aab53fb6218c0e69f4",
+      "text": "{VAR:0103:0} pôs o Selo de Ouro no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#15",
+      "source_sha256": "85222fb517ca5cf0d954a966f93073590d2b9857610d8b1444bea35f5e3e245d",
+      "text": "{VAR:0103:0} pôs o Selo de Prata no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#16",
+      "source_sha256": "be13aafa964652be85a69cbf324f309dfb19cdd81ca5382f31181d2d758c82a3",
+      "text": "INDIVIDUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#17",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "EM DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#18",
+      "source_sha256": "4eed57b5a12b5dc42bf4b315151be1603b5995e8eb88fcbb18d1af0b0d04c930",
+      "text": "DESAFIAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#19",
+      "source_sha256": "bfe14f92290b2cb6520d9bb00c8240850a78e90e6267f1d2dcb3ab7e6db14709",
+      "text": "EXPLICAÇÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#20",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#21",
+      "source_sha256": "eafabb2f9b3b11fb8ba1c2de6d179123ee812f5a43d99151e4f635349ddeacd7",
+      "text": "NÍVEL 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#22",
+      "source_sha256": "9ee3c076a148a2972a7f42fc1f4a0506235540f11cc71dc4fa9ecd31297499cf",
+      "text": "NÍVEL LIVRE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#23",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#24",
+      "source_sha256": "7c87144950402b566a162a3259cb170203e972645551349a2993c7e8f2d0feb5",
+      "text": "Um de vocês deve{NEWLINE}escolher “LIDERAR”{SCROLL}e o outro, “ENTRAR NO GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#25",
+      "source_sha256": "97b702f5eb4e77d98e199615a8ef8565ae950366e220c0b0a7ffa7695ce58099",
+      "text": "Vamos iniciar a comunicação sem{NEWLINE}fio DS. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#26",
+      "source_sha256": "6f948f2436f971dce9fe7b67f79934019504d5142ff4c801fea85b66f37cf7f5",
+      "text": "Vamos salvar o progresso antes{NEWLINE}da explicação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#27",
+      "source_sha256": "f3c7fd0b3ec091c8ae25febfa85f362157adc0d88c60bf59834a19f160e681b4",
+      "text": "Aqui os funcionários dão{NEWLINE}informações sobre o próximo{CLEAR}Treinador que vai aparecer.{SCROLL}Essa explicação é muito útil!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#28",
+      "source_sha256": "1c92c5eba2d404ab9b7c0fa2f3950cc1cb52502fbcee074fabc1d7914540d504",
+      "text": "Eles falam do próximo Treinador que vai{NEWLINE}aparecer? Gostei de ouvir isso!{SCROLL}Sabendo tudo sobre esse Treinador, dá{NEWLINE}para bolar todo tipo de estratégia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#29",
+      "source_sha256": "85d4ddcd7850f1b91d2acd8f0bf351eb598baece24e45171a3700f9131acd09d",
+      "text": "Saber que Pokémon o outro Treinador{NEWLINE}tem e que golpes eles usam ajuda demais{CLEAR}na hora de escolher os nossos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#30",
+      "source_sha256": "a2b2f4d0db7132f1f5aecda93ffdf452cc8de9524308efffa5dadf4dcfa8d734",
+      "text": "Aqui a gente batalha com Pokémon{NEWLINE}alugados, não é?{SCROLL}Então é uma ótima chance de{NEWLINE}experimentar Pokémon novos{SCROLL}e conhecê-los melhor numa batalha{NEWLINE}de verdade.{SCROLL}Como pode existir um lugar tão bom{NEWLINE}neste mundo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#31",
+      "source_sha256": "fe37cdbb4caf34031cfa236c322de174fe90acee3b29c6cddb50254fc55fc673",
+      "text": "Pelo visto, você carrega mais de uma{NEWLINE}dúzia de Pokémon.{SCROLL}Não é para me gabar, mas não tenho{NEWLINE}nenhum Pokémon comigo!{SCROLL}E não faz mal, porque a Fábrica de{NEWLINE}Batalha deixa a gente lutar com{CLEAR}Pokémon alugados!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#32",
+      "source_sha256": "4c0d0991e2405e3195cd5bf593ee1b2dc9be82cebb272ae01ef0531a6ceb9973",
+      "text": "Então aqui vou usar Pokémon com que{NEWLINE}nunca lidei?{SCROLL}Será que vão me obedecer? Será que{NEWLINE}vamos nos dar bem? Para falar a{CLEAR}verdade, não faço a menor ideia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0105#33",
+      "source_sha256": "28db7160fa0b43ad23a39eea5f7d2c76c158a88a21b774bde30e89a891d68300",
+      "text": "Todos os Treinadores que vêm à{NEWLINE}Fronteira de Batalha são craques, ágeis{CLEAR}e habilidosos!{SCROLL}Se eu não estivesse em serviço, fazendo{NEWLINE}a ronda por aqui,{SCROLL}já teria me juntado a vocês faz tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

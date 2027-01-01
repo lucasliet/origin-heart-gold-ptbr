@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 424,
+  "source_bank_sha256": "58eabc58411f7bd1ba67f5efebef4635836139cd4409950561bebf08b6091fab",
+  "strings": [
+    {
+      "ref": "a027/0424#0",
+      "source_sha256": "81075ebe280b9c84a689d3f5133689da4541daf141091e8cda359c1cf660ebb6",
+      "text": "Bateria fraca! Faltam {VAR:0133:0} passos para a{NEWLINE}carga completa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0424#1",
+      "source_sha256": "9883ef8c11f8a9b6c44f6833ca85ad04f3463875a39ba1a249c7b26f78682b49",
+      "text": "Não há Treinadores por perto para{NEWLINE}desafiar... Use em outro lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0424#2",
+      "source_sha256": "1694dc71084ce8bfd0e832e255bb70b11053da7f7e3b7da87e30ed5a87a998e4",
+      "text": "Parece que ainda não se prepararam{NEWLINE}para batalhar. Volte daqui a pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

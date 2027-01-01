@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 544,
+  "source_bank_sha256": "a1c9ac2a807d833293caaf1b32e04ffba9bbc87166e57fda02d8afc21d8abab9",
+  "strings": [
+    {
+      "ref": "a027/0544#0",
+      "source_sha256": "34a18488a96a6b5dac8a1d91529d8cd3c9d38025cbb7c4d36ccf8af789b7190e",
+      "text": "Um Pokémon recebido em troca{NEWLINE}recomeça a amizade do zero. Como{CLEAR}Treinador, você precisa criar um laço{CLEAR}com os seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#1",
+      "source_sha256": "7343bca017966d2f4d958ce3e13497318940302b0eb945d20e471c5cbda11bda",
+      "text": "A Equipe Rocket já aterrorizou{NEWLINE}Cherrygrove. Uns poucos Treinadores{CLEAR}corajosos a enfrentaram, mas foram{CLEAR}brutalmente mortos.{SCROLL}Depois, {VAR:0103:0}, com o título de{NEWLINE}Campeão da Liga, venceu o chefe Rocket,{CLEAR}o Giovanni, no Ginásio de Viridian e de{CLEAR}novo na Caverna de Cerulean. Só então{CLEAR}aquela organização maligna sumiu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#2",
+      "source_sha256": "fb5dd7fcd7db7dbd886624ae8ed77ef1a7cdc871a3dccc5b5f227f7d8a53afbf",
+      "text": "Semente Dreno suga os PS do inimigo a{NEWLINE}cada turno. Com ela, até um Pokémon de{CLEAR}ataque fraco, como Cherubi, pode{CLEAR}causar um belo dano a um inimigo forte.{SCROLL}Se você tem um Pokémon que quer{NEWLINE}aprender Semente Dreno, é só me dar{CLEAR}uma Bola Amizade que eu ensino.{SCROLL}Quer aprender Semente Dreno?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#3",
+      "source_sha256": "366720bdb89cee45f2e0cdc642c48ffbf30236d88c6b0f35e323b2fc576d4c1b",
+      "text": "Se quiser aprender, venha me ver{NEWLINE}de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#4",
+      "source_sha256": "848f7cd14eddbe8cbc53d47fe183057288b2bdfc771206fd17610a6cdcc86c24",
+      "text": "Boas-vindas à Sala União do Clube Sem{NEWLINE}Fio Pokémon!{SCROLL}...Oh, olá. Só estou ensaiando o{NEWLINE}meu discurso.{SCROLL}Espere mais um pouco até a Sala União{NEWLINE}abrir, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#5",
+      "source_sha256": "4fd18b13dba600175c9edd7001dcfbddd1c6163d5f6e26c937c1f212065cfe07",
+      "text": "Boas-vindas ao Coliseu do Clube Sem{NEWLINE}Fio Pokémon!{SCROLL}...Oh, olá. Só estou ensaiando o{NEWLINE}meu discurso.{SCROLL}Espere mais um pouco até o Coliseu{NEWLINE}abrir, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#6",
+      "source_sha256": "5e9ff0c7cd76333ae513580b07d1752d24c35d81ed27789fb4d1854c53fa480e",
+      "text": "Quanto mais olho para você, mais me{NEWLINE}lembra {VAR:0103:0}, do título de Campeão{CLEAR}da Liga...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#7",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#8",
+      "source_sha256": "404860146ded0d73ea5b59b9b35002ec9a59a703ebf010c95a6cc12807324080",
+      "text": "Você não tem uma Bola Amizade. Volte{NEWLINE}quando tiver uma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#9",
+      "source_sha256": "df9a47ffb554481cc61e5bfaad6d11ff5ec61590298e13cd0c8a3e40eb242c0c",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Semente Dreno.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#10",
+      "source_sha256": "62d9f9843bf1db51ff27bc16dcb370eff05190ee54fe4e8f3489049253c7a1d0",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#11",
+      "source_sha256": "fee8ea374da91aef6e041f5eb62e59dcf9e1eeb13c546ddfee884f9d94f84667",
+      "text": "{VAR:0100:0} já sabe Semente Dreno!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#12",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#13",
+      "source_sha256": "057ba1c4c852502541a7e44f0259ca8794d29638a90e43dafdbd619cd6a95542",
+      "text": "{VAR:0101:0} aprendeu Semente Dreno!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#14",
+      "source_sha256": "0847eee458224ef57c2fa805d8b9e958bd625930459f422645e90fb9227f7175",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Semente Dreno!{SCROLL}Como combinado, vou ficar com 1{NEWLINE}Bola Amizade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#15",
+      "source_sha256": "c71404852bb7623425fd3b57e8d9bd3a3a72c888ab3d2f4098f1a8d19e0daa38",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Semente Dreno...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Semente Dreno? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#16",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#17",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#18",
+      "source_sha256": "057ba1c4c852502541a7e44f0259ca8794d29638a90e43dafdbd619cd6a95542",
+      "text": "{VAR:0101:0} aprendeu Semente Dreno!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#19",
+      "source_sha256": "9632178cae69e46048305ff71494bd07353bd31b9c2e6826d9d1edb7483d27bd",
+      "text": "Desistir de ensinar Semente Dreno? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0544#20",
+      "source_sha256": "44b0aece7e6d4f2abb805b8c690783a09beb64ec375ef162d9160a50c581279c",
+      "text": "Cherubi: Cheee-ru!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

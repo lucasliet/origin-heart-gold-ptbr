@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 310,
+  "source_bank_sha256": "27b80b563451c576a9cad34f8c4532bef375e0690c5cef9e48066c5724cb2b19",
+  "strings": [
+    {
+      "ref": "a027/0310#0",
+      "source_sha256": "9c2a96aaeb681820431c4ffbaeaa986a04630cb6f0aea0b37f210d7a7f90a2c0",
+      "text": "Aguardando comunicação.{NEWLINE}Espere um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#1",
+      "source_sha256": "4ac657b2fd00fe3a96d8fbc58e303b4ac4c398b22f9b0e3652d86475eedc49c2",
+      "text": "Ingrediente na panela: {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#2",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#3",
+      "source_sha256": "09555d56ae3517174c58365c1adac9cd0668e9a2e29b585a04d6f64de7e76397",
+      "text": "Está queimando! Mexa mais rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#4",
+      "source_sha256": "6a88b2b9b7a8c92eccf2406b4c05a8dfe8cc18aa1c0722141401ab1b276ff738",
+      "text": "Rápido demais! Vai derramar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#5",
+      "source_sha256": "867ff1eef65524ba7188c004508385b9752d43f75ab5c7590fa150c5f75d32e0",
+      "text": "Está queimando! Depressa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#6",
+      "source_sha256": "c569a164e1c37a89dda060537dcffd255fde926f99c1189998fc161de7aca805",
+      "text": "Mais devagar, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#7",
+      "source_sha256": "ebc28153c44976d7aa73b781d0b5fe8c58820fe5ad4dc6ef86c441a45b657e8c",
+      "text": "Mais rápido! Mais rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#8",
+      "source_sha256": "86526def4b11cfbac6d0338ff0cfab9d70b3e002aa99f928b591975766b5c382",
+      "text": "Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#9",
+      "source_sha256": "5be1c8123cac73df8c14b68b589198df9e13cc07ba6944fa587d123ea8f1b9d3",
+      "text": "Resultado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#10",
+      "source_sha256": "647e62a32bbb1748c5d205811b1647695051a2c7b30f88c70a339555ae74f96f",
+      "text": "Tempo de preparo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#11",
+      "source_sha256": "87bce0dca9b77155147d43abde613d43a7cbd7b4e714ecb3217bc933fc90a8fa",
+      "text": "{VAR:0133:0}:{VAR:0133:1}:{VAR:0133:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#12",
+      "source_sha256": "ef178bd19fcfe72389a6d70030424eae0427f7ad03cc7ac7e27909b134a07b95",
+      "text": "Derramou",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#13",
+      "source_sha256": "a718f811827038ce7aab64f4e5d1b779d0e16332cb718f394463fcb1c1063601",
+      "text": "{VAR:0135:0} vezes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#14",
+      "source_sha256": "a41b469760886c13b0ae62fef5e8351804a448e7e00f0600080a29f6e3ec7e0e",
+      "text": "Queimou",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#15",
+      "source_sha256": "a718f811827038ce7aab64f4e5d1b779d0e16332cb718f394463fcb1c1063601",
+      "text": "{VAR:0135:0} vezes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#16",
+      "source_sha256": "5ad65076aa2febe36d11fb6a7fcc432ceadc4615f7367d9742fb4ccd395fdad3",
+      "text": "Poffins feitos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#17",
+      "source_sha256": "e0c61ac7ae01774401aee16c385c3e1cb52e24afb6d906b332f56211b5b7f481",
+      "text": "{VAR:0109:3} Nv. {VAR:0133:1} x {VAR:0133:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#18",
+      "source_sha256": "c8a20d5fd2113fc96c45de5885c5a4faef279a7bdadf3ad2f836318214e56756",
+      "text": "Trabalho em equipe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#19",
+      "source_sha256": "8ae4419030b06bb60a074f78d71cd9ea3af9ecd31158ecfefcaecd2368c6fd53",
+      "text": "{VAR:0135:0} pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#20",
+      "source_sha256": "01da6c2202fb47924b9342c09d05ea8f06651e7d90f04919daa0ff4d23adaf77",
+      "text": "{VAR:0103:0} guardou {VAR:0109:3}{NEWLINE}na Caixa de Poffins.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#21",
+      "source_sha256": "30055c6402266284f1271ca6ec608b27f1fe5d6b1fbdeadbb734b5787e93f958",
+      "text": "Continuar fazendo Poffins?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#22",
+      "source_sha256": "75a4bed76632325696599d4797a25fa669042725f2740e1b7151ff9eee8e3348",
+      "text": "Alguém precisou sair,{NEWLINE}e o preparo foi interrompido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#23",
+      "source_sha256": "55aebfff0b44cb63289963d21d38e5ad04643407b00abbbac227a687de96513b",
+      "text": "Escolha na Mochila uma fruta{NEWLINE}para cozinhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#24",
+      "source_sha256": "78d2e1e4a0fb8e5dea1f471ae87af1819055e626da84f72091beeba046aa0416",
+      "text": "A Caixa de Poffins está cheia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0310#25",
+      "source_sha256": "3a440c250aa7f205196d737d8a6a1c3001efb2cb8d0c66f5c20b705541196b85",
+      "text": "Você não tem frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

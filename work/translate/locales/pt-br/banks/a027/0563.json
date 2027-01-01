@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 563,
+  "source_bank_sha256": "17deda6b749190f11db10f8cfba3aa59e2a7f26e476f1a59fc2cfc7d566c5608",
+  "strings": [
+    {
+      "ref": "a027/0563#0",
+      "source_sha256": "7c8c2edcd1b49b6fbff4a72f60a15386ee0d335d3b4fd2910485dc250a7e8293",
+      "text": "O vovô é um famoso criador de bolas de{NEWLINE}Bolota. Se quiser uma bola feita sob{CLEAR}medida, é com ele mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#1",
+      "source_sha256": "1e329b710ada0ca18c0e29c638e935ecff6a7721d221acb8e8430d3cf5392ff3",
+      "text": "Kurt: Oh, {VAR:0103:0}! Que trabalho{NEWLINE}excelente! Como eu disse antes, a{CLEAR}Equipe Rocket devia ter acabado há três{CLEAR}anos, pelas mãos de um garoto chamado{CLEAR}Red... Então essa volta deles me dá um{CLEAR}mau pressentimento... Mas deixemos isso{CLEAR}por ora. {VAR:0103:0}, tenho grandes{CLEAR}esperanças em você! Para você, faço{CLEAR}bolas com prazer! É tudo o que tenho{CLEAR}aqui agora. Leve por enquanto!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#2",
+      "source_sha256": "64f445746c67ca435194bc7350790b7af497e5246e7f4837c48665215c915dd3",
+      "text": "{VAR:0103:0} recebeu ＠０ de Kurt!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#3",
+      "source_sha256": "0f001fb3b3f7658666afb33d9f8ecec4b1492f6e20c82de92d6f165e09016775",
+      "text": "Kurt: Faço bolas especiais com Bolotas.{NEWLINE}Olhe as árvores de Bolota lá fora e{CLEAR}colha os frutos. Aí posso fazer uma{CLEAR}bola para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#4",
+      "source_sha256": "7721cd4a6d164281cf4667c09c220f11f57ecb7db253b4cceed4d73152a9c38d",
+      "text": "Kurt: Tem Bolotas para mim? Ótimo! Vou{NEWLINE}transformá-las em Poké Bolas.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#5",
+      "source_sha256": "d0f9ab6a09b42af55ef676fb144f3e9aff626be3d4f9d0a0651885b6595fe06c",
+      "text": "Kurt: Vou levar um dia para fazer a sua{NEWLINE}Poké Bola. Volte depois para buscar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#6",
+      "source_sha256": "0daab20a5aaf6a5a162dae93b66d459a394ef838d37f77373be4ca7fd90951ff",
+      "text": "Kurt: Oh... Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#7",
+      "source_sha256": "a41fd446fafce34c8391a9acf5e5f4a2af0d62ae0a2e90a3071fbfd4480182c1",
+      "text": "Kurt: Estou trabalhando! Não{NEWLINE}me atrapalhe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#8",
+      "source_sha256": "53a734fd2edf37dbfdf88b2b3bd412b024501be1889328c190dd3ce5afb1352a",
+      "text": "Kurt: Ah, {VAR:0103:0}! Acabei de terminar a{NEWLINE}sua Poké Bola. Tome!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#9",
+      "source_sha256": "5d85fc75da5703b28391a097f0cf3701af88e258fc6bec3edbbccbc83a6b4438",
+      "text": "Kurt: A sua Mochila está cheia! Volte{NEWLINE}quando ela estiver mais leve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#10",
+      "source_sha256": "f1e675a8464c3c982cae7da35632a0326229911d7baa25294fbae49da3edd70d",
+      "text": "Kurt: Essa ficou ótima.{SCROLL}Tente capturar uns Pokémon com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#11",
+      "source_sha256": "f2d8f5024e71831da0b9895175d584ef05764576fa721db53b1aa14cf3f10b3a",
+      "text": "Os Slowpoke sumiram todos... O que eu{NEWLINE}faço...? Será que gente má levou eles?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#12",
+      "source_sha256": "55ba459bad470422eecec93ee96fbfd81dc953e497a8dc925b874023390af424",
+      "text": "Aonde foi o vovô? Estou tão sozinha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#13",
+      "source_sha256": "98c00d5617674ba23437efaaf176ae2fc309f9010fa53a75625dec3ce541ad71",
+      "text": "Slowpoke: S... l... o...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#14",
+      "source_sha256": "e09d79a615dd19e53b9c4a74043f66be2445548ce58d88313eb199027a0445de",
+      "text": "O papai está na Silph S.A., pesquisando{NEWLINE}novos tipos de Poké Bola. Agora somos{CLEAR}eu, o vovô e o Slowpoke que cuidamos{CLEAR}da casa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#15",
+      "source_sha256": "8a3077af46987f6b2797ed8f4cde24bd2a178a06721261e2ef11d64c07aaa8b0",
+      "text": "Entendi! Quer que eu lhe dê o{NEWLINE}número do vovô? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#16",
+      "source_sha256": "3a1ce8151c4a3bdb4be8ba91afd737fcc3058d82b564d44a665c37942d128d2f",
+      "text": "{VAR:0103:0} registrou Kurt no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#17",
+      "source_sha256": "196ad1acee44b82258c34a7854df766fa250dd2bc3b45cbe31403cadda138bba",
+      "text": "Se ligar para o vovô, ele conta tudo{NEWLINE}sobre as Bolotas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#18",
+      "source_sha256": "5be4379534d1e50b84adb3de8c9d535f5adb0d53613c00a64b21f81fb1921c9b",
+      "text": "O quê?! Por quê? Não quer o número{NEWLINE}do vovô?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#19",
+      "source_sha256": "cba7ca50adb5626e8b777c8cc74497d99f5805f86390955bf1503c6b904bb071",
+      "text": "Você quer falar com o meu vovô,{NEWLINE}não quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#20",
+      "source_sha256": "25b4178d1b0cc8d9852baa244a2c50ec8262bf2974264d76174b9239fc19917c",
+      "text": "Slowpoke: Sloo-po!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#21",
+      "source_sha256": "7a5d5a932bc0f6e6b6c84a41e416ffb3ee08c353e7ee84ba9b6c617bcc166a4d",
+      "text": "É uma foto de paisagem com três pessoas{NEWLINE}lado a lado.{SCROLL}Mestre Kurt, Professor Carvalho e, no{NEWLINE}meio... Agatha, da Elite dos Quatro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#22",
+      "source_sha256": "742bc8efe6e4c56476c4349b804a12837450250a642edab98d238748c81de391",
+      "text": "Aqui se adora o deus da floresta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#23",
+      "source_sha256": "03f5d59677c3ff66f1167b28412f93ef1c4065f51495e3b1d6aab910f60f7844",
+      "text": "O rádio está ligado.{SCROLL}É o Papo Pokémon do Prof. Carvalho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#24",
+      "source_sha256": "0e301216d15afddc1e6c2c1d2f9f4a1e763859211e940dc49e20c62d47b6e67f",
+      "text": "A declaração de volta da Equipe Rocket{NEWLINE}está no rádio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#25",
+      "source_sha256": "b76928b8e5639f79d3ba54f9f68e6a132917f685f04277a708ea54360223b211",
+      "text": "Crystal: Sr. Kurt, aprender com o{NEWLINE}senhor abriu tanto os meus olhos. Eu{CLEAR}não sabia que as bolas de Bolota faziam{CLEAR}tão bem aos Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#26",
+      "source_sha256": "87b8db2c79bf39e917cb2d6543e26d3df9516828c379211d9309d80a4447c486",
+      "text": "Kurt: Na verdade, a qualidade da bola{NEWLINE}não é o que decide se o Pokémon vive{CLEAR}bem. O que mais importa é que os{CLEAR}Treinadores valorizem os seus Pokémon.{SCROLL}Kurt: Se forem tratados como amigos, os{NEWLINE}Pokémon vivem felizes até na bola mais{CLEAR}comum, feita em série.{SCROLL}Kurt: Mas alguns Treinadores usam{NEWLINE}bolas caras para pegar o Pokémon de{CLEAR}uma vez, depois o jogam numa Caixa como{CLEAR}se fosse uma ferramenta e o esquecem.{CLEAR}Para esse Pokémon, nem a melhor bola{CLEAR}significa nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#27",
+      "source_sha256": "298b415ed37cb6f89d87377795093135b9725adb7569e23147f7e2c4f8439556",
+      "text": "Kurt: Oh, quem está na porta é...!{NEWLINE}Entre, por favor, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#28",
+      "source_sha256": "20b1ba253124a6a657b505f4a0d3220f199288d3c4d6133d1db9f6d9ca0f9b95",
+      "text": "Kurt: Oh, quem está na porta é...!{NEWLINE}Entre, por favor, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#29",
+      "source_sha256": "3048340d612a6837250d138b35865822e4d0172f94e170f891cb67bc1c90b0cd",
+      "text": "Crystal: {VAR:0103:0}, você também veio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#30",
+      "source_sha256": "7c69da13ddf46780a1b9960a745d2fdd6f09d553db8fba8abe9157f7a7646799",
+      "text": "Kurt: Ha-ha, quanta gentileza. Perto de{NEWLINE}você, com o título de Campeão da Liga,{CLEAR}eu não sou ninguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#31",
+      "source_sha256": "3074c699f8572ed692ac38b95496618a8f6fcd7928ff0a7bf0c3ed2739a5bc94",
+      "text": "{VAR:0103:0}: Que bondade a sua, Sr. Kurt.{NEWLINE}A minha primeira Caixa de Bolotas foi{CLEAR}feita pelas suas mãos. Sou eu quem{CLEAR}deve agradecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#32",
+      "source_sha256": "6e4658f231e117bab7bac8153e84e8764e035c5a494e272dfd23e9d573796545",
+      "text": "Kurt: Ha-ha, o Professor Carvalho me{NEWLINE}contou na época que tinha dado a você o{CLEAR}presente que mandei para ele. Disse que{CLEAR}esperava grandes feitos seus. E dito e{CLEAR}feito: você correspondeu às esperanças{CLEAR}de todos e chegou ao topo de todos os{CLEAR}Treinadores do país.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#33",
+      "source_sha256": "5f951351f8010bc7a76eccfdf6f693af6a85a840b869ca48562df1026141bc83",
+      "text": "Hã? Slowpoke? O que foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#34",
+      "source_sha256": "57ab5f35f7fe8eca4636e01c46399d9b43924253b12a92897af4008a616cf1a6",
+      "text": "Slowpoke...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#35",
+      "source_sha256": "29c37e40ba59d0fc79983ac7d60b92a836dceaa0db856ed90f66d11e6ad3dfcc",
+      "text": "Vovô! O Slowpoke saiu correndo de{NEWLINE}repente! O que está acontecendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#36",
+      "source_sha256": "f44b47b5bbe78c08041f8606f63eef7b3f1e94ceb412e9a83a1deb16d18e3b7b",
+      "text": "Kurt: O nosso Slowpoke mal tem vontade{NEWLINE}de se mexer. Se saiu correndo hoje, tem{CLEAR}um motivo. Chie, vá atrás dele agora{CLEAR}mesmo e veja o que está acontecendo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#37",
+      "source_sha256": "097dbcaa9b27a90e86b7a047d8c61d291a3c5d48f220d896f611c3a9733baa98",
+      "text": "Tá bom, estou indo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#38",
+      "source_sha256": "169f465046a8c9fead0df449e0ca2cc314fa47c98e1d7a73b1ef48d8eeca1a0d",
+      "text": "Kurt: {VAR:0103:0}, Crystal, os Slowpoke{NEWLINE}são os guardiões sagrados de Azalea.{CLEAR}Têm cara de bobos, mas, quando os{CLEAR}companheiros correm perigo, sentem o{CLEAR}pedido de socorro com o poder{CLEAR}psíquico. Pelo jeito como o nosso saiu{CLEAR}correndo, algo grave deve ter{CLEAR}acontecido. Se tiverem tempo, venham{CLEAR}ver comigo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#39",
+      "source_sha256": "a3320c6f0226b77230f2d6f739fc6907d4dc8fad16cff4ab41d5fafa35ced218",
+      "text": "{VAR:0103:0}: Sem problema, Sr. Kurt.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#40",
+      "source_sha256": "0cd1efb3b3aa8b158c91c329f338d0427226d21d8a39f35ba678a20cb13a2abd",
+      "text": "Crystal: Se houver algo errado, com{NEWLINE}certeza vamos ajudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#41",
+      "source_sha256": "3407a269c7f534555fc86a623a1e7fa1905dc6cdb9f01bf11fc3c7f2e1773e07",
+      "text": "Kurt: Com a ajuda de ótimos Treinadores{NEWLINE}como vocês, vai dar tudo certo. Vamos{CLEAR}ver o que aconteceu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#42",
+      "source_sha256": "db6d0483e13f8a486d1a0e474d4a24a566354f60cd379179246ba81466c49521",
+      "text": "Crystal: Aham. Também acho que a{NEWLINE}companhia é muito importante para{CLEAR}os Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#43",
+      "source_sha256": "7125e9a2e89b45a50f1e30f79ba59151810c35ee1321e8a7583a2fe7345b32ef",
+      "text": "{VAR:0103:0}: Eu estava de passagem por{NEWLINE}Azalea e pensei em lhe fazer uma{CLEAR}visita, Sr. Kurt.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#44",
+      "source_sha256": "b4aa6d647ee96967543f1199a79fbf96380103ce7d51c7a8c0234150c15c1ca2",
+      "text": "Crystal: {VAR:0103:0}, o Sr. Kurt é um{NEWLINE}mestre das Poké Bolas que entende{CLEAR}muito de captura. Decidi pedir uns{CLEAR}conselhos a ele antes de seguir viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#45",
+      "source_sha256": "59ec11da39e02bc56d95abf043de731c6622e4b96199171b40c7f2d2264db0ad",
+      "text": "Baylee: Bayyy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#46",
+      "source_sha256": "e857abe5aa8c53b2390d30d7726d47a6638272cdc399b9e0f1e244e3dfe58afb",
+      "text": "Gold: Ídolo, quando eu vencer o Ginásio{NEWLINE}de Azalea, vou ter a minha segunda{CLEAR}insígnia. Ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#47",
+      "source_sha256": "1501e02b1bbef572fbbd875c4604c97232de7f35103b710b67ce234df2bf9685",
+      "text": "Exbo: Quii-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#48",
+      "source_sha256": "5c357a0d77b1509e0ca4f178cea391ee943ec7e304a5f23d582b16815eaa6025",
+      "text": "Slowpoke: ...{SCROLL}...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#49",
+      "source_sha256": "b564ccd6efbd47c6f24b49cf94dcf8f7aae652d1a4a14455a67f2dc724d5cef3",
+      "text": "Farfetch’d: Faaa-fe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#50",
+      "source_sha256": "e14d5b0e7ec36a18b1acaaaab2f02a023b8ba8f1efbfbbd6997403d579e62f63",
+      "text": "Ando aprendendo com o meu mestre a{NEWLINE}fazer o Farfetch’d cortar lenha.{CLEAR}Mas o meu Farfetch’d não pega o{CLEAR}jeito de Cortar. Se eu tivesse uma{CLEAR}MT para ensinar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#51",
+      "source_sha256": "9032255bf50c65af25fd8cbd10aa4ad41749b27ae8ff8bee95dd1e014ce03d82",
+      "text": "Dar a ele a MT de Cortar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#52",
+      "source_sha256": "af412fa0a29eb73870273051ebbb135164e62b0a2b47068ceb9b2068d465e4d5",
+      "text": "{VAR:0103:0}: Por acaso tenho uma MT de{NEWLINE}Cortar. Pode ficar com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#53",
+      "source_sha256": "6b349628fde4e4f5ff8f97d75b7bd060db9a20694583a23bd6042575e94ba150",
+      "text": "Uau, você vai me dar uma MT tão{NEWLINE}valiosa? Muito obrigado! Agora o meu{CLEAR}Farfetch’d vai aprender a cortar lenha{CLEAR}bem mais rápido.{SCROLL}Não posso aceitar sem dar nada. Este é{NEWLINE}o Alho-poró com que o meu Farfetch’d{CLEAR}vive brincando. Leve, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#54",
+      "source_sha256": "c0c980b013ddc9cf8fb87508ac6ca40c7c70743bac2e0ff8aa75253b5fb0df0a",
+      "text": "Vou treinar muito e ser um carvoeiro{NEWLINE}tão bom quanto o meu mestre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#55",
+      "source_sha256": "982351c4ef51bed4b947a1c009d7c8f744f655302eea725bf4656cab79a1cd6e",
+      "text": "O meu aprendiz pode ser meio lento para{NEWLINE}entender as coisas, mas essa{CLEAR}perseverança de nunca desistir também{CLEAR}é um talento. Espero que ele o{CLEAR}aproveite ao máximo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#56",
+      "source_sha256": "16c8591c2f17b7c7f7806caf16a1d6fcf8f67e1d443f4e5a3b880b8939ab87d8",
+      "text": "Obrigado por ajudar o meu aprendiz a{NEWLINE}dominar Cortar. Agora reconheço você.{CLEAR}É {VAR:0103:0}, do título de Campeão da{CLEAR}Liga, não é?{SCROLL}É uma honra conhecer um{NEWLINE}Treinador assim.{SCROLL}Posso ser só um carvoeiro, mas estudo{NEWLINE}batalhas Pokémon nas horas vagas.{CLEAR}Aceitaria treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#57",
+      "source_sha256": "1a0b45ea7d623ba855b522696f0f2cf807949497b637d505c59dc801a79fb84f",
+      "text": "Que pena mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#58",
+      "source_sha256": "a93cf71f42024d23d16db351e937c80273a5f9c24d32f22444d47b62f25c5f2a",
+      "text": "Muito obrigado! Vou dar tudo o{NEWLINE}que tenho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#59",
+      "source_sha256": "279a479ee3edaf768f817b3fba9027f5acf8fd0bc067416174666e86eefb06e3",
+      "text": "Que força incrível. Sinto que aprendi{NEWLINE}muito nessa batalha.{SCROLL}Por acaso, aprendi há pouco um golpe{NEWLINE}novo. Como agradecimento pelo treino,{CLEAR}se quiser aprendê-lo, me procure{CLEAR}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#60",
+      "source_sha256": "84686b13ceb8581cfb609c1e23f6d2ffe8037e1d77051490b4752a0d21993aeb",
+      "text": "Cortador de Ar já vem com +1 na taxa de{NEWLINE}acerto crítico. Com o Alho-poró,{CLEAR}exclusivo do Farfetch’d, e a habilidade{CLEAR}Franco-Atirador, pode ser devastador{CLEAR}numa batalha de verdade. Quer que o{CLEAR}seu Pokémon aprenda?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#61",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#62",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#63",
+      "source_sha256": "30780f250f0f308fb4dc131a2359276088d4d5476a5819412a22ede79e4966f2",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Lâmina Solar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#64",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#65",
+      "source_sha256": "76f0a9c508f93dd8032ea8a9278b6e1a8d3f435e956f1b1883285b3da8a96049",
+      "text": "{VAR:0100:0} já sabe Lâmina Solar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#66",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#67",
+      "source_sha256": "61e0c63f8b89aec540f2eb616fdcdba58c294121ccd5d7cffcf64b9cdd293414",
+      "text": "{VAR:0101:0} aprendeu Lâmina Solar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#68",
+      "source_sha256": "3c33b9e72ce91d746c4f096af9657ad8571530d2d9d86aba55c9d614612611dd",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Lâmina Solar!{SCROLL}Se tiver outros Pokémon que queiram{NEWLINE}aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#69",
+      "source_sha256": "6237943bdd0c3226b680979e7c572bc17858dfc84eacb0370ba9705076132eda",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Lâmina Solar...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Lâmina Solar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#70",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#71",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0563#72",
+      "source_sha256": "e0aedb2c411e03ed84ce6cf3ce877c3b6b38e4eaaee117802dc136332650b646",
+      "text": "Desistir de ensinar Lâmina Solar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

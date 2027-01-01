@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 127,
+  "source_bank_sha256": "f2800796befcb13e1b60c089fddbd742fd95211d784a151ae33927ee831741f1",
+  "strings": [
+    {
+      "ref": "a027/0127#0",
+      "source_sha256": "c04c5ce3c9923ca02276a98988568458469473de17185498d7f63b5a8cfa36ee",
+      "text": "Veio treinar na Toca do Dragão, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#1",
+      "source_sha256": "4f7a88dde98a0d719aa5d74d53be4849220fd1345104f50d14928a3ea665a93e",
+      "text": "Alguém com a sua força pode muito bem{NEWLINE}encarar a prova do Ancião.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#2",
+      "source_sha256": "14eceafe77c3c3e2dcab450fc0dfd38cb0c79dc42beec3c7cb8e4423c9c83291",
+      "text": "Ah, então o título de Campeão é seu!{NEWLINE}Perdoe a minha falta de respeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#3",
+      "source_sha256": "93b848b3ad3e927668505683497f98e5e9e6cdd76f8994c48c59b801e9197c5f",
+      "text": "Aí dentro está Pulso do Dragão.{SCROLL}Pulso é uma espécie de... Ah, deixe{NEWLINE}para lá!{SCROLL}É uma energia incrível, e pronto! Se não{NEWLINE}quiser, não precisa levar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#4",
+      "source_sha256": "a0833b7466934dafc3d292a4ad4e520fa61a2f26c03da942f3771e2fd08260b7",
+      "text": "Ora... Não cabe na sua Mochila? Vou{NEWLINE}esperar no Ginásio. Se quiser, abra{CLEAR}espaço e me procure lá.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#5",
+      "source_sha256": "26eaa0779d6433a1e47c0b2e49a620e744d56ae0691a72beec7f88f093ce7aca",
+      "text": "O que foi? Se vai à Liga Pokémon, volte à{NEWLINE}Cidade de New Bark e atravesse a Rota{CLEAR}27 com Surfar.{SCROLL}Mas... você está com cara de quem ainda{NEWLINE}tem algo por fazer.{SCROLL}Ânimo! Seja o que for daqui em diante,{NEWLINE}se desistir, nunca vou perdoar!{SCROLL}Senão, coitada de mim, que perdi{NEWLINE}para você!{SCROLL}... ... ... ...Boa sorte!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#6",
+      "source_sha256": "e26ac4302a59cf91bb54236684f289eb06cea6fdf41a7a43f1aee424fe9f6c8f",
+      "text": "Santuário do Dragão{SCROLL}Aqui se cultua o Pokémon do tipo{NEWLINE}Dragão que, segundo a lenda, viveu na{CLEAR}Toca do Dragão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#7",
+      "source_sha256": "b6ecf987af0e98a79c25738765d67466ae0357dd4dd9b508886d113818ac5763",
+      "text": "{VAR:0103:1}: ... ... ... Ah, é {VAR:0103:0}...{SCROLL}Estou treinando os meus Pokémon aqui.{SCROLL}Achou estranho?{SCROLL}E daí? Do jeito que estão, eles não{NEWLINE}ganham de você mesmo.{SCROLL}E não quero forçá-los demais. Senão,{NEWLINE}não vou ser o Treinador mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#8",
+      "source_sha256": "0eb3ecc27a9f75a0e2205e3b8dc7f6f5d00cfdef081aabd093163b41dcf0a2ad",
+      "text": "{VAR:0103:1}: ... ... ...{SCROLL}Ai, ai... Não me atrapalhe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#9",
+      "source_sha256": "e2740d72a1803cd5766c42a1c637af6f63acbaa400e72e0262c3d14be0e51554",
+      "text": "Clair: Que tempo livre você tem,{NEWLINE}logo de manhã cedo!{SCROLL}Posso ser alguém para{NEWLINE}você conversar!{SCROLL}Se insistir muito, até troco números{NEWLINE}com você! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#10",
+      "source_sha256": "3143fa55daa37d5fd6e9ddb2241ccb0e710cae35076bf8948bd7bb5b9cdaadde",
+      "text": "{VAR:0103:0} registrou Clair no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#11",
+      "source_sha256": "7455928b5e6cd2c025c5759aa7da8bfa262c3967c2b47bc14d1898f5d57daf81",
+      "text": "Clair: Nas noites de sexta-feira, posso{NEWLINE}até batalhar com você. Se me pedir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#12",
+      "source_sha256": "7c8dd5e7385e10b79dfbd1c30388e8bd9893f252511181230b78eca78c83b9c0",
+      "text": "Clair: ... ... ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#13",
+      "source_sha256": "91b9255d0bc14d00bec8b59c0903026620519de8cae0b268af4b6ce544c95094",
+      "text": "Clair: Então quer mesmo trocar{NEWLINE}números comigo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#14",
+      "source_sha256": "ec296e8da309ff513e0e626468ba91dc306ce808a304e8b214d2c110424ef5a3",
+      "text": "{VAR:0103:1}: ...O que foi? Veio rir do{NEWLINE}meu treino?{SCROLL}Humpf! Vim até aqui para descobrir o{NEWLINE}segredo de ficar mais forte,{SCROLL}mas o Ancião faz mistério e não me{NEWLINE}conta nada...{SCROLL}Então estou treinando os meus Pokémon{NEWLINE}aqui mesmo...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#15",
+      "source_sha256": "e1b76d6cd8f721a6ed829362ad35df64d1be09a13169db1e087e95f5123fb8b6",
+      "text": "Lance: Oi, {VAR:0103:0}! E você é... o{NEWLINE}Executivo da Equipe Rocket, não é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#16",
+      "source_sha256": "e1b76d6cd8f721a6ed829362ad35df64d1be09a13169db1e087e95f5123fb8b6",
+      "text": "Lance: Oi, {VAR:0103:0}! E você é... o{NEWLINE}Executivo da Equipe Rocket, não é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#17",
+      "source_sha256": "a8a08291281b4db072ff9c8b0a7af1509d78959860d899a7489c0126b342ba7a",
+      "text": "{VAR:0103:1}: Você! Onde andou{NEWLINE}se escondendo?!{SCROLL}Desta vez vou derrotar você, sem{NEWLINE}falta. Venha decidir isso comigo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#18",
+      "source_sha256": "02bae61f4146c95b5be8838f7d0c3d61d4f7d2f89351601adac0241510d51846",
+      "text": "Lance: Ora, não fique tão zangado.{NEWLINE}Naquela hora eu estava com pressa e{CLEAR}acabei sendo injusto com você.{SCROLL}Mas... sou totalmente a favor de{NEWLINE}uma batalha!{SCROLL}Já sei!{SCROLL}Aproveitando a ocasião, que tal dois{NEWLINE}contra dois?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#19",
+      "source_sha256": "9257a2dcad9cd74740491e598563c353a56882c821020f9a57b029da3f4c6ed6",
+      "text": "{VAR:0103:1}: Humpf! Então por sua conta{NEWLINE}você não ganha de mim, não é...?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#20",
+      "source_sha256": "b6c660564abedb07868e9d6957004934f5624dd64cf3f83ed1d41ff1fb838523",
+      "text": "Lance: Ora, não diga isso. Dois contra{NEWLINE}dois também é bem divertido.{SCROLL}Pronto! {VAR:0103:0}, vamos formar dupla{NEWLINE}de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#21",
+      "source_sha256": "b6c660564abedb07868e9d6957004934f5624dd64cf3f83ed1d41ff1fb838523",
+      "text": "Lance: Ora, não diga isso. Dois contra{NEWLINE}dois também é bem divertido.{SCROLL}Pronto! {VAR:0103:0}, vamos formar dupla{NEWLINE}de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#22",
+      "source_sha256": "d4c672701b67dee9da4ded83c18c272dbee7f517493d3d6025aac76868ee1dda",
+      "text": "Clair: Então, você aí! Quer formar{NEWLINE}dupla comigo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#23",
+      "source_sha256": "2e9bdc57c7f9cfd95b3747f113521129d15c851e5da2da95f9eba863149d20fc",
+      "text": "{VAR:0103:1}: Está brincando!{SCROLL}Eu é que não vou formar dupla com{NEWLINE}alguém de roupa tão esquisita!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#24",
+      "source_sha256": "2e26d1a789652e8936c12ff67926fe1f4f780e49f1bcc9a1df140ee81634f03e",
+      "text": "{VAR:0103:0}! Venha para o meu lado! Vamos{NEWLINE}derrotar o Lance juntos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#25",
+      "source_sha256": "92bdeb05b6375bd29d497dcf47d5358f49e042018d3951ebbd363c2994bc8334",
+      "text": "Lance: Bem como eu pensava. A parceria{NEWLINE}de vocês é linda...{SCROLL}Não há nada de errado em buscar a{NEWLINE}força por conta própria e mirar{CLEAR}bem alto...{SCROLL}Mas a alegria das batalhas Pokémon não{NEWLINE}é só isso.{SCROLL}Ah, não dá para dizer com palavras.{NEWLINE}Você também já deve ter percebido.{SCROLL}Então, {VAR:0103:0}, até a próxima!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#26",
+      "source_sha256": "92bdeb05b6375bd29d497dcf47d5358f49e042018d3951ebbd363c2994bc8334",
+      "text": "Lance: Bem como eu pensava. A parceria{NEWLINE}de vocês é linda...{SCROLL}Não há nada de errado em buscar a{NEWLINE}força por conta própria e mirar{CLEAR}bem alto...{SCROLL}Mas a alegria das batalhas Pokémon não{NEWLINE}é só isso.{SCROLL}Ah, não dá para dizer com palavras.{NEWLINE}Você também já deve ter percebido.{SCROLL}Então, {VAR:0103:0}, até a próxima!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#27",
+      "source_sha256": "d8843b1010bfa1401e68658da87900383da420904f6e75296a4067353500d8b5",
+      "text": "Clair: Também vou indo.{SCROLL}...{VAR:0103:0}, foi divertido.{SCROLL}Com você também, seu convencido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#28",
+      "source_sha256": "921bbf9c25125e22ce3927e7739e0f4d967ab70504c51bc9ad6adee36f06e222",
+      "text": "{VAR:0103:1}: {VAR:0103:0}...{SCROLL}Pelo visto, as coisas não vão bem{NEWLINE}para mim.{SCROLL}Mas não! Não desisti de derrotar você!{SCROLL}Vou deixar estes Pokémon mais fortes. E{NEWLINE}aí o meu... o meu coração também vai{CLEAR}ficar mais forte. E vou aparecer de{CLEAR}novo na sua frente...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#29",
+      "source_sha256": "37d97e39c421f016695e8147815902d345049f3b0149dc8209fe7c3ca554b666",
+      "text": "Clair: Ora, {VAR:0103:1}, também veio{NEWLINE}treinar na Toca do Dragão? Por{CLEAR}acaso, também estou treinando aqui.{CLEAR}Quer tirar uma foto comigo para{CLEAR}lembrar esta coincidência? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#30",
+      "source_sha256": "0c566cba5e7fa1df1d0d6085cdfc92e7826416a402121364217280cc23d741f9",
+      "text": "Clair: Pronto, lá vai!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#31",
+      "source_sha256": "0e9ce97d09b46dcc51221e889e4395dc4f0f5ad5f28c8ebdb2783900eb2b8395",
+      "text": "Clair: Só podia ser eu. Saí muito bem{NEWLINE}na foto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#32",
+      "source_sha256": "89e26632bec73e0797ad64ed8be10db90e4919fc65330b3834c924f32513dc7a",
+      "text": "Clair: Ah, é? Que pena!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#33",
+      "source_sha256": "d7bf3a9606166c4466a691cce529e3a8979fe59d852b8d7efc10f9325082ccfd",
+      "text": "Parece que o seu Álbum de Fotos{NEWLINE}está cheio.{SCROLL}Organize as fotos do Álbum em um PC.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#34",
+      "source_sha256": "ac1efad8c4b1bf3f3230b27dda74701f0aff4a7bd5c5de7e68ccd3809bc8aa30",
+      "text": "Olá, boas-vindas à Toca do Dragão. Sou{NEWLINE}parceiro de treino e ajudo a aumentar{CLEAR}os PE de PS dos Pokémon.{SCROLL}Se me der 1 Fruta Sitrus, treino{NEWLINE}com você.{SCROLL}E aí, quer treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#35",
+      "source_sha256": "871e3d15cd12eac3fe7e4af1c7fb817177e7f44d39a191e3946dbd444bd017d9",
+      "text": "Os meus Pokémon não têm nível muito{NEWLINE}alto, então pode lutar à vontade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#36",
+      "source_sha256": "0ce4532ce1e294b4e1d31c14e53c94337d0c8c8547b41624907a65c487fad084",
+      "text": "Você não tem uma Fruta Sitrus. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#37",
+      "source_sha256": "6a8bbfdf561fafed123490d646ca8082c4f5befd34df57dbc426162ece45da43",
+      "text": "Olá, boas-vindas à Toca do Dragão. Sou{NEWLINE}parceiro de treino e ajudo a aumentar{CLEAR}os PE de Velocidade dos Pokémon.{SCROLL}Se me der 1 Fruta Cheri, treino{NEWLINE}com você.{SCROLL}E aí, quer treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#38",
+      "source_sha256": "ff851d4ca78e85fcbd1919454e0f7f70f8f9acd76fc2cca3e329f4dbdd9ddfbd",
+      "text": "Você não tem uma Fruta Cheri. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#39",
+      "source_sha256": "157d118b48906e9ce9f3dd3445cc7841e274308d21eef2971ce747f023ee7de0",
+      "text": "Nidorina: Niiii-do!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#40",
+      "source_sha256": "b0203a178126563c88807ba003b068c1669f6d37314e0a980dbd5b6ebed64d9f",
+      "text": "Golbat: Goooo-ba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#41",
+      "source_sha256": "466c344e3420f2e359ba7443057b1c54c5e36ccdb632f47f4cc215225537a3d6",
+      "text": "Cuido da limpeza do santuário.{NEWLINE}Enquanto limpo, às vezes acho escamas{CLEAR}que caíram dos Pokémon. Se precisar,{CLEAR}vendo baratinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#42",
+      "source_sha256": "dd3bf96781babb33d86134e245529dd6c65a6370415dac9b20806cff44760e8b",
+      "text": "Escama de Dragão $2500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#43",
+      "source_sha256": "c0d71e880bd347c1260c0d9af2db078e68b01afdd5b1579adccec9188d9f634a",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#44",
+      "source_sha256": "6a84fe51d38a002860f808d6dc406a7d39585840b247c2023ae91b14261c1252",
+      "text": "Se precisar, é só me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#45",
+      "source_sha256": "18f1dae7ee6b685e0aea0397d2cca3ebebdb9d7745ea7045ecfa815daa661fb4",
+      "text": "Você não tem dinheiro suficiente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#46",
+      "source_sha256": "00c26e488463085f1abaf200989601d0afebb9cbc8b92ddf56ce60069488dc9c",
+      "text": "Aqui está a sua Escama de Dragão.{NEWLINE}Guarde bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#47",
+      "source_sha256": "19ed32da724ddfa6837f8adb46395dad7f6ce9212e3d94ff58d2c3d8b2e4829e",
+      "text": "Cuido da limpeza do santuário. Enquanto{NEWLINE}limpo, às vezes acho escamas que caíram{CLEAR}dos Pokémon.{SCROLL}Se precisar de uma Escama de{NEWLINE}Dragão, vendo baratinho quando{CLEAR}achar a próxima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0127#48",
+      "source_sha256": "b43f2536efd16c5207699b4c3284faeef8bd88455cb086be0d99cb5eaa28fa0c",
+      "text": "Viu aquele redemoinho enorme lá na{NEWLINE}frente? Para chegar ao Santuário do{CLEAR}Dragão, é preciso passar por ele.{SCROLL}Para isso serve o golpe Redemoinho. Se{NEWLINE}os seus Pokémon ainda não o conhecem,{SCROLL}vá à Cidade de Olivine. Dizem que{NEWLINE}lá há um rapaz de óculos com a MT{CLEAR}de Redemoinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 566,
+  "source_bank_sha256": "ea5f02505ef1c9fa5868ea10d67de88c1c8ccc3d85cf820cb20d4f8bcfb340a1",
+  "strings": [
+    {
+      "ref": "a027/0566#0",
+      "source_sha256": "94ef90d6d64b6716f13fba6e01b441d60997e937069d229027b37dc677306985",
+      "text": "Chuck: Uoooh! É você! A água me{NEWLINE}distraiu, e nem vi que havia alguém na{CLEAR}minha frente.{SCROLL}Treinar debaixo da cachoeira para{NEWLINE}aprimorar a luta é um método{CLEAR}passado de geração em geração no{CLEAR}Ginásio de Cianwood.{SCROLL}E então, que tal uma batalha de treino{NEWLINE}comigo debaixo desta cachoeira?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#1",
+      "source_sha256": "010185d4c3ddbbc5552aa1eb06ded5ae1f3a09c692e6796a5d4ff2fb8ee77334",
+      "text": "Chuck: Urgh! ... ... ...{SCROLL}Uryaaa!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#2",
+      "source_sha256": "84dd3a9c1dc8555111e88e57a50f9c9d096686ba80c1fa80112fd866bd762949",
+      "text": "E então? Ficou com medo?!{SCROLL}O quê? Não tem nada a ver com Pokémon?{NEWLINE}Pois é verdade! Então, vamos batalhar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#3",
+      "source_sha256": "af4d63c0928474a046a5b5182203a5ffa082e42fcf33ae0006719b08ed614ef0",
+      "text": "Chuck: O título de Campeão é{NEWLINE}merecido! Nem num confronto puro do{CLEAR}tipo Lutador, corpo a corpo,{CLEAR}consigo vencer.{SCROLL}Você merece de verdade esta Insígnia{NEWLINE}da Tempestade. Tome!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#4",
+      "source_sha256": "95a51bda0315e32c567bf1ed005654de98cfe78286cfac91e83bd2f1811158c7",
+      "text": "{VAR:0103:0} recebeu a Insígnia da{NEWLINE}Tempestade de Chuck!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#5",
+      "source_sha256": "78e7ebff3fb0b2f68b5bc551d80e5c183e22f019fd905401afe78ef2b5b3fa86",
+      "text": "Chuck: Para comemorar a Insígnia da{NEWLINE}Tempestade, aceite isto também.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#6",
+      "source_sha256": "415d6eba1ae0a8fef2ef9ed6eb02b50446bf5465fd7e2330ac0747739c994c6a",
+      "text": "Chuck: Anote também o meu telefone,{NEWLINE}para a gente manter contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#7",
+      "source_sha256": "d8e569c224a6021ab59d64d62370005805ab451c7da822b426ed35bcd3c96a70",
+      "text": "Hmm, a sua Mochila está cheia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#8",
+      "source_sha256": "ce2d09b8749988d11461e4591ff328e36c4350148de245bd59e9adbc174edeee",
+      "text": "Chuck: Uá-ha-ha! Que alegria! Mas{NEWLINE}derrota é derrota. A partir de hoje,{CLEAR}treino especial 24 horas por dia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#9",
+      "source_sha256": "ea1fe2a9b375cc9cb61d586c3961f5b78a4d933b144018fa91a76b7acc832f86",
+      "text": "O treino é tão intenso que ele nem{NEWLINE}nota você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#10",
+      "source_sha256": "a69edc7b84217944ecaf1d7579d46645fa97a946f409f9f8cdc761f5a85d172a",
+      "text": "Há uma manivela enorme aqui.{NEWLINE}Quer girá-la? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#11",
+      "source_sha256": "94ac38b3e64a69ab70902030e78c1ae0a0c8c1a654ed24f27a07db44326bddea",
+      "text": "{VAR:0103:0} girou a manivela com toda{NEWLINE}a força!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#12",
+      "source_sha256": "18e591dff052d226eeca3d291561b3dfbfd86862ceaeee4e3bc98a61ced5d2e2",
+      "text": "Não gira mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#13",
+      "source_sha256": "6230854da8f2b388017e3346961917d4fe8b18671c1f5490c87041d12ba6fb78",
+      "text": "Ginásio Pokémon da Cidade de Cianwood",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#14",
+      "source_sha256": "bd819e392438f4ba7bdce6c006af93063c6693131f28c294ef343bb2f422e40f",
+      "text": "Ginásio Pokémon da Cidade de Cianwood{SCROLL}Líder: Chuck Treinadores{NEWLINE}aprovados: {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#15",
+      "source_sha256": "50260cc2f809733a066b8af4e33e6dc38c5c90ac6b66ec46ef044ca6587a2d5e",
+      "text": "Gold: Ídolo, o Líder Chuck levou o{NEWLINE}pessoal do Ginásio para treinar na{CLEAR}caverna a oeste da Cidade de Cianwood.{SCROLL}Pelo visto, só dá para desafiar o Ginásio{NEWLINE}quando ele voltar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#16",
+      "source_sha256": "cbc58d867c01c60536441b3fbdd28bfce8d109858a68b6e96416c2b471761359",
+      "text": "Exbo: Tyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#17",
+      "source_sha256": "ca34aa4f0136ab3d6b61eb66289b9b217b08b34154d07691877d958093a2b0ad",
+      "text": "Claro, vamos treinar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#18",
+      "source_sha256": "6d0a16ea98d4b1316ce2d2a6f3e1c17182779194e3cf745ae1ceb9834d495273",
+      "text": "Vim pela Insígnia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#19",
+      "source_sha256": "ccecd13e70423221db18e723fdf8a784e24b142ed88b2f6ccdb2071aa0eb259a",
+      "text": "Melhor não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#20",
+      "source_sha256": "6251d4e2b1737c685a77127f02bf293d9983273288fd55942d70e48e81394896",
+      "text": "Chuck: Se quiser treinar, me procure{NEWLINE}quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#21",
+      "source_sha256": "98e7bd282e7ceb02bfe1b2b52ec7d6a7aaa3db4f5d38170e4bca78818965e282",
+      "text": "Chuck: Vamos de Batalha Individual ou{NEWLINE}em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#22",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#23",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#24",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#25",
+      "source_sha256": "78ba24a00d9f237676e423841fd0e6f67926ff26afdd079fb01272a41ce54934",
+      "text": "Chuck: Uá-ha-ha! O meu espírito de luta{NEWLINE}está pegando fogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#26",
+      "source_sha256": "18e09572cc1dd56da95b12e5e877a3c29f180c774fa34da6284f5d3250696867",
+      "text": "Chuck: Você só trouxe um Pokémon.{NEWLINE}Assim não dá para fazer uma Batalha{CLEAR}em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#27",
+      "source_sha256": "02033e63d9168e36f3c198fb4d0006546dd30ec5361d1d36aef4cdeadced835a",
+      "text": "Chuck: Oh? Já tem o título de Campeão e{NEWLINE}ainda viaja por aí juntando Insígnias?{CLEAR}Essa persistência também deve ser um{CLEAR}motivo da sua força!{SCROLL}Mas, mesmo que já tenha me vencido uma{NEWLINE}vez, não posso entregar assim a{CLEAR}Insígnia do Ginásio de Cianwood.{SCROLL}Além disso, para alguém com a sua força,{NEWLINE}um desafio com as regras normais não{CLEAR}teria graça.{SCROLL}Chuck: Traga no máximo 4 Pokémon do{NEWLINE}tipo Lutador e me enfrente numa Batalha{CLEAR}em Dupla de 4 contra 4.{SCROLL}Se me vencer nessas condições, entrego{NEWLINE}a Insígnia da Tempestade.{SCROLL}Chuck: Aceita o desafio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#28",
+      "source_sha256": "112e73ceb2e05f86812764c89add20ef1ce532787f41a72d6cbe13ec7d7bccd7",
+      "text": "Chuck: Quando estiver tudo pronto, é{NEWLINE}só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#29",
+      "source_sha256": "3543f6c4fb1c5af75405a76b95abbe1ba154436243642e605843369e4b45ae2d",
+      "text": "Chuck: O desafio é uma Batalha em Dupla.{NEWLINE}Você não trouxe Pokémon suficientes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#30",
+      "source_sha256": "5976dc285f70e8edd32bac2d107fe9514b482e6ea6d7421ed64f532f7ebd763b",
+      "text": "Chuck: A regra é usar no máximo 4{NEWLINE}Pokémon. Você trouxe demais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#31",
+      "source_sha256": "70347e967a7858c9e140e494e1519fb836db7db9e7f69f6c24689f78abbbd4cd",
+      "text": "Chuck: Este desafio só aceita Pokémon{NEWLINE}do tipo Lutador. Organize os Pokémon{CLEAR}que está levando e volte depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#32",
+      "source_sha256": "21a63b28342fa2f5b2176c02936d92a1a3247b4a84de6f1f980dfe92eeeebc3a",
+      "text": "Chuck: Muito bem! Agora vou ver se{NEWLINE}consigo derrotar o Campeão naquilo que{CLEAR}faço de melhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#33",
+      "source_sha256": "e527f77bc5010642938248c865da779035b100277f1bb729d62e92613a40e78d",
+      "text": "{VAR:0103:0} registrou o número de Chuck{NEWLINE}no telefone.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#34",
+      "source_sha256": "f880d2695f8fc9c574044f753953ea0fd6ad2ee1bfd1a4e696d9f2aa084de4be",
+      "text": "Chuck: Depois das nossas batalhas, vi{NEWLINE}que o nosso método de treino ainda tem{CLEAR}muito a melhorar.{SCROLL}Vou usar o que aprendi com você para{NEWLINE}levar os alunos do Ginásio de Cianwood a{CLEAR}novos avanços.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#35",
+      "source_sha256": "d0f1f312f366838183192cc634bfea6ed6394e2eb874e36558d876a6ca8f27f5",
+      "text": "Chuck: Uoooh! É você! Quer fazer uma{NEWLINE}batalha de treino comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#36",
+      "source_sha256": "d661f7a9a104058122875bed7653f6c17877e159e826fa00373d7a21f80f466c",
+      "text": "Quando lutamos lá na caverna, senti na{NEWLINE}pele a sua força.{SCROLL}De agora em diante, a minha meta é você,{NEWLINE}e vou treinar sem parar para melhorar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#37",
+      "source_sha256": "3a0e0146ded7eed0df5eeca6695e5adb2281a216fa96e752e6e153b07a827836",
+      "text": "Só depois, quando os meus colegas mais{NEWLINE}novos contaram, eu soube do seu título{CLEAR}de Campeão.{SCROLL}Lutar com alguém tão importante me{NEWLINE}ensinou muita coisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#38",
+      "source_sha256": "72c61ce3800459ed1780a1a6b5a58e59cb76df417f5ca325ad2ee909cd3a61dd",
+      "text": "Treino para ser um mestre dos Pokémon{NEWLINE}do tipo Lutador. Pode batalhar comigo e{CLEAR}me dar umas dicas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#39",
+      "source_sha256": "6be3941db7a7ffeaa4f370657104a44c9958dac3cb55ee34155af2e05cee0304",
+      "text": "Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#40",
+      "source_sha256": "032dc5bfe4b184f9f85434e1d19c62312a3ce22e53cde1fef929f508fb8ecf98",
+      "text": "Vou observar tudo e aprender o máximo{NEWLINE}nesta batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#41",
+      "source_sha256": "cb9f9cb05a2b8b16bdb1d6b372ea04241fc48ca0cc173da2f7efbbd5243619cf",
+      "text": "Aprendi muito na nossa batalha.{NEWLINE}Obrigado pela lição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#42",
+      "source_sha256": "e7018b7d072da5ad2ec5eff0758514d5d2d13da4526e2103b049086aef9a2ac1",
+      "text": "Posso não ser bom de defesa, mas os{NEWLINE}meus ataques ferozes não perdem para{CLEAR}ninguém, nem para o Campeão.{SCROLL}Se não acredita, batalhe comigo e veja.{SCROLL}Batalhar com ele?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#43",
+      "source_sha256": "7615bfc38faa0563618108d4a0b761d34da29f0ed08bc0be85c75bde961e3106",
+      "text": "Quer dizer que até o Campeão reconhece{NEWLINE}o meu poder de ataque!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#44",
+      "source_sha256": "d949bb9daac62cb36eea53df607c5020e53123d7b5a496fa05cae4e845a66966",
+      "text": "Ora, ora, ora, ora! Aí vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#45",
+      "source_sha256": "5fee3b550408fa977d27be463dafda2d9dc6546f39b2a01b51842701981ee390",
+      "text": "Perto dos seus ataques, os meus são{NEWLINE}uma piada...!{SCROLL}Fui convencido demais. De agora{NEWLINE}em diante, vou me acalmar e{CLEAR}treinar direito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#46",
+      "source_sha256": "7e1adf49c9f0cda8d0db9e1df14e667eaf30b4588440a677bc41d19b50f38972",
+      "text": "Hitmontop: Hiii-mon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#47",
+      "source_sha256": "c6283ad938bec9f3735afb528e84f688b06679d56510c399dfba1cd8e06e0bc1",
+      "text": "Primeape: Priii-me!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#48",
+      "source_sha256": "59c6b1b5b1da324464580d97e44f70905d7460fe1701f873c565f9bc3b7430d2",
+      "text": "Quem é de fora acha que o Líder Chuck é{NEWLINE}só um grandalhão cheio de força bruta.{SCROLL}Mas, na verdade, ele estuda os métodos{NEWLINE}de treino nos mínimos detalhes. Não é{CLEAR}nenhum brutamontes que sai fazendo{CLEAR}tudo na marra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#49",
+      "source_sha256": "b29eea7c0fc88d5297571f8e3fe2ad63c731ac98fb6599db0f2cfd3eba79677c",
+      "text": "O meu marido vive se machucando no{NEWLINE}treino, por isso fiz questão de que o{CLEAR}meu Pokémon aprendesse Sino Curativo.{SCROLL}Se você ganhar a Insígnia da{NEWLINE}Tempestade do meu marido, posso{CLEAR}ensinar Sino Curativo ao seu Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#50",
+      "source_sha256": "2f9b3b017f509d9e933ffc76b5f705e8ce8fd79ab076a8be3394a612a802404f",
+      "text": "Você já ganhou a Insígnia da{NEWLINE}Tempestade! Então posso ensinar Sino{CLEAR}Curativo ao seu Pokémon.{SCROLL}Algum deles quer aprender?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#51",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#52",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#53",
+      "source_sha256": "449b6e65a21694bd0d87d08bb42774e23690d39dd6d04371cb559d8d71a55767",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Sino Curativo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#54",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#55",
+      "source_sha256": "06afa8037f0b3aa39a98f9464565d4574ee0cc856bf6e96df7049532212c6b74",
+      "text": "{VAR:0100:0} já sabe Sino Curativo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#56",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#57",
+      "source_sha256": "f4a2356a6384f24f1bf9fe5b528d9cb510daa5b03848b41b9c3d28258c4bc76e",
+      "text": "{VAR:0101:0} aprendeu Sino Curativo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#58",
+      "source_sha256": "cf126388b620e9829df43b9c61e216f2bafb3e82059fb618644bc60177ee3945",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Sino Curativo!{SCROLL}Use bem Sino Curativo para manter os{NEWLINE}seus Pokémon sempre saudáveis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#59",
+      "source_sha256": "6fc3a7201a05dd8e3e3acc898d1813e0925a07dd2660ea7c65869f953c2d8aaa",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Sino Curativo...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Sino Curativo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#60",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#61",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#62",
+      "source_sha256": "519116d7655571f9130a656e4b49a1d4dee7022cb1fd1c5d8c3e0d7bd1f29d1a",
+      "text": "Desistir de ensinar Sino Curativo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0566#63",
+      "source_sha256": "13b8267c3401bffdcd4e0a5911118c1c2e9f4e4a4bcc6c3aa4eec2a4c028d84a",
+      "text": "O meu marido, o Chuck, levou os alunos{NEWLINE}para treinar na caverna a oeste da{CLEAR}Cidade de Cianwood. Desculpe, mas agora{CLEAR}não dá para desafiar o Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

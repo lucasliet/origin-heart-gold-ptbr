@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 265,
+  "source_bank_sha256": "aff451365bf1d24ad77ad32f7abc74594088823bfcb49eedc0323879aceba159",
+  "strings": [
+    {
+      "ref": "a027/0265#0",
+      "source_sha256": "3b544e3938f2c93e5de8c13f43c9c32b158ec9c1a4bf2480a8ea9dcc57e98638",
+      "text": "Olá! Aqui você pode usar Frutas para{NEWLINE}fazer Poffins!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#1",
+      "source_sha256": "5cc70ddfc9e2d973a578f324b45615affd3cf3cd27ad7cc085b987ed230276eb",
+      "text": "Vai cozinhar por conta própria ou com{NEWLINE}todo mundo? Escolha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#2",
+      "source_sha256": "3a3887ac7d92fbbd6cde7a6dc418ed6befe5c1c3e97c31fe23bb68ec0bb85c4b",
+      "text": "Iniciando a Comunicação Sem Fio DS.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#3",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#4",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#5",
+      "source_sha256": "b1a59fb5d9f2cfabf36114c592f43ad26e52311118dab6594566ea5cffac479b",
+      "text": "Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#6",
+      "source_sha256": "d1b2ab591c8297e9888d351d10567ea4369d80b4175710f287c5b265d198690e",
+      "text": "Você não tem Frutas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#7",
+      "source_sha256": "2c2074b34ca5f07af490b3f247a5db636503eebc66ea82c8d314549ec7aad9c8",
+      "text": "A sua Caixa de Poffins está cheia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#8",
+      "source_sha256": "8d944af640de8e81312df3adcff9831251d5a51fce65c0db012ccfe638581385",
+      "text": "Não dá para cozinhar com Frutas sem{NEWLINE}uma Caixa de Poffins.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#9",
+      "source_sha256": "7b018a1765e3d46cc387063a9b82ac044ac2db42a6e61f57d3939cf86d5ce32d",
+      "text": "INDIVIDUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#10",
+      "source_sha256": "6a55e761ed4171b31394d06daf36fa4091164b8f05e25f81ad19172d28341310",
+      "text": "EM GRUPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#11",
+      "source_sha256": "652834d520ebf0ac7b32977f9f24012fa856f72a5f595b32a3edfb3e94c858fe",
+      "text": "EXPLICAÇÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#12",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#13",
+      "source_sha256": "e91d97e86a06ce683558d718755320428f92a908952342a4111204c65dff067c",
+      "text": "Conversem e decidam quem vai liderar{NEWLINE}desta vez.{SCROLL}Os outros devem escolher a opção de{NEWLINE}entrar no grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#14",
+      "source_sha256": "7e979147a7a39212a6f3e2cb0cbf1706aa056d4ca184c540889dbbc18b7211a5",
+      "text": "ENTRAR NO GRUPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#15",
+      "source_sha256": "b6b4231429c5f01b54013ff2c98b58084531dafc6847a8980599d17b2600b864",
+      "text": "SER O LÍDER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#16",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#17",
+      "source_sha256": "bfe59f55acc84aa3dae3fbe39ea47065d12a5c9c3526b27b32987bd28572fc9d",
+      "text": "Quando todos chegarem:{NEWLINE}Botão A: Começar{CLEAR}Botão B: Sair",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#18",
+      "source_sha256": "da247a96124bc753e61fb3e0346e4dad6f27b667c1aa5ae9b9fc2e7aae2e8c3d",
+      "text": "Alguém está procurando membros.{NEWLINE}Entrar no grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#19",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#20",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#21",
+      "source_sha256": "21e9e5aa818ad05a7b07f84f56089ad85fee0a93638edb1378a8cb3acbc09890",
+      "text": "Aceitar este membro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#22",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#23",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#24",
+      "source_sha256": "99b715b46d7ef319eaf8ae74ed7f7178462aa187e7289d66bc5199e0cff3ee72",
+      "text": "Parar de cozinhar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#25",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#26",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#27",
+      "source_sha256": "57064f39af0fb604796e94ecdaa77a96f55a31e1b9c98a166069abffdac470c0",
+      "text": "Escolha amigos para cozinhar com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#28",
+      "source_sha256": "5b53bbe0df80421d3d89eabbac27f3e441ee53c962247224ed81be030e7babc1",
+      "text": "Aguardando a resposta de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#29",
+      "source_sha256": "c0d32ef003c23741a82243d59af09cedbb40f7aa8e84c30465984f0f76cf5855",
+      "text": "Os outros membros estão esperando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#30",
+      "source_sha256": "ae85f8e96b50a9b44dad9a4bf464721f177c9bdc49cd6db337f3887ef67d00e5",
+      "text": "Alguém não pode participar.{SCROLL}Comecem de novo desde o início.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#31",
+      "source_sha256": "00137af4ff7d5e8ed18a16a2ec35d61a745c5327678a869266cafdbd9df055a8",
+      "text": "Muito bem! Escolha na Mochila uma Fruta{NEWLINE}para cozinhar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#32",
+      "source_sha256": "1ef536cc8cb76e8a6b27f65dd9b4d792a95497fc3d7048f84b8ea932e5da65c1",
+      "text": "Ponha na panela as Frutas que quer{NEWLINE}misturar e mexa tudo!{SCROLL}Uma seta mostra para que lado mexer.{NEWLINE}Mexa nessa direção!{SCROLL}Se mexer devagar demais, vai queimar!{SCROLL}Se mexer rápido demais, a massa vai{NEWLINE}derramar, então cuidado!{SCROLL}Fazendo direitinho, os Poffins{NEWLINE}ficam deliciosos!{SCROLL}Até quatro pessoas podem{NEWLINE}cozinhar juntas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#33",
+      "source_sha256": "8f41aa7f30e3a38e049d3eb0d54d7629e69b3b765d81a31c6d9372fb34818c01",
+      "text": "Venha aqui se quiser cozinhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#34",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0265#35",
+      "source_sha256": "243e5975970d3c73c1b0963f82a60b2535cf121907caf38b0aa8e507c5245f2e",
+      "text": "ID {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

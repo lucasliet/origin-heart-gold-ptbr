@@ -1,0 +1,1401 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 541,
+  "source_bank_sha256": "42fb6a9f91467d32cf9406dda3ca11757df198464c3f48cefaeeada88cb0b5bd",
+  "strings": [
+    {
+      "ref": "a027/0541#0",
+      "source_sha256": "b78db90f95d23e1b2f9882bb70e30e46a351a2f6083b044554f0e456fc8a5afd",
+      "text": "Sabrina: Finalmente você{NEWLINE}chegou, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#1",
+      "source_sha256": "c2784a7cb7613b4a9413460ca35cdff9dd6650498d5d9ccaac83ffef322ad380",
+      "text": "{VAR:0103:0}: Sabrina? O que você está{NEWLINE}fazendo aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#2",
+      "source_sha256": "5f38d4ae5dbc0726323b255f5add6744d9d7596e2d431480da03172137e344b9",
+      "text": "Sabrina: O Presidente recebeu um{NEWLINE}relatório do Professor Carvalho.{SCROLL}Um Pokémon muito poderoso feriu você, e{NEWLINE}é preciso eliminar a energia psíquica que{CLEAR}restou no seu corpo.{SCROLL}Por isso, ele me encarregou de vir{NEWLINE}ajudar na sua reabilitação.{SCROLL}Sabrina: Deixei de lado os deveres do{NEWLINE}Ginásio só para vir aqui.{SCROLL}Então trate de se recuperar{NEWLINE}logo. Entendido?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#3",
+      "source_sha256": "72eda5b437ce2c47535d2b83b87bb527c7b7d7e54786a50955dbcd87d7e695fa",
+      "text": "Sabrina: O Presidente recebeu um{NEWLINE}relatório do Professor Carvalho.{SCROLL}Um Pokémon muito poderoso feriu você, e{NEWLINE}é preciso eliminar a energia psíquica que{CLEAR}restou no seu corpo.{SCROLL}Por isso, ele me encarregou de vir{NEWLINE}ajudar na sua reabilitação.{SCROLL}Sabrina: O título da Liga é seu, e da{NEWLINE}sua saúde depende a segurança da{CLEAR}região inteira.{SCROLL}Portanto, não relaxe na reabilitação{NEWLINE}que vem pela frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#4",
+      "source_sha256": "4a9ac26e1ea72972c69e4886a6bf7b061c29f156ffa5af1e7adf2566cfd9d9c2",
+      "text": "{VAR:0103:0}: Claro.{SCROLL}Não quero que esta energia esquisita me{NEWLINE}deixe com tontura o tempo todo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#5",
+      "source_sha256": "555ef6ecbcb98b64475566bf035a503a3474daf5fee3f2e4590ccaab9572f717",
+      "text": "Sabrina: Ótimo.{SCROLL}Então vou usar os meus poderes{NEWLINE}psíquicos para examinar a energia que{CLEAR}restou no seu corpo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#6",
+      "source_sha256": "29b34e30d386ad448e11dad275252b96f967a29b40a57ad8bdf1b4b2d1060151",
+      "text": "Sabrina: A energia dentro de você é{NEWLINE}muito incomum.{SCROLL}Não foi um Pokémon qualquer que{NEWLINE}feriu você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#7",
+      "source_sha256": "b1f00d27d5de13f2e5dbee4295a2726a9ea52a4b94c7753e679c8d14d82946a8",
+      "text": "{VAR:0103:0}: É verdade. O Pokémon que me{NEWLINE}feriu se chama Mewtwo.{SCROLL}Foi criado pela Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#8",
+      "source_sha256": "43154c8b4bdb8bb01b7db3081eb1c2cc6787b90b9d181a995cf69523e2cf6672",
+      "text": "Sabrina: Hum... É mais grave do que{NEWLINE}eu pensava.{SCROLL}Para se curar por completo, você{NEWLINE}vai seguir o meu programa pelos{CLEAR}próximos meses.{SCROLL}Entendido?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#9",
+      "source_sha256": "05553b171b1213ba9d7bb2f33a569bf6588cef0e3aa473d5a87e9a966d8c1603",
+      "text": "Sabrina: Hum... É mais grave do que{NEWLINE}eu pensava.{SCROLL}Para se curar por completo, siga o{NEWLINE}meu programa pelos próximos meses,{CLEAR}por favor.{SCROLL}Está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#10",
+      "source_sha256": "fd1265649dbc08ab406c9aaaa439b822e5bd70338f75cd84a44f3664844c42c6",
+      "text": "{VAR:0103:0}: Tá bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#11",
+      "source_sha256": "a7576553b11bba32889338446134f29da4a9256def08e07ddb513ffb4e5f4539",
+      "text": "Sabrina: Em poucas palavras, o{NEWLINE}plano de reabilitação que fiz para{CLEAR}você é bastante exercício e{CLEAR}bastante descanso.{SCROLL}De tempos em tempos, vou chamar alguém{NEWLINE}para batalhar com você.{SCROLL}Dê tudo de si para vencer.{SCROLL}Depois, recupere as forças nas fontes{NEWLINE}termais do Monte Silver.{SCROLL}Com a ajuda da terra e da água do{NEWLINE}Monte Silver, alguns meses nesse ciclo{CLEAR}devem limpar a energia que restou no{CLEAR}seu corpo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#12",
+      "source_sha256": "ec35da813cf421424aa2fe3c90fd1418b240bac1b4a46153c499ca811f911331",
+      "text": "{VAR:0103:0}: Entendi. E quem vou{NEWLINE}enfrentar primeiro...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#13",
+      "source_sha256": "3af5b24da79291415310736996bce76229a5b9eea8d97f8ef92a9ed1b8fdcc34",
+      "text": "Sabrina: Não há pressa para treinar.{SCROLL}Você acabou de chegar, então primeiro{NEWLINE}se acostume com o lugar.{SCROLL}Há um rádio neste quarto.{SCROLL}Se quiser saber o que acontece lá{NEWLINE}fora, ouça-o.{SCROLL}A fonte termal lá fora vai restaurar as{NEWLINE}suas forças.{SCROLL}Quando o treino cansar você, vá até lá{NEWLINE}e descanse.{SCROLL}Sabrina: A primeira coisa a fazer agora{NEWLINE}é passar um tempo na fonte termal.{SCROLL}Deixe o seu corpo se adaptar à terra e{NEWLINE}à água do Monte Silver.{SCROLL}Depois começamos o treino.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#14",
+      "source_sha256": "8500345f6cd7ad3e5cf101bae1ac2f38178c6b22113177136177621da0a5140f",
+      "text": "Sabrina: Você ainda não experimentou a{NEWLINE}fonte termal lá fora, não é?{SCROLL}No seu estado, é melhor passar um{NEWLINE}tempo lá primeiro.{SCROLL}Deixe a água corrente purificar a{NEWLINE}energia dentro de você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#15",
+      "source_sha256": "965cee0b46455079960c38f4efe8312d2e947f7d0aec285bb5c43be98864c53a",
+      "text": "Sabrina: Vejo que já foi à fonte termal.{SCROLL}Então vamos começar a primeira rodada{NEWLINE}do treino.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#16",
+      "source_sha256": "492c19422181eb3a4b775a004ea97b6b7f962116503827aa01c3ed6ec0c90f2b",
+      "text": "Sabrina: Depois do treino, vá para a{NEWLINE}fonte termal como mandei.{SCROLL}Nada de preguiça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#17",
+      "source_sha256": "8f639d9c96aef585a27d552218819bfb9f8f4c61c25e2d6e2e154b3cb99c6d46",
+      "text": "Sabrina: Vejo que agora entende o{NEWLINE}efeito da água da fonte.{SCROLL}De agora em diante, depois de cada{NEWLINE}treino aqui, você vai passar alguns dias{CLEAR}na fonte sem reclamar.{SCROLL}Ficou claro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#18",
+      "source_sha256": "7355da2ccfe4fc5c4c2b8066bbff5794a3642b099adae6edc5094b4acce202d9",
+      "text": "Sabrina: Vejo que agora entende o{NEWLINE}efeito da água da fonte.{SCROLL}De agora em diante, depois de cada{NEWLINE}treino aqui, passe alguns dias na fonte{CLEAR}direitinho, está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#19",
+      "source_sha256": "3cb83f215c003b0499acd45b48fd73fce9c909918adfd7ade2f9e940df04fcfd",
+      "text": "Brock: Ufa, como neva neste{NEWLINE}Monte Silver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#20",
+      "source_sha256": "777f03c06bfd93b8c5fe609c4ce7420bdcf858a984184e987b7eb706aa027e62",
+      "text": "{VAR:0103:0}: Brock, o que você está{NEWLINE}fazendo tão longe de casa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#21",
+      "source_sha256": "eabf8fec3d4fc8a02f0ba464b6db923e91879ee2d59f466fb9505203d335ba78",
+      "text": "Sabrina: Isso mesmo.{SCROLL}O Líder Brock é o primeiro oponente que{NEWLINE}arranjei para você.{SCROLL}Batalhar com ele é o seu treino{NEWLINE}desta vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#22",
+      "source_sha256": "e7f706e7370deb9c448ad38ec939b80055a49569704749916c6a6cd70a98604a",
+      "text": "Brock: O Mewtwo feriu você na Caverna{NEWLINE}de Cerulean enquanto você nos salvava.{SCROLL}Então, quando a Sabrina me pediu ajuda{NEWLINE}para tratar os seus ferimentos, é claro{CLEAR}que vim sem pensar duas vezes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#23",
+      "source_sha256": "e3c8bac2cdaa1c1498cd8133fe56a268b7c078dfce67b518f84c31beb50068e6",
+      "text": "Sabrina: Brock, por favor, ensine a{NEWLINE}este Campeão imprudente como se{CLEAR}batalha com serenidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#24",
+      "source_sha256": "5e52a454205a6ebda277b72570ecb9c14375f34ff8a31863ad793f345173bd40",
+      "text": "Sabrina: Brock, por favor, use tudo o{NEWLINE}que tem e dê a {VAR:0103:0} uma boa batalha,{CLEAR}bem difícil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#25",
+      "source_sha256": "35a9fdae749265d473e075415958bdba5d0bfc1ea3e0a758244a8f933f8b0ee2",
+      "text": "Brock: Sem problema.{SCROLL}Também tenho muitas técnicas de batalha{NEWLINE}para aprender com {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#26",
+      "source_sha256": "c0e18d8b6a2c329f4b2e4c2b387ebaa5d2a705325122f4b2c8ddc9bb3be18176",
+      "text": "Brock: Só podia ser {VAR:0103:0}.{SCROLL}Dei tudo de mim, e nem com esse{NEWLINE}ferimento todo consegui vencer você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#27",
+      "source_sha256": "51ab5f658e4e69ba597f9d80cf218fecc0f7b937d861c4322a4ebfc8a885714a",
+      "text": "Sabrina: Graças a você, Brock, parte da{NEWLINE}energia dentro dele foi liberada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#28",
+      "source_sha256": "d0e26756d48b42b890d19f71cce91403dc529d81fb27c4022a0a8f990ee52405",
+      "text": "Sabrina: Graças a você, Brock, parte da{NEWLINE}energia de {VAR:0103:0} foi liberada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#29",
+      "source_sha256": "996770ddc95c75700d5c1a9b63abbe083fe7ee704abbb9d6cb496979a9046425",
+      "text": "Brock: Que bom que pude ajudar. Se{NEWLINE}precisarem de mim de novo, é só chamar.{SCROLL}Brock: Bom, vou voltar para a Cidade{NEWLINE}de Pewter.{SCROLL}Quando você sarar, {VAR:0103:0}, vá me{NEWLINE}visitar na Cidade de Pewter.{SCROLL}Eu adoraria fazer mais umas batalhas de{NEWLINE}treino com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#30",
+      "source_sha256": "bc12b272bd1d36bbe7f8efb8f5780cb2b3372f8f18361dc253817cdb180acf57",
+      "text": "Brock: E, Sabrina, seria melhor ainda se{NEWLINE}você também fosse.{SCROLL}Afinal, a sua beleza faz inveja até{NEWLINE}à lua.{SCROLL}Acho que, se eu pudesse segurar a{NEWLINE}sua mão...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#31",
+      "source_sha256": "0dfde1738878ed7255b611f797c7ef2a2076bea12921725419b295c7db3b11e0",
+      "text": "Sabrina: *Aham!* Obrigada pela{NEWLINE}gentileza, Brock!{SCROLL}Agora preciso continuar a reabilitação{NEWLINE}de {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#32",
+      "source_sha256": "382b97f6814b7856aa23ea8317a7eead39e5459fac64eb9b81f384f4862763a8",
+      "text": "Brock: Ha-ha, tá bom, Sabrina. Espero{NEWLINE}você na Cidade de Pewter.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#33",
+      "source_sha256": "236e3f9e05ec9205810c99e3a17d52823fff2cd03e17f4ceb4e20701ec8ab323",
+      "text": "Sabrina: {VAR:0103:0}, você concluiu a{NEWLINE}primeira rodada do treino.{SCROLL}Vá relaxar na fonte termal lá fora.{SCROLL}Daqui a algumas semanas, quando o seu{NEWLINE}corpo tiver se recuperado um pouco,{CLEAR}começaremos a segunda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#34",
+      "source_sha256": "ec6e762d5a674135802cf5f92e9a89d301a1f935a92781155814a1e91371ceed",
+      "text": "Sabrina: Sinto que a energia no seu{NEWLINE}corpo está sumindo.{SCROLL}É hora de começar a segunda rodada{NEWLINE}do treino.{SCROLL}Sabrina: O reforço que chamei deve{NEWLINE}chegar a qualquer momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#35",
+      "source_sha256": "28b0f6cce798e263095ce16ef2cd497432e441fe8abf3f015264f9409de0f3b7",
+      "text": "Misty: Ufa, finalmente cheguei. Que{NEWLINE}lugar difícil de achar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#36",
+      "source_sha256": "9fa814f6754e4b9ec8447df85f5f18d2e44bd847a8158c43e7427580e4986e07",
+      "text": "{VAR:0103:0}: Misty?! Foi você quem a{NEWLINE}Sabrina chamou desta vez?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#37",
+      "source_sha256": "8d9a41902887fd2f18bea50f9e5426289f1532db561e52d884e021761ab8125e",
+      "text": "Misty: He-he, isso mesmo. Você se{NEWLINE}machucou tanto.{SCROLL}É claro que quero ajudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#38",
+      "source_sha256": "005f660a8301e2564d8cafb8cb95dc55be45ecfc27e185d93dc5ad082534c6d5",
+      "text": "Sabrina: Quando a Misty soube que podia{NEWLINE}ajudar na sua cura, aceitou sem pensar{CLEAR}duas vezes.{SCROLL}Se não der tudo de si, você{NEWLINE}vai decepcioná-la.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#39",
+      "source_sha256": "19f2e2ceb8ebb9f875a3c8b5bb37a544ebcd187b8dbb5782866e7749546088ea",
+      "text": "{VAR:0103:0}: Não se preocupe! Vou levar{NEWLINE}esta batalha com a Misty a sério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#40",
+      "source_sha256": "5314d7108c5fe7a75ccf8700ac9645160597f9c645cda1add106abfb48f5d5fb",
+      "text": "Misty: {VAR:0103:0}, você está com muito{NEWLINE}mais ânimo do que quando voltou da{CLEAR}Caverna de Cerulean, sem força{CLEAR}para nada!{SCROLL}Agora posso dar tudo de mim sem medo e{NEWLINE}fazer uma batalha de verdade com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#41",
+      "source_sha256": "0ee802a8649c3e0f1749d534aef9f69966da6c45b7ef0dade3801e4dcd9a77ca",
+      "text": "Misty: Ufa, que batalha boa.{NEWLINE}Espero que tenha ajudado a curar{CLEAR}os seus ferimentos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#42",
+      "source_sha256": "1dcb10036b1db76d71602302696abbb7ac19d776d874a01e53597a2fe747548c",
+      "text": "Sabrina: Fique tranquila, Misty.{SCROLL}Sinto que a energia do Mewtwo dentro de{NEWLINE}{VAR:0103:0} enfraqueceu muito.{SCROLL}O seu esforço não foi em vão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#43",
+      "source_sha256": "3e3960c82a47abf042d6849c8c35b18eae4dee861502e236eba1a59e4fe2fd47",
+      "text": "Misty: He-he, que bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#44",
+      "source_sha256": "160f68523723b02a65f2e60b51355c47965f2175f48d74fb354c792066c8b49b",
+      "text": "Misty: {VAR:0103:0}, tem muita coisa me{NEWLINE}esperando no Ginásio de Cerulean, então{CLEAR}preciso voltar agora.{SCROLL}Espero que você sare logo. Aí a{NEWLINE}gente faz outro piquenique no Cabo{CLEAR}de Cerulean.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#45",
+      "source_sha256": "f2b7a8f87a8e9b9bd5f20a2b82b6a0123efcb6a1f56d288b81fb3b02bebf6851",
+      "text": "Sabrina: {VAR:0103:0}, você concluiu esta{NEWLINE}rodada do treino.{SCROLL}Vá para a fonte termal e descanse.{SCROLL}Daqui a algumas semanas, quando o seu{NEWLINE}corpo tiver se recuperado um pouco,{CLEAR}começaremos a terceira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#46",
+      "source_sha256": "8f55b4f83f3671ef8ac63c99cd9dc0250ddfad17881432b91fd1e642cefca27a",
+      "text": "Sabrina: Estes dias de descanso fizeram{NEWLINE}muito bem ao seu corpo.{SCROLL}Vamos começar a terceira rodada{NEWLINE}do treino.{SCROLL}Desta vez, achei um oponente à{NEWLINE}sua altura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#47",
+      "source_sha256": "e6d4c78a1fabf94cff82a063a90c8abff91a99ab6f6881037322f3264c3f4939",
+      "text": "Blue: Se o guarda não tivesse me{NEWLINE}mostrado o caminho, eu nunca teria{CLEAR}achado este lugar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#48",
+      "source_sha256": "c0310e952df627a252b1e56a6ad2c541e3fcfe88a2dc9b4c2048c9fd0317e628",
+      "text": "{VAR:0103:0}: Então o meu terceiro oponente{NEWLINE}é o Blue.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#49",
+      "source_sha256": "582c2a96f72eb64c02cd99f131f981083469a77ac2dd521e0225bf36d2608d4a",
+      "text": "Blue: Soube que o Giovanni acabou com{NEWLINE}você na Caverna de Cerulean.{SCROLL}Não dá para ficar perdendo desse{NEWLINE}jeito, sabia?{SCROLL}Por sua causa, tive que largar uma pilha{NEWLINE}de trabalho do Ginásio para vir ajudar{CLEAR}na sua reabilitação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#50",
+      "source_sha256": "68b405197822ebf6a028882ee4a46e038fde48385e29b342743fcac8c05766ab",
+      "text": "Blue: Soube que o Giovanni feriu você na{NEWLINE}Caverna de Cerulean.{SCROLL}O vovô disse que o seu tratamento{NEWLINE}precisava de alguém para treinar com{CLEAR}você, então me ofereci.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#51",
+      "source_sha256": "678d505101051adc15192764addfc741fa556554cbac0d9016d640611eb7a5f7",
+      "text": "{VAR:0103:0}: O Mewtwo do Giovanni é{NEWLINE}muito forte.{SCROLL}Se fosse contra você, talvez também{NEWLINE}não vencesse.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#52",
+      "source_sha256": "5da648ac3c34c7f11bc6fb186fd92e8bfacf76ae883713006174086f97725187",
+      "text": "{VAR:0103:0}: Obrigada, Blue. Com a ajuda de{NEWLINE}amigos como você, já estou quase boa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#53",
+      "source_sha256": "f23c91cadf1057095f9e8064c5c09e425785137ddc557bc13ecf58ae84a011ae",
+      "text": "Blue: Ah, é?{SCROLL}Então me deixe ver o quanto você{NEWLINE}melhorou desde a Liga Índigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#54",
+      "source_sha256": "468fd666b298b4b9ac7f786edc1938d0157f6dc4d79cfa42a9201a7bb467bc99",
+      "text": "Blue: A Sabrina me disse que batalhar{NEWLINE}com você ajuda na sua recuperação.{SCROLL}Foi por isso que vim.{SCROLL}Blue: Então vamos curar você logo. Hora{NEWLINE}de um pouco de exercício.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#55",
+      "source_sha256": "d88eeb7df871e3f16b8a5e911dccbfada9002c9fd3f91c6a56576c2bce3dd518",
+      "text": "Blue: Olhe só para você, cheio de{NEWLINE}energia. Nem parece que está ferido.{SCROLL}E eu achando que finalmente ia vencer{NEWLINE}você, aproveitando a sua fraqueza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#56",
+      "source_sha256": "ecfb95686f92135d92105b0c7bb68557aa8bcdff16d1ab2eb8884a9ed69a4d22",
+      "text": "Blue: Olhe só para você, cheia de{NEWLINE}energia. Nem parece que está ferida.{SCROLL}Acho que me preocupei à toa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#57",
+      "source_sha256": "0d91310b7b051529ca0d493813aaa204b19410f7b6e15e91585e3720a8e8d60b",
+      "text": "{VAR:0103:0}: Não... Depois de batalhar com{NEWLINE}você, o meu corpo está tão mais leve!{SCROLL}É completamente diferente de como eu me{NEWLINE}sentia há pouco tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#58",
+      "source_sha256": "187623e5a3dafaaffec4cc16d36e1977b9ed2c1fb456e3505d5f616a12e00921",
+      "text": "Sabrina: Talvez, por ser quem mais se{NEWLINE}aproxima da sua força, o Blue tenha{CLEAR}conseguido extrair mais energia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#59",
+      "source_sha256": "35f1abfb521fe930bfed090d28dfed7491a8d79048965fec626561b6f85936a0",
+      "text": "Blue: Parece que o meu trabalho acabou.{NEWLINE}Vou voltar para o Ginásio de Viridian.{SCROLL}{VAR:0103:0}, quando você sarar, vá{NEWLINE}conhecer o Ginásio de Viridian.{SCROLL}Já está tudo tinindo por lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#60",
+      "source_sha256": "7dc89f9027398b07fcf06dbff2db5554eceb9a8142c50eb5c4ec3568527209a6",
+      "text": "Sabrina: Graças à ajuda do Blue,{NEWLINE}só resta o finalzinho da energia no{CLEAR}seu corpo.{SCROLL}Agora vá para a fonte termal e{NEWLINE}descanse por algumas semanas.{SCROLL}Sabrina: Depois disso, eu mesma{NEWLINE}vou enfrentar você e concluir a{CLEAR}sua recuperação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#61",
+      "source_sha256": "3b27fd6ffaea79d98ed69a2b9863932d336f74d790b98d46e6bb645c6b07f09b",
+      "text": "Sabrina: O seu corpo se recuperou bem.{SCROLL}É hora de eu usar os meus poderes{NEWLINE}psíquicos no seu tratamento final.{SCROLL}Sabrina: Vou batalhar com você.{SCROLL}Ao mesmo tempo, os meus poderes vão{NEWLINE}expulsar o resto da energia.{SCROLL}Pense só na batalha. Não erga nenhuma{NEWLINE}barreira mental contra mim.{SCROLL}Entendido?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#62",
+      "source_sha256": "ba4bffe697accd2bd8b679a1bea8953817cfa8f077879fe39c657feb95dc5acb",
+      "text": "{VAR:0103:0}: Sem problema.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#63",
+      "source_sha256": "c559622bf91ea6774e54bc59d02d920fd67f5f431ac161f922bd278676f53b40",
+      "text": "Sabrina: Então, que comece... a última{NEWLINE}sessão de reabilitação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#64",
+      "source_sha256": "ccedd0d23d6284292dc397c866eae3d3c971f273b5f8b388178f89604eda4947",
+      "text": "{VAR:0103:0}: E aí, Sabrina? A energia que{NEWLINE}restava no meu corpo já sumiu, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#65",
+      "source_sha256": "35cd8cda855e70784d1df345b24438ca6108d42e1bae652cdabaf4c3f7bff5cc",
+      "text": "Sabrina: Não... Não... Não pode ser...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#66",
+      "source_sha256": "b72a9f404f24bfa00b2c34b16fccc1829c1fb28f2cd20c336c6f479ea55cd0ac",
+      "text": "{VAR:0103:0}: O que foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#67",
+      "source_sha256": "a424c096a674a63ad5efa542f97049d40323a1110669d18d29b155ff31ee4f4a",
+      "text": "Sabrina: Os meus poderes psíquicos não{NEWLINE}conseguem limpar de jeito nenhum a{CLEAR}energia que restou no seu corpo...{SCROLL}O Mewtwo deve ser um Pokémon do tipo{NEWLINE}Psíquico extraordinariamente poderoso.{SCROLL}O meu poder não afeta em nada a{NEWLINE}energia dele...{SCROLL}Sabrina: Subestimei a energia do Mewtwo.{SCROLL}Treino e fontes termais não conseguem{NEWLINE}arrancá-la pela raiz.{SCROLL}Agora só resta contar com a terra e a{NEWLINE}água do Monte Silver e esperar que você{CLEAR}se recupere naturalmente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#68",
+      "source_sha256": "167a484df700932ed9b36445fc8c252c07c39799bb99126102217e11c4803087",
+      "text": "{VAR:0103:0}: Quanto tempo isso vai levar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#69",
+      "source_sha256": "e1e7da9f4fbe4c13903746d275cf4bc2b6d949363b812c1ed93ecfc1d9264cc3",
+      "text": "Sabrina: Difícil dizer. Talvez um ano.{NEWLINE}Talvez dois ou três...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#70",
+      "source_sha256": "5d751d858037075e77652a4ff73cc0fa64a4bd106f5ad7e40409d73869b0158b",
+      "text": "Yellow: Brrr, que frio, que frio... Vou{NEWLINE}me abrigar da neve aqui dentro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#71",
+      "source_sha256": "9678358c83c1e8804bbb69507cf84f6d2f3846fd957b586837f8f61ec81fa577",
+      "text": "Yellow: Ah...! Tem gente aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#72",
+      "source_sha256": "20aed851f0e8858a2e32dc0192d6fe0dcb3dac8702d3081358beb1899e54a9a6",
+      "text": "Yellow: Hum... desculpem, eu me perdi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#73",
+      "source_sha256": "5f1bf524e0fa7907ca42e20e81651c3e9abd2ab450155401e7e744275ed43d14",
+      "text": "Yellow: Ah! É o irmãozão {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#74",
+      "source_sha256": "5b5d14f32676cfb91710630f17a641c1363168064d9eb9e9b6c7bd5052336edc",
+      "text": "Yellow: Ah! É a irmãzona {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#75",
+      "source_sha256": "9f3135510476885897217637eda7a6186082a46e3ea99d244138cd1b112c87d6",
+      "text": "{VAR:0103:0}: O que você está fazendo{NEWLINE}aqui, Yellow?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#76",
+      "source_sha256": "335c11a1e0bac5230fac85f5b54370e5562830996be363506764d0f590911750",
+      "text": "Yellow: Ah... hum... Eu... não é que...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#77",
+      "source_sha256": "9ded153ec67c2dc1fb7906509ec2acd2bc800176f84409d921a2c2f2f1f3c243",
+      "text": "Sabrina: Não precisa ficar nervosa.{SCROLL}Nas suas viagens, você viu a notícia do{NEWLINE}ferimento de {VAR:0103:0} e veio porque{CLEAR}estava preocupada com ele.{SCROLL}Não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#78",
+      "source_sha256": "f45be2585448339bcdf7f63f63d46972fadffdcd8e2d097a519fd39c304bddbb",
+      "text": "Sabrina: Não precisa ficar nervosa.{SCROLL}Nas suas viagens, você viu a notícia do{NEWLINE}ferimento de {VAR:0103:0} e veio porque{CLEAR}estava preocupada com ela.{SCROLL}Não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#79",
+      "source_sha256": "5235714ae39b2bcaeb7ee30627a073882190a9c53c2dab989c4d3872665266d6",
+      "text": "Yellow: Aah!!! Como você sabe?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#80",
+      "source_sha256": "540411615e227c162186520908ec50d724699351a6c5bc6b7744ba8ce38346a5",
+      "text": "Sabrina: Com uma Treinadora tão{NEWLINE}inexperiente, a minha leitura de mentes{CLEAR}capta muito mais do que isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#81",
+      "source_sha256": "a66f735c83f875c27cfdffb6d8e8d51e59c2e7dbe586b25e5ed2176c10f6be76",
+      "text": "Yellow: Aaah! Isso não vale!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#82",
+      "source_sha256": "db88e3c2d80e1cb57995175fae17823d3af797f9cd40e5a9984c9f0099b09bb3",
+      "text": "Sabrina: Relaxe. Não me interesso pelos{NEWLINE}seus assuntos.{SCROLL}Mas, já que também quer que {VAR:0103:0} se{NEWLINE}recupere logo, você pode ajudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#83",
+      "source_sha256": "4901fade1cd75d908b4908c13d46e6e09059d3429d402b019004a7d2661ebb30",
+      "text": "Yellow: Tá bom. O que eu tenho{NEWLINE}que fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#84",
+      "source_sha256": "898bf3b45d5abebd0010f594f176c8e0228496b30e8b416c4a6cfcb5b1a4fc29",
+      "text": "Sabrina: Batalhe com {VAR:0103:0} usando{NEWLINE}tudo o que tem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#85",
+      "source_sha256": "d182f33bbf9b39a944239f100536c9dde9fa86b6918e664c0eb2034daf18a364",
+      "text": "Yellow: Hããã?! Você quer que eu batalhe{NEWLINE}com o irmãozão {VAR:0103:0}?!{SCROLL}Mas não sou páreo para o{NEWLINE}irmãozão {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#86",
+      "source_sha256": "69bc032b8e5fe223d6fd42007cd65d85e98d80ac8fd93a7f48558010ae43947b",
+      "text": "Yellow: Hããã?! Você quer que eu batalhe{NEWLINE}com a irmãzona {VAR:0103:0}?!{SCROLL}Mas não sou páreo para a{NEWLINE}irmãzona {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#87",
+      "source_sha256": "338ded3fa99ce66774d642e3253f9a3fd1a11e6e46cf08c9ab6a6b3fd918fad2",
+      "text": "Sabrina: Quando você entrou, notei{NEWLINE}um poder misterioso escondido dentro{CLEAR}de você.{SCROLL}Quero que batalhe com {VAR:0103:0} e use{NEWLINE}esse poder para influenciar {VAR:0103:0}.{SCROLL}Isso vai ajudar a limpar o resto da{NEWLINE}energia dentro dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#88",
+      "source_sha256": "c85f0748c3417dbbef09ec06f73f12848df86d603c512c1dd459c0416effabbf",
+      "text": "Sabrina: Quando você entrou, notei{NEWLINE}um poder misterioso escondido dentro{CLEAR}de você.{SCROLL}Quero que batalhe com {VAR:0103:0} e use{NEWLINE}esse poder para influenciar {VAR:0103:0}.{SCROLL}Isso vai ajudar a limpar o resto da{NEWLINE}energia dentro dela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#89",
+      "source_sha256": "fc1dfaafdd356a5079d9d517d0240c9176ab09175087da3376787315a2005f69",
+      "text": "Yellow: Se é só isso, tudo bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#90",
+      "source_sha256": "c2f179ede987e3c3b91a85f2e6ea6bb372002055f75e0d6ba2497f59e0d8d734",
+      "text": "Sabrina: {VAR:0103:0}, esta menina{NEWLINE}é extraordinária.{SCROLL}Não a subestime só porque é jovem.{NEWLINE}Batalhe a sério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#91",
+      "source_sha256": "d799023e604089ba065cc074ceac06af8afba58f4f111f5063c12d923e8fc85b",
+      "text": "{VAR:0103:0}: Ah... Tá, vou levar a sério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#92",
+      "source_sha256": "5bc72f09cc06d02839351b81a6469319f6e4251e10a638d518fa73486a434c28",
+      "text": "{VAR:0103:0}: Não fique nervosa, Yellow.{SCROLL}Pense que é só uma batalha para me{NEWLINE}mostrar o quanto você cresceu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#93",
+      "source_sha256": "036a6c906fd7b9b687a31d09c79708ba9ddbb4f2bcfc83d762884f997b150728",
+      "text": "Yellow: Uhum! Então lá vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#94",
+      "source_sha256": "89386b13d1edddf83d6522a05015684725dc1bf4b63f7a8bb567c35d87d7ca0b",
+      "text": "Yellow: Ai, eu sabia. Ainda estou muito{NEWLINE}longe do irmãozão {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#95",
+      "source_sha256": "c8384ac81deb2212319af5b2512528e5cb306c7347c6488dad309e83f3d4ec0a",
+      "text": "Yellow: Ai, eu sabia. Ainda estou muito{NEWLINE}longe da irmãzona {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#96",
+      "source_sha256": "4bddf5c1c561ee05b16a8c8aaa74c4934bc77133205302377c15bd8d5f690ba1",
+      "text": "{VAR:0103:0}: Não, Yellow... Eu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#97",
+      "source_sha256": "65af0e4fe5beb229a819356d063d82308e51c5dbc53b278d6bcca303cabb1cd2",
+      "text": "Sabrina: Isso mesmo, {VAR:0103:0}.{SCROLL}Graças à Yellow, o resto da energia no{NEWLINE}seu corpo foi purificado.{SCROLL}A sua recuperação está completa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#98",
+      "source_sha256": "53d018501dad7887d4612acf516ea5827187fded2789bd1da25efa2d5eb51390",
+      "text": "{VAR:0103:0}: Valeu mesmo, Yellow!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#99",
+      "source_sha256": "765c6364fa4025822dd81d7fc7f1ed491a4583510f92b27af0f037622ebcf476",
+      "text": "Yellow: Mas eu sinto que não fiz nada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#100",
+      "source_sha256": "b86f4c3b519c7029867addd0703cdcd140055c55e139d3db4cc260f08dc94ba5",
+      "text": "Sabrina: Você pode não perceber, mas{NEWLINE}ajudou {VAR:0103:0} de verdade.{SCROLL}Sem você, o meu plano de tratamento{NEWLINE}teria fracassado no último passo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#101",
+      "source_sha256": "cf6af6da333f33af2d03f5ec0753dfdd93fc387b80020cbd6b4164124908c917",
+      "text": "Sabrina: {VAR:0103:0}, os seus ferimentos{NEWLINE}sararam, mas ainda convém passar pela{CLEAR}fonte termal para restaurar o corpo.{SCROLL}É a etapa final do tratamento. Leve-a{NEWLINE}a sério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#102",
+      "source_sha256": "b36722b92aed11f712adbcf07e36c7f3e9d983705d92d4cb849f47cdd29a000e",
+      "text": "{VAR:0103:0}: Yellow, achei que ia ficar{NEWLINE}séculos no Monte Silver.{SCROLL}Mas, graças a você ter vindo hoje...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#103",
+      "source_sha256": "05633bc9021b2507572d0e9b8ce4673ee0d61aef5139f28b3b74d7303fe20815",
+      "text": "Yellow: Hum... não foi nada! Fico feliz{NEWLINE}de ter ajudado você, irmãozão {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#104",
+      "source_sha256": "306e0fc05814d6b886eeb83ad9867d3cdab1c5355c7acc5fb66f12d88e2b1d74",
+      "text": "Yellow: Hum... não foi nada! Fico feliz{NEWLINE}de ter ajudado você, irmãzona {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#105",
+      "source_sha256": "48cdfde4027bf2731d4dbdae8513d4f758a3a9985c8fbfbc7777f727cb0f6926",
+      "text": "{VAR:0103:0}: Por que será que, quanto mais{NEWLINE}a Yellow viaja, mais tímida ela fica...?{SCROLL}{VAR:0103:0}: Ah, tudo bem. Primeiro vou{NEWLINE}para casa descansar um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#106",
+      "source_sha256": "af09d61fe1ff4511e6cacaf120252f83fbde89bbb6195d2d93763f3c4113385a",
+      "text": "Alakazam: Alaaa-ka!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#107",
+      "source_sha256": "007ca16a8414f75ef378379571be29f24efd0509e75cdb1199a5d2233629ce3d",
+      "text": "Yellow: Ah, é mesmo, preciso continuar{NEWLINE}juntando Insígnias, senão vou perder a{CLEAR}Liga Índigo deste ano.{SCROLL}Tchau, irmãozão {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#108",
+      "source_sha256": "a6507dc379920d1c1d66eacd7aff745a0ccb1256da103ca06da85bd3043a5eb0",
+      "text": "Yellow: Ah, é mesmo, preciso continuar{NEWLINE}juntando Insígnias, senão vou perder a{CLEAR}Liga Índigo deste ano.{SCROLL}Tchau, irmãzona {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#109",
+      "source_sha256": "771140777765f9d667499daee2ae651f442bc9f68fc52d3b74ce80123ffec3e7",
+      "text": "O rádio está dando as notícias: O{NEWLINE}Pokémon de um Treinador pegou uma{CLEAR}doença estranha.{SCROLL}Depois de procurar a cura em vão por{NEWLINE}toda parte, ele foi à Cidade de Pewter{CLEAR}pedir ajuda ao famoso criador Brock.{SCROLL}Mas, mesmo depois de vários exames, o{NEWLINE}Líder Brock não fazia ideia do que era.{SCROLL}Foi quando uma jovem Treinadora chegou{NEWLINE}para desafiar o Ginásio de Pewter.{SCROLL}Ela fez carinho no Pokémon doente, e{NEWLINE}ele sarou como por milagre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#110",
+      "source_sha256": "c45be2687f61575316ef36cbfe5acfec3b803b449e44827df681adeccf115873",
+      "text": "O rádio está dando as notícias: No{NEWLINE}incidente dos Clefairy no Monte Moon,{CLEAR}uma corajosa garota loira se{CLEAR}apresentou e acalmou os Clefairy com o{CLEAR}seu poder misterioso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#111",
+      "source_sha256": "67741a33a8355396a190cfeb03e7f45954769372b60cbe3adbeee2152b2d4983",
+      "text": "O rádio está dando as notícias: Ryochi,{NEWLINE}lenda da pesca, tinha vencido o{CLEAR}Concurso de Pesca da Cidade de{CLEAR}Vermilion 5 anos seguidos.{SCROLL}Mas, este ano, perdeu para uma{NEWLINE}menina que tinha ido desafiar o Ginásio{CLEAR}de Vermilion!{SCROLL}Que surpresa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#112",
+      "source_sha256": "d6efe092fd4e1146f86a30c888e986ce232b52bfddbcc38c38ecb06d82d35cda",
+      "text": "O rádio está dando as notícias: Lance,{NEWLINE}da Elite dos Quatro, participou mesmo do{CLEAR}Campeonato de Surfe da Cidade de{CLEAR}Fuchsia deste ano!{SCROLL}O resultado nunca esteve em dúvida:{NEWLINE}Lance ficou em primeiro lugar.{SCROLL}O segundo foi para a garota loira que{NEWLINE}fez sucesso no Concurso de Pesca da{CLEAR}Cidade de Vermilion: Yellow!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#113",
+      "source_sha256": "8f749532382cbe7cc23d06d46163ad42d7915a0abb0694fc1b07b88c44356f8e",
+      "text": "Notícia urgente: No recente Campeonato{NEWLINE}de Surfe da Cidade de Fuchsia, um{CLEAR}funcionário da Liga Pokémon que viajava{CLEAR}com Lance bebeu demais e fez uma{CLEAR}revelação a um repórter.{SCROLL}O Sr. {VAR:0103:0}, Campeão da Liga, está{NEWLINE}gravemente ferido e em tratamento{CLEAR}perto do Monte Silver.{SCROLL}A Liga Pokémon desmentiu o boato e o{NEWLINE}chamou de conversa de bêbado.{SCROLL}Ela afirma que o Sr. {VAR:0103:0} está em{NEWLINE}plena forma, treinando em reclusão na{CLEAR}sede da Liga.{SCROLL}Mas, a julgar por todas as evidências, o{NEWLINE}desmentido da Liga não convence.{SCROLL}Temos motivos para suspeitar que o{NEWLINE}Sr. {VAR:0103:0}, o Treinador mais forte do{CLEAR}mundo, está desaparecido.{SCROLL}Que tipo de inimigo poderia pôr o nosso{NEWLINE}Campeão da Liga em tamanho perigo?{SCROLL}Fique ligado nesta estação para{NEWLINE}saber mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#114",
+      "source_sha256": "ebd88f315b9a9b06f152b3a0cfd6f215c082421343bb7abc70f15fffc7d9357a",
+      "text": "Notícia urgente: No recente Campeonato{NEWLINE}de Surfe da Cidade de Fuchsia, um{CLEAR}funcionário da Liga Pokémon que viajava{CLEAR}com Lance bebeu demais e fez uma{CLEAR}revelação a um repórter.{SCROLL}A Srta. {VAR:0103:0}, Campeã da Liga, está{NEWLINE}gravemente ferida e em tratamento{CLEAR}perto do Monte Silver.{SCROLL}A Liga Pokémon desmentiu o boato e o{NEWLINE}chamou de conversa de bêbado.{SCROLL}Ela afirma que a Srta. {VAR:0103:0} está em{NEWLINE}plena forma, treinando em reclusão na{CLEAR}sede da Liga.{SCROLL}Mas, a julgar por todas as evidências, o{NEWLINE}desmentido da Liga não convence.{SCROLL}Temos motivos para suspeitar que a{NEWLINE}Srta. {VAR:0103:0}, a Treinadora mais forte{CLEAR}do mundo, está desaparecida.{SCROLL}Que tipo de inimigo poderia pôr a nossa{NEWLINE}Campeã da Liga em tamanho perigo?{SCROLL}Fique ligado nesta estação para{NEWLINE}saber mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0541#115",
+      "source_sha256": "deffa24f05b5132dad4e563d9ebc059b76aa317621f3735a576fbc66e3408bf0",
+      "text": "As pilhas do rádio acabaram. Não dá{NEWLINE}para ouvir nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

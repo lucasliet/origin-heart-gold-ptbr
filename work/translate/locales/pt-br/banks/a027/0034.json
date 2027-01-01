@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 34,
+  "source_bank_sha256": "b62863bf0b4e8a0d527ef31cd7d0442f1db6ebef8a34210123b8a5e453b1f5b3",
+  "strings": [
+    {
+      "ref": "a027/0034#0",
+      "source_sha256": "1d8632836d2bc79952b8cb795e1bb9a3b3ed0be82b08dbce11532441ea25a47d",
+      "text": "Escolha o juiz que vai ver o seu golpe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#1",
+      "source_sha256": "393d69071799a1d948729f08498602eaddf52355d3ae0674bc9b308070b4f96d",
+      "text": "{VAR:FF00:1}{VAR:0132:0}.ª{VAR:FF00:0} atuação! Qual golpe vai usar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#2",
+      "source_sha256": "3f0728968a2576009df38d2c06fa835084ab74b16f5c82feafe3db9d672aafa5",
+      "text": "{VAR:FF00:1}Última{VAR:FF00:0} atuação! Qual golpe vai usar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#3",
+      "source_sha256": "e9e311299777991c8545d9d15b8c54f5c15f9dc6d0b19e70b4b71e6120fe0bcd",
+      "text": "{VAR:0101:0} se apresenta para {VAR:0103:1}{NEWLINE}com {VAR:0106:2}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#4",
+      "source_sha256": "8032d2ab56e10d7b29f3eecb8f5a350195030c5e3653dd3a1073264c95809eb3",
+      "text": " Atuações para o mesmo juiz!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#5",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#6",
+      "source_sha256": "e5d1aa4f6008adfa282754bd768021bdb690193fa8c38a75a97dc9688fda50eb",
+      "text": "As atuações de {VAR:0101:1}{NEWLINE}e {VAR:0101:2}{SCROLL}deixaram {VAR:0103:0} com uma ótima{NEWLINE}impressão! {VAR:FF00:1}+2{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#7",
+      "source_sha256": "3314d6df4ed7dd27f71bb663a81632021f56b399734dcbedbfe92dfa0946665e",
+      "text": "As atuações de {VAR:0101:1}, {VAR:0101:2}{SCROLL}e {VAR:0101:3} deixaram {VAR:0103:0} com uma{NEWLINE}boa impressão! {VAR:FF00:1}+1{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#8",
+      "source_sha256": "8e8e3b4768b0a623f6e2eea068c1c496cfa4cc942e083e438f6c220735e23d81",
+      "text": "{VAR:0103:0} viu a atuação de todos, e cada{NEWLINE}uma impressionou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#9",
+      "source_sha256": "08eef3049ba2a96f20bf24c06ac43a694d74859982277f4197d5c25304005be9",
+      "text": "A atuação de {VAR:0101:1} deixou {VAR:0103:0}{NEWLINE}com uma impressão incrível! {VAR:FF00:1}+3{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#10",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#11",
+      "source_sha256": "f92590c71dca87860939fe95357e8dd900822fcf4f4d7926ed4fd00ac382047d",
+      "text": "{VAR:0103:0} viu um golpe de Estilo e se{NEWLINE}empolgou mais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#12",
+      "source_sha256": "9d4d487080afba70e90e409913b90152e1d02fc71d0edee5a961ab381dcf1ba8",
+      "text": "{VAR:0103:0} viu um golpe de Beleza e se{NEWLINE}empolgou mais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#13",
+      "source_sha256": "1a183c3cdf2d3c12ddf4bfa8814977a7da8d3ce52ff1a066fcf0eeba29add238",
+      "text": "{VAR:0103:0} viu um golpe de Fofura e se{NEWLINE}empolgou mais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#14",
+      "source_sha256": "23c337a61c4d148cdf7e772fc929807bf7e90223e51fbe67532a178d398c49c6",
+      "text": "{VAR:0103:0} viu um golpe de Esperteza e se{NEWLINE}empolgou mais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#15",
+      "source_sha256": "b114d085e6ffe5cdff04e132175ab0a6f57049ef190713730669c437b738ac09",
+      "text": "{VAR:0103:0} viu um golpe de Firmeza e se{NEWLINE}empolgou mais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#16",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#17",
+      "source_sha256": "d700802ca6c3a300771e96350b35cc2782ec94feadec10b3fecb2140dd6c24e8",
+      "text": "{VAR:0103:0} viu um golpe de Estilo e se{NEWLINE}empolgou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#18",
+      "source_sha256": "63d10e28f1fb34f0dbd87ad1406d14234d18d915a9988f8fb8790a1e4cafe43c",
+      "text": "{VAR:0103:0} viu um golpe de Beleza e se{NEWLINE}empolgou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#19",
+      "source_sha256": "744beeeb426dfb5fb958e8b4268d3606f43cfded322f64c71d98eb204c5ee6c1",
+      "text": "{VAR:0103:0} viu um golpe de Fofura e se{NEWLINE}empolgou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#20",
+      "source_sha256": "64a60a28113f1bd4af21550e32cff6918d44c4dc38f36c40d6c52503aebc656c",
+      "text": "{VAR:0103:0} viu um golpe de Esperteza e se{NEWLINE}empolgou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#21",
+      "source_sha256": "5e44ebd318d0c9be089ba941a110e5fd2065b20355f7e5072c17273dcd2aa59a",
+      "text": "{VAR:0103:0} viu um golpe de Firmeza e se{NEWLINE}empolgou menos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#22",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#23",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#24",
+      "source_sha256": "a8ee2e3570bcc389a62b07e096c8de59196670fdcf8179abfbab37aca95f80aa",
+      "text": "A plateia está ficando bem animada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#25",
+      "source_sha256": "4a01419b3f38f0a392cf2b7ef37fdac8802b90ffd538af41bb6debd4399208a7",
+      "text": "A plateia foi ao delírio! {VAR:FF00:1}+{VAR:0132:0}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#26",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#27",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#28",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#29",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#30",
+      "source_sha256": "6c207e4b16744056ebb79e3527ed7794ca1cf137566683bbfd3f9cb04ca9ef8c",
+      "text": "Parece que {VAR:0101:0} não chamou{NEWLINE}muita atenção...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#31",
+      "source_sha256": "d7b51dd460a1816351863725ce19e1220e00c3807173a2f64a522cd291ff112c",
+      "text": "Parece que {VAR:0101:0} chamou um pouco{NEWLINE}de atenção.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#32",
+      "source_sha256": "a3803e4b735f03e061d9748e678df677dc52577b449492c50d2be326803f29e5",
+      "text": "{VAR:0101:0} chamou atenção!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#33",
+      "source_sha256": "aa32e016b231631cc38b6b24ab369f880edf2b22edf8d740d5c70d532b26de15",
+      "text": "{VAR:0101:0} chamou muita atenção!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#34",
+      "source_sha256": "1b9d0a411a517fa84b1d23dc379eb7e00ce689047788ff975d07a938d8567b92",
+      "text": "{VAR:0101:0} chamou atenção demais!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#35",
+      "source_sha256": "2dd7bb16dc53587fda3af3c4a3b0dd4662c3000d04759a88eb7b771287d3f1f8",
+      "text": "Chegou o momento tão esperado: a Prova{NEWLINE}de Atuação!{SCROLL}Mostrem a sua Fofura com os golpes de{NEWLINE}que mais se orgulham!{SCROLL}São 4 apresentações ao todo!{NEWLINE}Mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#36",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#37",
+      "source_sha256": "a6b7031d8809fc10d711188d4e69f3fd55eaa6362f28bcae30bc2c9a7d531635",
+      "text": "Chegou o momento tão esperado: a Prova{NEWLINE}de Atuação!{SCROLL}Mostrem a sua Esperteza com os golpes{NEWLINE}de que mais se orgulham!{SCROLL}São 4 apresentações ao todo!{NEWLINE}Mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#38",
+      "source_sha256": "9b8169e3ecd18abf578c6e0d64ba3c5562632819881dda62bf97ac091c7cc346",
+      "text": "Chegou o momento tão esperado: a Prova{NEWLINE}de Atuação!{SCROLL}Mostrem a sua Firmeza com os golpes de{NEWLINE}que mais se orgulham!{SCROLL}São 4 apresentações ao todo!{NEWLINE}Mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#39",
+      "source_sha256": "33e78930591895ad0e77f009e5610734de431d72e9ab215a6eb681a864483895",
+      "text": "Chegou o momento tão esperado: a Prova{NEWLINE}de Atuação!{SCROLL}Mostrem a sua Beleza com os golpes de{NEWLINE}que mais se orgulham!{SCROLL}São 4 apresentações ao todo!{NEWLINE}Mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#40",
+      "source_sha256": "9dea86337707a910f13b0aa61cb6dbae556cc5ad209ff259118397a4f0d893fc",
+      "text": "Chegou o momento tão esperado: a Prova{NEWLINE}de Atuação!{SCROLL}Mostrem o seu Estilo com os golpes de{NEWLINE}que mais se orgulham!{SCROLL}São 4 apresentações ao todo!{NEWLINE}Mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#41",
+      "source_sha256": "23fda8daa51014ae5c4be7e788e938ae8fde10e14356ccadba5ee52a7019e343",
+      "text": "Concurso de Estilo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#42",
+      "source_sha256": "c939a7025bfc75904ac5ad8b1ddd5adb35be39a3807bbf968a224d52ccc987d3",
+      "text": "Concurso de Beleza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#43",
+      "source_sha256": "0dad7d0259cba0d2a766c2593bf46bf59ecb9055b8feaf1ced9eb56359a67188",
+      "text": "Concurso de Fofura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#44",
+      "source_sha256": "1ba398e241e89cd4051573362b18792bea3ec8b16cd67f2b387eefcd196325e4",
+      "text": "Concurso de Esperteza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#45",
+      "source_sha256": "082f4a52fef2767abbec0cd9120b8bd78625585e92f510373f1562830afe32a9",
+      "text": "Concurso de Firmeza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#46",
+      "source_sha256": "aca0ec6fc67d6b2f4dbe12a359b018cc9fc836856ce741e01f13c2dfb75eaa89",
+      "text": "Categoria Normal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#47",
+      "source_sha256": "d7467d502c4fdf6ef6e7274147fe9f4409c768228bd7cecae384f1e270fe0922",
+      "text": "Categoria Ótima",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#48",
+      "source_sha256": "c7395577569cd089648bd6959ee7c30d629c1a4988c369ddecd9d7f6d043b228",
+      "text": "Categoria Ultra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#49",
+      "source_sha256": "d1e147b9c8da20221de99cd5d9a2af36400a04e8c895a769a0c489c95d76d379",
+      "text": "Categoria Mestre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#50",
+      "source_sha256": "208a71a3ec8ab2f44527e2463b24ca7c87e7ef525b4fb4957309865451589db8",
+      "text": "Treino",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#51",
+      "source_sha256": "bab8335e5aed42b851ba4f92be1cb4516f417de61cb24cfcda206778c456ea09",
+      "text": "Conexão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#52",
+      "source_sha256": "87edd6a2d234f07e8853c3ba61dced4978e8081809e1a4691e7d3564a2579787",
+      "text": "Concurso",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#53",
+      "source_sha256": "0f3741363e0801597edd836276c26262e84902cc2fbd8269c6fe77f92841be1c",
+      "text": "Voltar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#54",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#55",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#56",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#57",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#58",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#59",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#60",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#61",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#62",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#63",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#64",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#65",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#66",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#67",
+      "source_sha256": "a5060e23eee8f07e2168845d4af2f7be489352bc6ce5a84223139fce34cc7d2e",
+      "text": "Espaço reservado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#68",
+      "source_sha256": "4972c3adb8272dbe8a6e58bdb653f7dbfdf849320c4fcad2e31078a79df6ccc7",
+      "text": "No próximo turno, a ordem começa por{NEWLINE}quem tem menos pontos!{SCROLL}Vamos às apresentações!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#69",
+      "source_sha256": "73b819380ef2a324ae386aba3046dc86f08a6976a8386a1ce4cd098b7c4e8162",
+      "text": "Tempo esgotado!! A Prova de Atuação{NEWLINE}termina aqui!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#70",
+      "source_sha256": "2a33371ac820b529fbed12449de47487c123d800ed0f93b8e295c6f28b848b20",
+      "text": "Boas-vindas ao Treino de Concurso!{SCROLL}Pratique bastante e fique cada{NEWLINE}vez melhor!{SCROLL}Eu também vou aproveitar para treinar{NEWLINE}a apresentação!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#71",
+      "source_sha256": "c724e4f304e3f318bbb6064f6528fe4e62a7e8578143cfaea97c8c37c5faf228",
+      "text": "Agora que todo mundo está aqui,{SCROLL}vamos começar o treino da Prova{NEWLINE}de Atuação!{SCROLL}Primeiro, escolha o golpe que{NEWLINE}quer apresentar!{SCROLL}Depois, decida qual juiz vai ver o golpe!{NEWLINE}São 4 apresentações ao todo!{SCROLL}Impressione os juízes mais do que{NEWLINE}todo mundo{SCROLL}e junte muitos corações!{SCROLL}Então, mandem ver!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0034#72",
+      "source_sha256": "794b0a03ecc4ae34c3e463c8ece30253540b3c032e0499781794af75c83dd98a",
+      "text": "Aguardando conexão...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

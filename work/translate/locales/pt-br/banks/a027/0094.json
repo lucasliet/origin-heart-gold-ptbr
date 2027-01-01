@@ -1,0 +1,1605 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 94,
+  "source_bank_sha256": "2a81ef07291490d95ec29ff848cff12cef055ed6b67438f848711a11c82354ec",
+  "strings": [
+    {
+      "ref": "a027/0094#0",
+      "source_sha256": "e1d0ddefabba0b8cf90daf25adc104afe6c145e7bf5dbcd601eaeb5fb0de21c4",
+      "text": "Boas-vindas à Torre de Batalha!{SCROLL}Eu cuido das Salas de Batalha Individual{NEWLINE}e em Dupla.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#1",
+      "source_sha256": "1b31f9d60f90f7f5d8e2526abc86fb2d167dd403dba0ba165dc1388158c66456",
+      "text": "Quer encarar o desafio da Sala{NEWLINE}de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#2",
+      "source_sha256": "0e7b3c1ec675119abc2aaeb20a82b9a33900293079a122f34edd070a11cfaf31",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#3",
+      "source_sha256": "967e964ac405cd1bde8c044e22411db9082144eede382fc651bb1f8fa49df1dc",
+      "text": "Na Torre de Batalha, você enfrenta um{NEWLINE}Treinador atrás do outro, com 3{CLEAR}Pokémon em Batalhas Individuais ou 4{CLEAR}em Batalhas em Dupla, em busca de{CLEAR}vitórias seguidas.{SCROLL}A Torre tem muitas Salas de Batalha,{NEWLINE}feitas só para batalhar.{SCROLL}Em cada uma, 7 Treinadores esperam o{NEWLINE}seu desafio.{SCROLL}Vencendo os 7 seguidos, você ganha{NEWLINE}Pontos de Batalha!{SCROLL}E, se quiser interromper o desafio{NEWLINE}no meio...{SCROLL}não deixe de salvar, para poder{NEWLINE}continuar da próxima vez!{SCROLL}Não se esqueça disso, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#4",
+      "source_sha256": "9aa5a74cb56377e6c0cc5aa2e7d38790061ac2c30edbf7c1de8365529b8cc3af",
+      "text": "Qual Sala de Batalha você quer,{NEWLINE}Individual ou em Dupla? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#5",
+      "source_sha256": "97ba11d0267b51ec9eb51c6168ba95f8dd1a860bb20842729e88dd1299bff117",
+      "text": "Você não tem 3 Pokémon aptos!{SCROLL}Para participar, precisa de 3 Pokémon{NEWLINE}de espécies diferentes, todos{CLEAR}segurando itens diferentes.{SCROLL}Além disso, Ovos, {VAR:0100:0},{NEWLINE}{VAR:0100:1}, {VAR:0100:2}, {VAR:0100:3},{CLEAR}{VAR:0100:4}, {VAR:0100:5}, {VAR:0100:6} e{CLEAR}{VAR:0100:7} não podem participar!{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#6",
+      "source_sha256": "4de0a5f74c2505ee9244a92a923ea03f27d42cf602474a97a1f55d81670407fa",
+      "text": "Você não tem 4 Pokémon aptos!{SCROLL}Para participar, precisa de 4 Pokémon{NEWLINE}de espécies diferentes, todos{CLEAR}segurando itens diferentes.{SCROLL}Além disso, Ovos, {VAR:0100:0},{NEWLINE}{VAR:0100:1}, {VAR:0100:2}, {VAR:0100:3},{CLEAR}{VAR:0100:4}, {VAR:0100:5}, {VAR:0100:6},{CLEAR}{VAR:0100:7}, {VAR:0100:8}, {VAR:0100:9},{CLEAR}{VAR:0100:10}, {VAR:0100:11}, {VAR:0100:12},{CLEAR}{VAR:0100:13}, {VAR:0100:14}, {VAR:0100:15},{CLEAR}{VAR:0100:16}, {VAR:0100:17} e {VAR:0100:18}{CLEAR}não podem participar!{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#7",
+      "source_sha256": "ebed07354330f92ce79ed849c6e9b6b40bc84d70e98f2ac88407a17699f9edc6",
+      "text": "Antes de entrar, quer salvar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#8",
+      "source_sha256": "91aab86e4bb6357f29a9eab245e73b9cbcaef0a619ed48b0de52c594ee18b9fb",
+      "text": "Escolha os Pokémon que vão participar,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#9",
+      "source_sha256": "4f0ad79cc794b7d29256ca1ffdef960ada4800d1a8ebe5e6583f188ca03baa8b",
+      "text": "Alguns são da mesma espécie!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#10",
+      "source_sha256": "12abd01221f83366a84877b4ea3669e022625e309c88a1db012ca4c1608dd77d",
+      "text": "Alguns estão segurando o mesmo item!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#11",
+      "source_sha256": "bf83fa7509fe7ca10625c8d483d5bda6f788a804ce22aabc51991aaf95b4ce76",
+      "text": "Venha comigo à Sala de Batalha,{NEWLINE}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#12",
+      "source_sha256": "261cc544582d73befd2fd3521f32f1c1b43ce668115530beb2a38d00c5282803",
+      "text": "Meus parabéns! Você venceu 7{NEWLINE}Treinadores seguidos com brilho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#13",
+      "source_sha256": "589bcb2bf420438b1e268200e90f9f7da3b9546eb1160c28aeafa04fedab7b37",
+      "text": "Meus parabéns!{SCROLL}Você derrotou o Magnata da Torre{NEWLINE}com brilho!{SCROLL}Em honra ao seu talento, oferecemos{NEWLINE}Pontos de Batalha.{SCROLL}{VAR:0103:0} ganhou {VAR:0132:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#14",
+      "source_sha256": "9c7b4e5f61bed83078003d71149320f07a14b2b31afc6478125e2c8e5665025e",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#15",
+      "source_sha256": "70548b8bf552c942c273b1a3b1f98515e17402dd218a4e8acbc4fc8cc65bdf28",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#16",
+      "source_sha256": "9cdebb1b33c8bba408f31b9947437c952fe7d3e19e6e9270c7f1cadf85893360",
+      "text": "Obrigada por esperar!{SCROLL}Antes de ir à Sala de Batalha, é{NEWLINE}preciso salvar o progresso. Aguarde,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#17",
+      "source_sha256": "2bc0a540ef97e42629e98dbd72cef7bfde00964f8fb2ca566a2410c7c56d0c3e",
+      "text": "Agora, venha comigo à Sala de Batalha,{NEWLINE}por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#18",
+      "source_sha256": "ef2c3388e64359179ccf25ce819921821b2f2899c08ae6bdb8648541434ef8d6",
+      "text": "Por aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#19",
+      "source_sha256": "75d8654ae87078f9f9fd4dd55e59a60cebdcb8bba46f6f7c8008cb4d94488ba7",
+      "text": "Um momento, por favor!{SCROLL}Da última vez, você saiu do desafio{NEWLINE}sem salvar.{SCROLL}Por isso, o desafio foi anulado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#20",
+      "source_sha256": "a837837e37ca2798f9dc6442e792776acf49188cf9156fdc275cc43122678776",
+      "text": "Boas-vindas à Torre de Batalha!{SCROLL}Eu cuido da Sala de Batalha Multi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#21",
+      "source_sha256": "225cdc34543067ad1aa21dd73cf2c85a1baad58d699405adbbc530598cd8f0c3",
+      "text": "Quer encarar o desafio da Sala de{NEWLINE}Batalha Multi? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#22",
+      "source_sha256": "6b9e03cb10e8085fa34590b16f61ddebaf9d8be02ff59b2e9ee3f6bec3fb002f",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#23",
+      "source_sha256": "3267f1267bbeb0b3fd3365ccf2e2cd92e690b3e2390d59c8f10db8c6eead0278",
+      "text": "Na Sala de Batalha Multi, você se junta{NEWLINE}a um Treinador da Torre, e cada um traz{CLEAR}2 Pokémon para uma Batalha Multi.{SCROLL}A Torre tem uma sala chamada Salão{NEWLINE}de Batalha, onde muitos Treinadores{CLEAR}se reúnem.{SCROLL}Procure lá alguém para formar equipe!{SCROLL}Se for se juntar a um amigo por{NEWLINE}conexão sem fio, vá direto à Sala de{CLEAR}Batalha Multi!{SCROLL}Nela, 7 duplas de Treinadores esperam o{NEWLINE}seu desafio.{SCROLL}Vencendo as 7 seguidas, você ganha{NEWLINE}Pontos de Batalha.{SCROLL}E, se quiser interromper no meio, não{NEWLINE}deixe de salvar antes, senão o desafio{CLEAR}será anulado. Não se esqueça disso!{SCROLL}Com um amigo na equipe, não dá{NEWLINE}para interromper!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#24",
+      "source_sha256": "8e94c74d2d1cecb6619cbf48082072672ff8bb6a98e5056b3b7afb7b69fd4faf",
+      "text": "Você não tem 2 Pokémon aptos!{SCROLL}Para participar, precisa de 2 Pokémon{NEWLINE}de espécies diferentes, todos{CLEAR}segurando itens diferentes!{SCROLL}Além disso, Ovos, {VAR:0100:0},{NEWLINE}{VAR:0100:1}, {VAR:0100:2}, {VAR:0100:3},{CLEAR}{VAR:0100:4}, {VAR:0100:5}, {VAR:0100:6},{CLEAR}{VAR:0100:7}, {VAR:0100:8}, {VAR:0100:9},{CLEAR}{VAR:0100:10}, {VAR:0100:11}, {VAR:0100:12},{CLEAR}{VAR:0100:13}, {VAR:0100:14}, {VAR:0100:15},{CLEAR}{VAR:0100:16}, {VAR:0100:17} e {VAR:0100:18}{CLEAR}não podem participar!{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#25",
+      "source_sha256": "812a4bf435e489696c1c495444e44b4c7aee0ff3eadc1e4a175fb000491ff479",
+      "text": "É preciso salvar o progresso antes{NEWLINE}de entrar. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#26",
+      "source_sha256": "55c033cbd77624287686d88b3ce22f8f3bc37d485af619ea030feb8f6eca8688",
+      "text": "Quer se conectar com um amigo e{NEWLINE}formar uma dupla? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#27",
+      "source_sha256": "eba3c68e464462681fdfcbb9c5547da3d93544d88b39622d58951a43dfd90fe9",
+      "text": "Um de vocês deve liderar,{SCROLL}e o outro deve entrar na equipe. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#28",
+      "source_sha256": "10a4f8f059aaefc4fe0bd0b99eaae37133d1b01a8b50c173d968bb2dbebf28be",
+      "text": "Escolha os Pokémon que vão participar,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#29",
+      "source_sha256": "4f0ad79cc794b7d29256ca1ffdef960ada4800d1a8ebe5e6583f188ca03baa8b",
+      "text": "Alguns são da mesma espécie!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#30",
+      "source_sha256": "32c144069ccb7fe87091826e8e2e27318a96765fca785d2be8298f7fb3934ce5",
+      "text": "Alguns estão segurando o mesmo item!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#31",
+      "source_sha256": "b355f7948be041c2634577dc6b70d0d8a0da4edaaf6bd2ce06e248bea0b380e4",
+      "text": "Esperando a escolha do seu amigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#32",
+      "source_sha256": "127bcadb47eeefb6dd4077fcfae5a85d0ab5d184924cfe8c2645ce6907d0177a",
+      "text": "Agora venha comigo à Sala de Batalha{NEWLINE}Multi, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#33",
+      "source_sha256": "c238c027851ad7de0dc24a5fa289d61ebf60600f4271d2ceeddefed4d9b8123c",
+      "text": "Vocês dois escolheram {VAR:0100:0}.{SCROLL}Combine com o seu amigo e volte,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#34",
+      "source_sha256": "e2fbc521696c881f70bc7bd3377242afc144e306ad92d133b93bd1cc804b238a",
+      "text": "Vocês dois escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}.{SCROLL}Combine com o seu amigo e volte,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#35",
+      "source_sha256": "f6f7858018024732979c4cf2ebf0af102d40fd89bb031bc7d7cfdc944449aefb",
+      "text": "Agora venha comigo ao Salão de Batalha,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#36",
+      "source_sha256": "61cbd8c4d6e64ac9807d260f9b3a22525e3c5039abafd408cdb6fdf8e74ce8f9",
+      "text": "Boas-vindas à Torre de Batalha!{SCROLL}Eu cuido da Sala de Batalha Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#37",
+      "source_sha256": "15ed61a90a0d5f621c6f3b032967b3a19c4242a0008c52a716f8f0e57635676f",
+      "text": "Quer encarar o desafio da Sala de{NEWLINE}Batalha Wi-Fi? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#38",
+      "source_sha256": "dafd54dec681ca4ad8bcc80a38804e09f9c72db43aa4b8f7b1f39d38716de436",
+      "text": "Na Sala de Batalha Wi-Fi, você se{NEWLINE}conecta ao Wi-Fi e enfrenta Treinadores{CLEAR}do mundo todo.{SCROLL}Em cada uma das muitas Salas de Batalha{NEWLINE}da Torre, 7 Treinadores escolhidos{CLEAR}esperam o seu desafio.{SCROLL}Vencendo os 7 seguidos, você ganha{NEWLINE}Pontos de Batalha.{SCROLL}Talvez você até chegue a liderar uma{NEWLINE}Sala de Batalha!{SCROLL}A Sala de Batalha Wi-Fi também usa um{NEWLINE}sistema de classes.{SCROLL}Quem vence sempre sobe de classe. Quem{NEWLINE}perde sempre desce.{SCROLL}Fique cada vez mais forte e enfrente{NEWLINE}oponentes ainda mais fortes.{SCROLL}E, se quiser interromper no meio, não{NEWLINE}deixe de salvar, senão o desafio será{CLEAR}anulado. Não se esqueça disso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#39",
+      "source_sha256": "70548b8bf552c942c273b1a3b1f98515e17402dd218a4e8acbc4fc8cc65bdf28",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#40",
+      "source_sha256": "06634287f59d20b99efd41a9f1a3efe23476790ae0181447f80a7cc994defbfb",
+      "text": "É preciso salvar o progresso antes de{NEWLINE}entrar. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#41",
+      "source_sha256": "6357736c09e63875620302bf7e6c3c29bb1dade40d5a777567eac43be8f1fc17",
+      "text": "Você não tem {VAR:0132:0} Pokémon aptos!{SCROLL}Para participar, precisa de 3 Pokémon{NEWLINE}de espécies diferentes, todos{CLEAR}segurando itens diferentes.{SCROLL}Além disso, Ovos, {VAR:0100:1},{NEWLINE}{VAR:0100:2}, {VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6}, {VAR:0100:7},{CLEAR}{VAR:0100:8}, {VAR:0100:9}, {VAR:0100:10},{CLEAR}{VAR:0100:11}, {VAR:0100:12}, {VAR:0100:13},{CLEAR}{VAR:0100:14}, {VAR:0100:15}, {VAR:0100:16},{CLEAR}{VAR:0100:17}, {VAR:0100:18} e {VAR:0100:19}{CLEAR}não podem participar!{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#42",
+      "source_sha256": "10a4f8f059aaefc4fe0bd0b99eaae37133d1b01a8b50c173d968bb2dbebf28be",
+      "text": "Escolha os Pokémon que vão participar,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#43",
+      "source_sha256": "6e383fb003f58c4225bdc0101071e3e9590c9bb2a2432c127f9c1539947453c3",
+      "text": "Alguns são da mesma espécie!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#44",
+      "source_sha256": "f6e0675dcfb729f159890a98b7bb189ed2c9f183922c4e3e6c189b65f7d36641",
+      "text": "Alguns estão segurando o mesmo item!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#45",
+      "source_sha256": "cbcdb52137fbffa964fd4d78070652cac2a4086b1907fadbec69515c6cab49c5",
+      "text": "{VAR:0103:0} está na classe {VAR:0133:1}.{SCROLL}Digite o número da Sala de Batalha que{NEWLINE}quer desafiar, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#46",
+      "source_sha256": "71a7f3b3dc4048a4577ad504c2ef7aaccb6ad71a63d0ea5cd9798445b7ac296b",
+      "text": "Sala {VAR:0134:0}? Aguarde um momento,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#47",
+      "source_sha256": "6fc910c1882beb247b36495a2f622950b26c854fe9aefb1aa2bcc4e816eeee29",
+      "text": "Certo. Agora venha comigo à Sala{NEWLINE}de Batalha.{SCROLL}Tudo pronto? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#48",
+      "source_sha256": "448b9fced499f9ed8b3f8f14fe04750740f011eb193935e8c261d031a1f9cdb6",
+      "text": "Salvar e interromper o jogo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#49",
+      "source_sha256": "6cf1759bef03c975d1cdbf687df4a0e064afc5a999d6b159c9a12afc7286d94c",
+      "text": "Antes de conectar ao Wi-Fi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#50",
+      "source_sha256": "c76d4ba98c654e72041c02f5593ffeec8dc6bd253b0e0a37b03d783108e6ec1c",
+      "text": "Digite o número da Sala de Batalha cujos{NEWLINE}resultados quer ver, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#51",
+      "source_sha256": "29974314317564b553e4f5d0054c4d829ded89d17a2feec9deb8cf6446b73049",
+      "text": "Digite o número da Sala de Batalha,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#52",
+      "source_sha256": "1be389ea4a760b19643db133c0a150710d091abb1b2ff95fbcf97b87ac96d300",
+      "text": "Recebemos os dados dos líderes{NEWLINE}anteriores da Sala de Batalha {VAR:0134:1},{CLEAR}classe {VAR:0133:0}.{SCROLL}Confira na tela aqui perto, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#53",
+      "source_sha256": "d442202fb511cfb93240235020fb311fc15e49062f89db52f52dbf23f34f0a48",
+      "text": "Bom trabalho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#54",
+      "source_sha256": "20e2f17af0945be27ee6fd4aed3999a011263809b4fe0aba657f18eeeefc1d88",
+      "text": "Meus parabéns! Você venceu 7{NEWLINE}Treinadores seguidos com brilho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#55",
+      "source_sha256": "496b77a49aac7c1d41712a8048bdb373e963792f3347f54141e2355a50e3acef",
+      "text": "E {VAR:0103:0} subiu para a classe {VAR:0133:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#56",
+      "source_sha256": "9c7b4e5f61bed83078003d71149320f07a14b2b31afc6478125e2c8e5665025e",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#57",
+      "source_sha256": "7106f93251bb63f37a7c414194e7c53582ab82bfd03798ca899bf0f7a8cbcd0c",
+      "text": "Quer enviar estes resultados pela{NEWLINE}Nintendo WFC? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#58",
+      "source_sha256": "5b4476ee2c656a1690e95237f15ff72adc998d2e3ecae593e75ca7f449ada226",
+      "text": "O prêmio por derrotar 7 Treinadores são{NEWLINE}Pontos de Batalha.{SCROLL}{VAR:0103:0} ganhou {VAR:0132:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#59",
+      "source_sha256": "70548b8bf552c942c273b1a3b1f98515e17402dd218a4e8acbc4fc8cc65bdf28",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#60",
+      "source_sha256": "590117a69fb12233408b84edb99aee0f933b3c4d47d7b8ab5b6af45fbf568576",
+      "text": "Os seus resultados foram enviados pela{NEWLINE}Nintendo WFC!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#61",
+      "source_sha256": "16112ff83ddb8531c1b91e080b80440c47e5172384c235d0d62634cc65d1a44c",
+      "text": "Obrigada por esperar!{SCROLL}Os seus últimos resultados não{NEWLINE}foram enviados pela Nintendo WFC.{SCROLL}Quer enviá-los agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#62",
+      "source_sha256": "80ffd7a9a1d06e13212a9176347396aa4e76bc6f4ca0a7af634e28b763e4f03f",
+      "text": "Bom trabalho!{SCROLL}Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#63",
+      "source_sha256": "da097227f86eecc957f315a871932ad9868840b79be02fd12212cf19be8f15ca",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#64",
+      "source_sha256": "a0fb7074f9791caed802213b6994b3dfd9e682abcc56b66cba57e6373d261dfb",
+      "text": "Bom trabalho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#65",
+      "source_sha256": "b2ab321393664189080551298f469a6f605a68aa5e8271aca3ee32394dfbbdbb",
+      "text": "Sinto muito, mas você caiu para a{NEWLINE}classe {VAR:0133:0}...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#66",
+      "source_sha256": "87be3c1f07c78157814864968fb3e4854f7d8d0ec7aa94e0e25f282b2844afd2",
+      "text": "Quer enviar estes resultados{NEWLINE}pelo Wi-Fi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#67",
+      "source_sha256": "7184d0f4adae6caa544b400043b1f8ce80c089c004682c37ea5affb30627c180",
+      "text": "Esperamos ver você de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#68",
+      "source_sha256": "590117a69fb12233408b84edb99aee0f933b3c4d47d7b8ab5b6af45fbf568576",
+      "text": "Os seus resultados foram enviados{NEWLINE}pelo Wi-Fi!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#69",
+      "source_sha256": "7a856b59a7c3e5cf0cc7894d8a8a6013e42687cd2fbd549937ce1f9315b24a1b",
+      "text": "É preciso salvar o progresso antes{NEWLINE}de entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#70",
+      "source_sha256": "5ab7d182edf0ba39e03115c3f5c2bb5d981c53acf6026b8b71e163595107b382",
+      "text": "Como prêmio por chegar à classe {VAR:0133:0},{NEWLINE}os Pokémon participantes recebem{CLEAR}uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#71",
+      "source_sha256": "0905b73ff62c58040941edbef1d4e728a6cf4daca7f32ef24066651bc0ab777f",
+      "text": "Pela sua série de {VAR:0134:0}{NEWLINE}vitórias, oferecemos...{SCROLL}um prêmio comemorativo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#72",
+      "source_sha256": "71cf4310e09e610c03b33f70fb25c765a2d694dc0c57d67567b1286779a6fe4f",
+      "text": "{VAR:0103:0} recebeu {VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#73",
+      "source_sha256": "87c13c3f76d13c99526372ccb6eb664deea55e66f9921e852861feb0d3dba76a",
+      "text": "Pela série de 50 vitórias ou mais,{SCROLL}os Pokémon participantes recebem{NEWLINE}uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#74",
+      "source_sha256": "404c134cae4042dc6b28e43ceacf65d01ec9f0ebe168a3ded0870b43c3af0e7c",
+      "text": "Como pode ver, a Fronteira de Batalha é{NEWLINE}um lugar ótimo.{SCROLL}Mas!{SCROLL}Pelo visto, também há lugares parecidos{NEWLINE}fora de Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#75",
+      "source_sha256": "3aaafb705095c3b52b2ebc2eff054e03d5ddfcfc08744cbfa5e5a15ee1046aa4",
+      "text": "Bom trabalho! Deixe-me recuperar os PS{NEWLINE}dos seus Pokémon... Oh, espere, não!{SCROLL}Hoje não vim trabalhar. Vim resolver um{NEWLINE}assunto pessoal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#76",
+      "source_sha256": "83ae35cf0e186b6a83a17bc18893ea54399877a0fce6b42d4985c1494b3eb4db",
+      "text": "Eu?{SCROLL}Sou uma Idol que já estreou, viu?{SCROLL}Mas ainda não tenho muito trabalho,{NEWLINE}então, quando sobra tempo, venho aqui{CLEAR}me divertir...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#77",
+      "source_sha256": "7990d13731a9e4ac417cb67030e14c29cdd43d0417833d8ed761f311d81b3d97",
+      "text": "Depois de tanto treino, eles devem{NEWLINE}conseguir 50 vitórias seguidas...{SCROLL}Né? Né, Pikachu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#78",
+      "source_sha256": "9b77b8ec42e84d7fa6abd47991011cc3e1f3d0119e8fe1d0dbd2fd8c3b5cbcf7",
+      "text": "Pikachu: ... ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#79",
+      "source_sha256": "be2c641c813fce63270e338b7b91f7d1f97e880d1697c9eeefc094ad5566119c",
+      "text": "O tio aqui adora elevadores{NEWLINE}transparentes assim desde criança.{SCROLL}Ha, mentira, mentira!{SCROLL}Como é que ia existir um elevador tão{NEWLINE}bacana quando eu era criança?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#80",
+      "source_sha256": "5969701b369881fe2d0c583acaa3c5e30e55e7f31b0681af1bcbc32bf6c00cb5",
+      "text": "He-he-he! Todo mundo aqui parece{NEWLINE}tão fraco!{SCROLL}...Quem pensa assim se descuida e põe{NEWLINE}tudo a perder, então cuidado, Pikachu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#81",
+      "source_sha256": "5867d4367d8d2fcfd87fa0fd5e13d351055357094d13d0ddf5886b1cb5e077fd",
+      "text": "Pikachu: Pika-chu!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#82",
+      "source_sha256": "1bcecef095f9ec32b508d284ba8f0679177bbffc31cde7c3ff4c011250088505",
+      "text": "Meus parabéns! Pela série de 50{NEWLINE}vitórias ou mais, os Pokémon{CLEAR}participantes recebem uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#83",
+      "source_sha256": "3d74c060d674ea367ce33dec98e519eb462ba5671af0f96b6fde805dc4906ee9",
+      "text": "Meus parabéns! Você chegou à classe {VAR:0132:0}.{NEWLINE}Para comemorar, os Pokémon{CLEAR}participantes recebem uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#84",
+      "source_sha256": "395512143287cc9a35da3d8a20604e2956b70e226332ce99c63cf228f979a87c",
+      "text": "Meus parabéns! Você derrotou o{NEWLINE}Magnata da Torre. Para comemorar,{CLEAR}os Pokémon participantes recebem{CLEAR}uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#85",
+      "source_sha256": "60cbbcca1ef3b92f7aba8596f146c8564bed7bd9abe69b7a249cfe8366eb4d14",
+      "text": "Meus parabéns!{SCROLL}Em honra à sua vitória, oferecemos um{NEWLINE}selo comemorativo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#86",
+      "source_sha256": "e5e919c9add930343d14249653bef0eb7e0fcb0e33a3296823ecf7b6f15fdfbf",
+      "text": "{VAR:0103:0} pôs o Selo de Ouro no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#87",
+      "source_sha256": "7eda695bf5cde6c50095e41459df4dd8ed77975ec90daeeaee2bcde54c0169b9",
+      "text": "{VAR:0103:0} pôs o Selo de Prata no{NEWLINE}Gravador VS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#88",
+      "source_sha256": "09b24807df720f011bb1fd0e029955b434e93b9985b176cc6e782598f9bab790",
+      "text": "Meus parabéns pela sua série de{NEWLINE}{VAR:0134:0} vitórias!{SCROLL}Oferecemos um troféu comemorativo!{SCROLL}Vamos enviá-lo para a sua casa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#89",
+      "source_sha256": "72d824ea32c8e3826e84fadac94dda561df402faa24094e524fec74b109bd8cf",
+      "text": "...Puxa, parece que não há{NEWLINE}mais espaço...{SCROLL}Sinto muito. Abra espaço e volte,{NEWLINE}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#90",
+      "source_sha256": "e6b87ff52daaf34c4f8949e625f005c29b363ac5849e817a952d8bcf1835c378",
+      "text": "Vocês dois escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}.{SCROLL}Combine com o seu amigo e volte,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#91",
+      "source_sha256": "b1ab53c9171b65308279c4ad56cac8620315b2c81b0ebd9396826dfd40b67f66",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#92",
+      "source_sha256": "32018a641f35eacb1b24ec548dc46bc1b691fd6d6cd4aa110937aa12b377ee2c",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos e {VAR:0100:1} não{NEWLINE}podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#93",
+      "source_sha256": "2f9b4902061bfdf2304d0eede8003d58b0435727aaedba0f12c911f5294e60b3",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1} e {VAR:0100:2} não{NEWLINE}podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#94",
+      "source_sha256": "f1b2a8b162a2bde30581d29b96a7ff3c1b19628be752878ddd68d24e09634815",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2} e{NEWLINE}{VAR:0100:3} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#95",
+      "source_sha256": "6af8c82a43510de9fab8c1014b3cdf776a979e74a66010bc9824197cf85b5c12",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3} e {VAR:0100:4} não{CLEAR}podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#96",
+      "source_sha256": "25b2b8e1e375ec46b7aaa24784d5f052d77c5fc3f988fbb485adf21e9c41773b",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4} e {VAR:0100:5}{CLEAR}não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#97",
+      "source_sha256": "f09c68f937f9c02df0527cf9546c2fc9b23983502508254c6f7fa21572d7834a",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5} e{CLEAR}{VAR:0100:6} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#98",
+      "source_sha256": "30e7077eac334824885730c5716dd5fabeaa0aa1d1f40b1680a397ee5a674642",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6} e{CLEAR}{VAR:0100:7} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#99",
+      "source_sha256": "0765d350918d79bd9297d94bed69b44146e0e6463a3eec8ddca3c8cea73f139a",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7} e {VAR:0100:8}{CLEAR}não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#100",
+      "source_sha256": "d4af4572809c7c7c0c7db6d00c7b990671a68465ad66004f52b9bf1fbee710ee",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8} e{CLEAR}{VAR:0100:9} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#101",
+      "source_sha256": "dfe6ee203da4a76dfb77f532caf61056eaf88246b66ddb404c0010137a2e5f74",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4},{CLEAR}{VAR:0100:5}, {VAR:0100:6},{CLEAR}{VAR:0100:7}, {VAR:0100:8}, {VAR:0100:9}{CLEAR}e {VAR:0100:10} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#102",
+      "source_sha256": "9ae3a6671391e1f4f4d24634ecb03e55113c611ff0de129317080a52901f008b",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10} e {VAR:0100:11}{CLEAR}não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#103",
+      "source_sha256": "f7f1889e8178bee50bd14b6c8c25bee08084d99376996d84b563233774e0fab3",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11} e{CLEAR}{VAR:0100:12} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#104",
+      "source_sha256": "2f3915f36add467a64d314c174b8bc4815d90e792b9d352b337d22d141210753",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12} e {VAR:0100:13} não podem{CLEAR}participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#105",
+      "source_sha256": "e204d1186c25fbe8279fe386bbe82673b92c098c01f891939b524700d951de8d",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12}, {VAR:0100:13} e {VAR:0100:14}{CLEAR}não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#106",
+      "source_sha256": "e51d4c81e9b086d3df601fa9e7c981dd8c8dc84d4f221673d1d22e22091e6b89",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12}, {VAR:0100:13}, {VAR:0100:14} e{CLEAR}{VAR:0100:15} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#107",
+      "source_sha256": "4d917d3bf18800921ae74da4ed171b2786ce5d983a6563b52071d81f4cb5cf10",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12}, {VAR:0100:13}, {VAR:0100:14},{CLEAR}{VAR:0100:15} e {VAR:0100:16} não podem{CLEAR}participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#108",
+      "source_sha256": "6e9c0b30185ebbaaf6a3a88cf64f69bc82a9e73833008ef7fe1096a605db15ea",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12}, {VAR:0100:13}, {VAR:0100:14},{CLEAR}{VAR:0100:15}, {VAR:0100:16} e {VAR:0100:17}{CLEAR}não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#109",
+      "source_sha256": "c4777b7cddaaf9489671d3b7fc9276a44e9c58cd1fb3587727bf2c9c5dea085d",
+      "text": "Um momento, por favor!{SCROLL}Você não tem {VAR:0132:0} Pokémon aptos.{SCROLL}Para participar, precisa de {VAR:0132:0} Pokémon{NEWLINE}de espécies diferentes.{SCROLL}Eles também devem segurar{NEWLINE}itens diferentes.{SCROLL}Ovos, {VAR:0100:1}, {VAR:0100:2},{NEWLINE}{VAR:0100:3}, {VAR:0100:4}, {VAR:0100:5},{CLEAR}{VAR:0100:6}, {VAR:0100:7}, {VAR:0100:8},{CLEAR}{VAR:0100:9}, {VAR:0100:10}, {VAR:0100:11},{CLEAR}{VAR:0100:12}, {VAR:0100:13}, {VAR:0100:14},{CLEAR}{VAR:0100:15}, {VAR:0100:16}, {VAR:0100:17} e{CLEAR}{VAR:0100:18} não podem participar.{SCROLL}Volte quando tudo estiver pronto,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#110",
+      "source_sha256": "d67b5ba8c9bab048b245566b2d579bf79b0c92675a8cc3b7d98a76ea8f9ee69c",
+      "text": "Bom trabalho! Esperamos a sua{NEWLINE}próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#111",
+      "source_sha256": "ede9f25c9bad6ceef7a0ae30cf395ba8b5397a60279ac0740ca3fa2556fd4335",
+      "text": "Parece que ainda não há dados...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#112",
+      "source_sha256": "68337f1e862a3a097e412e0c9efd76c7f93019defdbd2eaa61667f476f35abec",
+      "text": "Vamos iniciar a comunicação sem{NEWLINE}fio DS. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#113",
+      "source_sha256": "b0397a76604c964d62a9d3d3d85146fdbaa2780a5b3e0ed9d66579ab3428c7a1",
+      "text": "Esperamos a sua próxima visita!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#114",
+      "source_sha256": "5ed64c30e56f807cfb04a859aef3072c4d367798f5a7364653c7b976ec25816e",
+      "text": "Eu sou o Juiz!{SCROLL}Bom, não é o meu nome de verdade, mas{NEWLINE}todo mundo me chama assim.{SCROLL}Por quê? Porque enxergo os Pokémon{NEWLINE}por dentro... Tenho o misterioso poder{CLEAR}de julgá-los.{SCROLL}Se quiser, mostre-me um Pokémon de{NEWLINE}capacidades notáveis para eu julgar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#115",
+      "source_sha256": "d48761704a88d1f02e57317734458088702a7b2228df9a046cb931b5853e0c44",
+      "text": "Se quiser, mostre-me um Pokémon de{NEWLINE}capacidades notáveis para eu julgar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#116",
+      "source_sha256": "5ed62523010de21deb9340766fa523cbd15c4f162b1e3ba4a56855a1259a0657",
+      "text": "...Ah, é? Não precisa do{NEWLINE}meu julgamento?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#117",
+      "source_sha256": "f2f7a07a83c1ccef55ec8ffdb227cc4e3617ed74efe45f093be9a358753682ff",
+      "text": "Julgar um Ovo?! Isso já é difícil demais.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#118",
+      "source_sha256": "be8b1a683ea29e5599a40ef796b69ac9aada4349abb3bf02fc9fa7a5709593b8",
+      "text": "Entendo, entendo...{SCROLL}O meu julgamento diz que o potencial{NEWLINE}deste Pokémon é...{SCROLL}razoável.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#119",
+      "source_sha256": "d29183fd395230dd77de60a4fbefd620791bfd28974ca818218687520e4fbc8d",
+      "text": "Entendo, entendo...{SCROLL}O meu julgamento diz que este{NEWLINE}Pokémon tem...{SCROLL}um potencial acima da média.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#120",
+      "source_sha256": "452c259facbadddddbbe3f88dbb82a5fbba50d30d45c1d61ee6d410f70860f17",
+      "text": "Entendo, entendo...{SCROLL}O meu julgamento diz que este{NEWLINE}Pokémon tem...{SCROLL}um ótimo potencial.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#121",
+      "source_sha256": "9869f6089baed2efddc93934bfe925ae9e4ac95c560d17149bd8a2090d99ac5a",
+      "text": "Entendo, entendo...{SCROLL}O meu julgamento diz que este{NEWLINE}Pokémon tem...{SCROLL}um potencial extraordinário.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#122",
+      "source_sha256": "d19bbd2ab8d8628b362a09ee3cab36b5e3195f68bdcd13a1d0aa464784fa1a6d",
+      "text": "Aliás, eu diria que o melhor nele são{NEWLINE}os PS.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#123",
+      "source_sha256": "672eca58d4cadab40b877fe50580e7d98624ab9b4d6e4b031fc52cba229d9d4a",
+      "text": "Aliás, eu diria que o melhor nele é{NEWLINE}o Ataque.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#124",
+      "source_sha256": "1d00539c88408a42191d1f0a1737a53e4e7aa24c6a83dc8d26881f51351475a2",
+      "text": "Aliás, eu diria que o melhor nele é{NEWLINE}a Defesa.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#125",
+      "source_sha256": "4c548a6d6c6666931cc3fc5016acb9130059e6635173cd6f4837546d871fa1cd",
+      "text": "Aliás, eu diria que o melhor nele é o{NEWLINE}Ataque Especial.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#126",
+      "source_sha256": "016ccb1170d9627797dc61f8a617313d8afdd3acc04cbf469050e3e9aceba897",
+      "text": "Aliás, eu diria que o melhor nele é a{NEWLINE}Defesa Especial.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#127",
+      "source_sha256": "0fa1e1b1d896f7cab970f3b4f7bfc68fa68d1d9362b70d9d1399a7adc82266a5",
+      "text": "Aliás, eu diria que o melhor nele é{NEWLINE}a Velocidade.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#128",
+      "source_sha256": "56e8325ffdf01819ec4073c38effcc22fcf3c875cb6665c5d76f19486f6ea540",
+      "text": "Nesse ponto, ele é razoável. É o que diz{NEWLINE}o meu julgamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#129",
+      "source_sha256": "ccff2019032a24ca82b6386d17d13326fb4262d106ed5ef0953bb0213dba5e04",
+      "text": "Nesse ponto, ele é muito bom. É o que{NEWLINE}diz o meu julgamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#130",
+      "source_sha256": "e6765810968af89d4da29afd2e4082865d8b552a0c5d1b41c34de5f9826158db",
+      "text": "Nesse ponto, ele é fantástico. É o que{NEWLINE}diz o meu julgamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#131",
+      "source_sha256": "f10d5fd5fc5b7a179e82ee4816d0b80176e4e49f67142a6818482d105c0b722f",
+      "text": "Nesse ponto, não há melhor. É o que diz{NEWLINE}o meu julgamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0094#132",
+      "source_sha256": "ef0bd1ed3aa8a0d6976d0cd2e94c4b8eedcd103ecf17df255e963ea4cb57290e",
+      "text": "Os Pokémon participantes recebem{NEWLINE}uma Fita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

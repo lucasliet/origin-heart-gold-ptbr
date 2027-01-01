@@ -1,0 +1,633 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 366,
+  "source_bank_sha256": "9c79631af935eb4d030a56eb83f22e36b7e8199008a35f3b7fe35a1b90914bcf",
+  "strings": [
+    {
+      "ref": "a027/0366#0",
+      "source_sha256": "77140460fbb171d4bf842a53838c700e7aecf555b093084b05e8f2b230470134",
+      "text": "Uau! É mesmo quem venceu a Liga,{NEWLINE}em pessoa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#1",
+      "source_sha256": "b0814588fc56c3b17826264f4e91439463e1ed84e72b497a66e302623e834400",
+      "text": "Olá, Sr. {VAR:0103:0}. Eu treino por aqui.{SCROLL}Acabei de encontrar um menino cheio de{NEWLINE}energia que disse que o Campeão da Liga{CLEAR}tinha vindo à Cidade de New Bark.{SCROLL}Eu estava achando que era invenção{NEWLINE}dele, e aí vi o senhor vindo para cá!{SCROLL}Mas o senhor é mesmo{NEWLINE}diferente pessoalmente.{SCROLL}Quem não é fã de carteirinha como{NEWLINE}eu teria dificuldade de{CLEAR}reconhecê-lo de primeira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#2",
+      "source_sha256": "ce1a81d0db061f079305908fbd7ceef926e9f3bb68625d9c07c8e5c0597c7fbd",
+      "text": "Olá, Srta. {VAR:0103:0}. Eu treino por aqui.{SCROLL}Acabei de encontrar um menino cheio de{NEWLINE}energia que disse que a Campeã da Liga{CLEAR}tinha vindo à Cidade de New Bark.{SCROLL}Eu estava achando que era invenção{NEWLINE}dele, e aí vi a senhorita vindo para cá!{SCROLL}Mas a senhorita é mesmo{NEWLINE}diferente pessoalmente.{SCROLL}Quem não é fã de carteirinha como{NEWLINE}eu teria dificuldade de{CLEAR}reconhecê-la de primeira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#3",
+      "source_sha256": "200cf465f120d98d9d5bb25bfa7c3144ef15375a7299ec3662fa2263deeb0f19",
+      "text": "Desde que vi as suas partidas, fiquei{NEWLINE}fascinado pelo seu estilo de batalha.{SCROLL}Sempre treinei tendo você como meta.{NEWLINE}Conhecer você hoje é uma honra enorme!{SCROLL}Aceita batalhar comigo e mostrar do que{NEWLINE}o topo da Liga é capaz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#4",
+      "source_sha256": "8e223b0ac07d0eda9f316ebc6e17844e635316e3a1ceb9f47a297c05e57e3265",
+      "text": "É a força de Campeão mesmo!{SCROLL}Achei que tinha treinado até o{NEWLINE}limite, mas você me venceu com{CLEAR}tanta facilidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#5",
+      "source_sha256": "feedb558b2c32b7ba530f3454a20e3dd490201a2544b75730901c12cbc0ed83e",
+      "text": "Você vai viajar por Johto agora, não é?{SCROLL}Aqui há Treinadores de todos os níveis.{SCROLL}Os mais fracos provavelmente vão evitar{NEWLINE}batalhar com alguém tão forte.{SCROLL}Os de nível médio ficam por volta do{NEWLINE}Nv. 65 e podem desafiar você por{CLEAR}conta própria.{SCROLL}Os fortes ficam por volta do Nv. 80.{SCROLL}Eles também treinam por aí, mas não{NEWLINE}desafiam quem passa.{SCROLL}Se quiser enfrentá-los, vai ter que{NEWLINE}puxar conversa.{SCROLL}Batalhar com Treinadores comuns é um{NEWLINE}bom jeito de treinar os Pokémon que{CLEAR}você acabou de pegar em Johto.{SCROLL}Ou enfrente os fortes para afinar a sua{NEWLINE}equipe principal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#6",
+      "source_sha256": "35470d2d1afb2ecd153a7a869b6a0f744a9c9b093f8ab0867bc910307374c8d1",
+      "text": "Obrigado por parar para batalhar{NEWLINE}comigo. Vou continuar treinando{CLEAR}por aqui.{SCROLL}Se precisar de alguém para treinar,{NEWLINE}estou sempre à disposição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#7",
+      "source_sha256": "dd65a063e699f85cd683d39b48c97a2e4505a3b0e40c29e30bddcdc9453ee50e",
+      "text": "Olá! Quer batalhar comigo agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#8",
+      "source_sha256": "97bfee6ae98bd322f995b76a2e52ce20419a771a5071d1864631720f948e2cfa",
+      "text": "Venha me procurar quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#9",
+      "source_sha256": "96b974a785d60a89f2330f629323d4c59737ff821a6e1c3461017745560a6392",
+      "text": "Você conhece o Pokéathlon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#10",
+      "source_sha256": "5e13b163296846197ea73273dd500a740f9b7c1b2af0d826ac6993c577a7ce0c",
+      "text": "O Pokéathlon não é como uma{NEWLINE}batalha Pokémon.{SCROLL}É um esporte em que os{NEWLINE}Treinadores guiam os Pokémon em{CLEAR}provas de atletismo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#11",
+      "source_sha256": "d35c04397d8c874db538559f4c5c5447a5ad874bf43d0d2d9d0db3624f564c74",
+      "text": "Quando eu era pequena, vi na TV{NEWLINE}um atleta do Pokéathlon que usava{CLEAR}um Electabuzz.{SCROLL}Ele chegava em último toda vez, mas{NEWLINE}nunca desistia.{SCROLL}A garra nos olhos dele me emociona{NEWLINE}até hoje. Você também admira gente{CLEAR}assim, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#12",
+      "source_sha256": "143f7cfd487d9219202e993a573fd6c5168223045a7fc3b2c8d9be246aa34f05",
+      "text": "Sim! Não desistir é admirável!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#13",
+      "source_sha256": "8e237548707d8fe7de0deb81c25d9d34981e4c37b4726aa948b622bc04297b2a",
+      "text": "Quem perde devia desistir logo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#14",
+      "source_sha256": "c256d43d95141035bd6e24bc042548f3332783a5275dd620a7f78df20ac63afe",
+      "text": "Quem você está menosprezando?!{SCROLL}Enquanto a gente não desiste, sempre{NEWLINE}muda e melhora!{SCROLL}Se você não acredita no esforço, vou{NEWLINE}mostrar em uma batalha Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#15",
+      "source_sha256": "e8d81fa4e2935a819f5d85ed1857ca61248fd891f0c86319ffaf8f982a20bff4",
+      "text": "Rota 29{NEWLINE}Oeste: Cidade de Cherrygrove",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#16",
+      "source_sha256": "fabbadf611720ce28b2326a58cabdae8c7af04d1c954d367f61301151c150e94",
+      "text": "Rota 29{NEWLINE}Leste: Cidade de New Bark",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#17",
+      "source_sha256": "c6dc29f7ab0196ccd83bad7cf2a3437bfff3912940412a75a203358a00c66d61",
+      "text": "Prefere uma Batalha Individual ou{NEWLINE}em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#18",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#19",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#20",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#21",
+      "source_sha256": "6f58be77631a9fe682e118dfcdb656cf09ede66a6b0ff89dddaeca3674b37aa3",
+      "text": "Sem problema. Lá vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#22",
+      "source_sha256": "30db65730acd4f30ca95bdb8de8cc5559f0f5eb53a2685dbe51e4b5f84abb9b6",
+      "text": "É a força de Campeão{NEWLINE}mesmo. Impressionante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#23",
+      "source_sha256": "fc672eabf3f776b54acd2acff34033bdd7563c384044085b46e0abbf4f6c3f4b",
+      "text": "Noctowl: Noc-tow!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#24",
+      "source_sha256": "a14a2b6a19b6cca6c2b549ee67d088261f1dfc0d6bc97e79f0eaa55f0e2da534",
+      "text": "Elekid: Elee-ki!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#25",
+      "source_sha256": "fe71337c165dbf3f0e80998433dd0e5bdc950ffdf1f5f959a611b70d8a6dd383",
+      "text": "{VAR:0103:0}: Invadir um laboratório para{NEWLINE}roubar... Será que a Equipe Rocket está{CLEAR}por trás disso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#26",
+      "source_sha256": "843354cee67fa08202ec5daf75d3213310fb7811d861dfa1b7f9ead8ab4c00ee",
+      "text": "Buááá... Snif... Eu confiava tanto no{NEWLINE}meu esforço...{SCROLL}Mas hoje levei uma surra de alguém que{NEWLINE}despreza quem se esforça. Snif...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#27",
+      "source_sha256": "f9b416f6b07a5dd57dcf77493b5867223959e64c98775a41a2f616245327a65f",
+      "text": "Não, eu, Casey, não posso desanimar!{SCROLL}O atleta do Pokéathlon que admiro{NEWLINE}chegava em último toda vez, mas sempre{CLEAR}seguia lutando com um sorriso.{SCROLL}É esse espírito que eu quero ter,{NEWLINE}então também preciso da vontade de{CLEAR}nunca desistir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#28",
+      "source_sha256": "9ddbe3266901ee50dcef2d55937d1bcfaaccd11d1b6dbf1dcadb160bbb1d65c3",
+      "text": "É, isso mesmo! O Tio Bolota tem{NEWLINE}razão! Não posso desistir por causa{CLEAR}de uma derrota.{SCROLL}Vou continuar correndo atrás do{NEWLINE}meu sonho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#29",
+      "source_sha256": "9c014e237b5dd3832881362b5deebca89b864df1a550c21bd8534a15d3ddc5e7",
+      "text": "Ah, você me seguiu até aqui. Escute,{NEWLINE}ainda não consigo vencer você.{SCROLL}Mas nunca vou desistir nem me dar{NEWLINE}por vencida!{SCROLL}Para provar a minha determinação,{NEWLINE}vamos batalhar de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#30",
+      "source_sha256": "4ac6a5f82a4dd47cc7a2db02a88ac67acb86c51701543c793054f8faf642a25b",
+      "text": "Você venceu de novo, mas não vou mais{NEWLINE}desanimar por causa disso.{SCROLL}Vou provar com o meu esforço: quem{NEWLINE}persiste sempre chega a algum lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#31",
+      "source_sha256": "c782bb1c56f49006cfada0a0c10ead5a86d34c078e3e2f2ad40d64aee4dcf48f",
+      "text": "Sou o Tio Bolota e faço Caixas{NEWLINE}de Bolotas.{SCROLL}Só dá para colher os frutos daquela{NEWLINE}árvore com uma Caixa de Bolotas minha.{SCROLL}Quer comprar uma? Vai ajudar muito na{NEWLINE}sua via...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#32",
+      "source_sha256": "6ad3f3d62a70b398481154177e98d5de1a2477d286ad9fa5fa90048896fa2465",
+      "text": "Ah! Isso que você está{NEWLINE}segurando... É uma Caixa de Bolotas{CLEAR}feita pelo Sr. Kurt!{SCROLL}Que primor! Trabalho de um verdadeiro{NEWLINE}mestre, muito melhor que o meu.{SCROLL}Você me venderia a sua Caixa{NEWLINE}de Bolotas?{SCROLL}Pago $5000 e ainda dou uma das minhas.{SCROLL}Assim você continua juntando Bolotas.{SCROLL}E aí, o que me diz? Quer trocar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#33",
+      "source_sha256": "3027e751cf30e8b8b76ad317e63e228c4cb946f5bdc04a6f9d5e64261ae775d8",
+      "text": "Achou pouco? Então que tal $10.000 e{NEWLINE}mais uma das minhas Caixas de Bolotas?{SCROLL}Fechado?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#34",
+      "source_sha256": "4da248f5b251dc9799b4a38a367586fd5c01fbc8080e1421cbe071796b049c68",
+      "text": "De fato, a Caixa de Bolotas do Sr. Kurt{NEWLINE}é um tesouro raro.{SCROLL}Então dou $20.000, uma das minhas e um{NEWLINE}kit de bolas de Bolota.{SCROLL}Agora, sim, você troca, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#35",
+      "source_sha256": "d117f9b38f65742f8714281bd5da41bfd687afc4b110a29c965be11c3cec4065",
+      "text": "Se gosta tanto assim da Caixa de{NEWLINE}Bolotas do Sr. Kurt, guarde como{CLEAR}herança de família!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#36",
+      "source_sha256": "d69d7ce963065e097ac21b9152dcec21d63e53d58629bfdd9aea9d2f059de52d",
+      "text": "Obrigado pela troca. Aqui estão o{NEWLINE}dinheiro e a Caixa de Bolotas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#37",
+      "source_sha256": "23acd2ce2bc6a0154b4e620a7a83931d5b5e4af848006689549bdb519c046092",
+      "text": "E aqui está o kit de bolas de Bolota,{NEWLINE}como prometi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#38",
+      "source_sha256": "d084056dc5d023a3b20fd7592822b893048e39ef64ff2f37a3ad83117ccf30eb",
+      "text": "A Caixa de Bolotas do Sr. Kurt é{NEWLINE}mesmo linda.{SCROLL}Mas, para guardar Bolotas, não tem{NEWLINE}diferença nenhuma das minhas, que{CLEAR}são comuns.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#39",
+      "source_sha256": "2b5f6ade729fdefd8a46e7238147cccaac5f67730a4a155acabf7169bbdfc93f",
+      "text": "Você só tem um Pokémon.{SCROLL}Para uma Batalha em Dupla, traga pelo{NEWLINE}menos dois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#40",
+      "source_sha256": "6c5ebdad86cb4de6dc6a85b626ba0d26ad5118e217cffc130a285820a402ea43",
+      "text": "Sou seu fã de carteirinha!{SCROLL}Quando a Liga Índigo passou na TV, meus{NEWLINE}amigos e eu discutimos quem era mais{CLEAR}forte, você ou o Líder de Ginásio Blue.{SCROLL}Fiquei firme do seu lado.{SCROLL}Por favor, realize o desejo deste fã e{NEWLINE}batalhe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#41",
+      "source_sha256": "3533afb0170157a8365d1e0055d6585757b1fef4e7de44538634bfe6e6d94c5e",
+      "text": "Sou seu fã de carteirinha mesmo!{SCROLL}Quando correu o boato de que o Giovanni{NEWLINE}tinha ferido você, teve gente dizendo{CLEAR}que ele era o mais forte do mundo.{SCROLL}Toda vez que eu encontrava alguém{NEWLINE}assim, dava uma boa surra para{CLEAR}defender o seu título de “mais forte”!{SCROLL}Por favor, realize o desejo deste fã e{NEWLINE}batalhe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#42",
+      "source_sha256": "c3684dc579e25531264ef004cc50b6f6f517815dbe95adf7d2279fd0b9a44f5f",
+      "text": "Encontrar você aqui hoje só pode ser{NEWLINE}o destino!{SCROLL}Por favor, realize o desejo deste fã e{NEWLINE}batalhe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#43",
+      "source_sha256": "c407587ed8a1c2da8996ef4a4b1af08cabf1d0091c433a8b35ce9933b87002f4",
+      "text": "Obrigado por aceitar batalhar comigo!{NEWLINE}Vou dar tudo de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#44",
+      "source_sha256": "9e0afff7e2a206a68c2a3a8ea3857c2c5554043a006600b082e85f93ecd34502",
+      "text": "Perdi. Levei uma surra{NEWLINE}completa... Buááá!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#45",
+      "source_sha256": "ec3837957514b8c08c4477b27304e6d0f5b0971427243760c077ec7e625b42fb",
+      "text": "Hum, você tem bom gosto. Então vamos a{NEWLINE}uma batalha Pokémon amistosa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#46",
+      "source_sha256": "bc9e4f4c1a5fc3843d263ad4d00e6e699d356dca5c7e4d33db5ecdfd0f3dc39d",
+      "text": "Uau, você é incrível! Nem parece que{NEWLINE}acabou de sair da Cidade de New Bark.{SCROLL}Tome, fique com isto para lembrar da{NEWLINE}nossa batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#47",
+      "source_sha256": "7c7db05a27b4bf7313afa0163d3767cf1ca533a36c09e907b8b7e2bd087ecd1e",
+      "text": "Em homenagem àquele atleta que nunca{NEWLINE}desistiu, vou treinar muito.{SCROLL}Um dia, vou vencer todas as provas do{NEWLINE}Pokéathlon com uma equipe dos meus{CLEAR}Pokémon amarelos listrados favoritos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#48",
+      "source_sha256": "c12e82f833600d177f1398ccb1989dc131d08aed973778087ffdfa6e74abe950",
+      "text": "Uma moça bonita vem aqui{NEWLINE}toda terça-feira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#49",
+      "source_sha256": "4f274f2263703ef3d35868825d27c1efbe3d717c33c59280d89bca2768562473",
+      "text": "Quando você vê um Treinador passando,{NEWLINE}já pode começar uma batalha Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#50",
+      "source_sha256": "4226379526c305cd29dd7ab7bd3be9bb5e847fe2ce589ae7d885c4f0a905781e",
+      "text": "Dá para sentir de longe a aura de{NEWLINE}alguém muito forte em você. É melhor eu{CLEAR}manter distância.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0366#51",
+      "source_sha256": "d136c516ecb6043c7242229f4ca16ebeac72a645758870b70de8247c012e9e76",
+      "text": "Só batalho com quem está começando.{NEWLINE}Está na cara que você é profissional,{CLEAR}então vá treinar com outra pessoa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

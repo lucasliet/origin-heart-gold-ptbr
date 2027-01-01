@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 212,
+  "source_bank_sha256": "aa039660018d3e23de7adbc7c10169edac3660ecdd2ca14ceb3b811a91879a33",
+  "strings": [
+    {
+      "ref": "a027/0212#0",
+      "source_sha256": "d19fd35ebdadae4350da7c971c2682606586c11d29457db9e93f4102fc20ce88",
+      "text": "Toque na tela de baixo!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0212#1",
+      "source_sha256": "38b6d0171ee3921264b58ae187edbadd995bdcd55470b9a8e93045777f9c1867",
+      "text": "Olhe para a tela de baixo!{VAR:0200:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0212#2",
+      "source_sha256": "b960ffae9e19afd44179aceb26899eb5cf367fc4b8d1fe8b7437cf804e047fb9",
+      "text": "Use a tela de cima!{VAR:0200:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0212#3",
+      "source_sha256": "f53a81057d04cadd485f5477c9a5c4f6fb496ad91ca9ae68725771c39e45647e",
+      "text": "Olhe para a tela de cima!{VAR:0200:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

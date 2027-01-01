@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 209,
+  "source_bank_sha256": "d1358f8be338acd319e623483356939ead663d9986970ff98711f1c3a14ca6ec",
+  "strings": [
+    {
+      "ref": "a027/0209#0",
+      "source_sha256": "c30de5819cc72d4aef6f38c6aa8ef20e293ecd7e4c42f3c19e34d154ac52f14b",
+      "text": "Parece que dá para cortar esta{NEWLINE}árvore! Usar Cortar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#1",
+      "source_sha256": "b21f964e08be62e04aa35a7c7bc0116be1ddf0f7169fe1a5cd78c375b11fc036",
+      "text": "{VAR:0100:0} usou Cortar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#2",
+      "source_sha256": "4ffd441985c3fe393ef51fd6e810abf5214e171e5c7ca074a0e501ed62b96bbf",
+      "text": "Parece que dá para cortar esta árvore!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#3",
+      "source_sha256": "53da064accf1020eadf57bac7066e7ff95db9163a7073e576f31533b25560f5c",
+      "text": "Parece que um golpe de Pokémon{NEWLINE}pode quebrá-la! Usar Esmagamento{CLEAR}de Pedras?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#4",
+      "source_sha256": "219cd1d75e1d6a8f78160bc1e3c4079bc16dc2cd859da124ea5b0bc80026bf3e",
+      "text": "É uma rocha bem dura... Talvez um golpe{NEWLINE}de Pokémon possa quebrá-la.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#5",
+      "source_sha256": "876900638875ca8387657a938d244b8eb9ad48b3a96a0af9908f60b228becb45",
+      "text": "{VAR:0100:0} usou Esmagamento{NEWLINE}de Pedras!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#6",
+      "source_sha256": "d6964352bc1366db64c5941cf311ed72e73b772ed8915a285e9afdeba8d38021",
+      "text": "Entre os destroços{NEWLINE}havia: {VAR:0108:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#7",
+      "source_sha256": "532f10f61c2897c07003646b2a679c54605aa98c5705caec7c622ecf1a1a7359",
+      "text": "É uma pedra enorme... Talvez um{NEWLINE}golpe de Pokémon possa empurrá-la.{SCROLL}Quer usar Força?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#8",
+      "source_sha256": "555f4a98178667c7a586e4f9ad0472d7ee75c28ac3c5789dc77ea817c94bd15d",
+      "text": "{VAR:0100:0} usou Força!{SCROLL}Com a Força de {VAR:0100:0}, agora dá{NEWLINE}para mover as pedras enormes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#9",
+      "source_sha256": "6434bb7b35147eed64ac1f006d5f0ea8e073611a16fc060d78bcda854a8d386f",
+      "text": "É uma pedra enorme... Talvez um golpe{NEWLINE}de Pokémon possa empurrá-la.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#10",
+      "source_sha256": "3a9dc63d17789fba30965c374f1cac02368b643a7ae69ca63f8af99f62bcd4be",
+      "text": "Com a Força, agora dá para mover as{NEWLINE}pedras enormes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#11",
+      "source_sha256": "dcbfcd8809266458868b0474d781280a403d2d16c71837b530fd927ee27cb0dc",
+      "text": "{VAR:0100:0} usou Força!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#12",
+      "source_sha256": "817a4a5891f0abf36512b29d6a2416470cc9e0ea6f83e5c403e3aa80749816c8",
+      "text": "Com a Força de {VAR:0100:0}, agora dá{NEWLINE}para mover as pedras enormes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#13",
+      "source_sha256": "93d310f5061e5f1cf7c2ded554da4693fa20a17d5251b813e828bab6b407238b",
+      "text": "A pedra caiu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#14",
+      "source_sha256": "cced9f18a1099b55959afa4681ea35f212530da61713dbb4362eb3de28f7fe5f",
+      "text": "A água é de um azul profundo.{NEWLINE}Usar Surfar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#15",
+      "source_sha256": "db1b248845256d5bd2320ee39284f303ef54ef855f9631261c987662986e616f",
+      "text": "{VAR:0100:0} usou Surfar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#16",
+      "source_sha256": "f252aec90bd81f55f61c6fb049d4c0b8d8cdd006846567d50caa829eb6b3359d",
+      "text": "Não dá para usar Surfar com alguém{NEWLINE}acompanhando você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#17",
+      "source_sha256": "a31fd88fd2abea02cc5ecef2747228fe2a0bc4ddec9c8a11100112bc32191736",
+      "text": "Uma névoa densa cobre a área...{NEWLINE}Quer usar Dispersar Névoa?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#18",
+      "source_sha256": "8f5c6304b83084a56b26b6cd5c3137163ca005be700c3a12db9cddb53c1da62c",
+      "text": "{VAR:0100:0} usou Dispersar Névoa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#19",
+      "source_sha256": "39e0ef4b2b029b585a167aa828dc034862920fb88eccf9d6eb0ec09c510e7b96",
+      "text": "Uma névoa densa cobre a área... Será{NEWLINE}que um golpe de Pokémon a dissipa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#20",
+      "source_sha256": "042964c59727ec10c5c8758c575fef52ca8cd2be5515d7e5ae864837085d0f92",
+      "text": "O paredão é bem rochoso... Quer{NEWLINE}usar Escalada?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#21",
+      "source_sha256": "0cccc11e70f8b59bcd694ba9adf6196133e496779220540d59ccd7850de6e44f",
+      "text": "{VAR:0100:0} usou Escalada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#22",
+      "source_sha256": "75197381e3ad3671deb799bd0aee8f2f72a3a318530587980e34e5a9e44d50df",
+      "text": "O paredão é bem rochoso... Será que dá{NEWLINE}para escalar com um golpe de Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#23",
+      "source_sha256": "35af3dae9196f5e4386ec65c70ece257098bc87ab51d845ae69c231f5cc075e2",
+      "text": "Não dá para usar Escalada com alguém{NEWLINE}acompanhando você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#24",
+      "source_sha256": "bf7a90cb954cc1352b7e65bce95a0232dd23be6c136d630d6f79ea3251de498a",
+      "text": "É uma cachoeira enorme! Quer{NEWLINE}usar Cachoeira?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#25",
+      "source_sha256": "43d0f739bd7d5570a7f835b62367f166499c9d14638ccbd4ce31eab80716f820",
+      "text": "{VAR:0100:0} usou Cachoeira!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#26",
+      "source_sha256": "6d8869dc55c24b2d378dbbb30d868d89bf5a3a681756d654e4c0090d2eb4909d",
+      "text": "Um paredão de água despenca com{NEWLINE}um estrondo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#27",
+      "source_sha256": "a2d969b3c3f1b0b0377e51505b360fd139b541e2a5a442ade172e496ee414080",
+      "text": "Teletransportar para{NEWLINE}{VAR:0104:0}, a sua{CLEAR}última parada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#28",
+      "source_sha256": "cb4e5d45240c63b3f4d97f9b5d33a20910f639421e316c246c6300ed77b2c949",
+      "text": "{VAR:0100:0} usou Clarão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#29",
+      "source_sha256": "2a989c7bc22ef05622ea37452aba5bead109a80e7290e76f483a6ffc07cf6307",
+      "text": "É um redemoinho enorme! Quer{NEWLINE}usar Redemoinho?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#30",
+      "source_sha256": "c22e10e171dbf717c0b60363495f9f9bc2f905cd852b9ac4a8102b89d2ca3a02",
+      "text": "{VAR:0100:0} usou Redemoinho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#31",
+      "source_sha256": "bf1329c5f7c7cebcee3d1856f4c62b01ffd5f81560456914c3aecb0d972d57d7",
+      "text": "A água gira sem parar com um estrondo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#32",
+      "source_sha256": "bf80451a8b214c9e636804c02432250b8de757e5726125d5d6b5f71201115675",
+      "text": "É uma árvore de tamanho médio! Quer{NEWLINE}usar Cabeçada?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#33",
+      "source_sha256": "cc7ef03b2b7474eef823bdeb74e1aaba5c9e56b34753c0dd7cafd9b61333ef5e",
+      "text": "{VAR:0100:0} usou Cabeçada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0209#34",
+      "source_sha256": "ecee980b8bb726cf79cdfd46b28d2222c1a7e6f83b300c5b49596dad0e20ff3c",
+      "text": "Aqui há uma árvore grande, perfeita{NEWLINE}para usar Cabeçada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

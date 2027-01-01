@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 7,
+  "source_bank_sha256": "8f4cd9714f66e05ad09a59b47b66212d5c1928d9fb262366c7b407319f61c94d",
+  "strings": [
+    {
+      "ref": "a027/0007#0",
+      "source_sha256": "fc863a3d88b9f99be25001da27ebf17499c2eee541ed3e419122cf4c78e80a5b",
+      "text": "Apagar todos os dados salvos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0007#1",
+      "source_sha256": "fa549d87b27d5b56a66da3ed8a1ef160b726974d0a3a158b42e76d3765e2df70",
+      "text": "Depois de apagados, os dados não podem{NEWLINE}ser recuperados.{SCROLL}Os dados registrados no Pokéwalker{NEWLINE}também serão apagados.{SCROLL}Apagar os dados mesmo assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0007#2",
+      "source_sha256": "b31e59bb6a39d9c453db2b83a70383b55a091212c5f9080b70f9da3f032730e0",
+      "text": "Apagando... Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

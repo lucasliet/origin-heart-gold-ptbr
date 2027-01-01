@@ -1,0 +1,2004 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 180,
+  "source_bank_sha256": "69b31c0a29dd490ec39b02c146fc23434ca566833b738e10b65fec464aef2dc0",
+  "strings": [
+    {
+      "ref": "a027/0180#0",
+      "source_sha256": "f0987786840aad12cd38e880fa85f459b337e20f9884e67bf0eee6b9537efbf9",
+      "text": "O sinal de comunicação está fraco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#1",
+      "source_sha256": "421eeeb95f871cab779369107ef3e8690117b21bd3ffabd9000515647aa67e0e",
+      "text": "Aguardando a resposta{NEWLINE}de {VAR:0103:1}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#2",
+      "source_sha256": "44d1efc12e9ee1e44931c363127c895515a103c26768d1b364df87e783fec1b5",
+      "text": "Pedindo para entrar no grupo de{NEWLINE}{VAR:0103:1}! Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#3",
+      "source_sha256": "fafad7af685a9edcb74dc3b12da50389d14ab32763dd6e91e168b2cd74cebc4c",
+      "text": "Sair do grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#4",
+      "source_sha256": "59b1abf509a682c48041df39bc7c9a568acd8f15b4f7c3a558cee18fb21dbb64",
+      "text": "Resposta de {VAR:0103:1}: OK.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#5",
+      "source_sha256": "bf3d75b1fe88fe79720c0d3f97de79eb27d97529619123651e0de710a458f2cf",
+      "text": "Resposta de{NEWLINE}{VAR:0103:1}: não...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#6",
+      "source_sha256": "558649f194169e13d180ed6019ed9b8899931ae06bc4de34846f3a1fc963dece",
+      "text": "Você saiu do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#7",
+      "source_sha256": "b7a692a69b7a685b82ae2f0d66c7b7d3b6149748a85e34c52482cb562c234bf6",
+      "text": "Troca de Pokémon! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#8",
+      "source_sha256": "7c21026b36d23dae40e7c37df6d01c5f988479c1a04455cabdfc85eed22c28ba",
+      "text": "Batalha Individual!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#9",
+      "source_sha256": "5a0931b37bf801194db7b6d48adcc7e92742f229dfd2c68010d38e4df0b7ab27",
+      "text": "Batalha em Dupla! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#10",
+      "source_sha256": "075c84de58c629e9fec0c4eae7ae51d9d85dff910e12b792f2b271c9759105fe",
+      "text": "Batalha Multi! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#11",
+      "source_sha256": "e035e81c23f23371be22b8d6105ef4790fa7561e225e5f13327bee345dc6a5cf",
+      "text": "Batalha Mista! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#12",
+      "source_sha256": "dfff53c33626cbeeb4278f8cf652a253cbba7babb60163f431b6736f9d57da91",
+      "text": "Batalha Nivelada! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#13",
+      "source_sha256": "fea3308d314531ed31ca741aaa80743399fdb0164f409e94c1d255afc300e2f3",
+      "text": "Conexão Safári! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#14",
+      "source_sha256": "ebcf7b7a598c30c7ee6c5b9c2c415751f18dffd6a70eac7a82e6f6d1657f3e63",
+      "text": "Pokéatlo! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#15",
+      "source_sha256": "528ad94a1227c8c2e5966939ca857ec5131fc82d3b8614d70501221a78f331fd",
+      "text": "Quando o grupo estiver pronto:{NEWLINE}Botão A: avançar{CLEAR}Botão B: cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#16",
+      "source_sha256": "375902bb240efd9fd199062c6937a6bdaa2c02a671f7d79c03b0d42c96f8a7f2",
+      "text": "Canto de Registros!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#17",
+      "source_sha256": "528ad94a1227c8c2e5966939ca857ec5131fc82d3b8614d70501221a78f331fd",
+      "text": "Quando o grupo estiver pronto:{NEWLINE}Botão A: avançar{CLEAR}Botão B: cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#18",
+      "source_sha256": "43ddd216d22598d9273744c3bf292f2fb911af4d77e21fb67b60ae843aa05555",
+      "text": "Torre de Batalha! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#19",
+      "source_sha256": "1a6396860abeeac1580e5c25afb1e9c504f2afdab52563401dfb0a89ff075ae4",
+      "text": "Fábrica de Batalha, Nível 50!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#20",
+      "source_sha256": "e70bef4518b80137ccb0ab0b17eb3297d3f9bed2e5f762b8e16588c3b7e6eddc",
+      "text": "Fábrica de Batalha, Nível Livre!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#21",
+      "source_sha256": "004eb76263702c7c6c1d50b4c67c66e467f7d113f819eadd95139e30c1490806",
+      "text": "Palco de Batalha! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#22",
+      "source_sha256": "8662597320b13d473e3e679251f41dcea0b71dd9ee66d1762479043b2e06a7bf",
+      "text": "Castelo de Batalha!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#23",
+      "source_sha256": "a21ab45f1b20bf054f435af8325c3eef459c9d623b4a0558e1aaa2035d44ebc4",
+      "text": "Roleta de Batalha! Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#24",
+      "source_sha256": "e1170418d6e7f0b0660165f638bd1d1ea34098dadec4acb40527b2baf202c746",
+      "text": "Contato de {VAR:0103:1}!{NEWLINE}Fazer uma troca?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#25",
+      "source_sha256": "bf6e65deae61f4f632a22f114bda03d5bf0b7c9043ea6c8074dfc37d07ee5cfb",
+      "text": "Contato de {VAR:0103:1}! Fazer uma{NEWLINE}Batalha Individual?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#26",
+      "source_sha256": "04aba9b14a9b74f051ad824416932a6c40d87f767002f21151fd9d47efd4beb1",
+      "text": "Contato de {VAR:0103:1}! Fazer uma Batalha{NEWLINE}em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#27",
+      "source_sha256": "ba1c64814b6917fb269cf8d52353045a4550b1fea7ce58b8523b7aefe5de39d6",
+      "text": "Contato de {VAR:0103:1}! Fazer uma{NEWLINE}Batalha Mista?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#28",
+      "source_sha256": "5274be4cb297095428fdac9b8725232eac1e9d4250d37ef7c2a1577f74e48f8c",
+      "text": "Contato de {VAR:0103:1}! Fazer uma{NEWLINE}Batalha Nivelada? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#29",
+      "source_sha256": "4ec5e4db6642c3a20b2ae9fb29c6eb10433ea58fed9d1e57e88d9c11a5e6cb98",
+      "text": "Contato de {VAR:0103:1}! Fazer uma{NEWLINE}Conexão Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#30",
+      "source_sha256": "a17abb41daba492b5b480c123b266b5e12c67c46212705e6ec0fc20d77b61eba",
+      "text": "Contato de {VAR:0103:1}! Formar um grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#31",
+      "source_sha256": "a17abb41daba492b5b480c123b266b5e12c67c46212705e6ec0fc20d77b61eba",
+      "text": "Contato de {VAR:0103:1}! Formar um grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#32",
+      "source_sha256": "fb64d384657375646c8ca90f949d20c793b8a177e6716cdd975f62863a44e219",
+      "text": "Contato de {VAR:0103:1}! Desafiar a{NEWLINE}Torre de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#33",
+      "source_sha256": "511ffff824b69cb19e61759badcc9519abf81d6a3ddec2eb70c2a2864257fb94",
+      "text": "Contato de {VAR:0103:1}! Desafiar a{NEWLINE}Fábrica de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#34",
+      "source_sha256": "4c6842644d77a6a679bfdedad3b48e1782c0b631d78072bbfeb4e42a7ce09b0e",
+      "text": "Contato de {VAR:0103:1}! Desafiar o{NEWLINE}Palco de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#35",
+      "source_sha256": "fbea2406e49a14cf1001c48b0fb4de261cbdc33b13277d8c874af96b9cc63682",
+      "text": "Contato de {VAR:0103:1}! Desafiar o{NEWLINE}Castelo de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#36",
+      "source_sha256": "493893c00b373f3a288ce2dcb7d89a0fb17926d6a5880c5e090b9875bf3264bd",
+      "text": "Contato de {VAR:0103:1}! Desafiar a{NEWLINE}Roleta de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#37",
+      "source_sha256": "a17abb41daba492b5b480c123b266b5e12c67c46212705e6ec0fc20d77b61eba",
+      "text": "Contato de {VAR:0103:1}! Formar um grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#38",
+      "source_sha256": "803dae4d965a4b2531b14a86ed520e9aa107638308a719cb2d30e164f901facb",
+      "text": "Batalha Multi!{NEWLINE}Este grupo está bom?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#39",
+      "source_sha256": "79779769b25ca547fad75aa3a9e30885567187cb43ff57979eff2f2c072542e5",
+      "text": "Este grupo está bom?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#40",
+      "source_sha256": "5f683f662e7b59f94566c759b661cbb18f9f691bdd660b90770844a1d2b3e32e",
+      "text": "Canto de Registros! Este grupo{NEWLINE}está bom?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#41",
+      "source_sha256": "8b0a37771e4d25b1274bb69fadc1e4802847c676295dd67252ebb2e602b7d016",
+      "text": "Concurso! Este{NEWLINE}grupo está bom?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#42",
+      "source_sha256": "07a12a43f4149242f007615548f439549dad77c143889afffe66deaee856dac6",
+      "text": "Pokéatlo! Este{NEWLINE}grupo está bom? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#43",
+      "source_sha256": "e7c9af77ef37b5f2cce78149075dff2899cb24cec407a77b56f71938a4a758c3",
+      "text": "Desistir da Batalha Multi com{NEWLINE}este grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#44",
+      "source_sha256": "48aa86c155ce44a2c021c313824f0d7cef95009b13cc896deabaced96666adaf",
+      "text": "Desistir de cozinhar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#45",
+      "source_sha256": "8908d8951d9766410f79aa1b21907981d0b3a0123d30c46d60b723016dddf151",
+      "text": "Desistir do Canto de Registros com{NEWLINE}este grupo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#46",
+      "source_sha256": "c760b1f7c40c46fb1d7e8aecf40030e90b0b0d695c7f1889f474f8e3768e5b4c",
+      "text": "Desistir do Concurso{NEWLINE}com este grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#47",
+      "source_sha256": "e60325a23477de4040d9fd3347ff35af44de6e682dd36b5822597d4e68212d15",
+      "text": "Desistir do Pokéatlo com{NEWLINE}este grupo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#48",
+      "source_sha256": "863c041f1f68f26578c7b8a2cf51ce342f5895ce512ccc17f047b49c89d542e5",
+      "text": "Troca de Pokémon: escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#49",
+      "source_sha256": "1a494a41e1faa5d28ba3fa6c0ab8ceceb8556fba4a94c60c6f92fa7f4ae37714",
+      "text": "Batalha Individual: escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#50",
+      "source_sha256": "9b1b54da1896800de5d873ab37125da1cbca595f05e30a2139d88dc861c255e3",
+      "text": "Batalha em Dupla: escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#51",
+      "source_sha256": "4df20c318423909b237d10e9f3ed1d3dc18bc89a388a2e3f4fd080dbbff1f7c6",
+      "text": "Batalha Multi:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#52",
+      "source_sha256": "3ea55f05233a5549b7237c948abb8c4ce240edf03ca40f482c827670ce13aba1",
+      "text": "Batalha Mista:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#53",
+      "source_sha256": "449f5004a5c9788e07896fe88826acd803b4eafbea712d7ddaed55fe2cf6f90f",
+      "text": "Batalha Nivelada:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#54",
+      "source_sha256": "063065a833f9e8a3ef3756c804961349fba776ff9225a4b8951d41db228dba02",
+      "text": "Zona do Safári:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#55",
+      "source_sha256": "c114b5ac528a9dc8d9eac34dad99e4cb84efc59066b6a7ae1f298cfbb515dd54",
+      "text": "Pokéatlo:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#56",
+      "source_sha256": "e9f4b23fd5ba1e97108aaa600a2eb28858d25eb58072a60b0396c52adfac3e4e",
+      "text": "Cozinha: escolha alguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#57",
+      "source_sha256": "7ec98a68f59b3eaf75caea147a3ba8311cb753ce6c05ea6c44e2a9faf76e2811",
+      "text": "Canto de Registros:{NEWLINE}escolha alguém. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#58",
+      "source_sha256": "29476bd336bd1d7bf5adf16df4026abe58cb006163337193e1a111406af6dd87",
+      "text": "Concurso:{NEWLINE}escolha alguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#59",
+      "source_sha256": "ff0c793d9c77a879d9d80892cc48705e58f5e1426f3edee4b210bca0ba8ba203",
+      "text": "Escolha quem vai com você à Torre{NEWLINE}de Batalha. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#60",
+      "source_sha256": "a497d1e5b6474105e1edbcc22b7d6f9c6f62bfdbf68069e97cd307e7a85d1225",
+      "text": "Fábrica de Batalha, Nível 50:{NEWLINE}escolha quem vai com você. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#61",
+      "source_sha256": "32cc5427ebe564e6e9e893d49084d545f07f2a7c9ffbe0eae19e77b0345359cb",
+      "text": "Fábrica de Batalha, Nível Livre:{NEWLINE}escolha quem vai com você. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#62",
+      "source_sha256": "040cc45429c1e03a0bb8632811a5a61e73daaabd19d427fe3e5f88ed35949bd3",
+      "text": "Escolha quem vai com você ao Palco{NEWLINE}de Batalha. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#63",
+      "source_sha256": "33c1ea680087cc3cb90767ef3fc1fb6bcb8f389f482526c22aa7707c8ba20ae0",
+      "text": "Escolha quem vai com você ao{NEWLINE}Castelo de Batalha. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#64",
+      "source_sha256": "d7dbbd22d0883127e58d993d66894d78f8c31377008639fdf309b329b522bfc3",
+      "text": "Escolha quem vai com você à Roleta{NEWLINE}de Batalha. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#65",
+      "source_sha256": "87b4d33fd0ed6d4c2bc1174bcc43e0efe12851ca192634436c3274c892dcf9ea",
+      "text": "O sinal de alguém do grupo está fraco.{SCROLL}Refaça a inscrição desde o começo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#66",
+      "source_sha256": "c95d226cc1ce4f3226a7c4b832587da0aa3f5f1471edc414c8091b3edf58c95e",
+      "text": "O Canto de Registros com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#67",
+      "source_sha256": "ba8512b5c0d9cd9770083e578d817f758fdd133b7164762e8d4160fb2f3fe6b5",
+      "text": "A arena com este grupo será cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#68",
+      "source_sha256": "bbc79ee23b574fa3f37ef4c542fe4cfd79d1f537bde03200902c01ef76b1ba22",
+      "text": "O Pokéatlo com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#69",
+      "source_sha256": "59b1abf509a682c48041df39bc7c9a568acd8f15b4f7c3a558cee18fb21dbb64",
+      "text": "Resposta de {VAR:0103:1}: OK.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#70",
+      "source_sha256": "0aa2b4b28e35a63921c8ea7d42ab41b655400a89ed90332f4c9807e4c51396d4",
+      "text": "Batalha Multi! Aguardando o resto{NEWLINE}do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#71",
+      "source_sha256": "85d48499b92bdb64ce32ee922ea4e3add3cfce8a40774f403f2b26682769db02",
+      "text": "Aguardando o resto do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#72",
+      "source_sha256": "a5c1993b74f1d9f34a9467da2c0be68c1a488b4fa8376999b2898f7dcbe4cbf2",
+      "text": "Canto de Registros! Aguardando o resto{NEWLINE}do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#73",
+      "source_sha256": "4e7f1798a59f64c7557d136ccd9a98530fb94fa73db1fa3da14b6b551b3859a6",
+      "text": "Concurso! Aguardando o resto{NEWLINE}do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#74",
+      "source_sha256": "7ba2a045a6fdb327de69a4a5d844b2463326408e887c6803796a2ccc82cd31ea",
+      "text": "Pokéatlo! Aguardando o resto do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#75",
+      "source_sha256": "a0e3e5189313d53e7d7b36af9bf6149d677e0116a1cc19d93ff6065a0b51741a",
+      "text": "{VAR:0103:0}{NEWLINE}ID{VAR:0136:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#76",
+      "source_sha256": "b66f8f07bbbeaa9168f6390aa6ba640b69dc408f4c570812015913b37ec549c7",
+      "text": "{VAR:0133:0}:{VAR:0103:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#77",
+      "source_sha256": "90e7b166d5f072d96c0f9b462a26773c63504e707b95d978d06c18f53e5f0ce6",
+      "text": "{VAR:0133:0}:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#78",
+      "source_sha256": "5339d726375a845b67ba8b8a0912cee85eb9b2d40c31cc0d9a490e048aa7e1ed",
+      "text": "ID{VAR:0136:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#79",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#80",
+      "source_sha256": "ba65be2a57d3c194630ed0fb295aa8c7d3ee25ba2904a6796d57fe791e3e17b8",
+      "text": "Faltam: {VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#81",
+      "source_sha256": "c5a94de81a5700676a65f5264ac015478ca93c34d61f07c5366f0c9bc379c38e",
+      "text": "{VAR:0132:0} jogadores",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#82",
+      "source_sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "text": " ",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0180#83",
+      "source_sha256": "6bea77acefb364ac3d4024c2fd7d82b1426d931cf25274abdc9e2d77969e24d9",
+      "text": "PADRÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#84",
+      "source_sha256": "ca3af306d28d7a8f60ef27220427afa3c26fea0002b6df88b92714ab36a59ef9",
+      "text": "FANTASIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#85",
+      "source_sha256": "c8242d4e2db77c716b4db8ee7edf46d1772307e7566d8db641aa6f24021af54a",
+      "text": "MINI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#86",
+      "source_sha256": "6f3b9ac5ebead31b65a7cf8c96d0355417f1f7e0d71f0c002642f766aa4e6a3b",
+      "text": "LEVE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#87",
+      "source_sha256": "3f8cc26fb10aeba1b8ba62064388ca7c065f192b8407da4a02724725276d49c9",
+      "text": "DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#88",
+      "source_sha256": "6bea77acefb364ac3d4024c2fd7d82b1426d931cf25274abdc9e2d77969e24d9",
+      "text": "PADRÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#89",
+      "source_sha256": "6f3b9ac5ebead31b65a7cf8c96d0355417f1f7e0d71f0c002642f766aa4e6a3b",
+      "text": "LEVE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#90",
+      "source_sha256": "3f8cc26fb10aeba1b8ba62064388ca7c065f192b8407da4a02724725276d49c9",
+      "text": "DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#91",
+      "source_sha256": "3f8cc26fb10aeba1b8ba62064388ca7c065f192b8407da4a02724725276d49c9",
+      "text": "DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#92",
+      "source_sha256": "7e1be08f706d343bc4e6bb3539ce5229855202c610909ae1841719991cfd1f35",
+      "text": "GS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#93",
+      "source_sha256": "26a4761d08a14ab9d40d6a61b3db04a6190b94f07d1950c5008e5ac04f8a57a2",
+      "text": "Nº de Pokémon:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#94",
+      "source_sha256": "4db6816cd5c6f3cbf48b097772e96ed72536f468939615c6c49f4b02daaa3952",
+      "text": "Nível dos Pokémon:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#95",
+      "source_sha256": "31517b04d9b12819ce3cb2df738bf6dec8231af1288742732fb75c5e895526fd",
+      "text": "Soma dos níveis:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#96",
+      "source_sha256": "0d023d49c9e8cfab914bce7df73bd31f2e1886b5dc23ac16a2fc45164396f57f",
+      "text": "Altura:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#97",
+      "source_sha256": "162355cf007f0c6c40046f78b06e2b674ed0966d843687db89059cce8d0fa401",
+      "text": "Peso:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#98",
+      "source_sha256": "dbb07ad8a96eafed36d6ff73fb454e36979eb6f9fe32c2362e50445e922fc7ff",
+      "text": "Evoluídos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#99",
+      "source_sha256": "a4495bf9812dd23a8edd0f035da8ba1dbf08bdecb0d7ef4ec1937ecc930d186f",
+      "text": "Especiais:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#100",
+      "source_sha256": "d68166c3571545576e9ebf7952ddf23231116469a8a7734ccacc7b1cbaf15c1b",
+      "text": "Pokémon iguais:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#101",
+      "source_sha256": "3c001a33a665cecc3bebd84a92306682b5d3a86a577cc1e0f3413a0bbbaf6850",
+      "text": "Itens iguais:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#102",
+      "source_sha256": "9322076969d8a02b5fa78673862e88e779bc4077c0aa9b478a4b62e00ced0015",
+      "text": "{VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#103",
+      "source_sha256": "494e4d6f3542f87960734bbf840ae8c97f511023ca85ace68c2173fc5d0df891",
+      "text": "Máx. {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#104",
+      "source_sha256": "494e4d6f3542f87960734bbf840ae8c97f511023ca85ace68c2173fc5d0df891",
+      "text": "Máx. {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#105",
+      "source_sha256": "b50380c8c5b4153267822f0c50ea282d5ff292cd9c131b7768dae938c5fa9127",
+      "text": "Máx. {VAR:0132:0},{VAR:0132:1} m",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#106",
+      "source_sha256": "eede90fc7db31a8a6d9246b761c38f049998e4f3df0beac71796f889851195f3",
+      "text": "Mín. {VAR:0132:0},{VAR:0132:1} m",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#107",
+      "source_sha256": "81f0c6a68aa6a673fbb190a6b235a084ed564d117f8301d36032a6947d46fc2a",
+      "text": "Máx. {VAR:0133:0} kg",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#108",
+      "source_sha256": "4b8805007f3c2a88f3f5822f0ca49c2b615653dc84d0a7509f64bd0c5593136a",
+      "text": "Mín. {VAR:0133:0} kg",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#109",
+      "source_sha256": "d1c09a359fac9b34a7e500b9e088d1c7eb1d7be4d8b64950b6cf1b550870b42a",
+      "text": "Permitido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#110",
+      "source_sha256": "3160f055158ffd8cecac602e012b85404c11520978c9a07ddf6ae538a88f85a0",
+      "text": "Proibido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#111",
+      "source_sha256": "97602b506ed4bab0e837ea3f1e6bf07178b7353edb207347c5236a947fc669d2",
+      "text": "Permitido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#112",
+      "source_sha256": "c4b7976582ad301437025379a9d39cf84f50075738ee6c2282023189a259717c",
+      "text": "Proibido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#113",
+      "source_sha256": "fc3d4980a2b4cd45c92476f74c0170d9f583736673bfac385c864361905a6823",
+      "text": "Copa {VAR:011A:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#114",
+      "source_sha256": "5265a021520b988258dded7ec870fdfe8260e0001d0d076d0a4cc921a20919fd",
+      "text": "SEM RESTRIÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#115",
+      "source_sha256": "a8f43d1a470e3dcfefa9a7e05df341cf6c09c22d9ba0e0038583518416526e05",
+      "text": "Até 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#116",
+      "source_sha256": "4bd761bd27b5f4b91ca3e85c16c3b7be39a04892d2ee098d2ea9ac5d4fd03d69",
+      "text": "As regras que cada um escolheu{NEWLINE}parecem diferentes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#117",
+      "source_sha256": "09bfbd01790f1fcd8bb04d95d8f898ed7ea6c929bacb8c5ecaadbb9811deb70e",
+      "text": "Concurso de Estilo!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#118",
+      "source_sha256": "7429f4a857b83f1e32a42081ac97293adcc101b040118bdb0dcb88ba279a7a70",
+      "text": "Concurso de Beleza!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#119",
+      "source_sha256": "e7b48d01b46830c57d3ed0d018701fd873a85f3c3decee04b72d9c132f093751",
+      "text": "Concurso de Fofura!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#120",
+      "source_sha256": "4a4c6e9d727fd6eed4ad033ff8cb44227405faebc5d1b8269f1cf433d799c688",
+      "text": "Concurso de Esperteza!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#121",
+      "source_sha256": "cb72721b2ae649f496e57b2970c0933480b5a978cb10a6300fc9473fd1cfa0f0",
+      "text": "Concurso de Firmeza!{NEWLINE}Aguardando contato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#122",
+      "source_sha256": "ecce725da97a00a3338812932dd01b6e34d586f5c603f36d27e71a2ad82a92fb",
+      "text": "Concurso de Estilo! Escolha quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#123",
+      "source_sha256": "6d7235ee8d48f0fb7dc310cddf58b0158881670af628638271e964d08c42a353",
+      "text": "Concurso de Beleza! Escolha quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#124",
+      "source_sha256": "48f73acd96eb77d2830870b8f75151fac9b23c12ee9161d8f0b30f43b769f2f6",
+      "text": "Concurso de Fofura! Escolha quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#125",
+      "source_sha256": "dcb0032c3852a0c175dbc82c4efb201ca7b62855d331ef1bb08bf6787d799118",
+      "text": "Concurso de Esperteza! Escolha quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#126",
+      "source_sha256": "fcf68a18709ad30877b54e6e4666d05d405082a299ee2abc0b08a616b6f0f502",
+      "text": "Concurso de Firmeza! Escolha quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#127",
+      "source_sha256": "b45b870a70a27695c76533abe7b9900b6263127cdb3f7ba6a2d30e4a74cfd984",
+      "text": "Concurso de Estilo! Aguardando{NEWLINE}contato. Com todos aqui, aperte A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#128",
+      "source_sha256": "e7375ad251f92f24217f8179ac53c91d2084b189415982c4739538ec66977bb7",
+      "text": "Concurso de Beleza! Aguardando{NEWLINE}contato. Com todos aqui, aperte A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#129",
+      "source_sha256": "16c9d8146ac35c81c25ed292b6e680977f77aef8705a631737202a2d4e185b88",
+      "text": "Concurso de Fofura! Aguardando{NEWLINE}contato. Com todos aqui, aperte A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#130",
+      "source_sha256": "fe78ae6304819afeff9e9d84509055218ebfc78625b77697f129e1cec1c08887",
+      "text": "Concurso de Esperteza! Aguardando{NEWLINE}contato. Com todos aqui, aperte A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#131",
+      "source_sha256": "7af3b55f01cb123d283f6e590a68db7d08cfe0659d5de1c36184bbcf9fc905bc",
+      "text": "Concurso de Firmeza! Aguardando{NEWLINE}contato. Com todos aqui, aperte A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#132",
+      "source_sha256": "0c28cfe2082f28a7ed792287ff1846f647a18d75198ba78ce0533fabb9e1868b",
+      "text": "Concurso de Estilo! Aguardando o resto{NEWLINE}do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#133",
+      "source_sha256": "4b8e698ec2d321c6ce56d70e82e9fe2e9a2a5e919bed2382b0116a586b72936d",
+      "text": "Concurso de Beleza! Aguardando o resto{NEWLINE}do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#134",
+      "source_sha256": "e5a0421c29de21f1ba79982904b0dab1b21e08577be2c2081f65716183cf63c0",
+      "text": "Concurso de Fofura! Aguardando o{NEWLINE}resto do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#135",
+      "source_sha256": "108e44be1fb88b81e95ef14ba00d4ff8b72b25b2a6e1626d9666cc6c68851b77",
+      "text": "Concurso de Esperteza! Aguardando o{NEWLINE}resto do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#136",
+      "source_sha256": "499473e524ebdd3946389e06f99cbdea49bd49cd00eef831997077cf062e37a3",
+      "text": "Concurso de Firmeza! Aguardando o{NEWLINE}resto do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#137",
+      "source_sha256": "6834d6ecff09e19a3a1db45bc3fdcdeb49a4ba92176e93b6f961ad60c0754d65",
+      "text": "O Concurso de Estilo com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#138",
+      "source_sha256": "2ce2a5f8c10a982e7a340d2978d795bdc19fd5772b432ec6139bf68ffe2f31f4",
+      "text": "O Concurso de Beleza com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#139",
+      "source_sha256": "23b4684365985f65886c8426e71becdb0b5565668cf2b689d20808b8cd294ee8",
+      "text": "O Concurso de Fofura com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#140",
+      "source_sha256": "5b4a7b5d9c97d62451b994017ade5193a674021316180bbaad901f905f4088ad",
+      "text": "O Concurso de Esperteza com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#141",
+      "source_sha256": "deb77009b92d692a424e4617464aea579156199e058c2e629cf53e8f40822f27",
+      "text": "O Concurso de Firmeza com este grupo{NEWLINE}será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#142",
+      "source_sha256": "4b5e4749fd3df12389256a8a1ac9fa89e66a63f7b4498bbac597bbc56bc35624",
+      "text": "Circuito Velocidade e Salto!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#143",
+      "source_sha256": "736394d446fb9305e21cd490119f3a33a5fdacb79265bd34fae44f4fe192edec",
+      "text": "Circuito Salto e Perícia!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#144",
+      "source_sha256": "128ac5cb6d89b35e63caa3f222c142ef8621b885f352ee1afb10e7b41547206a",
+      "text": "Circuito Perícia e Força!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#145",
+      "source_sha256": "0ac7ae6f0e1a7995a915cf000e1270ab403895d7024409674ee0c93886c23c37",
+      "text": "Circuito Força e Vigor!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#146",
+      "source_sha256": "ad8945cdf15a4d64ea6053d31001886291c248bb93075f9c6a43faa0754675f1",
+      "text": "Circuito Vigor e Velocidade!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#147",
+      "source_sha256": "924ef898a2a1f3637c50422342da502013af860847ec7c0ed7239bd2ae62979a",
+      "text": "Circuito Mestre!{NEWLINE}Procurando participantes. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#148",
+      "source_sha256": "0281dbccc1c001214cd467365fd3f5e0735ed82a38579d635300e5d09f8b0c5c",
+      "text": "Circuito Velocidade e Salto! Escolha{NEWLINE}quem vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#149",
+      "source_sha256": "6078515ef06ca280c8c5da7bcbea1c3e64be3c48066230bf91fec55cea6fd7bc",
+      "text": "Circuito Salto e Perícia! Escolha{NEWLINE}quem vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#150",
+      "source_sha256": "a920b0315b4e5f54ea4360d313c43df5079915234053b37b0ca003537bb2557c",
+      "text": "Circuito Perícia e Força! Escolha{NEWLINE}quem vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#151",
+      "source_sha256": "01169cc612e1fad92122fb9efd6ad266a59ff202ecd579176de34eb04ffbb9dc",
+      "text": "Circuito Força e Vigor! Escolha quem{NEWLINE}vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#152",
+      "source_sha256": "4a3605538e2865971ff5b8caf6b9d9248ea564b1f65d7281b5970395b2d7ec66",
+      "text": "Circuito Vigor e Velocidade! Escolha{NEWLINE}quem vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#153",
+      "source_sha256": "6d14bf3a1bb5610454c6c5a4ffbd4c48a6394ed283d023c387ec867309d458fa",
+      "text": "Circuito Mestre! Escolha quem{NEWLINE}vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#154",
+      "source_sha256": "2e6bb8bd6918d7eb35ff190a654706f5d00c44c943150cfc6fafd29e67a171b9",
+      "text": "Circuito Velocidade e Salto! Com{NEWLINE}todos aqui, toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#155",
+      "source_sha256": "51a520c07ad10e15cdccb4097a56fbbbc6ec0570b84a74aaf1c6767aae404cd6",
+      "text": "Circuito Salto e Perícia! Com todos{NEWLINE}aqui, toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#156",
+      "source_sha256": "320c543c925c1452de6c5a52e5262f4a5e008178de976b23577ccd3d80248785",
+      "text": "Circuito Perícia e Força! Com todos{NEWLINE}aqui, toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#157",
+      "source_sha256": "e1c68617da68ef9dd31288effd3decd963e3927a0b231d383adf58d3079caed4",
+      "text": "Circuito Força e Vigor! Com todos{NEWLINE}aqui, toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#158",
+      "source_sha256": "6e2e6fc2d45fc12d55afb4486c7be8f5a5bebc3425e27b30466fce104cf7270b",
+      "text": "Circuito Vigor e Velocidade! Com{NEWLINE}todos aqui, toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#159",
+      "source_sha256": "905aaaee799203ac2a1ed46fbf769878e1692793b503a292987612a6b35e78bf",
+      "text": "Circuito Mestre! Com todos aqui,{NEWLINE}toque na tela. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#160",
+      "source_sha256": "d917c0a249de879d407daf4bba45343ded273abce4be955c1dc2f5e1d761a282",
+      "text": "Circuito Velocidade e Salto! Aguardando{NEWLINE}os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#161",
+      "source_sha256": "f660c9be3db427aae8eeefddbada42ebcc67e41317acddb73e3e0c6716a50a93",
+      "text": "Circuito Salto e Perícia! Aguardando{NEWLINE}os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#162",
+      "source_sha256": "2baf2481160adb653d5cba210f701d18a614342600cc9a0901c5646448932cb1",
+      "text": "Circuito Perícia e Força! Aguardando{NEWLINE}os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#163",
+      "source_sha256": "23f74ce1dc759370e00b7f25cd21b44f6ba4a2f7a2a226afaf15f50b0257528d",
+      "text": "Circuito Força e Vigor! Aguardando{NEWLINE}os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#164",
+      "source_sha256": "26e25d7768fcd1057c094478a1fde368a60c71f43d7491bdd6cdb87f94a1a41f",
+      "text": "Circuito Vigor e Velocidade! Aguardando{NEWLINE}os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0180#165",
+      "source_sha256": "0eabcb1407cf02191fb37993c580035639019a4895163409039781b36b7eb675",
+      "text": "Circuito Mestre! Aguardando os outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

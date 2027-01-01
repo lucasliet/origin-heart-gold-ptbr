@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 733,
+  "source_bank_sha256": "0b626f92cf6d3d5283761a192b22d28395ed1fa495f63cc873ccbeff4fa77219",
+  "strings": [
+    {
+      "ref": "a027/0733#0",
+      "source_sha256": "068cfbdc7daca5f5e2c409c8129d33ea6187c6c645bb9faeab954d402e40bc40",
+      "text": "Ouvi dizer que há um Rhydon que sabe{NEWLINE}Surfar lá pela Rota 40. Quero muito{CLEAR}esse Pokémon.{SCROLL}Mas não posso usar Surfar, então não{NEWLINE}consigo procurar na água.{SCROLL}Se você vir esse Rhydon no mar, pode{NEWLINE}pegá-lo para mim, por favor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#1",
+      "source_sha256": "8e353a7972df9dd8830bfc6760a3854107f42cce5249af7e7aac3e4090d52521",
+      "text": "Tá, eu pego para você",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#2",
+      "source_sha256": "138780d2473150c3dc16eeba1c64df4fb0e4eac9995f6faab66d44d367202453",
+      "text": "Dê um jeito sozinho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#3",
+      "source_sha256": "7819bfc2ff9ea3625873725fdf2b28ac57f29ac1e413dee6b3f3b85e427932f8",
+      "text": "Obrigado pela ajuda! Se me trouxer{NEWLINE}esse Rhydon, retribuo com algo tão{CLEAR}valioso quanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#4",
+      "source_sha256": "b4897f52c43d9b474d83e48ba7ec90f706f33789d73c0b336301f7717056677f",
+      "text": "Tudo bem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#5",
+      "source_sha256": "2adb326fbaf002a7dbda77c2e695c6fa089a5ac534323e59a19b9d77a5dcee9d",
+      "text": "Esqueça esse Rhydon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#6",
+      "source_sha256": "0cbba0dcf077163086962a60e3717af7faece6977972eb58523312cbfbf33edf",
+      "text": "{VAR:0103:0}: Achei o Rhydon de que{NEWLINE}você falou.{SCROLL}Na verdade, há muito tempo, esse{NEWLINE}Rhydon tinha tanto medo de água que{CLEAR}não teve coragem de entrar para salvar{CLEAR}o seu Treinador, e ele morreu afogado.{SCROLL}Rhydon se culpou tanto que se obrigou a{NEWLINE}aprender a Surfar.{SCROLL}Agora ele faz dupla com um salva-vidas,{NEWLINE}e os dois resgatam os turistas que caem{CLEAR}na água por aqui.{SCROLL}Então, por favor, desista de pegá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#7",
+      "source_sha256": "f106d58a034ce74a16346871ba4d1c1b0b002168ea324a49ddce25354887631f",
+      "text": "Então aquele Rhydon carrega um passado{NEWLINE}tão pesado...{SCROLL}Se eu insistisse em pegá-lo, não seria{NEWLINE}mesmo certo.{SCROLL}De todo modo, obrigada por descobrir{NEWLINE}isso para mim. Eis uma lembrancinha.{CLEAR}Aceite, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#8",
+      "source_sha256": "e61d651a7d0923937fd79c34c1b7d81239371bf2f2d66b387a35da225d53f4b5",
+      "text": "Espere mais um pouco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#9",
+      "source_sha256": "71bb6e0876eeda3b9fa5d8f45a74d3914a61441b3ae42f048875b668336e9c64",
+      "text": "Naquele Rhydon, sinto o laço profundo{NEWLINE}entre pessoas e Pokémon. Um Pokémon{CLEAR}assim me enche de respeito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#10",
+      "source_sha256": "48c4ff652bb9c75faeee0e3ffdd47574708f2da17728416efffc63a73956c382",
+      "text": "Sou o salva-vidas da Rota 40. Resgato{NEWLINE}os turistas que caem na água por aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#11",
+      "source_sha256": "08378a6c4b2652c602b9b076ddc3b7efd8f13e998d611456a1d3913afc8a6d6a",
+      "text": "Rhydon: Rhyyy-do!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#12",
+      "source_sha256": "8642e4a866f53a8d764b2ac3a669d73000ec3316e9b185705996834e21d3073a",
+      "text": "Um Rhydon por aqui... Pode ser aquele{NEWLINE}que sabe Surfar. Tentar pegá-lo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#13",
+      "source_sha256": "b672c1772ec7a8d713a1180183fb7409fb84d968b8a69bbf8f9d54e1d717b968",
+      "text": "{VAR:FF01:200}Ei! O que está fazendo?! Pare com isso!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#14",
+      "source_sha256": "82ebce95a644c6289d65394962ed073c60e7c95e7ea33c6181524032ccda2747",
+      "text": "{VAR:0103:0}: Certo, desse jeito já dá para{NEWLINE}pegar fácil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#15",
+      "source_sha256": "1bff6befb5a4b34f79c72d85bb477be75cc01cccac93db206b9f73a487d59452",
+      "text": "{VAR:0103:0}: Prometi a uma pessoa que{NEWLINE}pegaria este Rhydon que sabe Surfar.{CLEAR}Algum problema?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#16",
+      "source_sha256": "ca5ea69df395e6d0dedd3d173ee820cee811cbbfbca2de8d778e64093628b6c7",
+      "text": "É claro que tem problema!{SCROLL}Sou o salva-vidas daqui, e este Rhydon{NEWLINE}é o meu parceiro. Quando algum turista{CLEAR}cai na água, nós dois trabalhamos{CLEAR}juntos para salvá-lo.{SCROLL}Então você não pode levá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#17",
+      "source_sha256": "3610ff6e6f69b607cfa4f740d73e83c1f8a15fc3a4482a5811dfe30e91c97a08",
+      "text": "{VAR:0103:0}: Mil desculpas. Se eu soubesse{NEWLINE}que ele tinha dono, nunca teria{CLEAR}tentado pegá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#18",
+      "source_sha256": "7be010cb558c77f6012deff8f3d6e3be3f5cfa5e0fb13e3efb69dbb71000a0de",
+      "text": "Na verdade, nem sou bem o dono dele. O{NEWLINE}Treinador dele morreu afogado há{CLEAR}muito tempo.{SCROLL}O Rhydon estava ali mesmo, na praia, mas{NEWLINE}morria de medo de água, então não{CLEAR}conseguiu entrar para salvá-lo. Só pôde{CLEAR}ver o dono se afogar.{SCROLL}O Rhydon se culpou demais, então se{NEWLINE}obrigou a treinar natação e enfim{CLEAR}aprendeu a surfar.{SCROLL}Vi a capacidade e a determinação dele e{NEWLINE}o convidei para ser salva-vidas comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#19",
+      "source_sha256": "0ffa07fe4378c453e1d7be95a3966b2c438d672ac736d83ed7d5ba58da703863",
+      "text": "Rota 40{NEWLINE}Sul: Cidade de Cianwood",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#20",
+      "source_sha256": "7ea8a7c7c69fee5cd3648fdde36f3ca5c38cb935df132d2d1ea491f5b6cb96eb",
+      "text": "Adiante: Fronteira de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#21",
+      "source_sha256": "3d8b34ba1b9fc7887f54e82f4ab5bd085dabfbbbf512c2739a7364a447f95847",
+      "text": "{VAR:0103:0}: Nunca imaginei que o Rhydon{NEWLINE}tivesse um passado assim... Vou explicar{CLEAR}tudo a quem me pediu e convencê-la a{CLEAR}desistir de pegá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#22",
+      "source_sha256": "0047d1b2e8588d381e62765d1a9b4b9c2bfbc78e8e0e2b0ab215ff9c762536e6",
+      "text": "Obrigado por entender o que o{NEWLINE}Rhydon sente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#23",
+      "source_sha256": "881f8206829499619bd2e58acda41cc9bbac8352d4b38acbb18aef486897c0dc",
+      "text": "Sabe-se lá quanto este Rhydon sofreu{NEWLINE}para aprender a Surfar. Talvez, para{CLEAR}ele, tudo valha a pena se puder reparar{CLEAR}aquele remorso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#24",
+      "source_sha256": "a4d1f4c1224dd3f2370997fc61208699c09aacc5e0a3fb343e7b0f4730ee6d8b",
+      "text": "Rhydon: Rhyyy-do!{SCROLL}Rhydon está muito hostil com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#25",
+      "source_sha256": "2fd49f2a543bd27613ee1d4e94eee4d77ad4bec6071f3b9a9cfe25d65e9aeab3",
+      "text": "Até Pokémon selvagens podem estar{NEWLINE}segurando itens. Um Clamperl selvagem,{CLEAR}por exemplo, pode estar com uma Pérola.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#26",
+      "source_sha256": "93260a8125b89ecf5acdfb7996860bc0fca25b284e13882ee6ce18c508ed4c9a",
+      "text": "Clamperl: Claaa-pe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#27",
+      "source_sha256": "e34f45a76bca3241af3a6107ecfd7623be3e400f0f5347c43711540cd8481728",
+      "text": "Lapras: Laaaa-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#28",
+      "source_sha256": "008c8fd8a9af7c6c69f0265f6a0d03ef8fd9ec3b690ba8398a688478472c8b20",
+      "text": "Este Lapras chocou de um Ovo{NEWLINE}comigo, e fui eu que o criei. Mas li na{CLEAR}Pokédex que os Lapras selvagens{CLEAR}estão quase extintos, porque as{CLEAR}pessoas pegaram demais.{SCROLL}Então, depois de pensar muito, decidi{NEWLINE}soltar o meu, para os Lapras selvagens{CLEAR}não sumirem.{SCROLL}Foi o que decidi, mas, agora que chegou{NEWLINE}a hora da despedida, de repente não{CLEAR}quero deixá-lo ir...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#29",
+      "source_sha256": "407bd98d9f24ce42823db02cd3f28540b41cca6206955a6f094d61bcc753228f",
+      "text": "Não solte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#30",
+      "source_sha256": "ac64689d5449661beb4b64e00429008a118578b6dc3c82dd3d72e74e6363b4ad",
+      "text": "Solte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#31",
+      "source_sha256": "435127d8f0a61db77fa284289a671e1ddcbe8421a291fafe1165daab40d7bd40",
+      "text": "{VAR:0103:0}: Depois de solto, ele pode{NEWLINE}acabar pego por outra pessoa.{SCROLL}Em vez de uma soltura inútil{NEWLINE}dessas, é melhor você mesma ficar{CLEAR}com o seu Lapras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#32",
+      "source_sha256": "67c25f671f9fbcfb1f9bf5de0d68fc587a5dee15b84210726460572152e1d2de",
+      "text": "É mesmo, acho que sim... Se o Lapras{NEWLINE}que eu soltar for pego por outra{CLEAR}pessoa, não terá servido para nada...{SCROLL}Obrigada por me avisar a tempo, senão{NEWLINE}eu teria feito uma bobagem. Aceite isto{CLEAR}como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#33",
+      "source_sha256": "51d1e7a684ee1e235ed4c13bd1b35dbcbc01c85e126b1b505dbc0fe4e36af09e",
+      "text": "{VAR:0103:0}: Soltar um Lapras que você{NEWLINE}mesma criou para salvar os Lapras{CLEAR}selvagens... É romântico e ainda{CLEAR}protege a natureza.{SCROLL}Acho que a sua decisão está certíssima.{NEWLINE}Despeça-se dele com orgulho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#34",
+      "source_sha256": "f01a09e77bd875f370663c4e24aaf4ea39cca07b31d558e149115c988fa5d437",
+      "text": "Ouvindo isso, tenho ainda mais certeza{NEWLINE}de que me despedir do Lapras aqui{CLEAR}significa muito. Não devia hesitar tanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#35",
+      "source_sha256": "669a87239624c33118e452752b170b9162a0c296ea407d31f87acb6010ec1bd8",
+      "text": "Lapras, é aqui que nos separamos! Nade{NEWLINE}para bem longe, ache uma linda noiva e{CLEAR}tenha muitos filhotes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#36",
+      "source_sha256": "2618ad52c3301b332df45581ff9f0192c65bd96383c35fe549449014a23d68ab",
+      "text": "Lapras: Laaaa-ra!{SCROLL}Lapras balançou a cabeça: não.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#37",
+      "source_sha256": "aecbb1b2d4b44a696d30e658799c1b68ed03ba358120a58b0bccfe01d175f556",
+      "text": "Você não é mais um bebê. Todo filho{NEWLINE}cresce e vai viver a própria vida. O{CLEAR}vasto mar e os seus companheiros{CLEAR}esperam por você! Vá, vá para o seu{CLEAR}novo mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#38",
+      "source_sha256": "3d26199502959b8c3d656a689e1f70361e5e863651160cc72923abbe7065126e",
+      "text": "Adeus, Lapras! Snif...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#39",
+      "source_sha256": "043b808e32ba7068bd2a0f1177bdcaaa6ad9cc12a51e2de60c7d35990da04116",
+      "text": "Lapras: Laaaa-ra!{SCROLL}Lapras fez que sim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#40",
+      "source_sha256": "8ac3e472db8b971cdac6d4a9b3d94c9efd725765483354cf84ced2547c83bdc0",
+      "text": "Obrigada por me avisar. De agora em{NEWLINE}diante, vou cuidar bem do Lapras, sem{CLEAR}essas ideias malucas de soltá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0733#41",
+      "source_sha256": "4382d366def415d57300a6f4ea3ff47c86dac368112cc41ee5f0348b540f06cb",
+      "text": "Espero que o Lapras ache a sua própria{NEWLINE}felicidade no mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 432,
+  "source_bank_sha256": "cafbca93918547c0ce9d054b1c98982af4eb13cac3b3b9953f8febeb407f68ba",
+  "strings": [
+    {
+      "ref": "a027/0432#0",
+      "source_sha256": "3dd4504ae398b805628fb5b54613d98ba59c62cde5ba8068f63ec6f6afd9109f",
+      "text": "Eu sou o Vovô da Creche.{SCROLL}Nós cuidamos dos Pokémon de{NEWLINE}todo mundo.{SCROLL}Se precisar de algo, fale com a{NEWLINE}minha esposa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#1",
+      "source_sha256": "15093757aea427fe1b80cf477e879d40b05fb9e185c39b168a24d159f2731b2c",
+      "text": "Ei, você!{SCROLL}O Pokémon que você deixou aqui{NEWLINE}cresceu bem... O quê?!{SCROLL}O seu Pokémon está com um Ovo!{SCROLL}Não sabemos de onde veio. O Ovo que{NEWLINE}o seu Pokémon segurava...{SCROLL}Você quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#2",
+      "source_sha256": "0963252f0597899bca6dea5d71862ecdfaf3024d5aa2da5181cffc1bbe281cf0",
+      "text": "Ah, até que enfim! {VAR:0100:0} vai{NEWLINE}muito bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#3",
+      "source_sha256": "727ef81f624358a2ed7c6bfee620b2bc778c29c8de9043fcea0ff537f6c71618",
+      "text": "Então eu fico com ele. Obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#4",
+      "source_sha256": "5751ed708b45f6f4a7b0a257d8d9732dcbfd8f9161076398bfd36cdd9ac57325",
+      "text": "Você não tem espaço para ele agora...{NEWLINE}Volte quando abrir espaço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#5",
+      "source_sha256": "9f2668865b61813a830a523d62daafa2dd21dbea201820a8526384d030683f80",
+      "text": "{VAR:0103:0} recebeu o Ovo do Vovô{NEWLINE}da Creche.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#6",
+      "source_sha256": "919342b972cfd4ce1bf83cb44b3a480538dce244b17484741a5196e8a298c602",
+      "text": "Cuide bem dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#7",
+      "source_sha256": "66d0600219378e7369744c41a49803a8e7638faec33249b1c473b9e2d3538c84",
+      "text": "Ah, e sobre {VAR:0100:0}...{SCROLL}Parece que se diverte brincando com{NEWLINE}{VAR:0100:2}, de {VAR:0103:1}.{SCROLL}Até recebeu uma carta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#8",
+      "source_sha256": "a2139907ea770d74f9c189384989f1f3b57c1ab96ede132d41b536295ed11c8b",
+      "text": "Se quiser o seu Pokémon de volta, é só{NEWLINE}falar com a minha esposa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#9",
+      "source_sha256": "3619d59446ef78570ea9c03176f1c67eac3278b187302f93bc53c682ff13a8ef",
+      "text": "Ah, até que enfim!{SCROLL}{VAR:0100:0} e {VAR:0100:1} vão muito bem.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#10",
+      "source_sha256": "fe4a232b2013f7b1b78fd2c42bd39f271a62e10da4bdad372e212a97e083737c",
+      "text": "Olhe que eu fico com ele mesmo. Você{NEWLINE}quer este Ovo, não quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#11",
+      "source_sha256": "3f9adcda3463c6662967aa4eecfa1cde90f33e6c74f3b9706846dd1f50187ec0",
+      "text": "Cuide bem dele!{SCROLL}Quem diria que acharíamos um Ovo...{SCROLL}Ora, mas ainda podemos achar outro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#12",
+      "source_sha256": "b29c9bf83ebe821f2268e867206f25f491f62c9458a47532998ea51dc9e8a091",
+      "text": "Está bem, então eu fico com{NEWLINE}ele. Obrigado.{SCROLL}Quem diria que acharíamos um Ovo...{SCROLL}Ora, mas ainda podemos achar outro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#13",
+      "source_sha256": "96aca7e6f0991a66e3d7bf1c2c20088737551ac7e481b245edb4485fba364224",
+      "text": "{VAR:0103:0}... Quando os Pokémon que{NEWLINE}você deixou aqui tiverem um Ovo, eu{CLEAR}ligo na hora. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#14",
+      "source_sha256": "c729d1ef1c42f71f7bfd3e9b56f3e201d1db3581b42147f13f14dedd7b793a61",
+      "text": "{VAR:0103:0}... Quando os Pokémon que{NEWLINE}você deixou aqui tiverem um Ovo, eu{CLEAR}ligo na hora. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#15",
+      "source_sha256": "842db1348a584204e6709e148613d5c6eece10d3e6913294275ac57ea5b1f247",
+      "text": "Certo! Deixe comigo!{SCROLL}Se quiser que a gente crie um Pokémon,{NEWLINE}fale com a minha esposa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#16",
+      "source_sha256": "6f9ce0bb2e3ed4cb011659a96847ffbfca6fc2a89d0ffc8e4a60bc2ded16e47b",
+      "text": "Entendo. Tudo bem.{SCROLL}Se quiser que a gente crie um Pokémon,{NEWLINE}fale com a minha esposa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#17",
+      "source_sha256": "3609d63cd3a445e01c23028f359e3683f5791e1dfe8c6456057a221c3b37553e",
+      "text": "Os dois parecem se dar muito bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#18",
+      "source_sha256": "268db93917c83b3c26b7bcc0e8ab402eebd1accf678f914f94029a9833aeb57c",
+      "text": "Os dois parecem se dar bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#19",
+      "source_sha256": "822474685fd80123ddb29311ba732f590fcbb6f68acbf8b0c243f59dc0070515",
+      "text": "Os dois não parecem gostar muito um{NEWLINE}do outro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#20",
+      "source_sha256": "c9296e749cd9d2d5c0175f597e52435ae441b56e5d2a0597394bd298049bdabe",
+      "text": "Cada um brinca no seu canto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#21",
+      "source_sha256": "94adabefd3145d1896cfbae4a733534d032b222f3dcfd5ac77be3a9b85cef130",
+      "text": "Eu sou a Vovó da Creche.{SCROLL}Podemos criar os seus Pokémon{NEWLINE}para você.{SCROLL}Qual deles quer deixar com a gente? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#22",
+      "source_sha256": "852a1b47f247699598ef00e7f4273562448666165c1a57292ad6c102fe422f79",
+      "text": "Qual Pokémon devemos criar para você?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#23",
+      "source_sha256": "d83e17381239c391922a9ae5aa66098ef4efd5fb0eee05d0ed609d5d59232b04",
+      "text": "Certo, vamos criar {VAR:0100:0} por{NEWLINE}um tempo.{SCROLL}Volte para buscar depois.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#24",
+      "source_sha256": "9bba6583ccc24ca2664715db5fab3735e1d8c8ba029b3fcb592f1a364f0053a6",
+      "text": "Podemos cuidar de dois Pokémon.{NEWLINE}Quer deixar só um mesmo assim? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#25",
+      "source_sha256": "4cfddb9631c886e770fc2e74eb79e24dae4a515ec3cb16cd5da46d659658421d",
+      "text": "Ah, aí está você! O meu marido estava{NEWLINE}procurando você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#26",
+      "source_sha256": "11134d1d78a245e2850478af433b8305ad16dd7cd0539ae847128e9885366fd2",
+      "text": "Entendo. Então volte na próxima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#27",
+      "source_sha256": "2ee4dea08b9106b7256d0a62690a8ac656aa626def52ce94ccef0b9c778741d2",
+      "text": "O seu dinheiro não é suficiente...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#28",
+      "source_sha256": "66d4acfafa02a3a86e46ca5a5a19abb8f84fd76fd2efa8513e92f7c94c230d35",
+      "text": "Quer levar um Pokémon de volta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#29",
+      "source_sha256": "c7e3a4021f4fb53e7f7e7fab3dccce6e094d3cca42827dd819a99ef7f4f5f46c",
+      "text": "Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#30",
+      "source_sha256": "2e402d05bf7965ac223e0dd6d5fac8b7b3dc4e6a5954f25e42eedacdaa136614",
+      "text": "Ah, até que enfim! O seu Pokémon vai{NEWLINE}muito bem.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#31",
+      "source_sha256": "2c741fd1ac356cd13971cf35213c9740f45f740fc113b9668ca63c330c822126",
+      "text": "{VAR:0100:0} subiu {VAR:0133:1} níveis.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#32",
+      "source_sha256": "8bcf362de048104dcb0062bb593869c94a1e62cc5489e23fffee8fedcd893f51",
+      "text": "A sua equipe está cheia. Abra espaço e{NEWLINE}venha falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#33",
+      "source_sha256": "09234efde0a350a02b9c35110392e04e70d4429ef6b148d5f59f71673a30bd24",
+      "text": "Para ter {VAR:0100:0} de volta,{NEWLINE}são ${VAR:0135:1}. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#34",
+      "source_sha256": "ae5b8b891b54d1d575a814d52a493c494411762832bbafea26f165e834cb1d80",
+      "text": "Obrigada! Aqui está o seu Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#35",
+      "source_sha256": "71a9207e29d9c0acdf73adb6f07f37e9ff4cc937c79a7b0829712980370d0f6d",
+      "text": "{VAR:0103:1} pegou {VAR:0100:0} de volta com{NEWLINE}a Vovó da Creche.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#36",
+      "source_sha256": "9944ac69c0b1e32cc948fac6efb12eb43561439692c63dc84f222277083305c8",
+      "text": "Ué? Mas você só está com um Pokémon.{SCROLL}Volte outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#37",
+      "source_sha256": "187af2ccd7d015be2d5cc8cf9e9c422fe8c723a5ab177b468852d98358d5d540",
+      "text": "Quer o seu Pokémon de volta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#38",
+      "source_sha256": "5e2ac841496f4940782c90a1a3d4bc74dbf784a6d678c5846a9b47e286a2784b",
+      "text": "Se deixar esse Pokémon comigo, com o{NEWLINE}que você vai batalhar?{SCROLL}Volte outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#39",
+      "source_sha256": "d8606b28697de2b510f00bacbf2b2627cf008893be0fc11e39845af02d18402b",
+      "text": "Hã?{SCROLL}Se deixar esse Pokémon também, você vai{NEWLINE}ficar com um só.{SCROLL}É melhor trazer mais Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#40",
+      "source_sha256": "e416bd0c84ebc508ef855dfac3185f1c412a5b1f0c8af6f1f9828f5e2485eff7",
+      "text": "Ora, ora. Isso é só um Ovo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#41",
+      "source_sha256": "a43ba8568f1522726d556eed9d260253eb8a36aeb64bbd55d097a0bd05d453a5",
+      "text": "Certo, vamos criar {VAR:0100:0} por{NEWLINE}um tempo.{SCROLL}Volte para buscar depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#42",
+      "source_sha256": "fd8892bec1192bced13558cf892c4da4453513d3cf13b2bf8273b1a231ac61cc",
+      "text": "Hum...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#43",
+      "source_sha256": "cbd6534da4187241aeaf7a332060c4fdfc8a6d165321486df686e0fcfe5c3cd3",
+      "text": "Nv.{VAR:0134:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#44",
+      "source_sha256": "5ef7193201c5cbc9fa32fdf99522c0e6bf55a836432195b391bf91306b53692b",
+      "text": "{VAR:0100:0}㊚",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#45",
+      "source_sha256": "42c59ee37a9a4b579044ac47d882777ae85035bd99acf6dcc3d92f8a0572cf45",
+      "text": "{VAR:0100:0}㊛",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#46",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#47",
+      "source_sha256": "c60041a1b8569fd034ba1503b9c25da5d717c0ea50da13ec76d8a1752ba40463",
+      "text": "Os dois parecem se dar muito bem.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#48",
+      "source_sha256": "871845813421dc73dc460fc532d1a34dabebb15b1d30d7f60605ff0a4b341fa3",
+      "text": "Os dois parecem se dar bem.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#49",
+      "source_sha256": "e383d712402823a5e3716b59c745d03edc0a8560dbaa3921e7bbd77ee755d9f7",
+      "text": "Os dois não parecem gostar muito um{NEWLINE}do outro.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0432#50",
+      "source_sha256": "fbf5547824580874463222699092d1b8cd68f2e94bfc6fdaa702b7c2b8311642",
+      "text": "Cada um brinca no seu canto...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

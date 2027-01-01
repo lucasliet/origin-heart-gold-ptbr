@@ -1,0 +1,849 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 546,
+  "source_bank_sha256": "b18317dd84a5f22b6b67809daac713ed3218af00877f94ea57e8103e89f1946d",
+  "strings": [
+    {
+      "ref": "a027/0546#0",
+      "source_sha256": "74eb65934f69cc266d32999b80c7c42825d25c03c62bf1a5255150ca2e2ee4f5",
+      "text": "Olá. O sistema elétrico do{NEWLINE}laboratório foi danificado e ainda não{CLEAR}há como consertar.{SCROLL}Por isso, não estamos recebendo{NEWLINE}visitas. Volte outra hora, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#1",
+      "source_sha256": "24bec40e58b0b2b80909dcfde302d5134248be4a678dc7d632f5266432b203c4",
+      "text": "No computador há um programa das{NEWLINE}portas de emergência do{CLEAR}laboratório. Abrir ou fechar a{CLEAR}porta correspondente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#2",
+      "source_sha256": "cf635a9e9879c52432c082bd1e4b462f4380879bd48248269077838cd4181d0b",
+      "text": "Bip!{SCROLL}A porta de emergência do primeiro andar{NEWLINE}do laboratório se abriu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#3",
+      "source_sha256": "49f5ec91f3a019e5b72d307703415ece276ce17fe5d905d7ee80073586e6f902",
+      "text": "A porta de emergência está bem{NEWLINE}trancada. Não vai abrir do jeito normal.{SCROLL}Será que há algum aparelho por aí que{NEWLINE}a abra?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#4",
+      "source_sha256": "f4b9b250dc29d4756554a029e9bc13bc13cd74c00d097a8468fba551ab47d5e6",
+      "text": "No computador há um programa das{NEWLINE}portas de emergência do{CLEAR}laboratório. Abrir ou fechar a{CLEAR}porta correspondente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#5",
+      "source_sha256": "5e0e737b7192d83ea58462b21cdeaf25f9985f2ce1d0fdc147cab0922e3118b9",
+      "text": "Bip!{SCROLL}A porta correspondente se abriu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#6",
+      "source_sha256": "62f2a6ae184338e18d8af6d0a638799f7b71b897c96ad0f1aeaa9c1a0f16876b",
+      "text": "Bip!{SCROLL}A porta correspondente se fechou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#7",
+      "source_sha256": "65932efaf71166ceeead550fac5777c0dc5b56d0e3048e88adbefe2aa69e52ce",
+      "text": "Bip!{SCROLL}Operação concluída.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#8",
+      "source_sha256": "a517a502f4bb4e778379f30ebf198697b225cb4ddac04656f71875223e99f912",
+      "text": "{VAR:FF01:200}{VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#9",
+      "source_sha256": "f135ac4791ceffc57a256c90b8c76d932c15198800f584cff22d38128d304470",
+      "text": "Green: Eu sabia que você também{NEWLINE}estaria aqui.{SCROLL}No restaurante, ouvi falar de um{NEWLINE}acidente no laboratório, então vim{CLEAR}correndo com o Blaine.{SCROLL}Pelo jeito deste laboratório, só pode{NEWLINE}ser uma base da Equipe Rocket.{SCROLL}Mas que acidente assustou tanto essa{NEWLINE}gente a ponto de se entregar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#10",
+      "source_sha256": "e7743ba37ff848b4f847d8debc7ee24366c17440fc7421d4e9a54c66722cd1a0",
+      "text": "Red: Eu sabia que você também{NEWLINE}estaria aqui.{SCROLL}No restaurante, ouvi falar de um{NEWLINE}acidente no laboratório, então vim{CLEAR}correndo com o Blaine.{SCROLL}Pelo jeito deste laboratório, deve ser{NEWLINE}uma base da Equipe Rocket.{SCROLL}Mas que acidente assustou tanto essa{NEWLINE}gente a ponto de se entregar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#11",
+      "source_sha256": "778cb4713d8d9761fbb7289a0647e2aa3a4702f7acdae85bf2c4ed87066fecd9",
+      "text": "{VAR:0103:0}: Ouvi dizer que há um{NEWLINE}monstro aqui, mas até agora não vi{CLEAR}nem sinal dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#12",
+      "source_sha256": "8fe87724f32346723e7e6b4f3c6a3a18dd88a93e928a8563f3f6c910e619a9e8",
+      "text": "{VAR:FF01:200}Blaine: Ei! Vocês dois!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#13",
+      "source_sha256": "62e1737d6bb72900a94f762169a8526c57d0bfc89c9c6f6d1e9bbe7cfdd1199b",
+      "text": "Blaine: Vocês viram a Amber? É aquela{NEWLINE}menina que brinca de charadas comigo.{SCROLL}Já procurei no laboratório inteiro e não{NEWLINE}a encontro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#14",
+      "source_sha256": "3b0ab8b667c2c14608d8533f2de7be973cc4035a98c89c1e1a432edf6530331e",
+      "text": "{VAR:0103:0}: Não. No caminho até aqui, só{NEWLINE}encontrei gente da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#15",
+      "source_sha256": "15979304a9405b3c1a823c72bfecf89fafc7e26a0698d6bae2df67f39823ccba",
+      "text": "Blaine: Já olharam a sala ali na frente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#16",
+      "source_sha256": "0dc8e24e6e4a654c640dc7eddca59261198a3ab469a1c9a542cbd2ed2d5aa4f1",
+      "text": "{VAR:0103:0}: Ainda não deu tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#17",
+      "source_sha256": "9e946f3e817d3c34bfaa8dc97db9e2a8541df87772269e7b67e21874a89b2236",
+      "text": "Blaine: Então vamos ver, rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#18",
+      "source_sha256": "97727b78f7074b05c17c4047a48def65164edbc9ac11ec11496fda0fca5a84c9",
+      "text": "Dr. Fuji: Acalme-se, Mewtwo. Nós somos{NEWLINE}os pais que criaram você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#19",
+      "source_sha256": "a1085f665f7f05e96897ebb293cf648852cb395c2aef10096d3a6fef1c900ae9",
+      "text": "Mewtwo: Pa... is...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#20",
+      "source_sha256": "b47d437e71cbfef94e971b19b4790623902916327833ac292096ed35b1cd2c09",
+      "text": "Dr. Fuji: Quem criou você são os seus{NEWLINE}pais! Nós somos os seus pais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#21",
+      "source_sha256": "46a870d8cb11bf46eb3530e271f14dfa1e4706d3cd59d0078fa7e7ef1db35357",
+      "text": "Mewtwo: Quando eu... ainda dormia... a{NEWLINE}Amber me disse em sonho...{SCROLL}...que só com amor alguém é pai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#22",
+      "source_sha256": "94a2eeb382c00052caf40b1ee3a891a811a47e1baf72725e13a21afd6268a1ab",
+      "text": "Dr. Fuji: A Amber 2 de quem você fala é{NEWLINE}um clone que fiz há muitos anos.{SCROLL}A tecnologia ainda era imatura, e o{NEWLINE}clone nasceu com a saúde frágil.{SCROLL}Morrer de doença era um{NEWLINE}destino inevitável.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#23",
+      "source_sha256": "aa8c47daa94ff072b1467547fefa1253321450ea35f95b3f97dd9fc03f03c622",
+      "text": "Dr. Fuji: Mas, ao criar você,{NEWLINE}descobrimos a chave da{CLEAR}tecnologia genética.{SCROLL}Se fizermos outra Amber agora, ela com{NEWLINE}certeza vai crescer saudável!{SCROLL}Dr. Fuji: Sei que você gosta da Amber{NEWLINE}tanto quanto eu, então vamos trabalhar{CLEAR}juntos para a Equipe Rocket.{SCROLL}Foi só com o apoio total deles que{NEWLINE}você pôde nascer e que a Amber{CLEAR}poderá reviver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#24",
+      "source_sha256": "239b261e63d5e368af73cb461fa9690556db1e7c363fc637963be3c4af2a6dc9",
+      "text": "Mewtwo: Eu e aquela que você chama de{NEWLINE}número 2... somos só cobaias que vocês{CLEAR}usam como bem entendem...{SCROLL}Gente como você não respeita a vida,{NEWLINE}mas tem a pretensão de controlá-la!!!{SCROLL}Mewtwo: Vocês... devem ter seu{NEWLINE}fim aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#25",
+      "source_sha256": "65640807ec5d81ddedcff1e562403af1482005a43d5611531111446332b5d881",
+      "text": "Dr. Fuji: Fim? O que você vai fazer?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#26",
+      "source_sha256": "fe1ab9b6049b0d65e6962c1cd73a3054ec3ac1d8972d9879e8c151aac06b00db",
+      "text": "Mewtwo: Humpf...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#27",
+      "source_sha256": "60ba259b614da2bbd15f9aa442d2ca7f38a5875817e5fac1ab322224104f746b",
+      "text": "Dr. Fuji: Não chegue perto de mim!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#28",
+      "source_sha256": "b1d812b3bac830c2f3a9014357ae3d60d7187a720b1f4fc3f96686fc25f67f24",
+      "text": "{VAR:FF01:200}BUUUM!!!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#29",
+      "source_sha256": "4762655fe8e250fcc9822ca5281868d99550dbeea598bd8b7286319da543ecd7",
+      "text": "Aaaaah!!! Dr. Fuji!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#30",
+      "source_sha256": "b8640d813a2411d9254c583910f96315eefb62ad53521be9f2f1b02bf1de1cc8",
+      "text": "Não fiquem aí parados! Corram!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#31",
+      "source_sha256": "f1863f6c61ab210abedcd31a652d37b2cccd93901c77be5dea59c26565616aea",
+      "text": "Mewtwo: Há alguém lá fora...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#32",
+      "source_sha256": "576e06095d95ada5cc8f19b7f41a4cb4ae101927584fc91103de2f10498ba598",
+      "text": "Blaine: Não sabemos se esse Pokémon é{NEWLINE}amigo ou inimigo. Protejam-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#33",
+      "source_sha256": "219a58834bdf28f6957b5228a9e5f80b82eb6bc2de8c8a65f9c73a4d1c5b5499",
+      "text": "Mewtwo: Humanos tolos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#34",
+      "source_sha256": "bd1ef26e752b980aed50368b6f97b16834a08e042c7b33f9fa4de2f2e4187b38",
+      "text": "Blaine: Foi embora...{SCROLL}Blaine: Ai, ai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#35",
+      "source_sha256": "b2905f7a56831fb52bf7b0dfa0375580a279aa5149180ae35c3ea2b4dc74dae3",
+      "text": "Blaine: Eu sempre tratei a Amber como{NEWLINE}uma neta.{SCROLL}Para mim, ela era da família...{SCROLL}Blaine: Sempre achei que o{NEWLINE}laboratório onde ela morava fosse um{CLEAR}laboratório comum.{SCROLL}Nunca imaginei que o nascimento e a{NEWLINE}morte dela fossem só uma{CLEAR}experiência daqui...{SCROLL}Blaine: Esses canalhas que fazem da vida{NEWLINE}e dos sentimentos um brinquedo!!!!{SCROLL}Eu nunca vou perdoar vocês!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#36",
+      "source_sha256": "becfae0815533ae6c6f0b808a8632e79a450f8e2e10cdffc996791a707c09e9f",
+      "text": "Green: Aquele Pokémon, o Mewtwo, ficou{NEWLINE}furioso por causa da Amber. Acho que no{CLEAR}fundo ele não é mau.{SCROLL}A Equipe Rocket criou o Mewtwo, não{NEWLINE}conseguiu controlá-lo e acabou morta{CLEAR}por ele.{SCROLL}Colheram o que plantaram.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#37",
+      "source_sha256": "062e29799606ee189fe9897a646b544c30f75b5c7e74683f821317bbfff97a5e",
+      "text": "Red: Se o Mewtwo ficou furioso por{NEWLINE}causa da Amber, no fundo ele não deve{CLEAR}ser mau.{SCROLL}A Equipe Rocket criou o Mewtwo, não{NEWLINE}conseguiu controlá-lo e acabou morta{CLEAR}por ele.{SCROLL}Colheram o que plantaram.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#38",
+      "source_sha256": "fe1ab9b6049b0d65e6962c1cd73a3054ec3ac1d8972d9879e8c151aac06b00db",
+      "text": "Mewtwo: Humpf...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#39",
+      "source_sha256": "257d73128f4e36a326923f69d45bc20efb234f04de9aa6784117ddcc4da6876d",
+      "text": "Green: {VAR:0103:0}, para onde você vai{NEWLINE}agora? Quero voltar à Cidade de Saffron{CLEAR}e desafiar a Sabrina.{SCROLL}Da última vez que fui ao Ginásio de{NEWLINE}Saffron, a diferença era tão grande que{CLEAR}ela me recusou na hora.{SCROLL}Green: Mas nós evoluímos muito desde{NEWLINE}então. Já devemos estar à altura dela.{SCROLL}Que tal mirarmos na Insígnia do{NEWLINE}Pântano, do Ginásio de Saffron?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#40",
+      "source_sha256": "11322419858ba28c07b54b1989717ad8df0437fcc357b6f398a7ec1100b3ac51",
+      "text": "Red: {VAR:0103:0}, para onde você vai{NEWLINE}agora? Quero voltar à Cidade de Saffron{CLEAR}e desafiar a Sabrina.{SCROLL}Da última vez que fui ao Ginásio de{NEWLINE}Saffron, a diferença era tão grande que{CLEAR}ela me recusou na hora.{SCROLL}Red: Mas nós evoluímos muito desde{NEWLINE}então. Já devemos estar à altura dela.{SCROLL}Vamos mirar na Insígnia do Pântano, do{NEWLINE}Ginásio de Saffron.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#41",
+      "source_sha256": "27d06d8c9556b867cecd912944dc414d03fd5c29200a97eaf3c5b0cedb5ecdcc",
+      "text": "Mewtwo: Mew!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#42",
+      "source_sha256": "01dd78434a5c029c47ccbcce647745b3a94a3cb3191e25bd10ac65011389b1b6",
+      "text": "Dr. Fuji: Essa voz agora foi a sua,{NEWLINE}Mewtwo? Que espanto!{SCROLL}Você consegue falar com as pessoas{NEWLINE}pelo pensamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#43",
+      "source_sha256": "c44ab267c040799b6bbc54eea45ee52d2fac6fddf9408c86fa038f6344a19783",
+      "text": "Dr. Fuji: Depois que o Mew fugiu,{NEWLINE}completamos os dados dele por dedução{CLEAR}e usamos tudo para criar você.{SCROLL}Metade dos seus genes vem do Mew, e a{NEWLINE}outra metade é criação nossa.{SCROLL}Não é nenhum exagero dizer que somos{NEWLINE}seu pai!{SCROLL}Dr. Fuji: Portanto, deixe de{NEWLINE}rebeldia e trabalhe direitinho para a{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#44",
+      "source_sha256": "ed29e0eec725ed71b839e75d0ff4bc3db5bb85eb3eb9b27aa7d7e200f2169595",
+      "text": "Mewtwo: Eu sei o que são pais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#45",
+      "source_sha256": "62cdc129dd56cdd6a41762b461bd7a7b17e432718c95bec30f006bc2125338ae",
+      "text": "Dr. Fuji: Isso mesmo! Nem a fuga do Mew{NEWLINE}nem a falta da pedra genética nos{CLEAR}impediram de desenvolver você.{SCROLL}Você nasceu do amor de todos os{NEWLINE}nossos pesquisadores!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#46",
+      "source_sha256": "fe22ef3059da1ef9b6c5cab439d4f83edd8d6ec5529d9c109f9e1c29c04559b9",
+      "text": "Mewtwo: Igual... ao seu amor{NEWLINE}pela Amber...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#47",
+      "source_sha256": "60603400c9279070207f3505955eba9478404b88c80780ae29ba198f1e7c33a8",
+      "text": "Dr. Fuji: Isso. Para mim, você e a Amber{NEWLINE}são meus filhos!{SCROLL}Então pare com essa bobagem e entre{NEWLINE}bonzinho na Poké Bola.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#48",
+      "source_sha256": "67fc23a496cee87240119de5da9005766a7f3fca4020643288f4dd140125a45b",
+      "text": "Mewtwo: Cale-se! Esse amor de que você{NEWLINE}fala... é o que você fez hoje...{SCROLL}{VAR:FF01:200}Jogar a Amber fora feito lixo?!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#49",
+      "source_sha256": "d0abf97fec0071cbb54918678039b037dbb6d4f2dbec125c19652e38f79acdb7",
+      "text": "Mewtwo: Não pense que eu não{NEWLINE}sabia de nada só porque ainda não{CLEAR}tinha despertado.{SCROLL}A Amber morreu mesmo de{NEWLINE}doença hoje?!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#50",
+      "source_sha256": "c9c3a9a8c5614b0fb58e94a628b25acb00095aa56bd77bbd358d3df279a845ca",
+      "text": "Dr. Fuji: Um defeito genético deu à{NEWLINE}Amber uma doença sem cura.{SCROLL}Em vez de deixá-la morrer com dor, foi{NEWLINE}melhor que ela partisse sorrindo, em um{CLEAR}momento feliz.{SCROLL}Dr. Fuji: Como pai, tomar essa decisão{NEWLINE}também partiu meu coração!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#51",
+      "source_sha256": "484232dd47e9aa2d1992685fee3e7e2b05a722d2d547e3714ffdc194bc65c28d",
+      "text": "Blaine: Não pode ser... A Amber foi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#52",
+      "source_sha256": "c0d64ec54a2ad037ad3ab9a9366954e7228c80015575b2ce2a22ffaa6c623721",
+      "text": "Blaine: Vou agora mesmo informar à{NEWLINE}Liga Pokémon o que aconteceu aqui.{SCROLL}Para sua segurança, vão embora vocês{NEWLINE}também, o quanto antes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#53",
+      "source_sha256": "f4983c0856e2c48407c2f3a2e5c54e62c1ce51f270e3cbd0feeae3d2e4c4a2e3",
+      "text": "Bip!{SCROLL}A porta de emergência do primeiro andar{NEWLINE}do laboratório se fechou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#54",
+      "source_sha256": "7c17b4e41f38406e7d0c22a57206fdc3ce29ded39ce921987deac3b4265d8d01",
+      "text": "O rosto sem vida do Dr. Fuji está cheio{NEWLINE}de medo e raiva...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#55",
+      "source_sha256": "19d67a2bb83097136e75506d3d9845b32a5ae6b376cdff51d87dda006fc5a80d",
+      "text": "Diário de pesquisa 1: Hoje a Equipe{NEWLINE}Rocket trouxe o Pokémon lendário Mew.{SCROLL}Inacreditável!{SCROLL}Este Pokémon existe mesmo?! Usando-o{NEWLINE}como modelo, com certeza criaremos o{CLEAR}Pokémon mais forte da história!{SCROLL}Continuar lendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#56",
+      "source_sha256": "c205db58b8e64e1568b632316cd29b5c683daa021c946314c21ac9d239d246e9",
+      "text": "Diário de pesquisa 2: O poder do Mew vai{NEWLINE}além da imaginação. Bastou um descuido,{CLEAR}e ele fugiu.{SCROLL}Sem esse material essencial, as{NEWLINE}perspectivas da pesquisa não são boas.{SCROLL}Mas a pedra genética do meu irmão{NEWLINE}talvez ajude no futuro.{SCROLL}Continuar lendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#57",
+      "source_sha256": "a53e3c143b6b56571e81e92040d437a8bf0eb702d379380030358cfa28145bcf",
+      "text": "Diário de pesquisa 3: Hoje a Amber 2{NEWLINE}teve uma crise muito grave. Vários{CLEAR}órgãos internos foram afetados.{SCROLL}O próximo clone, o número 3, precisará{NEWLINE}de um ajuste genético completo.{SCROLL}E justo agora a Equipe Rocket não{NEWLINE}conseguiu a pedra genética. Será difícil{CLEAR}avançar com a pesquisa.{SCROLL}Continuar lendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#58",
+      "source_sha256": "1c3afe0f24dd0f460698b18143d8ed08ccacb24f17fdab238888a36a03843bda",
+      "text": "Diário de pesquisa 4: Que maravilha!{NEWLINE}Com a análise estatística de uma{CLEAR}quantidade imensa de dados,{CLEAR}descobrimos a regra central pela qual{CLEAR}os genes controlam as características.{SCROLL}Agora o caminho para criar o Mew 2 e a{NEWLINE}Amber 3 está livre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#59",
+      "source_sha256": "3e5b49551bbb2614d1eb846fa040fcacf51a1e15c6e2c5fdfb2dc7fdfe626f02",
+      "text": "Manual das portas de emergência: Alguns{NEWLINE}computadores controlam 1 porta, e{CLEAR}outros controlam 2.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#60",
+      "source_sha256": "7e49e71c1eae2687b2e0cb535ba72c49f31f8cc8dd40720dadb4230a22c8daf2",
+      "text": "Este é o depósito do laboratório. Não{NEWLINE}há nada de valor aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#61",
+      "source_sha256": "aeb0be2b37ccc877732e60467560f0f750741b43a61c4bed0de0e8ad3de7cb09",
+      "text": "Laboratório de Pesquisa Genética{NEWLINE}N.º 731 da Equipe Rocket",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#62",
+      "source_sha256": "b5a114167d91e28855a51812781ab6dfb0182774ee86d270a9fac6bd59edf4a0",
+      "text": "Quem controla os genes é o deus{NEWLINE}da criação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#63",
+      "source_sha256": "c19593b0ad155f859577067fcade94dc32cda13524dc5f223a4f79614b878740",
+      "text": "Dr. Fuji: Tragam logo os{NEWLINE}Pokémon fortalecidos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#64",
+      "source_sha256": "92c7c80d421e17e0e64227dc915153ae460be7213ab0bfafd9026602c2e67892",
+      "text": "Sim, senhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#65",
+      "source_sha256": "2b53fe6b68c01fe4110383b0f4705f2b6abbd40639d205f50b647bd39779389d",
+      "text": "Dr. Fuji: Vocês quatro, cerquem{NEWLINE}o Mewtwo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#66",
+      "source_sha256": "d4cf04b460f3e100d3dca47d5c6ea15b1ce45adc1cb7ce7dbc0371938906757f",
+      "text": "Dr. Fuji: Agora contenham o Mewtwo com{NEWLINE}os golpes mais fortes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#67",
+      "source_sha256": "b8369ad124eaf8ac1e57ead916560184b4b8c9c06dd5dc5c99f799deb9db7895",
+      "text": "Dr. Fuji: Que... que força! Derrubou{NEWLINE}quatro Pokémon fortalecidos com{CLEAR}tanta facilidade...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#68",
+      "source_sha256": "8fea2f2f67a3ed1eeead3f2bf6230aa9b1f9dd9438d1aa353047e63f0b5124af",
+      "text": "Que medo... Que medo...{SCROLL}Aquele monstro derrubou meus Pokémon{NEWLINE}em um instante...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0546#69",
+      "source_sha256": "73459d378d5cf73ce942fa48b3281538de19446968caeb819fefcb81bb503530",
+      "text": "Mew: Meee-eew!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

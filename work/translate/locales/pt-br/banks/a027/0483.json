@@ -1,0 +1,2601 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 483,
+  "source_bank_sha256": "a0f563b350bed7ef50bfde2e2d74a6a400c464f57627c676fba9a7ab634fe57d",
+  "strings": [
+    {
+      "ref": "a027/0483#0",
+      "source_sha256": "2e59225e5fc6e2b69cd79c4ee93d25c336278d047c7e4ee3bdf18a441f0cd0fd",
+      "text": "Olá, sou Fern, Criadora Pokémon.{NEWLINE}Se também trouxe um Pokémon para{CLEAR}consulta, espere um pouquinho,{CLEAR}por favor.{SCROLL}Agora estou tratando um Pokémon com um{NEWLINE}caso muito complicado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#1",
+      "source_sha256": "12cfcd78be8a172acafd0202c8e32cbd2959be6dd1749407a5a49e0a637d45d2",
+      "text": "Aah... Estou tão pertinho da senhorita{NEWLINE}Fern... O cabelo dela é tão fino...{SCROLL}E ela tem um cheirinho tão bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#2",
+      "source_sha256": "4ccf4c36913b32f1d9d8da2e4aa4022056316c5150bfa97f7831217217def8cd",
+      "text": "O que você quer? Saia de perto de mim!{NEWLINE}Não atrapalhe o meu tempo a sós com a{CLEAR}senhorita Fern!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#3",
+      "source_sha256": "368a05cfe60104f4f0f810b4432cef742e4bcb17dd6d130fef6f918926af603c",
+      "text": "Chatot, pode me dizer onde exatamente{NEWLINE}está doendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#4",
+      "source_sha256": "dfbdd5c4b01d5699aec648204e9d1430e2628f60f17bd62d8eb3f04c7529445d",
+      "text": "Chatot: Dor de cabeça! Dor de cabeça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#5",
+      "source_sha256": "ae935b4839516b7cd4222814f27b421a59ff9ed16db955d895e9962b42785c08",
+      "text": "Ai, ai... Já examinei a sua cabeça, e não{NEWLINE}há nada de errado...{SCROLL}Será que me falta habilidade para achar{NEWLINE}a causa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#6",
+      "source_sha256": "2a17c6cf53de9c68e08ed431244e3539d98a7b75faca74f8e8970372d4f4cf85",
+      "text": "Não tenha pressa, senhorita Fern.{NEWLINE}Examine com calma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#7",
+      "source_sha256": "324e25d2fc5fa13ec0f5a69cdaecf93fa1d5f423e48d1cfbbcf8deb290a51aa6",
+      "text": "Não se preocupe. Vou fazer a sua dor{NEWLINE}passar o quanto antes, Chatot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#8",
+      "source_sha256": "aee92ee2d37e88949bde6cdcab36d620a3684b33b4eceae1272fab6bbf87ef43",
+      "text": "Fazer o seu Chatot tentar falar com{NEWLINE}este Chatot?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#9",
+      "source_sha256": "ed048427cdd34b836ec24d26efadc30264280ad05bba9afa1b72888863ea3fed",
+      "text": "O que o seu Chatot deve dizer a ele?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#10",
+      "source_sha256": "d2033138c3b3be1321ad29d0aff15a4b1b47934a2b91afcea6f59b96a9fed115",
+      "text": "Olá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#11",
+      "source_sha256": "28ba969be36b92c1e5e32aacafb49bc5826b1fdbfab4e4885b5f0fd51ec60fe1",
+      "text": "Já comeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#12",
+      "source_sha256": "724f77e3c684ff605ec05afa68af22b34c8fcefef578e10b62c1ab04ce575e5c",
+      "text": "Dor de barriga",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#13",
+      "source_sha256": "d4a56e9a43c443488eb39125605f7cdbabcf4ee870bc66be562e45d1317cd0a8",
+      "text": "É fingimento",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#14",
+      "source_sha256": "6a2694eb1c95f6637806776c420b98814fd26a724ab96493e935efbdede0eefc",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, tente dizer{NEWLINE}“Olá!” para este Chatot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#15",
+      "source_sha256": "316681690462bbd56e36319209de71a4f4314efc2affe772b376eaaca7ffd027",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, tente dizer “Já{NEWLINE}comeu?” para este Chatot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#16",
+      "source_sha256": "567bff8feceee7b064225c779825520dc87da3faecaff2793136a49ce8cf85ea",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, tente dizer “Dor{NEWLINE}de barriga” para este Chatot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#17",
+      "source_sha256": "484e1def7f859c559cd1fdf97f64abe37f072723422bf86335de25196a2a66ef",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, tente dizer “É{NEWLINE}fingimento” para este Chatot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#18",
+      "source_sha256": "0543a1bf06c9b7a50a48d1eec0ae2190abf4903b82f87ecf9325598ba24d31ae",
+      "text": "Chatot: Olá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#19",
+      "source_sha256": "da88be2bfd9c5c52570e3205245963430e402129beb72e42d1b4aba1bb3576cf",
+      "text": "Chatot: Dor de cabeça! Olá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#20",
+      "source_sha256": "0b7881d329b84a5517b061b1cdbd1483b4e9466702e7712eb95920e31e847803",
+      "text": "Com licença, você que é Treinador, não{NEWLINE}interrompa o tratamento, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#21",
+      "source_sha256": "6a434e25a15f52602c8ff9c5213e95cc64037a2d95c5a3ae41822530de456046",
+      "text": "Chatot, vamos continuar o tratamento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#22",
+      "source_sha256": "4035d1a43639978cdb4691ba508dbcca631748efaa953069c9ab2c20bacac17a",
+      "text": "Chatot: Tá! Olá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#23",
+      "source_sha256": "b1d90df9921aa1d6e15751d60d148732b77a13a986e8ab34dfd492efb5cdc010",
+      "text": "Estou avisando. Não se meta onde não é{NEWLINE}da sua conta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#24",
+      "source_sha256": "f10f2f77b94d89f9074a8ae8ab4a93bd4f53768156dd40436462b7390a13ea3a",
+      "text": "Chatot, você está dizendo que a cabeça{NEWLINE}ainda dói?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#25",
+      "source_sha256": "46ffd28fe05fb9ca07e263ab93f0f06fcd7887ff9b715fb7c0cc750e2e0f3139",
+      "text": "Ai, ai... Este caso é mesmo{NEWLINE}um mistério...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#26",
+      "source_sha256": "7aff5b71b82cddc9f93cc57af57d165f3c35ebbbbf0c7e1851457292d97472f5",
+      "text": "Sem pressa, senhorita Fern. Vá com{NEWLINE}calma. Fico aqui com você o tempo todo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#27",
+      "source_sha256": "37ec26d38b9d003f475d38304bf51bdeb00f60f796781dba28ac232f47959af4",
+      "text": "Chatot: Já comeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#28",
+      "source_sha256": "c70d38e7814b2bb34d5b1bdd64373cc3c0d29869aaef99c5a23da4d1c4285892",
+      "text": "Chatot: Dor de cabeça! Já comeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#29",
+      "source_sha256": "00af56ef842eddd18a5d13360796f11b89f47300dda350aef4f6d0468ee42cc1",
+      "text": "Chatot: Comeu? Já comeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#30",
+      "source_sha256": "e850c9b23c039873c63d0ae589f72816d3b7afea0b40d617e5c5cc7b62e2ca33",
+      "text": "Obrigada por se preocupar comigo,{NEWLINE}Chatot, mas não vou ter apetite{CLEAR}enquanto você não melhorar.{SCROLL}Vamos continuar o tratamento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#31",
+      "source_sha256": "abf82bddc7f6aa637ef778eb296a638b965cd842a9a50ca81e6dd6f6c3f33544",
+      "text": "Chatot: Dor de barriga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#32",
+      "source_sha256": "4e426b48b9b7f8608d719762df9b17582668bfabda835fb8180e6f38bb586a82",
+      "text": "Chatot: Dor de cabeça! Dor de barriga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#33",
+      "source_sha256": "866904bd2da72856bc74fef3bb4475a82dacfc94c977e942c7dd298e3ea2438d",
+      "text": "Chatot: Barriga! Dor de barriga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#34",
+      "source_sha256": "582f212de0bd74adc56acf133f4e8fee4e311db6dbfc6403e790f0944b812731",
+      "text": "Hã? Agora a barriga também dói...? O{NEWLINE}caso está ficando ainda mais complicado.{SCROLL}Preciso pensar bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#35",
+      "source_sha256": "2831bb7c58b1650c1af7558cac1ac09ddd69e47c09d50e4de6429e596738b97e",
+      "text": "Certo, Chatot. Entendi que a sua{NEWLINE}cabeça e a sua barriga doem.{SCROLL}Já vou montar um plano de tratamento{NEWLINE}para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#36",
+      "source_sha256": "ea09c689ee14f60faa461cb79fa79beaf5f1d071aa0143d9425f21b78fedf14b",
+      "text": "Chatot: É fingimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#37",
+      "source_sha256": "f2595eb2738624913b25a5af8c0b9b0be5258476ea113571fd8992727ba94c1d",
+      "text": "Chatot: Dor de cabeça! É fingimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#38",
+      "source_sha256": "d4a28196181195bf1a917f0ca3ef9c67f3ee24fbe6c18aa121dd3a923eba8dc3",
+      "text": "O que você disse, Chatot? A sua dor de{NEWLINE}cabeça é fingimento?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#39",
+      "source_sha256": "397fc76f2722ba213e04bc95683c3070bf261514cbdccaea0f04cb3b7012381b",
+      "text": "Chatot: Fingimento! É fingimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#40",
+      "source_sha256": "c03a8f4a2cb2e40c451595e7c97ed8bb02e7ce723c40a9bf2216bcb16d8b6fe5",
+      "text": "Sr. Summers!!! Por isso eu não achava a{NEWLINE}causa, por mais que procurasse!{SCROLL}O senhor estava fazendo o Chatot fingir{NEWLINE}que estava doente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#41",
+      "source_sha256": "31842821732bac00547e224fea9da79820598493795fd0631dc2c96872a596b9",
+      "text": "Ah, n-não... Eu... D-desculpe...{NEWLINE}Senhorita Fern, eu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#42",
+      "source_sha256": "0300a345344634efb6137f675fabae099525001ae3dfdbfd11e4ad9f70e4d921",
+      "text": "Deixe para lá. Fico aliviada em saber que{NEWLINE}o Chatot não está doente.{SCROLL}Por favor, nunca mais faça uma{NEWLINE}coisa dessas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#43",
+      "source_sha256": "f678ad849e5707ddcfca2e772fe4353d1d67f78cbde85e6373f52904da1c6579",
+      "text": "S-sim... Eu... Eu entendi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#44",
+      "source_sha256": "d45b34a81d3c2cd848c478ca88dc9f6aa27858e78c7c9fb773890fe3180fa413",
+      "text": "Você adora se meter na vida dos{NEWLINE}outros, hein? Você vai ver. Isso não{CLEAR}vai ficar assim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#45",
+      "source_sha256": "3eb963d59458c483cc2ead814ccbd2a731fb5f8f242bbdd1914ef7c9e997d919",
+      "text": "Obrigada por descobrir que o Chatot{NEWLINE}estava fingindo.{SCROLL}Aceite estes suplementos para Pokémon{NEWLINE}como agradecimento, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#46",
+      "source_sha256": "ebbde05aa497047f4156523e905d7a49280e9efc61aa63e29626d054c63b6db0",
+      "text": "O meu objetivo é ser uma grande{NEWLINE}Criadora, como o Brock, o Líder do{CLEAR}Ginásio de Pewter...{SCROLL}Mas ainda tenho um longo caminho pela{NEWLINE}frente. Nem consegui perceber se um{CLEAR}Pokémon estava mesmo doente...{SCROLL}Não, não posso desanimar. O meu estilo é{NEWLINE}continuar me esforçando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#47",
+      "source_sha256": "fdbb7f6b1b048be17d9861e82e075491b0f805855e0397faf49a2688db2a160e",
+      "text": "Há água por todo lado nas Ilhas de Alto{NEWLINE}Mare. É um lugar perfeito para pescar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#48",
+      "source_sha256": "7347254cc148d1abb0dbef3b94bdd12a8255d2cc9bd023470ad22bfc8bfb95cc",
+      "text": "Oh, você tem uma Super Vara! Então{NEWLINE}também entende muito de pesca.{SCROLL}Já pesquei em todas as águas de Kanto,{NEWLINE}Johto e Alto Mare. Sei onde vive cada{CLEAR}tipo Água.{SCROLL}Se quiser saber onde achar um Pokémon{NEWLINE}raro do tipo Água, posso contar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#49",
+      "source_sha256": "f96755b3d71bedbe22b49bc9d37ad87dd2724a5566a0e5d1be35cb76d006762f",
+      "text": "Squirtle",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#50",
+      "source_sha256": "936158f05d2e3472f0803856946a9bc1ab37781e22acf1424c0b96879548ac74",
+      "text": "Totodile",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#51",
+      "source_sha256": "419cbaabc14f9ec016c6f582e64c1b1f56c4c1c9b8fc7a0d81047fb25ac80116",
+      "text": "Shellder",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#52",
+      "source_sha256": "aa455da7acb0b01fed2b3f3b7917e2faf29c3ecf10f27b0cf800383dbb049f8a",
+      "text": "Horsea",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#53",
+      "source_sha256": "8a8542f6964852dc4f7b840333d683776195ca83a2bf184f3b39b621e1b5d842",
+      "text": "Próxima página",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#54",
+      "source_sha256": "8552a734360bd892949993967922c0b4c15603f5a6b4accd9d3b4dfc70e73493",
+      "text": "Feebas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#55",
+      "source_sha256": "c21e12205b9a918f9ff7d013dda4628b0a319f362d1b52cc4c715711d956e786",
+      "text": "Suicune",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#56",
+      "source_sha256": "894c19566d3aafdad211c9488c3b908d8dbd7ae3d38b840d9da4b139a241840c",
+      "text": "Kyogre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#57",
+      "source_sha256": "0f6c6fb7060d4b23e9919f7f58b96cfe842284c906d4749ee4439464e73504eb",
+      "text": "Manaphy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#58",
+      "source_sha256": "c9b9ae7a61444ab7e3b9c2b7e9357bcfe6c7956074de87a9f0dd6fcabcc618c5",
+      "text": "Pág. anterior",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#59",
+      "source_sha256": "fcb00d4826d8b624a70b923c3724f816ed9134fbed7e390d35add23f178eaeb7",
+      "text": "É só isso,{NEWLINE}valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#60",
+      "source_sha256": "44ebbc148824c727bae8e28a5e1307c565cc9a8720782e0a0229455488e6b459",
+      "text": "Quando quiser conferir onde esses{NEWLINE}Pokémon vivem, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#61",
+      "source_sha256": "a8ca88f24aa2ce4214a09eefdea505e0303b955dade1d76fc8099e72feaed235",
+      "text": "Uma vez, vi um Squirtle esparramado na{NEWLINE}margem das águas da Rota 4, ao norte{CLEAR}da Cidade de Cerulean...{SCROLL}...tomando sol no casco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#62",
+      "source_sha256": "e4771b218b9e67c848dbd0fdeccec565cac1534acfa843dd1fd55cfcffe3dd9a",
+      "text": "Uma vez, eu nadava na Rota 48, em{NEWLINE}Johto, quando um Totodile pulou da água{CLEAR}e me deu um baita susto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#63",
+      "source_sha256": "7eb7cc22a599265f4eae0bf2abf45e8a346672d8937c6b2d30a5792fc76479eb",
+      "text": "Quando eu pescava na Rota 9, um{NEWLINE}Shellder mordeu o meu pé. Doeu{CLEAR}por dias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#64",
+      "source_sha256": "73a9e92a772c908b5ab255c76c5d9394ea2848b890c87858e6ed38f5924b2d0f",
+      "text": "No mar em volta da Rota 19, os Horsea{NEWLINE}vivem subindo à superfície para pedir{CLEAR}comida a quem passa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#65",
+      "source_sha256": "dad91ca6089fd37c358d3ba56c290fe5b1ecb93f979d5593f0910bfc227d9c0e",
+      "text": "O Feebas é muito raro. Só vi alguém{NEWLINE}pescar um nas águas perto da Rota 12.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#66",
+      "source_sha256": "dd84abf49de3f95530f9a0ea40b30782b00e4a173b19e33334523c6415b601ad",
+      "text": "Diz a lenda que o Suicune está selado na{NEWLINE}Torre Queimada, na Cidade de Ecruteak.{SCROLL}Se quiser o Suicune, primeiro vai ter que{NEWLINE}romper o selo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#67",
+      "source_sha256": "15270c27619d3795cba933285c6dd936e1fd992ea77ec949a8064871e665028d",
+      "text": "Na caverna mais funda das Ilhas{NEWLINE}Seafoam, vi palavras sobre o Kyogre{CLEAR}gravadas em um paredão.{SCROLL}É bem provável que ele durma lá. Mas{NEWLINE}como acordar o Kyogre adormecido,{CLEAR}ninguém sabe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#68",
+      "source_sha256": "826d75369e435ffbd1613ec7a33f92addb8dcc4a7426da7a940412549e97c559",
+      "text": "Já vi o Manaphy brincando com outros{NEWLINE}Pokémon nas águas públicas das Ilhas de{CLEAR}Alto Mare!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#69",
+      "source_sha256": "85246a6a33464c96f745f03c4837038098e5744d7b1aa90a8216337beed20351",
+      "text": "Olá, estrela em ascensão! Boas-vindas{NEWLINE}ao dojô da Vó Mae.{SCROLL}Ela está lá dentro. É só entrar e falar{NEWLINE}com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#70",
+      "source_sha256": "85246a6a33464c96f745f03c4837038098e5744d7b1aa90a8216337beed20351",
+      "text": "Olá, estrela em ascensão! Boas-vindas{NEWLINE}ao dojô da Vó Mae.{SCROLL}Ela está lá dentro. É só entrar e falar{NEWLINE}com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#71",
+      "source_sha256": "48c81766e2af514e74be1ee501d0671da93819c56a14c395eb765a1582141dbd",
+      "text": "Este Treinador loiro deve ser o{NEWLINE}parceiro que você achou.{SCROLL}Agora que temos dois desafiantes, a{NEWLINE}prova pode começar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#72",
+      "source_sha256": "b57878fd1fe9d5375b8fa8ae30e246fb6b253aaaa3ab22508527da881a946aae",
+      "text": "Olá. Este é o Ginásio da Vó Mae. Pelo{NEWLINE}jeito, você também veio aprender um{CLEAR}golpe supremo.{SCROLL}Pelas regras da Vó Mae, é preciso{NEWLINE}passar pela prova deste Ginásio para{CLEAR}aprender um golpe supremo.{SCROLL}Mas a prova não acontece a{NEWLINE}qualquer hora. Só começa quando há{CLEAR}dois desafiantes.{SCROLL}Se quiser encarar a prova do golpe{NEWLINE}supremo, vá achar alguém para{CLEAR}participar com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#73",
+      "source_sha256": "2a70e19f4422e6afc6e9c2059dc0bd38aa102239a9ccac9d57ae5db52bba13ba",
+      "text": "Agora, por favor, fique no lado sul. Vou{NEWLINE}ler oficialmente as regras da prova.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#74",
+      "source_sha256": "5992b5b5a005e1f78789901f14d838e08429604e87c2d4eabd5b4399baa282a7",
+      "text": "Desafiantes, boas-vindas à prova do{NEWLINE}golpe supremo do Ginásio da Vó Mae.{SCROLL}A prova tem quatro etapas: uma{NEWLINE}avaliação em Batalha Individual,{CLEAR}perguntas sobre Pokémon...{SCROLL}...uma avaliação em Batalha em Dupla e,{NEWLINE}por fim, o teste da própria Vó Mae.{SCROLL}Cada um passa sozinho pelas três{NEWLINE}primeiras etapas. Depois, a Vó Mae{CLEAR}testa os dois.{SCROLL}Quem passar no teste final aprende um{NEWLINE}golpe supremo sem igual com a própria{CLEAR}Vó Mae.{SCROLL}Além disso, não dá para desistir no meio{NEWLINE}da prova. Se um dos dois falhar, ambos{CLEAR}recomeçam do zero.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#75",
+      "source_sha256": "0dfef3a8e7c9e7aceffdf510a6775224d210cded55ee82e40c1d9d734e9e4b25",
+      "text": "Agora, sigam os guias de cada lado e{NEWLINE}comecem os seus desafios.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#76",
+      "source_sha256": "d30d3b9bfdca3479b3c22c4993f3199756e6274af3f13857f2e0495aed099f46",
+      "text": "Vou acompanhar você na primeira etapa{NEWLINE}da prova. Venha comigo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#77",
+      "source_sha256": "5d5e974027986806e6600fca2a0f4cfe1b3d416b5c89cafe94cc766e68019738",
+      "text": "Aqui, vou avaliar a sua força pelas{NEWLINE}regras da Batalha Individual. Dê tudo{CLEAR}de si e me vença!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#78",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#79",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#80",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#81",
+      "source_sha256": "6616cc1cdd9e2fad50d19bce4beffe036759f84d270817641f9ceb5241c729d0",
+      "text": "Parabéns por passar na primeira etapa.{NEWLINE}Siga para a segunda etapa da prova,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#82",
+      "source_sha256": "8986a09fea7c2dc849c60ec3c0b4af3c6715ce135236815a2d80ee8225321a21",
+      "text": "A Vó Mae é a Treinadora mais forte das{NEWLINE}Ilhas de Alto Mare. Aprendi muito{CLEAR}treinando com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#83",
+      "source_sha256": "104f3115f99f0dd18276397a89819ea560a675b49468fe66d6389a9a5b60c569",
+      "text": "Então é você quem veio encarar a prova.{NEWLINE}Para passar por mim, tem que acertar as{CLEAR}minhas perguntas.{SCROLL}Lá vai a primeira!{SCROLL}Pergunta 1: Qual destes golpes{NEWLINE}tem o maior poder esperado,{CLEAR}contando a precisão?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#84",
+      "source_sha256": "0044c070f805c058d54c2fb2ba03b770d3402f680ffa293e5e43cdaf4138ce7f",
+      "text": "Aqua Cauda",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#85",
+      "source_sha256": "1d430028c79c2d97d12d09faf4596e4616b52743b7087d0161702e57344c6ed1",
+      "text": "Raio Congelante",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#86",
+      "source_sha256": "730e9acb7b1d744ee99c01fbb172d50481cbb94ab76e1c1b55469bba844dc82f",
+      "text": "Rajada de Fogo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#87",
+      "source_sha256": "a8c1b5b5b172b1283cc7341f330b3fd0d951c8eea0e2d26dbe59c68a7ee3f92b",
+      "text": "Trovão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#88",
+      "source_sha256": "7eb96076d644a44aefdf7761a35f941abc222c22efb6f69675170ed813ec0575",
+      "text": "Agora, a pergunta 2: Sem efeito{NEWLINE}de clima, qual destes golpes é o{CLEAR}mais preciso?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#89",
+      "source_sha256": "aa8c650d74be2c6d89e40b3600df783c99042b5973ac9b45854df17ce32a68cc",
+      "text": "Temp. de Folhas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#90",
+      "source_sha256": "eb238d17798dc09cbf3b4ea78f3b02ed9a7bb0dce492b377c7cba28db19596c6",
+      "text": "Nevasca",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#91",
+      "source_sha256": "e69f78aea78ff3a8c697acdec8b581c91193ce209386a649a95fe6c6b365dc87",
+      "text": "Temp. de Magma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#92",
+      "source_sha256": "f777df3eeb4facffa8a18c76152efb27ddc760bec2a65ab1cd19a797cd106282",
+      "text": "Gume de Pedra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#93",
+      "source_sha256": "28d8ece708bf072e75b32cad128a1469466360c7f8fcc916159be654130b991e",
+      "text": "Agora, a pergunta 3: Qual destes{NEWLINE}golpes tem a maior chance de ativar o{CLEAR}efeito adicional?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#94",
+      "source_sha256": "b871808fef29219e048cb2c5d3eb11d4863fbf2ca2de7b22dcdc7697edcf91b1",
+      "text": "Relâmpago",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#95",
+      "source_sha256": "825ba485461b4950d22d0db2095a7ec1f287e064453576324c1d7d6a2b5d7e6c",
+      "text": "Golpe de Ar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#96",
+      "source_sha256": "347e36e8de3f9fbc0ae960cde0e69e525728919b49a9051ad6dd66bbe3950f2c",
+      "text": "Fogo Sagrado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#97",
+      "source_sha256": "17708801cb5d722f08c1a75d180dc4e94d4824c1f8cab957ec448929c8e6ec11",
+      "text": "Golpe Surpresa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#98",
+      "source_sha256": "bd6fa7b998ab1f98718a074daad22789cce397df6c22bb7d351a4061e98b681c",
+      "text": "Agora, a pergunta 4: Qual destes golpes{NEWLINE}NÃO é exclusivo de um Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#99",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#100",
+      "source_sha256": "25b4f9212393686f274ae2b51380d6dbb71fe8e324f397c6c5c50f69e0aa82a8",
+      "text": "Investida Trovão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#101",
+      "source_sha256": "63dcf217e183997f0b8d5df79f44da2fa9b5f4c28c04bf8798d2445d35c62469",
+      "text": "Ordem de Ataque",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#102",
+      "source_sha256": "347e36e8de3f9fbc0ae960cde0e69e525728919b49a9051ad6dd66bbe3950f2c",
+      "text": "Fogo Sagrado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#103",
+      "source_sha256": "e69f78aea78ff3a8c697acdec8b581c91193ce209386a649a95fe6c6b365dc87",
+      "text": "Temp. de Magma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#104",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#105",
+      "source_sha256": "4f8c7a7782d21149cf6c58412e94a5bbd2ab1796928e16377b7d398d56494627",
+      "text": "Agora, a pergunta 5: Qual destes itens{NEWLINE}NÃO aumenta o poder dos golpes?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#106",
+      "source_sha256": "d3eb8c665a65cde7a96a01f5bd80a21d9a5270af9e2466161b7d28436b628a49",
+      "text": "Incenso Estranho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#107",
+      "source_sha256": "10bd4b835bb05ac9d587f288f2aa792e017daace664357ea5e69e8cd894915f7",
+      "text": "Faixa de Mestre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#108",
+      "source_sha256": "3bb44fbaa37899ab85b4f7addfa5eb28361fd6dbbf985345f140f4578bc106f8",
+      "text": "Talismã Mágico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#109",
+      "source_sha256": "beda7bb88603ff698f04f87ed732f582dcf77e717f9e363564ddf0928f91a08e",
+      "text": "Escama de Dragão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#110",
+      "source_sha256": "0b887cce85886a56771a72e06e317dde0aed83162463039cbdeb71054e60fbea",
+      "text": "Parabéns, você acertou todas. Pode{NEWLINE}seguir em frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#111",
+      "source_sha256": "8e5b95682369a5773ebdefe3f079f10ca1c869d75c0d1e4c65030699c4148fd8",
+      "text": "Você não acertou todas. Pense bem e{NEWLINE}tente de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#112",
+      "source_sha256": "b2fc675d043b2ece65f9c980927a1d1dc5fd39e68e254b0e4a2c9fb5c1139e1b",
+      "text": "Só os desafiantes da prova podem{NEWLINE}passar por aqui. Parece que você ainda{CLEAR}não se inscreveu. Volte, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#113",
+      "source_sha256": "bed1ce0d69ac2a90116c9676ec61714e9d67c021b0c6dd458af832faf398cb36",
+      "text": "Não dá para desistir no meio da prova.{NEWLINE}Volte e continue o desafio, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#114",
+      "source_sha256": "061547b3b535e51750842f3b9302cedbc2c1d2dc8cc59c19b36ca9cf733ec148",
+      "text": "Esta é a terceira etapa da prova. Para{NEWLINE}seguir, você tem que me vencer pelas{CLEAR}regras da Batalha em Dupla.{SCROLL}Vamos ver do que você é capaz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#115",
+      "source_sha256": "8a6041174fc5d667f8f3211b3c01dedc85d9ca886a75f4538783e7b437ee4d26",
+      "text": "Você mostrou uma força enorme. Declaro{NEWLINE}que passou na terceira etapa.{SCROLL}Venha comigo, por favor. Vou levar você{NEWLINE}à prova final.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#116",
+      "source_sha256": "355ecb62086ef17321c92325968421aac793c7f36017d7b9039806de77468950",
+      "text": "Mais alguém que passou na{NEWLINE}terceira etapa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#117",
+      "source_sha256": "b084421ad86b5ec25c30e6c8efad4f6a044c0c1dfd2925aaf7b031088600bb29",
+      "text": "Sim. É um grande talento, com muita{NEWLINE}chance de passar na prova final da{CLEAR}Vó Mae.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#118",
+      "source_sha256": "8c4a52c9b1046a134f254e5a4982c0f9d05219c72dabfee0449eb96a805b2a91",
+      "text": "Muito bem. Venha até aqui, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#119",
+      "source_sha256": "f5ce9b59d56335508c5c2e8601b28c95b544a51d8663a459e59c8390b83e35f2",
+      "text": "Blue: {VAR:0103:0}, achei que você ia falhar{NEWLINE}no meio do caminho e me atrapalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#120",
+      "source_sha256": "63d58592249a3e86c2359b8efdbb876e176e5be87a575fa9b0e2d3d832ee3543",
+      "text": "Blue: {VAR:0103:0}, eu sabia que você ia{NEWLINE}passar na prova.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#121",
+      "source_sha256": "e916ff49d267b8b77942fa805e8aafe99f576f2c7fedfdb6532d483f3c4510e3",
+      "text": "{VAR:0103:0}: Humpf. Não vou perder{NEWLINE}para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#122",
+      "source_sha256": "9c8b870c9427f6d3dc8cd382621ae08cf071a26678e83db9beddec5122aae869",
+      "text": "{VAR:0103:0}: He-he. Estamos um passo mais{NEWLINE}perto do golpe supremo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#123",
+      "source_sha256": "296643fc1f50a1a6302e61e35472e8090386b8d23ce062e773bec2ff8e712a08",
+      "text": "Vocês dois, chega de conversa. Antes{NEWLINE}de falarem com a Vó Mae, preciso ver{CLEAR}com os meus próprios olhos o talento{CLEAR}de vocês.{SCROLL}Então agora vão batalhar um contra o{NEWLINE}outro e me mostrar toda a sua força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#124",
+      "source_sha256": "9fbdc0ceb4ee4b03e65e6b34de243e7a7878d1ef193c285935f1e91a4499ca9f",
+      "text": "Blue: Batalhar um contra o outro?{NEWLINE}Então só um de nós vai aprender o{CLEAR}golpe supremo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#125",
+      "source_sha256": "de02fd653d04891754a861e526f8f54fd18d64db0924e460a3c09665db2bce4c",
+      "text": "Não. É só para confirmar se vocês{NEWLINE}têm talento para aprender um{CLEAR}golpe supremo.{SCROLL}Pode ser que falte talento aos dois e{NEWLINE}nenhum consiga.{SCROLL}Ou pode ser que os dois tenham um dom{NEWLINE}excepcional e ambos aprendam.{SCROLL}Então mostrem a sua força na batalha{NEWLINE}da melhor forma que puderem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#126",
+      "source_sha256": "e75b334fbc65cdc3c9fa869053fb8c66241039205e536d9369f26a4c02ffa495",
+      "text": "Blue: {VAR:0103:0}, faz um tempão que a{NEWLINE}gente não batalha. Vamos aproveitar e{CLEAR}nos enfrentar para valer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#127",
+      "source_sha256": "6fd3ae52000cf48a4a86c90159f5ca47ebb8466f03b6cdaab68144c9d3963426",
+      "text": "Blue: Humpf. Por essa eu não esperava.{NEWLINE}Você melhorou ainda mais desde o caso{CLEAR}de Saffron.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#128",
+      "source_sha256": "7dd19f0146019eb335bc381e697d2822b83cf8a3f1f7b04a5948c01c64b8f49f",
+      "text": "Blue: Uau, por essa eu não esperava.{NEWLINE}Você melhorou ainda mais desde o caso{CLEAR}de Saffron.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#129",
+      "source_sha256": "4a6061a3e219e66ff4655a8f471aaed6c76d12ef4f1d1191f4771a1f6191dac0",
+      "text": "Já vi a força de vocês. Os dois têm{NEWLINE}mesmo potencial para dominar um{CLEAR}golpe supremo.{SCROLL}Venham comigo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#130",
+      "source_sha256": "931f4be2b92a0b8106a3772e48c849e858676a544853af85fac814df3f73076f",
+      "text": "Vó Mae, estes desafiantes passaram{NEWLINE}em todas as provas até aqui. Têm{CLEAR}muito talento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#131",
+      "source_sha256": "7f8b4f4c9b3b7f4abe372639d96c21ba6720c3ea531f8f5ee09fbdfd2c1c7a29",
+      "text": "Vó Mae: Oh? Se ganharam tantos elogios{NEWLINE}seus, devem saber uma coisa ou outra.{SCROLL}Quero ver com os meus próprios olhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#132",
+      "source_sha256": "871d4d0cb227b884a86da5b267883bc8808e370dfc8e3833ec4578b0baea5182",
+      "text": "Vó Mae: Hum, são mesmo jovens de{NEWLINE}valor, com um potencial sem limites{CLEAR}guardado aí dentro.{SCROLL}Mas ainda precisa de um empurrãozinho{NEWLINE}para sair.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#133",
+      "source_sha256": "2c5434bb4c6f5aad3d6d3834429f31a2ee5df181e8b86f27b1f82430250df335",
+      "text": "Vó Mae: Dana, venha me dar uma mão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#134",
+      "source_sha256": "92c7c80d421e17e0e64227dc915153ae460be7213ab0bfafd9026602c2e67892",
+      "text": "Sim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#135",
+      "source_sha256": "8e5478fa45032906de47a6fb01742ec5a57e92985aeb8a318b68434bde998c2f",
+      "text": "Vó Mae: A seguir, a última batalha da{NEWLINE}prova. Vocês dois vão lutar juntos{CLEAR}contra mim e a Dana.{SCROLL}Isso deve despertar o potencial{NEWLINE}de vocês.{SCROLL}Vó Mae: Não peguem leve comigo{NEWLINE}só porque sou velha, ou vão{CLEAR}se arrepender!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#136",
+      "source_sha256": "0cdd52420c9c014e83043ae760341b979f373848bd08461f6e25ab5c4d65c810",
+      "text": "Vó Mae: Esplêndido! Nunca{NEWLINE}pensei que ainda veria jovens{CLEAR}com tanto potencial...{SCROLL}...virem herdar os meus{NEWLINE}golpes supremos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#137",
+      "source_sha256": "092fdc09a61f5a197d4bdcecd1e3030bbb375bce943f56fd2b1dd41bd956e1c7",
+      "text": "Blue: Que sorte, estou com o Blastoise{NEWLINE}aqui. É o meu primeiro parceiro, e o{CLEAR}mais importante.{SCROLL}Por favor, ensine o golpe supremo a ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#138",
+      "source_sha256": "a81d3659b923c955586168478cb8946dca1dcb0fb4654cbb5d20e3efe2c051f8",
+      "text": "Vó Mae: Mas os meus golpes supremos{NEWLINE}são muito especiais. Unem poder,{CLEAR}precisão e efeito adicional.{SCROLL}Em todos os meus anos de ensino, só as{NEWLINE}formas finais dos Pokémon iniciais de{CLEAR}cada região...{SCROLL}...conseguiram aprender o golpe{NEWLINE}supremo correspondente.{SCROLL}Então, se quiserem aprender um, vão{NEWLINE}ter que trazer o Pokémon certo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#139",
+      "source_sha256": "5ddf2282a2183c06d833a52d8b3ef48670c3502c303f428a2b6bd30109a83526",
+      "text": "Vó Mae: Muito bem. Agora vou ensinar ao{NEWLINE}Blastoise o golpe supremo do tipo Água.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#140",
+      "source_sha256": "b06cd464fba04cb31831f6d73fd5d284de9b70c89c580e981b53eeea5523cd3a",
+      "text": "Vó Mae: Hum... Este seu Blastoise já é{NEWLINE}muito forte.{SCROLL}Mas, com o meu golpe supremo, vai{NEWLINE}chegar a outro patamar.{SCROLL}Vó Mae: Venha, Blastoise. Guarde bem{NEWLINE}este golpe: Hidro Canhão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#141",
+      "source_sha256": "801eae756621901d2c5f0d5ee6a3e47d5cdd4693423bd18b3dc34da8bb71f431",
+      "text": "Blue: Este Hidro Canhão...! 100 de{NEWLINE}poder, 100 de precisão...!? E ainda{CLEAR}pode reduzir a Velocidade do oponente!{SCROLL}Blue: Uau, é mesmo um golpe supremo{NEWLINE}perfeito do tipo Água.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#142",
+      "source_sha256": "8b93bb0e914bc160a75de1d093dc65ba9787d8705788020a0521816e30795628",
+      "text": "Vó Mae: He-he. Esse golpe é a obra da{NEWLINE}minha vida. Use-o bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#143",
+      "source_sha256": "bab699419742405bf3678c19450ef784716eb151caefc1251c295def246d9065",
+      "text": "Blue: Obrigado, Vó Mae! Com o Hidro{NEWLINE}Canhão, vou fazer do Blastoise um{CLEAR}Pokémon conhecido no mundo inteiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#144",
+      "source_sha256": "53442687bbe7ec6d5e3a312fff6616949ffaa1f9f67d8eaaa14da18a8803f1d6",
+      "text": "Blue: {VAR:0103:0}, o golpe supremo da Vó{NEWLINE}Mae é coisa séria.{SCROLL}Vou agora ao Ginásio de Viridian{NEWLINE}testá-lo contra o lendário Treinador{CLEAR}mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#145",
+      "source_sha256": "32643d165d20fe8480b02c132830561d0c2b3c05d46954da05c22e739ee7f0be",
+      "text": "Vó Mae: E então... Quer aprender um{NEWLINE}golpe supremo agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#146",
+      "source_sha256": "860dd6f346c7ad156735095f767951ab97d4c0e38df97f12592977cc70376173",
+      "text": "Vó Mae: Se quiser aprender um, me{NEWLINE}procure quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#147",
+      "source_sha256": "e43c4203304dea626748ec5a9b837c6d36eb35b266245e4015c3b6ee62a4e377",
+      "text": "Vó Mae: Oh, {VAR:0103:0}. Veio aprender um{NEWLINE}golpe supremo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#148",
+      "source_sha256": "860dd6f346c7ad156735095f767951ab97d4c0e38df97f12592977cc70376173",
+      "text": "Vó Mae: Se quiser aprender um, me{NEWLINE}procure quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#149",
+      "source_sha256": "e5bb0bd39c8e407d377ea9f5513a63f3b864cd4239a7cd4c813fc370f05be54f",
+      "text": "Um Pokémon que ainda nem nasceu não{NEWLINE}consegue aprender...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#150",
+      "source_sha256": "2a13c8e8a9ae893f479943500129e3c2ad7ad9ed0b3b3d2c67751fa908b2fb47",
+      "text": "{VAR:0100:0} já sabe o golpe supremo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#151",
+      "source_sha256": "2c905f011b38aaff96ff613e6f0804b7b54128e783af4256375cceaf22384370",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Planta Mortal...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Planta Mortal?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#152",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#153",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#154",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#155",
+      "source_sha256": "202234415a3f6cd32501f04861df4b55bfe5109cb6a3dfd21dbe139b8421a78a",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Queimadura Explosiva...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Queimadura Explosiva?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#156",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#157",
+      "source_sha256": "193517f83e800d4f8fa25a0ef6df67818bc9bddbeaccbc589d37b65b3a03b8b7",
+      "text": "{VAR:0101:0} aprendeu Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#158",
+      "source_sha256": "af9717d819e568374b81c077e94764103df67062ab71a0fe088ce6375d28f7c4",
+      "text": "Vó Mae: E, com isso, {VAR:0100:0} dominou{NEWLINE}um golpe supremo.{SCROLL}Se tiver outros Pokémon que queiram{NEWLINE}aprender um, me procure quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#159",
+      "source_sha256": "9e39c97924f9f4e559a7fb6b08103bd02d36f0dde0efd1790ef55108af268c1c",
+      "text": "Desistir de ensinar Planta Mortal?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#160",
+      "source_sha256": "2b7a0ef0763f0691b277b45c00c133fa554b261fdd5531ad78c5c321a25e0bc2",
+      "text": "Vó Mae: Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#161",
+      "source_sha256": "ff3f0d48ef06ef69db5e4cd2a51c495ba9abc8e94510fa79072f1fb95f5211d8",
+      "text": "Vó Mae: Só as formas finais dos Pokémon{NEWLINE}iniciais de cada região conseguem{CLEAR}dominar os meus golpes supremos.{SCROLL}Este seu Pokémon não{NEWLINE}consegue aprendê-los.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#162",
+      "source_sha256": "fd3ea5aee584a7789d5f91b3d677f2063dafeadfc543d5f96d68a231df27c15e",
+      "text": "{VAR:0101:0} aprendeu{NEWLINE}Queimadura Explosiva!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#163",
+      "source_sha256": "8c5f29b9d7f225ce3442f4abe679aa4ce827209feb5fea6b49ee1daaa75844bb",
+      "text": "Desistir de ensinar{NEWLINE}Queimadura Explosiva?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#164",
+      "source_sha256": "a73f0ffb2fb862673ec03d07967e3ef17783463a02c3c012bd668ab5c0514855",
+      "text": "{VAR:0101:0} aprendeu Hidro Canhão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#165",
+      "source_sha256": "f383df3000c1e625662525df693be66f7f532f5cf81ad3456ee7aebfbc6ae6f2",
+      "text": "Desistir de ensinar Hidro Canhão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#166",
+      "source_sha256": "645acac6607ab0c0ecd29fba669aa4c6cbfda39a129bc7dbd38d487fd7147c8f",
+      "text": "Treino aqui há tanto tempo, e a{NEWLINE}Vó Mae ainda não me ensinou um{CLEAR}golpe supremo...{SCROLL}Será que me falta tanto{NEWLINE}talento assim...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#167",
+      "source_sha256": "8bc5c451e483b15a02c429bf3fea35b145d3d49b4e6f8369d4177b3b5a406c71",
+      "text": "Olá. Só passam por aqui desafiantes da{NEWLINE}prova do golpe supremo e Treinadores{CLEAR}que já passaram nela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#168",
+      "source_sha256": "714450f4add71c46aa7d80633ce04f1c279c8661dfeebedd419ebd3cd9b906c3",
+      "text": "Você passou mesmo na prova do golpe{NEWLINE}supremo? Que incrível.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#169",
+      "source_sha256": "06523678c61cf46113b882607dc2064bea65fe23a391c8f351d14adeef4f76f4",
+      "text": "Os professores Pokémon quase nunca{NEWLINE}estudaram os golpes a fundo, mas a Vó{CLEAR}Mae entende muito do assunto.{SCROLL}Com ela, é certo que vou descobrir{NEWLINE}algo especial.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#170",
+      "source_sha256": "590c57a3aa523e1a98379c0fed2c1096baa3564bb3df9a708463caf509408e3b",
+      "text": "Os meus Pokémon não têm a combinação{NEWLINE}ideal de golpes. Espero que o treino{CLEAR}daqui resolva isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#171",
+      "source_sha256": "c7197a741606029d2195b9e11c56d4b3ae978e0829a63324d11d7f4621a5b9a7",
+      "text": "A quem não tem talento suficiente, a Vó{NEWLINE}Mae só ensina golpes simples.{SCROLL}Mas vocês dois aprenderam os golpes{NEWLINE}supremos com ela em pessoa. Isso{CLEAR}mostra o quanto ela os valoriza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#172",
+      "source_sha256": "cff5b12f2fa0f4d5670c887c989fdee95076426bf102c34a3e7486e908e50147",
+      "text": "Dragonite: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#173",
+      "source_sha256": "18e2893f6a4b6a82d71b83a0fd7f3d425df36bc970e138143b7645fb233ebb0d",
+      "text": "Quem aprendeu o golpe supremo há{NEWLINE}pouco: ninguém",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#174",
+      "source_sha256": "f8f19e6e779ab8a8b5e7f465f2a43f3ecba6ed2145ccd946ac7e41b921ea8349",
+      "text": "Quem aprendeu o golpe supremo há{NEWLINE}pouco: Blue, {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#175",
+      "source_sha256": "632f2d4822ea6915f3b142832a05a4606d3c430b93f6c34fedeb73dde0568dc9",
+      "text": "Quem aprendeu o golpe supremo há{NEWLINE}pouco: Blue, {VAR:0103:0}, Green",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#176",
+      "source_sha256": "f7d94ee58e44467e79cab60bf0ce8360ec0ffa6cf9c2cc801683cbcce1f00906",
+      "text": "Quem aprendeu o golpe supremo há{NEWLINE}pouco: Blue, {VAR:0103:0}, Red",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#177",
+      "source_sha256": "f2a39464545da40533673fad89ddd48994fb0cc3d3102f68ed45467f15ddaf75",
+      "text": "O caderno da Vó Mae. Está abarrotado{NEWLINE}de anotações sobre golpes de Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#178",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#179",
+      "source_sha256": "0910697ac4a62fffab7949ae1954d66f4e7ea3a6be01faebff94656fa8cf0ba1",
+      "text": "Blue: {VAR:0103:0}, já que você chegou, diga{NEWLINE}àquela pessoa para começar a prova.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#180",
+      "source_sha256": "ac7848199dc2d0aa7a8e2038c92f1ed1ba1a2ee6f133e0c5bf156d656ef68499",
+      "text": "Hum... O livro diz que o segredo de{NEWLINE}andar de moto é usar o impulso para{CLEAR}manter o equilíbrio...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#181",
+      "source_sha256": "9adf73f68fbd00fdbea3a401dddde3a8d03952e4205492172231c396de7bb033",
+      "text": "Ah! Quem é você?! Como entrou aqui?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#182",
+      "source_sha256": "c892095c1dc23ab02f9f0bc4f87e8b8abe321d4999e3b4093b8f8095710279ba",
+      "text": "Saiam da Ilha Três!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#183",
+      "source_sha256": "72fd3cf440b7300b2c983e08d677c633c603a7b8c216a60f62d63f9a2038b3b2",
+      "text": "Já sabem que não pilota",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#184",
+      "source_sha256": "54d67434f00a525cc9433e9316ec9121a94d76b76c1c5502183b7f55beb6bcd5",
+      "text": "Eu ensino a pilotar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#185",
+      "source_sha256": "564cf47b7f236bb0f4a7275831af112bd5395deda4cb80385b85b8c49708edb8",
+      "text": "Foi mal, entrei sem querer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#186",
+      "source_sha256": "0f29ca3c9e6249db9f954d8ec6fb0f01e377d0fb1f8b2774bd4f35630377fcc7",
+      "text": "Então cai fora! Não atrapalhe os meus{NEWLINE}assuntos importantes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#187",
+      "source_sha256": "201733d7a8bbb7123f5e5728b070ce64fb347116e24ec718481d1eed3e809fa5",
+      "text": "Já entendi. Você veio arrumar{NEWLINE}encrenca. Então vou mostrar do que a{CLEAR}Chefona é capaz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#188",
+      "source_sha256": "11c3c74aad7aa28853bc5803e07b6bec596fd67153d8a731a4b1dd3d1bc7d58f",
+      "text": "Você é mais forte do que eu... Mas{NEWLINE}nós, motoqueiros, não vamos sair da{CLEAR}Ilha Três!{SCROLL}Se tiver coragem, vá até o{NEWLINE}estaleiro. O Chefe em pessoa vai dar{CLEAR}um jeito em você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#189",
+      "source_sha256": "98427ef3a83fa95f935b6daa7ff766982f570507f0dc467bed34131254399738",
+      "text": "Hã??? C-c-c-como assim... Como{NEWLINE}eles descobriram?!{SCROLL}A Chefona de uma gangue de motoqueiros{NEWLINE}que não sabe pilotar... Se isso se{CLEAR}espalhar, que vergonha!{SCROLL}Aaargh! Não posso mais mostrar a{NEWLINE}minha cara!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#190",
+      "source_sha256": "ca93aea8e1d59d25118ccab3eb9a98919df2eeaf604f1a65715325d75e8976f5",
+      "text": "Sério?! Então me ensine, rápido!{SCROLL}A Chefona de uma gangue de motoqueiros{NEWLINE}que não sabe pilotar... Se isso se{CLEAR}espalhar, que vergonha!{SCROLL}Tenho que aprender a pilotar logo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#191",
+      "source_sha256": "41877fa01f16a2e1a82c48291b304a13a915f645a53b7198ecc8553147953462",
+      "text": "{VAR:0103:0}: Tá, o segredo de pilotar uma{NEWLINE}moto é o seguinte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#192",
+      "source_sha256": "4f15931d4d13bac982ce7705c23f7224895d4ae23d92823d2e08a3a5211b3d45",
+      "text": "Pilotar é tão fácil assim? Parece que{NEWLINE}uma luz se acendeu!{SCROLL}Obrigada por me ensinar. Como{NEWLINE}posso retribuir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#193",
+      "source_sha256": "3223ff29aeb9ca639cee1388be9fe0c21ec5f3bef5989e97cd8ac96f48941f9c",
+      "text": "{VAR:0103:0}: A Ilha Três é terra pública{NEWLINE}das Ilhas de Alto Mare.{SCROLL}Quando vocês ficam com ela só para si,{NEWLINE}atrapalham muita gente.{SCROLL}Por favor, parem com isso. Não seria{NEWLINE}melhor dividir a ilha com todo mundo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#194",
+      "source_sha256": "45cdc85d2288cce752736cf1f473b154ba27f427f86b17c9b310999b2d2720d7",
+      "text": "Sou muito grata por você ter me{NEWLINE}ensinado a pilotar. Mas esta ilha é o{CLEAR}lar que o nosso Chefe construiu com{CLEAR}a gente...{SCROLL}...os Motoqueiros de Alto Mare. Se quer{NEWLINE}que a gente a divida, vai ter que falar{CLEAR}com o próprio Chefe.{SCROLL}Vamos fazer assim: eu vou na frente e{NEWLINE}explico tudo ao Chefe. Depois você vem{CLEAR}falar com ele...{SCROLL}...e eu dou uma força para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#195",
+      "source_sha256": "02bf4ac662fb83562c8f7d86a3e91382a367313cadaa0749d70501fef446a45c",
+      "text": "A Ilha Três era uma zona industrial{NEWLINE}abandonada. Com muito esforço meu,{CLEAR}finalmente virou ponto turístico.{SCROLL}Agora os turistas não param de chegar.{NEWLINE}Todo aquele trabalho não foi em vão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#196",
+      "source_sha256": "62fbb7dc717d2bc94c2b609fe9500f736a4f194fe237ebe8327dac9795d2d640",
+      "text": "Castform: Caaa-fo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#197",
+      "source_sha256": "deb7ede80b1bde8099ac9478b33108f6b2b4b663d465fda7ea001d2da662330f",
+      "text": "Quando a indústria naval foi embora,{NEWLINE}escolhi ficar na minha terra natal, a{CLEAR}Ilha Três.{SCROLL}Foi por isso que pude vê-la voltar à{NEWLINE}vida com os meus próprios olhos.{SCROLL}Ver a minha terra movimentada de novo{NEWLINE}me dá uma emoção agridoce que nem sei{CLEAR}pôr em palavras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#198",
+      "source_sha256": "d1a1bcd153b5e9f5d0074ad8e62a769ef521f9d3f2b21269d49ec0e7eb59870f",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Hidro Canhão...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Hidro Canhão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#199",
+      "source_sha256": "a3318706c1ce2a6e49a2017c8fc257796164c83ac398fb357675ff58c90b9060",
+      "text": "Vó Mae: Oh, {VAR:0103:0}. Também se{NEWLINE}inscreveu na Peregrinação das Ilhas?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#200",
+      "source_sha256": "41b6deddb6f4e251cd03dd596750c9301f79289cad87bc94d11a4bcdac5b440a",
+      "text": "Vó Mae: Não veio pela Peregrinação{NEWLINE}das Ilhas? Então veio aprender um{CLEAR}golpe supremo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#201",
+      "source_sha256": "c949f69ed010b588f66cc88dfd5b39de15360cdb53d5d9f814a23a52e1cb3872",
+      "text": "Vó Mae: Agora que o título da Liga é{NEWLINE}seu, testar você do jeito comum não{CLEAR}teria graça.{SCROLL}Vamos fazer assim: da outra vez,{NEWLINE}vocês dois venceram a Dana e a mim,{CLEAR}dois contra dois, para aprender o{CLEAR}golpe supremo.{SCROLL}Desta vez, vença nós duas de novo, uma{NEWLINE}pessoa contra duas...{SCROLL}...e terá passado na prova da Ilha{NEWLINE}Dois. Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#202",
+      "source_sha256": "043346b6e096e25b4a3e611de8597f84e54cd94f7fd3e06b6cd1ce61d77e7e2f",
+      "text": "Vó Mae: Quando estiver tudo pronto,{NEWLINE}venha falar comigo e começamos a prova.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#203",
+      "source_sha256": "f41da90483bf1993494a7014371d727737294131ee0e3cc1284ed7a2e02ace53",
+      "text": "Vó Mae: Ótimo. Vá para o espaço aberto{NEWLINE}ali na frente, e já começamos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#204",
+      "source_sha256": "ea869650eb0a013e3730bd9d45a01b7b20f48f8c95b01b6d35aab6dd315c8b4f",
+      "text": "Vó Mae: Dana, venha cá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#205",
+      "source_sha256": "39f6f27dad42605a3e90a922e41eac2b1c76daa3e59770f3769ec72b9dbdbce4",
+      "text": "Vó Mae: Desta vez, lutamos contra o{NEWLINE}título da Liga. Dê tudo de si, entendeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#206",
+      "source_sha256": "03d1c03d52d764c7c5619a50a9efbd9c5f05c6f93e10f68631f059c77e287e73",
+      "text": "Sim, vovó.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#207",
+      "source_sha256": "0e1e07938d87a79424cf92cd48d2cd0daae5946df3b461a1a700d69e98f2ccbc",
+      "text": "Vó Mae: A prova da Ilha Dois da{NEWLINE}Peregrinação das Ilhas, feita{CLEAR}especialmente para {VAR:0103:0}, com o{CLEAR}título da Liga...{SCROLL}...começa agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#208",
+      "source_sha256": "7b800fadbb85ec8fbe1631cd15126320e23362c3c26ed86933905fe7cc7b871c",
+      "text": "Vó Mae: É o que se espera de quem tem o{NEWLINE}título da Liga. Você está muito mais{CLEAR}forte do que antes.{SCROLL}Parabéns por passar na prova da{NEWLINE}Ilha Dois.{SCROLL}Agora pode seguir para outro lugar e{NEWLINE}continuar a Peregrinação das Ilhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#209",
+      "source_sha256": "e23b90d6bc4d3e1d2e3c292f4a06bfd31fe47a67b81e31bc05fc70b0a2c2a0ec",
+      "text": "Oh? Quem tem o título da Liga nos dá a{NEWLINE}honra de uma visita à Ilha Três? O que{CLEAR}traz você aqui?{SCROLL}As Ilhas de Alto Mare estão realizando{NEWLINE}a Peregrinação das Ilhas. Também veio{CLEAR}para a prova da Ilha Três?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#210",
+      "source_sha256": "b25088cc5d87f842e915bcf6d293367bc113d5b95ed80479e59f44d38843913b",
+      "text": "Aproveite o passeio pela Ilha Três.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#211",
+      "source_sha256": "d5e95c92971d0c1865e5a2d30b3def8594afbfad27e37b11489ce49a04c873ad",
+      "text": "Com esse seu título, seria inútil testar{NEWLINE}você em batalha. Vamos tentar um tipo{CLEAR}novo de prova.{SCROLL}Para dar boa fama à Ilha Três entre{NEWLINE}os turistas, dê uma volta pela ilha,{CLEAR}por favor...{SCROLL}...e procure algum turista que precise{NEWLINE}de ajuda.{SCROLL}Quando ajudar um deles, volte e me{NEWLINE}conte. Aí terá passado na prova da{CLEAR}Ilha Três.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#212",
+      "source_sha256": "5166b854d8eeeb5a4547bae430133a095ea57163ffee23cfe8c626c6fc5a113b",
+      "text": "Soube que você ajudou um turista a{NEWLINE}achar a filha perdida.{SCROLL}Graças a isso, a boa fama da Ilha Três{NEWLINE}entre os turistas cresceu ainda mais.{SCROLL}Declaro que você passou na prova da{NEWLINE}Ilha Três. Continue a peregrinação nas{CLEAR}outras ilhas, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#213",
+      "source_sha256": "798396fdfef0db06266d1cc527d464bec3cbfa85c58d4d7e6eb6ac2c10d980e2",
+      "text": "Vim fazer a prova",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#214",
+      "source_sha256": "50e188813a2716a38f0a7e99a4afd6e2d2aa5e9faa369925b513bdaa7cd1c0f8",
+      "text": "Só estou passeando",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0483#215",
+      "source_sha256": "1bc1b7e7b96aabf3fece1008673771a131125754ec9659985d1811f7810b387a",
+      "text": "Já que você passou na prova da Vó Mae,{NEWLINE}sei que vai fazer bom uso deste item.{SCROLL}Ganhei de alguém que treinava um{NEWLINE}Greninja, quando viajei pela região{CLEAR}de Kalos.{SCROLL}Ele libera todo o potencial do Greninja.{SCROLL}Se você tiver um Greninja, sei que vai{NEWLINE}extrair toda a força dele.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

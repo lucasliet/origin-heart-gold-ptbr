@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 519,
+  "source_bank_sha256": "a8229c71ef1b9697f3789e1b483832463318112053431c3a81e8fce91384ba9f",
+  "strings": [
+    {
+      "ref": "a027/0519#0",
+      "source_sha256": "de9ce640c63fe25f11d60dc56537e905a4bbeead91b57313b4d7dec1c2749ce2",
+      "text": "Blue: E aí, {VAR:0103:0}. Então você também{NEWLINE}chegou! Isso me deixa feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#1",
+      "source_sha256": "605052ce2c7ea5fbb14d313287a55c8eb09fdbb37c03a154271757e0b003941b",
+      "text": "Blue: {VAR:0103:0}, que bom ver que você{NEWLINE}também chegou até aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#2",
+      "source_sha256": "0424c66ebd47d15eb8a0c546f4a4f503fabbe883220c722f6fc4696c6b3c2308",
+      "text": "{VAR:0103:0}: A Liga já reconheceu você{NEWLINE}como Campeão da Liga?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#3",
+      "source_sha256": "161e236e53b18028b418a2d06de0ad77c149ca9d07cf6fb2bcaa0855b11c0b0f",
+      "text": "Blue: Óbvio.{SCROLL}Afinal, sou o único desde o Giovanni a{NEWLINE}vencer a Elite dos Quatro.{SCROLL}Mas agora tem você também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#4",
+      "source_sha256": "bd8fa472c53b1938c637e09a2fc86cc078dd10d0a3669e7f471eaf30a9d08660",
+      "text": "Blue: Óbvio.{SCROLL}Afinal, sou o único desde o Giovanni a{NEWLINE}vencer a Elite dos Quatro.{SCROLL}E agora você também, claro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#5",
+      "source_sha256": "daba3d4f82da46ed1f80ae878b1ca31f92e804df1c0ddbb2346893e21c8d071c",
+      "text": "Blue: {VAR:0103:0}, desde que ganhamos os{NEWLINE}nossos Pokémon na Cidade de Pallet,{CLEAR}seja para completar a Pokédex ou{CLEAR}desafiar Ginásios, sempre estive um{CLEAR}passo à sua frente.{SCROLL}Nesta Liga Índigo não é diferente.{SCROLL}Virei Campeão da Liga antes de você.{SCROLL}Blue: Sabe o que isso quer dizer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#6",
+      "source_sha256": "e5a5c8c732feb23eeb45e19b3183f41fc5a5efa1392af181a3bbf59a778c312f",
+      "text": "Blue: {VAR:0103:0}, desde que saímos da{NEWLINE}Cidade de Pallet, os nossos{CLEAR}caminhos e tudo o que vivemos foram{CLEAR}muito parecidos.{SCROLL}Até nesta Liga Índigo, nós dois{NEWLINE}vencemos a Elite dos Quatro para{CLEAR}chegar aqui.{SCROLL}Sabe o que isso quer dizer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#7",
+      "source_sha256": "1d38347148bb37c95cf7f649c9f46022fb51c2ebdf87107742bca454771c5cc7",
+      "text": "{VAR:0103:0}: Quer dizer... o quê?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#8",
+      "source_sha256": "56c7f279920e09172379bf1f0f7c0bf526dd024daf5c605b1a4d1be89d7d373e",
+      "text": "Blue: Quer dizer que eu sou o Treinador{NEWLINE}mais forte do mundo!{SCROLL}Se quiser o título de Campeão da Liga,{NEWLINE}vai ter que me vencer primeiro!{SCROLL}Blue: Escolha como quer batalhar. Vamos{NEWLINE}resolver isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#9",
+      "source_sha256": "6a8c6fd0d250e076b26ea25fdd06e19c2fe8af7979e0cc1713f05d78b0f9adbf",
+      "text": "Blue: Quer dizer que nós dois temos que{NEWLINE}lutar uma última batalha aqui para{CLEAR}decidir quem fica com o título da Liga!{SCROLL}Blue: Escolha como quer batalhar. Vamos{NEWLINE}resolver isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#10",
+      "source_sha256": "71f3b9c49bf122db26db431134978fcee019997184fd386fb76623b408865ffb",
+      "text": "Blue: Não acredito. Já acabou...? No fim{NEWLINE}de tudo, ainda perdi para você...?{SCROLL}E eu tinha finalmente virado Campeão{NEWLINE}da Liga...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#11",
+      "source_sha256": "a24e061c48c2ebe1ee3028ed54a35b30774f21ff503e8b502f27768ce43a181a",
+      "text": "Blue: Haah... Perdi...{SCROLL}Finalmente virei Campeão da Liga e perdi{NEWLINE}logo a primeira batalha para você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#12",
+      "source_sha256": "a0d886f4b40d68f006d2d0bd2d9f95637a716cac51e69513c68d1b10ee95272d",
+      "text": "Blue: Odeio isso, mas, como Campeão da{NEWLINE}Liga, eu declaro...{SCROLL}O título de Campeão da Liga agora é seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#13",
+      "source_sha256": "352bfb15d4c84970ce7d68591b095301358268a784648646b591dc81bcad5b32",
+      "text": "Blue: Dói um pouco, mas, como Campeão{NEWLINE}da Liga, eu declaro...{SCROLL}O título de Campeão da Liga agora é seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#14",
+      "source_sha256": "b0b28d271213e3d4eae2673b6bdb0b850cea3b23f679218afed45938fd6b41c2",
+      "text": "Goodshow: Não, vocês dois merecem o{NEWLINE}título de Campeão da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#15",
+      "source_sha256": "fedc1bcfa0bfb2a22b1cd5f6b089a77ffb6d626891e04825c14d40d0c23c7e7f",
+      "text": "Goodshow: Há quanto tempo!{SCROLL}Vocês dois amadureceram tanto, e até{NEWLINE}venceram a Elite dos Quatro.{SCROLL}Realmente extraordinário!{SCROLL}Goodshow: A confiança e o amor que{NEWLINE}construíram com os seus Pokémon, pouco{CLEAR}a pouco, finalmente deram frutos hoje!{SCROLL}Goodshow: Como Presidente da{NEWLINE}Liga Pokémon, declaro que o título de{CLEAR}Campeão da Liga é de vocês dois!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#16",
+      "source_sha256": "cc6920c8a7d3b81889ffddfac03c780349b1908fde3aa5f8ea20ddb8ac7bda67",
+      "text": "{VAR:0103:0}: De nós dois?{NEWLINE}Blue: De nós dois?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#17",
+      "source_sha256": "151f0cf6e990c4d7d4f44bd5e072fab489f47698f7116efee359e1b46e4dba86",
+      "text": "Goodshow: Isso mesmo.{SCROLL}Pelas regras da Liga Índigo, quem{NEWLINE}derrota a Elite dos Quatro em sequência{CLEAR}recebe o título de Campeão da Liga.{SCROLL}A batalha entre vocês dois só decide{NEWLINE}quem vence o torneio deste ano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#18",
+      "source_sha256": "53d3a4488d2128f95cfafc1cc646af2cfe1fa88ebdece6e418b6498a7faf3536",
+      "text": "Goodshow: Agora, vão com o Lance{NEWLINE}ao Hall da Fama para registrar os{CLEAR}seus nomes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#19",
+      "source_sha256": "f7aeb3dc3e1af6e82a5375b8b848386a29e15bcead095c6fed5a87bd9160a991",
+      "text": "Lance: Venham comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#20",
+      "source_sha256": "d024ca7aca6bfac40b55dd30c479cefb63fa95be529de689aae0ac9666126c4e",
+      "text": "A região inteira vai ver os seus{NEWLINE}melhores momentos pela minha câmera!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#21",
+      "source_sha256": "1e74c7a24c3c2c694d1ac7c9bb43651dc75d9077bc1501e067264c9ec6d60d6d",
+      "text": "Quer que eu cure os seus Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#22",
+      "source_sha256": "33627685d187bb89f1bbc762f60aa7d621328d1f3076cc94b3426daefc33d378",
+      "text": "Seus Pokémon estão{NEWLINE}totalmente recuperados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#23",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#24",
+      "source_sha256": "96542b400c683a195afbb17f68a2b76befd4dbe902eb60d3f559d7d5ce0762e1",
+      "text": "Olá, é uma honra. Como posso ajudar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#25",
+      "source_sha256": "7b16f33646f4d7879e6e09ab893368d0a3eeb278878b60bba631205e6ed5a504",
+      "text": "Curar os meus Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#26",
+      "source_sha256": "87327494e4420fb1ba24c32188813c27806920a14758b230161294e3de69263b",
+      "text": "Chamar alguém para batalhar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#27",
+      "source_sha256": "6cd209887d82b479d426c077b5cdbd253c8c7b48ad53da5ab456907597870a64",
+      "text": "Entrar no Hall da Fama",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#28",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#29",
+      "source_sha256": "675b69da52750d5fc797224ae8295b2ae69499538913219895ee2d21f19016e8",
+      "text": "Com quem você quer batalhar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#30",
+      "source_sha256": "54d944412bdf7429da011d90ab984346d89a83e9060264ec02649e9152281a04",
+      "text": "Blue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#31",
+      "source_sha256": "ac2586160f34b8377ae215903de0d1b7d4ec9e43621c9ae2e77a1367ed03d496",
+      "text": "Yellow",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#32",
+      "source_sha256": "b3cd434a78ab967a065d4d77515220511bead7c3ef60798889432114538e94c6",
+      "text": "Gold",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#33",
+      "source_sha256": "3cd818d135c4fbb1475cb8f9ac2159bc951d2c1cd6ade28e3381ec70c1ae6af1",
+      "text": "Pensando bem, deixa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#34",
+      "source_sha256": "6bbd24d5d16202f082633b556a355f8e2b9f5067db517aeb2a6dba3b44fbaf5b",
+      "text": "Certo. Vou chamar o senhor Blue{NEWLINE}agora mesmo.{SCROLL}......{SCROLL}......{SCROLL}O senhor Blue chegou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#35",
+      "source_sha256": "2097459897aa9d5988effaded930b7e9f160dd77665c74f2c2888ddc1f448376",
+      "text": "Certo. Permita que eu mostre o caminho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#36",
+      "source_sha256": "207484fdb9fc0c31fb2efe9f080777f370ea88282989885bbbbe944996759409",
+      "text": "Blue: {VAR:0103:0}, ouvi dizer que você quer{NEWLINE}batalhar comigo.{SCROLL}Em boa hora. Eu estava louco para me{NEWLINE}mexer um pouco.{SCROLL}Só quero ver se você não enferrujou.{NEWLINE}Não me decepcione!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#37",
+      "source_sha256": "977b394f9462a86a3707d13c98268b90053eb5ccea88b2b4394e33e15293dfc4",
+      "text": "Blue: {VAR:0103:0}, ouvi dizer que você quer{NEWLINE}batalhar comigo.{SCROLL}Em boa hora. Eu estava louco para me{NEWLINE}mexer um pouco.{SCROLL}Individual ou em Dupla desta vez?{NEWLINE}Vamos começar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#38",
+      "source_sha256": "d8575682bc905a9db99d18022de8293197eb5fa0d69c8dba7ccb9982678b1cf5",
+      "text": "Blue: Você continua forte como sempre.{SCROLL}Pelo jeito, tenho que treinar mais se{NEWLINE}quiser vencer você.{SCROLL}Blue: Vou voltar. Quando quiser outra{NEWLINE}batalha, é só me chamar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#39",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#40",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#41",
+      "source_sha256": "10b1104623818ea686967fe99a7e3028883caa54bf330e0559b9435722951261",
+      "text": "Blue: Esta Batalha Individual vale o{NEWLINE}título de Campeão da Liga.{SCROLL}Venha com tudo o que você tem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#42",
+      "source_sha256": "a37997abcd085f67e910eb75c2acdb8ea6fb010b0a79919079c78bd1461c9fd4",
+      "text": "Blue: Esta Batalha em Dupla vale o{NEWLINE}título de Campeão da Liga.{SCROLL}Venha com tudo o que você tem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#43",
+      "source_sha256": "c9815a2044a124445d0614c6584d977f19752f3ae7907ad42e97c49112d40507",
+      "text": "Blue: Só quero ver se você não{NEWLINE}enferrujou. Não me decepcione!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#44",
+      "source_sha256": "5805c6d028c547e196ee9fad8ab5688ec234983cdeac5e28783f9b930a7c2481",
+      "text": "Blue: Sem problema. Vamos começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#45",
+      "source_sha256": "bec5a3b85673ec76d9ac8ec33ad89632e5511da209acb5874f5cdc682d33e09c",
+      "text": "Yellow: Irmãozão {VAR:0103:0}, quando soube{NEWLINE}que você queria batalhar comigo, fiquei{CLEAR}tão feliz!{SCROLL}Batalhar com você na sala do Campeão,{NEWLINE}irmãozão, sempre foi o meu sonho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#46",
+      "source_sha256": "95f9329ead4fda0d45c152719467eeaa530788e2fe61fd216a4077d6ccf16c81",
+      "text": "Yellow: Irmãzona {VAR:0103:0}, tenho me{NEWLINE}esforçado muito para treinar, eu e os{CLEAR}meus Pokémon.{SCROLL}Batalhar com você aqui na sala do{NEWLINE}Campeão sempre foi o meu sonho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#47",
+      "source_sha256": "d6c5190f72e083d134b181d98e1f74f28b2192c227fe03ddd685a4e94d2d4751",
+      "text": "Yellow: Claro! Vou me esforçar e{NEWLINE}mostrar o quanto melhorei,{CLEAR}irmãozão {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#48",
+      "source_sha256": "0926666140e5a83d3d97d094e92be5d055371910bdf5d314a8087a037b9509fc",
+      "text": "Yellow: Claro! Vou dar tudo de mim.{SCROLL}Irmãzona {VAR:0103:0}, veja o{NEWLINE}quanto melhorei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#49",
+      "source_sha256": "0cc7ca14446c322232ff1c585ad364aef3491577df79afa13ff126fbc31f4a19",
+      "text": "Yellow: Perdi, mas treinar com você me{NEWLINE}deixou muito feliz, irmãozão {VAR:0103:0}!{SCROLL}Yellow: Daqui a pouco preciso voltar{NEWLINE}para a Cidade de Viridian.{SCROLL}Se quiser treinar com alguém, irmãozão,{NEWLINE}me chame de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#50",
+      "source_sha256": "487e9b7eb96b7f6caa91405fdb5b466ca031ec6aab14c4ab7ff078093f784463",
+      "text": "Certo. Vou chamar a senhorita Yellow{NEWLINE}agora mesmo.{SCROLL}......{SCROLL}......{SCROLL}A senhorita Yellow chegou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#51",
+      "source_sha256": "b87f5cccdc742b883ce526e5044de71ffb494e9fe053f5577906017a96c98924",
+      "text": "Certo. Vou chamar o senhor Gold{NEWLINE}agora mesmo.{SCROLL}......{SCROLL}......{SCROLL}O senhor Gold chegou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#52",
+      "source_sha256": "13ef243acf788bc15c0bec11f869807a76fc765bb173962e70488d0bb3789666",
+      "text": "Gold: Ídolo, assim que soube que você{NEWLINE}queria batalhar, vim correndo!{SCROLL}Lá na Cidade de New Bark não tem{NEWLINE}Treinador forte.{SCROLL}Batalhar com você aqui é muito{NEWLINE}mais divertido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#53",
+      "source_sha256": "13ef243acf788bc15c0bec11f869807a76fc765bb173962e70488d0bb3789666",
+      "text": "Gold: Ídolo, assim que soube que você{NEWLINE}queria batalhar, vim correndo!{SCROLL}Lá na Cidade de New Bark não tem{NEWLINE}Treinador forte.{SCROLL}Batalhar com você aqui é muito{NEWLINE}mais divertido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#54",
+      "source_sha256": "5d8908f640470791575e72d072a3f18f944c0b860a36580cc78576298e54f1ff",
+      "text": "Gold: Treinei cada um dos meus Pokémon{NEWLINE}até o limite.{SCROLL}É melhor tomar cuidado, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#55",
+      "source_sha256": "5d8908f640470791575e72d072a3f18f944c0b860a36580cc78576298e54f1ff",
+      "text": "Gold: Treinei cada um dos meus Pokémon{NEWLINE}até o limite.{SCROLL}É melhor tomar cuidado, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#56",
+      "source_sha256": "7ba9e061a5ea9737b93799f45976af2bdf3d80f199021969fd055428398eb29b",
+      "text": "Gold: Ahhh, meu ídolo é demais mesmo.{SCROLL}Só batalhando com você eu vejo o que{NEWLINE}falta aos meus Pokémon.{SCROLL}Vou voltar agora mesmo para a Cidade de{NEWLINE}New Bark para um treino especial.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#57",
+      "source_sha256": "b1a15b1c332b3a3347c99bc67733d6879a261e7c56843fc7d29ca911fc795a53",
+      "text": "Você não tem Pokémon suficientes para{NEWLINE}uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#58",
+      "source_sha256": "0d12f5f70a50bbdfd813d22fbb487405ef95dba897e84dc8f5fcb707058f7a49",
+      "text": "Yellow: Ah, ainda tenho um longo caminho{NEWLINE}pela frente.{SCROLL}Vou ter que voltar e treinar mais.{SCROLL}Yellow: Agora vou voltar para a Cidade{NEWLINE}de Viridian.{SCROLL}Se quiser treinar com alguém, irmãzona,{NEWLINE}me chame de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#59",
+      "source_sha256": "3abdc3ff6b4bcdbb92f8b6c155653e8e76039164bcda4e0fe97461441622d0fe",
+      "text": "{VAR:0103:0}: Archer, Ariana! Venci todos os{NEWLINE}Executivos antes de vocês.{SCROLL}A queda da Equipe Rocket está próxima.{NEWLINE}Vocês vão fracassar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#60",
+      "source_sha256": "395f2a16d359fc998e775d5876930c24f3ac00514293616db7f69dd265ae1a17",
+      "text": "Archer: Você nem pôs os olhos no Chefe{NEWLINE}Giovanni e ousa dizer que a Equipe{CLEAR}Rocket vai cair?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#61",
+      "source_sha256": "efa9805dc4fee804680816b92d54a356d10e34acff440b78f0c4a5eaf4966299",
+      "text": "Ariana: Venceu uns poucos Executivos e{NEWLINE}acha que pode nos derrotar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#62",
+      "source_sha256": "ee565a012f03ff5376eba98697ed23e80cb78921b50b1e48450f62e79c047e5c",
+      "text": "{VAR:0103:0}: Isso mesmo!{SCROLL}Vocês e o Giovanni usam Pokémon por{NEWLINE}quem não sentem nada e ainda se acham{CLEAR}o máximo.{SCROLL}São o pior tipo de Treinador.{SCROLL}Vou derrotar vocês aqui e devolver a{NEWLINE}paz e a estabilidade à região inteira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#63",
+      "source_sha256": "c59ac615a1fab8480370f09b103bfeacfe5893ca761941a422b7c9c4f9ea90a2",
+      "text": "Archer: Reconheço a sua grande força{NEWLINE}em batalha, mas, com os nossos{CLEAR}Pokémon Lendários, não ficamos nem um{CLEAR}pouco atrás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#64",
+      "source_sha256": "6c4b2ce4ff38bca15242ffae45318a3b5b9224795a9d8239bf8ffb82ff4aa7ae",
+      "text": "Ariana: O poder que temos hoje,{NEWLINE}conquistamos seguindo o Chefe Giovanni{CLEAR}o caminho todo.{SCROLL}Veja com os seus próprios olhos{NEWLINE}como é forte o laço entre nós e o{CLEAR}Chefe Giovanni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#65",
+      "source_sha256": "7cb2b7d840bc5cdf76d9f6460fb9d8523b7eefd05aa387a71ad1a8998fb9fb8d",
+      "text": "Ho-Oh: Hooo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#66",
+      "source_sha256": "ca0b88f05627a98f3e8f00541de1821954508b26a4572b39da4086d6599bfad7",
+      "text": "Rayquaza: Rayyy...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#67",
+      "source_sha256": "4912686a3ad55d9e2b4981fc6bc60477f86c1058e365f4da3120caf1df181b74",
+      "text": "Ariana: Nem o Rayquaza, senhor dos{NEWLINE}céus, conseguiu vencer você...{SCROLL}Como pode? Como pode...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#68",
+      "source_sha256": "e4c6c3912ee5e47f6ff5a8db7fb44abed1ea2fb9425ace8871937b4fb146f6d3",
+      "text": "Archer: Pelo visto, só o Chefe Giovanni{NEWLINE}pode vencer você neste mundo.{SCROLL}Siga até o Hall da Fama e sinta de{NEWLINE}verdade o terror que ele traz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#69",
+      "source_sha256": "2e16b799097b39859368957928ba27b3c88314b902cdba52486582ab127842c9",
+      "text": "Ainda bem que você está aqui.{SCROLL}Achei mesmo que a Liga Pokémon{NEWLINE}tivesse acabado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#70",
+      "source_sha256": "34a787e14ef129c2ab1936582b273a295df18b9a16ca8a6de9aeb25bdbbc98df",
+      "text": "O Giovanni levou o Presidente Goodshow{NEWLINE}para o Hall da Fama.{SCROLL}{VAR:0103:0}, por favor, salve o Presidente{NEWLINE}e derrote o Giovanni o quanto antes.{SCROLL}Ponha um fim nesta guerra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#71",
+      "source_sha256": "eececebe10ad542493bd8c3b34e1a0a7d5bf7776911e3bfe43d37d312a81471f",
+      "text": "{VAR:0103:0}: Certo, deixe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0519#72",
+      "source_sha256": "f6170303d4c55e8db189563da2554a2e6a9b14d79ebd91c4513831aef9c76d51",
+      "text": "Ariana: O Chefe Giovanni comanda os{NEWLINE}poderes do tempo e da criação.{SCROLL}Por mais forte que você seja, não é{NEWLINE}páreo para ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

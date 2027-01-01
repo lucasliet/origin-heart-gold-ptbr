@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 579,
+  "source_bank_sha256": "eff3baf296a374efa39032c2b22f833f0a9cfaede9e80512934eabf8f38ba528",
+  "strings": [
+    {
+      "ref": "a027/0579#0",
+      "source_sha256": "931ddbb4cabf49d4394f35914202a8dda15122ca95f234efb21d5736176f6ba4",
+      "text": "O trem não veio!{SCROLL}Então vou ter que levar os passageiros{NEWLINE}nas costas...{SCROLL}Não, isso não dá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#1",
+      "source_sha256": "767c63fae55ff6c5f4638ee0189e18d99020e5c2070adbb30d8b0178e04df8ae",
+      "text": "O Trem Magnético voltou a funcionar!{SCROLL}Os passageiros devem passar pela{NEWLINE}catraca automática...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#2",
+      "source_sha256": "8db6ea601e8a656b55df79253a0481700611400d371867c470a185d78ad36ed1",
+      "text": "...Bip!{SCROLL}Sinto muito, mas é preciso um Passe para{NEWLINE}embarcar no Trem Magnético...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#3",
+      "source_sha256": "3f5c60838a86e7906ea0960e6052fb65a26c8224ea7de06930c4a6dcda220e70",
+      "text": "Passageiros, por favor, mostrem o{NEWLINE}Passe aqui na catraca automática...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#4",
+      "source_sha256": "b88e2da298fa9f28507c0ade95b4001fe8c6cf1f527ed40978ab40824c5d2246",
+      "text": "Plim... flip! Aqui está o seu Passe{NEWLINE}de volta.{SCROLL}Este trem está prestes a partir{NEWLINE}para Saffron.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#5",
+      "source_sha256": "919a1cdf4475da53300f260d67c73e516b265c96d076c5a5814866dcb5a85e5c",
+      "text": "Aproveite uma viagem atraente{NEWLINE}e magnética!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#6",
+      "source_sha256": "9d4e08425bcf4ba48e1b3dd22f78a5641e96828ea0199540c71c83fa1c9b0a88",
+      "text": "Estamos chegando a Goldenrod!{NEWLINE}Goldenrod! O acento é no “o”!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#7",
+      "source_sha256": "465ade754df2669d05ba6ef21e45168c9dd5bb6d5bde60cce2728cb63f7cb0c6",
+      "text": "Aproveite uma viagem magnética{NEWLINE}e atraente!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#8",
+      "source_sha256": "49a886d261490fb59d39312705547b77feaf2de5611b04ddf2d9c6f8d372b041",
+      "text": "Eu sou o condutor!{SCROLL}Um trem mais rápido que qualquer{NEWLINE}Pokémon já foi só um sonho!{SCROLL}Com ele, Johto e Kanto de repente{NEWLINE}ficaram bem mais perto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#9",
+      "source_sha256": "ea0ecda214e1908ffc84aa49c0ebabb9353367c15a041c2ea19e8a6b2b2689e0",
+      "text": "Por favor, não traga Pokémon grandes{NEWLINE}para a estação. Eles podem incomodar os{CLEAR}outros passageiros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#10",
+      "source_sha256": "229d82d33e7b75a04fa23deee0373136fcb27552968a361d00cf6a6a62af2f85",
+      "text": "Norman: Ah, {VAR:0103:0}. O meu amigo Birch{NEWLINE}já foi, no trem. É sempre difícil se{CLEAR}despedir de um velho amigo.{SCROLL}Norman: Sobre o meu filho Ruby... Muito{NEWLINE}obrigado por salvá-lo antes que virasse{CLEAR}uma tragédia. Esse menino sempre faz o{CLEAR}que lhe dá na telha. Ai, ai... Não sei{CLEAR}mesmo como criá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#11",
+      "source_sha256": "eadcae1dba4b57527b944206142f0f83b6f34712e6162216b234c9d64a524e61",
+      "text": "Ensine, não bata nele",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#12",
+      "source_sha256": "0c02bc6fabd011828a51840a1ae503831af0828aec49c6b51a4fe00bef7c42ae",
+      "text": "Sem rigor, ele fica mimado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#13",
+      "source_sha256": "13fa5f0bc9c94a7f7268cb76929f73f625dd8aa8356ea41ab4c058bfa05d0df7",
+      "text": "Whitney me pediu para chamar você",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#14",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#15",
+      "source_sha256": "eb269c34d48bc744e4debc2b7f565a4e65e230988a693d3167fb16ae93e9b053",
+      "text": "{VAR:0103:0}: É normal um menino ser meio{NEWLINE}levado, mas bater não resolve nada.{CLEAR}Para criar um filho, é preciso pensar{CLEAR}bem e achar o jeito certo. É isso que{CLEAR}funciona de verdade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#16",
+      "source_sha256": "da8f36d8492dbb60f24f312475167969fdd9b39529e34ba4b8e9e157dff73af0",
+      "text": "{VAR:0103:0}: Com um menino levado,{NEWLINE}conversa e bom exemplo não bastam. Só{CLEAR}umas boas surras corrigem os maus{CLEAR}hábitos dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#17",
+      "source_sha256": "3054c8c642e2c1b55b7631585eb665652acd30c27b8aeba90a10414a558c061c",
+      "text": "Norman: Hmm, tem razão. De agora em{NEWLINE}diante, vou ter mais cuidado com o jeito{CLEAR}de criar o meu filho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#18",
+      "source_sha256": "162a681984c8535bcbf050e40d08e093d307a9e1556fcaf2a6f2166badc1e0be",
+      "text": "Norman: Hmm, tem razão. De agora{NEWLINE}em diante, vou ser bem mais rígido{CLEAR}com o Ruby.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#19",
+      "source_sha256": "c72730c201ade14aaad93c04e52f6424bba4045c0311a87d521d773574bfae7f",
+      "text": "{VAR:0103:0}: Sr. Norman, tenho um favor a{NEWLINE}pedir. Desafiei a Whitney no Ginásio de{CLEAR}Goldenrod, mas ela quer uma Batalha em{CLEAR}Dupla de 2 contra 2 e me pediu para{CLEAR}convidar o senhor para ser o parceiro{CLEAR}dela. Tem tempo agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#20",
+      "source_sha256": "afbffab7c1f141544c787cf0c89edbe1914717c6326b8bd3dd97f55a523e2a53",
+      "text": "Norman: Batalhar com o Treinador mais{NEWLINE}forte? Eu não poderia querer mais.{CLEAR}Vou agora mesmo ao Ginásio de{CLEAR}Goldenrod me preparar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#21",
+      "source_sha256": "695777b8dd25085ec60a003dedd0b39cbafb4faa1068cf4b229a890d585c8df1",
+      "text": "Norman: Hmm. De agora em diante, vou{NEWLINE}ter mais cuidado com o jeito de criar o{CLEAR}meu filho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#22",
+      "source_sha256": "224aee4fb2751829f6aa4bd1cd30a0e424b1b403e0e1b0490c21f3737b3b02fc",
+      "text": "Norman: Hmm. De agora em diante, vou{NEWLINE}ser bem mais rígido com o Ruby.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#23",
+      "source_sha256": "625847bfeaa7e4a28fa210603c35352b05a824942ce11edd6f9eda1ab6b9e03a",
+      "text": "Prof. Rowan: Com Johto e Kanto ligadas,{NEWLINE}este é mesmo um lugar imenso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#24",
+      "source_sha256": "2a159f781f71d7861057321dc224155f631527cc7a4f407edfd989b514f38863",
+      "text": "Prof. Rowan: Oh! Você é... {VAR:0103:0}, do{NEWLINE}título de Campeão da Liga! Encontrar{CLEAR}uma lenda viva num lugar destes é mesmo{CLEAR}uma bela surpresa.{SCROLL}Prof. Rowan: Permita que me apresente.{NEWLINE}Sou um professor Pokémon da região de{CLEAR}Sinnoh. Meu nome é Rowan. Antes de vir a{CLEAR}Johto, ouvi falar de você pela nova{CLEAR}Campeã da Liga de Sinnoh. Ela disse que{CLEAR}nunca viu ninguém tão forte quanto{CLEAR}você. Nunca imaginei que nos{CLEAR}encontraríamos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#25",
+      "source_sha256": "f8d17a6b8d4e8d36362e320b04fca27584541b4974884b87fe14c06261c7e3ee",
+      "text": "Prof. Rowan: Tenho comigo um Pokémon da{NEWLINE}região de Sinnoh: Chimchar. Quero muito{CLEAR}ver como um Pokémon de Sinnoh cresce{CLEAR}nas mãos de um Treinador tão forte{CLEAR}quanto você. Se aceitar, leve este{CLEAR}Chimchar na sua jornada, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#26",
+      "source_sha256": "5bb2838b51abbd00b48e120a8d9cbd3ba2af7e12df6cafb97b54f091a4e77ea4",
+      "text": "Aceitar o Chimchar do Prof. Rowan?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#27",
+      "source_sha256": "23c6be5fba28b1e26bed5ab89aec3e3c2d5f46fd93c951bfea9c495061666a39",
+      "text": "Sua equipe está completa. Volte quando{NEWLINE}tiver espaço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#28",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O nome vai ser {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#29",
+      "source_sha256": "61b5fe41c7c1ad15f26776eab55057b6acb9fac8fb86e9f736b96c9097c2703c",
+      "text": "Chimchar entrou para a equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#30",
+      "source_sha256": "ee4c0d8bac62213f9abc4d398d6174e8ec23436c0cebddbb7d37c044e89ed81a",
+      "text": "Dar um apelido a Chimchar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#31",
+      "source_sha256": "043dc422c4ec51ebc006fb4aae185c69839f682750084b81923f7af6046d33ce",
+      "text": "Prof. Rowan: Quero muito ver o que{NEWLINE}você vai fazer daqui em diante. Dê o{CLEAR}seu melhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#32",
+      "source_sha256": "f203c9239323baef90d0109f65a3bb2bf68841f5842160eb6ce71b1474d19755",
+      "text": "O senhor ao meu lado, o Professor{NEWLINE}Rowan, é uma das maiores autoridades{CLEAR}em pesquisa Pokémon da nossa região{CLEAR}de Sinnoh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#33",
+      "source_sha256": "45b64aaf0d4d642f805782e1cd16b105963f1bf76333bdce7acca8221879e56a",
+      "text": "Os trens pararam por um tempo. Dizem{NEWLINE}que foi por causa de uma grande{CLEAR}tempestade na Rota 32. Por sorte, os{CLEAR}ferroviários trabalharam duro nos{CLEAR}reparos, e agora os trens voltaram.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#34",
+      "source_sha256": "45767799c427c072a3c01cc4f9c13e083b810321b18cfc56864841b07d3e97bd",
+      "text": "Nunca se é velho demais para se{NEWLINE}divertir! Viajar de trem por toda parte{CLEAR}é uma maravilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#35",
+      "source_sha256": "5d2af24c828575075b02e04977d93d660d7bc5b349b4b04f5d5552f256afc764",
+      "text": "Se cansar de esperar o trem, sente-se{NEWLINE}aqui para descansar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#36",
+      "source_sha256": "805015746462f62549e00cbb0331e4cc12ee1fd34e5251dfe1edc743cc92dbc7",
+      "text": "Tomara que o trem não atrase hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#37",
+      "source_sha256": "45686ebaeacd14ced1dc1606390900e6fab1e1c20e418302ee49f636785b181b",
+      "text": "Sementes de girassol, amendoim, água{NEWLINE}mineral! Alguém vai querer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#38",
+      "source_sha256": "408efd07686bf9c0cf6d77db6f1e99b2bd2c1a1205c87ddb7e1b695646af707f",
+      "text": "Fruta Oran $80",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#39",
+      "source_sha256": "59d456d8c609defefba83aab8debb122851f4a4adb6c6941ab34f779b6b1d032",
+      "text": "Fruta Sitrus $1000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#40",
+      "source_sha256": "8eb0481411a7f2f383eb09093edea407dd89d1b01e05db4923913275910331d3",
+      "text": "Água Fresca $800",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#41",
+      "source_sha256": "c0d71e880bd347c1260c0d9af2db078e68b01afdd5b1579adccec9188d9f634a",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#42",
+      "source_sha256": "7ed15ba0a4dcac5fa7f09eb896cfa9b7ceb1a603020186166d7b6e2544e85a8f",
+      "text": "Aqui está.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#43",
+      "source_sha256": "bdb18577a8fc6096738476479f50818a3580031b5d09ab9136fb16eaa36e257b",
+      "text": "Seu dinheiro não dá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#44",
+      "source_sha256": "6d0edf1a6b249d1653653630f004a22276e7f0922285b5042f7431259eb3bd77",
+      "text": "Vai querer mais alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#45",
+      "source_sha256": "a5d3f39c4a0f4a2d771ced23e01448c291f69f231a5957e831bc0e080c0cf659",
+      "text": "Só quando andei de trem descobri que,{NEWLINE}além dos poderes psíquicos, há outro{CLEAR}jeito de fazer um trem flutuar: a{CLEAR}levitação magnética!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#46",
+      "source_sha256": "dbef4550e8b302ed3b5640b1b68192509e21fdfe5c5156e3af6ad82008551c85",
+      "text": "Sabrina: O Presidente Goodshow deu a{NEWLINE}ordem de acabar com a Equipe Rocket em{CLEAR}Goldenrod de uma vez por todas. Não se{CLEAR}contenham. Ataquem com tudo o que têm!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#47",
+      "source_sha256": "92c7c80d421e17e0e64227dc915153ae460be7213ab0bfafd9026602c2e67892",
+      "text": "Sim, senhora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#48",
+      "source_sha256": "76294aea6fbfc2769fad0c31d9da9308f89caff314a90ad58d43cac9318ad642",
+      "text": "Droga, segurem a posição, todos{NEWLINE}vocês! Temos que ganhar tempo para o{CLEAR}chefe Giovanni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0579#49",
+      "source_sha256": "2bf81ec3014b51e3a265584506835a3dcc53b04f6516f22590dbd115824d5e87",
+      "text": "{VAR:0103:0}: Vou deixar isto com a Sabrina.{NEWLINE}É melhor correr para a Torre de Rádio e{CLEAR}achar o Giovanni.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

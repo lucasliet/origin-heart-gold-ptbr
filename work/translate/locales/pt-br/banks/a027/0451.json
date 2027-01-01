@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 451,
+  "source_bank_sha256": "60adad695e7422e41702d7be29e98db540e51d8469470e669523a4bc2e545459",
+  "strings": [
+    {
+      "ref": "a027/0451#0",
+      "source_sha256": "9c53b6873bb284aea8c01937a1c1a6632be28c9564f1a8f03e426c5aeac26100",
+      "text": "Boas-vindas à Casa do Treinador!{SCROLL}Aqui você enfrenta outros{NEWLINE}Treinadores um contra um.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#1",
+      "source_sha256": "fae4036c06d3fb7fc951244128fa56e9ce0a93e47c3b6f8f982770a0a8ded4ca",
+      "text": "Podemos fazer uma entrevista antes{NEWLINE}de você entrar na sala? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#2",
+      "source_sha256": "6321bcc176a7e657545c7787d911dbed2c8af3e2bd94d27137deb0604320c268",
+      "text": "Tudo pronto! Pode entrar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#3",
+      "source_sha256": "b024f90c2bc20636d0b1a19146e15524780ccf29bc2aba66a15871d530e2928a",
+      "text": "Entendi... Então volte outra hora.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#4",
+      "source_sha256": "a5d51ba8bbe6cd2e003e0d23659747d381e363a02b1d8a2a3733d55e63993ba1",
+      "text": "Quer sair? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#5",
+      "source_sha256": "74b293c7650bc4657dbf6216398d7b498704841a9e78ca211d0ad6c66d1fe7d3",
+      "text": "Bom trabalho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#6",
+      "source_sha256": "7c7ab6967e880af383c53820827653c7e68d573aee6cade7498e95e5bf13a9c8",
+      "text": "Entendi. Boa sorte!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#7",
+      "source_sha256": "ba434b63dc74a2a000f2fe762bf87b3e0ee127ac6f710c4607a99c6a90243837",
+      "text": "Olá! Por aqui, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#8",
+      "source_sha256": "2d43b9f68802f5b5fa08159cf491658150d4e635b1485f1edbfc68635a9b3d47",
+      "text": "Esta é a Casa do Treinador, o lugar{NEWLINE}onde os Treinadores se reúnem.{SCROLL}Os amigos conectados pelo Pokéwalker{NEWLINE}também vêm para cá!{SCROLL}Você pode enfrentar Treinadores um{NEWLINE}contra um.{SCROLL}Quem vence ganha Pontos de Batalha. Dê{NEWLINE}o seu melhor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#9",
+      "source_sha256": "b2a0e9c0de9cd82e22877d185dca92abb92b372c3e6f7a7c4b42545da7f07739",
+      "text": "Oh! Deixe-me ver o seu Gravador VS.{SCROLL}Isto aqui vai assim... Aquilo ali{NEWLINE}vai assado...{SCROLL}Prontinho!{SCROLL}O seu Gravador VS foi melhorado e agora{NEWLINE}mostra os seus Pontos de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#10",
+      "source_sha256": "99f97c3c1f4cf9f52e810fccc93a379feb37bd6cc18540220189fe08ed7e56d1",
+      "text": "O Gravador VS de {VAR:0103:0} foi melhorado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#11",
+      "source_sha256": "d6d1324fbd78c88ebd031d3d7e0ffe0ec4c5cf9cc37e26fbdfb6136fa934ce2b",
+      "text": "Dá para trocar Pontos de Batalha por{NEWLINE}prêmios incríveis na Fronteira de{CLEAR}Batalha, ao norte!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#12",
+      "source_sha256": "48ab08205a95e0488c0f36d7b30c2fa77c0a4b905c9f9f7fc2905fe5532919a0",
+      "text": "É meio de repente, mas quer fazer{NEWLINE}uma batalha de treino? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#13",
+      "source_sha256": "3c7c9abf43a96f15c83ca0283ab91887a5c1904f73ed941b70e3ed958324e359",
+      "text": "Quer batalhar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0451#14",
+      "source_sha256": "695499666f30b83e8cf6385679d7777415eb173036fe81227259d05ba18f15b6",
+      "text": "Até amanhã!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

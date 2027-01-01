@@ -1,0 +1,1449 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 56,
+  "source_bank_sha256": "9d629c63dc1917b91e4869877de1abd009ad67c725e6522e7e2fad7c79b12a7f",
+  "strings": [
+    {
+      "ref": "a027/0056#0",
+      "source_sha256": "5029cb28a9c238ab93e213bf7d61318e16df7e9fcbe3c563eeae76bc749358f7",
+      "text": "Satsuki: Nas batalhas passadas, você{NEWLINE}não só salvou Ho-Oh, como protegeu a{CLEAR}região inteira.{SCROLL}Ho-Oh não aparecia havia séculos.{NEWLINE}Talvez estivesse à espera de um{CLEAR}Treinador como você.{SCROLL}Hoje, no lugar onde Ho-Oh desce do céu,{NEWLINE}nós, irmãs, vamos usar a dança passada{CLEAR}de geração em geração para transmitir a{CLEAR}ele o seu desejo de encontrá-lo.{SCROLL}Tenho certeza de que Ho-Oh vai sentir o{NEWLINE}que há no seu coração e descer aqui{CLEAR}mais uma vez!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#1",
+      "source_sha256": "e534460e9f16fa9f7953fcf50fbfe712869090b10f9d2335a17101460ae19d5f",
+      "text": "Satsuki: Isto é tudo o que nós, irmãs,{NEWLINE}podemos fazer... O que acontece agora{CLEAR}depende de você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#2",
+      "source_sha256": "293c9328ed6bee33278a07820cb97ce7ab320e8cb42d947dfbc08365836ddf03",
+      "text": "Satsuki: Aquele é Ho-Oh... o guardião{NEWLINE}dos céus, cuja lenda atravessa os{CLEAR}tempos nesta terra...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#3",
+      "source_sha256": "79c489951132aa41d1d344cc17b22b3c7e6b80c389602f384c4f40a4e76b0938",
+      "text": "Satsuki: Ho-Oh não aparecia havia{NEWLINE}séculos. Talvez tenha sido tudo para{CLEAR}encontrar você hoje! Aproxime-se,{CLEAR}por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#4",
+      "source_sha256": "5a7bec8a2fd019fa707400aeafed83e0d8899f85aba399dd321bf9f16ac220c4",
+      "text": "Ho-Oh: Hoooo-oooh!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#5",
+      "source_sha256": "114871acb1436ab461ad3484e49a35556567eac233db3a08f82645054a5566bc",
+      "text": "Momo: O brilho de arco-íris de Ho-Oh é{NEWLINE}tão quentinho sobre a pele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#6",
+      "source_sha256": "f037e6c9093269a8154a5e66eed3605ce6aa344f81b15d6da21070b712696f73",
+      "text": "Satsuki: Você não só chamou Ho-Oh de{NEWLINE}volta, como conseguiu capturá-lo... Não{CLEAR}há Treinador mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#7",
+      "source_sha256": "d03d62bf7c960d5563290f18e925240ee2d682e3998ff95a8152fcaea5eda282",
+      "text": "Se é assim que pensa, não temos mais{NEWLINE}nada a dizer.{SCROLL}Mas... se quiser ver Ho-Oh de novo,{NEWLINE}volte aqui depois de resolver tudo o que{CLEAR}precisa, está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#8",
+      "source_sha256": "a5e5f32013f1a59bc45a030f05b31d404323228fea0f61b840231f024793f785",
+      "text": "Se você sair daqui, Ho-Oh vai demorar{NEWLINE}a voltar...{SCROLL}Termine primeiro tudo o que precisa{NEWLINE}fazer e só então volte a este lugar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#9",
+      "source_sha256": "0b296ebaf4b463064c06ef3f8270840d2e1d616e035b4b058d25a3a8f4e6f3b1",
+      "text": "Morty: {VAR:0103:0}, você{NEWLINE}finalmente chegou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#10",
+      "source_sha256": "470d0c4468c9fa7e9c0837136a93c364e482be1b4e0e805fb69363fb14991bf1",
+      "text": "Morty: {VAR:0103:0}, você{NEWLINE}finalmente chegou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#11",
+      "source_sha256": "170fe115f9d5883602e8cac78477fa450dccf23cf049f080fae21f9af058c5fb",
+      "text": "Morty: Isso mesmo... É a mesma luz da{NEWLINE}Torre Queimada. Quando a sua Asa{CLEAR}Arco-íris e o meu Sino Cintilante se{CLEAR}aproximam, eles brilham assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#12",
+      "source_sha256": "893d5ad653443666bb0b6170a350bd37bacf9fd77c032b8a5ac55131079b27cf",
+      "text": "{VAR:0103:0}: Agora que temos a pena e o{NEWLINE}sino, já dá para invocar Ho-Oh?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#13",
+      "source_sha256": "b9b315bf909bcc6592e99be04841a6499572294273ac2e6ac946b5137a49f82c",
+      "text": "Morty: Não, invocar Ho-Oh está longe de{NEWLINE}ser tão simples. Este é um segredo que{CLEAR}não se conta a quem é de fora.{SCROLL}Mas, se você conseguiu a Asa Arco-íris,{NEWLINE}provou que também merece ser Treinador{CLEAR}de Ho-Oh, então não faz mal contar.{SCROLL}Morty: Além dos objetos que temos em{NEWLINE}mãos, é preciso que alguém faça a Dança{CLEAR}da Prece no alto da Torre dos Sinos.{SCROLL}Só quando a dança transmite a Ho-Oh{NEWLINE}o nosso desejo de que ele volte é{CLEAR}que ele desce de novo sobre a Cidade{CLEAR}de Ecruteak.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#14",
+      "source_sha256": "3a684f0f9bb193498a2589e4258a78b6e3d6ef485b4183fb09cd0a8def8c4396",
+      "text": "{VAR:0103:0}: Dança da Prece? Quer dizer{NEWLINE}que eu tenho que dançar com você?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#15",
+      "source_sha256": "a7648df9e34e6dfcf77c654ed58daf8b4919e51b8c0fe4fdeedd8144bc1ea703",
+      "text": "Morty: Ha-ha-ha, não é isso! A Dança{NEWLINE}da Prece é uma dança especial,{CLEAR}passada de geração em geração pelas{CLEAR}Garotas de Quimono do Teatro de Dança{CLEAR}de Ecruteak.{SCROLL}Segundo as lendas dos nossos{NEWLINE}antepassados, só quem dança a Dança{CLEAR}da Prece com perfeição consegue{CLEAR}invocar Ho-Oh.{SCROLL}Por isso as Garotas de Quimono ensaiam{NEWLINE}dia e noite, à espera do dia de receber{CLEAR}Ho-Oh de volta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#16",
+      "source_sha256": "27d221313e5321870a5ed4c065743b22324fdddc91e977c98eef1248459d5df5",
+      "text": "Morty: Não precisa se preocupar{NEWLINE}com isso. Já avisei as cinco Garotas{CLEAR}de Quimono.{SCROLL}Quando estiverem prontas, elas virão{NEWLINE}para cá e faremos juntos o ritual para{CLEAR}invocar Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#17",
+      "source_sha256": "c15fb6c698d61481ab429101307afda336b66e716f21d9999fcfaa887cc4e671",
+      "text": "{VAR:0103:0}: Então a dança que as{NEWLINE}Garotas de Quimono ensaiam tem esse{CLEAR}significado especial.{SCROLL}{VAR:0103:0}: Mas elas ainda não chegaram.{NEWLINE}Quer que eu vá buscá-las?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#18",
+      "source_sha256": "e623cae28513c42c08eea80e14a551bd1a12530dfbdc1ed84717b26efd007d55",
+      "text": "Satsuki: Líder Morty, já estamos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#19",
+      "source_sha256": "e3dc52ed15ea323b8a0e53792e418db7777de7b0676a9057357ac08cf9babfb9",
+      "text": "Satsuki: Nós, cinco humildes{NEWLINE}irmãs, viemos ao alto da torre,{CLEAR}como combinado.{SCROLL}Digam-nos o que desejam de nós.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#20",
+      "source_sha256": "a9bed6f2ce881ac5262fc91fc01e19c1dae3d9a05f8a12f2aec081ff0fb43fc0",
+      "text": "Morty: É aquilo de que falei no Teatro{NEWLINE}de Dança, senhorita Satsuki. Para que a{CLEAR}Equipe Rocket não capture Ho-Oh,{CLEAR}precisamos invocá-lo agora.{SCROLL}Então eu, com o Sino Cintilante, ou{NEWLINE}{VAR:0103:0}, com a Asa Arco-íris, vai se{CLEAR}tornar o Treinador dele.{SCROLL}Por isso pedimos que vocês façam aqui a{NEWLINE}Dança da Prece e tragam de volta{CLEAR}Ho-Oh, o guardião que deixou a Cidade de{CLEAR}Ecruteak há séculos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#21",
+      "source_sha256": "336cf793e5904dd9169638746f52decdd833bf846e75414ee0db42f6d0d74636",
+      "text": "Morty: É aquilo de que falei no Teatro{NEWLINE}de Dança, senhorita Satsuki. Para que a{CLEAR}Equipe Rocket não capture Ho-Oh,{CLEAR}precisamos invocá-lo agora.{SCROLL}Então eu, com o Sino Cintilante, ou{NEWLINE}{VAR:0103:0}, com a Asa Arco-íris, vai se{CLEAR}tornar o Treinador dele.{SCROLL}Por isso pedimos que vocês façam aqui a{NEWLINE}Dança da Prece e tragam de volta{CLEAR}Ho-Oh, o guardião que deixou a Cidade de{CLEAR}Ecruteak há séculos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#22",
+      "source_sha256": "5225118bb347fcf06b80515593def478fc183fff7ba56f39ee1e3615bb043155",
+      "text": "Satsuki: Foi para este dia que nós,{NEWLINE}irmãs, ensaiamos tanto. Com os dois{CLEAR}objetos reunidos no alto da Torre{CLEAR}dos Sinos, é chegada a hora da Dança{CLEAR}da Prece.{SCROLL}Por favor, observem em silêncio{NEWLINE}dos degraus.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#23",
+      "source_sha256": "ec9bc4a9e12d5bad7945e84af6d0328d360b85decdad119086d804b9ad2d0ae9",
+      "text": "Morty: Ah... Lá está ele, o guardião dos{NEWLINE}céus, cuja lenda atravessa os tempos{CLEAR}nesta terra... Ho-Oh!!!{SCROLL}É mesmo tão radiante e belo quanto{NEWLINE}dizem as lendas!{SCROLL}Morty: Todos os Líderes de{NEWLINE}Ginásio de Ecruteak antes de mim{CLEAR}tentaram trazê-lo de volta, e{CLEAR}nenhum conseguiu...{SCROLL}Morty: Mas agora, com tudo reunido,{NEWLINE}enfim cumprimos uma missão de séculos e{CLEAR}trouxemos Ho-Oh de volta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#24",
+      "source_sha256": "f59f07d51cdba256c6f1a3e8895b3f6656c1271c937ebc051c9099d28c48ca41",
+      "text": "Morty: Senhorita Satsuki, com licença.{NEWLINE}{VAR:0103:0} e eu vamos falar com Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#25",
+      "source_sha256": "7dacffc7a7f6ed5c4a9a28115d724685a7ae2cfe30c2f437087833d065392ac5",
+      "text": "Morty: Senhorita Satsuki, com licença.{NEWLINE}{VAR:0103:0} e eu vamos falar com Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#26",
+      "source_sha256": "504e7b4e095dc46fd607c6cb8f31d995b6a102ef3abea54e67cb9c9796ef4b41",
+      "text": "Satsuki: Isso não vai dar, Líder Morty.{NEWLINE}Fomos nós que invocamos Ho-Oh com a{CLEAR}nossa dança. Não faz mais sentido que{CLEAR}eu o capture?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#27",
+      "source_sha256": "eb82be090291040eeb4cc2bc5356bac6204ba8689e2b0df61d8fdc8d7fb1c6a3",
+      "text": "Morty: Senhorita Satsuki, o{NEWLINE}que você...?!{SCROLL}Morty: Não... Você não é a senhorita{NEWLINE}Satsuki! Mas como é possível...? Como{CLEAR}vocês sabem a Dança da Prece?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#28",
+      "source_sha256": "c8385e18a7a1aa176808592a7bbcc22d36598286038f2587643a6a90f64276bc",
+      "text": "Joy: Vai precisar de muito mais para{NEWLINE}nos deter!{CLEAR}Archer: Vai precisar de muito mais para{CLEAR}nos deter!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#29",
+      "source_sha256": "c43f650ffc259a76c2e424e729eb3814732c4c155d043590e3db89e96f79c2a9",
+      "text": "Archer: Aonde pensa que vai, Líder{NEWLINE}Morty? O seu oponente sou eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#30",
+      "source_sha256": "a236236ff5ed0c9096e17ac550432d82277afe5167a766432cac4dc6d1217651",
+      "text": "Satsuki: Preparem-se para encrenca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#31",
+      "source_sha256": "4277b651f7e6c200b1b6ffc52170c7bd00d5e0a5bd25afd95534a094aba5493c",
+      "text": "Joy: Encrenca em dobro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#32",
+      "source_sha256": "f97e16499d20491514e8a4ffaad1c2943a7ea8e98deed5363fbced41999c997b",
+      "text": "Joy: Para proteger o mundo{NEWLINE}da devastação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#33",
+      "source_sha256": "a9ac1e9bf5bd711adcf95765ffc47a9f3d9dea3b5627ef75d3dd2e94e0648972",
+      "text": "Ditto: Diii-to!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#34",
+      "source_sha256": "93178af20250e94cefee00a805488b29401963a811f2c0a62be1d9ff21492185",
+      "text": "Joy: Para unir as pessoas de{NEWLINE}nossa nação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#35",
+      "source_sha256": "678dbe698b141500cfdc9750d177d01e832d327e846dcddf8b1f7f0c383836b0",
+      "text": "Joy: Para denunciar os males da verdade{NEWLINE}e do amor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#36",
+      "source_sha256": "ca5e803a6e1355b15e9338b92ea88a606257a7345ee0e1ce66e3b5b1d99bff99",
+      "text": "Joy: A vilã que é mestra{NEWLINE}dos disfarces...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#37",
+      "source_sha256": "78449258d247efeab22d7bbe5069437f82bc860536075eb4357db02d73729ded",
+      "text": "Joy: Joy, da Equipe Rocket! Sou{NEWLINE}eu mesma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#38",
+      "source_sha256": "d535d0e09dc40f0a13c06e72db612b01b1516a672480ea1c8d759f806befcddf",
+      "text": "Joy: Foi só levar os meus Ditto ao{NEWLINE}Teatro de Dança todos os dias...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#39",
+      "source_sha256": "c540c6d85c8e088ca4c6eef03c07339941b03d3d30c853b592085d070bb81668",
+      "text": "Joy: ...e imitar os passos de dança dos{NEWLINE}humanos ficou fácil para eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#40",
+      "source_sha256": "7f6e039e1d2997d92d8805a5b5a14aad6cd00e3ad63a379de6f5e5736ad7db8e",
+      "text": "Joy: É isso aí! Vai, Bola Especial!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#41",
+      "source_sha256": "e6dc328ec447f59d50ec57836a296ef8f9e0242c5b7f8d8d4cf4c686e0c368c1",
+      "text": "Morty: Nem pensar!{SCROLL}Morty: Vai, Gengar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#42",
+      "source_sha256": "f57cbf25c8f1ed7529839b740e8854f627ada82a5e0a245c3911e6df3e92fd1e",
+      "text": "Gengar: Geeee-gar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#43",
+      "source_sha256": "34aaff6cc0afa5be3643b648d844f552e5ec39996e7ef51e6775da510b223e22",
+      "text": "Joy: Aaai! Que sujeito irritante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#44",
+      "source_sha256": "3dd8117610fea9a1faf2cc9a4dfbf8276e15723d7c782b07910374def60655e9",
+      "text": "{VAR:0103:0}: Essa foi por pouco, Líder{NEWLINE}Morty. Ainda bem que você agiu a tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#45",
+      "source_sha256": "5e6b8edc0eafea1da6d40753e8a17ae4ccf8cf36a6032a214ffa1fbac9ffcf7c",
+      "text": "Morty: Eu sou o Líder de Ginásio de{NEWLINE}Ecruteak, o Treinador que protege{CLEAR}Ho-Oh! Não vou deixar esses bandidos{CLEAR}encostarem nele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#46",
+      "source_sha256": "5d6d00c424bf7d485a7e55f5b3c0ea796589ff04dbe8b9a6520a3b4f7a989647",
+      "text": "Joy: Oh... É mesmo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#47",
+      "source_sha256": "6dbcd083f3546705bcb6fa301a4ccd4769336640ae6022b8bf321b581b955363",
+      "text": "{VAR:0103:0}: Archer?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#48",
+      "source_sha256": "519069bd97c243cd86223cf314230a307d52f057115be46de5887573779a76d2",
+      "text": "Morty: A Equipe Rocket tem mais{NEWLINE}gente aqui?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#49",
+      "source_sha256": "acb1283054cede479f041e54da82d7c1fae8a7573df39c8e5992b3e2ac983840",
+      "text": "Archer: Joy, deixe esses dois conosco.{NEWLINE}Vá capturar Ho-Oh, como planejado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#50",
+      "source_sha256": "2c084d692cd88006923510629c275daf045148ef62b13b21c66ab5692f00c479",
+      "text": "Joy: Sim, senhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#51",
+      "source_sha256": "89b6e6cef4419d4eeb77ed776b18dcaecadb1a5af9619621039e2ee0738a40dc",
+      "text": "Morty: Vocês não vão conseguir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#52",
+      "source_sha256": "0aa1d2031f5f7de6a88e8c47da4f26380d7c4f6dade52b6e666be6e25f903956",
+      "text": "Morty: Droga...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#53",
+      "source_sha256": "1a421bf773737aaa58fe54c2567686e5d14464e73188d671cc1c3cb6de4ebf31",
+      "text": "{VAR:0103:0}: Líder Morty, vá deter a Joy!{NEWLINE}Eu cuido sem ajuda destes dois da{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#54",
+      "source_sha256": "5c0c5b60ecc58a13768a0a68932e8b2f813f301ee7bf10a855966a4209ac0efa",
+      "text": "Morty: É por isso que o título da Liga é{NEWLINE}seu. Deixo eles com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#55",
+      "source_sha256": "31dcedca81ca576356a65621022a5d5471e47e109b2fc419cd7765e64f6a90bf",
+      "text": "Archer: He, vai mesmo enfrentar dois de{NEWLINE}uma vez? Esse excesso de confiança vai{CLEAR}lhe custar a vida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#56",
+      "source_sha256": "903423845e8829538cc9b33a09d09c3bf2fe64f9a5f42cd118cff528774fdef6",
+      "text": "Me perdoe, Mestre Archer... Não{NEWLINE}aguento mais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#57",
+      "source_sha256": "b5554e5036c9ff4ce01cbeab8cfd6c54f10a832586e55da781f7fee6b71f0963",
+      "text": "Archer: Desgraça! Desta vez éramos{NEWLINE}dois contra um...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#58",
+      "source_sha256": "556d6af9a753258e8a06d3d74ac72f683f8f37dccc7335b751eed8de33507c3e",
+      "text": "Morty: Gengar, encurrale a Joy{NEWLINE}no canto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#59",
+      "source_sha256": "cb195533418864305c42f81170a58afdbae893dca9955046b6ab819d5c284bac",
+      "text": "Morty: Quero ver vocês porem as mãos{NEWLINE}em Ho-Oh agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#60",
+      "source_sha256": "d871409f8c8cb10df43aa36e34111550ef80a2ec76f527d13f73a335ff6eb746",
+      "text": "Joy: Mestre Archer, não consigo fazer{NEWLINE}nada daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#61",
+      "source_sha256": "f9ce4c6430b5a7187c1de69115ecd3da3fa495a04596c73110f2e3181f06309a",
+      "text": "{VAR:0103:0}: Acabou, Archer. O plano de{NEWLINE}vocês fracassou de vez!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#62",
+      "source_sha256": "b44051a8f1c00ffa63dfd02ebdc04adba15810534f17672402009e48e37f12c3",
+      "text": "Archer: ...{SCROLL}Archer: Fracassou? Não comemore antes{NEWLINE}da hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#63",
+      "source_sha256": "07961017212f8f726af65ec9c1ae3d29e4dbac49cf495327932994b47e5d6a1d",
+      "text": "Archer: É a nossa última chance.{NEWLINE}Vai, Goh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#64",
+      "source_sha256": "c79d364cee1fe2a19f828b96079d33aa5123de670bdaec27833b4911d098b855",
+      "text": "Goh: Ha-ha, até que enfim posso sair do{NEWLINE}esconderijo lá embaixo! Agora vejam o{CLEAR}meu show!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#65",
+      "source_sha256": "bd426743558640cef8f86de6f518720bceed97f3aca24ff814dafa7aa71cde89",
+      "text": "Goh: Poké Bola, vai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#66",
+      "source_sha256": "b460ff76ff326608b480022c3ee364e3ba290de2e56ceda4094c8c089c91921f",
+      "text": "Goh: Ha-ha, capturei Ho-Oh! Eu sou{NEWLINE}mesmo um gênio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#67",
+      "source_sha256": "9e09b8b78f17ed4f476629e1aeeb35ff9a753ed4b618474d7193f6afa1fd9db6",
+      "text": "Morty: Não...! Como isso foi{NEWLINE}acontecer!!! Era Ho-Oh, e foi{CLEAR}capturado com uma única bola?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#68",
+      "source_sha256": "275b2a63d3929c4333174c0f874df4edf2c3906995656b2c624919b07d61f0b1",
+      "text": "{VAR:0103:0}: Archer! Goh! Larguem essa{NEWLINE}Poké Bola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#69",
+      "source_sha256": "60bb6ea597d6cd287f0e621a5891e8e8b812749aa57b1b5ecfdb91ba215ad007",
+      "text": "Goh: Pff! Quem você pensa que é para{NEWLINE}mandar em mim? Fui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#70",
+      "source_sha256": "89bc20ae6ce56f7a48d1f259191a8e9587bd01048c76fd4dec559ab531fb6bef",
+      "text": "Archer: Ver essa sua cara de raiva na{NEWLINE}derrota, mesmo com o título da Liga, é{CLEAR}um verdadeiro prazer. Ha-ha-ha-ha!{SCROLL}Archer: Por hoje chega. Até a próxima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#71",
+      "source_sha256": "42d5fab08b3f65cada1243bf640b1200f4637d9756a8d10f42e129c84f40e9b8",
+      "text": "{VAR:0103:0}: Droga! Até Ho-Oh...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#72",
+      "source_sha256": "1fc02663131fe78cf2281265504574800c63dbdc8a24c97c9b1396d7c9dbe07a",
+      "text": "Morty: Não!!! Ho-Oh!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#73",
+      "source_sha256": "607f5bbb08c8b3757a496b8171dd925fbc1fdfed4a6d699fce57dd9e4d3cf555",
+      "text": "Morty: Por quê... Por que isso foi{NEWLINE}acontecer...? Eu estava bem aqui, e{CLEAR}Ho-Oh estava diante dos meus olhos!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#74",
+      "source_sha256": "88ddf958a46aff36450f6b5411d9de516effc83b69cb9c007e6b571b8d41a15f",
+      "text": "Morty: A culpa é minha, por insistir{NEWLINE}em capturar Ho-Oh antes deles. Foi{CLEAR}assim que caímos na armadilha da{CLEAR}Equipe Rocket.{SCROLL}Como Líder de Ginásio, falhei{NEWLINE}completamente no meu dever!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#75",
+      "source_sha256": "babb462b9704a11847c5a0f464e82fb0fca5fd3e09c70b5e626bb83617d1a014",
+      "text": "{VAR:0103:0}: Líder Morty, não se culpe{NEWLINE}tanto. Também tenho culpa por não ter{CLEAR}protegido Ho-Oh.{SCROLL}E o plano da Equipe Rocket era{NEWLINE}impossível de prever. Qualquer{CLEAR}um cairia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#76",
+      "source_sha256": "dd1f9b464caaae55c6c576d51bb7701b9e74a1bca48704a6dc08d409c6a13040",
+      "text": "Morty: Obrigado pelo{NEWLINE}consolo, {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#77",
+      "source_sha256": "41899553c90fce0adc14cc6d2c6e2183afab43ee0d820ac189695441caf17d2f",
+      "text": "Morty: Obrigado pelo{NEWLINE}consolo, {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#78",
+      "source_sha256": "f531f96b0892ee0b0a1caadf91206fadbbf242e883a685396cc87604a2907762",
+      "text": "Satsuki: Líder Morty! Esperem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#79",
+      "source_sha256": "e64139fcb51ab7650d6cae897cbb3e3f42ef048a43fc76ef7f86c64b4817f96b",
+      "text": "Satsuki: Enquanto nós, irmãs, subíamos{NEWLINE}a torre, a Equipe Rocket barrou o nosso{CLEAR}caminho, e por isso nos atrasamos.{SCROLL}Pedimos mil perdões por atrasar{NEWLINE}o ritual!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#80",
+      "source_sha256": "e76c5274cf2d69226386bcc6cfc901ccfa244c19e7e71178ec854ff0127b42ce",
+      "text": "Sakura: Humpf, aqueles caras da Equipe{NEWLINE}Rocket eram muito fracos. Só enrolavam{CLEAR}com Substituto e Proteger, e nem{CLEAR}arranharam o meu Vaporeon.{SCROLL}E achavam que iam impedir a gente de{NEWLINE}subir a torre? Até parece!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#81",
+      "source_sha256": "27ac5bef7f791f1c6d27c9dab80c4f8e645c027cee3374b0e4a1e355f5eabdf1",
+      "text": "Tamao: Sakura, este é o solo sagrado de{NEWLINE}Ecruteak. Não levante a voz aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#82",
+      "source_sha256": "1faaa98f3b55816499bff9f8f4598731ebee915f7e147ca5ebd026398c4032ce",
+      "text": "Sakura: Ah, tá bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#83",
+      "source_sha256": "214fe3caa495387d413e3fc10959c6b5cd0827388697428b48dd20e9354b91a7",
+      "text": "Morty: Senhoritas, sinto muito mesmo.{NEWLINE}Agora há pouco, Ho-Oh... foi levado pela{CLEAR}Equipe Rocket...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#84",
+      "source_sha256": "b896f68ccfd4e04b2e3d62ec7037db7822e84462ea2d6d808b46fed9be890913",
+      "text": "Satsuki: Levado?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#85",
+      "source_sha256": "817527d608fea2af98229b74a4507a97fc2947c1cdf933d66113518fd56a70a3",
+      "text": "Sakura: Hã?! É sério isso?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#86",
+      "source_sha256": "eb71b3d338c8f0970e18c44f624d2943af6872469feefea668e74ce5dec22328",
+      "text": "Momo: Líder Morty, por favor, não{NEWLINE}brinque com isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#87",
+      "source_sha256": "81420cb9cf6e112c52c0a29c7ec47f088e275a37b00f89d2e455cf2e5ca5ebf0",
+      "text": "Koume: Ho-Oh desceu antes mesmo{NEWLINE}de dançarmos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#88",
+      "source_sha256": "127a6c6f83b7e2b381921d016de348ee27faa3b63a99662b64844cd5ad6f7512",
+      "text": "Tamao: Tem certeza do que viu, Líder{NEWLINE}Morty? Era Ho-Oh de verdade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#89",
+      "source_sha256": "f121f1c29d3dbc88b949f0c0b2c3be0ceaafa53e8a5257046aad8a3b21b6956b",
+      "text": "Satsuki: Silêncio, irmãs! Deixem o Líder{NEWLINE}Morty explicar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#90",
+      "source_sha256": "0a3b0e3e269188a67d230b6e236b56140dfcbcd9d7f8a0fa5cdf10877e049eac",
+      "text": "Morty: Enquanto a Equipe Rocket{NEWLINE}segurava vocês, uma Joy subiu a torre{CLEAR}com quatro Ditto disfarçados de vocês,{CLEAR}e eles fizeram a Dança da Prece.{CLEAR}Conseguiram invocar Ho-Oh.{SCROLL}Aí, com a cobertura de alguns{NEWLINE}recrutas, um Treinador de pele escura{CLEAR}surgiu do nada e capturou Ho-Oh com{CLEAR}uma bola só...{SCROLL}Morty: Lamento dizer, mas Ho-Oh está{NEWLINE}mesmo nas mãos da Equipe Rocket...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#91",
+      "source_sha256": "28113facd61cbaf7bf0e2297b25642eefc51cf795917b64584c930c5f9a0afd9",
+      "text": "Satsuki: Uma Joy e uns Ditto?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#92",
+      "source_sha256": "c8eba78e8107c3f3f56904825a6ec00338f93c812be59a6658df5ce97318fd74",
+      "text": "Sakura: Não me diga que é aquela{NEWLINE}Joy que vivia levando os Ditto dela{CLEAR}ao Teatro de Dança para ver a{CLEAR}gente se apresentar?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#93",
+      "source_sha256": "81813d5343d3be91b8a9e62486873fc953b237b12bca6d6f4d3ef32aa894ccc6",
+      "text": "Tamao: Quem imaginaria que ela era da{NEWLINE}Equipe Rocket...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#94",
+      "source_sha256": "476b12a9bcfbb099e4f55e4adc01d8744b5d7c5fad59752d02ff7f03c16eb455",
+      "text": "Momo: Aquela Joy nos visitou tantas{NEWLINE}vezes nos últimos seis meses... Era{CLEAR}tudo para capturar Ho-Oh?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#95",
+      "source_sha256": "87a01eec092c7e9d3cff61dcf772532ec4bae2578698310996aa9241191fcf8e",
+      "text": "Koume: Mas como a Equipe Rocket soube{NEWLINE}que a nossa dança é a Dança da Prece,{CLEAR}que invoca Ho-Oh?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#96",
+      "source_sha256": "3235aa673691287b56cfe7ecf1ac952368a529d425aabfae7480e30d0fde1d70",
+      "text": "{VAR:0103:0}: A Equipe Rocket já sequestrou{NEWLINE}o Prof. Hale, que pesquisa Pokémon{CLEAR}lendários. Deve ter sido com ele que{CLEAR}descobriram tudo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#97",
+      "source_sha256": "d54674fdad3323fd1bd90a81aabbd3a2cbaf636e7a3dffb562c5cc9868cd7b93",
+      "text": "Satsuki: Entendo...{SCROLL}Satsuki: Líder Morty, agora que Ho-Oh{NEWLINE}foi capturado, o que devemos fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#98",
+      "source_sha256": "d1fee6b72b277e1439f085a61a9965202a429dc1ea8ce5bb3d27daa4bf6db8d7",
+      "text": "{VAR:0103:0}: A Equipe Rocket não capturou{NEWLINE}Ho-Oh para pôr numa coleção. Com{CLEAR}certeza vai usá-lo para o mal.{SCROLL}O que precisamos fazer agora é nos{NEWLINE}preparar para lutar contra a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#99",
+      "source_sha256": "2d0165f854ec4b6ce7ca392baf3219cc00468d2b3334a76a2b47a098ff08869d",
+      "text": "Morty: {VAR:0103:0} tem razão. Para{NEWLINE}resgatar Ho-Oh e proteger as pessoas{CLEAR}daqui, temos que nos preparar desde já.{SCROLL}Quando chegar a hora, vamos lutar{NEWLINE}contra a Equipe Rocket até o fim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#100",
+      "source_sha256": "b75cdf6f17c6c1c331899dbae1f451ede3bf60a8f73ba094ae10703bb9f7c255",
+      "text": "Morty: {VAR:0103:0} tem razão. Para{NEWLINE}resgatar Ho-Oh e proteger as pessoas{CLEAR}daqui, temos que nos preparar desde já.{SCROLL}Quando chegar a hora, vamos lutar{NEWLINE}contra a Equipe Rocket até o fim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#101",
+      "source_sha256": "784a15a054ed6c4598e68bffc4d662f28e8d01f42711523690dad4b424ba57b2",
+      "text": "Tamao: Gerações de dança no Teatro de{NEWLINE}Dança, tudo por este momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#102",
+      "source_sha256": "587adf35a8b9fe48d7ebdeb2a5adfcc3635a1a9269513304cfcda9529025692d",
+      "text": "Koume: Ver Ho-Oh tão de perto...{NEWLINE}Que lindo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#103",
+      "source_sha256": "4a1e8374fbe59ff7355ddb3c1b5cce67147c251e2ae2feeb571ce11f324a8464",
+      "text": "Sakura: Hi-hi, de todos os{NEWLINE}Treinadores que existem, só você{CLEAR}merece capturar Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#104",
+      "source_sha256": "baa35e1ac5da336db64df57467e3540a89b35c9c8e41f7415ee6eeb60f93d9e8",
+      "text": "Ho-Oh quer medir forças com você. Quer{NEWLINE}batalhar com ele?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#105",
+      "source_sha256": "b9c2e13e66218fd783dc7c74ac9f43e932665ca5eb5d36c10204cb99e373fa81",
+      "text": "Ho-Oh fez que sim com a cabeça.{NEWLINE}Quer capturar Ho-Oh e fazer dele o{CLEAR}seu parceiro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#106",
+      "source_sha256": "e009b6ca98b673eb17ddc8ae5aa73c5bf1ca0d8b32aa4b6ffd719a549edae75a",
+      "text": "A sua equipe está cheia. Não há lugar{NEWLINE}para Ho-Oh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#107",
+      "source_sha256": "9c90b018726f251bb9c5bbb80377a908e21c88dc598fd969fbcd67a5cc242aef",
+      "text": "Ho-Oh entrou para a sua equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#108",
+      "source_sha256": "c1d1ffe4a7f3024743d3c90efb42e89ce93ad57b8e3140bffa6b603765ed94d2",
+      "text": "Dar um apelido a Ho-Oh?{VAR:0200:0}{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#109",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O nome vai ser {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#110",
+      "source_sha256": "d1e4bcc0cc75d5687b3f29755d78aea2f681d8d4fde1e13215d5e7c0a3fc5ac4",
+      "text": "Momo: Uma crista que parece de ouro,{NEWLINE}um corpo que parece de fogo... Que{CLEAR}cores lindas...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#111",
+      "source_sha256": "9eb6003f993dc2269bd65222eb93e700ab008e2c08df6faa42b9aac14d379694",
+      "text": "Tamao: A figura majestosa que desce{NEWLINE}do céu de asas abertas... É{CLEAR}realmente magnífico!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#112",
+      "source_sha256": "17f5937cd85c4e5734655964fffc42548d7261f3331c927d4e64347ca992e741",
+      "text": "Koume: Então isto é um Pokémon{NEWLINE}lendário? É mesmo extraordinário...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#113",
+      "source_sha256": "2ddc4635d31e01dd11fa44f9a73896b8cb47e5d0563885e59375be52b626e7a1",
+      "text": "Sakura: Uau! Da última vez a Equipe{NEWLINE}Rocket atrapalhou, e eu não consegui{CLEAR}ver Ho-Oh. Agora finalmente vi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#114",
+      "source_sha256": "149224e0970e55c74657545065769d1edf88a92b288525abad110c344fc409f5",
+      "text": "Satsuki: Com isto, a missão que nós,{NEWLINE}irmãs, carregamos há cem anos pode{CLEAR}enfim descansar. Faltam-me palavras{CLEAR}para expressar a gratidão que sinto...{SCROLL}Satsuki: Quando tiver tempo, será{NEWLINE}sempre uma honra receber a sua visita e{CLEAR}os seus conselhos no Teatro de Dança.{CLEAR}Agora, nós, irmãs, nos retiramos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#115",
+      "source_sha256": "1c27911b880685f745606e7c2de2ee1158c87d35c4fb3e63979efd69fbdb19ea",
+      "text": "Satsuki: O Líder Morty tem razão.{NEWLINE}Nós, irmãs, vamos voltar e treinar{CLEAR}com afinco.{SCROLL}Não ousamos dizer que acabaremos com a{NEWLINE}Equipe Rocket, mas defender a Cidade de{CLEAR}Ecruteak é o nosso dever.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#116",
+      "source_sha256": "3fd33f033f6926d09623d387dbe7e236aee3e691671514b5fb87947ad5340c6f",
+      "text": "Morty: Obrigado por todo o apoio,{NEWLINE}senhorita Satsuki. A Cidade de Ecruteak{CLEAR}tem muita sorte de contar com vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#117",
+      "source_sha256": "4a16ac3f248ab2820665c10cffbaf4256961161e2f5e893ee2a6216556a92aed",
+      "text": "Satsuki: É gentileza sua, Líder Morty.{NEWLINE}Como não há mais nada a fazer aqui,{CLEAR}nós, irmãs, nos retiramos. Até o{CLEAR}próximo encontro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#118",
+      "source_sha256": "4743b6a6c53dbf874a9e8abe43117579688ae4c6538d5839d57bc8a67a7a15d9",
+      "text": "Morty: {VAR:0103:0}, eu também vou voltar{NEWLINE}ao Ginásio para treinar. Espero um dia{CLEAR}resgatar Ho-Oh da Equipe Rocket com as{CLEAR}minhas próprias mãos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0056#119",
+      "source_sha256": "08b571dfccb98bd25144672cec8575a0f606f70d3f250cad0a3ad05dcc7f5479",
+      "text": "Morty: {VAR:0103:0}, eu também vou voltar{NEWLINE}ao Ginásio para treinar. Espero um dia{CLEAR}resgatar Ho-Oh da Equipe Rocket com as{CLEAR}minhas próprias mãos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

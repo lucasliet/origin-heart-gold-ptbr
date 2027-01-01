@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 523,
+  "source_bank_sha256": "c6f463563ca647634d548993f9f9b16e1152a1772e3527f38de39971312cddac",
+  "strings": [
+    {
+      "ref": "a027/0523#0",
+      "source_sha256": "607e3fe34ed16c08488efe054f81b74d2bb4627a3806a50544205fde5b455d21",
+      "text": "Sabrina: Finalmente você veio! Obrigada{NEWLINE}por me fazer rir na Torre Pokémon, e{CLEAR}mais ainda por ajudar a proteger a{CLEAR}Cidade de Saffron. Para quem quer ser o{CLEAR}mais forte dos Treinadores, a melhor{CLEAR}recompensa que posso dar é uma batalha{CLEAR}justa, com tudo o que tenho.{SCROLL}Sabrina: Venha. Quero sentir de perto a{NEWLINE}sua verdadeira força.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#1",
+      "source_sha256": "62e62c3a3eb1488e4a3fa020056b71e3c629fb3deb6748c56517f7a49931ac01",
+      "text": "Sabrina: Eu me preparei há muito para{NEWLINE}esta batalha, e mesmo assim a sua{CLEAR}força superou o que eu esperava.{CLEAR}Talvez essa vontade inabalável seja a{CLEAR}fonte do seu poder.{SCROLL}Sabrina: Esta é a minha Insígnia do{NEWLINE}Pântano. Agora ela é sua.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#2",
+      "source_sha256": "4ba38c7812b7fe3b4839213e5fc3eba977bf4f150430897cc78d128a93ce7161",
+      "text": "{VAR:0103:0} recebeu de Sabrina a Insígnia{NEWLINE}do Pântano!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#3",
+      "source_sha256": "ed02be3c1a1ea805f02e82335d7ea91f4b831dee5ac8325980be7b2849c8e28d",
+      "text": "Sabrina: Com a Insígnia do Pântano, os{NEWLINE}seus Pokémon podem usar Voar também{CLEAR}fora de batalha. Voar leva você{CLEAR}depressa a qualquer cidade que já{CLEAR}tenha visitado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#4",
+      "source_sha256": "1aec079f649428ac503f74b7e33f65d4101d2d77215043abfc8c557852a4c71b",
+      "text": "Sabrina: Isto ensina Voar. Guarde bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#5",
+      "source_sha256": "6f0bf6226ae55738f138d4cc702201274ca42bc54e8bc5c42339d4ba855f8d0f",
+      "text": "Sabrina: Você se tornou um nome temível{NEWLINE}entre os Treinadores. Se quiser ir ainda{CLEAR}mais alto, sugiro que visite as Ilhas de{CLEAR}Alto Mare.{SCROLL}Sabrina: Lá vive uma mulher, a Vó Mae,{NEWLINE}que domina muitas técnicas secretas. Se{CLEAR}ela lhe ensinar algumas, vão servir para{CLEAR}a vida toda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#6",
+      "source_sha256": "ad36bb7e8178fc579ea0995e016f74b2f2253b7dcf76afb68f56165bd1a25bec",
+      "text": "A Sabrina nasceu com poderes psíquicos.{NEWLINE}O talento imenso fez dela a Treinadora{CLEAR}mais forte do tipo Psíquico na Liga, e{CLEAR}ela enfrenta os desafiantes com força{CLEAR}total. Se quer desafiá-la no seu nível{CLEAR}atual, só posso desejar boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#7",
+      "source_sha256": "6ac913183bb54729992f9a3e13f7607f7ca9e86bdf86a07829093894c455bfa1",
+      "text": "Você ganhou mesmo a Insígnia do{NEWLINE}Pântano?! Que incrível! Venceu a{CLEAR}Sabrina com força total!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#8",
+      "source_sha256": "b5d8d7e9ad128d75cb8c68605eb3bf6d2d3e296ca11e2a21e03271f3fa280dfb",
+      "text": "Ginásio Pokémon da Cidade de Saffron",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#9",
+      "source_sha256": "8b44251f64b0ee6540465b8803e9ef8d6a0118304e91e2f91e84d9361905b52a",
+      "text": "Ginásio Pokémon da Cidade de Saffron{SCROLL}Líder: Sabrina Treinadores{NEWLINE}vencedores: {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#10",
+      "source_sha256": "0fba4c12decc8bd05f69f19f04e64b795e36bef70848094919bbaa42152da1da",
+      "text": "Sabrina: Posso ler os seus{NEWLINE}pensamentos. Veio me desafiar, não{CLEAR}é? Que presunção. Alguém de vontade{CLEAR}tão fraca não resiste aos meus{CLEAR}poderes psíquicos.{SCROLL}Sabrina: Ou está mesmo com a firme{NEWLINE}decisão de me desafiar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#11",
+      "source_sha256": "f6dcc6ab6a6fac110dec3518dccef573a5c3787a2ac5d63d7ec500b0700d25d7",
+      "text": "Sabrina: Ao menos conhece os{NEWLINE}seus limites.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#12",
+      "source_sha256": "aa72b32612c9c8e2905362ae37ce76b7cd151f55e0790a174ef3d656da2d3dbc",
+      "text": "Sabrina: Então sinta o terror do{NEWLINE}poder psíquico!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#13",
+      "source_sha256": "bd018f5f4561b6221f316938c6f29c355974531aa06c65acc5602edaf4644bf5",
+      "text": "Sabrina: Esta é outra dimensão, que{NEWLINE}criei com os meus poderes psíquicos. Se{CLEAR}eles conseguiram trazer você para cá, a{CLEAR}sua vontade é fraca demais. Se quer{CLEAR}escapar e voltar ao mundo real,{CLEAR}encontre um jeito por conta própria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#14",
+      "source_sha256": "a686bd617f5344c3f4c70268dc26657417d5da30fdc4f9928726639d0de2294b",
+      "text": "Procura a Sabrina? Ela não está no{NEWLINE}Ginásio agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#15",
+      "source_sha256": "034aab1a8117b821d8bc79445a16100ae8a4b65bb9765f66055029409cd78bcd",
+      "text": "Gabite: Gaaa-bite!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#16",
+      "source_sha256": "a9e36e3f78ea048c0cf861bd975001dc1ccc96ac9dabacd1de79383e3052a0c0",
+      "text": "Cynthia: {VAR:0103:0}, também veio desafiar{NEWLINE}o Ginásio de Saffron? Parece que a Líder{CLEAR}Sabrina não está aceitando desafios{CLEAR}agora. Faz séculos que não desafio um{CLEAR}Ginásio, e eu esperava uma boa batalha.{CLEAR}Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#17",
+      "source_sha256": "9eb748fba0494c62d5bd1b0593ee7d2b008ad2888eaa1b5a543f34652eeb9582",
+      "text": "Cynthia: Ah, já que a gente se{NEWLINE}encontrou aqui, que tal batalhar comigo{CLEAR}no lugar dela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#18",
+      "source_sha256": "fe5612ebcc6daa9c194c9ff78a1ce6e50a01a95a792c9398cff002ed720fb841",
+      "text": "Cynthia: Que ótimo! No fim, a viagem não{NEWLINE}foi em vão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#19",
+      "source_sha256": "b78150d02af8370145dad926b504e97b7c5ee41b73ab7ea816e0d6cf81d04b8e",
+      "text": "Cynthia: Pelo jeito, ainda preciso{NEWLINE}treinar muito antes da Liga Índigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#20",
+      "source_sha256": "3d79f4a9dc818baab78c357919048ce4ebe628f106e28ee58d18799941002cbc",
+      "text": "Cynthia: Aprendo tanto cada vez que a{NEWLINE}gente batalha. Este presente é para{CLEAR}agradecer pela batalha. Obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#21",
+      "source_sha256": "285ab54bc048b0bf4ae9b5cd0ccc48dac34adbe10d4636737ffede75e77bdf0e",
+      "text": "Sabrina: Posso ver... Você já é forte{NEWLINE}como Treinador, com seis Insígnias. Mas{CLEAR}o número de Insígnias não é o mesmo que{CLEAR}força de vontade.{SCROLL}Sabrina: Se a sua vontade resistir à{NEWLINE}interferência dos meus poderes{CLEAR}psíquicos, aceitarei o seu desafio.{SCROLL}Sabrina: E então? Vai conseguir resistir{NEWLINE}aos meus poderes psíquicos?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#22",
+      "source_sha256": "4ae6652291071c830c0b846e8c67941646ff6844df0ad5e90eda483a954cfe9c",
+      "text": "Sabrina: Falta confiança...? Tenho{NEWLINE}grandes esperanças na sua vontade{CLEAR}como está agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#23",
+      "source_sha256": "bf23d6f92d2721a36cf7aecd5010353cfd08a613ef9ac6527a9e242d0110769e",
+      "text": "Sabrina: Muito bem. Agora...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#24",
+      "source_sha256": "1ad1646ee7df808ab449184ba5ad635407ecaa891c4facf36033604997d7b90f",
+      "text": "Sabrina: ...sinta...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#25",
+      "source_sha256": "64416694728bd99dff35e350b05187368d30d493d63036d43d3e8c47bbc372f5",
+      "text": "Sabrina: ...o terror do{NEWLINE}poder psíquico...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#26",
+      "source_sha256": "736c90de4d9a9143877de735f381bdf51d2b782881257487339fdca3d314ba13",
+      "text": "Sabrina: Uf... Uf... Esta é outra{NEWLINE}dimensão... uf... que criei com os meus{CLEAR}poderes psíquicos... uf... Se eles{CLEAR}conseguiram trazer você... uf... para{CLEAR}cá... a sua vontade ainda não é forte{CLEAR}o bastante.{SCROLL}Sabrina: Se quer escapar e voltar ao{NEWLINE}mundo real, encontre um jeito por{CLEAR}conta própria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#27",
+      "source_sha256": "e385fd7550763a955e0135bc4ba8b300413304a39fc19632421e9032020ba92e",
+      "text": "Sai, espírito mau! Sai, espírito mau...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#28",
+      "source_sha256": "b47ec1dbc76b5c35c124b0c66fe6a02a1e8c74bd1e6dea6fd9e585e54eb9109d",
+      "text": "Os Executivos da Equipe Rocket são{NEWLINE}tão fortes. Com tão poucos de nós,{CLEAR}mal dá para segurar o Ginásio. Não há{CLEAR}como contra-atacar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#29",
+      "source_sha256": "34f7893568ca3886073bbf7d725742f3c369dbcbfd64fdbdbe7ee4395bb4fb13",
+      "text": "Cof, cof... Saí ferido da luta contra{NEWLINE}a Equipe Rocket agora há pouco...{CLEAR}Cof, cof...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#30",
+      "source_sha256": "95cac9e2683d87c2d537cace7ac8c167efc8bd5046217887c201d18aa55eb1cd",
+      "text": "Vai lá fora enfrentar a Equipe Rocket?{NEWLINE}Então é bom ter força para isso. Quer{CLEAR}que eu ajude a treinar os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#31",
+      "source_sha256": "26edc5aaf5040d5902643b54e717914fec61cf4a6d1fe6b87dbc07feebc713b2",
+      "text": "Os meus Pokémon estão todos exaustos.{NEWLINE}Ah, se eu pudesse chegar a um{CLEAR}Centro Pokémon para curá-los.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#32",
+      "source_sha256": "7e8e59bdadb139e1f3c1927bc794a4ed318d2eee13e69610fef7972af9354023",
+      "text": "Você também está se abrigando no{NEWLINE}Ginásio? Quando entrou aqui? Não me{CLEAR}lembro de ter visto você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#33",
+      "source_sha256": "ddf5a51853a7695ee91fd6291f948b1b9c4e4fb2c96592ddd0b7a4a28288c2f0",
+      "text": "De repente apareceu tanta gente da{NEWLINE}Equipe Rocket na Cidade de Saffron.{CLEAR}Quase morri de susto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#34",
+      "source_sha256": "14a5fe2a6daf5e4534218bd7e719b6364667ad02c6d797e33923fadc2409326f",
+      "text": "O ataque da Equipe Rocket ao Ginásio de{NEWLINE}Saffron parece estar diminuindo. Será{CLEAR}que vão se retirar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#35",
+      "source_sha256": "37b0f45ab1146e641b8e0c67d6754170338c0e048a8bd606f53eb7a078a0a053",
+      "text": "A Equipe Rocket quase roubou os meus{NEWLINE}Pokémon. Por sorte, corri rápido e{CLEAR}escapei para o Ginásio de Saffron.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#36",
+      "source_sha256": "b41cd8efe5741a3b6e515811fd3b5b001a4bd152a16ad0cd81001847dfe20813",
+      "text": "Poochyena: Pooo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#37",
+      "source_sha256": "f3849668131b3a967504da61ee01bec7eb97bb2304d0990fde4062d4346bd4e3",
+      "text": "Tyrogue: Ty-rog!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#38",
+      "source_sha256": "12770add9d19d5f6df9d658a2911ee952e8802a9bba833f2d6807d564023cb0d",
+      "text": "Sabrina: Com a sua vontade poderosa,{NEWLINE}você resistiu aos meus poderes{CLEAR}psíquicos. Isso me faz pensar que a{CLEAR}força de vontade, essa força da{CLEAR}mente, também pode ser um tipo de{CLEAR}poder psíquico!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#39",
+      "source_sha256": "db0bac30d0926035e630b4f9f6cb41f306c3268b971dd873937188f9ffc6faf9",
+      "text": "Sabrina: E fique também com o{NEWLINE}meu telefone.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#40",
+      "source_sha256": "c1484864792eee07ae8d46cf3d84b4ccf6f8f39583422c75b678ec0e0c48c6ba",
+      "text": "{VAR:0103:0} registrou Sabrina no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#41",
+      "source_sha256": "07a3d9de875b999f1a3dbbd0ad749e09ffc201c8017faef84ea84a093def9597",
+      "text": "Sabrina: Agora que o título da Liga é{NEWLINE}seu, a sua vontade ficou ainda mais{CLEAR}forte. Tenho muita curiosidade de saber{CLEAR}como você se sairia em batalha agora.{CLEAR}Quer batalhar comigo e me mostrar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#42",
+      "source_sha256": "bc9c9dc4f3e40f5c39cc9211fbc8d2cd303761fb9193bca002610368f63010ab",
+      "text": "Sabrina: Vou lutar com força total.{NEWLINE}Tome cuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#43",
+      "source_sha256": "fe23f44e617c7a251d3c4b3e6934f1e3f183c425911a6027529d99d7faf7be1d",
+      "text": "Sabrina: Como eu esperava de você.{NEWLINE}Faz mesmo jus ao título de mais forte{CLEAR}dos Treinadores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#44",
+      "source_sha256": "085bed3d18f3a97c0b1b63a02848137169dcb6e85b35781e0c10846cd1f80b4d",
+      "text": "{VAR:0103:0}: Como chego às Ilhas de{NEWLINE}Alto Mare?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#45",
+      "source_sha256": "e134db70aa68d3b4061b678c3d59584fa85d07f563887d5109877ac656dacf24",
+      "text": "Sabrina: O porto da Cidade de Vermilion{NEWLINE}reabriu. Vá até lá com o seu Bilhete do{CLEAR}S.S. e pegue o navio para as Ilhas de{CLEAR}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#46",
+      "source_sha256": "73559551a7c62b49ccc070b70f3c9231664a6755508d3e2b434f85b6d7965eeb",
+      "text": "Sabrina: Prefere uma Batalha Individual{NEWLINE}ou em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#47",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#48",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#49",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0523#50",
+      "source_sha256": "0724a08d63fc5124d97f9be341bf03fdcf483760c3769e1d676c3df5de098715",
+      "text": "Sabrina: Você não tem Pokémon{NEWLINE}suficientes para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2577 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 608,
+  "source_bank_sha256": "c646bc66e8f92e431360e38fc20d456ff6dbb4646db7544505899bcf2d014595",
+  "strings": [
+    {
+      "ref": "a027/0608#0",
+      "source_sha256": "e7ed917f7bb125729aa17c73f38d8782aa22326262613f768de1b5f637377426",
+      "text": "Planalto Índigo{SCROLL}O Objetivo Supremo dos Treinadores!{NEWLINE}Sede da Liga Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#1",
+      "source_sha256": "e472f0e1686e27d88a2db3676a487516fa639fa78e435787dfbe5a54dcc83176",
+      "text": "Olá. Para evitar tumulto no local{NEWLINE}durante a Liga Índigo, mantenha{CLEAR}todos os seus Pokémon nas Poké{CLEAR}Bolas, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#2",
+      "source_sha256": "c588d01a42d694e19557130d141af5ced42573fda4eb10d3af8415049aac0dff",
+      "text": "Blue: Que demora, {VAR:0103:0}. A{NEWLINE}Estrada da Vitória foi tão difícil{CLEAR}assim para você?{SCROLL}Fui o primeiro a passar pela{NEWLINE}classificatória. O título deste ano{CLEAR}é meu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#3",
+      "source_sha256": "d63fb75ceb4c5ba740f968742a989e8ca7124652b481f992b2dc1510576dd4c3",
+      "text": "Blue: Eu sabia que você passaria na{NEWLINE}classificatória. Vamos dar tudo de nós{CLEAR}nas próximas lutas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#4",
+      "source_sha256": "1f11498e92d2fe33ec2b039ccb9e10262a4ff40d0a6959efc886517e6db200f4",
+      "text": "Green: {VAR:0103:0}, como foi a{NEWLINE}classificatória? Quebrou muito{CLEAR}a cabeça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#5",
+      "source_sha256": "62e79df4077c14fa79d1d345bf47af4bd2a1e0d1b6a46606c1776d91b4ae1790",
+      "text": "Red: {VAR:0103:0}, como foi a{NEWLINE}classificatória? Fez você{CLEAR}pensar bastante?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#6",
+      "source_sha256": "fcaafcd4e34bf6d020535543ac9229cbafe1f0a35529790ec4c795f1a8a7abfd",
+      "text": "Misty: {VAR:0103:0}, Green... Sabia que{NEWLINE}vocês chegariam antes. Pelo visto, a{CLEAR}mais lenta sou eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#7",
+      "source_sha256": "9d93301611369b8118bd9b458e7ed69a4e5deb6b3e334a09a5f346cb45671cb9",
+      "text": "Misty: {VAR:0103:0}, Red... Sabia que vocês{NEWLINE}chegariam antes. Pelo visto, a mais{CLEAR}lenta sou eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#8",
+      "source_sha256": "78a8895db1741dcf834fb23ab5d5e382e0193ea0a150d4766c94f0cfd152cb87",
+      "text": "Green: Hi-hi. Misty, a minha dica ajudou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#9",
+      "source_sha256": "4a22465933a482f17dfc410371b1ec80e41ed34ebfc3ec42470002baab1856dc",
+      "text": "Red: Misty, a minha dica ajudou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#10",
+      "source_sha256": "e6c0ecf59f140c452a3386b39e95f98701c0cf27edc5e35c02127abc17da67c1",
+      "text": "Misty: É claro! Graças à sua dica,{NEWLINE}percebi o disfarce da Janine.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#11",
+      "source_sha256": "a56b17849cb8992fb1d0ddbcc999588285c90bcd1b7e2c75e54bea7694e4fead",
+      "text": "{VAR:0103:0}: Vamos continuar dando tudo de{NEWLINE}nós no torneio principal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#12",
+      "source_sha256": "e952823eeb3659d435da87e34dd7f2154437ff725d16498e52a4759ab2f6553e",
+      "text": "Misty: Isso! Falta só um passo para{NEWLINE}sermos Treinadores Ás. Vamos lá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#13",
+      "source_sha256": "36a45d4788f5a17a0777d0d4fab02fe04482a2b4f97921ac39fa7c4c5045baa8",
+      "text": "Cynthia: {VAR:0103:0}, o Planalto Índigo fica{NEWLINE}bem entre Johto e Kanto.{SCROLL}Lembra muito o Monte Coronet, lá em{NEWLINE}Sinnoh, onde nasci.{SCROLL}Pensando bem, faz muito tempo que não{NEWLINE}volto para casa. Depois desta Liga{CLEAR}Índigo, acho que vou...{SCROLL}Cynthia: Deixa para lá. Não adianta{NEWLINE}pensar nisso agora. Foco nas lutas,{CLEAR}nas lutas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#14",
+      "source_sha256": "efd64b74339c0c524fb78c357dc27d25c87da97ba183be880f5baf7025fac7bc",
+      "text": "Steven: {VAR:0103:0}, que sensação boa ter{NEWLINE}chegado até aqui.{SCROLL}Espero manter esse bom astral nas{NEWLINE}próximas lutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#15",
+      "source_sha256": "00dcce02cedccd4dc60da650de21cbdb99235de991f3d2cb3f168608e50d836f",
+      "text": "Parabéns por passar na classificatória.{NEWLINE}Ainda falta um tempo para o torneio{CLEAR}principal, então converse à vontade com{CLEAR}os outros competidores.{SCROLL}Se quiser curar os seus Pokémon, a{NEWLINE}enfermeira ao meu lado pode ajudar.{SCROLL}Quando houver 16 classificados, ou{NEWLINE}quando acabar o prazo, darei início ao{CLEAR}torneio principal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#16",
+      "source_sha256": "b8b97a02f649276fcef65e58dcf3300b1f7047165394d53b13a8382b0ea3234c",
+      "text": "Já temos 16 classificados. Está na hora{NEWLINE}de começar o torneio principal da Liga{CLEAR}Índigo deste ano.{SCROLL}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#17",
+      "source_sha256": "a41c64510e62fa8e8d221f8fab68275d8949ed6ce4fd1709c5340aa070728c74",
+      "text": "Blue: Parece que quase todo mundo{NEWLINE}chegou. Está na hora de o apresentador{CLEAR}começar o torneio principal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#18",
+      "source_sha256": "3b583daf57eea85d325be8246e1dec38d2c5ce880ccf3c59b02fef5cf640da84",
+      "text": "Green: Parece que todo mundo já{NEWLINE}chegou. A gente devia apressar o{CLEAR}apresentador para começar o{CLEAR}torneio principal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#19",
+      "source_sha256": "d2366ee65196788edd2510dbe8475dedbfd0d531665da9fd6bbb8aaf228ebc33",
+      "text": "Red: Parece que todo mundo já chegou.{NEWLINE}É bom lembrar o apresentador de{CLEAR}começar o torneio principal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#20",
+      "source_sha256": "f7e808da319eab6fc329f92209d2f52c461e3003a1454c6dc849bc20f45c0e01",
+      "text": "Cynthia: Falando em lutas, não seria bom{NEWLINE}perguntar ao apresentador quando{CLEAR}começa o torneio principal?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#21",
+      "source_sha256": "e7c95721b0c0aae9d11861cffff0b13e62a748ca9d7e5f29179130102e223d7a",
+      "text": "Steven: Só queria saber quando começa{NEWLINE}o torneio principal. Que tal perguntar{CLEAR}ao apresentador?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#22",
+      "source_sha256": "7bcb7ed43645f5602ae0b34d01100346cfbd1eb3bb09e839dee74742019e0762",
+      "text": "Misty: Falta só um passo para a nossa{NEWLINE}meta. Vamos lá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#23",
+      "source_sha256": "c5b0c966f47575c960a9f519892c3f0ea3dfa6b8b87c22e573eea91fdae077fd",
+      "text": "Misty: Mas por que o apresentador{NEWLINE}ainda não anunciou o começo? {VAR:0103:0},{CLEAR}vá apressá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#24",
+      "source_sha256": "b4343d89ce1e6e56308b48999acdedca2b928f74a85f90c5671af57888ed61d2",
+      "text": "Certo! Vou chamar os competidores{NEWLINE}agora e dar início ao torneio principal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#25",
+      "source_sha256": "08627c27395abe7909e5863701c4e5e7c0c404c85f2fae415fcb6ab17989bb50",
+      "text": "{VAR:0103:0}: Cyrus, Charon... Nunca pensei{NEWLINE}que Executivos do seu nível estariam de{CLEAR}guarda neste lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#26",
+      "source_sha256": "d8b5ba58681971da15215d96617024aa07eab685044c7f00027945d4bd7d2fa0",
+      "text": "Charon: Usei o poder de Pokémon{NEWLINE}lendários para montar todos aqueles{CLEAR}obstáculos na Estrada da Vitória, e{CLEAR}nada deteve você.{SCROLL}O chefe ficou furioso quando viu.{NEWLINE}Mandou que eu detivesse você aqui,{CLEAR}custe o que custar, sem deixar dar nem{CLEAR}mais um passo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#27",
+      "source_sha256": "49382f3b8371731a6609d59d8a7879609b09d38b2d2c14881c88e29695644a69",
+      "text": "Cyrus: Escolhi este lugar especialmente{NEWLINE}para ser o seu túmulo. Depois de{CLEAR}morrer, fique aqui quietinho vendo a{CLEAR}Equipe Rocket dominar o mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#28",
+      "source_sha256": "6cb837373c93229f1be8bb3b74a8afdbe329ba0230ae62f11b4c403d876cc166",
+      "text": "{VAR:0103:0}: Já ouvi demais a sua{NEWLINE}conversa fiada. Se são tudo isso{CLEAR}mesmo, podem vir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#29",
+      "source_sha256": "d9c212d47fc56933c549094fb9a6b06a4851ff00b78fb7c3668e0773be8d92bb",
+      "text": "Cyrus: Que tolice. Não viu a barreira{NEWLINE}espacial do Palkia no pé da montanha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#30",
+      "source_sha256": "3fbdf97ddcd66c506de15541bb764513737f1d6eb4f49f340a9417add261f211",
+      "text": "{VAR:0103:0}: Vocês montaram uma barreira{NEWLINE}espacial aqui também?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#31",
+      "source_sha256": "f384bcd7b8268fd6beae9aeb623d56ab399aa63fb3a91a4962784c7f46a9984f",
+      "text": "{VAR:0103:0}: Acham que uma barreira vai{NEWLINE}me segurar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#32",
+      "source_sha256": "c92942c68fe3b75af7129a835a9debe5769c277790f9e3f6a11ef64e8a4cf560",
+      "text": "Cyrus: Uma barreira na frente só{NEWLINE}segura. Com barreiras de todos os{CLEAR}lados, você fica sem saída.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#33",
+      "source_sha256": "108c19479d4d25e06b43a33d6d3c9ea49e594249fcd1950a51fa78bbf0f0f163",
+      "text": "{VAR:0103:0}: Quando foi que me cercaram de{NEWLINE}barreiras? Não tinha nenhuma quando{CLEAR}passei agora há pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#34",
+      "source_sha256": "90b0297b860bf66b012dad98d0a78dc1f1faf94ffd9f9d9e96f66db3f1880e87",
+      "text": "Charon: As barreiras sempre estiveram{NEWLINE}ali. O poder de reversão do Giratina só{CLEAR}as escondia.{SCROLL}Esta armadilha foi feita só para você.{NEWLINE}Eu a chamo de Caixão Invisível.{SCROLL}Deve estar adorando, não{NEWLINE}é? Ha-ha-ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#35",
+      "source_sha256": "5942314da717097a686e3ad1bc4a2439c94789618a5e64945f270cc45b2c6c5a",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, use toda a sua{NEWLINE}força e atravesse a barreira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#36",
+      "source_sha256": "934ef2101e1ab0bd3eb977adeec636e2bcbe83602c014f58d6ba225e765f26a8",
+      "text": "{VAR:0103:0}: Não está{NEWLINE}funcionando... Droga, caí{CLEAR}direitinho na armadilha deles...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#37",
+      "source_sha256": "ce60f0bc876c77bf09885ef954e628b3333e858c01c05fbeb3a4c9d2a028d460",
+      "text": "Cyrus: Enquanto você estiver aqui{NEWLINE}dentro, ninguém mais vai ameaçar a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#38",
+      "source_sha256": "ef8ab842535836e00f768334e511f44496de4c444cd659d1439775d8bf447a76",
+      "text": "Charon: Assim que os rebeldes forem{NEWLINE}eliminados um por um, a Equipe Rocket{CLEAR}reinará oficialmente sobre esta{CLEAR}região. Ha-ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#39",
+      "source_sha256": "25ae7488ba3f402b2e974133aa613b05a5cd8be6747c40773a64980283df2d6d",
+      "text": "Cyrus: Vamos à Estrada da Vitória{NEWLINE}acabar com aqueles Treinadores meio{CLEAR}mortos. Aproveite para esperar aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#40",
+      "source_sha256": "bd61d7df163dd907a56d43f3b4581e220a16a9d267c84f3a052085283f54529e",
+      "text": "Charon: Não vai demorar. Já voltamos{NEWLINE}com a cabeça dos seus amigos para lhe{CLEAR}fazer companhia. Ha-ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#41",
+      "source_sha256": "c00239d47e4da40b1ad2a557189f65836cbf61ff684b3b0ec07000cb1f926e6b",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: O meu poder... não é inferior...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#42",
+      "source_sha256": "091f4e198b3e8cbbfc6ce0d8f4f827266957f24937ae160888b1808d2e2153f6",
+      "text": "{VAR:0103:0}: Droga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#43",
+      "source_sha256": "138d83c0171bb11d27a3fea3435ffd9345bf0ab9a859508d690bb7538b8ca5f8",
+      "text": "{VAR:0103:0}: O que é que eu faço...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#44",
+      "source_sha256": "a1508faca476c62015b273616b0038ebb01fa9d4a16a09b0c8cbb33e2b3110f3",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: ...ao de nenhum{NEWLINE}Pokémon lendário...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#45",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#46",
+      "source_sha256": "5e9af5a819fa36af16bd15cf0337e6bc0ed38c927c099b29de86d149cc269082",
+      "text": "Pretendem ir atrás dos nossos amigos na{NEWLINE}Estrada da Vitória?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#47",
+      "source_sha256": "2326b2df021047021eb03787a7cd73271615c7858e2bddafc17036fece756ae3",
+      "text": "Então é melhor não darem nem mais{NEWLINE}um passo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#48",
+      "source_sha256": "3abb74b207b5c57d69dfb28f5bd7aaa4228668c33cbee05ec0370db687212f64",
+      "text": "Cyrus: Quem são esses dois?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#49",
+      "source_sha256": "119f1c689dbe00832bcbf3c8436f9977c76670b5793b55c4aa666f85d2a3c0b9",
+      "text": "Charon: Não estão nos{NEWLINE}nossos arquivos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#50",
+      "source_sha256": "ea041b164f6c67acd78e31497b3c5017a1b53b4b236a8d8f27b6dd96a7a63c8b",
+      "text": "Steven: Há quanto tempo, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#51",
+      "source_sha256": "8cb78839dabda2760448424bf342c6dee43b0ef33725839054cb5dfc070f6301",
+      "text": "Cynthia: Sentiu a nossa falta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#52",
+      "source_sha256": "57ec4780d0aab599eca767f6b5f25d42b6d86523d090c2f7443d4cc1fd7fa806",
+      "text": "{VAR:0103:0}: Steven! Cynthia! Que bom que{NEWLINE}vocês vieram!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#53",
+      "source_sha256": "f08ea352da4fc14aa5b5293161d83b5a38f29ca5dd13ff750d82dd759fa7eabf",
+      "text": "Cyrus: Steven? Cynthia? Os novos{NEWLINE}Campeões da Liga das regiões de Hoenn{CLEAR}e Sinnoh?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#54",
+      "source_sha256": "4c7f1c88e35f5b6fea4eb6130acc3b210b3c89b0aa9bde4dd99b54399b84016c",
+      "text": "Charon: Os Campeões de duas regiões{NEWLINE}aqui ao mesmo tempo não é coincidência.{CLEAR}A Liga Pokémon deve ter pedido ajuda{CLEAR}de fora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#55",
+      "source_sha256": "172c28ded864ae8eee4217461b1fb29c5c026c5eb078ad5abd7b9f2cd64773ae",
+      "text": "Cyrus: Sabe-se lá se vêm mais reforços.{NEWLINE}Primeiro vamos acabar com estes dois{CLEAR}Campeões de merda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#56",
+      "source_sha256": "5a5b87ab0a590ff9510b119f31819b575573f273dca3b1bba730b854049aa607",
+      "text": "Steven: Estão usando Pokémon{NEWLINE}lendários? Por isso a Equipe{CLEAR}Rocket teve a ousadia de atacar a{CLEAR}sede da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#57",
+      "source_sha256": "c86982053fc0a9984a55ffa37573ed02c2f906be174dfa8fcff72cf0f6c9439a",
+      "text": "Cynthia: Não me importa que Pokémon{NEWLINE}vocês usam. Como a Treinadora mais{CLEAR}forte de Sinnoh, não vou perder{CLEAR}para vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#58",
+      "source_sha256": "c5e5e918784d82666fe0af7de2ea091a70d03162fca4583a8fe68bb7e7357fce",
+      "text": "Steven: Metagross, saia na frente com{NEWLINE}Soco Projétil!{CLEAR}Cynthia: Garchomp, Ultraje com toda{CLEAR}a força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#59",
+      "source_sha256": "1a0611ce9ddc5e7e0d0db2631d92b89da1d8c316966fd1d526357b57ce8b76a5",
+      "text": "Cyrus: Palkia, Poder da Terra!{NEWLINE}Charon: Giratina, invoque o Meteoro{CLEAR}do Dragão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#60",
+      "source_sha256": "b41ee5eacaac66b24d80d4b8b9230d00de1c83da28c84d0a7e318ca8eee7760c",
+      "text": "Steven: Que força...! É a primeira{NEWLINE}vez que vejo um Pokémon superar{CLEAR}o Metagross.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#61",
+      "source_sha256": "212915b019ff620f5511292d767512f1c829e3e24140421f91892f73973e39e8",
+      "text": "Cynthia: Está conseguindo conter{NEWLINE}o Garchomp...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#62",
+      "source_sha256": "03bdd720d7ef1d814475f201a2286f11ec14155a6eff07b5993ff6ff1d61316c",
+      "text": "Cyrus: Sapos de fundo de poço. Vou{NEWLINE}mostrar a vocês o maior poder{CLEAR}deste mundo!{SCROLL}Palkia, use Laceração Espacial!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#63",
+      "source_sha256": "6ea0d8f006f314848e638c2700c1421259c5b3a4bbb7abf273e40d0c7221f929",
+      "text": "Charon: Giratina, ataque com Força{NEWLINE}das Sombras!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#64",
+      "source_sha256": "0069e146f06d274ba675ff1f441eee7384bbc8b305b6e71c1199be1e71e5e108",
+      "text": "Steven: Calma, Metagross. Você aguenta{NEWLINE}um ataque desses.{SCROLL}Junte forças e solte o{NEWLINE}Meteoro Esmagador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#65",
+      "source_sha256": "a01a6c4bc1cd078d8c4c2b292773631cb7481ecfb61a885a1807bd5b5c02f212",
+      "text": "Cynthia: Garchomp, vamos brincar de{NEWLINE}sumir também. Acerte-os com Cavar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#66",
+      "source_sha256": "c75baa8f75b11a7a7fb7272acde563c08736829c3b317f1e53ceabe563c08d37",
+      "text": "Charon: Conseguem revidar contra{NEWLINE}Pokémon lendários? Pelo visto, esses{CLEAR}Campeões têm lá os seus truques.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#67",
+      "source_sha256": "4b4313977bc291b02209f553482c7064d0a3aa7e07f713d2ffc7a98d981d8572",
+      "text": "Cyrus: Mas logo vão entender que é{NEWLINE}inútil. Continuem atacando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#68",
+      "source_sha256": "1ae9c3978ebb9a7ebe9c6a8deed536396fe4d1e9c45433cb68c1b7e6001fff99",
+      "text": "Metagross: Metaaa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#69",
+      "source_sha256": "cceee5d1235e618f315f6a51d61db4f14bce39f18da35a1e677e661a1b694de6",
+      "text": "Garchomp: Gaaar-cho...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#70",
+      "source_sha256": "b210296986c5f1d5e8521372024513f21eba118530cbc0e656ed359b9a53d969",
+      "text": "Steven: Essa não, o Metagross não vai{NEWLINE}aguentar muito mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#71",
+      "source_sha256": "4bc1c00ff63e5d57d7125fff5759ac773b7bb23e12b309f9a67f72598ae6a22f",
+      "text": "Cynthia: O Garchomp também está ficando{NEWLINE}sem forças.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#72",
+      "source_sha256": "b9b278f2604ad61ecdc07681c04255c2b5860cb7c6fe8d36c71c10cb5192cfbe",
+      "text": "Cyrus: Agora entenderam? Pokémon{NEWLINE}lendários são invencíveis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#73",
+      "source_sha256": "108c92cc0af9c0e555f8e40fce52d48a69a3f20e72e3d392878efbbc148b69bb",
+      "text": "Charon: He-he. Cadê toda aquela pose?{NEWLINE}Agora estão morrendo de medo, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#74",
+      "source_sha256": "74c7047447c55083100891e28f6412891456cc2c26bc0e7028a6b80c48c467ff",
+      "text": "Steven: Se nem o Metagross consegue,{NEWLINE}trocar por outro Pokémon{CLEAR}provavelmente não vai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#75",
+      "source_sha256": "27f25f94e97f76ca82b8551b37c59418f0cccdd941f2e77889425e533a26e975",
+      "text": "Cynthia: Garchomp, ainda dá para tentar{NEWLINE}mais um Ultraje...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#76",
+      "source_sha256": "41095c822ec035e071d6bea45c7ba6413ca46de6b8538c24d240921d44ee15b4",
+      "text": "Cyrus: Daqui a um ano, este dia marcará{NEWLINE}o aniversário da morte de vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#77",
+      "source_sha256": "be1c0021cd5dde30a4764d289defc792b1ce7f14de88306e0a63e83b0f06e141",
+      "text": "Charon: Não gastem energia. Deitem e{NEWLINE}morram de uma vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#78",
+      "source_sha256": "add40205a59cb8c461af9158b0d88b8286276a59bb87c7c000e198d985ee8b28",
+      "text": "{VAR:0103:0}: Se eu pudesse sair daqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#79",
+      "source_sha256": "2769af09535cddc6f579c9467bd3875aaab7dcca4f197104ca61df88949435fb",
+      "text": "Mewtwo: Miuuu-tchu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#80",
+      "source_sha256": "7e33f34e298e3125eed2c139e40c9d53dff995fe8615ad18977704d19c05e870",
+      "text": "Cyrus: Aquele Pokémon é...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#81",
+      "source_sha256": "f6defef8b69aae6851cadb020f0b2b68cbbd77a24d2dd998b9e5329a1d822146",
+      "text": "Charon: O Mewtwo que nós criamos?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#82",
+      "source_sha256": "4ec6efba8e8973e0f19f4bb0a01e94c3e7fb972e3d303cca4536d65de7d51666",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Ficar aqui sem saída... sem{NEWLINE}fazer nada... Isso não combina nada{CLEAR}com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#83",
+      "source_sha256": "8005f3a010f969e81b88b8500613cb990315e9c54f9f81917a1a2b405d1d81e2",
+      "text": "Steven: O Pokémon falou?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#84",
+      "source_sha256": "d55bee8e9ea60d3fc59921f96eb47183989625c90ff6f73e5c67280dedeeb7f2",
+      "text": "Cynthia: Não, é telepatia... E até nós{NEWLINE}conseguimos ouvir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#85",
+      "source_sha256": "4ccd9cd705b51d14215a52a6d8cb4fbd59a6523421b138539a7eb26e39025ea0",
+      "text": "Cyrus: Dizem que esse Mewtwo foi{NEWLINE}desenvolvido especialmente para{CLEAR}a batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#86",
+      "source_sha256": "3ebc98621753ff6947bf193a573f626f217550bbbcd7d1d3085952e678f4b250",
+      "text": "Charon: Isso mesmo. Pode ser artificial,{NEWLINE}mas é tão forte quanto qualquer{CLEAR}Pokémon lendário.{SCROLL}Se pudéssemos capturá-lo aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#87",
+      "source_sha256": "4b2e5bcdee09ec068fafb11edea0ce76e00903f86166922877b510087c10221b",
+      "text": "{VAR:0103:0}: Ei, Mewtwo! Não consigo sair{NEWLINE}da barreira espacial do Palkia. Você{CLEAR}pode me ajudar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#88",
+      "source_sha256": "487f476f3b368ab1473a65fa5b15ea48dd221392a827959b2c2f049867dadd9f",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Mesmo que eu seja... um{NEWLINE}Pokémon artificial...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#89",
+      "source_sha256": "981ac5f25c79e97516842079277ac38bcb8ec515134e09b1cc2aad7a4f027306",
+      "text": "Mewtwo rompeu a barreira espacial!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#90",
+      "source_sha256": "f29a68399eb3a17c2d68644a62bf235b62e180d4644297b8da28ae9fa1e77700",
+      "text": "{VAR:0103:0}: Valeu, Mewtwo! Aquela{NEWLINE}barreira irritante finalmente sumiu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#91",
+      "source_sha256": "cbc729d07121ae57e0955e87190e6d88f7e165c529cc96e6ad49a70c812df36c",
+      "text": "Cyrus: Impossível!!?? Um único Pokémon{NEWLINE}rompeu a barreira criada pelo Palkia?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#92",
+      "source_sha256": "1451cb22ad1932754149ec8198049f16f8e1460f451a3945ed028a6c57980d8a",
+      "text": "Charon: Aquele idiota morto do{NEWLINE}Fuji... Até que a pesquisa dele não{CLEAR}era nada má.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#93",
+      "source_sha256": "d3df71448391036cebe82b8ca5bc0af2e090807c1288b95df66ba655a3d52fc7",
+      "text": "{VAR:0103:0}: Steven, Cynthia, descansem.{NEWLINE}Eu cuido destes dois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#94",
+      "source_sha256": "838208c4fc53ea2b507bff6c22de963240c33301677f2b191734ed8b3f36a8e7",
+      "text": "Steven: Os Pokémon deles são muito{NEWLINE}fortes. Tem certeza de que quer{CLEAR}encarar os dois por sua conta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#95",
+      "source_sha256": "fca3df1d2a8c495170b644a6a02fb283fcea81a254cf4c1dbe7e3bb23c93a8fd",
+      "text": "Cynthia: O Garchomp e o Metagross{NEWLINE}não estão feridos com gravidade. Se{CLEAR}nos der um tempo para curá-los,{CLEAR}podemos ajudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#96",
+      "source_sha256": "f3ace4f57a258f19ee0f45b7c6ce26d40006e203cd63fcc15d9c93799bd11c66",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Não precisam interferir. Deixem{NEWLINE}estes dois Rockets conosco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#97",
+      "source_sha256": "812b0289432a8e413204cc104380cce56161fe0cefb051f9fa98b1c89392be25",
+      "text": "{VAR:0103:0}: He, Mewtwo. Nunca imaginei que{NEWLINE}um dia lutaria ao seu lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#98",
+      "source_sha256": "990982c2ccc5b726c41dee4a0715724d1ad628a087bc4d3273b67f4437210342",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Nem eu... esperava que este{NEWLINE}dia chegasse.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#99",
+      "source_sha256": "ea2f98b36ee0dc333db8eb07fa924b343226a3be655caf2b642a01bcacde0579",
+      "text": "Cyrus: Humpf. Só muda a ordem das{NEWLINE}mortes. Se fazem tanta questão de{CLEAR}morrer, eu realizo o desejo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#100",
+      "source_sha256": "ee5dd8738737fb42085d9755d5df17d1a15cbb575852584030087a8c60d9f09e",
+      "text": "Charon: Quero o Mewtwo vivo! Ele vai{NEWLINE}fazer parte das minhas forças!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#101",
+      "source_sha256": "4a0eafc0144f2d06c4b089744d22bceeb3cfd243d5a941e74d6c3b26c6d91525",
+      "text": "Cyrus: Chega, Charon. O Palkia e o{NEWLINE}Giratina estão sem forças. Não temos{CLEAR}como vencer esta batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#102",
+      "source_sha256": "a293b7fdad67105ba3670305647bec50f9ce98265df51dada860ada86510a98d",
+      "text": "Charon: Aaargh!!! Faltou tão pouco{NEWLINE}para acabarmos com os Campeões de{CLEAR}três regiões!{SCROLL}É tudo culpa daquela praga que o{NEWLINE}velhote do Fuji deixou para trás!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#103",
+      "source_sha256": "66e5506ce84d01d0304783c0398e4fed5c74b430948fbca9a10412f1a9c01458",
+      "text": "Cyrus: Temos uma missão mais{NEWLINE}importante: proteger o prédio da sede.{CLEAR}Não podemos cair aqui. Recuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#104",
+      "source_sha256": "cff4a77bf7a38cc9adfff2d01cb2c749c4da8c132bf0b38367e403606ce0d57c",
+      "text": "Charon: Tsc. Vocês me pagam!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#105",
+      "source_sha256": "448a0b14373d1c2534e0b876f19e5990737afd84ff0c272dc91d1684327160b4",
+      "text": "Cynthia: Estávamos perdendo feio. Foi{NEWLINE}graças à sua chegada, Mewtwo, que{CLEAR}todos nós saímos do perigo.{SCROLL}Obrigada, Mewtwo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#106",
+      "source_sha256": "63a6efa8d3542bac7960157de3c8099fce70bb79ab430a9d7b686e4bd26da9db",
+      "text": "Steven: Meu professor de Kanto me{NEWLINE}contou por telefone sobre o Pokémon da{CLEAR}Caverna de Cerulean.{SCROLL}Agora que o vi, você é ainda mais{NEWLINE}incrível do que eu imaginava.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#107",
+      "source_sha256": "aec3bfd0250385c7399f044fe37b1fc324c68b9c1d3e286364febb08aa59292f",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: O seu Metagross e o seu{NEWLINE}Garchomp... chegaram ao limite do corpo{CLEAR}naquela batalha.{SCROLL}Pela saúde deles... deixem que{NEWLINE}descansem bem antes de lutar de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#108",
+      "source_sha256": "8afddac91f85a9433ee11f1baca477c2442cebe7f91e411553ad9fca7a44e990",
+      "text": "Steven: Certo. Vou dar muitas{NEWLINE}frutas ao Metagross para ele{CLEAR}recuperar as forças.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#109",
+      "source_sha256": "8169e328a71796d7ecb77996a68823e8fb99e0016df6995f2889e1936bc979ab",
+      "text": "Cynthia: Uhum. Eu também trouxe as{NEWLINE}barrinhas de energia favoritas do{CLEAR}Garchomp. Vão vir bem a calhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#110",
+      "source_sha256": "da92bb34bff2147b6a3dcfa631ad1a13b034ec09a1d63e767797149dd61e4cf1",
+      "text": "{VAR:0103:0}: Mewtwo, o que traz você aqui?{NEWLINE}Veio só para nos salvar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#111",
+      "source_sha256": "2f37c4b4f020888cb39276562a128b6023f47ee6b203c7d313a717ffab80d47a",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Não se iluda. Só tenho{NEWLINE}uma velha conta a acertar com a{CLEAR}Equipe Rocket.{SCROLL}Encontrar vocês aqui foi mero acaso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#112",
+      "source_sha256": "9b23ee93ec816e6ca5980aefa36289d887f8e4784358e0ec28f8df06f9cd6609",
+      "text": "{VAR:0103:0}: Se nós dois estamos atrás da{NEWLINE}Equipe Rocket, vamos lutar juntos!{SCROLL}Acho que a força de um faria bem ao{NEWLINE}outro, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#113",
+      "source_sha256": "07f21873fcdc4c6e335e3f3ce31bfe70ca341a4cf241ad87b3564023e29e63c5",
+      "text": "Mewtwo: Miuuu-tchu!{SCROLL}Mewtwo: Muito bem. Com você... deve ser{NEWLINE}bem mais fácil.{SCROLL}Depois de organizar a sua equipe...{NEWLINE}venha me encontrar aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#114",
+      "source_sha256": "eed9b6c08795cd45e254e52545ed204a3bc8515f35068f72789533f999bb1320",
+      "text": "{VAR:0103:0}: Steven, Cynthia, a sede da{NEWLINE}Liga está bem na nossa frente. Preciso{CLEAR}ir logo.{SCROLL}Curem os seus Pokémon aqui primeiro.{NEWLINE}Quando o Metagross e o Garchomp{CLEAR}estiverem recuperados, venham me{CLEAR}dar reforço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#115",
+      "source_sha256": "004a3f5532446b218d1fde07b1b1e383080c91a4bd90ddf93a100695cc96ca90",
+      "text": "Steven: Pode ir na frente. Vamos{NEWLINE}alcançar você assim que der.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#116",
+      "source_sha256": "c4c4740666cdcd6fa2216d15f01d697db8152a233eaf537ba125ed865f5c54d2",
+      "text": "Cynthia: Cuidado para não cair em outra{NEWLINE}armadilha da Equipe Rocket, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#117",
+      "source_sha256": "8b0f0cfaef737f676b64cf6b4dee14ca0fe1e514fed751879deb674f9fdd7c2c",
+      "text": "{VAR:0103:0}: Certo. Então vou indo{NEWLINE}na frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#118",
+      "source_sha256": "a58e0c14b482e54f9025ae7c528b85854545ea223ee3599d846445176fa00147",
+      "text": "Steven: Pode ir na frente, {VAR:0103:0}.{NEWLINE}Vamos alcançar você assim que der.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#119",
+      "source_sha256": "d0ccb3a779bec39e7a6bd66fd687b61acd21e1563d911712ba687d32deb5f460",
+      "text": "Cynthia: Cuidado, {VAR:0103:0}. Não vá{NEWLINE}cair em outra armadilha da Equipe{CLEAR}Rocket, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#120",
+      "source_sha256": "78c98e334467fa47166213a48a157550aaf733538450953f83f0a0264592e230",
+      "text": "Adicionar Mewtwo à sua equipe?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#121",
+      "source_sha256": "3eed34ea9ff97804b75e71a5619425b61d3400dbd372ba7f698d0db31ea8d2db",
+      "text": "A sua equipe está cheia. Não há lugar{NEWLINE}para Mewtwo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#122",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#123",
+      "source_sha256": "7d21f48868248a673686d4b7b8a9f7cc7e4cefd9543bd83a86c15e4135f982ad",
+      "text": "Mewtwo entrou para a equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#124",
+      "source_sha256": "02206bc16c4d3dd24254cd0f928ffa71090ddfee522ddd87815347967ae47b81",
+      "text": "Dar um apelido a Mewtwo? {VAR:0200:0}{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#125",
+      "source_sha256": "3ea95d86ce47b21549346312deeccaf4fc00aba40daa854600f3e22fafa61123",
+      "text": "{VAR:0103:0}: Cynthia, faz mesmo{NEWLINE}muito tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#126",
+      "source_sha256": "f2a8d40ce3f71b640be298a5b5387a2883b1c9645a7fb27679bb8fce9ec94330",
+      "text": "Cynthia: Faz mesmo. Já são três anos{NEWLINE}desde que nos despedimos naquela{CLEAR}Liga Índigo.{SCROLL}E você não foi me visitar em Sinnoh{NEWLINE}nenhuma vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#127",
+      "source_sha256": "417dc70bf844d43e3e97e175611e4ff32e6a1dccc79677a5ce9cfe0c0cb54199",
+      "text": "{VAR:0103:0}: A Equipe Rocket de Kanto{NEWLINE}e de Johto nunca foi eliminada,{CLEAR}então não achei tempo para visitar{CLEAR}outras regiões.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#128",
+      "source_sha256": "5b7dde93f1f888bcf9697ed3182236b59707e472430add66a575071d6e1e4176",
+      "text": "Cynthia: Enquanto você estava em ação,{NEWLINE}eu também não fiquei parada.{SCROLL}Sinnoh criou a própria Liga Pokémon,{NEWLINE}inspirada na de Kanto.{SCROLL}Segui os seus passos e me esforcei{NEWLINE}para também ser Campeã da Liga da{CLEAR}nossa região.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#129",
+      "source_sha256": "1b8cb1040e00f2df646bdaaa613bf4fab8af23fa4297dfd809e7210e8dd98093",
+      "text": "{VAR:0103:0}: Que conquista incrível.{NEWLINE}Parabéns, Cynthia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#130",
+      "source_sha256": "c720c3d42aa72b0aaed2644c19631119fa6ed1879d3fb353aacc5a3dc34ebba3",
+      "text": "Cynthia: Sempre pensei que, se eu{NEWLINE}também chegasse a Campeã da Liga,{CLEAR}entenderia como você se sente.{SCROLL}Entenderia um pouco melhor a pessoa{NEWLINE}com o título de Campeão de quem sempre{CLEAR}senti saudade e que sempre admirei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#131",
+      "source_sha256": "1562aa54f19f79971d412ac5f61d69bae78092328b6790c7786166cc919df2ea",
+      "text": "{VAR:0103:0}: Cynthia...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#132",
+      "source_sha256": "e8da6004d9ecfacd5873c46ec0a0ca27824d83445d73379b84b56d3ce7e3379e",
+      "text": "Cynthia: Quando viajamos juntos,{NEWLINE}a sua determinação e a sua garra{CLEAR}me encantaram.{SCROLL}Todos estes anos, no caminho até o{NEWLINE}título, a sua história me deu coragem.{SCROLL}Às vezes eu até me pegava escrevendo o{NEWLINE}seu nome sem perceber...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#133",
+      "source_sha256": "130d22d17dcec17268d2fe875a987cd75f8c6bca354b12448bccc930428c3306",
+      "text": "Cynthia: Quando chegou o pedido de{NEWLINE}ajuda do Presidente Goodshow, fiquei{CLEAR}preocupada e feliz ao mesmo tempo.{SCROLL}Preocupada com a segurança de Kanto e{NEWLINE}de Johto...{SCROLL}...e feliz porque enfim veria a pessoa de{NEWLINE}quem sinto saudade dia e noite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#134",
+      "source_sha256": "6f47b2db785eaf122a3cb43977f1baed48968b71d85bdd7522216fc88871b67f",
+      "text": "{VAR:0103:0}: Para falar a verdade,{NEWLINE}também senti muito a sua falta nestes{CLEAR}três anos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#135",
+      "source_sha256": "195497d0526aca94c5bd6d25fab77b88d1a8c9e1832ca765b108af361a243fbb",
+      "text": "Cynthia: O que sinto por você talvez{NEWLINE}seja mais do que saudade...{SCROLL}É que... eu gosto de você!{SCROLL}Agora que nos reencontramos, não{NEWLINE}consigo mais guardar isso.{SCROLL}Só não sei... você... você gosta de mim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#136",
+      "source_sha256": "ac81fbc2005d2f4805a66a0fb3cc6f3af8be87bf29b31fb43455516bf0bb3212",
+      "text": "{VAR:0103:0}: Gosto, Cynthia. Eu também{NEWLINE}gosto de você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#137",
+      "source_sha256": "88821db9d92ee9f057a0f6d949bc40f5a32ad271c86bcc75b9d2f34e40956a61",
+      "text": "Cynthia: Que dia maravilhoso... Espero{NEWLINE}que possamos ficar juntos para sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#138",
+      "source_sha256": "5dd58f468934995374211dd26b522ba88702a7d151f95798b5d7428aefd4c9e9",
+      "text": "{VAR:0103:0}: Sim. Vou derrotar a Equipe{NEWLINE}Rocket e proteger o nosso futuro{CLEAR}juntos, Cynthia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#139",
+      "source_sha256": "bccb0141c842cdf854c640cd04b7c2d8d61a09ae5555747bafc6884a6d8d4637",
+      "text": "Cynthia: Falou bonito. É bem o que eu{NEWLINE}esperava de quem ganhou o meu coração.{SCROLL}Assim que eu curar os meus Pokémon, vou{NEWLINE}ajudar você. Vamos derrotar a Equipe{CLEAR}Rocket juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#140",
+      "source_sha256": "96ac7aca52a0e28d2f7d1efbe21feb280f2f35bdb8a36ae5f0a2f7fc5eac52ac",
+      "text": "{VAR:0103:0}: Steven, faz mesmo{NEWLINE}muito tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#141",
+      "source_sha256": "2893e70fffffc47bd22efde2f75d83bfe7410d3f20b1eafbd04386f44ded3944",
+      "text": "Steven: Faz mesmo. Já são três anos{NEWLINE}desde que nos despedimos naquela{CLEAR}Liga Índigo.{SCROLL}Também nunca achei tempo para voltar e{NEWLINE}fazer uma visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#142",
+      "source_sha256": "c635c64fbd04d37e4742a42f250a95822862e0ebdf717c26ceddb822b9544128",
+      "text": "{VAR:0103:0}: Soube que Hoenn criou uma{NEWLINE}nova Liga Pokémon. Você devia estar{CLEAR}ocupado com isso, não?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#143",
+      "source_sha256": "2e72634ffdec2aa6b0aba2332561827fc914834aa8f0aa5005e2362ec8ff9716",
+      "text": "Steven: Isso mesmo. Todos os{NEWLINE}Treinadores de Hoenn concordaram que o{CLEAR}modelo da Liga Pokémon é excelente.{SCROLL}Então, a partir da administração{NEWLINE}unificada que já tínhamos, foi fundada{CLEAR}uma nova Liga Pokémon.{SCROLL}Eu também segui os seus passos, passei{NEWLINE}por uma série de provas de batalha e{CLEAR}virei o Campeão da Liga da nossa região.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#144",
+      "source_sha256": "357af8f1fe0a7c1c7568937e55f1947602a6abba7bde8d57fcf4b6d920fddb72",
+      "text": "{VAR:0103:0}: Que conquista incrível.{NEWLINE}Parabéns, Steven.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#145",
+      "source_sha256": "b764b83bd52da86c248e5dd5e8583740bffec228f2a378f47f64baf086029513",
+      "text": "Steven: Eu quis ser Campeão da Liga em{NEWLINE}parte pela honra.{SCROLL}Mas havia outro motivo: queria entender{NEWLINE}como você se sente.{SCROLL}Entender melhor a pessoa com o título{NEWLINE}de Campeão de quem sempre senti{CLEAR}saudade e que sempre admirei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#146",
+      "source_sha256": "207a4f9f4095beb2ac1f998f5129b116b27519b4f8ce4d93481d8cf8d1509e5f",
+      "text": "{VAR:0103:0}: Steven...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#147",
+      "source_sha256": "9f80757f7356eb3614042028a98313942bb4669bd053e0417dd8fca2f66aa661",
+      "text": "Steven: Quando viajamos juntos,{NEWLINE}a sua determinação e a sua garra{CLEAR}me encantaram.{SCROLL}Todos estes anos, no caminho até o{NEWLINE}título, a sua história me deu coragem.{SCROLL}Às vezes eu até me pegava gravando o{NEWLINE}seu nome nas minhas pedras favoritas{CLEAR}sem perceber...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#148",
+      "source_sha256": "ec5209a767d7aae4f1fb527634e4414697f4f11b6acba097409c8f3c99c11b84",
+      "text": "Steven: Quando chegou o pedido de{NEWLINE}ajuda do Presidente Goodshow, fiquei{CLEAR}preocupado e feliz ao mesmo tempo.{SCROLL}Preocupado com a segurança de Kanto e{NEWLINE}de Johto...{SCROLL}...e feliz porque enfim veria a pessoa de{NEWLINE}quem sinto saudade dia e noite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#149",
+      "source_sha256": "6f47b2db785eaf122a3cb43977f1baed48968b71d85bdd7522216fc88871b67f",
+      "text": "{VAR:0103:0}: Para falar a verdade,{NEWLINE}também senti muito a sua falta nestes{CLEAR}três anos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#150",
+      "source_sha256": "87ceb695adb0c0ec4185dc2337ce7fccc4192e762766131f49a5861761befd11",
+      "text": "Steven: O que sinto por você talvez{NEWLINE}seja mais do que saudade...{SCROLL}É que... eu gosto de você!{SCROLL}Agora que nos reencontramos, não{NEWLINE}consigo mais guardar isso.{SCROLL}Só não sei... você... você gosta de mim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#151",
+      "source_sha256": "477bfd2c018116f495d99416b3510f227af5aca91d2a10b70f8a363ec16934db",
+      "text": "{VAR:0103:0}: Gosto, Steven. Eu também{NEWLINE}gosto de você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#152",
+      "source_sha256": "271e61ca1efc85e80225d4c5fe874f64647da452443af714aeebeb35736a05a7",
+      "text": "Steven: Que dia maravilhoso... Espero{NEWLINE}que possamos ficar juntos para sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#153",
+      "source_sha256": "0e6fcec2bcc628b768014516018ffa5834808a637e0bbc7e2cfe69417873101e",
+      "text": "{VAR:0103:0}: Sim. Vou derrotar a Equipe{NEWLINE}Rocket e proteger o nosso futuro{CLEAR}juntos, Steven!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#154",
+      "source_sha256": "90c41496be3d986fc9373248ecbb95abbe0bb32d66935c39c44dc90c5b310032",
+      "text": "Steven: Falou bonito. É bem o que eu{NEWLINE}esperava de quem ganhou o meu coração.{SCROLL}Assim que eu curar os meus Pokémon, vou{NEWLINE}ajudar você. Vamos derrotar a Equipe{CLEAR}Rocket juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#155",
+      "source_sha256": "359925666e64725a542725df74bd597167bf3ae458d2e981fa347967deefbf83",
+      "text": "Steven: {VAR:0103:0}, assim que eu curar os{NEWLINE}meus Pokémon, vou ajudar você. Vamos{CLEAR}derrotar a Equipe Rocket juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#156",
+      "source_sha256": "bfb1d2a17f5f77a90d93c4552659be0dc68b8908c3eac1aaefef89691d23958f",
+      "text": "Cynthia: {VAR:0103:0}, assim que eu curar os{NEWLINE}meus Pokémon, vou ajudar você. Vamos{CLEAR}derrotar a Equipe Rocket juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#157",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#158",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#159",
+      "source_sha256": "c4c276d3cbb595cab076b9eaea79ac2f29b65d60ba1d33b81d2da10b0e5e8da5",
+      "text": "É o que se espera do Steven, sempre de{NEWLINE}cabeça fria! Mesmo na crise, ele{CLEAR}calculou cada possibilidade.{SCROLL}Será que essa conta tão precisa vai lhe{NEWLINE}dar a vitória?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#160",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#161",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#162",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#163",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#164",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#165",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#166",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#167",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#168",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#169",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#170",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#171",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#172",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#173",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#174",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#175",
+      "source_sha256": "8f2e02b307670cc38e285c4251117bb132b49fb4ef58615fde8b0b5f5ea770cb",
+      "text": "Blue: E se alguém derrotar toda a Elite{NEWLINE}dos Quatro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#176",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#177",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#178",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#179",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#180",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#181",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#182",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#183",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#184",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#185",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#186",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#187",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#188",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#189",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#190",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#191",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#192",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#193",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#194",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#195",
+      "source_sha256": "d5ebdc1cfacb225c5b3cb83354ca2f5a0a135a4bd483343f97a7185181c5b8da",
+      "text": "Você passou na classificatória. Siga em{NEWLINE}frente, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#196",
+      "source_sha256": "c766887c05a7df615a6883db26d7441503aa8f52eb7cdfbf04ed2a9df942212d",
+      "text": "Este é o Planalto Índigo, onde fica a{NEWLINE}sede da Liga Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#197",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu--sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#198",
+      "source_sha256": "4947d44a21e414f7a175ba68c7fd845bdac869bde1aba327aa5658945f4cebce",
+      "text": "Quer que eu cure os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#199",
+      "source_sha256": "33627685d187bb89f1bbc762f60aa7d621328d1f3076cc94b3426daefc33d378",
+      "text": "Seus Pokémon estão{NEWLINE}totalmente recuperados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#200",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#201",
+      "source_sha256": "5a2a420ab41d5818778aeb229ce779f1ce855ecd416be1f091b1738393a6218d",
+      "text": "Garchomp: Gar-chom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#202",
+      "source_sha256": "95e7017701c96bf6f3170931ca8ed8182339c96df9ffb0cbcb95665ff0335e9d",
+      "text": "Karen: Humpf. Você ainda está longe de{NEWLINE}poder nos desafiar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#203",
+      "source_sha256": "873a4d70afa148ade98f324b84fd9788fab3966782838eaf1b1f10b82b9c614f",
+      "text": "Will: Se não tem nada para fazer aqui,{NEWLINE}suma. Não temos tempo para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#204",
+      "source_sha256": "bee298d7dd08e6376b8574ddbc0746055a6eae33285a9a84dd7aad644a76ce52",
+      "text": "Goh: Deve ter Pokémon raro aqui no{NEWLINE}Planalto Índigo. Vou pegar um monte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#205",
+      "source_sha256": "b94402402b87ad4210077b5faff3baa14edb4d13aca6d3b0093650e2241872e9",
+      "text": "Norman: Antes de o torneio principal{NEWLINE}começar, quero ficar um pouco a sós. Me{CLEAR}deixe em paz, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#206",
+      "source_sha256": "1ec3e888c53b118dfc801371356c974556ffec0228e6f66aa38e4e0bd9f78da4",
+      "text": "Tamao: Esta humilde donzela tem muita{NEWLINE}sorte de ter vindo até aqui. Estou{CLEAR}muito emocionada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#207",
+      "source_sha256": "a1a357ed588c9d748975f17981f632ccce8d1a99602552fb60abf4ce3cb46eda",
+      "text": "Eusine: Nem aqui no Planalto Índigo,{NEWLINE}onde quase ninguém pisa, há pistas de{CLEAR}como quebrar o selo do Suicune.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#208",
+      "source_sha256": "d609515871a42410a3665a996e09addb97e057ff0a151db8eaab75047549f8ff",
+      "text": "Estudei técnicas do tipo Lutador com o{NEWLINE}Mestre Ma Baoguo, em Kanto, e com o{CLEAR}Chuck, o Líder de Ginásio em Johto.{SCROLL}Meu treino enfim deu resultado, e{NEWLINE}cheguei ao torneio principal da{CLEAR}Liga Índigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#209",
+      "source_sha256": "b3163fdea245fa99e26d553f0374c4e4b017bf2b6e08e640f33ac07cdee968e7",
+      "text": "Yuri: Os competidores do torneio{NEWLINE}principal parecem todos fortes. Não{CLEAR}posso baixar a guarda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#210",
+      "source_sha256": "6fb719ec41110de3867ea633f700fcfe9312ba56e6aca5277437f2134a1a36ee",
+      "text": "Virei Treinador Ás no ano passado.{NEWLINE}Vencer vocês, novatos, vai ser moleza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#211",
+      "source_sha256": "f7c5667c93a7246b870226ead636c42a3ae8db6c9736522110856b3530034517",
+      "text": "Escolhi a dedo cada um dos meus{NEWLINE}Pokémon. Eles vão varrer o chão{CLEAR}com vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#212",
+      "source_sha256": "a635fab34320b64387ea58d7364f7df3ee9217e58d5b086cd60f07d1493a2aae",
+      "text": "Starmie: Sta-mi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0608#213",
+      "source_sha256": "056189af61bbc5e93b037a3e491650a81b3725c55186f8fd68507852b7948951",
+      "text": "Metagross: Meta-gro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

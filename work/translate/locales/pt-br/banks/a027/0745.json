@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 745,
+  "source_bank_sha256": "c4f9baf3296918da7ff1529840026eef70b3858977b9b481d2a7fcdf9c94f906",
+  "strings": [
+    {
+      "ref": "a027/0745#0",
+      "source_sha256": "763d0e701d305b1bd51bdad7d70ee0bb947af8bd5e0736316af43b6face4a727",
+      "text": "{VAR:FF00:1}NOTÍCIAS DA PRAÇA{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#1",
+      "source_sha256": "8b6ff498515bcc2ffdefa4f7b2efbe5edfcf8ba146e99308bc72024b52349ba0",
+      "text": "HORA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#2",
+      "source_sha256": "2e008a0762a7d4992886f7c8ae955240ba93902ffd3a79305db1773430e4f2d9",
+      "text": "PESSOAS NA{NEWLINE}PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#3",
+      "source_sha256": "38681447bd5d8f77942641ad78d1096b2f241924d34a22d8a4c055f3222bd8d1",
+      "text": "ÚLTIMAS MANCHETES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#4",
+      "source_sha256": "6360ebe11d699b6a7f8a4b4b01e2b97208808c78442e9909c710dc87e81d4fd4",
+      "text": "Modelo de tópico {VAR:FF00:1}{VAR:0103:0} {VAR:FF00:0}em {VAR:FF00:2}{VAR:0300:1}{VAR:FF00:0}  {VAR:FF00:1}{VAR:0103:0} {VAR:0103:0} {VAR:0103:0}{VAR:FF00:0} estão jogando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#5",
+      "source_sha256": "67a2b8a0c3bfe3b39f679f9d3f3208af542291856e27d1c7f3e4cd73371353fc",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} procura participantes... Ainda há vaga para mais {VAR:FF00:1}{VAR:0132:2}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#6",
+      "source_sha256": "27332ec789a1c0d2bff2642f0dcb647f8ead707ca7cea74817ac13be9a9a7859",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0}, {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} e {VAR:FF00:5}{VAR:0103:4}{VAR:FF00:0} estão jogando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#7",
+      "source_sha256": "bb49b7943d6292e7f42ce8ba39287482a45f3e6044e7fe7557a7e421b29ee613",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} e {VAR:FF00:3}{VAR:0103:1}{VAR:FF00:0} estão conversando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#8",
+      "source_sha256": "7ff3defbe62ca3acdec51d2cc908b713fd3c3bc01d4af1c017556b526279a829",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} deu a {VAR:FF00:3}{VAR:0103:1}{VAR:FF00:0} um {VAR:FF00:1}{VAR:0302:2}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#9",
+      "source_sha256": "f8659128068454cae42b0fc10b80abecc2a824e047ffb3a255b05f5da7f4efd6",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} entrou... Ainda há vaga para mais {VAR:FF00:1}{VAR:0132:2}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#10",
+      "source_sha256": "490875d85eea9b38278d61000718a19688ab6ea9806f1ac25802797b5a9f87f3",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:4}{VAR:0103:2}{VAR:FF00:0} e {VAR:FF00:5}{VAR:0103:3}{VAR:FF00:0} estão vendo {VAR:FF00:1}{VAR:0300:4}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#11",
+      "source_sha256": "990a6c2555d55f2f9eb15f1558cacc41ecebb187634177f201df9d4257f0ef9d",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:1}{VAR:FF00:0} e {VAR:FF00:4}{VAR:0103:2}{VAR:FF00:0} estão vendo {VAR:FF00:1}{VAR:0300:3}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#12",
+      "source_sha256": "3c59d507f15ef80dc83260908ba9e1579e74eef39880b237332911e83ac385e3",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} e {VAR:FF00:3}{VAR:0103:1}{VAR:FF00:0} estão vendo {VAR:FF00:1}{VAR:0300:2}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#13",
+      "source_sha256": "5a28f5ddd6f661b22eb8f1469fb4a25cb8e9b6241d60bd0804384e8859d62403",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} está vendo {VAR:FF00:1}{VAR:0300:1}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#14",
+      "source_sha256": "5a28f5ddd6f661b22eb8f1469fb4a25cb8e9b6241d60bd0804384e8859d62403",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} está vendo {VAR:FF00:1}{VAR:0300:1}{VAR:FF00:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#15",
+      "source_sha256": "e694cc15519c407a566c36658a1854d915219775e857dfd4287245708409ccac",
+      "text": "Logo começará {VAR:FF00:1}{VAR:0301:0}{VAR:FF00:0}{NEWLINE}na Praça Wi-Fi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#16",
+      "source_sha256": "e694cc15519c407a566c36658a1854d915219775e857dfd4287245708409ccac",
+      "text": "Logo começará {VAR:FF00:1}{VAR:0301:0}{VAR:FF00:0}{NEWLINE}na Praça Wi-Fi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#17",
+      "source_sha256": "c36dc8a9ff306c4ca33c3f0e555f817fba0cec37b0b6dbc8a0e01c5652178bd3",
+      "text": "A Praça Wi-Fi fechará em breve.{NEWLINE}Esperamos sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#18",
+      "source_sha256": "2ba602151b8841d4551eff8c6fa5eb005531b3207f9398ba93b80fd7f79e8c61",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} e {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} estão jogando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#19",
+      "source_sha256": "bd12463ed543453d7184fab98a01253b4aaf42d2980f76603d1b0fcfca85e7b7",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} e {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} estão jogando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#20",
+      "source_sha256": "e694cc15519c407a566c36658a1854d915219775e857dfd4287245708409ccac",
+      "text": "Logo começará {VAR:FF00:1}{VAR:0301:0}{VAR:FF00:0}{NEWLINE}na Praça Wi-Fi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#21",
+      "source_sha256": "bf4da49e3c8e81be2de43a4e6c30e1fedf901a7698b28eb5ccb76ae53a82f0f1",
+      "text": "{VAR:FF00:1}Uma visita muito especial{VAR:FF00:0} parece estar aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#22",
+      "source_sha256": "fff0df6390e5ffa4c57a2e3cd8875e00949ed350d962e51a0eb86f8cfbc7b05d",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} venceu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#23",
+      "source_sha256": "7253345b56ed14b1d4deca7e91a12063ce2fa317e020d6c34462259221481d63",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0}, {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} e {VAR:FF00:5}{VAR:0103:4}{VAR:FF00:0} parecem ter estourado 10 ou mais balões...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#24",
+      "source_sha256": "3c0e0b6c4120e28d24586de49f2e0d5238ed0ff294a58447488b10ef759b7953",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} e {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} venceram...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#25",
+      "source_sha256": "005b1c64d0c14e0223372b2749e4b623541e276d07e59f49ab654f132c102263",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} e {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} venceram...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#26",
+      "source_sha256": "1a4e517cf5c4f63220bd7f4c53871d0c92c7481d1749fd0b78b5fbfc4ab5d182",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0}, {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} e {VAR:FF00:5}{VAR:0103:4}{VAR:FF00:0} venceram...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#27",
+      "source_sha256": "b02f1b6c5f36027fd48c681e1f7fa0fc7fe22d6f23a6dd8d160c7ee9cede7783",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0} e {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} parecem ter estourado 10 ou mais balões...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0745#28",
+      "source_sha256": "b88bf18ce75d474de23ab9141ad4f235d0656b5bc9ff1b321cdc2ef895f9224c",
+      "text": "{VAR:FF00:1}{VAR:0300:0}{VAR:FF00:0}: {VAR:FF00:2}{VAR:0103:1}{VAR:FF00:0}, {VAR:FF00:3}{VAR:0103:2}{VAR:FF00:0} e {VAR:FF00:4}{VAR:0103:3}{VAR:FF00:0} parecem ter estourado 10 ou mais balões...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 200,
+  "source_bank_sha256": "e27ea2b17616309f1b9feb62307e92c92b497dafffcb9ae0104cc4205c8c6b26",
+  "strings": [
+    {
+      "ref": "a027/0200#0",
+      "source_sha256": "a2ea305f1c5c59e1efc552ba6febc661e2eac80acc6aea088f8f16bdb1dd6e01",
+      "text": "Diversão para todos{NEWLINE}Conexão Wi-Fi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0200#1",
+      "source_sha256": "1ecbd3765d6904ba027cf92de0a83b16e41f198377e8227ee17a885c45774e36",
+      "text": "{VAR:011C:0}　{VAR:011C:1}{NEWLINE}{VAR:011C:2}　{VAR:011C:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

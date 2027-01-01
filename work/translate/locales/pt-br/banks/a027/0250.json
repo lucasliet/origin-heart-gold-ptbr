@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 250,
+  "source_bank_sha256": "cdeea90701de73624a705d1ab862bc34325e309974a08e9d929ef96999e4f8c5",
+  "strings": [
+    {
+      "ref": "a027/0250#0",
+      "source_sha256": "0cb3c5af3cb62c10914a39e7df013c50d52335fe3968b83466a2e4cb9404f239",
+      "text": "Boas-vindas ao Porto de Vermilion!{SCROLL}Mostre o seu Bilhete S.S.... Certo,{NEWLINE}pode entrar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#1",
+      "source_sha256": "a680453bbed4eaa0cb452ac16c17baad38d44a9958aece7599ae5194a51be48f",
+      "text": "Navegar todo dia cansa até um navio!{NEWLINE}Hoje não há viagem.{SCROLL}Ele parte para a Cidade de Olivine às{NEWLINE}quartas e domingos. Não se atrase!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#2",
+      "source_sha256": "6048830990f564c056c8f7dd8026791a362ede2686e320be388fb6cefc540eaf",
+      "text": "Boas-vindas ao S.S. Anne!{SCROLL}Mostre o seu Bilhete S.S.... Certo,{NEWLINE}pode entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#3",
+      "source_sha256": "f46ad7b6e41e6dab8eecb25bb62442572bfa8703512530183ad09fe4a1de2533",
+      "text": "O S.S. Anne é um cruzeiro de luxo que{NEWLINE}navega entre Kanto e Johto.{SCROLL}Embarcando no S.S. Anne na Cidade de{NEWLINE}Vermilion, você chega à Cidade de{CLEAR}Olivine, em Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#4",
+      "source_sha256": "e3053b5d0ed5899685bd54dc9dd308e031f212012d8ec296a42b38898a994c5e",
+      "text": "Olá. O S.S. Anne está nos últimos{NEWLINE}preparativos para zarpar. Volte mais{CLEAR}tarde, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#5",
+      "source_sha256": "7033dc05f6bbd013acc4f0bf3f2aefd43bbf198524857023bab703c5d303ab91",
+      "text": "Olá. Por causa do recente ataque da{NEWLINE}Equipe Rocket a um navio de cruzeiro, o{CLEAR}porto está fechado a visitantes.{SCROLL}Pedimos desculpas pelo transtorno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#6",
+      "source_sha256": "caaf30c9e2f9e034c0630da1b73bdc29028093fffa3cf9cc10d82a864a8d5dd6",
+      "text": "Green: Ainda não está na hora da{NEWLINE}partida. Parece que vamos ter que{CLEAR}esperar mais um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#7",
+      "source_sha256": "112723a529423f471eb95b27fd1f8f6ef5d1f1c14c1cbba074fe0d453bf51480",
+      "text": "Red: Ainda não está na hora da partida.{NEWLINE}Parece que vamos ter que esperar mais{CLEAR}um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#8",
+      "source_sha256": "38318a9b40d4d99e0cec8e9787b1c5dfd2acbb17ca35b02d0b72049769369ef9",
+      "text": "Ivysaur: Ivy-saur!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#9",
+      "source_sha256": "0c00352521e2b55b102f88174a8494da553dc9b23c374d56c45a2f25267dce9e",
+      "text": "Blue: O S.S. Anne demora uma eternidade{NEWLINE}para zarpar.{SCROLL}Igualzinho a você, {VAR:0103:0}, que{NEWLINE}demora uma eternidade para ganhar{CLEAR}uma Insígnia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#10",
+      "source_sha256": "f7806a19905dc210d4ee2b69ab3ef2aa3d9d166a2cfdba7e31d18e599d788c87",
+      "text": "Blue: Ainda falta um tempo para o{NEWLINE}S.S. Anne zarpar, {VAR:0103:0}.{SCROLL}Aproveite para desafiar o Ginásio de{NEWLINE}Vermilion primeiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#11",
+      "source_sha256": "c58021c59eebb00ee41dc404dd468488c1772f36d8728d09a178679256e6c28f",
+      "text": "Wartortle: War-toooo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#12",
+      "source_sha256": "0ec611fe530851b14aefa8368f61d44027be1410cefcfcd7b934e9fd35da6181",
+      "text": "Parece que você não tem um{NEWLINE}Bilhete S.S.!{SCROLL}Sinto muito, sem ele não dá{NEWLINE}para embarcar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#13",
+      "source_sha256": "4c77951444d21b30787756579d1e7577b16f3a18409515bfd7b50cecdba5a67e",
+      "text": "Boas-vindas ao S.S. Anne!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#14",
+      "source_sha256": "ea9b1361aac72036c16659365017d78f32147bffa2c010cc841f41b4f446e581",
+      "text": "O vovô e o Teddiursa ficaram comigo o{NEWLINE}tempo todo, vocês me protegeram...{SCROLL}...e o moço fez uns truques incríveis{NEWLINE}para mim, então não tive medo nenhum!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#15",
+      "source_sha256": "7594af09323648f955b42b9fdd1b52537ab4e6dd335fa8aa0331fdcba70b0b69",
+      "text": "Lt. Surge: Ficou com medo, mocinha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#16",
+      "source_sha256": "f577492dcbcc56ddae399f12e12792b7ee1e6f5503a15ebf6cba135704872d7b",
+      "text": "Lt. Surge: É, você é uma{NEWLINE}garota valente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#17",
+      "source_sha256": "e3754805b26de3557d12797888145f6ae4acb896b5a21094de922eb6466ef5e3",
+      "text": "Obrigada por ajudar e proteger a gente{NEWLINE}o caminho todo, irmãozão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#18",
+      "source_sha256": "1b2a61d97daf10e29c1223ea57910b766f9b1c0347d797aac727178d21add6b5",
+      "text": "Obrigada por ajudar e proteger a gente{NEWLINE}o caminho todo, irmãzona!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#19",
+      "source_sha256": "411289caad4558495c7e6e4ff9b5e966524abf21ade6f3d4bb70e1f8093792f2",
+      "text": "Teddiursa: Teeee-ddi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#20",
+      "source_sha256": "b1edec633247c7e6efd5461a1b494423018cb2ba84795873caded385f5df949a",
+      "text": "Se não fosse por você, quem sabe o{NEWLINE}que teria acontecido com todos{CLEAR}naquele navio?{SCROLL}Muito, muito obrigado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#21",
+      "source_sha256": "4280b86f2a51e3cbe93636b0262b49f77d95faa9c648f441e20b1d9f476f1a43",
+      "text": "Foi por pouco. Mas uma aventura dessas{NEWLINE}valeu o preço da passagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#22",
+      "source_sha256": "65ede888875c06997e3eede4152a837dc38d5ad95c448b04ee9535cf390be5e9",
+      "text": "Uau! Que experiência inesquecível.{NEWLINE}Agora posso usá-la no meu número!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#23",
+      "source_sha256": "da7925b5aa0323672b7592ff3609299218573682909d5ab8ca9e2f7471d8f6f6",
+      "text": "Ha-ha-ha! Eu disse que tenho sorte.{NEWLINE}Aconteça o que acontecer, sempre me{CLEAR}saio bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#24",
+      "source_sha256": "dcb2531644e1c9100e0f250c3cfc28346acaba742173877454a22e82f2150baa",
+      "text": "Ai, ai... A nossa bela viagem foi por{NEWLINE}água abaixo. A culpa é toda daquela{CLEAR}maldita Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#25",
+      "source_sha256": "2febb6a7890f6ba8a4dfa99791ea454d6fe410ab921c1787b49f0eff1605ea3c",
+      "text": "Depois disso tudo, finalmente entendi.{NEWLINE}Para ser um Treinador forte, basta{CLEAR}saber batalhar...{SCROLL}Mas, para ser um Treinador útil, é{NEWLINE}preciso usar a cabeça também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#26",
+      "source_sha256": "0475e285b4d5892e06fca75d73b5a33c8c2669b4b67b14a563e86457b560143f",
+      "text": "Será que a gente vive tendo esse{NEWLINE}azar porque está sempre tirando foto{CLEAR}em ruínas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#27",
+      "source_sha256": "4fcaa3f3bfee58d41cccceff1536ff62c91ff5000e18c3e64d9ffa4a5cefdf9d",
+      "text": "Calma, calma, isso não é nada. Na pior{NEWLINE}das hipóteses, a gente muda de número.{SCROLL}A partir de agora, você se passa por{NEWLINE}Criador Pokémon, e eu vendo{CLEAR}suplementos para Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#28",
+      "source_sha256": "b1af9db90d593045321e74146409f666f7c68ee6e2e69c8816312ddb1913d52b",
+      "text": "É, isso parece mais convincente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#29",
+      "source_sha256": "9ea70ec1585e59cc5dabdc883db2a2f79a0efc82ea61fe28ca00b03e575deb6a",
+      "text": "Já enfrentei todo tipo de tempestade{NEWLINE}nesta vida. Isto não é nada.{SCROLL}Se a minha netinha querida não se{NEWLINE}machucou, é só o que importa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#30",
+      "source_sha256": "1e4361329d8da5a10d023c5bea894dceb1440c8670fc19f224c96d143eefa415",
+      "text": "Sou jovem e forte, uns machucados não{NEWLINE}são nada. Ver a vovó sã e salva já me{CLEAR}deixa tranquilo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#31",
+      "source_sha256": "5b61a96f829379d90ccb212c438f52626fbd8d802d8ff29b1a63557ca619ee85",
+      "text": "Vocês salvaram a vida deste velho aqui!{NEWLINE}De agora em diante, se precisarem de{CLEAR}algo, é só falar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#32",
+      "source_sha256": "97c4fb58ff5f6fa11924b7d661a5b11bbdd4e6acdb33c14664deaeba5290b7df",
+      "text": "Um quadro só não basta para mostrar o{NEWLINE}que vivi nesta viagem.{SCROLL}Vou vender a minha história a um diretor{NEWLINE}para ele filmar “Perdido no mar”!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#33",
+      "source_sha256": "5564fa94146ced827a40839485bbd5defa2e442aa4050a0d35a1b639786cd4ea",
+      "text": "He-he, não levaram o meu Magikarp nem o{NEWLINE}meu dinheiro. Que alívio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#34",
+      "source_sha256": "4fbe572b3da094177794987fd6a37b0b381d773000919e3280042d1b2eac0bd2",
+      "text": "Ha-ha, nada como ter os pés em terra{NEWLINE}firme. Decidi voltar para Johto a pé!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#35",
+      "source_sha256": "a5bd9cbae5f6343b919311b6ef350968d74cc7009bd2192145166f58eb64b8eb",
+      "text": "Acho que vou pegar um Pokémon que{NEWLINE}voa. Assim fica fácil viajar para{CLEAR}qualquer lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#36",
+      "source_sha256": "70c47f17511e80cbba7b6ed6b9e8a0a81877896859f5886b4bdfc8c252e33487",
+      "text": "Aquele cara da Equipe Rocket{NEWLINE}conseguiu comprar um Magikarp tão{CLEAR}incrível? Que injustiça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#37",
+      "source_sha256": "b73be61c591e885ee1d5d417e5d8e5acca4024fb375bb05e97540bd93738448f",
+      "text": "Sinto muito. Depois do terrível{NEWLINE}sequestro do S.S. Anne, os navios de{CLEAR}passageiros deste porto estão{CLEAR}suspensos por enquanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0250#38",
+      "source_sha256": "7ce9ac84395bb8fbfad8c58239fec846c5a3a7856c75ac1131350a207d767580",
+      "text": "Boas-vindas ao Porto de Vermilion!{SCROLL}Para manter a navegação de Kanto{NEWLINE}em dia, a Liga Pokémon reconstruiu{CLEAR}o S.S. Anne.{SCROLL}Aproveite a viagem a bordo deste navio{NEWLINE}novinho em folha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1521 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 765,
+  "source_bank_sha256": "dabbc4e6202f1c33fdebffdd1c7082ea107397ebd46d03ac892adc8701e5e0ea",
+  "strings": [
+    {
+      "ref": "a027/0765#0",
+      "source_sha256": "4ac4994e45a04937e16291f548668b8628b595ae223ea8cf76efb4b42746d7d2",
+      "text": "Boas-vindas à Praça Wi-Fi!{SCROLL}Todos os visitantes recebem um{NEWLINE}Toca-Toca emprestado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#1",
+      "source_sha256": "cbde5ba135bbbe4f2f8b1b92f9dc1b8165c1b2fbf51bf751164e05bbd2549fd8",
+      "text": "{VAR:0103:0} recebeu: {VAR:0302:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#2",
+      "source_sha256": "ea4818828329226ab165bf6a318ccf8665c63326a79c1b2883bc5f6c29e9968a",
+      "text": "Aproveite a visita até o fim.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#3",
+      "source_sha256": "b72c89cd8603abd81ddbfb56112e8bdb8ce875c15915ba44645e801d0668aba7",
+      "text": "A sua visita à Praça Wi-Fi está quase{NEWLINE}no fim.{SCROLL}Agradecemos a visita. Volte sempre!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#4",
+      "source_sha256": "2c8ead24e76b9d663fac3944c1658e643c8c2ae343cc10ddbb92275c2461af77",
+      "text": "Aliás, qual é o seu tipo hoje?{SCROLL}Quer se definir com dois tipos?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#5",
+      "source_sha256": "4a69e7ab1bb2ecb41307aaf185a507fa293f512664f001d3ed0774b18828308a",
+      "text": "Qual é o seu primeiro tipo hoje?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#6",
+      "source_sha256": "2ae3a9435aa2fbfea73f1d54ec259bfcb05b6785ba7e0ab791bed5a6de6cd9b7",
+      "text": "{VAR:010F:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#7",
+      "source_sha256": "2f3d1597e46a32d18c8bd6228c42fd78d52b93640c267a39a8bf91928bb404de",
+      "text": "Não escolher",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#8",
+      "source_sha256": "777d0cbde2ff3c9525f458a78f32df49708280e79339d96aac335c3ce55c5008",
+      "text": "Você escolhe o tipo {VAR:010F:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#9",
+      "source_sha256": "486d0a855d5e199823d58abcfeb0d16083b6f35d4a4d5563b193feab61b23712",
+      "text": "Tudo bem não escolher?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#10",
+      "source_sha256": "8e350f54a8f99ed4fd0d86675d576b24d9f15245ca12f2e59235bcb81a91461a",
+      "text": "Qual é o seu segundo tipo hoje?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#11",
+      "source_sha256": "b8640bb2b321094872768f032e3324d77321a48967990639f9e80f8fc055c100",
+      "text": "Entendi! Você escolheu os tipos{NEWLINE}{VAR:010F:0} e {VAR:010F:1}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#12",
+      "source_sha256": "b7b53d1991165feabd72d7448694c2a88d6cf8d358bf7f34de2b1930113c200d",
+      "text": "Entendi! Você escolheu o tipo {VAR:010F:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#13",
+      "source_sha256": "926ff7b534b3e61d20bd8729116c74ea6a92d625db53278403994ec628a0bdd4",
+      "text": "{VAR:0103:0} recebeu: {VAR:0302:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#14",
+      "source_sha256": "34e569839d32cfccac84d992db8c16502637102c98e56175d0dea657ec959411",
+      "text": "E, por fim! A Pesquisa da Praça Wi-Fi{NEWLINE}está aberta!{SCROLL}Para informações gerais, fale com a{NEWLINE}atendente à esquerda!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#15",
+      "source_sha256": "5707425ec989762b12fe74399d054ed2ae79c094a442ac13022150530d0ca9cb",
+      "text": "Boas-vindas à Praça Wi-Fi!{SCROLL}Este é o balcão de informações gerais.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#16",
+      "source_sha256": "c7cff8d36a59d8b6756e3382f5658c5b2f93c8d31e7571043f79a1e2d8cb7166",
+      "text": "Sobre o que quer saber?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#17",
+      "source_sha256": "f4961ec7daedc930b732cc585a2413be4b27bcd384dace4257d0d445b40e458c",
+      "text": "A Praça Wi-Fi tem três Jogos da{NEWLINE}Praça: {VAR:0300:0}, {VAR:0300:1}{CLEAR}e {VAR:0300:2}.{SCROLL}Cada jogo é para até quatro amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#18",
+      "source_sha256": "79627a6fe6e4139e96f8e2c9f7ea3bf7edac90895a0df71fc133ac82245abe42",
+      "text": "Há um globo perto da entrada da{NEWLINE}Praça Wi-Fi.{SCROLL}O globo, chamado Perfis de{NEWLINE}Visitantes, mostra onde moram os{CLEAR}visitantes e que horas são, mais ou{CLEAR}menos, em cada lugar.{SCROLL}Para ver os visitantes, use o painel que{NEWLINE}aparece com o Botão A.{SCROLL}Veja também os balões que passam{NEWLINE}flutuando de vez em quando.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#19",
+      "source_sha256": "e62c9661bab56ef00a57da954763e3c2c40b308166d8c3dd8d010c3bb5aa938f",
+      "text": "As Notícias da Praça são um painel{NEWLINE}eletrônico que mostra o que acontece{CLEAR}na Praça Wi-Fi.{SCROLL}Se não souber o que fazer, dê uma{NEWLINE}olhada nas Notícias da Praça.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#20",
+      "source_sha256": "cd55b6205a2beada144bbda3c7d65382563525db7390f7c77183d3e25045325e",
+      "text": "O Carimbo de Pegadas é um painel para{NEWLINE}brincar com as pegadas dos Pokémon da{CLEAR}sua equipe.{SCROLL}Há dois painéis, um preto e um branco.{NEWLINE}Brinque com o que quiser.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#21",
+      "source_sha256": "92b4cd30832a093d1c9cfbb55840d37c88e698259a778642aba6c033bedd228b",
+      "text": "Muitos eventos acontecem antes de a{NEWLINE}Praça Wi-Fi fechar.{SCROLL}Tente aproveitar todos antes que o{NEWLINE}tempo acabe!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#22",
+      "source_sha256": "f5f092e7e477dfb58ebc1d6bef9a4bb4a45dbbc2071b2f4e6d5196c880f32d7d",
+      "text": "Aproveite a Praça Wi-Fi antes que o seu{NEWLINE}tempo acabe.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#23",
+      "source_sha256": "975b7fb373fa9db94463d8f7ec450ade7fd75c64bee67f1932db8f4da8b24222",
+      "text": "Os Toca-Tocas são brinquedos que só{NEWLINE}existem na Praça Wi-Fi.{SCROLL}Além de brincar por conta própria, você{NEWLINE}pode dividir Toca-Tocas com os amigos.{SCROLL}Eles também ficam mais fortes nos Jogos{NEWLINE}da Praça.{SCROLL}Invente o seu próprio jeito de brincar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#24",
+      "source_sha256": "3f2c8c69137085e23a973a73f858ba0d9668359b28d9a891bb1de02b9706bed3",
+      "text": "{VAR:0300:0} é um dos{NEWLINE}Jogos da Praça.{SCROLL}Até quatro jogadores podem participar.{SCROLL}A regra é simples: lance frutas na boca{NEWLINE}de um Swalot giratório.{SCROLL}Quem fizer mais pontos ganha uma{NEWLINE}melhoria no Toca-Toca.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#25",
+      "source_sha256": "a2c1bef2b7e391a4c9cc638e0586a6851177c1eda384a694262cf522ac169ed6",
+      "text": "{VAR:0300:0} é um dos{NEWLINE}Jogos da Praça.{SCROLL}Até quatro jogadores podem participar.{SCROLL}A regra é simples: role a bola sem{NEWLINE}deixar o Mime Jr. cair.{SCROLL}Quem mantiver o Mime Jr. na bola{NEWLINE}por mais tempo ganha uma melhoria{CLEAR}no Toca-Toca.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#26",
+      "source_sha256": "e61651bcae5b8b17beb98f168ae0343bd05120009db3644527b7288460216079",
+      "text": "{VAR:0300:0} é um dos{NEWLINE}Jogos da Praça.{SCROLL}Até quatro jogadores podem participar.{SCROLL}A regra é simples: encha os balões{NEWLINE}até estourarem.{SCROLL}Estourando pelo menos dez, todos{NEWLINE}ganham uma melhoria no Toca-Toca.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#27",
+      "source_sha256": "6821b794f66796006ce5425c0dccac4c00a714101dccaacb287896cf7348b94c",
+      "text": "Na segunda metade da visita à{NEWLINE}Praça Wi-Fi, tudo escurece e a{CLEAR}iluminação muda.{SCROLL}Aproveite o clima diferente!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#28",
+      "source_sha256": "80a419d0941dfc48781d3c90a7a426095de1151da583237244fd3beb44e9ff40",
+      "text": "Quando a sua visita está quase no fim,{NEWLINE}as luzes se apagam.{SCROLL}Então, fogos de artifício explodem por{NEWLINE}toda a Praça Wi-Fi.{SCROLL}Aproveite os fogos nos momentos finais{NEWLINE}da visita.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#29",
+      "source_sha256": "3875f97505a08f8cc2812629f5a5968c2a1e9602f8fe8dbe87f34c680cb8bd8c",
+      "text": "Quando o seu tempo acaba, os Carros do{NEWLINE}Desfile surgem do fundo, à direita da{CLEAR}Praça Wi-Fi.{SCROLL}São veículos em forma de Pokémon, e,{NEWLINE}sim, dá para subir neles.{SCROLL}Volte de Carro ao Centro Pokémon ou se{NEWLINE}despeça dos amigos com quem brincou.{CLEAR}Você decide!{SCROLL}Só lembre que, depois de subir, não dá{NEWLINE}para descer!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#30",
+      "source_sha256": "dda0df873b3202fa404efb2d7ce5908e9f22adfdd7e4f4226a71c48280ffc87c",
+      "text": "Você pode participar de uma Pesquisa{NEWLINE}da Praça na máquina ao lado do balcão{CLEAR}de informações.{SCROLL}Para saber mais, fale com a atendente{NEWLINE}perto do monitor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#31",
+      "source_sha256": "f12c780a4064344ba46e645619eb66790ce853586fbccdeaa70c171e6d55caf6",
+      "text": "TOCA-TOCAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#32",
+      "source_sha256": "70c641ecf86ddb68cd00ff6d01df856fc341794a4cb232dc33438bacc64ea96f",
+      "text": "JOGOS DA PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#33",
+      "source_sha256": "c4f2fe7fdd4bce51377aab718b96e7abd6807102f48f1e976e46c182fcdc4724",
+      "text": "PERFIS DE VISITANTES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#34",
+      "source_sha256": "a4c483fcfc01935215f3c8c24f2b9fa2aac953105ea97cb85fb49899bb70d23b",
+      "text": "NOTÍCIAS DA PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#35",
+      "source_sha256": "3727cf954c4bfccc457296a866a37ccc60ccb046e514b664543197e839a8f82d",
+      "text": "CARIMBO DE PEGADAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#36",
+      "source_sha256": "0270653d2e5e218383cc7fe7159432f88df58179b8a83872df45edc8d3c2198a",
+      "text": "EVENTOS POR HORA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#37",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#38",
+      "source_sha256": "7256881bb0ae39e4cbe362d00ce614d50e32243d3bb0de13a95238dd9ddd6cee",
+      "text": "{VAR:0300:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#39",
+      "source_sha256": "47d8ba49d7c92b85eabfbb1c289a29a5f1500b2f162e7f6d8f1f487bd0c470ed",
+      "text": "{VAR:0301:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#40",
+      "source_sha256": "c57d110bfdf713cc775f6520df0e22dc9a8c34f840302bc361c17329920343ae",
+      "text": "PESQUISA DA PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#41",
+      "source_sha256": "2cbc79f2bf8cecff55a60695c89dd1e1c66d6561146f2f4eacf1b1cd4ae45d53",
+      "text": "Role a bola para manter o Mime Jr.{NEWLINE}equilibrado nela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#42",
+      "source_sha256": "0a9b384c4d2ba94ae99e80145583b6835a5b5d1ae3d4c5e4267349d1e9e3ce07",
+      "text": "Jogue frutas na boca de um{NEWLINE}Swalot giratório.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#43",
+      "source_sha256": "b7a696511b00b0d924f1067912b1f61deccce2694c3099b5489327feaaa31622",
+      "text": "Aperte a bomba do Wobbuffet e estoure{NEWLINE}balões com os outros jogadores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#44",
+      "source_sha256": "e1b461c365fb1387882cbb1f290482c330b1332d3426e3972a8dbaa89a8decbe",
+      "text": "N.º DE ID",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#45",
+      "source_sha256": "6773310492a96fcf96035a33dc957b7f552d26dd6630bc2c14189d2e6aa723ee",
+      "text": "NOME",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#46",
+      "source_sha256": "f7107db329f699706994f6504af3e243ee3a46e41e4b640692edd868a9587b84",
+      "text": "LOCAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#47",
+      "source_sha256": "ece25e01e3c5c876a4b18cff832c27a150c27330185c5d092d7e7087babfdb8a",
+      "text": "INÍCIO DA AVENTURA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#48",
+      "source_sha256": "2dd4c510dbfeb551ccdd2a0e4cb3d127d345119d7ff9f7b369554ac27b661419",
+      "text": "ATIVIDADES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#49",
+      "source_sha256": "24b32192b5f529d5b9c12c7f3e6bd7951eccacd67acbeff06654ebe90a0bad47",
+      "text": "{VAR:0137:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#50",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#51",
+      "source_sha256": "baf08b3fac5f7fcc8708374bc267395d80f303d4ae392bbe215c74763f6da269",
+      "text": "{VAR:0124:0}{NEWLINE}{VAR:0125:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#52",
+      "source_sha256": "e1533411ec7f910b109b649af98f6b856ba96e737ee0d9065e6e9cdea5049d1f",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#53",
+      "source_sha256": "be25970ecd6e6f423c754a622fa4e5a0fe016f8963a7385c98da6fa5edeee101",
+      "text": "{VAR:0133:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#54",
+      "source_sha256": "7256881bb0ae39e4cbe362d00ce614d50e32243d3bb0de13a95238dd9ddd6cee",
+      "text": "{VAR:0300:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#55",
+      "source_sha256": "1403dda4480502e678950d207f3d835c24fdcb4c3a62c4e54e41af47797683ef",
+      "text": "????",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#56",
+      "source_sha256": "f7ae64a8e4050cad1bd71f007c1a8ea287260e1e163be588da16d87aa661029d",
+      "text": "LEMA DE {VAR:0103:0}{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#57",
+      "source_sha256": "49101e58441aa5d93297fdd49a45607770cbadca71033d3f5bbb763ce185f803",
+      "text": "??",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#58",
+      "source_sha256": "d6a4e79b56c212bb6e83b3632ed432fc67c2aff81a7fc3d2f1c77cf669cea254",
+      "text": "?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#59",
+      "source_sha256": "2795d0a8e4b185ae752dbbb273b742991d3c5f31d84557e655d5f2f47f9bd606",
+      "text": "{VAR:011C:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#60",
+      "source_sha256": "1f88e2cade35e20ced13dcb11f6e90d5d099a70444ae044ade065a40bf29edf7",
+      "text": "{VAR:011C:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#61",
+      "source_sha256": "bc129b6dbbd43606eb9afe3bbf53126053e80e09ad763c79a5da7354eed1081c",
+      "text": "{VAR:011C:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#62",
+      "source_sha256": "1b9a6e9da49541fc72b50aabab232efe26a0475d58605bc8ef257d3cadd093b0",
+      "text": "{VAR:011C:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#63",
+      "source_sha256": "5be5b09b004fc90ab123cbae6fba13c84e1efcd47ed28ebf0809bd6e8f3bcb09",
+      "text": "Botão X: Trocar Perfil",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#64",
+      "source_sha256": "a883d3ec17ef58ad17c929315e80172264c24e91d12bafeb520855ddc3d2884e",
+      "text": "Platinum",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#65",
+      "source_sha256": "e38ebc80081c2042447221084f756df1e3277873ca15f6acb8befe08a719866e",
+      "text": "Sair da Praça Wi-Fi e voltar{NEWLINE}ao Centro Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#66",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#67",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#68",
+      "source_sha256": "46ba87b492e9a8b40aa95ba1016220e662fe0e495f8e936fd02e62fad162fbc8",
+      "text": "JOGADORES: {VAR:0132:0}{NEWLINE}VAGAS: {VAR:0132:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#69",
+      "source_sha256": "e094c6d688b8d72f1e72f8a5a45124ae5534c589bd8085f8c8b51cf990e59cc3",
+      "text": "JOGO EM ANDAMENTO...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#70",
+      "source_sha256": "14e8302fe94096bcd344a5fb88777185eed7187b01ab5640622af0486b0b0128",
+      "text": "O tempo acabou. A Praça Wi-Fi{NEWLINE}vai fechar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#71",
+      "source_sha256": "bf1e5b9bf44ce3c10ef204900cf3f2d45c5c1c0e2135bdb0637014e7d7d8f7f6",
+      "text": "Voltando ao Centro Pokémon. Aguarde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#72",
+      "source_sha256": "06bc88871004bb9fc28077dce6b08d02d586004844093901f95f6b922f5cdf1f",
+      "text": "Há muita gente em {VAR:0300:0} agora.{SCROLL}Sentimos muito, mas espere um pouco{NEWLINE}antes de voltar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#73",
+      "source_sha256": "5330e87f3236c90afc22e9f523fe3266852d3f8a5b36dc4b64a8bff4ccea7699",
+      "text": "Oi, boas-vindas à Praça Wi-Fi!{SCROLL}Quer saber o que eu{NEWLINE}recomendo? {VAR:0300:0}!{SCROLL}Se você for bem num Jogo da Praça, o{NEWLINE}seu Toca-Toca fica melhor.{SCROLL}Se quiser jogar de novo, vá em frente,{NEWLINE}encare o desafio outra vez!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#74",
+      "source_sha256": "22bd7de0a0105233106eaad59c273273b4ea1295791da27384f2a849567bbd82",
+      "text": "Oi, boas-vindas à Praça Wi-Fi!{SCROLL}Quer saber o que eu recomendo? O{NEWLINE}Carimbo de Pegadas!{SCROLL}Algo acontece se você continuar{NEWLINE}apagando pegadas!{SCROLL}Se quiser brincar de novo, vá em{NEWLINE}frente, encare o desafio outra vez!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#75",
+      "source_sha256": "bb6bc91c30ce4f07ef796213afb572f7d467649edd40ed1e8906c2028074412c",
+      "text": "Boas-vindas à Praça Wi-Fi!{SCROLL}O que eu recomendo agora é conversar{NEWLINE}com os amigos!{SCROLL}No começo pode dar um pouco de{NEWLINE}vergonha. Talvez você não saiba, mas dá{CLEAR}para falar de tudo e até trocar{CLEAR}Toca-Tocas. É muito divertido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#76",
+      "source_sha256": "ef13d3742a5daea3883ebc35717756af1d16dc51702776c85889f9007c508e91",
+      "text": "Divirta-se bastante até a Praça{NEWLINE}Wi-Fi fechar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#77",
+      "source_sha256": "1e8c3c42c8ba4979e180d805e379decbfa4f4e880d62ad41522e17a17ad418c2",
+      "text": "Oi, boas-vindas à Praça Wi-Fi!{SCROLL}Quer saber o que eu{NEWLINE}recomendo? {VAR:0300:0}!{SCROLL}Você fica sabendo dos eventos da Praça{NEWLINE}Wi-Fi e dos seus amigos também.{SCROLL}É muito prático!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#78",
+      "source_sha256": "45db680033c96f8724fe4ac42d2352343a251322e5466e3b0df0ed163fd3c320",
+      "text": "O Desfile Pokémon começou!{SCROLL}Os lugares nos Carros são limitados!{SCROLL}Se quiser subir em um, corra!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#79",
+      "source_sha256": "44b8b78940a4f84418e154af177d4569189d43a29130c19f1e904b074c84899d",
+      "text": "Oi, boas-vindas à Praça Wi-Fi!{SCROLL}Quer saber o que eu recomendo? Uma{NEWLINE}Pesquisa da Praça!{SCROLL}É a chance de conhecer melhor os{NEWLINE}visitantes da Praça Wi-Fi.{SCROLL}Você pode dar a sua opinião até os{NEWLINE}holofotes acenderem.{SCROLL}Não deixe de participar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#80",
+      "source_sha256": "8b09f8af3892a006f722b5fe7c2411a5fcc1db4cf579d57419aa3225816c8ecb",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} recebeu:{NEWLINE}{VAR:0302:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#81",
+      "source_sha256": "f9c77d84c0f8917ca8c41d3d88770b59d9814a5701ae0c33330a055c574141a4",
+      "text": "Olá, eu cuido das Pesquisas da Praça.{SCROLL}Aqui você pode participar de uma delas.{SCROLL}O voto é no monitor ao meu lado.{SCROLL}Ou quer saber mais?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#82",
+      "source_sha256": "45dad52188b0e655e0a47a3f0982fed6767d944aaa82a65731c48a75e3b87479",
+      "text": "Ouvir a explicação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#83",
+      "source_sha256": "652834d520ebf0ac7b32977f9f24012fa856f72a5f595b32a3edfb3e94c858fe",
+      "text": "EXPLICAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#84",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#85",
+      "source_sha256": "fe0c628f15de077e71fcde5430a9314970855eff1822f69bbad47546d5c7a7c0",
+      "text": "Participe de uma pesquisa e conheça os{NEWLINE}visitantes da Praça Wi-Fi.{SCROLL}Dá para participar até os{NEWLINE}holofotes acenderem.{SCROLL}Você pode ver dois resultados.{SCROLL}Primeiro, o da pesquisa atual, só desta{NEWLINE}Praça Wi-Fi.{SCROLL}Depois, o da semana passada, de todas{NEWLINE}as Praças Wi-Fi.{SCROLL}Participe da Pesquisa da Praça no{NEWLINE}monitor ao meu lado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#86",
+      "source_sha256": "4adcf6309c11c1f37bed49f422ed239110d0ac0e2942896df310da2e59438652",
+      "text": "AUSENTE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#87",
+      "source_sha256": "7b5065e2acc7ba207329189555557c8e0ccf1097c977314677e38dc52f59b59e",
+      "text": "Agradecemos a sua participação na{NEWLINE}Pesquisa da Praça.{SCROLL}O resultado sai mais ou menos quando os{NEWLINE}holofotes da Praça acendem.{SCROLL}Depois, pode ser visto até o fim do{NEWLINE}Desfile Pokémon.{SCROLL}Não deixe de voltar para conferir!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#88",
+      "source_sha256": "7da0b97911711de3f4e5c0cc80524bc29addf9936fd967ebc6bc8e6868564954",
+      "text": "O resultado está no monitor ao meu{NEWLINE}lado. É bem interessante.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#89",
+      "source_sha256": "72ee9c9d283506e3190447623fd3b482021543d5d25b9c2d941c7366995bebc4",
+      "text": "Esta Pesquisa da Praça já acabou.{SCROLL}Aguarde a próxima!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#90",
+      "source_sha256": "4444aae7be49c681256d234a73f68565721f2546b021ae763a90eee411f0066d",
+      "text": "Muito obrigada. Volte sempre!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#91",
+      "source_sha256": "997c953e6ca4ff2e14fc821ce71608e1832afaeab010e003656cffa9409abc7a",
+      "text": "O prazo terminou. A Pesquisa da Praça{NEWLINE}está encerrada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#92",
+      "source_sha256": "8e7a7596f4c69cfb6fbec39e26fec9a2cb5e5ab456688099d22ec400056f288b",
+      "text": "Pesquisa da Praça!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#93",
+      "source_sha256": "4d18e024eac110f5214b4224214c5fafd4e46cb54854e087ddf357202ff5b301",
+      "text": "Pesquisa Especial da Praça!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#94",
+      "source_sha256": "7cfa1381c6af34de70d75f56805af6fe6fed53d841ccc1f9a8ffe78fcae0d1ee",
+      "text": "Quer participar de uma Pesquisa{NEWLINE}da Praça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#95",
+      "source_sha256": "b11c16aaa00d90516591211d4377204c512886bde7401e8850b9ee772da32b6c",
+      "text": "Quer participar de uma Pesquisa Especial{NEWLINE}da Praça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#96",
+      "source_sha256": "46764310a879227546840495fe83d2bbb0e7210cd44fec21c4ebdaaf197f9ead",
+      "text": "Enviando a sua resposta da Pesquisa{NEWLINE}da Praça...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#97",
+      "source_sha256": "0ed3bd171a2643d55e7c85ecbf7cdf746b55a3eb89f85c5505a7bb3aae6851ce",
+      "text": "A sua resposta da Pesquisa da Praça{NEWLINE}foi enviada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#98",
+      "source_sha256": "def4f20a3e10f1aa5e88ee4373b0b9ee74dc019c48749068666f1f048d5bba56",
+      "text": "O resultado sai mais ou menos quando os{NEWLINE}holofotes da Praça acendem.{SCROLL}Depois, pode ser visto até o fim do{NEWLINE}Desfile Pokémon.{SCROLL}Não deixe de voltar para conferir!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#99",
+      "source_sha256": "ea18f2cd4ddb1b093b2b3212ba19ff8d686f8287b817b9e07bbdf42d754bacc2",
+      "text": "Agradecemos a sua participação na{NEWLINE}Pesquisa Especial da Praça.{SCROLL}O resultado sai mais ou menos quando os{NEWLINE}holofotes da Praça acendem.{SCROLL}Depois, pode ser visto até o fim do{NEWLINE}Desfile Pokémon.{SCROLL}Não deixe de voltar para conferir!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#100",
+      "source_sha256": "a9eff8ac7d78129996ab78af7e10978662bb527d1c6563dce3257cbbb3c8690b",
+      "text": "O resultado da Pesquisa da Praça está{NEWLINE}sendo apurado...{SCROLL}Você pode ver desde que os{NEWLINE}holofotes acenderem{SCROLL}até o fim do Desfile Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#101",
+      "source_sha256": "8a37905a4df718ec20308b4e33f0646379af31e3b27708ed09dd5e5c5fef8445",
+      "text": "Recebendo os dados da Pesquisa{NEWLINE}da Praça...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#102",
+      "source_sha256": "0e154fba2c2ce358e892f5e3c209f364e3c0c9858d36e249bc8529b9b4cd324c",
+      "text": "Os dados da Pesquisa da Praça{NEWLINE}foram recebidos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#103",
+      "source_sha256": "2d662be9e4a7cffae41827f7f17ca56849839601015a5597046def3a5dfca0d0",
+      "text": "Desta vez, a Pesquisa da{NEWLINE}Praça perguntou...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#104",
+      "source_sha256": "ba667bad6b8ccbd8b56be8e61834c31c791d8f3b90ea3df6f7f4dda4d7089a28",
+      "text": "Vamos ver o que os{NEWLINE}visitantes responderam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#105",
+      "source_sha256": "4bf6d4c0a55c96b45646ab5f01d6f7b52fc827db8bf9b09a603a873cb10f2271",
+      "text": "Desta vez, a pergunta da Pesquisa{NEWLINE}Especial da Praça foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#106",
+      "source_sha256": "ba667bad6b8ccbd8b56be8e61834c31c791d8f3b90ea3df6f7f4dda4d7089a28",
+      "text": "Vamos ver o que os{NEWLINE}visitantes responderam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#107",
+      "source_sha256": "24cb4fdb3f1cf67b15fbdf7aa7e8d1f75fc74a735f7605940801f124cad2d5f8",
+      "text": "Este é o resultado da Pesquisa da{NEWLINE}Praça atual.{SCROLL}Ele é só desta Praça Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#108",
+      "source_sha256": "34569cd4d8889430aff318f795ea651375cfb326a9d3c162a74abca2c69a90bd",
+      "text": "Este é o resultado da Pesquisa Especial{NEWLINE}da Praça atual.{SCROLL}Ele é só desta Praça Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#109",
+      "source_sha256": "8101b0366e3e19e42c17cfc3b857081a53de6a5d06a093db44a5f46c64558ad1",
+      "text": "RESULTADO ATUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#110",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#111",
+      "source_sha256": "68450e9b070d97e5ec38aa6e060de89e4c4973cd0062a69bc69955316d56a72e",
+      "text": "Quer ver o resultado da Pesquisa da{NEWLINE}Praça da semana passada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#112",
+      "source_sha256": "205aafc9d1d70eb6c91ad43eaeeff80794c6c46aa7c637b02a164fa15cb2f8fa",
+      "text": "Não houve Pesquisa da Praça na{NEWLINE}semana passada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#113",
+      "source_sha256": "1b3f1621486105986010b53b40d9b9bb04899d8e3057c4d04fdcdfc8c13fe3bf",
+      "text": "A Pesquisa da Praça da semana{NEWLINE}passada perguntou...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#114",
+      "source_sha256": "ba667bad6b8ccbd8b56be8e61834c31c791d8f3b90ea3df6f7f4dda4d7089a28",
+      "text": "Vamos ver o que os{NEWLINE}visitantes responderam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#115",
+      "source_sha256": "010583e617592d5104b6b9b32881eef001f5288f094a0a09373cd19aa1871a7a",
+      "text": "Na semana passada, a pergunta da{NEWLINE}Pesquisa Especial da Praça foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#116",
+      "source_sha256": "ba667bad6b8ccbd8b56be8e61834c31c791d8f3b90ea3df6f7f4dda4d7089a28",
+      "text": "Vamos ver o que os{NEWLINE}visitantes responderam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#117",
+      "source_sha256": "76acbf65c891ce0ba1729d681a7763a06d060fc409a14fb16e59c6583862fde8",
+      "text": "Este é o resultado da Pesquisa da Praça{NEWLINE}da semana passada.{SCROLL}Ele soma os resultados de todas as{NEWLINE}Praças Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#118",
+      "source_sha256": "801367e255b4d9c4a956d7c73b5390eeb326951c7c9750f23180d9686ece67f3",
+      "text": "Este é o resultado da Pesquisa Especial{NEWLINE}da Praça da semana passada.{SCROLL}Ele soma os resultados de todas as{NEWLINE}Praças Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#119",
+      "source_sha256": "fe9d589a621b5c77c77e616f83f299189450ae3a755558c567bd073e41384a8d",
+      "text": "RESULTADO DA SEMANA PASSADA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#120",
+      "source_sha256": "9f8f9bdeb4918df840c2ac18f1404df579175364d63e4b9ff1202f5150a44121",
+      "text": "Contamos com a participação de todos na{NEWLINE}próxima Pesquisa da Praça!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#121",
+      "source_sha256": "96d36ee9ef0fa5371bfef946c649eb7c6cc393c77c5cbd1b687b6fa6bde23293",
+      "text": "Esta Pesquisa da Praça acabou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#122",
+      "source_sha256": "a97574b070fad5b308542f2c539952128badfd6714ec532e97aa68e4597d98b1",
+      "text": "A Pesquisa da Praça está encerrada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#123",
+      "source_sha256": "cfb225406a60ba535184e3250738a169e5b4a8f86edfc0fcd3adc65175807343",
+      "text": "O tempo acabou. A Pesquisa da Praça{NEWLINE}está encerrada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#124",
+      "source_sha256": "b2866cb08389db2001a0b04d988e31561f990478db81f21d12aa0ebbeea9625b",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} recebeu: {VAR:0302:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0765#125",
+      "source_sha256": "725a0a8edb637ab2711984587287115f7f7514652b17969964015dcd0ebf16b2",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

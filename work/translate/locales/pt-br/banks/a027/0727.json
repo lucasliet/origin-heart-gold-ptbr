@@ -1,0 +1,2649 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 727,
+  "source_bank_sha256": "b544b14a61aab5b09c5ebd7207df983a47367606d826324cf6acf4bf58a17406",
+  "strings": [
+    {
+      "ref": "a027/0727#0",
+      "source_sha256": "0e629b0a92b269023b3d323e862b7d888fa306d72e8bd8ff9caa28f06f1c3a5f",
+      "text": "CUMPRIMENTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#1",
+      "source_sha256": "2a0c8f1fc5da76cc32566b5390aced8bda51359c0e2d1ab642679bb7ab338362",
+      "text": "DESENHAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#2",
+      "source_sha256": "8acd28caf2723837e3d07795a4a2b79df63d211eadf1700011b2a502bd66fa4c",
+      "text": "BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#3",
+      "source_sha256": "c9c3d2d1754925a47da20aeb98b43d7337377a4488b154953e6de03b82d7a63d",
+      "text": "TROCAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#4",
+      "source_sha256": "6b7589029582f8f7018b5d6c705225ec128ead23e65869fc315cda6bde27843d",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#5",
+      "source_sha256": "68eb90fa809e72cc1386996bb964fa979d95fc3f3c102e9b12d5b98f57c0c604",
+      "text": "TROCA GIRATÓRIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#6",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "REGISTROS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#7",
+      "source_sha256": "7f73daf77779f9e33ffd6d89fd82e2986316a9ab24758e827761e241796b0c99",
+      "text": "{VAR:011C:2}{VAR:0201:15}{SCROLL}{VAR:0103:0} começou{NEWLINE}a falar com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#8",
+      "source_sha256": "701f48d431731c0834f1dd45af5fdf010c01850cefa2f48acb617e1f117b5c58",
+      "text": "O bate-papo foi encerrado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#9",
+      "source_sha256": "12d906399bd868eba55aa7ecc9c10d03a9f2d28b7b9da3f898fd1e6caad19528",
+      "text": "Aguardando a resposta{NEWLINE}de {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#10",
+      "source_sha256": "701f48d431731c0834f1dd45af5fdf010c01850cefa2f48acb617e1f117b5c58",
+      "text": "O bate-papo terminou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#11",
+      "source_sha256": "d3b5aa9646d42e9f98a26f5eda234cdb0112e5fe1ba332df8a1aab1e441958e0",
+      "text": "{VAR:0103:0} mostrou um Cartão{NEWLINE}de Treinador.{SCROLL}Quer mostrar{NEWLINE}o seu também? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#12",
+      "source_sha256": "db69be1422266c8b597c8311217459408d6cccf4dad0bfbeacaa8727d328419f",
+      "text": "Este é o Cartão de Treinador{NEWLINE}de {VAR:0103:0}. Mora em{CLEAR}{VAR:0125:4}, {VAR:0124:3}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#13",
+      "source_sha256": "6bf4cc8fdd9e72694e94c9921df0d16d4ba3b9fc751a4428d67671d32409664e",
+      "text": "Este é o Cartão de Treinador de{NEWLINE}{VAR:0103:0}. Mora em {VAR:0124:3}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#14",
+      "source_sha256": "829c1ffdb90fda17b02b91d07a49ce57480e476e6c42b8ccf85253e6f24aadcc",
+      "text": "Este é o Cartão de Treinador de{NEWLINE}{VAR:0103:0}. Mora em {VAR:0125:4}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#15",
+      "source_sha256": "6318f527433b3d986c999902e9fccfef12c4874f333a86d7ad084649a422a2e4",
+      "text": "Este é o Cartão de Treinador{NEWLINE}de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#16",
+      "source_sha256": "2766f0a025b1091f4a6dde1cfe52ce9e6b144378ed5e6c15fc77c65d77b18b9c",
+      "text": "Aguardando a outra pessoa terminar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#17",
+      "source_sha256": "e4e1ae3c469a089b8b2784c1d548a1e7848ab9b98f1dfa13771b3d7940fcdea1",
+      "text": "Você recusou o convite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#18",
+      "source_sha256": "220a0621241f3e55c1cf76f6e26e358eb9416e958d53fb1114b78b9e1f1bf2cf",
+      "text": "{VAR:0103:0} quer desenhar com você.{SCROLL}Vamos desenhar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#19",
+      "source_sha256": "85e33af63abe669994e99daf35ba8141afa7614394bd0bc49ec5db1c368359fe",
+      "text": "Vamos desenhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#20",
+      "source_sha256": "e4e1ae3c469a089b8b2784c1d548a1e7848ab9b98f1dfa13771b3d7940fcdea1",
+      "text": "Você recusou o convite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#21",
+      "source_sha256": "01439d769a3bb3b095b98815973860297f71d4ddd99321bedb723950b3b58993",
+      "text": "{VAR:0103:0} quer batalhar com você.{SCROLL}Aceita a batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#22",
+      "source_sha256": "3a58fe55a45ba1500092d41c9515dae40f8f4789e03ac98392acd20570550d2e",
+      "text": "A batalha vai começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#23",
+      "source_sha256": "48070fc691b4ff00a5245638db3057698e65493b6d1528e79daef372a06f5ae8",
+      "text": "Você não quis participar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#24",
+      "source_sha256": "ddf2d0bd8025bf22a6ebd969fbe146f58e49f09708f1486ddf2276480b439b3e",
+      "text": "Para batalhar, você precisa de dois{NEWLINE}Pokémon de Nv. 30 ou menos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#25",
+      "source_sha256": "9452dc8d46190264176455ec7a08a6f01fbaad9363e19723d2347c677f7fea0a",
+      "text": "A batalha foi cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#26",
+      "source_sha256": "a7ec8ac6b3a2615522fef1d2bb47ba6b2909cbdffc331bfa57d35b93664bc71d",
+      "text": "{VAR:0103:0} propôs uma troca.{SCROLL}Aceita a troca? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#27",
+      "source_sha256": "ad86b17378f5096fc2a0ff078481f00c44e57b4117a14c356bea27636cd47eb1",
+      "text": "A troca vai começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#28",
+      "source_sha256": "48070fc691b4ff00a5245638db3057698e65493b6d1528e79daef372a06f5ae8",
+      "text": "Você recusou o convite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#29",
+      "source_sha256": "f1a92054f436186feb41e9b99cb76533e068477bc3360dc4f61877d3f62d60f0",
+      "text": "Para trocar, você precisa ter pelo{NEWLINE}menos dois Pokémon na equipe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#30",
+      "source_sha256": "315f71ec59be84110b4058d107f43c4f4b81caf2d5298c81f82978edf9232364",
+      "text": "{VAR:0103:0} quer misturar registros{NEWLINE}com você.{SCROLL}Vamos misturar os registros? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#31",
+      "source_sha256": "f7851898d29e23cf3f7fb97045adf54a80fa66da005a319385f77de3e7254457",
+      "text": "A mistura de registros vai começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#32",
+      "source_sha256": "48070fc691b4ff00a5245638db3057698e65493b6d1528e79daef372a06f5ae8",
+      "text": "Você recusou o convite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#33",
+      "source_sha256": "9e4a26e63f0c2739e9c20b3d73778aa86028555570a90adaa7ad98cdc150a6cb",
+      "text": "{VAR:0103:0} convidou você para uma{NEWLINE}Troca Giratória.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#34",
+      "source_sha256": "066a16ac0effdcbdf1bcf6864d640ba73fe5a7ada4fbb865f50d72435462e784",
+      "text": "Começando a Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#35",
+      "source_sha256": "48070fc691b4ff00a5245638db3057698e65493b6d1528e79daef372a06f5ae8",
+      "text": "Você recusou o convite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#36",
+      "source_sha256": "69ffc5c993fa5acc9539998e4ba655de979d25aa0301c8433dc61b2c072f9c22",
+      "text": "Você não tem um Ovo. O convite{NEWLINE}foi recusado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#37",
+      "source_sha256": "b257993df24a82b3dfab2c1587b74a7e3fe39e38bca88cffd73b12e8deca7092",
+      "text": "{VAR:011C:2}{VAR:0201:15}{SCROLL}Aqui é {VAR:0103:0}! Quer fazer{NEWLINE}alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#38",
+      "source_sha256": "c28d08e9e6a7247c6638ffb39d7b3c6dbf3d5fe595c5ccc50dd9f461bda48c9f",
+      "text": "Opa! Desculpe, mas tenho outra coisa{NEWLINE}para fazer. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#39",
+      "source_sha256": "56d7be5a23957996a3eb631b7036bc0b4a7cc5047a6cf18b0119f9dd64956e7b",
+      "text": "Quer fazer mais alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#40",
+      "source_sha256": "e91182eeeff3274329eb038c597046b1f4a84ecfc0b955e2804c64e2278583df",
+      "text": "... Recebendo dados agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#41",
+      "source_sha256": "6f3969d3150de3752f94fb7b3b4c4e9bed5f8da08329f5493a2533355825397e",
+      "text": "{VAR:0103:0} não{NEWLINE}responde...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#42",
+      "source_sha256": "6b029276da966fae0588ded76b292b432ac4ef67571199ae3d832e2067e05102",
+      "text": "Claro! Como cumprimento, vou mostrar o{NEWLINE}meu Cartão de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#43",
+      "source_sha256": "43c15996fb1a10c4abca5c280f522c7c0c7911fc0cfa7da256c5190fcf29238e",
+      "text": "Hã? O meu Cartão de Treinador... Onde{NEWLINE}foi parar?{SCROLL}Foi mal! Mostro outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#44",
+      "source_sha256": "f9d35b13afb2b28e7df4f952d44c94262549ca77dd102501c7b3dcc0ed7fd5ea",
+      "text": "Vou mostrar o meu Cartão de{NEWLINE}Treinador agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#45",
+      "source_sha256": "11cb996823513debfc00c3a9399b4f9c096bc63e682097d17013f6458d4cfb41",
+      "text": "Espero conhecer você melhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#46",
+      "source_sha256": "023f6287e66c68234fe148a08566dfc1e8fe5dd6ffa8bdba825afe0026fb760b",
+      "text": "Ah, quer desenhar comigo? Claro, só{NEWLINE}um segundinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#47",
+      "source_sha256": "28ad69a42f967ae6c22cb4e2544277437761dbe65debf2727d7c3cc8c13cb17c",
+      "text": "Valeu por esperar! Vamos desenhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#48",
+      "source_sha256": "d7674e6f0eecce19f13e48fae8613160341f3cf22dcab137d4274401799d366a",
+      "text": "Ah, desculpe! Agora não dá. Vamos{NEWLINE}desenhar outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#49",
+      "source_sha256": "519791d0117ca9fb2ce45487984cd779144b03e0745252271e2f5069cc680f87",
+      "text": "{VAR:0103:0}: Estamos{NEWLINE}desenhando agora.{SCROLL}Ah, já sei! {VAR:0103:1}, quer desenhar{NEWLINE}com a gente? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#50",
+      "source_sha256": "01734a709283c0ca585e001ddc907a38d312d55e1835e098a2141305a21148b6",
+      "text": "Ah, tudo bem. Quem{NEWLINE}sabe da próxima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#51",
+      "source_sha256": "1b4f0c57ed8545ef33ef1f9e441a13958c6f0756e209d101f5dcb8387c518d6d",
+      "text": "Certo! Vamos desenhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#52",
+      "source_sha256": "823ecf3bb8b94ae98f162f79df119fafbcb899f15ccaaa60afab4e1d96d3a10f",
+      "text": "Ah, desculpe! Agora não é uma boa hora.{NEWLINE}Vamos desenhar outro dia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#53",
+      "source_sha256": "3b78db3e503e0753d0958facbf5a541e30eb7f7f4eb3a0d3263c6431a391f0d2",
+      "text": "Ah, entendi! Um desenho{NEWLINE}em revezamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#54",
+      "source_sha256": "dbceda3b15a1d06d9c74e7f1172b36a1dfbebc73671f84914399b61ebe6e2f04",
+      "text": "Desenhei outra cara estranha! Não{NEWLINE}vale rir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#55",
+      "source_sha256": "1186042b31bdd86e510dc6bdc8d60d9721048609494b1b632f0959495c054bdb",
+      "text": "Uau, você desenha bem! Vou{NEWLINE}tentar imitar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#56",
+      "source_sha256": "881304dedf21c3f548b946bc03f5f904576a86f225ab9478a83c2dc8a31eb073",
+      "text": "...Aham... O que é isso? Era para{NEWLINE}ser eu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#57",
+      "source_sha256": "0e61885c351412efc72d30062c30ca457ca2af89a53443eabca8c248d4b1c972",
+      "text": "Uma batalha? Claro, mas preciso de um{NEWLINE}tempo para me preparar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#58",
+      "source_sha256": "c402a100d41006fb1af9d79aafb612ae38adf34b5ae0d04d24e8dfd559538231",
+      "text": "Valeu por esperar! Vamos começar{NEWLINE}a batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#59",
+      "source_sha256": "ab629b9ec7bc921379ce37dc9a6bca18ee8c23386de8945ed8c8104f9f50002b",
+      "text": "Desculpe! Os meus Pokémon não estão{NEWLINE}muito bem agora. Vamos batalhar{CLEAR}outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#60",
+      "source_sha256": "7c60b53a68bd5b61f0f0d2a00891a3fa078b5a4dae4ae507a6ec05abe42a5428",
+      "text": "Se quiser batalhar, você precisa de dois{NEWLINE}Pokémon de Nv. 30 ou menos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#61",
+      "source_sha256": "fa65c93de683e5e04d5a02dbbab10da517ff473a7673bb86b9d52a9cbaaffe40",
+      "text": "Opa! Quanta força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#62",
+      "source_sha256": "7d70e8527e776cbce59d422ccb38974048ea33abed87dbe0d04af1e52fe23f90",
+      "text": "Não use um golpe desses num{NEWLINE}lugar destes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#63",
+      "source_sha256": "b471035ff2064eef3d15d1830eb5db149366eac66b780016a9281d89e7859d86",
+      "text": "Incrível! Então dá para batalhar{NEWLINE}assim também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#64",
+      "source_sha256": "aeb48241b72b3645ad2e775e6d472c791e76aa191deb61d90cec3cda0a436b65",
+      "text": "Nossa! Quem diria que você usaria esse{NEWLINE}Pokémon agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#65",
+      "source_sha256": "d86b48877ac704b575c600fa1d61ae2d3fc8a7d7d20aab85151230a403fc5815",
+      "text": "Quer trocar, é? Claro, só{NEWLINE}um segundinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#66",
+      "source_sha256": "d1fcd1cb5c9c7334facb08a22608e64350a9cdee2fb9c771d75f6c1919c81584",
+      "text": "Certo!{NEWLINE}Vamos trocar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#67",
+      "source_sha256": "4243f5bf34d156af0afc268cdfe9120a43dfa32061505faabcf7a279e33e8f25",
+      "text": "Desculpe! Você não tem nenhum Pokémon{NEWLINE}que possa ser trocado.{SCROLL}Vamos trocar outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#68",
+      "source_sha256": "a71a0e8d72f5528977b2c59665fc1039c5a887395efc9de608d9c7affb4d99a8",
+      "text": "Aí sim! Eu queria muito este Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#69",
+      "source_sha256": "e6cfa194c6ef6ca81c0c41c31f7f5f373b35bccb84b81bc41015ade07dbd310b",
+      "text": "O Pokémon que eu tanto procurava...{NEWLINE}Finalmente consegui numa troca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#70",
+      "source_sha256": "449a55effd3a2400b1e4e2999abe210e7b0b5c31c565e1f63ab9d1a138da4a7f",
+      "text": "Não dá para trocar com só um Pokémon{NEWLINE}na equipe.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#71",
+      "source_sha256": "f2c544036db4968ee56620a4df741448357383a8b7d5584767239d9507722be7",
+      "text": "Se quiser mais alguma coisa, é só falar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#72",
+      "source_sha256": "a669c36bd4c935d6e584410958a2691dc9206795550fdea65b702efa250d96f6",
+      "text": "Misturar registros? Claro! Só{NEWLINE}um segundinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#73",
+      "source_sha256": "6ccafab93f0b266703d7f157a6cf05212d226fda62b619dbfeeaf1dcbd7ddcc6",
+      "text": "Valeu por esperar! Vamos misturar{NEWLINE}os registros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#74",
+      "source_sha256": "8457bc46d2ca4d1074c67fab9551d0d798c02dae635fd97eeda6fadf7ff5e15c",
+      "text": "Ah, sinto muito. A conexão não está boa{NEWLINE}agora. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#75",
+      "source_sha256": "a46de8f9207f80adaa94980e4a2eb411bc3955061018c4b1cc9a3c205c74375d",
+      "text": "{VAR:0103:0}: Vamos misturar os nossos{NEWLINE}registros agora.{SCROLL}Já sei! {VAR:0103:1}, quer misturar os{NEWLINE}seus também? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#76",
+      "source_sha256": "01734a709283c0ca585e001ddc907a38d312d55e1835e098a2141305a21148b6",
+      "text": "Ah, tudo bem. Quem{NEWLINE}sabe da próxima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#77",
+      "source_sha256": "c9894fc471fb3aab5fbfbab91c34df6730d3a4dd152564675873ece8bcd599da",
+      "text": "Certo! Vamos misturar os registros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#78",
+      "source_sha256": "263f2a63064e7f661f93ead2374a05ec509b2473d6f72c6470e60bba591ea184",
+      "text": "Ah, desculpe! A conexão não está boa{NEWLINE}agora. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#79",
+      "source_sha256": "ef1cd76759f5bce0294eb8a460655be4ba93645498564cd865d7f1ff65bb0fda",
+      "text": "Mal posso esperar para misturar{NEWLINE}os registros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#80",
+      "source_sha256": "56427b182970001c1cfbb6cd8b8b615bf9b3fe142ce283e1030e44d741bd8c18",
+      "text": "Vamos continuar misturando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#81",
+      "source_sha256": "a885dac0ac7644161b95770cb13386480e3f53582484588876fedd7ca2a0b217",
+      "text": "Mistura! Continua misturando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#82",
+      "source_sha256": "dbd6ec8bf0baef85c0cf5386a8f76fb632da6dedcfd06dbea8200f26f127456c",
+      "text": "Misture registros da próxima{NEWLINE}vez também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#83",
+      "source_sha256": "56085b94c849b10df2ea373d2a654af5c42c4270d4033008b393fb4f4a1754fd",
+      "text": "Troca Giratória? Claro! Só{NEWLINE}um segundinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#84",
+      "source_sha256": "65a87fb367de61238186e5c743b781c9bc73e9084b48ab11645b31c7813c5bfd",
+      "text": "Certo, tudo pronto! Vamos à{NEWLINE}Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#85",
+      "source_sha256": "8457bc46d2ca4d1074c67fab9551d0d798c02dae635fd97eeda6fadf7ff5e15c",
+      "text": "Ah, sinto muito. A conexão não está boa{NEWLINE}agora. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#86",
+      "source_sha256": "b7b9eb27c85e573b6935d84c73f04c91f9ea5c57ced077ae5839760bfde791d8",
+      "text": "Você precisa de um Ovo para participar{NEWLINE}da Troca Giratória.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#87",
+      "source_sha256": "8c4f509fc10414ee7eed3868405cf430abcd0fdac16b6e64452d4011ebe9c9be",
+      "text": "{VAR:0103:0}: Vamos fazer uma Troca{NEWLINE}Giratória agora.{SCROLL}Ei, {VAR:0103:1}! Quer participar também?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#88",
+      "source_sha256": "6beb7445e9f9911ef09dbd51960d291fc444e06e98e359b564bf37c296a99fef",
+      "text": "Ah, tudo bem.{NEWLINE}Volte quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#89",
+      "source_sha256": "9463ceb4eb7d4882edde2e6ee3ea1212b4ccac33b14e65b8c920477042656194",
+      "text": "Certo! Vamos à Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#90",
+      "source_sha256": "817f4bf0a29329fa8b7d72c317fcf05e30dfe32ce819b3cd32799f14cc21756a",
+      "text": "O quê? Parece que você não tem um Ovo.{SCROLL}Se não tiver mesmo, volte outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#91",
+      "source_sha256": "8457bc46d2ca4d1074c67fab9551d0d798c02dae635fd97eeda6fadf7ff5e15c",
+      "text": "Ah, sinto muito. A conexão não está boa{NEWLINE}agora. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#92",
+      "source_sha256": "168a67ec2d289552f64bcaca16afae49900ef4538ffaae9403f31f0bc9e1d5de",
+      "text": "Há um Ovo que não pode ser trocado na{NEWLINE}sua equipe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#93",
+      "source_sha256": "07eb18accd568d17ea0bcec55faf22d2edc25c20720aa3191247d5f8d875402f",
+      "text": "Mal posso esperar pela Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#94",
+      "source_sha256": "fe0b94cc8c59fe13435468d759e91df00cfe85da4339aafaa7ec5e7395daad2e",
+      "text": "Para!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#95",
+      "source_sha256": "f21be2a2648a2a9c6dbeb695a7e4b6315eb28b0f4341b599fe1599109ee04fee",
+      "text": "O meu Ovo é incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#96",
+      "source_sha256": "d0dac3d614ce8452287d066a82614820b3099ff61f652995f9059ad1386cbfb0",
+      "text": "Isso! Peguei o Ovo{NEWLINE}que eu queria!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#97",
+      "source_sha256": "b257993df24a82b3dfab2c1587b74a7e3fe39e38bca88cffd73b12e8deca7092",
+      "text": "{VAR:011C:2}{VAR:0201:15}{SCROLL}Olá, aqui é {VAR:0103:0}! Quer fazer{NEWLINE}alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#98",
+      "source_sha256": "9c0327a8ed9430260ee26f32bcd7d2240577ebeefc633fe81ac4c512d321a19f",
+      "text": "Opa! Desculpe, mas tenho outra coisa{NEWLINE}para fazer. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#99",
+      "source_sha256": "e44388fb9ee7d767ff3defc27039d39279ba3aa51c4dc584ecc07e4a889472a7",
+      "text": "Quer fazer mais{NEWLINE}alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#100",
+      "source_sha256": "e91182eeeff3274329eb038c597046b1f4a84ecfc0b955e2804c64e2278583df",
+      "text": "... Recebendo dados agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#101",
+      "source_sha256": "6f3969d3150de3752f94fb7b3b4c4e9bed5f8da08329f5493a2533355825397e",
+      "text": "{VAR:0103:0} não{NEWLINE}responde...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#102",
+      "source_sha256": "997a413796de79c434e50e64cf46538ff70c6c913576746b379c23f5f4f49e0a",
+      "text": "Então, como cumprimento, vou mostrar o{NEWLINE}meu Cartão de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#103",
+      "source_sha256": "60214b77b07006be236b95bc8ffa0cc1b0d877d8eb9984d27e0cd2f6cd4916b9",
+      "text": "Hã? Onde foi que eu pus o meu Cartão{NEWLINE}de Treinador...?{SCROLL}Foi mal! Mostro depois!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#104",
+      "source_sha256": "c17f23869a25d70f556d7451796577fe814de52268a383e1e2905a958d0ebddc",
+      "text": "Vou mostrar o meu Cartão de Treinador,{NEWLINE}como cumprimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#105",
+      "source_sha256": "e06f3c1caaf27395762ef2a51ed522ca1b0266db160b9fdb358377f8acbb7855",
+      "text": "Espero que a gente se dê bem daqui para{NEWLINE}a frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#106",
+      "source_sha256": "24ae8fb27caa29c5ce6e790be97eed859b1db8bfe296515287e10d1a0bd53f3a",
+      "text": "Quer desenhar comigo? Claro! Só{NEWLINE}um segundo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#107",
+      "source_sha256": "0b9b0703d6508d6aa52f0c4f8e336add2b2cc419f38ed0fb6b5e99d1fd78ab16",
+      "text": "Desculpe a demora! Vamos começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#108",
+      "source_sha256": "77df1eb9534ff8fca6cad450899c9915d3c35576db59a7a8a07fc3f26f026329",
+      "text": "Ah, desculpe! Vamos desenhar{NEWLINE}outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#109",
+      "source_sha256": "3a9ca3a1fb5afb84a6bc6330f30767361cae5ad374b427a2095c953175b93633",
+      "text": "{VAR:0103:0}: Estamos{NEWLINE}desenhando agora.{SCROLL}Ah, já sei! {VAR:0103:1}, quer desenhar com{NEWLINE}a gente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#110",
+      "source_sha256": "c807040fd177539a39f5631b1a9c6515fc8e69c1a1938764fda4c03b503a84af",
+      "text": "Entendi... Fica para{NEWLINE}a próxima, então!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#111",
+      "source_sha256": "0065a8e9c6ead7f41b20706b9d232cddb0ed7ac7e557831ca9ab05936b6b6b40",
+      "text": "Certo! Valeu por esperar!{NEWLINE}Vamos desenhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#112",
+      "source_sha256": "b2feaeb8ba706ac35e2617bd7180c116f50895ba9589b0e7d440ac019ef17d86",
+      "text": "Ah, desculpe! A conexão não está boa{NEWLINE}agora. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#113",
+      "source_sha256": "4b288d20a7f40f7c3f8f17c66315626ff1451d77f81425c44abcb90dd2e04e40",
+      "text": "Uau! Você manda{NEWLINE}muito bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#114",
+      "source_sha256": "f47fe8e8fab51aceb76321e402c2c1710f8de960bd7f79d1e1a6bbe0c8d1ee29",
+      "text": "Ha-ha-ha!{NEWLINE}O que é isso?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#115",
+      "source_sha256": "6893a1502e76bf99f4accb48bfd20d80dad8f12d55e869eeea40942d81eedcaf",
+      "text": "Desenhar é divertido! Quero{NEWLINE}desenhar mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#116",
+      "source_sha256": "a90106bf0653b18cbf2f87f48dc098653372363b74e0894d56035adeaa53598d",
+      "text": "Ops! Saí da moldura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#117",
+      "source_sha256": "54dfca5824223df375b48ca8ba4e30402ebc0e674824d911eb9c94c152270a81",
+      "text": "Uma batalha? Claro, mas preciso de um{NEWLINE}tempo para me preparar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#118",
+      "source_sha256": "9bb313b44d9406f9099d6ae0ff617dde23fed0fef9e8118a1398a4dfd7f46946",
+      "text": "Desculpe a demora! Vamos começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#119",
+      "source_sha256": "70d6c4108756c7cf597af367af9070a05e5a9bfc4cc15dc426af745403083a24",
+      "text": "Mil desculpas, mas os meus Pokémon não{NEWLINE}estão bem...{SCROLL}Vamos batalhar outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#120",
+      "source_sha256": "16c6edc605303e7678079eed03fa3edf8039b04c58a54f988160343e72bde06d",
+      "text": "Se quiser batalhar, você precisa de dois{NEWLINE}Pokémon de Nv. 30 ou menos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#121",
+      "source_sha256": "008d1bbfc9ee6360f4f5203b5d1be00fbf3cc93e831ae9c8349b76241c35917c",
+      "text": "Esse Pokémon... Foi muito bem criado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#122",
+      "source_sha256": "8931108460a721324dd1deb5816d06741e967465e346b624d896b7b56e828c6e",
+      "text": "Isso! É a hora deste golpe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#123",
+      "source_sha256": "8d96cc5dd504376aae1a9be783607c2eb133d4db0399c8c3cf289aa1d917bd18",
+      "text": "Que demais! Então dá para batalhar{NEWLINE}assim também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#124",
+      "source_sha256": "78a7cbb44fa1e57f6982fdb9c557aa7ef611c85213ca27123a832c22d3f2d94d",
+      "text": "Você troca de Pokémon na{NEWLINE}hora perfeita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#125",
+      "source_sha256": "d86b48877ac704b575c600fa1d61ae2d3fc8a7d7d20aab85151230a403fc5815",
+      "text": "Uma troca? Claro!{NEWLINE}Só um segundinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#126",
+      "source_sha256": "a4b3711c82d9056041056293291b5deafebec0c58328819f35a3a3ce722836bf",
+      "text": "Desculpe a demora! Vamos começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#127",
+      "source_sha256": "00a0396ff644b999241eba27d18932c6547f66ba10b2e5d01a390c9a48ca8f9c",
+      "text": "Sinto muito, mas não tenho nenhum{NEWLINE}Pokémon para trocar agora...{SCROLL}Vamos trocar outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#128",
+      "source_sha256": "e7af2a84f31c4140732b9e6720340529c8f1610ef0a5bf428091ed1196d8c364",
+      "text": "Estou trocando Pokémon agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#129",
+      "source_sha256": "f3ffa9bcd0f53b2d1d769df044a8a2d441b697aacd794e69b278e9de4530d1af",
+      "text": "Finalmente consegui numa troca o{NEWLINE}Pokémon que eu queria!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#130",
+      "source_sha256": "cde7dd819505f3ac38ae5273193ef8bd4f4d121d42fa356baeab03ef9e94e850",
+      "text": "Não dá para trocar com só um Pokémon{NEWLINE}na equipe.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#131",
+      "source_sha256": "377db67bdeb1b039183c89b40a04dd27b25b6d63d5040b551b998bcc1030b226",
+      "text": "Se precisar de mais alguma coisa, é{NEWLINE}só falar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#132",
+      "source_sha256": "b644bd8f4e70521879f883c127603b1fb92158109c516e7a943292c6c37a656e",
+      "text": "Misturar registros? Certo! Só{NEWLINE}um segundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#133",
+      "source_sha256": "374a464f8102c3f13d4f201392cbfad93e18802b729ca71fb82b398727da7bed",
+      "text": "Desculpe a demora! Vamos começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#134",
+      "source_sha256": "47bb40a68108818d9abd8619973d06b1ef416ac41f0f5ec2806995aecc39c4d2",
+      "text": "Ah, desculpe! Fica para outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#135",
+      "source_sha256": "c77930dee90a3ec5265add007e5a502cfa3bf1d1973cb8e6faedde8fd291bb01",
+      "text": "{VAR:0103:0}: Já vamos misturar os{NEWLINE}nossos registros.{SCROLL}Já sei! {VAR:0103:1}, quer{NEWLINE}participar também?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#136",
+      "source_sha256": "c807040fd177539a39f5631b1a9c6515fc8e69c1a1938764fda4c03b503a84af",
+      "text": "Entendi... Fica para{NEWLINE}a próxima, então!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#137",
+      "source_sha256": "6b4c774ea009d0fe469fbead5c3650cb158377e4e830436a34b45a7bf89d747e",
+      "text": "Valeu por esperar! Vamos misturar{NEWLINE}uns registros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#138",
+      "source_sha256": "02d492d062a83b596464383aada2b0474d8343a2b65c959aa112ea5369f2b3ec",
+      "text": "Ah, desculpe! Fica para outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#139",
+      "source_sha256": "6a95b9623aad4120d2445bc67643ab11b938025cdf199e6f95e2673c8a17ed0b",
+      "text": "Mal posso esperar para misturar{NEWLINE}os registros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#140",
+      "source_sha256": "32d8a55aa2bab39a4e808cd0d9886f892714c7ebc5ffe504f64e480054de4e3f",
+      "text": "Vou continuar misturando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#141",
+      "source_sha256": "a885dac0ac7644161b95770cb13386480e3f53582484588876fedd7ca2a0b217",
+      "text": "Vamos misturar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#142",
+      "source_sha256": "6623738964e4f1121cfdb4f90914b92f684447883d2e991bfbc0ba85f4675f70",
+      "text": "O que será que vai acontecer?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#143",
+      "source_sha256": "d976090ed3e6b451fc7a76874e7448918a6cd12a1939c51191671b77a1f0fc40",
+      "text": "Troca Giratória? Claro! Pode esperar{NEWLINE}um momento?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#144",
+      "source_sha256": "afa51f3a6b5fdfcbd9b6748d52f4f7f4636291f820372268f329e0844eac0d43",
+      "text": "Desculpe a demora! Vamos começar a{NEWLINE}Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#145",
+      "source_sha256": "02d492d062a83b596464383aada2b0474d8343a2b65c959aa112ea5369f2b3ec",
+      "text": "Ah, desculpe! Fica para outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#146",
+      "source_sha256": "b3d8498e2cfefe01c5a4615b5ab908db2fb180421b114027d30da9ef9605bd40",
+      "text": "Para fazer uma Troca Giratória, você{NEWLINE}precisa ter um Ovo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#147",
+      "source_sha256": "e6b5aec467f2f302c782519b48b08add833605606879aa4cc7096597825699d1",
+      "text": "{VAR:0103:0}: Já vamos começar uma{NEWLINE}Troca Giratória.{SCROLL}Ah, é! {VAR:0103:1}, quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#148",
+      "source_sha256": "c807040fd177539a39f5631b1a9c6515fc8e69c1a1938764fda4c03b503a84af",
+      "text": "Entendi... Fica para{NEWLINE}a próxima, então!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#149",
+      "source_sha256": "765b201cfdac8906c04bb1a78dae8f634d44d3326dfd4dfbf73db8d51bdb7f72",
+      "text": "Valeu por esperar! Vamos à{NEWLINE}Troca Giratória!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#150",
+      "source_sha256": "89dc90b04aeb66f0c200b70f0dc7942ec36f5c0073e9e82d976bd2234a55ef27",
+      "text": "O quê? Você{NEWLINE}não tem um Ovo?{SCROLL}Venha quando tiver um!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#151",
+      "source_sha256": "02d492d062a83b596464383aada2b0474d8343a2b65c959aa112ea5369f2b3ec",
+      "text": "Ah, desculpe! Fica para outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#152",
+      "source_sha256": "d26f960c2ab5277a544935a0880fe6069fe45772f0282eebb8d146f49e9656e5",
+      "text": "Há um Ovo que não pode ser trocado na{NEWLINE}sua equipe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#153",
+      "source_sha256": "41414044ed069f26f5b5945051f555060d9b7741ee53ef8fb47a4f8f3e777a84",
+      "text": "Estamos fazendo Trocas Giratórias!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#154",
+      "source_sha256": "cf20585884ff53e26fcceb3f9634573660368339d093dbc72e692bbc69f2c7d6",
+      "text": "Uá! Ele mexeu{NEWLINE}de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#155",
+      "source_sha256": "d163e115ebeefaf0bd69dff8bc62b02b5d9467f0286324ea3885852386c82a4a",
+      "text": "Quero tanto aquele Ovo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#156",
+      "source_sha256": "fe832335fc750f0ff4971b415c7aff8dd18ec1abd56ca4a40f501ac20bf2791f",
+      "text": "Se tivesse parado ali, eu teria ganhado{NEWLINE}uma fruta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#157",
+      "source_sha256": "94e0cd88ae9d60b165ef9da1c09e92dde700d22cddd0ec32dde1d2b3982e6f09",
+      "text": "Boas-vindas à Sala União!{SCROLL}Se houver algo que você não entenda, é{NEWLINE}só perguntar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#158",
+      "source_sha256": "e386543ba90f5daa478815b0f8a6e65bcb81a01eeac2fa44b5713c1ecd8efd33",
+      "text": "Como posso ajudar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#159",
+      "source_sha256": "5131d02075b64ff921f53fb5541f58a401a7d136c1c890f9e1b2039bf9e02a6c",
+      "text": "Sobre o que quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#160",
+      "source_sha256": "a2901fef9335228d884b2d8af7462a6ae07e9690cfd770900ce8b8c5ffb14578",
+      "text": "Na Sala União, você pode batalhar com{NEWLINE}dois Pokémon de Nv. 30 ou menos.{SCROLL}Quando vier, recomendamos trazer{NEWLINE}Pokémon que atendam a essa condição.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#161",
+      "source_sha256": "8f3c90f4344b18d283bb0905a4f6f989b20b71fe0e105f6ee86e3ed5218e112c",
+      "text": "Vocês podem trocar Pokémon entre si.{SCROLL}Conhecer novos amigos pode significar{NEWLINE}conhecer novos Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#162",
+      "source_sha256": "ed6e194b09719e568ce886379a307a8b8f355ffdcd8d738679f6026a619b9a97",
+      "text": "Você pode se comunicar com outros{NEWLINE}jogadores e misturar os seus registros.{SCROLL}E o que acontece quando se{NEWLINE}misturam registros?{SCROLL}Recomendamos que você experimente{NEWLINE}e veja!{SCROLL}Até cinco jogadores podem participar.{NEWLINE}Experimente com os seus amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#163",
+      "source_sha256": "aedb84eb3cb7aeabf97c7a286a990f31d92319abc2f4ab3a11c4d5b72334ec1e",
+      "text": "Na Troca Giratória, cada um traz um Ovo{NEWLINE}para trocar.{SCROLL}Que Ovo vai parar com você? Que{NEWLINE}Pokémon está dentro dele? É bem{CLEAR}empolgante e divertido!{SCROLL}Até cinco jogadores podem participar.{NEWLINE}Experimente com os seus amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#164",
+      "source_sha256": "e510e483a1e66898c4734573eacecb31a5be777194b99af2aefcd34e76dad988",
+      "text": "Vocês podem se reunir para desenhar.{SCROLL}Todos desenham na mesma folha de papel{NEWLINE}ao mesmo tempo.{SCROLL}Um desenho feito entre amigos{NEWLINE}com certeza será uma{CLEAR}obra-prima inesquecível!{SCROLL}Até cinco jogadores podem participar.{NEWLINE}Experimente com os seus amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#165",
+      "source_sha256": "698d869e665607038f600a7e32bfc5ced315e6f842009d6cd6f5201c6edda70f",
+      "text": "Você pode conversar com outras{NEWLINE}pessoas escolhendo “CONVERSAR”{CLEAR}no menu.{SCROLL}Conheça outros jogadores na{NEWLINE}Sala União!{SCROLL}Mostre como você é e o que gosta{NEWLINE}de fazer.{SCROLL}Socialize, converse e aumente o seu{NEWLINE}círculo de amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#166",
+      "source_sha256": "030fe00950b1248b21df6bcae7f1739990d7767bb1a98f60a909b8232aed5b0b",
+      "text": "Ah! Está chegando alguém!{SCROLL}Em vez de falar comigo, que tal puxar{NEWLINE}conversa com quem chegou?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#167",
+      "source_sha256": "61411234b7a393867c89b47321c79cb648c2c78b26004e3dc069e9e25e54d8fe",
+      "text": "É tão chato quando ninguém aparece.{SCROLL}Não tem nada divertido acontecendo...?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#168",
+      "source_sha256": "b85dfb3473fc85610c80478ccf0928c206df231b5dee01c8470e261e2d9d04fe",
+      "text": "Já confundiram você com {VAR:010E:0}{NEWLINE}de verdade?{SCROLL}É a impressão que você me passa.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#169",
+      "source_sha256": "f43f4cbf338d725633ef37ea66a7088c31ef25dde0ca6257c95d6f68e2c45aab",
+      "text": "Olá!{SCROLL}Isso mesmo! Cumprimentar é importante!{SCROLL}Se alguém chegar, vamos ser simpáticos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#170",
+      "source_sha256": "eedc9629d7e62c5a51e21e72334d6edcd9444750796ee2fc931fcd676ac975a5",
+      "text": "Saudações!{SCROLL}{VAR:011C:0}? Que maravilha! Também{NEWLINE}gosto muito!{SCROLL}Ao conhecer alguém, a boa educação{NEWLINE}manda se apresentar.{SCROLL}Quando você se apresenta, também{NEWLINE}passa a conhecer a outra pessoa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#171",
+      "source_sha256": "a3831de96ac28b0e0d278e40017deda81e0ae23f1c0c949af12ebcc3c3c3a665",
+      "text": "{VAR:011C:0}? É esse o seu estilo?{NEWLINE}Que demais!{SCROLL}Mas sinto muito, não tenho{NEWLINE}nenhum Pokémon...{SCROLL}É que prefiro assistir a batalhar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#172",
+      "source_sha256": "08f52ab34005d75ee2b541e009013ad0f3cce7ebe2e2c5200e113a7764fa990c",
+      "text": "Ah! {VAR:011C:0}! Eu adoraria ter!{NEWLINE}Troque comigo, por favor!{SCROLL}...{SCROLL}Brincadeira.{SCROLL}Não tenho nenhum Pokémon, então não{NEWLINE}posso trocar com ninguém...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#173",
+      "source_sha256": "1280ec3c75d6ec1a58404d722e539c582a78844ddd4e6bb9ef5ef935e46188a1",
+      "text": "{VAR:011C:0}? Entendo que{NEWLINE}você queira...{SCROLL}Mas não espere que os outros troquem{NEWLINE}só para agradar.{SCROLL}Pense também no Pokémon que a outra{NEWLINE}pessoa quer.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#174",
+      "source_sha256": "3a825807d40dc6ef98c9637125e4514d43c59c03584b474c3a23e2e22bea3faa",
+      "text": "Boas-vindas à Sala União!{SCROLL}Só eu estou aqui agora, mas traga os{NEWLINE}seus amigos para se divertir!{SCROLL}Se tiver tempo sobrando, também estou{NEWLINE}aqui para conversar.{SCROLL}É que eu tenho muito tempo sobrando...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#175",
+      "source_sha256": "3d67781b0e49101015905e1d727bc5df3bd03a7816085e0cdfdc91391f57e0d2",
+      "text": "Desenho muito bem!{SCROLL}Se for {VAR:011C:0}, deixe comigo!{NEWLINE}Ninguém me supera!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#176",
+      "source_sha256": "fc33f5e1b34f113af34c74c9d8c988eb69b461da86ad29c75407039679395802",
+      "text": "Ah, você já vai...{SCROLL}...{SCROLL}Que solidão...{SCROLL}Por favor, volte sempre!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#177",
+      "source_sha256": "78d75daf9c224fa5ce924f63fbdddd31da0f7147090d1e0f53e46a21a4eb26db",
+      "text": "O que foi? Tem algo de que não goste? É{NEWLINE}mais divertido brincar com muitos amigos{CLEAR}do que ficar a sós.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#178",
+      "source_sha256": "237527114c50960368a3da17d9eda098a7732d19a6ea13e9b01feb25e23aa211",
+      "text": "{VAR:011C:0}? Sim,{NEWLINE}por favor!{SCROLL}...Eu queria participar, mas estou de{NEWLINE}serviço, então não posso...{SCROLL}Ai, ai... {VAR:011C:0}... Quem{NEWLINE}me dera...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#179",
+      "source_sha256": "fb8be9199b0632ea0fc96a75dfa4872e0889ba5d16e17c78b6a95c4779ac3957",
+      "text": "{VAR:011C:0}?{NEWLINE}Também quero!{SCROLL}Mas tenho que ficar aqui para atender{NEWLINE}quem chega...{SCROLL}Divirta-se com os seus amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#180",
+      "source_sha256": "318d3e4cd8b106ca5bc8d907f1fb14bc51b37ebc83890dc031f24e9765d3e74b",
+      "text": "{VAR:011C:0}? Está{NEWLINE}me convidando?{SCROLL}Ah, mas tenho que ficar aqui para{NEWLINE}atender quem chega.{SCROLL}Sinto muito. Eu adoraria aceitar, mas{NEWLINE}não posso mesmo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#181",
+      "source_sha256": "8d0eb2340f16e06ad22ff33821f956a26479cc45269fec3635068771d9df5180",
+      "text": "Isso mesmo!{SCROLL}Às vezes, o melhor é tomar a iniciativa e{NEWLINE}convidar os outros.{SCROLL}Mas não vale insistir demais só porque{NEWLINE}você quer {VAR:011C:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#182",
+      "source_sha256": "17c8069d13e2e716304413176c0d2f1e6825982169e8b6e3613b468069026079",
+      "text": "Sim! Certo!{SCROLL}Nada é impossível!{SCROLL}Pensamento positivo, sempre!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#183",
+      "source_sha256": "528035cdd1e405bb9127bcbe52ba7f3387ecf92a85004f6eeed9cb56086c0ff9",
+      "text": "Todo mundo tem pelo menos uma coisa que{NEWLINE}não sabe fazer bem.{SCROLL}Nunca tente obrigar alguém a fazer o{NEWLINE}que não quer.{SCROLL}Aliás, {VAR:011C:0} é algo que eu{NEWLINE}gostaria de fazer.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#184",
+      "source_sha256": "b4d037bbed22765d198ad5e91eb91b37974ef120efc3ae699e4a67f78626ee34",
+      "text": "Boas-vindas!{SCROLL}Aguarde as batalhas de verdade, que{NEWLINE}não dá para ter na Sala União!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#185",
+      "source_sha256": "57799529aff2752187094bada47ad651e68eac21d0b0dcb2eea9edcb4f5dd271",
+      "text": "Vá falar com os outros!{SCROLL}Por que você só fala comigo?!{SCROLL}Tome mais iniciativa e converse com{NEWLINE}outros jogadores, senão nunca vai{CLEAR}fazer amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#186",
+      "source_sha256": "c752326f9c511f6a2346e9c626803d9469c230e1ab1fe3d130dfe5b5e2b2eef0",
+      "text": "Onde? Bem na sua frente!{SCROLL}Ah! Será{NEWLINE}que é falso?!{SCROLL}O de verdade está em outro lugar?{SCROLL}...Pare de dizer coisas{NEWLINE}estranhas! Chega!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#187",
+      "source_sha256": "8a05379026db2922e486a65a3a549a08d03111866991b9072a88634340ea9051",
+      "text": "Troca de {VAR:011C:0}? Parece{NEWLINE}divertido! Eu também adoraria.{SCROLL}Mas não adianta me dizer. Não posso{NEWLINE}trocar com ninguém.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#188",
+      "source_sha256": "f4ccc566be443bd265b74af67d3d14620408c6f8401af6c2b06ff2026745fdbc",
+      "text": "Se quer uma Batalha {VAR:011C:0},{NEWLINE}tenha mais coragem e fale com{CLEAR}outros jogadores.{SCROLL}Sem se impor, talvez você nunca tenha a{NEWLINE}chance de uma Batalha {VAR:011C:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#189",
+      "source_sha256": "4262c45dc797bb0cd5008331ef25b684413859f55b73c71fb4e2c01b645dbbb7",
+      "text": "INFO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#190",
+      "source_sha256": "3f5dc7fad0c0607533a3d657cfd9f1a240e5eb211b5bc3ea41b6e753de6451cf",
+      "text": "CONVERSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#191",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#192",
+      "source_sha256": "8acd28caf2723837e3d07795a4a2b79df63d211eadf1700011b2a502bd66fa4c",
+      "text": "BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#193",
+      "source_sha256": "c9c3d2d1754925a47da20aeb98b43d7337377a4488b154953e6de03b82d7a63d",
+      "text": "TROCAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#194",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "REGISTROS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#195",
+      "source_sha256": "1a99f67416c8ed4ed32ed8e7642e987bfbb1d0c43269fef506567bd9b5bdd3cc",
+      "text": "TROCA GIRATÓRIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#196",
+      "source_sha256": "2a0c8f1fc5da76cc32566b5390aced8bda51359c0e2d1ab642679bb7ab338362",
+      "text": "DESENHAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#197",
+      "source_sha256": "4b3510b8d86ea785cca57fd5a95569574e84fcc0cf1af45e13cf598b2ac78549",
+      "text": "CONVERSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#198",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#199",
+      "source_sha256": "9b8b8be2d9efeb57817a2c11d4c911a00d64f938e231e0529dfbcfc5405206c7",
+      "text": "Falando com {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#200",
+      "source_sha256": "bbeca39a68480e2487e85ed824341b1ac28e37e03c454b42d7557b20bcb54a8e",
+      "text": "Deu certo!{NEWLINE}E agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#201",
+      "source_sha256": "236215b01215d3f3de07292f773a59373452deb849ce3589e68b41c9e7a91467",
+      "text": "Opa! Desculpe, mas tenho outra coisa{NEWLINE}para fazer. Fica para outra hora, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#202",
+      "source_sha256": "a82f015c998ea15f2f5b1ac2c99c64cfc80f0ef71312b28ed2a14394de857e3c",
+      "text": "Aguardando a escolha da outra pessoa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#203",
+      "source_sha256": "f005dd78120610840f9cc1d0e4b12acac5ed71f24d92a3e1b35a31da1168a669",
+      "text": "Alguém veio conversar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#204",
+      "source_sha256": "0a1ae1a3055a3bcf92f844afc2a66e6c398a66af2665ed2a45edcaa8c681e662",
+      "text": "A conexão foi interrompida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#205",
+      "source_sha256": "2de776ec8eef23d7e93bc9b008f3bba20402ff384abd710c040f59f96fa25760",
+      "text": "A outra pessoa quer trocar{NEWLINE}Pokémon. Aceita?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#206",
+      "source_sha256": "cf65a8bd07328b727ff48cf822dd5fd0f39e3e729fca18860850fc4038f5a4f7",
+      "text": "Aqui você pode trocar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#207",
+      "source_sha256": "3a7e4bfc06c271b657a9525b8be3acd3ac0bee5a4668572ccc6b329d2f52f7f9",
+      "text": "Isso! Era o que eu queria!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#208",
+      "source_sha256": "40523956e1c43113ae0394f2a826b82ea03af7df460fa531d3283b6df0871925",
+      "text": "Amizade de {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#209",
+      "source_sha256": "7a2b3b0611b71a1e64e05b4962cdce8fb1945ffad43754548a3ce5c622f80ac1",
+      "text": "Amizade de {VAR:0103:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#210",
+      "source_sha256": "f0cc0bd1161394872ca369b698a5bd3a601eebd5d77920b5b695506be6f4893b",
+      "text": "Amizade de {VAR:0103:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#211",
+      "source_sha256": "ecde115cdca96a1a181db6b9e88c1e1f6e208ca77916627cc8a9fa02b39d0692",
+      "text": "Olá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#212",
+      "source_sha256": "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "text": "Hello",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#213",
+      "source_sha256": "9172e8eec99f144f72eca9a568759580edadb2cfd154857f07e657569493bc44",
+      "text": "Bonjour",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#214",
+      "source_sha256": "25c73520e69f4bf229811e8e46ffe7d80471544b9bee15ed25044b86be4115ad",
+      "text": "Ciao",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#215",
+      "source_sha256": "753692ec36adb4c794c973945eb2a99c1649703ea6f76bf259abb4fb838e013e",
+      "text": "Hallo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#216",
+      "source_sha256": "e633f4fc79badea1dc5db970cf397c8248bac47cc3acf9915ba60b5d76b0e88f",
+      "text": "Hola",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#217",
+      "source_sha256": "ecde115cdca96a1a181db6b9e88c1e1f6e208ca77916627cc8a9fa02b39d0692",
+      "text": "O-l-á-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#218",
+      "source_sha256": "52cb79b7a39d2c7cbbe95361f53bd4fe11296e8cb6cd4cecfe39dd6e21b9dd76",
+      "text": "Desculpe, você não pode fazer{NEWLINE}Trocas Giratórias com Pokémon{CLEAR}Diamond ou Pearl.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0727#219",
+      "source_sha256": "4ce4cafdd0561280fd6d83b005d6a771fb3aaf073e929abaffc0888dcf02f754",
+      "text": "Menu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

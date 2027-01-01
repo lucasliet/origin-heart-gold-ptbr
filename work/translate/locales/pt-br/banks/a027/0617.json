@@ -1,0 +1,1821 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 617,
+  "source_bank_sha256": "26bbe4089c9bd7c23d65895c37e6520407bfeb633e3ee9b923f3021ecb586569",
+  "strings": [
+    {
+      "ref": "a027/0617#0",
+      "source_sha256": "062869c8f142a82aae6d1353101ddeaf74dff59585498e881ad2f7fa0d0dbdcd",
+      "text": "Lance: Oh, {VAR:0103:0}! Não esperava{NEWLINE}encontrar você aqui.{SCROLL}Ouvi que um Gyarados vermelho apareceu{NEWLINE}no Lago da Fúria e vim ver o que era.{SCROLL}Ao chegar, descobri que os Pokémon de{NEWLINE}muitos turistas ficam estranhamente{CLEAR}fracos quando se aproximam do lago.{SCROLL}Além disso, os Magikarp andam{NEWLINE}agitados: saem do fundo e ficam se{CLEAR}debatendo na superfície.{SCROLL}Lance: A minha experiência e o meu{NEWLINE}instinto dizem que o Gyarados{CLEAR}vermelho, os Pokémon enfraquecidos{CLEAR}e o comportamento dos Magikarp{CLEAR}estão ligados.{SCROLL}Lance: Para evitar um perigo maior,{NEWLINE}acho que devemos investigar bem o Lago{CLEAR}da Fúria. {VAR:0103:0}, se tiver tempo, fique{CLEAR}e me ajude.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#1",
+      "source_sha256": "aafca06d5585868e53eda13179e97d3c82352118f26581c2438cec309430b494",
+      "text": "{VAR:0103:0}: Sem problema. É o mínimo{NEWLINE}que eu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#2",
+      "source_sha256": "14583b114b8676559f80886c41ae3ffd5cc118db62dae7ccf65c2e76d24ecf4f",
+      "text": "Gyarados: Gaaa-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#3",
+      "source_sha256": "ba886f3a71b637afa62650e1c2b9c16c7cde4d7e5057b49f405e021dbd83fa97",
+      "text": "E-este Gyarados... E-ele... está me{NEWLINE}atacando...! S-socorro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#4",
+      "source_sha256": "b1201e63e6486d2cae3283bc3e2578259c9980e0b10cba9e2cc3486190a7e029",
+      "text": "Lance: Essa não. O Gyarados vai atacar{NEWLINE}um turista. Temos que detê-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#5",
+      "source_sha256": "022436403558ba8e6592cc8fa7cff38b128830f1257cae234dc330ae61a64d5c",
+      "text": "{VAR:0103:0}: Deixe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#6",
+      "source_sha256": "08c1ccbffdaa7f4aec8b4c5753699f94e09828e4de2f3787de72f6e6217d0e68",
+      "text": "{VAR:0103:0}: Gyarados, calma! Ninguém aqui{NEWLINE}ameaça você. Pare de atacar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#7",
+      "source_sha256": "ef264db704bb998bfa5cfec83eea1693aa4f1be56841535e7cadaf13660dd541",
+      "text": "Gyarados: Gaaa-ra!{SCROLL}Gyarados avançou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#8",
+      "source_sha256": "cf7ee39424553f237fce7811c8ddcb212a290cb03202dfa2c8311cd7215b5d81",
+      "text": "Uf... Finalmente estou fora de perigo.{NEWLINE}Obrigado por vir me salvar sem pensar{CLEAR}em si.{SCROLL}Quando aquele Gyarados me atropelou,{NEWLINE}as minhas pernas ficaram bambas. Se não{CLEAR}fosse você, nem quero imaginar...{SCROLL}Pelo visto, Pokémon ferozes como{NEWLINE}Gyarados não são para se ver de perto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#9",
+      "source_sha256": "2024f957603bcf5de263074cfc4c2c9547d8cc6da6003f28c8c637bad828677a",
+      "text": "Lance: Não, você está um{NEWLINE}pouco enganado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#10",
+      "source_sha256": "539ed3023c139ddcd4cb796625db0a59fa2e2b4dc23dd8093932d77c92ff79c6",
+      "text": "Ah! O senhor é o Lance, da Elite dos{NEWLINE}Quatro da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#11",
+      "source_sha256": "867ceab7f9fcb2e67923e7ac0b92d2fd913342430a6bb1e8670c60a0708754dd",
+      "text": "Lance: Gyarados é um Pokémon poderoso,{NEWLINE}mas não é tão violento quanto dizem.{CLEAR}Mesmo os selvagens raramente atacam{CLEAR}pessoas sem motivo.{SCROLL}Lance: O que aconteceu agora deve ter{NEWLINE}a ver com as coisas estranhas do Lago{CLEAR}da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#12",
+      "source_sha256": "e12fda0a2d382a5268bd867f25990282eb5e2e80314784513c7703ca16f4cecf",
+      "text": "Hã? É mesmo...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#13",
+      "source_sha256": "dc7082b9a1ddbbdb46b72686a6e8d88acaf0e2afc463ddc3111718c18b001b4c",
+      "text": "Magikarp: Maaa-gi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#14",
+      "source_sha256": "1b9859a8ec45a99705b8235f95f53bcab6dcf1e25c9dbafac8c2f65c2cdc03c2",
+      "text": "Lance: O quê?! Aquele Magikarp não{NEWLINE}dava nenhum sinal de que ia evoluir e{CLEAR}virou um Gyarados?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#15",
+      "source_sha256": "35b362e136bd451369ed81daed2ac024952465685331e86bda676cdfc93fc2df",
+      "text": "Lance: Você também vai atacar as{NEWLINE}pessoas, como o outro? Então vou{CLEAR}ajudá-lo a esfriar a cabeça.{SCROLL}Lance: Vai, Dragonite! Extrema Rapidez!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#16",
+      "source_sha256": "dd1c09509f00f663cd29101e013b37dbf3a16f08c9b365e64bf832b8ac7988e4",
+      "text": "Gyarados: Gaa...???{SCROLL}Gyarados ficou meio zonzo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#17",
+      "source_sha256": "881a049e425c7ea917b0d321cf5f861ecd82e6d352d4c038e5bec5dfc3a9dcbe",
+      "text": "Aaaah! Socorro! Um Gyarados está{NEWLINE}atacando gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#18",
+      "source_sha256": "69e1ea3727eaee146c994fed40c3b677159c2151dc555a89e5604aa83c2c94bc",
+      "text": "Essa não, ali também tem alguém{NEWLINE}sendo atacado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#19",
+      "source_sha256": "74921638d60cdb015bc90ebbaf68e10d0090eb83893e5b7605ae6e8546faeeb8",
+      "text": "Gold: Calma! Eu cuido dessa fera!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#20",
+      "source_sha256": "f25158d0fbe1b516ea8f4ffb9338471ebbc367e6abd313b00c9ba1b5302257e0",
+      "text": "{VAR:FF01:200}Para trás! Deixe com este velho!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#21",
+      "source_sha256": "71af5be475de0964f7e47c9800e6e4ba821155e0d794a68faa17681b8457a5ff",
+      "text": "Pryce: Mamoswine, faça uma parede de{NEWLINE}gelo para deter o Gyarados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#22",
+      "source_sha256": "083d7bdd2809c2f1328abada7c24c43d82176091d8a73b85b9e609a06741ef2b",
+      "text": "Mamoswine: Maaa-mo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#23",
+      "source_sha256": "6f5f92098bc0d5025c8f57263db9727546f03808159fca700fd2e2921807ff2e",
+      "text": "Lance: O Pryce, do Ginásio de Mahogany?{NEWLINE}Não esperava que ele viesse aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#24",
+      "source_sha256": "9d7d0f42a5f35b58ce494a44344e19a2266a8215baa704dcdd2e8b3738ccd893",
+      "text": "Gold: Uau, vovô, o seu Mamoswine é{NEWLINE}demais! Fez uma parede de gelo do nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#25",
+      "source_sha256": "96a00b4ea032430d6737d98108bd740f133bc92affbbcdecf68dfd125e0171b0",
+      "text": "Pryce: Não baixe a guarda. A parede de{NEWLINE}gelo não é tão firme quanto você pensa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#26",
+      "source_sha256": "a1e9b7c4e82f5baf81079cbd2972910204d191898efd60821a456a3a642414cc",
+      "text": "Gold: Beleza! Se o gelo não segura{NEWLINE}você, quem vai segurar sou eu!{CLEAR}Vai, Exbo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#27",
+      "source_sha256": "cbc58d867c01c60536441b3fbdd28bfce8d109858a68b6e96416c2b471761359",
+      "text": "Exbo: Tyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#28",
+      "source_sha256": "521cc8d1b823f8f103e579d506b402f8c58f8624751ce487402a9efa7029ced7",
+      "text": "Gyarados: Gaaa...{SCROLL}Gyarados está exausto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#29",
+      "source_sha256": "b3cbad6865749852d731aa484e0bb162a7188ec2cac9355a404219eff8abbfc0",
+      "text": "Gold: Mandou bem no controle da força,{NEWLINE}Exbo! Vai, Poké Bola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#30",
+      "source_sha256": "ebef125af136fa1b5f2f74bc5342fe3043bfd26d013e599fbafb70146016ba3e",
+      "text": "Lago da Fúria{NEWLINE}Também conhecido como Lago Gyarados",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#31",
+      "source_sha256": "0d4dd94ca35fdf4bece1fa5a2838cd97014140d8926652b6ab92f58177ed0169",
+      "text": "Casa do Guru da Pesca",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#32",
+      "source_sha256": "43a31734ec08ec754fb4dfb1891d46193f56dade1ef2123309bbeba53380c813",
+      "text": "Casa do Guru da Pesca{SCROLL}Recorde atual{NEWLINE}{VAR:0134:0},{VAR:0132:1} cm {VAR:0103:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#33",
+      "source_sha256": "329714e40355e98a9ff2ca81c68c544c2013afc7d8777910f16ebde2efe505a2",
+      "text": "Gold: Ha-ha, consegui! Peguei o{NEWLINE}Gyarados vermelho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#34",
+      "source_sha256": "5007340374c332b829e74534e8afcfdd98cbc1797f36e23744687eb891c6ebcd",
+      "text": "Pryce: Você é bem capaz, rapaz. Eu{NEWLINE}o subestimei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#35",
+      "source_sha256": "32abf19a38b24771290b744a4d295f34a3751e95dc307b7f187165d85b73b42e",
+      "text": "Lance: {VAR:0103:0}, o Pryce é um dos{NEWLINE}veteranos que fundaram a Liga Pokémon{CLEAR}com o Presidente Goodshow.{SCROLL}A experiência e a visão dele superam em{NEWLINE}muito as minhas. Vamos perguntar o que{CLEAR}ele acha de tudo isto no Lago da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#36",
+      "source_sha256": "7a7b5fd5955d3a30f3eb9caeeb16565afa22223f5387f449c03c15ad74306413",
+      "text": "Lance: Gyarados, acalme-se um pouco{NEWLINE}dentro da Poké Bola.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#37",
+      "source_sha256": "088cf8e809c39e930e14f408ccc6f2346501073a2452eeab0f467e05ad4812b7",
+      "text": "Lance: Uf... Já são dois Gyarados{NEWLINE}seguidos que atacam pessoas. Uma{CLEAR}cena assim...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#38",
+      "source_sha256": "220d227493b470e6f29725bff86ae707fc7795ef740b50361b4f3a0a90533d52",
+      "text": "Gold: He-he, não foi nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#39",
+      "source_sha256": "b5319b5def38708907eba80cfcf921b35665e009d9ed170fd0f0b3d8437fd95a",
+      "text": "Lance: Há quanto tempo, Sr. Pryce.{NEWLINE}Quando vi o seu pedido de{CLEAR}aposentadoria na sede da Liga, achei{CLEAR}que o senhor não ia mais se envolver{CLEAR}com os assuntos do mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#40",
+      "source_sha256": "379435062c879dbbfd07e979c789e64a3ab5139b6aecc52f38fa6427c351941b",
+      "text": "Pryce: Oh, oh, é o Lance. E quem está{NEWLINE}ali... não me diga que é...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#41",
+      "source_sha256": "766b84eb78b003e690282fc1828600a74fca948b84f63461b8d78a6980a8b820",
+      "text": "{VAR:0103:0}: Sou {VAR:0103:0}, da Cidade{NEWLINE}de Pallet.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#42",
+      "source_sha256": "65e1ab503b3dbdbec00e0520a182b680ddb8a2b0884e39ae89856e0d17abbf41",
+      "text": "Gold: Vovô, este é o meu ídolo. Com{NEWLINE}título de Campeão da Liga e tudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#43",
+      "source_sha256": "abf23694b5c56680aa91712a33d7abdd24eb47dc4aa92a6e4228626c1ce30ab6",
+      "text": "Gold: Vovô, esta é a minha ídola. Ela é a{NEWLINE}Campeã da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#44",
+      "source_sha256": "929a98dddc137229c8e1eaf6318a5247dda5debf00f76339360c9511be4cdfc0",
+      "text": "Pryce: Então foi você que derrotou{NEWLINE}aquele moleque do Giovanni? Tão jovem, e{CLEAR}já fez o que nós, os velhos, nunca{CLEAR}conseguimos. Impressionante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#45",
+      "source_sha256": "76eab0386e764b6ee3db8d999f245e7b0c2f2c5bae8ef838c18715952ee85d20",
+      "text": "{VAR:0103:0}: É muita gentileza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#46",
+      "source_sha256": "3c7420cdc7cbf141724a240e8b8eacb212921720a1a04b48367430977b6f8e22",
+      "text": "Pryce: Lance, alguém como você não{NEWLINE}fugiria do trabalho para passear no{CLEAR}Lago da Fúria. Também veio porque{CLEAR}sentiu algo errado aqui, não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#47",
+      "source_sha256": "799e97021a429a1a1df70dea4e891aa8b58fedf1b15e70f5b878eda178abee5f",
+      "text": "Lance: Antes de vir, eu só achava{NEWLINE}estranho o Gyarados vermelho.{SCROLL}Mas, quando cheguei, vi que não é tão{NEWLINE}simples assim. Com certeza algo está{CLEAR}acontecendo em torno do Lago da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#48",
+      "source_sha256": "be3aaed9d5d962fc591ed8ff78972d4305b6e35af1db3f775d3b8276777f7ccb",
+      "text": "Pryce: De fato. Eu estava no meu{NEWLINE}Ginásio, pronto para passar uns dias{CLEAR}tranquilos de aposentado, ouvindo rádio{CLEAR}e jogando baralho.{SCROLL}Mas, ultimamente, o sinal do rádio{NEWLINE}ficou péssimo de repente. Hoje não{CLEAR}aguentei mais{SCROLL}e saí para achar um lugar com bom{NEWLINE}sinal e ouvir os novos programas da{CLEAR}Rádio de Goldenrod.{SCROLL}Só que, quanto mais perto do Lago da{NEWLINE}Fúria, pior ficava o sinal.{SCROLL}Pryce: Ou seja, algo em torno do Lago{NEWLINE}da Fúria emite ondas parecidas com as{CLEAR}de rádio.{SCROLL}A fúria do Gyarados vermelho e o{NEWLINE}comportamento estranho dos Pokémon{CLEAR}dos Treinadores pelo caminho devem{CLEAR}estar ligados a essas ondas invisíveis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#49",
+      "source_sha256": "da681f594ac7081421d9c14cd4068f4713960f12d0cd4d3fecfe6cb24e299bb8",
+      "text": "Lance: Agora que o senhor disse, tudo{NEWLINE}faz sentido. Se procurarmos em torno{CLEAR}do lago um aparelho que possa emitir{CLEAR}essas ondas, talvez achemos a origem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#50",
+      "source_sha256": "9ed38e0965c59d9f84322c8c6f73c0adb309d38971c1e2e8983c317b21cab5f1",
+      "text": "Pryce: Hmm. Já estou velho, e as{NEWLINE}pernas não ajudam, então deixo com{CLEAR}vocês, jovens. Espero aqui pelas{CLEAR}boas notícias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#51",
+      "source_sha256": "1d6a54a83a5de9541095c73ca968d4e2e912cb5463c634a617ec4487f431ae80",
+      "text": "Lance: {VAR:0103:0}, vamos nos dividir e{NEWLINE}procurar por aqui algo suspeito, como o{CLEAR}transmissor de que o Pryce falou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#52",
+      "source_sha256": "ba4bffe697accd2bd8b679a1bea8953817cfa8f077879fe39c657feb95dc5acb",
+      "text": "{VAR:0103:0}: Sem problema.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#53",
+      "source_sha256": "10a9514288ceb620ba96c51fc87df6413d321a9f9a3f3aabf730a45db4d5ac60",
+      "text": "Gold: Também vou ajudar! Com uma coisa{NEWLINE}dessas no Lago da Fúria, não posso{CLEAR}fingir que não vi.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#54",
+      "source_sha256": "4cabee1362d9f658ee48fd0a12557f4006d770538b51b692db86dbb4cb1d17be",
+      "text": "Lance: Não poderia ser melhor ter a{NEWLINE}ajuda de um Treinador tão animado.{SCROLL}Lance: Vamos nos dividir para{NEWLINE}investigar. Quando tivermos informações{CLEAR}do aparelho, nos reunimos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#55",
+      "source_sha256": "e37f8edd6b93fee5210a0bd83c6318c17ebf5b2f4e9db54e02664789b96724ad",
+      "text": "Gold: Você viu por aqui algum{NEWLINE}transmissor de ondas suspeito?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#56",
+      "source_sha256": "29ff666bcbeb2be3d377f71c31a0a0a2d9fc618ad0ee6eb11790496a0d50ba1a",
+      "text": "Hã... Do que você está falando? Não{NEWLINE}estou entendendo nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#57",
+      "source_sha256": "e1969317d7218b1bb50e491f582b9a5e9b815ee6e55a0655006e863586ce9b11",
+      "text": "Gold: Que nervosismo é esse? Não está{NEWLINE}aprontando nada, está?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#58",
+      "source_sha256": "898cf04198aa341386cbe2b1b25bb95e65f56bad7108cccf246064c943e06a31",
+      "text": "Não, não! Só levei um susto ao ver o{NEWLINE}Gyarados vermelho, mais nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#59",
+      "source_sha256": "7550c0665491bef70f4c220809190530c563e9dca0b73381c4e59d269c2b110d",
+      "text": "Gold: Oh? É... mesmo...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#60",
+      "source_sha256": "dc6c499059dd1bfc7867119bb0c78f681f6b870da665d177d73ea0fcc240e486",
+      "text": "Gold: Ídolo, aquele cara de capa ali na{NEWLINE}frente parece o Lance, da Elite dos{CLEAR}Quatro da Liga Pokémon.{SCROLL}Com aquela capa, todo mundo o{NEWLINE}reconhece. Acho que você também devia{CLEAR}mudar de roupa para chamar mais{CLEAR}atenção na multidão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#61",
+      "source_sha256": "7e08593ecc9fcb84a7b3b85bc8f39e13bafd6a4b33980f16c005034b287ec0ea",
+      "text": "Gold: Ídolo, achei algo parecido com um{NEWLINE}transmissor de ondas no lado oeste do{CLEAR}Lago da Fúria.{SCROLL}Já contei os detalhes ao Sr. Lance e{NEWLINE}ao Pryce. Conte a eles o que você{CLEAR}achou também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#62",
+      "source_sha256": "c8b50053491af368477a1e3122a58a4d5a252cb192a6320be1c29179f6cb47f3",
+      "text": "Ha-ha-ha! Gyarados vermelhos são{NEWLINE}raros, não são? Se fossem{CLEAR}produzidos em massa para vender,{CLEAR}seria uma fortuna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#63",
+      "source_sha256": "cf60bb8ed77b59a52d09fe01ebebffc3d22ce224bcc1ea3d715c29903e858a99",
+      "text": "Um Gyarados que evolui normalmente é{NEWLINE}azul. Será que ficou vermelho porque{CLEAR}manteve os traços do Magikarp? Então{CLEAR}os Gyarados que evoluem assim não{CLEAR}são perfeitos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#64",
+      "source_sha256": "7cb86c87df636cbd341b07b9833a20d56769014fec868f878d3c48dc97d93651",
+      "text": "Não ligue, estou só falando sozinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#65",
+      "source_sha256": "e85382e2988adc2d616048c5e6f8b0e5ea0afa0a2b632e0bcc93d4d68282b9cd",
+      "text": "Lance: Esse aparelhinho ao seu lado{NEWLINE}é bem incomum. Pode me dizer para{CLEAR}que serve?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#66",
+      "source_sha256": "cefad1fa1a7d855d5892f19f36dd91af76d0213f2e35f4d8a5ea6cb918ad07fe",
+      "text": "Não é da sua conta. Não puxe conversa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#67",
+      "source_sha256": "bbe053e57cfb120474d5975362dfe5cdb86722e13b39302d80933c134a6d135e",
+      "text": "Lance: Não diga isso. Também sou fã de{NEWLINE}tecnologia. É raro encontrar alguém com{CLEAR}o mesmo gosto. Vamos ser amigos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#68",
+      "source_sha256": "1928327cfcd74b72477d4517628a34e3e6e16eb15649852eba830dc1089dc31f",
+      "text": "Com essa roupa tão marcante, está na{NEWLINE}cara que você é o Lance, da Elite dos{CLEAR}Quatro da Liga Pokémon. Não mereço ser{CLEAR}amigo de alguém tão importante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#69",
+      "source_sha256": "27bf2d90bdae02d445ed8749e4180e2fc9d48818529d352ab7c47ec822382582",
+      "text": "Lance: Oh? Então sabe que sou da Elite{NEWLINE}dos Quatro? Isso facilita as coisas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#70",
+      "source_sha256": "bac6ebbe49f0088eb4d437ac6d89dbd4aaa5a59dbf540cbce65531f8ac3baf6d",
+      "text": "O q-que você vai fazer?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#71",
+      "source_sha256": "a1eb4dadf286e5ae5e909a41bb0052c7b1a90b4e2ae334470e7889f180fcc402",
+      "text": "Olá. Sou pesquisador e estudo a{NEWLINE}natureza em torno do Lago da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#72",
+      "source_sha256": "0512910a364ef4ff38a2374daa881c16f722a8fd887d8c2049a1f3d15e59d4c7",
+      "text": "Olá. Sou pesquisador e estudo a{NEWLINE}natureza em torno do Lago da Fúria.{CLEAR}Deseja alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#73",
+      "source_sha256": "52c35230c771394effcafb95ba8eaa083797b3615b8e6f8c5ab7b4faf14a22a7",
+      "text": "Viu um transmissor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#74",
+      "source_sha256": "2190f53a8c00bfb8915e5398b81d4c9425f5a8d7050c7354bf6d473afd3eb51d",
+      "text": "Que aparelho legal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#75",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#76",
+      "source_sha256": "7ec105516aacfd1eb9f7689fadf5945436c82bc3267bcc726a061b39573f2cba",
+      "text": "{VAR:0103:0}: Você viu por aqui algum{NEWLINE}transmissor de ondas esquisito?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#77",
+      "source_sha256": "4300875c59481bc57e65f201b79ed580b02035c7c5ca3dd492a8b87534efba1f",
+      "text": "Não, não vi. Procure em outro lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#78",
+      "source_sha256": "76b8f7cf881029cb7660a18428f8c48d71012ee3bcf1299ca2c987cad73d445c",
+      "text": "{VAR:0103:0}: Esse aparelhinho ao seu lado é{NEWLINE}para monitorar a natureza, não é?{CLEAR}Posso dar uma olhada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#79",
+      "source_sha256": "5cff1e4f89b5e3b017833d74061413ac83c8974b36b7b5ea182652723011aa11",
+      "text": "Não, não! É equipamento profissional. Se{NEWLINE}você mexer, vai quebrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#80",
+      "source_sha256": "61c5ccf5c749ee4acc2dfb3496dfd4f2592ee76a6f9ff8b9fd3c8be4bd714cae",
+      "text": "Investigar o aparelho à força?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#81",
+      "source_sha256": "ce63d33cbbd95f02da86339332a3258d6056755db6ed0194709d743c96e4d240",
+      "text": "{VAR:0103:0}: Tudo bem. Então não{NEWLINE}vou olhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#82",
+      "source_sha256": "0c357cb040603a8f21f8d9592c45dd9b797ca1be729ff64ac4495edf31fba937",
+      "text": "Agradeço a compreensão e{NEWLINE}a colaboração.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#83",
+      "source_sha256": "4cc57c7d976b540c078e3d882ffc336fb54b2f5817f2a30d2d2b102c31f76206",
+      "text": "{VAR:0103:0}: Tudo bem, não vou{NEWLINE}encostar. Só me conte como funciona{CLEAR}esse aparelhinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#84",
+      "source_sha256": "cb32181f8577ad35773f46dccf6717f9830b9fcb2af7f672fbaec6c75d949cfd",
+      "text": "{VAR:0103:0}: Não seja tão egoísta! Deixar{NEWLINE}eu brincar um pouco não faz mal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#85",
+      "source_sha256": "47188b14efbd4509fc1a6932d10e1590799379773f185248892a0055b844858c",
+      "text": "Pare de cobiçar o aparelho! Suma daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#86",
+      "source_sha256": "0e6b7cf1d0e58f4c6b953198eb77b51bddd6fdac2ad01c31e6cc6e941f7adc69",
+      "text": "{VAR:0103:0}: Nem fiz nada, e você já quer{NEWLINE}me expulsar à força. Está escondendo{CLEAR}alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#87",
+      "source_sha256": "4ba73528acb399619cecb417976ff1aaf34f2fb37f06bffa1f3286e738d347ed",
+      "text": "A minha pesquisa acabou, e vou embora{NEWLINE}agora. Pare de me amolar, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#88",
+      "source_sha256": "7238cfd19c28f3f1229b5a13eb55e27b5de8f956c28808c5a0fedfefaa0df241",
+      "text": "{VAR:0103:0}: Pare aí! Está acontecendo{NEWLINE}algo muito grave com a natureza do Lago{CLEAR}da Fúria.{SCROLL}Acho que você tem a ver com isso.{NEWLINE}Explique-se antes de ir, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#89",
+      "source_sha256": "bf4b6bee131d045e14cc4d5a0753df1bcd1af79f4f8c0317eff4aa258bfcf815",
+      "text": "Humpf. Que instinto aguçado! Mas você{NEWLINE}nunca vai me pegar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#90",
+      "source_sha256": "123e7bce75a5ea63796b0785b90692ed6b3a43bf711448ebbfb8d685fe9532c9",
+      "text": "Vamos, Sharpedo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#91",
+      "source_sha256": "8bedaca0a768a20db3c64a7e37f01cd96f930d14f794c89228043c29cf1f7933",
+      "text": "{VAR:0103:0}: Pare aí! Está acontecendo{NEWLINE}algo muito grave com a natureza do Lago{CLEAR}da Fúria.{SCROLL}Acho que você tem a ver com isso. Só vai{NEWLINE}embora depois de se explicar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#92",
+      "source_sha256": "a1da5251fa4d0a1a47a1040c912089ba5f37be9c2a1fe5f1e02a2b86078bba02",
+      "text": "{VAR:0103:0}: Essa técnica de fuga...{NEWLINE}Quanto mais olho, mais parece coisa da{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#93",
+      "source_sha256": "ea8a529f3356f6db68265265ec2f7bf7f0ad3d8760e2c169fe3fa4284a44a037",
+      "text": "Lance: {VAR:0103:0}, o Gold e eu já{NEWLINE}discutimos com o Sr. Pryce as pistas que{CLEAR}achamos. Se você também achou alguma{CLEAR}coisa, conte a ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#94",
+      "source_sha256": "47a78b24f8510930f4e73daf5b8416c2b66e31dfb19f7404aa220a719b15f693",
+      "text": "Pryce: Na velhice, a gente perde a{NEWLINE}vontade de se mexer. A investigação das{CLEAR}ondas fica com vocês, jovens.{SCROLL}Quando descobrirem algo, contem-me sem{NEWLINE}falta. Quero muito saber quem é tão{CLEAR}baixo a ponto de atrapalhar o rádio de{CLEAR}um velho aposentado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#95",
+      "source_sha256": "893f94f824d3dd585bbea8e68dba1dcb3fbcac698a693d577752e12236f59b6e",
+      "text": "Pryce: O Lance e o Gold já me contaram{NEWLINE}as pistas que acharam sobre as ondas. E{CLEAR}você, que tem o título da Liga, também{CLEAR}achou algo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#96",
+      "source_sha256": "3600202378a4906d393a291e4b3bc67d53275befe4c8c0151195d806f2d368dc",
+      "text": "{VAR:0103:0}: Achei. Ao norte do Lago{NEWLINE}da Fúria, um pouco para o oeste,{CLEAR}havia alguém com um aparelho{CLEAR}estranho. Parecia fazer de tudo{CLEAR}para esconder algo.{SCROLL}Quando mostrei que desconfiava, a{NEWLINE}pessoa fugiu sem olhar para trás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#97",
+      "source_sha256": "2b79f013cf2a49f5079084cb630c1efd1a60222c60d0e7eb09114ecc8807ee8f",
+      "text": "Pryce: Esse aparelho estranho... era{NEWLINE}uma caixinha quadrada com antena?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#98",
+      "source_sha256": "f11a6444e002aff37851cbe9fd10af4b0d665e1c10873ff64946017c2c68dfda",
+      "text": "{VAR:0103:0}: Era, exatamente assim. Como o{NEWLINE}senhor sabe?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#99",
+      "source_sha256": "82911f00bde5f35946a83c1754589b7c54e897d061e7ebe13b32a6b212c8016b",
+      "text": "Lance: É que o Gold e eu também{NEWLINE}achamos gente suspeita com o mesmo{CLEAR}aparelho. Foi quase igual ao que você{CLEAR}acabou de contar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#100",
+      "source_sha256": "60371321789ef76df158caedc5cd851ea6a86744e9a640b3b754870dadd36f8e",
+      "text": "Pryce: {VAR:0103:0}, para que lado fugiu{NEWLINE}essa pessoa que você achou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#101",
+      "source_sha256": "0bb0578018caf01a62a33e452f84bd6ce4a46ab89792a72d044ac3e833f442ee",
+      "text": "{VAR:0103:0}: Montou num Pokémon e fugiu{NEWLINE}direto para o sul. Pelo jeito de falar e{CLEAR}de fugir, acho que é bem provável que{CLEAR}seja da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#102",
+      "source_sha256": "ef1f29ab5afb1470581b06e7d67a10bd8a0e890210cb386880005a9559d2f42a",
+      "text": "Gold: Isso! O sujeito que o Sr. Lance{NEWLINE}e eu achamos também correu para o{CLEAR}sul. E o jeito dele era igualzinho ao da{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#103",
+      "source_sha256": "b4377bd98949cf7777095159dda3558f470fe1cc192daa222e2683ca5d34636b",
+      "text": "Pryce: Hmm. Em toda a região, só a{NEWLINE}Equipe Rocket tem tecnologia, gente,{CLEAR}recursos e motivo para criar um{CLEAR}aparelho desses, que interfere nas{CLEAR}ondas de rádio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#104",
+      "source_sha256": "06a4b62a464db4113f180d012b6a307f13293af5c714750142efcb67082fff83",
+      "text": "Gold: A Equipe Rocket está escondida ao{NEWLINE}sul do Lago da Fúria...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#105",
+      "source_sha256": "0f0a86a4c5ce84adb0de9f0e0326cf57cb32a83079318db94e9bdb66257a5f78",
+      "text": "Lance: Na Cidade de Mahogany,{NEWLINE}aqui perto...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#106",
+      "source_sha256": "a80c9278f839ff33a217d896f5228d7174699a1d2d821d043e35b46557b37ff7",
+      "text": "Pryce: Receio que sim. Ultimamente só{NEWLINE}pensei na aposentadoria e descuidei da{CLEAR}Cidade de Mahogany. Nunca imaginei que a{CLEAR}Equipe Rocket se aproveitaria disso.{SCROLL}Pryce: Tudo isto é culpa do meu{NEWLINE}descuido. Se eu não acabar de vez com a{CLEAR}Equipe Rocket, terei vergonha de falar{CLEAR}em aposentadoria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#107",
+      "source_sha256": "05fa723468c5ef95ab4ec02477c9148ed793df751ca8e4b61958fd6267dba7d5",
+      "text": "Pryce: {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#108",
+      "source_sha256": "f27c6b3f7d9f8f76dfd2106b823cd069e9caba40135716323c6f6f3fa2738494",
+      "text": "Pryce: Gold.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#109",
+      "source_sha256": "9488c2bd2934cf760e7141cf3622e79605709ac72732a0baff939d5fe3c561e9",
+      "text": "Pryce: Lance.{SCROLL}Pryce: Peço a vocês, jovens, que{NEWLINE}venham comigo à Cidade de Mahogany,{CLEAR}achem o esconderijo da Equipe Rocket e{CLEAR}prendam todos de uma vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#110",
+      "source_sha256": "7488dd598ecf010715e88a3291a458c4c017bbc20d0d6516125afacb5eeb0a5e",
+      "text": "Lance: Não precisa de cerimônia,{NEWLINE}Sr. Pryce. É o meu dever.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#111",
+      "source_sha256": "57dc9be1f9119b66fbdeba9b3aef6e6356380c3bc21d128e9cc20bc7fcb7a64c",
+      "text": "Gold: Ficar só olhando não faz o{NEWLINE}meu estilo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#112",
+      "source_sha256": "f50361123d29d0deb19e6b471cd7575589d7d4e3aef413897b691167c7eaccd4",
+      "text": "{VAR:0103:0}: Vou ajudar no que puder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#113",
+      "source_sha256": "b8bce7e212daca2ba69ce22eca3c4129848867f6cb3bb81e83876c375d2981f6",
+      "text": "Pryce: Muito bem. Obrigado a todos.{NEWLINE}Vamos já.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#114",
+      "source_sha256": "007d3aecffd1f3e0abd6d82d495d91ad1092e7f00365d2e3aa3e0718151e83c7",
+      "text": "Pryce: Não.{SCROLL}Pryce: A interferência diminuiu, mas o{NEWLINE}meu rádio ainda não funciona.{SCROLL}Então acho que os aparelhos que{NEWLINE}vocês descreveram só amplificam as{CLEAR}ondas. A verdadeira origem não está{CLEAR}no Lago da Fúria.{SCROLL}Como o transmissor e os receptores não{NEWLINE}podem ficar muito longe um do outro, e{CLEAR}aquela gente toda fugiu para o sul,{CLEAR}conclui-se que...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#115",
+      "source_sha256": "c7b99783c1d715ac7fa885aa5b387ab329677da33cb60a89271e6b688e719455",
+      "text": "Lance: Quer dizer que, depois da{NEWLINE}invasão frustrada no Monte Mortar, a{CLEAR}Equipe Rocket ficou escondida perto do{CLEAR}Lago da Fúria esse tempo todo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#116",
+      "source_sha256": "cbc58d867c01c60536441b3fbdd28bfce8d109858a68b6e96416c2b471761359",
+      "text": "Exbo: Tyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#117",
+      "source_sha256": "cf92d81b291999e44f4be3799e309280cec399eb32068fb6f1d245149d27524d",
+      "text": "Dragonite: Draaa-go!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#118",
+      "source_sha256": "b47778c8e16167c449fc4f7482a32c63bf066eaf273f44c80619e5f091fcdccb",
+      "text": "Um Gyarados vermelho? Nunca ouvi{NEWLINE}falar de uma coisa dessas. Hoje vi{CLEAR}mesmo uma novidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#119",
+      "source_sha256": "12d28284e9351f4c84d21924fcdca45a20dc64662e5a114a3d46b83b41031ca0",
+      "text": "Um Gyarados atacando gente...{NEWLINE}Que medo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#120",
+      "source_sha256": "738d4b72820af34728c7fb871d91f4483ce320892c179b74a0c0732a74ac636b",
+      "text": "Desde que o Gyarados vermelho sumiu, há{NEWLINE}bem menos turistas no Lago da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#121",
+      "source_sha256": "336ccfd67365ae4df3db48736909a233759f08de3498b90e42d960a90d2ef871",
+      "text": "Eu já sabia que chove a cântaros no{NEWLINE}Lago da Fúria, então trouxe um{CLEAR}guarda-chuva. Assim posso ver o{CLEAR}Gyarados sem medo de molhar a roupa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#122",
+      "source_sha256": "d3b3d3c08ec86dd30ac2d62b3e882b4cd56c5a38a7c4a349f9fd6a87356195e3",
+      "text": "Ainda bem que aquele garoto me salvou{NEWLINE}agora há pouco. Senão, eu correria um{CLEAR}perigo enorme.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#123",
+      "source_sha256": "c75503dd16dfdd99a276f1b28fe37bed6bc2b11ef3c75ad513708a4c2a252de2",
+      "text": "Magikarp: Maaaa-gi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#124",
+      "source_sha256": "2632c6c6921fe8d7c016a09e27506494d5597dc67fa3da2986fd8511387312e8",
+      "text": "Pesco no Lago da Fúria a vida inteira,{NEWLINE}e é a primeira vez que vejo um{CLEAR}Gyarados vermelho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#125",
+      "source_sha256": "74b64e7af88adc6008bb523d08adae4048c4823fa39328cba67ca2ca4d839287",
+      "text": "De Magikarp a Gyarados, a evolução é{NEWLINE}longa e difícil. Hoje em dia quase não se{CLEAR}vê Gyarados no Lago da Fúria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#126",
+      "source_sha256": "2b64737f019c2c5a100999eefcbb947a13be4615d5cb489ea2151a66003f2330",
+      "text": "Os Pokémon de muitos Treinadores não{NEWLINE}aguentaram a pressão do Gyarados e{CLEAR}deixaram o Lago da Fúria, mas o meu{CLEAR}nem sentiu nada. Isso mostra como ele{CLEAR}é forte.{SCROLL}Quer batalhar com alguém assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#127",
+      "source_sha256": "f26bbd6027d11d2fec250739184dd03790c31090b67b56b578b22cb0de316713",
+      "text": "Individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#128",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#129",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#130",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#131",
+      "source_sha256": "77b53bbd3e7ec1af5695faa79ffecd79cfcfcd7c36f7111408205d8a8121ff4e",
+      "text": "Esta é a equipe perfeita que ganhou 8{NEWLINE}Insígnias comigo. É bom tomar cuidado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#132",
+      "source_sha256": "5c9858c1ce6b17884ae5ddf899cd304ca7cf77f38d5091763457938448df0f9b",
+      "text": "Você é demais! Ainda melhor que a minha{NEWLINE}equipe perfeita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#133",
+      "source_sha256": "292481ec30ef9ada67f6dc8089c7eb85801ab85b2a5e83fd95672385c823125e",
+      "text": "Você não trouxe Pokémon suficientes{NEWLINE}para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#134",
+      "source_sha256": "6c01f150b72d5b5ac3cc420263b246d5fcc5065bf83ca80df191225687526a06",
+      "text": "A Equipe Rocket já criou ondas malignas{NEWLINE}no Lago da Fúria, que fizeram mal aos{CLEAR}Pokémon fracos daqui.{SCROLL}Mas o meu Pokémon não sentiu nada{NEWLINE}naquele incidente. Isso mostra como ele{CLEAR}é forte.{SCROLL}Quer batalhar com alguém assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#135",
+      "source_sha256": "8384992338118aafea79cf894023e343321c15aa24c083feacd5136a8d269e9c",
+      "text": "Não importa o que eu faça, não{NEWLINE}consigo fisgar um Pokémon que{CLEAR}preste. Que raiva! Vamos batalhar{CLEAR}para eu desabafar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#136",
+      "source_sha256": "8856efc5aa843c763cb7e6b31e7783e5568338dff43e6a7df1e9c31c52e7024c",
+      "text": "Por mais que eu tente, no Lago da{NEWLINE}Fúria só consigo fisgar Magikarp.{CLEAR}Aquele Gyarados vermelho deve ter{CLEAR}sido pura sorte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#137",
+      "source_sha256": "03cd97547c364e50f684bf769a7f79a26b98ad6bd3d1eb0d5178c17ae92e59e3",
+      "text": "Uma caixa quadrada com antena. Parece{NEWLINE}um rádio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#138",
+      "source_sha256": "36a06f773adc9f1dfa2348e93b41eae12b2eb11b5e8b3e6681addb5e089dfbdb",
+      "text": "Mamoswine: Maaaa-mo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#139",
+      "source_sha256": "ba8adbcb786e8075b0a829d6976f66cceca4104815856ef2d72df20f4d5b7884",
+      "text": "Posso admirar de novo as ondas{NEWLINE}imponentes do Lago da Fúria. O{CLEAR}Misdreavus também está feliz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#140",
+      "source_sha256": "fc79f98013c4822b55b8fb8fdd48d8481fe296c3f44b1c071562272e6c8ed932",
+      "text": "O Lago da Fúria está tão calmo hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#141",
+      "source_sha256": "b7071089446cc08d3360eef6e4c96ead8d7e2a93cfb50710479f4bb60b7df06a",
+      "text": "Slowbro: Slooo-bro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#142",
+      "source_sha256": "f5b983c525353d596860fabb5f2bc8bf6f4766fcd01f50a860acf975bfd6843a",
+      "text": "Eu pescava aqui com o meu Slowpoke{NEWLINE}quando um Shellder saiu não sei de onde{CLEAR}e mordeu a cauda dele. E aí ele evoluiu{CLEAR}para Slowbro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#143",
+      "source_sha256": "a824034ed809db00512eaf8b5b85ff79e753e9af50ddf70a52692cc98e003b86",
+      "text": "Misdreavus: Miii-dre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#144",
+      "source_sha256": "91dc1f8d1ce168677bc03c790869da912e4ae6561a9c6291f2f20fdcfdf715dd",
+      "text": "Vindo ao Lago da Fúria num dia de sol?{NEWLINE}Pelo visto, você também gosta de{CLEAR}pescar em sossego. Que tal um duelo{CLEAR}entre pescadores?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#145",
+      "source_sha256": "38d468fd064412007ddec74c4d9a631f92a2a252b9c7e2bca3045d3d61745055",
+      "text": "Para honrar o nome de pescador, treinei{NEWLINE}uma equipe muito forte de Pokémon do{CLEAR}tipo Água!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#146",
+      "source_sha256": "9822a0e36e22e3359b977ffa3b9a7a810e07a140a4fe22f8e2d643aa2919d685",
+      "text": "Hmm... Perdi? Acho que os meus Pokémon{NEWLINE}precisam ser mais completos.{SCROLL}Obrigado por me mostrar tanta{NEWLINE}habilidade. Esta é uma Escama Vermelha{CLEAR}que achei no fundo do lago. Fique com{CLEAR}ela de lembrança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#147",
+      "source_sha256": "be46010bb9eea404d8f2eb742d73d913d1e3f0a6f3e179867b2dbe3630d5363e",
+      "text": "Fora Magikarp, não se fisga nada no{NEWLINE}Lago da Fúria. Se procura Pokémon{CLEAR}raros do tipo Água, tente outro lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#148",
+      "source_sha256": "f6d0d51936fccdfe85903e1401ca4ae680aa90633b4fb4fe071347f22f984a30",
+      "text": "Uxie: Uuuuu-xie!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#149",
+      "source_sha256": "e0fb8aa45a74a7f950eab02022d095f6a818ca6dd006229158d6a76d8ebc69e0",
+      "text": "Mesprit: Meeee-pri!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0617#150",
+      "source_sha256": "1336225c1f827e07b2829f543b05e90e389a13188a3bf464397ea93930d888c8",
+      "text": "Azelf: Aaaaa-ze!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

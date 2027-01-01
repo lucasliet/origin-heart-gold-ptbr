@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 31,
+  "source_bank_sha256": "a185499a6742cb9d486150903cc52d7cb99793bacebf6af22456ba9fb0972ee7",
+  "strings": [
+    {
+      "ref": "a027/0031#0",
+      "source_sha256": "43a072ff84a6fd588b005c66dcd5d5628794363f67db0e836f28cee32ed514b0",
+      "text": "Darach: Boas-vindas ao Castelo de{NEWLINE}Batalha. Eu, Darach, estou ao seu{CLEAR}dispor em nome da dona do castelo, a{CLEAR}senhorita Caitlin.{SCROLL}Darach: Primeiro, peço que me confie os{NEWLINE}itens que os seus Pokémon seguram. Em{CLEAR}seguida, aceite estes 10 Pontos de{CLEAR}Castelo, os CP, para usar no castelo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#1",
+      "source_sha256": "7db72b791ad567dd0de6b37fe6ff0193f51bdea4ce6b4b1dfbd67ce2f37ed426",
+      "text": "Boas-vindas.{SCROLL}{VAR:0103:0}, são as regras: confie-me,{NEWLINE}por favor, os itens que os seus{CLEAR}Pokémon seguram.{SCROLL}E aqui estão 10 Pontos de Castelo, os{NEWLINE}CP, para usar no castelo. Aceite-os,{CLEAR}por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#2",
+      "source_sha256": "f728171b0f50d7d01052448c8e24fa999e28eea69d05ebff58b542479ec28df1",
+      "text": "Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#3",
+      "source_sha256": "4cd430924911363a6e8677f008e75e2fd778433c9fbfa31dc6cb8733b582243d",
+      "text": "Pois bem... Entre, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#4",
+      "source_sha256": "b02587a0a099ab7b05db5e0f3d1fa721c7dae667bfba87c9f673262fe01f5195",
+      "text": "Vou recuperar os seus Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#5",
+      "source_sha256": "1d4f89d27a9b56cd3a7ae1badcb5ceaaeac4e89c6f340b36ac09fab911d5cfef",
+      "text": "A seguir, a {VAR:0135:0}.ª batalha.{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#6",
+      "source_sha256": "4131d21cf6481fd905135ec2ded678611c4b573b92045d01febc1e8efab83b2b",
+      "text": "Deseja salvar a última batalha como{NEWLINE}Vídeo de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#7",
+      "source_sha256": "62cb01f0e9c22f209d56f7f1cfa86a4ace5289dd9d351df7beff0e1b926ef578",
+      "text": "A batalha de {VAR:0103:0} foi salva como{NEWLINE}Vídeo de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#8",
+      "source_sha256": "a70ff709e1196ea65c836c61007b16a4f462d50efd9e2e86ae4fdb0e5f9a721d",
+      "text": "Devido a uma falha, não foi possível{NEWLINE}gravar a batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#9",
+      "source_sha256": "81de55b2e94683135ac85bace23faca6d69297170cdc2208be8d727d9b35e505",
+      "text": "Deseja apagar o vídeo que já existe e{NEWLINE}gravar a última batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#10",
+      "source_sha256": "9eee333a463ced8785461ea29db0b425de7bab03a55cf287276b62089d34ec0f",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#11",
+      "source_sha256": "e605870b55386aa26639c83059b210c7386d1383cba125654a26d7e08cfd9866",
+      "text": "Deseja salvar e encerrar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#12",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#13",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#14",
+      "source_sha256": "ddcd0073f2488462bc6db630e44be7da2892b284e6a62e304deeb2621a83aeff",
+      "text": "Deseja desistir do desafio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#15",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#16",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#17",
+      "source_sha256": "8e212b881bbce5d2d8d788d44cfd92a68b6c27451d08cab62e755b44476ddc17",
+      "text": "{VAR:0103:0} está escolhendo. Aguarde{NEWLINE}um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#18",
+      "source_sha256": "dfa7e7663c4e8f942b6c96b3342893dac157c4dcd0a38fb11b3584049d081b33",
+      "text": "{VAR:0103:0} escolheu descansar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#19",
+      "source_sha256": "febdb36be0d0b68f5d341747aaa6f94e05825e54fc367c089da2d3efbea63d7a",
+      "text": "{VAR:0103:0} escolheu recomeçar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#20",
+      "source_sha256": "a07b38f33f81df068813a44472ad823d8de132c7fd7bed22d26c2a8a00a2dd00",
+      "text": "Escolha o que deseja fazer, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#21",
+      "source_sha256": "a0f549c7ab1bbf753e2b6dfb3482fa9141ef9ec8fd83bd93f7ece2a81b0ddf5e",
+      "text": "Permite recuperar os Pokémon e{NEWLINE}alugar itens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#22",
+      "source_sha256": "c5bca80483a32f1187f0a9565cd842112512ca7abf10ef4bc541d3b6872c61fe",
+      "text": "Permite ver informações do oponente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#23",
+      "source_sha256": "0d34b3eecb1d5c9c73331c978756c0cd485711ab9fe155c6b2dcbf81411fa49c",
+      "text": "Batalhar contra um Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#24",
+      "source_sha256": "52995d29d0e490dbd1a231715281eb81bad11365f86d385d2d7be11d65f11b6c",
+      "text": "Permite deixar de batalhar contra{NEWLINE}um Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#25",
+      "source_sha256": "54fc7428e11a9915eba1676b41959fc76ef5d24701a28867ca336e9d0809d618",
+      "text": "Isso custa {VAR:0134:0} CP. Pode ser?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#26",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#27",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#28",
+      "source_sha256": "c37270827770d10d8f8c0f87875254cf487b28e4c3ac6a529fc72d1ba49db9bb",
+      "text": "Lamento muito, mas os seus CP{NEWLINE}não bastam.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#29",
+      "source_sha256": "08bbd1d0f943011319f06bb434e1a7f6850b56df0201ce954d4e7fb2b7df6343",
+      "text": "Daqui em diante, é possível{NEWLINE}escolher “Passar”.{SCROLL}Sempre que não quiser batalhar,{NEWLINE}escolha “Passar”.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#30",
+      "source_sha256": "38b309720ef0a577043c62978d2f81d9d40a4618ed350e6eefeab5ea39aaae4c",
+      "text": "Caitlin: ...... ...... ...... Darach! Dê{NEWLINE}CP a quem tem o título da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#31",
+      "source_sha256": "8729c7f43bb643a505d513962dc7a7cca4467c94b5cf7e941f0ac3ad48050af9",
+      "text": "Darach: {VAR:0103:1}, que vitória{NEWLINE}realmente magnífica.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#32",
+      "source_sha256": "655c2a232a05e8922feb4693d8bf83879caf27960898cf3e0fc2d61026aab0f3",
+      "text": "Darach: {VAR:0103:1}, que{NEWLINE}vitória esplêndida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#33",
+      "source_sha256": "61e3de6e16775766239ea9236b53c590a1dbbce638f87a31d05e2a125f69d84c",
+      "text": "Darach: {VAR:0103:1}, que bela vitória.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#34",
+      "source_sha256": "066239adfe92c26717a65a28f8729d4f0039da6be497163562f1e46054978999",
+      "text": "Darach: {VAR:0103:1}, que{NEWLINE}esforço admirável...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#35",
+      "source_sha256": "fc46ea959c118d011a606b93e3cf70abd11ad7dcde0bf358720db7098e804c6a",
+      "text": "Darach: {VAR:0103:1}, que vitória{NEWLINE}realmente magnífica.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#36",
+      "source_sha256": "d83324244d71a77bb8729839a950e1e37bb58959a9ddfab31d69cf925ec9b27f",
+      "text": "Darach: {VAR:0103:1}, que{NEWLINE}vitória esplêndida.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#37",
+      "source_sha256": "608fa37b714902dac811551feffddb1d698806932a9677baa9704aee3ec655db",
+      "text": "Darach: {VAR:0103:1}, que bela vitória.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#38",
+      "source_sha256": "d3ca00704f2b6fdb23b004d8db5e7a092632308db2ef4fa2e52752aa1b23a60c",
+      "text": "Darach: {VAR:0103:1}, que{NEWLINE}esforço admirável...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#39",
+      "source_sha256": "11a6fbe531c3d169e220521f0679a2bd8e59a5d4890d2456eace9adec5d46fff",
+      "text": "Por ordem da senhorita Caitlin,{NEWLINE}concedo-lhe {VAR:0133:0} CP.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#40",
+      "source_sha256": "64595dac7c621f6252224f29d33cb16af437f840d1097b83167201fff63b8b27",
+      "text": "Darach: Sete batalhas vencidas!{NEWLINE}Meus parabéns!{SCROLL}{VAR:0103:0}, em reconhecimento ao seu{NEWLINE}valor, aceite estes Pontos de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0031#41",
+      "source_sha256": "4c8acb114f2e9cf9cf4f3e797bc105e88a997376d8995b3648cc580a59b1165d",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#42",
+      "source_sha256": "7711a1f2da7b1434b79fb7d51078f7869c0ecde498ec9903744593aea29069e9",
+      "text": "Os itens que guardamos{NEWLINE}serão devolvidos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#43",
+      "source_sha256": "e7787dbcc5958b9470025188eeca17f7ace7257a4d638e0fedf51087999bf971",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#44",
+      "source_sha256": "884c68e22041c078cd0d2511eff1e8d314b5708ef32ac81e89621cbecbe81dc9",
+      "text": "Caitlin: ...Passar? ......{NEWLINE}......Por quê?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#45",
+      "source_sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "text": "CONTINUAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#46",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "GRAVAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#47",
+      "source_sha256": "fff33732fc978a09a1bbdd36973dcd593ace255840e33b34b0996a436bfe4201",
+      "text": "DESCANSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#48",
+      "source_sha256": "3fc3d35af5154999c45341f72d5a4c6a318deddefe4d6e2b757bb7a3f941192d",
+      "text": "RECOMEÇAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#49",
+      "source_sha256": "fb43354d2aaece5132e06ec81d34debe53853569594f5a6b4c8d77a1bb3bdd33",
+      "text": "VOCÊ",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#50",
+      "source_sha256": "4ea064c4d27d36518a1b211e2fee8ad00b5a79f10789dd8ac744bcf5bb9af729",
+      "text": "OPONENTE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#51",
+      "source_sha256": "8acd28caf2723837e3d07795a4a2b79df63d211eadf1700011b2a502bd66fa4c",
+      "text": "BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#52",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "PASSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#53",
+      "source_sha256": "c58862e37d64b8b474edf5bb42dd9db9e0dcbfec6c15f82cab97b4385cc4c896",
+      "text": "Darach: Meus parabéns, {VAR:0103:0}!{SCROLL}Depois de ver a força que você mostrou{NEWLINE}até aqui,{SCROLL}a minha senhorita decidiu que você{NEWLINE}enfrentará o Ás do Castelo.{SCROLL}Tudo pronto?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0031#54",
+      "source_sha256": "110c25738a3106643a7aae55b1d0415b5fe9f895af4ba730e441e05cb718ca86",
+      "text": "Darach: Boas-vindas.{SCROLL}Eu sou Darach, o Mordomo do Castelo.{SCROLL}A senhorita Caitlin, a quem sirvo, é{NEWLINE}muito competitiva...{SCROLL}Mas, por vários motivos, está proibida{NEWLINE}de batalhar.{SCROLL}Por isso, eu enfrentarei você no{NEWLINE}lugar dela.{SCROLL}...Eu, Darach, não pegarei leve.{SCROLL}Pois bem, comecemos! He-he!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#55",
+      "source_sha256": "4123cdcba588a145f00fde6d0c1c5cc9c29e49c59949a4cd43d5c3953b843517",
+      "text": "Darach: A sua força{NEWLINE}continua formidável...{SCROLL}{VAR:0103:0}, é realmente notável.{SCROLL}...No entanto, ao ver as suas batalhas{NEWLINE}de perto,{SCROLL}eu, Darach, percebi uma coisa.{SCROLL}O que seria?{SCROLL}Quem treina Pokémon deve aprender{NEWLINE}etiqueta na batalha!{SCROLL}Pois bem, comecemos! Ha-ha!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0031#56",
+      "source_sha256": "2d185d892545254fa40f23ae67d58b88dbf3bee454547c6a08201de301b7065b",
+      "text": "Darach: {VAR:0103:0}, a sua força é{NEWLINE}mesmo avassaladora!{SCROLL}Nem os antigos ensinamentos de{NEWLINE}Treinador da minha família bastaram{CLEAR}para vencer...{SCROLL}A sua batalha esplêndida deixou a{NEWLINE}senhorita Caitlin de ótimo humor.{SCROLL}{VAR:0103:0}, volte sempre ao castelo.{SCROLL}Será um prazer receber você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0031#57",
+      "source_sha256": "65e3f47fcc2cdfdad3f7f2dade62a2928db63c202df0055672e30e517738647f",
+      "text": "Darach: Entendo...{SCROLL}A fraqueza que senti foi só{NEWLINE}impressão minha...{SCROLL}Ou você a corrigiu no meio{NEWLINE}da batalha...?{SCROLL}Seja como for, meus parabéns!{SCROLL}Ela não diz, mas a senhorita Caitlin{NEWLINE}admira muito o seu modo de batalhar.{SCROLL}Pela senhorita, volte sempre{NEWLINE}ao castelo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

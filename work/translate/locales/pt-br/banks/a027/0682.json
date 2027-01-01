@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 682,
+  "source_bank_sha256": "f2c0dff39891a492b61360a93ee7d2f6a9854120cbc34f4efd06d44f91b50c2e",
+  "strings": [
+    {
+      "ref": "a027/0682#0",
+      "source_sha256": "184bfa0371587f84251099571eae452398e007585caa6f30a40c9448cc1fb4f4",
+      "text": "Mike",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#1",
+      "source_sha256": "deeb65d4e2a7c7c12ffbf1f6ead68e2ec0275d4b581fa5281d22c7c5fc181300",
+      "text": "Nunca enfrentei ninguém tão forte!{SCROLL}Hã? Foi você quem salvou{NEWLINE}os Slowpoke?{SCROLL}Uau! Assim eu nunca ia{NEWLINE}ganhar mesmo!{SCROLL}Ei, se não for incômodo... posso{NEWLINE}trocar telefones com você?{SCROLL}Quero acompanhar de perto tudo o{NEWLINE}que você ainda vai fazer! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#2",
+      "source_sha256": "f5dc70168db19999e4d4ba1e44716ef2596ca9384f278eb59eb8b433af7a35f2",
+      "text": "Uau, valeu!{SCROLL}Agora posso ligar quando acontecer{NEWLINE}alguma coisa{SCROLL}e também quando não acontecer nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#3",
+      "source_sha256": "30173f5ba59fafe3d80e58cad0d9e5272b72890165ea67ad81ead40bd533e4d0",
+      "text": "Ah, não... Eu não sou nenhum esquisito!{SCROLL}Só queria ligar quando acontecesse{NEWLINE}alguma coisa...{SCROLL}E quando não acontecesse nada também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#4",
+      "source_sha256": "c8f98d72ffb46ed23922d42866e4cee898701269cfa6eff5a8366933179e42e8",
+      "text": "Me dá o número do seu telefone? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#5",
+      "source_sha256": "9e2bddc1844f884db1876545b92132104b0f7db9e481100e8b470a9d0e75ff6a",
+      "text": "Hã? Será que você está aqui perto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#6",
+      "source_sha256": "0b9ddde3a0e92998ef99bce22f0c91fb16dec648b665724c02b2ea33690f5dfe",
+      "text": "{VAR:0103:0}, ficou sabendo?{SCROLL}A Equipe Rocket tomou a Torre de Rádio{NEWLINE}de Goldenrod!{SCROLL}...Aliás, o que é a Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#7",
+      "source_sha256": "0b9ddde3a0e92998ef99bce22f0c91fb16dec648b665724c02b2ea33690f5dfe",
+      "text": "{VAR:0103:0}, ficou sabendo?{SCROLL}A Equipe Rocket tomou a Torre de Rádio{NEWLINE}de Goldenrod!{SCROLL}...Aliás, o que é a Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#8",
+      "source_sha256": "b33cefb6070bbefad1e188446ee8fc7cea9a1528f76f78306a5d338855159419",
+      "text": "{VAR:0103:0}, fiquei sabendo! Você venceu{NEWLINE}a Whitney!{SCROLL}Que orgulho ter você como amigo do{NEWLINE}peito! Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#9",
+      "source_sha256": "b33cefb6070bbefad1e188446ee8fc7cea9a1528f76f78306a5d338855159419",
+      "text": "{VAR:0103:0}, fiquei sabendo! Você venceu{NEWLINE}a Whitney!{SCROLL}Que orgulho ter você como amigo do{NEWLINE}peito! Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#10",
+      "source_sha256": "70cd3223898fcee57f71f508f921664c1fa3d95ffb10ab1048f1e229f5b6a312",
+      "text": "Fiquei sabendo!{SCROLL}Você venceu o Morty, de Ecruteak!{NEWLINE}Que incrível!{SCROLL}Na verdade, eu até fui à porta do{NEWLINE}Ginásio torcer por você.{SCROLL}Mas estava todo mundo com velas na{NEWLINE}cabeça. Que arrepio!{SCROLL}Fiquei com medo e voltei para casa...{NEWLINE}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#11",
+      "source_sha256": "70cd3223898fcee57f71f508f921664c1fa3d95ffb10ab1048f1e229f5b6a312",
+      "text": "Fiquei sabendo!{SCROLL}Você venceu o Morty, de Ecruteak!{NEWLINE}Que incrível!{SCROLL}Na verdade, eu até fui à porta do{NEWLINE}Ginásio torcer por você.{SCROLL}Mas estava todo mundo com velas na{NEWLINE}cabeça. Que arrepio!{SCROLL}Fiquei com medo e voltei para casa...{NEWLINE}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#12",
+      "source_sha256": "69a95e89bb11828ee06069ca52ca2379a564ff39df77aa749b8237e2b7564e4a",
+      "text": "Fiquei sabendo!{SCROLL}Você salvou aquele Pokémon do Farol!{SCROLL}Bem que você podia me visitar quando eu{NEWLINE}pegasse um resfriado, {VAR:0103:0}!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#13",
+      "source_sha256": "69a95e89bb11828ee06069ca52ca2379a564ff39df77aa749b8237e2b7564e4a",
+      "text": "Fiquei sabendo!{SCROLL}Você salvou aquele Pokémon do Farol!{SCROLL}Bem que você podia me visitar quando eu{NEWLINE}pegasse um resfriado, {VAR:0103:0}!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#14",
+      "source_sha256": "bc06a4c23ac0818c82d9706026ccb09f619edcac3428a9792202ae74d193c389",
+      "text": "Fiquei sabendo!{SCROLL}Você acabou com o esconderijo da Equipe{NEWLINE}Rocket! Parece herói de cinema!{SCROLL}Aliás, o que é a Equipe Rocket?{SCROLL}Hã? Será que estou por fora{NEWLINE}das notícias?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#15",
+      "source_sha256": "bc06a4c23ac0818c82d9706026ccb09f619edcac3428a9792202ae74d193c389",
+      "text": "Fiquei sabendo!{SCROLL}Você acabou com o esconderijo da Equipe{NEWLINE}Rocket! Parece herói de cinema!{SCROLL}Aliás, o que é a Equipe Rocket?{SCROLL}Hã? Será que estou por fora{NEWLINE}das notícias?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#16",
+      "source_sha256": "7f34696cf01afd57e943d029d06b4408eaae391052282a5978fc84ccc1701504",
+      "text": "Fiquei sabendo! Você brilhou na Torre{NEWLINE}de Rádio! Que estilo!{SCROLL}Ninguém supera você!{SCROLL}Bom, só liguei para dar os parabéns!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#17",
+      "source_sha256": "7f34696cf01afd57e943d029d06b4408eaae391052282a5978fc84ccc1701504",
+      "text": "Fiquei sabendo! Você brilhou na Torre{NEWLINE}de Rádio! Que estilo!{SCROLL}Ninguém supera você!{SCROLL}Bom, só liguei para dar os parabéns!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#18",
+      "source_sha256": "301fa54d466cc05cfc19058c04776c9cb6d7f4e728743736d7f5b4b6885752eb",
+      "text": "Eu vi, {VAR:0103:0}! Você foi à Toca{NEWLINE}do Dragão!{SCROLL}Deu tudo certo, não deu? Não{NEWLINE}precisa ter vergonha! Eu sabia que{CLEAR}você ia conseguir!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#19",
+      "source_sha256": "301fa54d466cc05cfc19058c04776c9cb6d7f4e728743736d7f5b4b6885752eb",
+      "text": "Eu vi, {VAR:0103:0}! Você foi à Toca{NEWLINE}do Dragão!{SCROLL}Deu tudo certo, não deu? Não{NEWLINE}precisa ter vergonha! Eu sabia que{CLEAR}você ia conseguir!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#20",
+      "source_sha256": "1fe60731974bb977f0b02782577d763c5ab3ea66c05e9f7ce5a11c4a2f73726c",
+      "text": "Ontem, na Cidade de New Bark,{SCROLL}vi uma mulher muito parecida com{NEWLINE}você, {VAR:0103:0}.{SCROLL}Hã? Era a sua mãe? Puxa! Eu devia ter{NEWLINE}dado um oi...{SCROLL}Ela deve morrer de orgulho de tudo o{NEWLINE}que você anda fazendo!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#21",
+      "source_sha256": "52e17a20acd1f96962f4f5341ca1b08a184c92e1a70a60716cb4c87dd316552f",
+      "text": "Ontem, na Cidade de New Bark,{SCROLL}vi uma mulher muito parecida com{NEWLINE}você, {VAR:0103:0}.{SCROLL}Hã? Era a sua mãe? Puxa! Eu devia ter{NEWLINE}dado um oi...{SCROLL}Ela deve morrer de orgulho de tudo o{NEWLINE}que você anda fazendo!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#22",
+      "source_sha256": "5bb981a3c28b8ea93d71faafc724e09beff774c5285c9332c83a0a5764c71b5e",
+      "text": "Eu vi! Que pose a sua no{NEWLINE}navio, {VAR:0103:0}!{SCROLL}Você combina com o mar!{SCROLL}Por hoje é só! Tchau, tchau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#23",
+      "source_sha256": "5bb981a3c28b8ea93d71faafc724e09beff774c5285c9332c83a0a5764c71b5e",
+      "text": "Eu vi! Que pose a sua no{NEWLINE}navio, {VAR:0103:0}!{SCROLL}Você combina com o mar!{SCROLL}Por hoje é só! Tchau, tchau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#24",
+      "source_sha256": "12ffebf538d4bc48f11d8063663d4fd8bd6c5d92e7f818b6ad0dfd17726957a2",
+      "text": "Fiquei sabendo! Você ganhou o Passe,{NEWLINE}não foi?{SCROLL}Quando você embarcou, pensei que a{NEWLINE}gente ia ficar um tempão sem se ver. Que{CLEAR}saudade me deu...{SCROLL}Mas, com o Passe, fiquei tranquilo!{SCROLL}Hã? Com Voar a gente pode se ver{NEWLINE}quando quiser? O que é Voar?{SCROLL}Você tem que me explicar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#25",
+      "source_sha256": "12ffebf538d4bc48f11d8063663d4fd8bd6c5d92e7f818b6ad0dfd17726957a2",
+      "text": "Fiquei sabendo! Você ganhou o Passe,{NEWLINE}não foi?{SCROLL}Quando você embarcou, pensei que a{NEWLINE}gente ia ficar um tempão sem se ver. Que{CLEAR}saudade me deu...{SCROLL}Mas, com o Passe, fiquei tranquilo!{SCROLL}Hã? Com Voar a gente pode se ver{NEWLINE}quando quiser? O que é Voar?{SCROLL}Você tem que me explicar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#26",
+      "source_sha256": "e0561380b1b76f7e23b6f10b2566f05a1a0509a7a7d628971f121638cefcc8b9",
+      "text": "Eu vi! O Snorlax finalmente acordou!{SCROLL}Só que eu estava longe e não vi direito.{NEWLINE}Você o acordou tocando flauta?{SCROLL}Que incrível! Parece mágica! Depois a{NEWLINE}gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#27",
+      "source_sha256": "e0561380b1b76f7e23b6f10b2566f05a1a0509a7a7d628971f121638cefcc8b9",
+      "text": "Eu vi! O Snorlax finalmente acordou!{SCROLL}Só que eu estava longe e não vi direito.{NEWLINE}Você o acordou tocando flauta?{SCROLL}Que incrível! Parece mágica! Depois a{NEWLINE}gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#28",
+      "source_sha256": "cc0780aec100b3e39cbaba6d7dc13c602e2a77ab15cee6ebf14be5d0c56263b8",
+      "text": "{VAR:0103:0}, fiquei sabendo!{SCROLL}Em Kanto, você também está com tudo!{NEWLINE}Que sucesso! Já notou?{SCROLL}He-he, dá uma emoção, não dá?{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#29",
+      "source_sha256": "cc0780aec100b3e39cbaba6d7dc13c602e2a77ab15cee6ebf14be5d0c56263b8",
+      "text": "{VAR:0103:0}, fiquei sabendo!{SCROLL}Em Kanto, você também está com tudo!{NEWLINE}Que sucesso! Já notou?{SCROLL}He-he, dá uma emoção, não dá?{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#30",
+      "source_sha256": "1486cfad51d1b471200d0b0fd833c0d0a0f234bb6e0b06b080cf6f6ab5a303e1",
+      "text": "Aonde quer que eu vá, só ouço falar{NEWLINE}de você!{SCROLL}Eu admiro você do fundo do{NEWLINE}coração, {VAR:0103:0}!{SCROLL}Como consegue ser tão forte?{SCROLL}E qual é o seu objetivo agora? Vou{NEWLINE}torcer sempre por você!{SCROLL}A gente ainda vai... se falar de novo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#31",
+      "source_sha256": "1486cfad51d1b471200d0b0fd833c0d0a0f234bb6e0b06b080cf6f6ab5a303e1",
+      "text": "Aonde quer que eu vá, só ouço falar{NEWLINE}de você!{SCROLL}Eu admiro você do fundo do{NEWLINE}coração, {VAR:0103:0}!{SCROLL}Como consegue ser tão forte?{SCROLL}E qual é o seu objetivo agora? Vou{NEWLINE}torcer sempre por você!{SCROLL}A gente ainda vai... se falar de novo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#32",
+      "source_sha256": "b3e7b9164e767be8375c055ff219bdc8e5642b0efe03ea8de079fde12afd2ffd",
+      "text": "{VAR:0103:0}! Mal posso esperar pelos seus{NEWLINE}próximos feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#33",
+      "source_sha256": "b3e7b9164e767be8375c055ff219bdc8e5642b0efe03ea8de079fde12afd2ffd",
+      "text": "{VAR:0103:0}! Mal posso esperar pelos seus{NEWLINE}próximos feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#34",
+      "source_sha256": "34a722a326f87c347dcb0cde92f7d2a6ab9bf996b0ae7e57d44bf618eb4cd574",
+      "text": "Fico todo empolgado quando ouço falar{NEWLINE}dos seus feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#35",
+      "source_sha256": "34a722a326f87c347dcb0cde92f7d2a6ab9bf996b0ae7e57d44bf618eb4cd574",
+      "text": "Fico todo empolgado quando ouço falar{NEWLINE}dos seus feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#36",
+      "source_sha256": "5669de379a251ae50dd27ba54bf0149fd4c0d6b5a57bcc4959dd7bee6e57b00d",
+      "text": "Sempre que penso nos seus feitos,{NEWLINE}{VAR:0103:0}, sinto uma emoção que nem{CLEAR}sei explicar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#37",
+      "source_sha256": "5669de379a251ae50dd27ba54bf0149fd4c0d6b5a57bcc4959dd7bee6e57b00d",
+      "text": "Sempre que penso nos seus feitos,{NEWLINE}{VAR:0103:0}, sinto uma emoção que nem{CLEAR}sei explicar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#38",
+      "source_sha256": "34a722a326f87c347dcb0cde92f7d2a6ab9bf996b0ae7e57d44bf618eb4cd574",
+      "text": "Fico todo empolgado quando ouço falar{NEWLINE}dos seus feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#39",
+      "source_sha256": "95166dd8840c93c57e85b731c54c9789c01e7f6a4050ab4ede7640a0ce2a95b0",
+      "text": "Que bom que você ligou!{SCROLL}Eu também estava prestes a sair em{NEWLINE}viagem! A gente combina mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0682#40",
+      "source_sha256": "0f2cb41b1cbc4752c21d9478db2dccc68905c0a2d8f1764278642366a7fe3dee",
+      "text": "Tudo bem? O que está fazendo? Onde{NEWLINE}você está agora?{SCROLL}Quantas Insígnias já tem? Quanto{NEWLINE}dinheiro juntou?{SCROLL}A sua mãe vai bem? Pegou{NEWLINE}muitos Pokémon?{SCROLL}Será que amanhã faz sol?{SCROLL}Ah, é tanta coisa para perguntar que{NEWLINE}não consigo parar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

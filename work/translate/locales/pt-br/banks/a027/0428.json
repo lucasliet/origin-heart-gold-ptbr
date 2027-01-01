@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 428,
+  "source_bank_sha256": "740f3c9b470965c3519076995b15524ebb293a4e06f8118c7e198736fcdffc81",
+  "strings": [
+    {
+      "ref": "a027/0428#0",
+      "source_sha256": "a8f0dd0d260c1a2822bd5de9cfd8f4c3f859ceaf915286249386ce1fc1d07cac",
+      "text": "Olá! Como{NEWLINE}posso ajudar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#1",
+      "source_sha256": "e805bcde19bd1af6d5c7feda33a5fa0d10078bc89af849ff875dc9aebe9e6e41",
+      "text": "Obrigado pela preferência.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#2",
+      "source_sha256": "3a6c6912eee01c428e6a15be50b8b1efc82ebb35bce1241831f2e45685a8b9b8",
+      "text": "É mesmo? Bom,{NEWLINE}até a próxima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#3",
+      "source_sha256": "7c8837c4d75a5b161861b87718d7d862ba81a3845fd17fed6d31b5eff9f429d5",
+      "text": "Na próxima, volte para comprar algo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#4",
+      "source_sha256": "f129e86edf98fda9c6615910f35450f611c216a1c8d8554eadaec7d33598e225",
+      "text": "É mesmo? Então volte na próxima. Hi-hi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#5",
+      "source_sha256": "3b60249abe9f2565b313e6ed651a0aaf3abdd6a6e8e8a80ea7ee034173fb8551",
+      "text": "Volte sempre! Mas eu fecho à noite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#6",
+      "source_sha256": "05a0aa67aff412b15485825befd12022e4dd2b5d550d6c56218d9abfc82429f1",
+      "text": "Posso ajudar em mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#7",
+      "source_sha256": "718d10d4f6f37ab421413f34f4d71e1670290766ba5066729aac1e0431d85dd6",
+      "text": "Precisa de mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#8",
+      "source_sha256": "efdd3aa8a1ab0b20e5ec434b2202306e2ba105dbd37f569a4767271466bf1e9a",
+      "text": "Gostaria de mais{NEWLINE}alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#9",
+      "source_sha256": "66e03fb1fa9d0b169fdca00b2dc9282724ad3a1dfd09bc78772998ee58f5897e",
+      "text": "Precisa de mais{NEWLINE}alguma coisa? Hi-hi! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#10",
+      "source_sha256": "5d8b534c56aa5ea4d51b98f8ff2acf4ae583fc9756c3f0f172b051125ccfa057",
+      "text": "Quer mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#11",
+      "source_sha256": "809f3b3eb60074ee81113ec656da49d43f9cda5bfcce682e91a9fa0d309fa0c8",
+      "text": "O seu dinheiro não é suficiente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#12",
+      "source_sha256": "2a64d1e4fb15686be01d4d9ff033799b279d9406e90ddd60656b1df4104c07c5",
+      "text": "{VAR:0108:0}? Claro.{NEWLINE}Quantas unidades?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#13",
+      "source_sha256": "f1e809c8adbe51be1351f1fe4a3e70790996f729c70e24144ef26a8329125ddc",
+      "text": "{VAR:0108:0}, e a quantidade é {VAR:0133:1}. São{NEWLINE}${VAR:0137:2}. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#14",
+      "source_sha256": "cdb73757f34ef6e8fe54519adf75ba3dfad951f19a71be29baccce167098caf7",
+      "text": "Unidades: {VAR:0133:0}.{NEWLINE}Total: ${VAR:0137:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#15",
+      "source_sha256": "e9fa969bc33050ecba95fbcb6d3b4b5dcd1c722b1deccdd1521bc7b2e615ad02",
+      "text": "Aqui está!{NEWLINE}Obrigado!{VAR:0202:1}{SCROLL}{VAR:0108:0} foi para o{NEWLINE}bolso {VAR:011B:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#16",
+      "source_sha256": "525eb678bc14aa8bbb07389812856ee6372ffef47beb2cbb45dac8d636f8207f",
+      "text": "Você não tem espaço suficiente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#17",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#18",
+      "source_sha256": "5f7a12061b43fc5743d6cab01996a53ee5059066a298275cfd265d056e3d917b",
+      "text": "${VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#19",
+      "source_sha256": "79124c427daebd8424d9af71adc0208b04b8998aa560f643bcf4feebb38c03d1",
+      "text": "{VAR:0135:0}P",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#20",
+      "source_sha256": "40210f0819eb90fcfef4132500ecdc86ab8a6464fa3957f88261f2dbc22ca1e6",
+      "text": "Você também ganha uma Bola Presenteada{NEWLINE}de brinde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#21",
+      "source_sha256": "94a6500c553cd48906489c85cd906ef052d270aaf00e8ff6501a7f8c3543b90c",
+      "text": "{VAR:010A:0} foi para o seu PC.{VAR:0202:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#22",
+      "source_sha256": "8420ec29aa289d51fa9e2554e6e5c95e3f779af79bcb32303fe2796d43b2c926",
+      "text": "O seu PC está cheio e não guarda{NEWLINE}mais itens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#23",
+      "source_sha256": "ca80871d0abfd80450d8b9556444886d8a488d7a7a14f1bd7160493906e5aebf",
+      "text": "{VAR:010A:0} foi para a Caixa de Selos. {VAR:0202:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#24",
+      "source_sha256": "334e635ef3e21a324fb0686717a75d3feb1b4ebea766b7b5b2cee988036cd35d",
+      "text": "A Caixa de Selos está cheia. Não há mais{NEWLINE}espaço para Selos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#25",
+      "source_sha256": "1e2c8ae2522fe7ffb98ce63d9963847596649dd3e7830df98b5e3643a08badb6",
+      "text": "Hoje não dá para devolver mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#26",
+      "source_sha256": "e1555fa5a2146af4e497b5387bfa53ea33f5d4987c3b14e1df80eb6434511a8d",
+      "text": "Você já tem isto!{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#27",
+      "source_sha256": "cc6f86bd41a680f6c7d5a9de23293f35ed5483f0077f9dd74d19cb25dd6d4404",
+      "text": "COMPRAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#28",
+      "source_sha256": "fb28ba14091d4ffa528d70359561f4b69c5e1cc56293c2f7f0b6288a5e170571",
+      "text": "VENDER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#29",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#30",
+      "source_sha256": "521c8043ca7d7a66005a52a03a8a3c290bde131ef65b17a9380030e10f39f4e9",
+      "text": "Dinheiro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#31",
+      "source_sha256": "9be8b37593bcce6ba029a60e7872dfbe710e0f1d4afab5871801a5c79fb41bf8",
+      "text": "${VAR:0137:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#32",
+      "source_sha256": "5c6b4e9b7a4aeb5fabea2c44d1c6222182fc3581a616f9c3110d32feff38605b",
+      "text": "{VAR:0137:0}P",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#33",
+      "source_sha256": "8ac4bebb6078f31815e705f192575b6e3901d4b73d20a016a519268f520f3869",
+      "text": "Pts. de Atleta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#34",
+      "source_sha256": "17babf57f200b9587d3f423b4684ae2911173239dfb069214d0eeef908178c15",
+      "text": "Na Mochila: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#35",
+      "source_sha256": "ea239cfc25918b25881d4bf6158bd83e446d3831ee7eb8188f3d373450422577",
+      "text": "Na Mochila:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#36",
+      "source_sha256": "38ddbec1cf94515adf3a73a0e62a57dcc4c084bfa17e8cac31bab2645dfaa73d",
+      "text": "{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#37",
+      "source_sha256": "1047cf114c761611c30abbabda63841d2483dd9ea3ee5b7793ec4741ac89b877",
+      "text": "x{VAR:0133:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#38",
+      "source_sha256": "9be8b37593bcce6ba029a60e7872dfbe710e0f1d4afab5871801a5c79fb41bf8",
+      "text": "${VAR:0137:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#39",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#40",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#41",
+      "source_sha256": "cc8ddd67e2c320a04a265718625e4f2960691b61f806e40d2af8ce6d95ea97cc",
+      "text": "O que posso fazer por você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#42",
+      "source_sha256": "2cd2507d65de178ff6e3d7c45b7b0808885ba64401bf12652977ffb76bf83fbe",
+      "text": "COMPRAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#43",
+      "source_sha256": "f07f9e09271a16337d522afda61640bf2768331667a3682a5b2d61cb1f8e1f06",
+      "text": "{VAR:0133:0}/{VAR:0133:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#44",
+      "source_sha256": "434b9ac3c7ead4e9d26ef42b0a625914bfd27cb979459069373fd273252c2e8f",
+      "text": "{VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#45",
+      "source_sha256": "0e42189d20ffe98b570572a0bb354159f8c819b29cb2285cdc82c2606d420446",
+      "text": "{VAR:0132:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#46",
+      "source_sha256": "375343af81b0899efe948b69b0355ceaa23c8e390f42b113b9e1a03dfe4fb25d",
+      "text": "Gostaria{NEWLINE}de {VAR:0108:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#47",
+      "source_sha256": "101fd979bd2c41af0f2f8d7ec66dcc857335d69afd0b1bb35a0e26930ae5a91d",
+      "text": "Aqui está.{NEWLINE}Muito obrigado!{SCROLL}{VAR:0108:0} foi{NEWLINE}para a sua Mochila.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#48",
+      "source_sha256": "969e956eaf96b2c0289cc6e2c26f736c0b3671e39938714acf8a7299c476e38f",
+      "text": "Você não tem pontos suficientes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0428#49",
+      "source_sha256": "268c2333d14df263db280443daa2a8f38e9398c6735dcaa73f4cde5c6571a12f",
+      "text": "Muito bem, aqui está. Muito obrigado!{VAR:0202:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

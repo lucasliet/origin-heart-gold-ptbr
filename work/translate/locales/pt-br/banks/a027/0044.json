@@ -1,0 +1,2085 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 44,
+  "source_bank_sha256": "16356cdfda32fdd5452296c5ca6b7ee5b09a404c5677009c32bdf0ec3bd7345e",
+  "strings": [
+    {
+      "ref": "a027/0044#0",
+      "source_sha256": "67e4be1dd248ae97e32602be18538ccbb6d84ccc9134ff1134f16451ec4a40ca",
+      "text": "Boas-vindas ao Coliseu do Clube de{NEWLINE}Comunicação Pokémon!{SCROLL}Aqui você pode batalhar com os{NEWLINE}seus amigos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#1",
+      "source_sha256": "81204c42b59fba595ddb64c44c31e32b02d3f8dacb96ea065e18a9a37c464959",
+      "text": "Qual modo de batalha você{NEWLINE}quer jogar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#2",
+      "source_sha256": "496b23e90543ccb1092bb6ddc8d1459c0c332f408fba5e7f9b6e894a023368c6",
+      "text": "Quantos jogadores vão batalhar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#3",
+      "source_sha256": "8dc9ca82a2dfd135f491459447da3b9645437794606554837ffa1cd0a1087976",
+      "text": "Fazer uma Batalha Multi com{NEWLINE}4 jogadores? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#4",
+      "source_sha256": "e2c1872038e9f5d23dc360753883e7eef3a3eacf10624b290196afb772ed562b",
+      "text": "PARTICIPAR DE BATALHA MULTI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#5",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#6",
+      "source_sha256": "13a6943119c3506c36baf60e7660718b1bd20a16679b12a3926d8237f4204315",
+      "text": "Há cinco modos de batalha.{SCROLL}Na Batalha Individual, dois{NEWLINE}Treinadores se enfrentam com um{CLEAR}Pokémon de cada lado.{SCROLL}Na Batalha em Dupla, dois Treinadores{NEWLINE}se enfrentam com dois Pokémon de{CLEAR}cada lado.{SCROLL}Na Batalha Mista, cada Treinador{NEWLINE}escolhe três Pokémon e troca um deles{CLEAR}por um do oponente antes de lutar.{SCROLL}Na Batalha Nivelada, Pokémon acima do{NEWLINE}Nv. 50 lutam como se fossem Nv. 50.{SCROLL}Na Batalha Multi, quatro Treinadores{NEWLINE}usam um Pokémon cada em uma batalha de{CLEAR}dois contra dois.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#7",
+      "source_sha256": "1b2c4d9b30259b434d3585c3ccecfb43560980b26679f99059bb2cc95a1a554b",
+      "text": "Você e o seu oponente precisam{NEWLINE}escolher a mesma opção.{SCROLL}Batalha Padrão:{SCROLL}Sem regras especiais. Lute com os{NEWLINE}Pokémon que quiser.{SCROLL}Copa Fantasia: só Pokémon fofos.{SCROLL}Copa Pika: só Pokémon amarelos.{SCROLL}Copa Pérola:{SCROLL}Só Pokémon brancos e do tipo Água.{SCROLL}Copa Diamante:{SCROLL}Só Pokémon do tipo Aço.{SCROLL}Regras: lute com as regras que você{NEWLINE}mesmo definir.{SCROLL}Mas atenção...{SCROLL}O seu oponente precisa confirmar as{NEWLINE}mesmas regras.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#8",
+      "source_sha256": "c434dc7fc12e1910f20946e655d6f36755da1bb7ec7e45b62df330dd0ec5433b",
+      "text": "Quer fazer uma Batalha Padrão?{SCROLL}Ou prefere batalhar com{NEWLINE}regras definidas? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#9",
+      "source_sha256": "44cf4c1487d2e647e3eaa25238888ada38e2e327301bf71d94f42c401dafd5d2",
+      "text": "Com quais regras você{NEWLINE}quer batalhar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#10",
+      "source_sha256": "107226f4d749514d398f6668e04474ebe366d3171f4da18896169a9eba621737",
+      "text": "Para a Batalha em Dupla, você precisa{NEWLINE}de pelo menos dois Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#11",
+      "source_sha256": "a8a5c32bf5524068ef893724063b931bb64fbf765d1f35814047a513ad4a6b2f",
+      "text": "Para a Batalha Mista, você precisa de{NEWLINE}seis Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#12",
+      "source_sha256": "9e5424eb2271b9ec3baa1a774dfa401f51ba0ba60be8c6741bc0b86d0039143c",
+      "text": "Pokémon acima do Nv. 30 não podem{NEWLINE}participar da Copa Fantasia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#13",
+      "source_sha256": "6c8a8fcc2c67381a9cbb68c88ced5012c08f53a6b207886360798ae2322107ef",
+      "text": "Quer salvar no registro as suas{NEWLINE}atividades até agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#14",
+      "source_sha256": "607109560337317f40332fe25f7607c2d9b5b971bdbe6f26995dc935235c90d7",
+      "text": "Já existe um registro salvo.{NEWLINE}Quer substituí-lo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#15",
+      "source_sha256": "e3b21d2e5a161a9300ede007c2d8d7ed1203df45b3ffda7186d42268111dfd39",
+      "text": "Salvando o registro Pokémon... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#16",
+      "source_sha256": "630d90193905b569f82d24e431087b7b75021a08e9209d9eb10cf1296a9d0ed2",
+      "text": "{VAR:0103:0} salvou{NEWLINE}o registro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#17",
+      "source_sha256": "97e558639bb03e261b43fde14103352b69ebf5b9c225450b35f94e3d8372655f",
+      "text": "Quais regras de batalha você{NEWLINE}quer usar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#18",
+      "source_sha256": "230fe9ed0e5301204fee9a9b6175ed6c852ebb309004102993787895d0c61648",
+      "text": "Então escolha as mesmas regras que o{NEWLINE}seu oponente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#19",
+      "source_sha256": "a7858138b953a17e690b118785f2769f4c5ae49c499deb728c76a60f86d27613",
+      "text": "COPA{NEWLINE}{VAR:011A:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#20",
+      "source_sha256": "9ee3c076a148a2972a7f42fc1f4a0506235540f11cc71dc4fa9ecd31297499cf",
+      "text": "SEM{NEWLINE}RESTRIÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#21",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#22",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#23",
+      "source_sha256": "6871689696650f823079a86da042546ce6a3d1ca24ae8086068813633caf39b9",
+      "text": "DUPLA, SEM{NEWLINE}RESTRIÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#24",
+      "source_sha256": "e6f4ad279e4e71356fcced2e32ab82807f68dc600997b822c5268ee7f28cda53",
+      "text": "VERIFICAR POKéMON ESPECIAIS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#25",
+      "source_sha256": "2f5769b610515ce0f146ac9bd38b0e864c58f7c3e999d7640d2ff3642134880c",
+      "text": "Pokémon especiais para a Copa GS...{SCROLL}Entre os Pokémon que{NEWLINE}{VAR:0103:0} encontrou...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#26",
+      "source_sha256": "60057672f838c59a36a9b7e3c66f55ae23277c155b821e98e9a95e0eff50fd74",
+      "text": "{VAR:0100:0}{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#27",
+      "source_sha256": "7a49880852a8e45597e53fd7e408176a5544bc74294acfe5f423909cb3d86ba4",
+      "text": "pode participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#28",
+      "source_sha256": "b210a72f9943472fec4630e13b13440d4a3888b5d116ef2a43017650ed1c35f4",
+      "text": "Parece que não há nenhum.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#29",
+      "source_sha256": "30219d70110b60f9ad0f9df311b7539c45708fd8f126d90bee88abb1a401f41f",
+      "text": "Volte quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#30",
+      "source_sha256": "dcc54577092a3177a56f410166e41c6efe90217a903333fa3289949c38338a61",
+      "text": "Erro de comunicação.{SCROLL}Comece de novo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#31",
+      "source_sha256": "d493b3da1acf89c881f10c1800ecd534e6d549b10928d99bdd51033ae4f23ec9",
+      "text": "A conexão parece instável...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#32",
+      "source_sha256": "8faf24d866fa18fc33aa7ddbd1078f23c7e6c823c0b47c5003966e5c9e262caf",
+      "text": "A conexão do oponente{NEWLINE}parece instável...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#33",
+      "source_sha256": "667250ac10578cbecac0d15a9d6613c2384e7c0ff032da31719bcaa72e4a8391",
+      "text": "Um dos participantes está com a{NEWLINE}conexão ruim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#34",
+      "source_sha256": "28ad6803a7a8cffb205bae8a30f513523839f29d4bf5a8105ce5e47e5cc27740",
+      "text": "Tirar esse participante do grupo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#35",
+      "source_sha256": "869c82d6579486d2092969aa22b1d18438584c76c6a67282a5183d9457783beb",
+      "text": "O participante saiu do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#36",
+      "source_sha256": "fb18055f74c20eef8939ff77917d875fab173e1882a73e23c6463ec07cf93fb6",
+      "text": "Decidam qual dos dois vai liderar{NEWLINE}o grupo.{SCROLL}O outro jogador deve escolher{NEWLINE}“ENTRAR NO GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#37",
+      "source_sha256": "82522b45461b02736ab89a01d90a7711f911cdf2a5e158bd5c71c043ed2dff31",
+      "text": "Batalha Individual! Escolham quem{NEWLINE}vai liderar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#38",
+      "source_sha256": "aee4d1692ff57be644ec073cf02eb466a701b8f6cc6dc325befcd1c54ff0a808",
+      "text": "Aguardando a resposta{NEWLINE}de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#39",
+      "source_sha256": "fb0d856f833ec82973f64c3064ad4f1827892ac0216e67f2087fbbefc01d0343",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu: Não...{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#40",
+      "source_sha256": "d35173ac440f5f0a37ec6aeb82c7d48ffcc3c4ce219edadd955f2f0be5e4e5e6",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu: OK!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#41",
+      "source_sha256": "ac1740f53ea99d1c116019aa8d7908396e4c3fcfe74597b3bf9a6221f4972472",
+      "text": "Batalha Individual! Aguardando o{NEWLINE}contato de um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#42",
+      "source_sha256": "cc6e221fcbbeda44f42acb31c3cdf76bd349ef58605af61aa26c444f3774c822",
+      "text": "{VAR:0103:0} entrou{NEWLINE}em contato!{SCROLL}Começar a Batalha Individual? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#43",
+      "source_sha256": "d35173ac440f5f0a37ec6aeb82c7d48ffcc3c4ce219edadd955f2f0be5e4e5e6",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu: OK!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#44",
+      "source_sha256": "1b4bf83fe6a209fa768a69b22e77f63d4106b951a662f0d457659aec0f4efb5b",
+      "text": "Então entre na sala, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#45",
+      "source_sha256": "b838928e356f936b7d58f03f1cf28e595d5da52fb45170a111e220bf066bd844",
+      "text": "Escolha um amigo para a{NEWLINE}Batalha Individual. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#46",
+      "source_sha256": "18c12f84442121dafbe9cfb0174516109cfd46d5beb95fe123234ea356490de7",
+      "text": "Escolha um amigo para a Batalha{NEWLINE}em Dupla. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#47",
+      "source_sha256": "5149f9076cf10cc04549fcdb0f3c7bc22f60b2c238e050e6af094250ad13810c",
+      "text": "Escolha um amigo para a{NEWLINE}Batalha Mista.{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#48",
+      "source_sha256": "2f5bf7ab8fe3119bb1ae6eb74dd64a292cbba483f3336421ac170e3612d108a5",
+      "text": "Batalha Individual! Aguardando o{NEWLINE}contato de um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#49",
+      "source_sha256": "c2d55f90828118b03671d8054fe251006eb65ab587a3c07b462f4ce8b94f06c1",
+      "text": "Batalha em Dupla! Aguardando o contato{NEWLINE}de um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#50",
+      "source_sha256": "f4293206ca9f2cb44572b0f5e9721c7415f603b156ca21e213c0c679a54619af",
+      "text": "Batalha Mista! Aguardando o contato de{NEWLINE}um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#51",
+      "source_sha256": "20abb0725d4a0fc2d00cd633ef9ff095e72d31def6d0721e0cfd26ed4fe1a725",
+      "text": "{VAR:0103:0} entrou em contato!{NEWLINE}Começar a Batalha Individual? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#52",
+      "source_sha256": "f6a76b34c813466212456c5a57bbea76aaaac8246bcb2e23535fe67e002e0472",
+      "text": "{VAR:0103:0} entrou em contato!{NEWLINE}Começar a Batalha em Dupla? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#53",
+      "source_sha256": "ce0ebee5b068eda3c29cbf28101978025b4b64a1c17795cb60d0a44406d5e59f",
+      "text": "{VAR:0103:0} entrou em contato!{NEWLINE}Começar a Batalha Mista? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#54",
+      "source_sha256": "ba6d67c4e5e5c77cac04694036deefae02dd240122d745fcbf871a757ba48fb6",
+      "text": "Escolha os Pokémon que vão batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#55",
+      "source_sha256": "1459061212e041cb2ab7cfccd46e27c15d46df9ba4467c5ff598eefc404f53f3",
+      "text": "Aguardando{NEWLINE}a escolha de {VAR:0103}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#56",
+      "source_sha256": "5e0839160588be7a50c0b02e6096787d49b8ec619fcfef9a9b74ee6ff737b785",
+      "text": "A batalha foi cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#57",
+      "source_sha256": "b1d307dac62aa2972a32ede7283fbd90e0be2b80c1b607f2b7dda30df8c4ed8a",
+      "text": "Decidam qual dos quatro vai liderar{NEWLINE}o grupo.{SCROLL}Os outros jogadores devem escolher{NEWLINE}“ENTRAR NO GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#58",
+      "source_sha256": "e15afab216043f703ca9753d47e4947cdfc95a92822ebdbd86c1d3d7dc52a562",
+      "text": "Batalha Multi! Escolham quem{NEWLINE}vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#59",
+      "source_sha256": "330dc28527fa2e99a425700d2184cc12b11d2267aabcd237e76eb98e74ffe45d",
+      "text": "{VAR:0103:0} quer entrar no grupo!{NEWLINE}Aguarde, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#60",
+      "source_sha256": "98e1f819fae57d99fb79393adadac166bc9980a031e635bd143fba1b6cf2c34d",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu: Não{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#61",
+      "source_sha256": "c57398aa540f594e57738f576e8762173e89f7aa19de9d3c40f5ed11f027dc0c",
+      "text": "{VAR:0103:0} entrou{NEWLINE}no grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#62",
+      "source_sha256": "3ee594160fb5066f022780f5f2e2084fd14d678770f7443e0dd5f64d9a37ee16",
+      "text": "Batalha Multi! Aguardando os{NEWLINE}outros participantes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#63",
+      "source_sha256": "daeadb1979841abbac5956806cd0f8f764de74d4b5ff9bf4b019b83d22823730",
+      "text": "Batalha Multi! Aguardando o contato de{NEWLINE}um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#64",
+      "source_sha256": "8827d5f1b490133792a1866e8bcd42d3ddda8793ef6fa7b2c29a3609d80218bb",
+      "text": "Deixar este participante fora da{NEWLINE}Batalha Multi? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#65",
+      "source_sha256": "1e2a40976b8d9e2273c653bb8bbbac3ef82e46a6f9b2f32a8b3d9969d3286718",
+      "text": "{VAR:0103:0} entrou{NEWLINE}em contato!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#66",
+      "source_sha256": "a601804e8e29feca275ac692162d370376d28b5ce57014c79fad407fdb0d19a9",
+      "text": "O grupo está completo. Entrem na sala,{NEWLINE}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#67",
+      "source_sha256": "91ca36d8dea3747cdc10ea53307d9c7d3f5e93f79a845ad0d4a8c3d8f96a89c5",
+      "text": "O grupo está completo!{SCROLL}Escolham os Pokémon que vão batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#68",
+      "source_sha256": "bb656f3b30dd8cc342f79ba866c732176e74ceebdaa9f96ce1e8bee76d396ffb",
+      "text": "Aguardando a escolha dos{NEWLINE}outros participantes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#69",
+      "source_sha256": "cb0f09cebb9bf7ff22f56c91f7e2089888a87f7ee610e8880812df3c6e5677d2",
+      "text": "A batalha foi cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#70",
+      "source_sha256": "f05a6ff0e9b17bb921d3e0a132bc016d80ed9714a35d963d4de057954e79da62",
+      "text": "Então entre na sala, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#71",
+      "source_sha256": "3f0c3d7358626750d64530e4a24db537f6f7b7f4d68384088b6ec7af191b4b23",
+      "text": "Boas-vindas à Sala União do Clube{NEWLINE}sem Fio Pokémon!{SCROLL}Aqui você pode interagir com{NEWLINE}muitos Treinadores.{SCROLL}Quer entrar na sala? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#72",
+      "source_sha256": "b05f2ce26e23e8b124635a21459ae24c046b9c7a17c0939e47bced997642a7d8",
+      "text": "Na Sala União aparecem os{NEWLINE}Treinadores perto de você que{CLEAR}também entraram na sala.{SCROLL}Você pode fazer batalhas de um{NEWLINE}contra um, com dois Pokémon de{CLEAR}até Nv. 30.{SCROLL}Também pode trocar Pokémon com{NEWLINE}outro Treinador,{SCROLL}misturar registros ou desenhar com{NEWLINE}os outros jogadores.{SCROLL}Dá até para conversar com quem{NEWLINE}está na sala{SCROLL}e fazer amigos tocando nas falas.{SCROLL}Quer entrar na sala? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#73",
+      "source_sha256": "0b0cd230326b3d72dde7b987bd5b9e22ac3e38fd044c942223abffb1be6fb35a",
+      "text": "Quer salvar no registro as suas{NEWLINE}atividades até agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#74",
+      "source_sha256": "0bf0509810df3dbfde8cb8dda3a1d5f43f3d52d2d5da411cbf882515aadb9d0a",
+      "text": "Já existe um registro Pokémon.{NEWLINE}Quer substituí-lo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#75",
+      "source_sha256": "f3adb4a8804fe4686d74b1b652544b2a0d6ccf477054b2d1217a923c18846595",
+      "text": "Salvando o registro... Não desligue{NEWLINE}o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#76",
+      "source_sha256": "630d90193905b569f82d24e431087b7b75021a08e9209d9eb10cf1296a9d0ed2",
+      "text": "{VAR:0103:0} salvou{NEWLINE}o registro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#77",
+      "source_sha256": "552cd6dacd0f3aa34274aa60f7c9baceec4f713764c4f5e70686f418ad39c38d",
+      "text": "Então divirta-se na Sala União.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#78",
+      "source_sha256": "72724b7776d7ba0d483b0b019ea71333f2a3c7e6381a8811073d6511693cf478",
+      "text": "Boas-vindas ao Canto dos Registros{NEWLINE}do Clube de Comunicação Pokémon!{SCROLL}Aqui você mistura todo tipo de coisa{NEWLINE}com os amigos para deixar a{CLEAR}aventura ainda mais divertida!{SCROLL}Quer entrar na sala? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#79",
+      "source_sha256": "da8f8ca7b280f01cfbe91828740bef0321d9fce46baa2988f1e69b6ea6ca66ab",
+      "text": "No Canto dos Registros, você mistura e{NEWLINE}troca todo tipo de coisa com os amigos.{SCROLL}Isso deixa a aventura bem{NEWLINE}mais divertida.{SCROLL}Misture à vontade!{SCROLL}Podem jogar de 2 a 16 pessoas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#80",
+      "source_sha256": "c3566e2aeec6d1f499d7c539affb04de79778f7fed389ea6f6655db6bbec1514",
+      "text": "Quer salvar no registro as suas{NEWLINE}atividades até agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#81",
+      "source_sha256": "607109560337317f40332fe25f7607c2d9b5b971bdbe6f26995dc935235c90d7",
+      "text": "Já existe um registro salvo.{NEWLINE}Quer substituí-lo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#82",
+      "source_sha256": "f3adb4a8804fe4686d74b1b652544b2a0d6ccf477054b2d1217a923c18846595",
+      "text": "Salvando o registro... Não desligue{NEWLINE}o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#83",
+      "source_sha256": "630d90193905b569f82d24e431087b7b75021a08e9209d9eb10cf1296a9d0ed2",
+      "text": "{VAR:0103:0} salvou{NEWLINE}o registro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#84",
+      "source_sha256": "ce178a381247be2a21ba29a38159e6073f15873381a4af2621bda78bd78e0427",
+      "text": "Escolham uma pessoa para liderar a{NEWLINE}mistura de registros.{SCROLL}Os outros devem escolher entrar{NEWLINE}no grupo. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#85",
+      "source_sha256": "d79b97e823c0aabc852f9c07d3919152672897719487b1378f60442e4feb4c19",
+      "text": "Mistura de Registros! Escolham quem{NEWLINE}vai liderar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#86",
+      "source_sha256": "c57398aa540f594e57738f576e8762173e89f7aa19de9d3c40f5ed11f027dc0c",
+      "text": "{VAR:0103:0} entrou{NEWLINE}no grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#87",
+      "source_sha256": "3dad9d5b92bceee0cf3d43ea919c8b95d84813aedb394daf35b0800aa26562b4",
+      "text": "Canto dos Registros! Aguardando os{NEWLINE}outros participantes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#88",
+      "source_sha256": "64f711ccedd9812fc0a2dce5b8990358b972d9956ad7faeb63140841c075c725",
+      "text": "Canto dos Registros! Aguardando o{NEWLINE}contato de um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#89",
+      "source_sha256": "f86d8b0a028cd917f56d8671c32151ced2ab34cd883647b49601f6d674fd857a",
+      "text": "Aguarde até que todos cheguem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#90",
+      "source_sha256": "33fead81e09f0dc2750647e61cec86a7cf5534b2892814cbdb400f74bd499c68",
+      "text": "Sair da mistura de registros? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#91",
+      "source_sha256": "e97181e2b71158f53028c49d6e8e92b53d875c818806e8199d157ae61de21624",
+      "text": "Já são 16 pessoas.{NEWLINE}Podemos começar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#92",
+      "source_sha256": "86363926d0554958d661a347e4b4f849b247cae393ba316d830e8b3124cd920b",
+      "text": "O grupo está completo! Entrem na sala,{NEWLINE}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#93",
+      "source_sha256": "1bda7efa7614d1d4a0b97fb18350a5643e6401dda0f4369771cef73593a4d43b",
+      "text": "Olá!{SCROLL}É a sua primeira vez usando a{NEWLINE}comunicação sem fio?{SCROLL}Eu sou a Aona, a sua guia.{SCROLL}Vou mostrar o 2º andar do{NEWLINE}Centro Pokémon. Por aqui, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#94",
+      "source_sha256": "22e7f07dd3952a080e083b2fe5ddd3ddc47d65d2921960342517a2ccd1068730",
+      "text": "Aqui no 2º andar há três salas.{SCROLL}A primeira é a da esquerda, a{NEWLINE}Sala União!{SCROLL}Lá você pode interagir com as pessoas{NEWLINE}por perto que também entraram na sala.{SCROLL}Dá para trocar Pokémon, desenhar e{NEWLINE}muito mais!{SCROLL}Agora, vamos à próxima sala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#95",
+      "source_sha256": "c27bb0b97b20bf1f096e70140143fb8b08999453d1eae1494cdbc95613a2e376",
+      "text": "A segunda é a do meio, o Coliseu!{SCROLL}Lá você pode fazer batalhas Pokémon{NEWLINE}com os seus amigos!{SCROLL}Agora, vamos à próxima sala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#96",
+      "source_sha256": "427f1fe41b29272d54ea9e084010117388c6c813a7dcf64e260b1fde81822726",
+      "text": "A terceira é a da direita, o Canto{NEWLINE}dos Registros!{SCROLL}Lá você pode misturar todo tipo de{NEWLINE}coisa com os seus amigos!{SCROLL}Então é isso...{SCROLL}Aproveite a comunicação sem fio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#97",
+      "source_sha256": "2c7fc5854717985a11ce89b1a5f32c310549c7c51b11b454dee3ba24c4708311",
+      "text": "Olá, {VAR:0103:0}!{SCROLL}Eu sou a Aona, guia do 2º andar{NEWLINE}do Centro Pokémon.{SCROLL}Tem alguma dúvida sobre a comunicação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#98",
+      "source_sha256": "5fe6a818db1f89d13572ce4b99ffbe8d366b7cae677731e48c4cfc85e5bdb12f",
+      "text": "Vou explicar os jogos do Clube sem Fio!{SCROLL}Aqui no 2º andar há três salas.{SCROLL}Sobre qual delas quer saber primeiro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#99",
+      "source_sha256": "395eee8123312004193677140c78e3e0ac94ad54a2c0e3bda27352895981f758",
+      "text": "A sala da esquerda é a Sala União!{SCROLL}Lá você pode interagir com as pessoas{NEWLINE}por perto que também entraram na sala.{SCROLL}Dá para trocar Pokémon, desenhar e{NEWLINE}muito mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#100",
+      "source_sha256": "f0df670bc66ea7273cca398279522b356a0b01b3ee14e826af37ade20a783176",
+      "text": "A segunda é a do meio, o Coliseu!{SCROLL}Lá você pode fazer batalhas Pokémon{NEWLINE}com os seus amigos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#101",
+      "source_sha256": "e3f7c100047d12233990d4c6054cd324bd5de98c7520981ce70a01699b7cc09d",
+      "text": "A terceira é a da direita, o Canto{NEWLINE}dos Registros!{SCROLL}Lá você pode misturar todo tipo de{NEWLINE}coisa com os seus amigos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#102",
+      "source_sha256": "abd2d10b8664df2b49c8bded6dd3796e33e308487ce1f9bfd77bad6f58e7548e",
+      "text": "Quer saber sobre outra sala? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#103",
+      "source_sha256": "ee9db7f1bf0dab90f513e14f448df3fe81b7b2a8eb066c75408b37b74d63f6e6",
+      "text": "Se não encontrar o seu amigo,{SCROLL}tente chegar um pouco mais perto dele.{SCROLL}Então é isso...{SCROLL}Aproveite a comunicação sem fio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#104",
+      "source_sha256": "518b5bcf1e463a41d4798b8921c2fe02ca756bfd8e2ff938a081c31b22d78991",
+      "text": "Divirta-se no Clube sem Fio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#105",
+      "source_sha256": "ddae116fca7f5c8d02f7b4280da55415a340088f51d36ec78661b1dec4b39fa7",
+      "text": "Boas-vindas à recepção dos Concursos!{SCROLL}Participe dos Concursos com os{NEWLINE}seus amigos!{SCROLL}De qual tipo de Concurso você{NEWLINE}quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#106",
+      "source_sha256": "ea1442e878bb2e2ce5688a007b7339abb698f43d355d7aacc30e0b0f4166e648",
+      "text": "Estilo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#107",
+      "source_sha256": "430a671a5d3bb270111acbe8947bc7f6532dbae131f8c52d9bd563e4fecb7189",
+      "text": "Beleza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#108",
+      "source_sha256": "19ec1e6752a70b7510b73cc6104d2f5d42be880174c9c9b2b9a8d4bc7963f3dc",
+      "text": "Fofura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#109",
+      "source_sha256": "185bb90320a908df4ede4429eb711ac3f7d2935e4fbd9ff63a779d10df74b381",
+      "text": "Firmeza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#110",
+      "source_sha256": "12279b07b5de0a1501e9256415fb91012cb506ba7d0c04311f6f73ba423e5eb3",
+      "text": "Esperteza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#111",
+      "source_sha256": "9f6b5bc34433c2fa1980defda8ab6f1fdd3f54c4ab44c6099786ebf70d1e2b0c",
+      "text": "Em qual categoria de Concurso você{NEWLINE}quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#112",
+      "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+      "text": "Normal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#113",
+      "source_sha256": "42f67e8cfae4c95469e0f1a2c97c892941313a1b418c98ed57f966e38a184c8e",
+      "text": "Super",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#114",
+      "source_sha256": "4ea02714a1e96276eff8be94c621ed2e96cee2c11b2d13b554b3fa4f11652428",
+      "text": "Hiper",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#115",
+      "source_sha256": "b651da7324dad37ada7abbae89bb6b9c76091bfa912b1e7d9efce9bad70489bc",
+      "text": "Mestre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#116",
+      "source_sha256": "f2bfdb51895d623acb902a3abd881696e4b431cad09ee64a8d3627a2572c6d5b",
+      "text": "Aqui você pode assinar o verso do seu{NEWLINE}Cartão de Treinador.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#117",
+      "source_sha256": "6f53a55620bad7177d6e635d4f60e020361d9f24e80855a2e4cc09a409d8585d",
+      "text": "Assinar o seu Cartão de Treinador?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#118",
+      "source_sha256": "30219d70110b60f9ad0f9df311b7539c45708fd8f126d90bee88abb1a401f41f",
+      "text": "Volte quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#119",
+      "source_sha256": "295b209b39534f35ecdfe5a91b2467f6fbae551622c60447f7a96576adf8a306",
+      "text": "Aqui você pode assinar o verso do seu{NEWLINE}Cartão de Treinador.{SCROLL}Os seus amigos vão ver a assinatura na{NEWLINE}Sala União!{SCROLL}Mas atenção: ao fazer uma assinatura{NEWLINE}nova, a antiga é apagada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#120",
+      "source_sha256": "797a0b5fca66362eaabb2b0591e4e5748f407e23436ad54bc145d15afc5a3879",
+      "text": "Qual conjunto de regras você{NEWLINE}quer usar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#121",
+      "source_sha256": "c6ecf5280aedc8812240d5d879efd114bb3681a82674b72f831dd294af042929",
+      "text": "Batalhar na Copa {VAR:011A:0}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#122",
+      "source_sha256": "e9a4bbd0ef2da61bf7e629d299bb6ce43d38a1c13f4f89cf12d453a8eab8acd3",
+      "text": "Você precisa de pelo menos {VAR:0132:1}{NEWLINE}Pokémon que atendam às regras da{CLEAR}Copa {VAR:011A:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#123",
+      "source_sha256": "81c87cca63edd254e1987ecb878d39c95c33b652df5e7d068de9ed070ec16646",
+      "text": "COPA FANTASIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#124",
+      "source_sha256": "aa61139d8502d9ea72c460c2c08a055975e6deb768c4faccd3132f1a1ce087a1",
+      "text": "COPA PIKA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#125",
+      "source_sha256": "f6032d4f3a733e7f133d9818359cbbd1c28e4b6065c308e81b7de5e323dc9189",
+      "text": "COPINHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#126",
+      "source_sha256": "e589efa0c725577ea883b52b715c7e249802e0c989509f474d73b488119c6769",
+      "text": "COPA MÉDIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#127",
+      "source_sha256": "c7ec1b7b159618af57e3ca7c5b018538c79a6eba50b699b87ec4d052bef83a3c",
+      "text": "COPA GRANDE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#128",
+      "source_sha256": "fc3d4980a2b4cd45c92476f74c0170d9f583736673bfac385c864361905a6823",
+      "text": "Copa{NEWLINE}{VAR:011A:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#129",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#130",
+      "source_sha256": "fac2a67ad87807c4112af2b9201ef929d8c1c80214a6ad5198423398369371a4",
+      "text": "CONFIRMAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#131",
+      "source_sha256": "bbae4fac4b8791fcc4997dbb8a4feb56b5270e424da38776e0090b1ba59cb7ae",
+      "text": "REGRAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#132",
+      "source_sha256": "0dbdf62a5629759287f2859d67287a585f40490393c2da9a1bc24f8051c21635",
+      "text": "Vocês escolheram regras diferentes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#133",
+      "source_sha256": "02b2640a0cd67518628ad6108685362c5d05fa6400c21219d9ee965d2ba220b8",
+      "text": "Escolha os Pokémon que vão participar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#134",
+      "source_sha256": "0a3f2ec5f7e9d963ab2171b19f8c3431269d1904f87e5eaf362d6641dc226793",
+      "text": "Aguarde... Aperte{NEWLINE}B para cancelar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#135",
+      "source_sha256": "85aec205f0b7f0610ea440332ce6ed6836b29ce9af22d09bb4a028af31afd074",
+      "text": "A batalha foi cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#136",
+      "source_sha256": "16aeecf4fb1a649b0428eaa650a8524addff561fa58e2e4f79cc17269a842779",
+      "text": "Não é possível montar uma equipe para a{NEWLINE}Copa {VAR:011A:0} com a soma dos{CLEAR}níveis limitada a {VAR:0134:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#137",
+      "source_sha256": "797a0b5fca66362eaabb2b0591e4e5748f407e23436ad54bc145d15afc5a3879",
+      "text": "Qual conjunto de regras você{NEWLINE}quer usar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#138",
+      "source_sha256": "001c6ab1a1001bdc12f1f4b63f118493bbc10f1e54eefa06375bb5915f287e96",
+      "text": "SEM RESTRIÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#139",
+      "source_sha256": "518b7633e779d7a8a0080e88b7363426e4c5a36e959ecba4a42fa896c31cff54",
+      "text": "Vamos iniciar a comunicação sem{NEWLINE}fio DS. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#140",
+      "source_sha256": "04ef58e533ea50a92630b1ef002ed5aa4e0cf601442909404548e71a135a8813",
+      "text": "Para a Batalha Multi, você precisa de{NEWLINE}pelo menos três Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#141",
+      "source_sha256": "0f13ff8976e37f20c111d516a41296c278666c139829b96a556d0c5db8a87e89",
+      "text": "Para a Batalha Mista, você precisa de{NEWLINE}pelo menos três Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#142",
+      "source_sha256": "53c98f65af07659cd0cfee99fbf222e00e982e49f0cdcf24a00fd5a0846f9b92",
+      "text": "Você está com um Pokémon que não pode{NEWLINE}ser levado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#143",
+      "source_sha256": "14cc023f90e8a83a243df40ee25688d1c8a3bdb48b785310cb75490e6c41c6f0",
+      "text": "Lamento, este serviço ainda está{NEWLINE}sendo preparado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#144",
+      "source_sha256": "57b0a52524205189b0ef96e0e2ff33ac5f9af99aae30af33506f5818a12cbabd",
+      "text": "Pedimos desculpas... Volte depois de{NEWLINE}acabar com a Equipe Rocket...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#145",
+      "source_sha256": "0ee4a17c0f8ccf23ced3543e30d8ff4f213fcbcb4e0747fb20d6e33bae209fd6",
+      "text": "A Copa GS não permite mais de dois{NEWLINE}Pokémon lendários.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#146",
+      "source_sha256": "1e83772948922cebc0b435a2292d2999c06d1d7f97d6ad70945315a2546e4b06",
+      "text": "Pedimos desculpas... Não atendemos{NEWLINE}quem usa roupa preta, quem faz coisas{CLEAR}erradas nem quem é da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#147",
+      "source_sha256": "3ff1cba5cb802de6581b2c0118ee6a89c6ceb1a7968d8e2f6c9b6f6371579db6",
+      "text": "Pedimos desculpas.{SCROLL}O Pichu de Orelha Espetada que você{NEWLINE}ganhou do Professor Elm, da Cidade de{CLEAR}New Bark, não pode passar daqui.{SCROLL}Guarde-o em uma Caixa do PC e{NEWLINE}volte depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#148",
+      "source_sha256": "6fa39ef7ca3a29ba15c5d6015f8e1bac7be9f037adc5e7744e8bdcd7ec00e348",
+      "text": "Eu já sei... que você não é da{NEWLINE}Equipe Rocket.{SCROLL}Não posso ajudar em nada, mas vou{NEWLINE}torcer por você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#149",
+      "source_sha256": "351d686c308a0494210e6ca2c377cfcbb706b7906f64646eb4a3151562e0bd59",
+      "text": "Olá! Vou explicar como funciona o{NEWLINE}Cartão de Treinador.{SCROLL}Ele é a prova da sua aventura de{NEWLINE}treinamento com os seus Pokémon.{SCROLL}Todo tipo de informação é registrada{NEWLINE}nele automaticamente.{SCROLL}Toque no cartão para ver o verso.{SCROLL}No verso, você pode fazer a{NEWLINE}sua assinatura.{SCROLL}Os seus amigos vão vê-la na Sala União!{SCROLL}Mas, ao fazer uma assinatura nova, a{NEWLINE}antiga é apagada.{SCROLL}Tome cuidado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#150",
+      "source_sha256": "589d2fdb082b073f2ceeac3605f251894f187d5a86284092d258ae968ddd967b",
+      "text": "Você não tem Pokémon suficientes{NEWLINE}para participar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#151",
+      "source_sha256": "c5ceafad200d5ccd0cbc9ed9927cedd2f13fb88064ede565419a3fe4270412b1",
+      "text": "O limite de nível foi ultrapassado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#152",
+      "source_sha256": "d6064a601371b28834f64d1dfc047854ed7aee8c39c71a7f973fa77484e3b404",
+      "text": "Boas-vindas à Zona do Safári!{SCROLL}Quer receber a Zona do Safári de{NEWLINE}um amigo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#153",
+      "source_sha256": "3f0c3e4a54daa6e597d8d3d502a023b191aa7b4a08f8646cf4ef7d89be5f36bb",
+      "text": "Quer salvar no registro Pokémon as{NEWLINE}suas atividades até agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#154",
+      "source_sha256": "4612c1da606894e1dce61933e31720d52bf102ad2ec3c808c85a3c4294617d3e",
+      "text": "O registro anterior será{NEWLINE}substituído. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#155",
+      "source_sha256": "38ab35426bd05f57de8b279e4940bec46cdf07c744518842f3bfd1b45d940eee",
+      "text": "Salvando o registro Pokémon... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#156",
+      "source_sha256": "d0130c8eeb28ca61b30fea12dafe0380c9b700278cbf30441877fc6574b9f8f1",
+      "text": "{VAR:0103:0} salvou{NEWLINE}o registro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#157",
+      "source_sha256": "be6ff6abbb77777b0b1356d57ccf490e39ec4dd5d8571a17fc883376d0714415",
+      "text": "Decidam qual dos dois vai{NEWLINE}liderar. O outro deve escolher{CLEAR}entrar no grupo. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#158",
+      "source_sha256": "521412d84174c1e0ba884b79f08d8062b75c661593e6a1c3bddc4b1e91c7cdf6",
+      "text": "Escolha com quem trocar a Zona{NEWLINE}do Safári. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#159",
+      "source_sha256": "176cc87c011b340d6399257eb0d8631c0f0154c65140e7f4bd6277010385d06a",
+      "text": "Aguardando a resposta{NEWLINE}de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#160",
+      "source_sha256": "d538f0cc28a9cee0685533053048421e48dca04be41bc350e400ccd5f93ed7d5",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu OK.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#161",
+      "source_sha256": "5b37a0b8dbde75fa9fc0e3619c6881a3131596db3c3a6d16460e2f6f3d79289e",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu Não...{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#162",
+      "source_sha256": "8a1f3175a769ee8dea11b38050936711ca9cc8d439fc022b6635ec3183679c46",
+      "text": "Sair do grupo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#163",
+      "source_sha256": "d11fd33bd77e6cf4a5841d75364032006ac05c6051c11bd1a045b0d6f3ce3433",
+      "text": "Você saiu do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#164",
+      "source_sha256": "c5dbc85f1f1d57b55450202452456a77760acc93253ae70942386cb4e30837ec",
+      "text": "Aguardando o contato de um amigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#165",
+      "source_sha256": "19a0189287bf67f1a28a6067c9d8b9f9b0ddd1f2858794140cfae19234073135",
+      "text": "{VAR:0103:0} entrou em contato!{SCROLL}Trocar a Zona do Safári{NEWLINE}com {VAR:0103:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#166",
+      "source_sha256": "d538f0cc28a9cee0685533053048421e48dca04be41bc350e400ccd5f93ed7d5",
+      "text": "{VAR:0103:0}{NEWLINE}respondeu OK.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#167",
+      "source_sha256": "1e93139c9aea37f9ea5d359f63891e68deb01e26a1da980ad7c29ed5319769cb",
+      "text": "Recebendo a Zona do Safári. Aguarde. {VAR:0201:60}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#168",
+      "source_sha256": "7f27e8d71ac6b3e1ab423dbc7c3693e077f6461a0d6968934bf05cd60f9f07ab",
+      "text": "Você recebeu a Zona do Safári{NEWLINE}de {VAR:0103:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#169",
+      "source_sha256": "9857bec8768dfec2e5235324881be7aa1c29c0885247cfcdf1ec17d09663ba60",
+      "text": "A troca de Zona do Safári terminou!{SCROLL}Entre pela recepção ao lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#170",
+      "source_sha256": "f45ac198df11fe211fd3e603e180d8009f97c98ba1c843c15117baf16da12e4a",
+      "text": "Lamento, este serviço ainda está{NEWLINE}sendo preparado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#171",
+      "source_sha256": "918a2edd0277de4a4414d0d9295e5a28e6e7373d88dff67b8d97df660b038213",
+      "text": "Volte quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0044#172",
+      "source_sha256": "9d189569a3036d86142928c2d967e4107f6091af56cb1b1fa8b2a3e57a27aed9",
+      "text": "Pedimos desculpas.{SCROLL}O Pokémon de orelha espetada que está{NEWLINE}com você... não consta no banco de{CLEAR}dados do Centro Pokémon, então{CLEAR}infelizmente não pode passar.{SCROLL}Guarde-o em uma Caixa do PC e{NEWLINE}volte depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

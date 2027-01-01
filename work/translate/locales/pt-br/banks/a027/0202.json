@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 202,
+  "source_bank_sha256": "26d0ec57c467d2b90657b52cd27bb4f63e92a1ebf6068dc1eb9bea8db87aea5c",
+  "strings": [
+    {
+      "ref": "a027/0202#0",
+      "source_sha256": "e5f77847d1389b3cf4946c18b4fc410d00ae0f09bcb44eb276d755bf08fe07e5",
+      "text": "Oi! Tudo certo?{SCROLL}Você está no grupo {VAR:0101:1},{NEWLINE}liderado por {VAR:0103:0}, não é?{SCROLL}Quer sair desse grupo e entrar{NEWLINE}em outro?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#1",
+      "source_sha256": "762fca7602f4c39da30a5eed3db3f30c2616c3a9325ed8910f73e03c834342b2",
+      "text": "Oi! Tudo certo?{SCROLL}Você está no grupo {VAR:0101:1},{NEWLINE}liderado por {VAR:0103:0}, não é?{SCROLL}Quer desfazer esse grupo e formar{NEWLINE}um novo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#2",
+      "source_sha256": "3b91d8d53ebfca4c695712fa2a1fba585b9fab690fcd557815642e4b2499affc",
+      "text": "Quer entrar em um grupo?{SCROLL}Num grupo, você pode competir ou{NEWLINE}cooperar com os seus amigos.{SCROLL}É muito divertido!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#3",
+      "source_sha256": "cde4b2b6283ff8bcacced0c8f76ab6d8e160e2b4ddbc149974d1c42b5e648dd2",
+      "text": "Em qual grupo quer entrar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#4",
+      "source_sha256": "da3dc5f8aa8da3cb37b6f95fa7c29d1c16f9e5caf03d9511962da5b91e78658c",
+      "text": "Ah. Que pena...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#5",
+      "source_sha256": "6887e3f619da71ed117ab557943cff655aa16aa27dc3371b0b96d88130b7b120",
+      "text": "Vamos formar um grupo!{SCROLL}O grupo que você formou antes vai{NEWLINE}deixar de existir. Tudo bem?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#6",
+      "source_sha256": "d97b72f2f8456c44a079344ccf63b3adb48a6af9f585770da3434485d9f587ca",
+      "text": "Legal! Então pense com carinho no nome{NEWLINE}do grupo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#7",
+      "source_sha256": "8f624753325f59424ff2cb8da41af3feb05cedeb7452d573c2d3a8af63d4cc74",
+      "text": "Grupo {VAR:0101:0}! Hmm, que nome ótimo!{SCROLL}Líder: {VAR:0103:1}! Aposto que vai atrair{NEWLINE}muita gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#8",
+      "source_sha256": "c631cf74f398c87471f4cb1eeaf536b07aeff050f5da23f49e5323d9a653a6b9",
+      "text": "Grupo {VAR:0101:0}! {VAR:0103:1} é quem{NEWLINE}lidera! Quer entrar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#9",
+      "source_sha256": "a0eb6f8a2a2127321601c68cb6ad5a8ef7c2bb227051b6ec9a1a3eb86d8d4c55",
+      "text": "Certo! A partir de agora, {VAR:0103:0} faz{NEWLINE}parte do grupo {VAR:0101:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#10",
+      "source_sha256": "2c4565ba60d2f5ab978d4ebabaa995c60527b7de390e11abc5a04f1ec2216426",
+      "text": "Forme um grupo e entre na Sala{NEWLINE}União. Assim, os seus amigos podem{CLEAR}entrar no mesmo grupo.{SCROLL}Num mesmo grupo, os mesmos eventos{NEWLINE}acontecem para todos.{SCROLL}É emocionante!{SCROLL}Qualquer um pode formar um grupo, e{NEWLINE}qualquer um pode entrar!{SCROLL}Junte logo muitos amigos para todos{NEWLINE}se divertirem!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#11",
+      "source_sha256": "525880ae964de111bdddc6dd8d53dac8aa943eef4f25d147fcd6952c73727b4a",
+      "text": "FORMAR GRUPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#12",
+      "source_sha256": "eea0696b828db0021ff9d9c8365c187612f0df58368e5be77547e53048513539",
+      "text": "ENTRAR NUM GRUPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#13",
+      "source_sha256": "4262c45dc797bb0cd5008331ef25b684413859f55b73c71fb4e2c01b645dbbb7",
+      "text": "INFORMAÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#14",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#15",
+      "source_sha256": "8c6327b5a416e8a26ce38683f59a3267bf570d3d6d2c3aa15af9a5ebae89b8ca",
+      "text": "GRUPO{NEWLINE}{VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#16",
+      "source_sha256": "54599a76ee7f7b0e825adb9d4f4c4231c760df0c15b311af2592302aba11c3c7",
+      "text": "GRUPO{NEWLINE}{VAR:0101:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#17",
+      "source_sha256": "1ce514d67e00646b1145107abf77c25d4f19f6c1f25dec92174203fb420b4e6d",
+      "text": "GRUPO{NEWLINE}{VAR:0101:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#18",
+      "source_sha256": "72ec9893552069327836c0c53977cc2beee970ca87505344ae58a2f0c617848c",
+      "text": "GRUPO{NEWLINE}{VAR:0101:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#19",
+      "source_sha256": "20e927cd6283f6dc8585d447e2afb3c587136772485e6a38a6a47311b3a004dd",
+      "text": "GRUPO{NEWLINE}{VAR:0101:4}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#20",
+      "source_sha256": "8c6327b5a416e8a26ce38683f59a3267bf570d3d6d2c3aa15af9a5ebae89b8ca",
+      "text": "GRUPO {VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#21",
+      "source_sha256": "54599a76ee7f7b0e825adb9d4f4c4231c760df0c15b311af2592302aba11c3c7",
+      "text": "GRUPO {VAR:0101:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#22",
+      "source_sha256": "1ce514d67e00646b1145107abf77c25d4f19f6c1f25dec92174203fb420b4e6d",
+      "text": "GRUPO {VAR:0101:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#23",
+      "source_sha256": "72ec9893552069327836c0c53977cc2beee970ca87505344ae58a2f0c617848c",
+      "text": "GRUPO {VAR:0101:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#24",
+      "source_sha256": "20e927cd6283f6dc8585d447e2afb3c587136772485e6a38a6a47311b3a004dd",
+      "text": "GRUPO {VAR:0101:4}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#25",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#26",
+      "source_sha256": "fab33b8af8870fd899cdf84862f7251d7188a10323f0ea5169d509e43104a482",
+      "text": "Esse grupo? {VAR:0103:0} já não o formou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0202#27",
+      "source_sha256": "352f264322e8e8933a17b6cfd017ee91c76d2db0a3afea2292650a5080fb1ae3",
+      "text": "Esse nome já está em uso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

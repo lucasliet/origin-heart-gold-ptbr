@@ -1,0 +1,2829 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 119,
+  "source_bank_sha256": "bb313a70ab92e25950ec3e523999face9a2315fb9eb4a810ac6e0904be14934f",
+  "strings": [
+    {
+      "ref": "a027/0119#0",
+      "source_sha256": "d5a395ec3eaa1ccfadf6a8aa68338a6573c5383de4a2b9003fdf9ba96e6ef9d3",
+      "text": "O meu Magnemite sente o magnetismo da{NEWLINE}Terra e consegue até interferir nele.{SCROLL}Para aproveitar esse talento, eu o{NEWLINE}trouxe para explorar o Monte Mortar.{CLEAR}Quem sabe a gente não acha um{CLEAR}tesouro interessante?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#1",
+      "source_sha256": "8670b139d0b6a138eef8639220e964750eec578e96fe75c722a33264d819dc31",
+      "text": "Convidar para a expedição",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#2",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#3",
+      "source_sha256": "2f266b5071359e29648c357fcb7578e0bfd09abd7cf37db4c3fd075bc6fabd1c",
+      "text": "{VAR:0103:0}: Tem gente querendo montar{NEWLINE}uma equipe para explorar o fundo do{CLEAR}Monte Mortar. Quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#4",
+      "source_sha256": "c1866253895290c531ef9c701c331fd95d40e761706362d0e0702b8792ccdb3c",
+      "text": "Oh? Uma expedição em equipe? Boa ideia.{NEWLINE}Mas, para me ter na equipe, você{CLEAR}precisa ter capacidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#5",
+      "source_sha256": "12f6116b5e43d33c2f96d9c1afc422094b5c62f5cb6354e15ff31af9c0f8c09c",
+      "text": "{VAR:0103:0}: Capacidade? Para batalhas{NEWLINE}Pokémon? Nisso eu sou fera.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#6",
+      "source_sha256": "016999e8371aa92b963d1ee1f5a34359b24055749d0f70b8971db5f71c671d7f",
+      "text": "Que ingenuidade. A gente vai explorar,{NEWLINE}não disputar a Liga Índigo. Ninguém{CLEAR}precisa ser um gênio das batalhas.{SCROLL}Mas, para ser da minha equipe, você{NEWLINE}precisa mostrar que entende o{CLEAR}suficiente de aventuras na natureza.{SCROLL}Se acertar as minhas perguntas,{NEWLINE}reconheço o seu conhecimento e entro{CLEAR}na expedição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#7",
+      "source_sha256": "a3027e8c6faecd003c0efb008fff777de29fdbdad75605a957108135b4ad82cb",
+      "text": "Uma antiga estátua de Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#8",
+      "source_sha256": "9a3cbc738dac8de84dbdb92c92b896d86d852e6abfba738d4c2af81eae1f8c75",
+      "text": "A estátua ressoou com o Orbe Lustroso{NEWLINE}que você carrega!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#9",
+      "source_sha256": "c270ec9a9339ee0585ad8c0eb13fdf692b50679841dc4b4ae244b7d3cab63fff",
+      "text": "{VAR:0103:0}: Sem problema. Pode perguntar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#10",
+      "source_sha256": "4d96349329ed7609091a2373111b26b97a62ac544dc411f379dc0607ffbf1117",
+      "text": "Certo, aí vai a primeira pergunta:{SCROLL}na região de Johto, de qual Ginásio é a{NEWLINE}Insígnia necessária para usar Força?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#11",
+      "source_sha256": "b6ae175c5b45f725d52a93307f7926f525a3801313742d55c2de8f3664d0dde2",
+      "text": "Goldenrod",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#12",
+      "source_sha256": "a55707cf08d5b8ed56fac095807e3e3a262fc50bb672e2f8178f3d5f570afd0a",
+      "text": "Ecruteak",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#13",
+      "source_sha256": "0b0232355d4add5c4555bd026dc23d8ad60c03262ee989b8d5f5b1470d1aad59",
+      "text": "Olivine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#14",
+      "source_sha256": "16c927e0babe2bb4c87a91e869f29a59ad5061b5dd5358785ffbfe10f5eb413b",
+      "text": "Cianwood",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#15",
+      "source_sha256": "2b268f49b11ceba5bac5721093bef69fb42ccae95bfb32e440f3c1ad2f4b25c8",
+      "text": "Agora, a segunda pergunta:{SCROLL}qual destes Pokémon não pode usar{NEWLINE}Clarão para iluminar uma caverna?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#16",
+      "source_sha256": "4888d09391985ec6d24b73e0c2034f5b761b2fc85251c0b0222eb4048d4a7e34",
+      "text": "Venomoth",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#17",
+      "source_sha256": "39093c053daec3793601f6f7e82a20d339ad29fbf8d54b05f6e92702e5929d39",
+      "text": "Misdreavus",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#18",
+      "source_sha256": "2efb2f78d9e48b8891d2b992d28c2eddc0d7c9440eb2d79094ad51df2dfbdf99",
+      "text": "Shedinja",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#19",
+      "source_sha256": "b463a4fea75cfe80fe80db3ebdda3a629f5f275be9813a76ce46c8804943b62e",
+      "text": "Chimchar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#20",
+      "source_sha256": "2046899e9c213dbc80dc8f7a543d356323f2382207e39c0403e8bfc63ecdf014",
+      "text": "Agora, a quarta pergunta:{SCROLL}se um Pokémon é envenenado em batalha{NEWLINE}e você continua a viagem sem tratá-lo,{CLEAR}o que acontece com ele no fim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#21",
+      "source_sha256": "679bae93d3719b4c5d9c82851588dace7e6144a492a5ae08f317ed41b2ca8be7",
+      "text": "Morre envenenado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#22",
+      "source_sha256": "8a9dc74271ca6c5290451ce56a597df124d9555ca470e54e27bbf9f208f16260",
+      "text": "Fora da batalha, nada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#23",
+      "source_sha256": "a6706a65891486d151b204521a081a041cf6f6af6fc6b18a12d437a01d072dba",
+      "text": "Aguenta na raça",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#24",
+      "source_sha256": "379c840fc44c39651382683d27f1a4cf74b86aa959e5c516562a5de6ecd83b17",
+      "text": "Sara depois da batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#25",
+      "source_sha256": "b53c0a9c62278014921fe10a638b45945da427a537029769cd123ec3200bbe6b",
+      "text": "Agora, a terceira pergunta:{SCROLL}que item um Pokémon deve segurar para{NEWLINE}reduzir ao máximo os encontros com{CLEAR}Pokémon selvagens nas cavernas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#26",
+      "source_sha256": "76ef3e79f423c611a70e6a468526ca413287353d05fbc2f1167ede2a237a9173",
+      "text": "Pedra do Rei",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#27",
+      "source_sha256": "41055caca91fed59f801b8b5e97d679bf1bcb152b80aaeabd5f34004e534729d",
+      "text": "Talismã Puro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#28",
+      "source_sha256": "11a8b3e6d71167ab36f959d113a7276068c0a39e2a08af37f2db5db76eb6bc89",
+      "text": "Orbe Tóxico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#29",
+      "source_sha256": "eefdb4a76bb1f9eb3b32b27806ac6bd18dd20696e6684434124ea2cb45e21c90",
+      "text": "Sino da Calma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#30",
+      "source_sha256": "024b421869ef0568532876b25f01fa9979ec46a1e06f370ef10cdb497e4110fc",
+      "text": "E agora, a última pergunta:{SCROLL}se alguém da sua expedição tiver{NEWLINE}problemas, o que você faz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#31",
+      "source_sha256": "038e1819977ad3abbec6b3b823d21a8a42b1329585a041d30ba2f8321aee3ff5",
+      "text": "Fujo e deixo para trás",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#32",
+      "source_sha256": "14fc09dd2d4f3dcd15a53cb37a5dedc143506c5a7e9aba18ae49062d6949358d",
+      "text": "Vou ajudar na hora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#33",
+      "source_sha256": "fe4de4334efd3577f49cbc9daa8f61652ee0d6b55a66ae38cbaf6c5580c41e36",
+      "text": "Vou buscar ajuda",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#34",
+      "source_sha256": "81d93cec16c66815e2bd81f63d1ae184201122b3236f123747edf62e9d89b3ba",
+      "text": "Finjo que não vi e sigo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#35",
+      "source_sha256": "978b740567c7767863d8d4c97eed10adef26a524df534dfa47cc5d6c7e5df423",
+      "text": "Nada mal, nada mal. Gostei muito das{NEWLINE}suas respostas. Decidi entrar na{CLEAR}sua expedição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#36",
+      "source_sha256": "4bf8de2f073e21bc22c6b88c1818d724a327962a074664bd25d7bc4692a4c084",
+      "text": "{VAR:0103:0}: Que bom que você topou! Quem{NEWLINE}teve a ideia da expedição está na{CLEAR}caverna logo adiante. Vá se encontrar{CLEAR}com ele lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#37",
+      "source_sha256": "8b219f604a4c959c3ac20ed3e887dffb2ce322e5dc085b91bfb87976a8cfd0d3",
+      "text": "Certo, até daqui a pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#38",
+      "source_sha256": "f1e0d45d97521a1fbb3a1a21b96b6de5d979d4473a3be0bcdfd45cac3885002e",
+      "text": "Não gostei muito das suas respostas.{NEWLINE}Sobre entrar na expedição, vou pensar{CLEAR}mais um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#39",
+      "source_sha256": "b11b0ad3b7eef17be75d9a6e8ca7dc1b4ae0cbd5e63743f8a99bf5e851385f21",
+      "text": "Magnemite: Maaa-nem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#40",
+      "source_sha256": "cb786140dd0bb9586b3f7689cefe37775c0192074085e91fd5ccf20df70b0fec",
+      "text": "A caverna do Monte Mortar é a mais{NEWLINE}antiga da região de Johto. É toda{CLEAR}emaranhada e tão funda que ninguém{CLEAR}sabe onde acaba.{SCROLL}Há quem diga que nela mora um poder{NEWLINE}misterioso de eras muito antigas.{SCROLL}De todo modo, a caverna é muito{NEWLINE}perigosa, por isso quase não{CLEAR}vem turista.{SCROLL}Se você não se preparou muito bem, o{NEWLINE}meu conselho é não ir fundo demais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#41",
+      "source_sha256": "5645571175d84f6eea84cb3c2aecb335d0b2ed052fba7b6a8ea5ffb44d1197af",
+      "text": "Hitmontop: Hiiit-mon!{SCROLL}Hitmontop olha desconfiado para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#42",
+      "source_sha256": "a1d06f0b9f93eb9d73fe0937bfe8ea23594bcf49e75ff34a8f884b0779b35601",
+      "text": "Vim explorar o Monte Mortar, e este{NEWLINE}Hitmontop pulou na minha frente do{CLEAR}nada. Não sei o que ele quer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#43",
+      "source_sha256": "4a16b3b2e0872fda3c108e90f64c6ab10ac63947a531f2a1c793bb6b7653e8e3",
+      "text": "Hitmontop: Hiiit-mon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#44",
+      "source_sha256": "ab21ad36e5fd61355548dac116f640f483c991d8060a6bbf3405c7f8b1aa4519",
+      "text": "Ei, Hitmontop! O que é isso?! Fui eu que{NEWLINE}comprei esse mapa! Devolva já!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#45",
+      "source_sha256": "581c3e96843cc702a0654484bc8412f13e45a1eb8e5fe943cc444c9263f5643a",
+      "text": "Um Pokémon que rouba as pessoas? É a{NEWLINE}primeira vez que me acontece. Que azar{CLEAR}o meu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#46",
+      "source_sha256": "480621b028bab86a966ea2f020e1e9d9c91aa1371d145cdcfc11e52a312d801e",
+      "text": "Olá, você que passa por aqui! Deve ter{NEWLINE}visto o que aconteceu agora há pouco.{SCROLL}O Hitmontop levou o meu mapa. Sem ele,{NEWLINE}vai ser duro explorar a caverna.{SCROLL}Se encontrar aquele Hitmontop de novo,{NEWLINE}por favor, recupere o meu mapa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#47",
+      "source_sha256": "5cf4a65b3dd2526b4d93ee97a54c8f31663b201af2d4ececc2331e7b5e156234",
+      "text": "Aquele mapa que o Hitmontop levou é{NEWLINE}indispensável para eu explorar a{CLEAR}caverna. Se encontrar aquele{CLEAR}Hitmontop de novo, por favor, recupere{CLEAR}o meu mapa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#48",
+      "source_sha256": "2a6c6ae91a82c4166941737470586309524b9cb3918fb84ccea6ea8091f39883",
+      "text": "Aquele mapa que o Hitmontop levou é{NEWLINE}indispensável para eu explorar a{CLEAR}caverna. Se encontrar aquele{CLEAR}Hitmontop de novo, por favor, recupere{CLEAR}o meu mapa!{SCROLL}Devolver o mapa ao Montanhista?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#49",
+      "source_sha256": "862bfb2df8b81827c01286057d79bb9824e17e0f35ca225546aee3078275faab",
+      "text": "{VAR:0103:0} devolveu o mapa{NEWLINE}ao Montanhista.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#50",
+      "source_sha256": "eb375e355edfcd8ee7520e4d39b2249d5dbc16e8c23aaacef381caa6f1a765e3",
+      "text": "Uau! Obrigado por recuperar o meu{NEWLINE}mapa. Sem ele, eu não daria nem um{CLEAR}passo na caverna.{SCROLL}Desculpe por dar tanto trabalho. Aceite{NEWLINE}isto como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#51",
+      "source_sha256": "81ba92bcf1fde297f31422ed61b6d8595b217014a10097da201642e915185ddd",
+      "text": "Esta MT, Escalada, é indispensável nas{NEWLINE}viagens de um Montanhista.{SCROLL}Com a Insígnia da Ascensão, da Cidade{NEWLINE}de Blackthorn, um Pokémon que saiba{CLEAR}este golpe pode, fora de batalha,{CLEAR}escalar paredões que tenham apoios.{CLEAR}É ótimo para explorar as cavernas{CLEAR}até o fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#52",
+      "source_sha256": "fe399012686469757f06892ee78168a3bde0249ef8f2d715f668b6cd9ed66d5a",
+      "text": "Com a Insígnia da Ascensão, da Cidade{NEWLINE}de Blackthorn, um Pokémon que saiba{CLEAR}Escalada pode, fora de batalha, escalar{CLEAR}paredões que tenham apoios. É ótimo{CLEAR}para explorar as cavernas até o fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#53",
+      "source_sha256": "9244a562bf4edeffd78fd85ad1227dcf485ad5233c4db26022a26a462aabd28b",
+      "text": "Você batalha bem mesmo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#54",
+      "source_sha256": "be5949bea62c68b28fa8e7d8bba505764573f31c35f9aff3f44d8f835166270f",
+      "text": "Oh? Falta confiança? Assim não dá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#55",
+      "source_sha256": "3ef2ed27406a29cf354f319baabdc8851be9c1321512062d9cb92864b8544362",
+      "text": "Então deixe-me ver se a sua força é{NEWLINE}suficiente mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#56",
+      "source_sha256": "5beed3b3cb5e3944fc32483e68ae8bf659e461ea08162d5a7e7e16b7ee86d50d",
+      "text": "Não esperava tanta força! Por favor,{NEWLINE}entre na minha expedição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#57",
+      "source_sha256": "0043c1bce0f4b1f821685b485881543e44d8435bdff1b4e56440642811f2b135",
+      "text": "Não recuse, por favor! A minha{NEWLINE}expedição precisa muito de um talento{CLEAR}como o seu. Entre nela, vai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#58",
+      "source_sha256": "8ae70e01019d4d0ca28f2922314425904dd85b55f62262aac3811542c0ca00e6",
+      "text": "Que ótimo! Finalmente a expedição não{NEWLINE}sou só eu.{SCROLL}Explorar uma caverna tão{NEWLINE}emaranhada como a do Monte Mortar{CLEAR}é muito difícil para uma pessoa só.{CLEAR}Para chegar à parte mais funda,{CLEAR}precisamos de mais gente.{SCROLL}Se puder, arranje mais 3 membros, está{NEWLINE}bem? Quero montar uma superexpedição{CLEAR}de 5 pessoas e partir para o fundo do{CLEAR}Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#59",
+      "source_sha256": "e6f303aa8fd03ebcf4c78f69f853735311b18da6f2149c86a5baffce2ff6ffe5",
+      "text": "Se puder, arranje mais 3 membros, está{NEWLINE}bem? Quero montar uma superexpedição{CLEAR}de 5 pessoas e partir para o fundo do{CLEAR}Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#60",
+      "source_sha256": "01e00d3ab8a9548ff66cbb0e8216409b73ae3daeb11bb156b6043ea037caf882",
+      "text": "Diglett: Diiii-let!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#61",
+      "source_sha256": "438d3d84a388bdaa61169ca957b525f9702e8942587bd8290ea406fc4f55dd15",
+      "text": "Já empurrei todas as pedras daqui para{NEWLINE}os cantos, e elas não se mexem mais.{CLEAR}Não sobrou nada para brincar.{SCROLL}Estou à toa mesmo, então vamos{NEWLINE}fazer uma batalha Pokémon para{CLEAR}matar o tédio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#62",
+      "source_sha256": "e1eed95bbf1f91f1364715df1c9b4e2e11a960d02d53cdf11e8810f1dca48a36",
+      "text": "Que força! Você deve treinar batalhas o{NEWLINE}tempo todo.{SCROLL}Quem é fera assim com certeza sabe onde{NEWLINE}tem coisa divertida no Monte Mortar.{CLEAR}Vai, me conta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#63",
+      "source_sha256": "02c05bfec6a4ccdaab5f94e82fa4699befbd07f61f7bc4feb2ebb7ec85eeb22c",
+      "text": "Entre na expedição",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#64",
+      "source_sha256": "0a99ef4d7c7b395c655fafc7166e5dd3d4488e9c88f1411c4dd8dcd1bf4aff73",
+      "text": "Não há nada divertido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#65",
+      "source_sha256": "e6824b97812ce40ed19b3ebe532d2fcb6bb5ba8d018359af1aade7ac037f87a5",
+      "text": "Mentira! Alguém como você sabe muito{NEWLINE}bem onde tem diversão. Conta logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#66",
+      "source_sha256": "d30adf53e6ce80e0143487f289ef9de4d594b7fc87da415920a7c65e1a1e9474",
+      "text": "{VAR:0103:0}: Também não conheço{NEWLINE}bem o Monte Mortar. Não sei onde{CLEAR}tem diversão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#67",
+      "source_sha256": "56e6b4bf4f66b04f3d4c785f8bcac62e4aeea0c9e95a4b572ab3a3ec78545356",
+      "text": "{VAR:0103:0}: Estamos montando uma{NEWLINE}expedição para ir à parte mais funda do{CLEAR}Monte Mortar e ver o que há lá. Quer ir{CLEAR}com a gente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#68",
+      "source_sha256": "e11064bfc72ac4983b41d9aef46e9635a101956a85a25c52ba95c4a2365aa157",
+      "text": "Eu vou, eu vou! Numa coisa divertida{NEWLINE}dessas eu não posso faltar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#69",
+      "source_sha256": "4e83ad1373945e4fae2206ef79a3cfc8e3dab2c37bafe4b6911895eeb1d7cf48",
+      "text": "{VAR:0103:0}: Então vá se encontrar com{NEWLINE}os outros perto da entrada da{CLEAR}caverna, ao sul. Quando todos{CLEAR}chegarem, a gente parte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#70",
+      "source_sha256": "cb84038740f438ac9c069405153ccafc1b793411f8ecfbbb4ba7942ff039d412",
+      "text": "Pode deixar, já estou indo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#71",
+      "source_sha256": "6dbe7258229b4c0d3aaee79c616604bb78b8bfa78e0bf6a9b71506bf99c771de",
+      "text": "Quando a gente parte? Não aguento{NEWLINE}mais esperar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#72",
+      "source_sha256": "6768d9bddfa0f1e8a7da7603624c06d795bbb5fd8c072c62f0a0cadb3b94cc8d",
+      "text": "Machop: Maaa-chop!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#73",
+      "source_sha256": "08d8716da325f35d2f1217bc09adc58b10046f53364f57a4371fc1e7adf76bdc",
+      "text": "Está vendo o caminho ao norte do{NEWLINE}degrau? Se eu conseguisse subir ali,{CLEAR}poderia seguir por ele até lugares{CLEAR}aonde nunca fui.{SCROLL}Pena que o meu Squirtle só sabe{NEWLINE}Surfar. Não há jeito de ele me levar lá{CLEAR}para cima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#74",
+      "source_sha256": "aaa4a9fe05aaae82ecbbf34b9b153f1cf9e232038631523401ae79f11d187694",
+      "text": "Entre na nossa equipe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#75",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#76",
+      "source_sha256": "50741c4db598e771d1ef0ebf5cea0acdc4ea95a8ca70f0b20a96cc054d0c0137",
+      "text": "{VAR:0103:0}: Estamos montando uma{NEWLINE}expedição. Se você quer ir ao fundo do{CLEAR}Monte Mortar, junte-se a nós!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#77",
+      "source_sha256": "2673c276ca951cb4646df252932b3638310b12698ef090305f1445d96242192e",
+      "text": "A ideia da expedição é ótima. Quero muito{NEWLINE}ir com vocês.{SCROLL}Só que, antes de partir, quero me{NEWLINE}preparar muito bem. Vocês têm uma Faixa{CLEAR}Foco? Se tiverem, me deem uma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#78",
+      "source_sha256": "cfc8ce4332125a0c1fb6a48224d406509033fb3b5420150845db7c36e5372f79",
+      "text": "{VAR:0103:0}: Desculpe, não trouxemos{NEWLINE}nenhuma Faixa Foco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#79",
+      "source_sha256": "c559e8080e3ef4fe71fc2b7bb7ae1c5106850ab127447ce4245940313192be30",
+      "text": "Sem Faixa Foco? Se acontecer algum{NEWLINE}imprevisto, vai ser ruim. Eu adoraria{CLEAR}ir, mas é melhor esperar até ter{CLEAR}tudo pronto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#80",
+      "source_sha256": "26d14e0d44cd75cec1a3b7e12fedbf166bdd3b78342ac1224161e9f9e7e6ac88",
+      "text": "{VAR:0103:0}: Por acaso tenho Faixa Foco{NEWLINE}aqui. Tome, uma para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#81",
+      "source_sha256": "bdd8dc8c711661292afb0074a13df26e323a31873a77afb77a89892a98bc7e83",
+      "text": "Que ótimo! Com uma Faixa Foco,{NEWLINE}fico tranquilo mesmo que aconteça{CLEAR}um imprevisto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#82",
+      "source_sha256": "d02c42d88fff898afe6a6b43a6f26b3a377a7e5a07167c8e252032e494a5ab06",
+      "text": "{VAR:0103:0}: Combinamos de nos reunir{NEWLINE}perto da entrada da caverna, ao sul.{CLEAR}Pode ir se encontrar com os outros lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#83",
+      "source_sha256": "a0940e11bc973cd15c299858cbc571ad6eaf248cafb6a64ad6b69de1d9ec23d5",
+      "text": "Certo, vou conhecer os companheiros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#84",
+      "source_sha256": "57c9397492b0764a283e38c6e4323f7caaea53639239ae18368d07ee98162ed8",
+      "text": "Squirtle: Jie-ni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#85",
+      "source_sha256": "9a740fee8f1844488eef51463e5b1b68b865a94445913c450100f364486c6683",
+      "text": "Os Pokémon de vocês têm seguro? Se não{NEWLINE}têm, é melhor comprar um.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#86",
+      "source_sha256": "5b7c8202364b16265b0079a1ad580ce1c2948754444581c598e92fc0c8fa707f",
+      "text": "Mal entramos na caverna, e o meu{NEWLINE}Magnemite já sente algo estranho no{CLEAR}campo magnético. Tem mesmo alguma coisa{CLEAR}no fundo do Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#87",
+      "source_sha256": "b11b0ad3b7eef17be75d9a6e8ca7dc1b4ae0cbd5e63743f8a99bf5e851385f21",
+      "text": "Magnemite: Maaa-nem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#88",
+      "source_sha256": "869e12d5f3809dd505adc1a068a5b0cb68bbe3d88836ee47e8016c9f579a2d43",
+      "text": "Obrigado por todo o esforço! Com{NEWLINE}isso, os 5 membros estão completos.{CLEAR}Vamos partir agora para o fundo do{CLEAR}Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#89",
+      "source_sha256": "9636cce5f71731f018b225bfb9ca34f99c0496fdcde89f5b603bc34eba87109a",
+      "text": "Bravos exploradores! Estamos fortes e{NEWLINE}com a equipe completa. É hora de partir{CLEAR}para o fundo do Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#90",
+      "source_sha256": "b344d0e468dea4189ec8eabfd0cae9c15dab645c52ed902dc20b49c4749030f0",
+      "text": "Uhuu! Aventura, aventura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#91",
+      "source_sha256": "b33690c587b7a8256bd21216287e10b835c57596958db041b0e3b5ab8d2d8ea2",
+      "text": "Vamos achar juntos o caminho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#92",
+      "source_sha256": "190ed082e58f56defa0dbe4f39434b700e831c5494be11e7bb92de29ab3b5177",
+      "text": "Vamos desvendar o segredo enterrado{NEWLINE}no Monte Mortar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#93",
+      "source_sha256": "2a83383a1c1c9a9323d7e62c4e20fa658d2f17697324913a75cadb14d861e987",
+      "text": "Muito bem, pessoal, vamos lá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#94",
+      "source_sha256": "ab50aa033512da64b4543a42638d92556c124abdc85067dbff2dc99466bd6b4b",
+      "text": "Você também desceu! Quando os outros{NEWLINE}descerem, a gente continua.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#95",
+      "source_sha256": "65c4a09f850b1d4690ddb9d68ab1b81f098ce03d92af983e29fd8fc61fec3da9",
+      "text": "Upa! Empurrar pedras para se exercitar{NEWLINE}é uma maravilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#96",
+      "source_sha256": "47e4ce60b5eadea9e87e3ed9cab1fc33be716db7b7b68d20061500630a1640c6",
+      "text": "Pessoal, desçam logo para a{NEWLINE}gente continuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#97",
+      "source_sha256": "6f4951f06da4827dc7bce161a80c3ccb91d1b2bad9aeb51ebbd257fa44209f0d",
+      "text": "Este paredão é íngreme demais. Não dá{NEWLINE}para a gente descer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#98",
+      "source_sha256": "98433be41ccd31b0c5c411efda015abb5027d06b916b6978347b1855af57900b",
+      "text": "É, e nenhum dos nossos Pokémon{NEWLINE}sabe Escalada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#99",
+      "source_sha256": "8100ed6b36fdacf3b0360ae076bf1b4b68f709cfc3b905c67ee114eeaf1481d5",
+      "text": "Já que o seu Pokémon sabe Escalada,{NEWLINE}que tal ele levar a gente lá para baixo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#100",
+      "source_sha256": "bb615a8130ae894bfa73641fc4981c923e26fcfa61f4e4d800720d551e5391e4",
+      "text": "Sem problema! Um obstáculo à toa como{NEWLINE}este não vai parar a nossa expedição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#101",
+      "source_sha256": "87d61c8145c77dfbc7f13d68f51eb3c247469c0bf45d0645f86e29a66458261d",
+      "text": "Diglett, por favor, traga todo mundo{NEWLINE}para baixo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#102",
+      "source_sha256": "87ce316e655b69671faa6689246ac7464902ff19a679cbc6fc7a883a02d68804",
+      "text": "Opa! É a primeira vez que desço um{NEWLINE}paredão montado num Diglett! Vamos,{CLEAR}leve a gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#103",
+      "source_sha256": "a9ef976686081cd5161186c708ff36dc338070ee9325b420cf5c727855dc5384",
+      "text": "Uau, descemos assim, num instante!{NEWLINE}Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#104",
+      "source_sha256": "0f6eec9817a2656de85fbc26fcd384e49025d9cd9e02d19d9f293d87ebaeb491",
+      "text": "Traga os outros também, Diglett,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#105",
+      "source_sha256": "54f053ea7af17529dc3aa910ad113aed736489827068373cade3ae173d73a272",
+      "text": "Certo, agora é a minha vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#106",
+      "source_sha256": "375f8b080df55f50bb99ad3fe8c59e5a921d75f099ebcdecb4a95771975ee38a",
+      "text": "Eu sempre quis chegar a este degrau.{NEWLINE}Finalmente consegui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#107",
+      "source_sha256": "c2b2c2e339c24bae625c95ddf262cf5e70cdbb7393c75283ce26e583fe1345a1",
+      "text": "Vou me segurar bem. Não posso cair.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#108",
+      "source_sha256": "a3373e69dcd314d03d43016fb1e260277d1c387fea26f41b5f2fceedc1924469",
+      "text": "Uf... Cheguei em segurança.{NEWLINE}Obrigado, Diglett.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#109",
+      "source_sha256": "0491f96d4c1f5faccd9feeeeb823d9e349e004840a2cdd687941d75342040645",
+      "text": "Ei, meu chapa! Você consegue descer o{NEWLINE}paredão? Quer que eu leve você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#110",
+      "source_sha256": "6f594647b8c663c16a858dedc34ca83ddaf2d55f813a4b11623e97729152882a",
+      "text": "Quero, me leve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#111",
+      "source_sha256": "a611e2117f13df3c1105d559685473369c8bc1846a7d7c8f88b89a7eb60474e4",
+      "text": "Eu me viro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#112",
+      "source_sha256": "69a0bf169ae9f3b93db60c5e59d50fed760b64e96f82c91b3ad220b30a9e783e",
+      "text": "{VAR:0103:0}: Eu consigo descer. Podem ir{NEWLINE}na frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#113",
+      "source_sha256": "27245190b3706db47a46605c90410d1f1d4d95f0710d7279c86496782e75687b",
+      "text": "Certo, então a gente vai ver o que há{NEWLINE}mais adiante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#114",
+      "source_sha256": "eae984cb3a25682928664909b07e2c5cd4ceebdb3badc4be9ecda25ef8777bc8",
+      "text": "Vamos, equipe! Em frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#115",
+      "source_sha256": "d00234398a9314a2d75621b7bd53c06f30b56036cbbbd21942bb0c3a5d50d8bf",
+      "text": "{VAR:0103:0}: Então peça ao seu Diglett para{NEWLINE}me levar, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#116",
+      "source_sha256": "15204085a1c84993faab27e4dc14eb5d17d26196c21377d9fdd3d70d22c313f2",
+      "text": "Sem problema, moleza! Vai, Diglett!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#117",
+      "source_sha256": "dd567cecef62df289df41d7bd810d1f066b609e48fce6d2330d34d59368efdd9",
+      "text": "Que ótimo, assim a equipe toda passou{NEWLINE}pelo paredão. Podemos continuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#118",
+      "source_sha256": "1f63a61df6aacc683abb7c61032f867623d0d91c6819e30fcb4e2710390f176c",
+      "text": "Esta pedra no caminho é pesada demais.{NEWLINE}Não sai do lugar de jeito nenhum.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#119",
+      "source_sha256": "2681001f73bd5506a38cfa17ec9cf3931e30eeb9a4125b92bcc9b2b898ff2a8c",
+      "text": "Deixe o meu Machop tentar. Ele é{NEWLINE}especialista em empurrar pedras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#120",
+      "source_sha256": "1db4eb4e28cf279385279c1a645503935206cc9996922719c8556a5269a21a63",
+      "text": "Então contamos com você e o Machop.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#121",
+      "source_sha256": "6e5c28fd4cda77d689d7a9c9ceeee28e52f45303e8a82d6b1def369abf2920d1",
+      "text": "Vamos, Machop, empurre essa pedra para{NEWLINE}o lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#122",
+      "source_sha256": "cc71cc8189ee0df3268ab7148483e22359c2e8bc68b4a375a17427185a6cb71a",
+      "text": "Pronto, a pedra não atrapalha mais.{NEWLINE}Vamos continuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#123",
+      "source_sha256": "a8d062582dd56cb62800bbc5d0ae94ba67d651daa7034ed0a4f5fb5242370614",
+      "text": "Que maravilha! Era esse trabalho em{NEWLINE}equipe que eu queria ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#124",
+      "source_sha256": "37f87012567c4d7dc518dbf339ced40a2010c6c7803f5add2b587b79a7a6e52f",
+      "text": "Com uma equipe, tudo fica bem mais fácil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#125",
+      "source_sha256": "fb58a4af3f0a219c582d6ca7b06701b4c5472c7b41d66ffb1cca84893a95ce9f",
+      "text": "Se fosse só eu, nunca teria{NEWLINE}empurrado aquela pedra. Que bom que{CLEAR}entrei na expedição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#126",
+      "source_sha256": "b0ab8bd5a75be26622dcc31bdcf6fe2b2de97a52d1434c897c5c719d2a093de8",
+      "text": "Muito bem, Machop!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#127",
+      "source_sha256": "3803dbb81b0bce327f5462ee71f92799cd79fd9863ec6d77e10b72fd856c3d08",
+      "text": "Hitmonlee: Hiii-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#128",
+      "source_sha256": "33401f70f28c9ebd3ac80c8e91e337295e3f75cb64e982fce52535ce99c94cc2",
+      "text": "Hitmonchan: Hiii-chan!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#129",
+      "source_sha256": "d3f95d9b14b499f7d14225a0bd60ad9554643aa55b60c74abb997b076f239471",
+      "text": "Sou o Kiyo, o principal discípulo do{NEWLINE}Líder Chuck, do Ginásio de{CLEAR}Cianwood. Treino recluso com os{CLEAR}meus Pokémon aqui no Monte Mortar{CLEAR}para me tornar um mestre da luta{CLEAR}que supere o meu professor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#130",
+      "source_sha256": "fedb5067f19ccf60eaab520b7ec9cef148a12d69572120f9d5d5b636dce0609a",
+      "text": "O Hitmontop é seu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#131",
+      "source_sha256": "d8dc40b38b42041c4e5f1ffe395d28f5cc54b5c6823bf33aff835a13831c2c4f",
+      "text": "{VAR:0103:0}: Com licença, este Hitmontop ao{NEWLINE}lado é seu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#132",
+      "source_sha256": "67eaedcf0214d7b2014b2742758ffb93306672cb1577f60f30832664ed826c56",
+      "text": "É, sim. O Hitmontop é o mais talentoso{NEWLINE}dos meus Pokémon, mas às vezes ele foge{CLEAR}para brincar.{SCROLL}Se levasse o treino a sério, com{NEWLINE}certeza seria o Hitmontop mais forte{CLEAR}de todos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#133",
+      "source_sha256": "2ecfb9748e7542dd949a0a24546f2bc47f011fd62067ab4b77bdc5bd854cdef9",
+      "text": "{VAR:0103:0}: Encontrei o seu Hitmontop{NEWLINE}fujão na caverna de cima. Ele tinha{CLEAR}roubado o mapa de um Montanhista.{SCROLL}O Montanhista me pediu ajuda para{NEWLINE}recuperar o mapa, então segui o{CLEAR}Hitmontop até aqui.{SCROLL}{VAR:0103:0}: Já que é você que o treina,{NEWLINE}converse com o Hitmontop para ele{CLEAR}devolver o mapa, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#134",
+      "source_sha256": "a80c62088fe1df73c70dcc2a55ebdb69c5347aa32349d67b5a6f4140200a4a0b",
+      "text": "O Hitmontop roubou uma coisa dos{NEWLINE}outros? Preciso dar uma boa{CLEAR}bronca nele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#135",
+      "source_sha256": "ed6d4304f962426b7be27354c6b0045a15bedd32c001820326b24679c27696a6",
+      "text": "Hitmontop, esse mapa na sua mão é{NEWLINE}roubado? Se for, devolva já. Não dê{CLEAR}trabalho aos outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#136",
+      "source_sha256": "f86ec2f12d23e8c42e544a1d97d29551a0db29d6b371dbe367ec4ecbc89e2898",
+      "text": "Hitmontop: Hiiit-mon!{SCROLL}Hitmontop olha desconfiado para você e{NEWLINE}aperta o mapa com ainda mais força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#137",
+      "source_sha256": "7f9e86090ad5e54c5b28463993ab41a137a7c9af40365a8dd5fd9243c76f3098",
+      "text": "Hitmontop: Hiiit-mon!{SCROLL}Hitmontop virou a cara.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#138",
+      "source_sha256": "414d0e7ceb2fa45c0773b22b5cefe12553dc194a5196b50463ab979ad50ab3f8",
+      "text": "Eu sou o seu Treinador e ordeno que{NEWLINE}devolva esse mapa agora, já!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#139",
+      "source_sha256": "0142d0e3a0829e459168858b379783f0bda15deffe4152f84b35714859d4145f",
+      "text": "Hitmontop: Hiiit...{SCROLL}Hitmontop faz cara de contrariado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#140",
+      "source_sha256": "8602eef14d1fa875b392c720ab06b10f06ba3152d28986ea192e661f9f56ed38",
+      "text": "Mil desculpas. A culpa é minha, por mimar{NEWLINE}demais o Hitmontop. Por isso ele saiu e{CLEAR}aprontou. De agora em diante, vou ser{CLEAR}bem rígido com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#141",
+      "source_sha256": "4c768242bd7acb4e251d250b5c33d51dceaa5d0d82b2896cff18aa30dbcac1d9",
+      "text": "O Hitmontop é o mais forte dos meus{NEWLINE}Pokémon. E, por isso mesmo, acabou{CLEAR}ficando arrogante e cheio de vontades.{SCROLL}Se você anda por conta própria pelo{NEWLINE}Monte Mortar, também deve ter muita{CLEAR}força como Treinador.{SCROLL}Pode batalhar comigo e ensinar ao{NEWLINE}Hitmontop que sempre existe alguém{CLEAR}mais forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#142",
+      "source_sha256": "b5c22f4cd5a0dcc1b912628ebbea68e1715694b75bcd5fdbabc4820a026be283",
+      "text": "O Hitmontop vai atacar com tudo. Por{NEWLINE}favor, também não pegue leve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#143",
+      "source_sha256": "84bd0ae0c7f17e8c6d35f71d9be832fdd6c0a1a9cc2cccf8f0228a051a407378",
+      "text": "A sua força vai muito além do que eu{NEWLINE}imaginava. Nesta batalha, senti que a{CLEAR}autoconfiança do Hitmontop balançou.{SCROLL}Acho que agora ele vai conseguir se{NEWLINE}acalmar e se concentrar no treino.{SCROLL}Obrigado por me ajudar a treinar o{NEWLINE}Hitmontop. Preparei isto como{CLEAR}agradecimento. Aceite, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#144",
+      "source_sha256": "3c6307c34f4bddc62580579055baa771574ebffab475d894b3558886910aae58",
+      "text": "Treino aqui para ser o mais forte{NEWLINE}Treinador do tipo Lutador. Tem tempo{CLEAR}para treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#145",
+      "source_sha256": "f26bbd6027d11d2fec250739184dd03790c31090b67b56b578b22cb0de316713",
+      "text": "Prefere Batalha Individual ou em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#146",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#147",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#148",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#149",
+      "source_sha256": "1604a1fb59f156e85c7d1d71f3c9264e0581e6c9f446099eb68b3620685d4294",
+      "text": "Os meus Pokémon e eu vamos atacar com{NEWLINE}tudo. Por favor, também não pegue leve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#150",
+      "source_sha256": "0144f6bce149d975e3ee8fd0d025a9213fc8732db84ef422d84a7acec91e13e3",
+      "text": "Ainda bem que o tipo Lutador não é a sua{NEWLINE}especialidade. Senão, eu só poderia{CLEAR}sonhar com o segundo lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#151",
+      "source_sha256": "7e8082bd1d738a495d8d03ea2be46905bfd9d5c5daf880121e1809b51c2857b0",
+      "text": "Traga pelo menos dois Pokémon para a{NEWLINE}Batalha em Dupla, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#152",
+      "source_sha256": "07274370ed0801453c8388eb8c3a59a42f96d87642fdcd4294bf4d330126a128",
+      "text": "Como quase ninguém vem ao Monte{NEWLINE}Mortar, ainda há muitos tesouros por{CLEAR}descobrir. Procure com cuidado e vai{CLEAR}achar muita coisa boa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#153",
+      "source_sha256": "63c39f86483b6fd3cdf94dcab5fd73eb3645e415311387fdc2047bb5eaf56b33",
+      "text": "Mais adiante fica a antiga base da{NEWLINE}Equipe Rocket.{SCROLL}Depois de uma denúncia da população, a{NEWLINE}Liga Pokémon mandou a Elite dos Quatro{CLEAR}liderar a invasão da base.{SCROLL}Mas a operação deu em nada. Quando{NEWLINE}o pessoal da Liga chegou, já não{CLEAR}havia ninguém.{SCROLL}A Equipe Rocket sumiu sem fazer{NEWLINE}barulho nem deixar rastro, como se{CLEAR}tivesse evaporado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#154",
+      "source_sha256": "c2a7059cc30a323b7dff3ebb25f9cf4e3d8a7b7aedda3fe304155731390a2676",
+      "text": "Também veio explorar o Monte{NEWLINE}Mortar? Depois de andar até aqui,{CLEAR}deve estar exausto.{SCROLL}Se quiser sair, posso levar você com{NEWLINE}uma Corda de Fuga.{SCROLL}Quer sair agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#155",
+      "source_sha256": "0e4bf382f2f0cc5301a21e1970c7d9738d0974717e193b4805cd93a8e593cb5c",
+      "text": "Quando quiser sair, é só falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#156",
+      "source_sha256": "4dc4c831546bb8a447e254715f1b8317857bf86f7006401bae178e7a8dc30002",
+      "text": "Descanse bem lá fora da caverna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#157",
+      "source_sha256": "2ad2d74f9e5acac33bb5b79008439af54c5895130bd7a1d03eb0c1dba57f9827",
+      "text": "Esta lagoa é tão larga... Como a{NEWLINE}gente atravessa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#158",
+      "source_sha256": "8d2d2afb08005423dd73d61727b19f3c960c437718a059068b7e31b83cb0630a",
+      "text": "O meu Magnemite tem certeza de que há{NEWLINE}uma mudança muito estranha no campo{CLEAR}magnético logo adiante. É só atravessar{CLEAR}esta lagoa para ver o que é.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#159",
+      "source_sha256": "e4b9094b13704a8586807fe0af3e7115658ad581d76d23ae3d70cc558f702156",
+      "text": "Ai... Nadar é o que faço de pior.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#160",
+      "source_sha256": "c5d1d478efce0163802e61250adb8f19e76c89f1abfff327ef064d566703cdf9",
+      "text": "Tchã-tchã-tchã-tchããã! Pessoal,{NEWLINE}agora é comigo. O meu Squirtle sabe{CLEAR}Surfar. Ele pode levar um por um para a{CLEAR}outra margem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#161",
+      "source_sha256": "30e8b6ef51cd4a8ff6ccefdd0a846cae150b0244269fd7f0b2245ae1dedac9fc",
+      "text": "Uau, sério? Nunca pensei que um simples{NEWLINE}Squirtle pudesse Surfar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#162",
+      "source_sha256": "eb1e91d51dc824633ab1745945bacac36fdf543b9e19a7f7b1f1329375000799",
+      "text": "Claro! Sou da Cidade de Olivine. A{NEWLINE}minha única Insígnia é justo a{CLEAR}Insígnia Mineral, que deixa os Pokémon{CLEAR}usarem Surfar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#163",
+      "source_sha256": "d6161b7d1cd5961805d6ee47c1a7a7e098ff82f9adfe377fa42a4cbf9025378a",
+      "text": "Ha-ha, que feliz coincidência!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#164",
+      "source_sha256": "91eed15ce0cef4950a9bde6f30e31659b348c9ff79334ef941761bd54d0028bb",
+      "text": "Para mim, isso parece mais o destino.{NEWLINE}Estamos destinados a desvendar o{CLEAR}segredo do fundo do Monte Mortar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#165",
+      "source_sha256": "bf6d128960ca046ac1b7063847efb607a973629400203c7198d7d7ce01c768fe",
+      "text": "Isso! Agora deixe o meu Squirtle levar{NEWLINE}todo mundo para a outra margem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#166",
+      "source_sha256": "a15278edf67ba3998431167b44e1a6475ca5c76621baf84d29972461bd144402",
+      "text": "Muito bem, Squirtle! Só falta mais um.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#167",
+      "source_sha256": "42110aade54b64b0ddceb362465ea36760df480993724a93ecd0c428bfda03a3",
+      "text": "Você sabe Surfar? Quer que o meu{NEWLINE}Squirtle leve você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#168",
+      "source_sha256": "7fff2ec6d9077eaa2336d7c1e89f956fcba2228edb09e0d9fa2735282997c73b",
+      "text": "Sem problema, venha comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#169",
+      "source_sha256": "684371241123872d4a9b95299c2d43becae8a784a2d69e7ef3719e98bfdb0a40",
+      "text": "Certo, então vou indo na frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#170",
+      "source_sha256": "ddcee629b13303375c5d9c3e4a3633ad7bfb6dd405ff7d9f2ac43e282627c420",
+      "text": "Eu atravesso por conta própria",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#171",
+      "source_sha256": "d25d36399d02e1d045c4bfcede86de8c495c3a7faa91455f0a62be164bfcdfeb",
+      "text": "Quero, me leve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#172",
+      "source_sha256": "c9068dcc28b50c98d8cb650962c9c4a0d978becac3bb2c69fb77bf6cf199dc0d",
+      "text": "Um monte de pedras destes não é{NEWLINE}obstáculo nenhum. É só achar um jeito{CLEAR}de contornar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#173",
+      "source_sha256": "fed36cb548aaa89e65fe0f56cb80bdb82952468e39ae4bc1020870682d6e9ad7",
+      "text": "Esperem! O campo magnético daqui{NEWLINE}está estranho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#174",
+      "source_sha256": "bb553416d01ca65427eb2b0da93f2a22c53aca1f3969eb18ed09db05acb0f967",
+      "text": "O q-que é isso? Como é que voltei para o{NEWLINE}mesmo lugar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#175",
+      "source_sha256": "f236cbf2c2d3928c08dea47d615397dcb1555804e87fe98c16a1f8b149a01584",
+      "text": "Ainda lá em cima, o meu Magnemite já{NEWLINE}sentia um campo magnético anormal{CLEAR}debaixo do Monte Mortar.{SCROLL}Pelo visto, a origem da anomalia é este{NEWLINE}labirinto de pedras à nossa frente.{SCROLL}Normalmente, o campo magnético segue a{NEWLINE}forma da Terra, então deveria ser{CLEAR}regular e ordenado.{SCROLL}Mas aqui ele está um caos. É como se o{NEWLINE}próprio espaço deste terreno{CLEAR}estivesse embaralhado, e isso{CLEAR}distorcesse o campo magnético.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#176",
+      "source_sha256": "90ce99027554ea5c8d8c8c0728ffe70950ed42c088e301e176159e1ba6d30b91",
+      "text": "Que complicado! Dá para explicar de um{NEWLINE}jeito mais simples?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#177",
+      "source_sha256": "6590ba9fff0b2919f9c3547209dbd60a68f3f07359ba20920037ded1b18325fd",
+      "text": "Para simplificar: um poder misterioso{NEWLINE}distorceu o espaço do labirinto de{CLEAR}pedras ali na frente, e isso bagunçou o{CLEAR}campo magnético.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#178",
+      "source_sha256": "a450ae27303abd915424d14f2c8afd9210d9857d15d0a3fa048ebef2634d0a50",
+      "text": "Ah, entendi! Como o espaço está{NEWLINE}embaralhado, andei para a frente e{CLEAR}voltei para o começo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#179",
+      "source_sha256": "3ee34eb91a4251dede20c4f67f82d45feb2ea4a6db7118683cacec1acfc7e4dd",
+      "text": "Quer dizer que a gente não consegue{NEWLINE}passar pelo labirinto de pedras?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#180",
+      "source_sha256": "90f3edc2357f126188b4e18e5e0a6e61365eb09de6ea4f76bf80821a401040de",
+      "text": "Não necessariamente. Se o espaço afeta{NEWLINE}o campo magnético, talvez o campo{CLEAR}magnético também afete o espaço.{SCROLL}Se eu usar o Magnemite para consertar{NEWLINE}o campo magnético à força, talvez o{CLEAR}caos do espaço também se desfaça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#181",
+      "source_sha256": "011c7551cc83df21f1937241c332682ebb6fe6e3fe26bfdd6e768fda383def3c",
+      "text": "Isso... é mesmo possível?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#182",
+      "source_sha256": "36ac6da9061d79fe63c9c5423f56610484deaa1a9c45b7e3d464e7fa81bd81b6",
+      "text": "Ter um plano é melhor que não{NEWLINE}ter nenhum.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#183",
+      "source_sha256": "e0305b94d09f3020ffb55f55d4397e10269776280c148881abe3f95acb39502e",
+      "text": "Se não for perigoso, vale a{NEWLINE}pena tentar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#184",
+      "source_sha256": "d8649128bef50b82a158dc59ee94f4ccbf6fe682d1f7546d46081fd48b885e41",
+      "text": "Então conto com você, Magnemite.{NEWLINE}Conserte o campo magnético anormal{CLEAR}que está sentindo e deixe-o como{CLEAR}deveria ser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#185",
+      "source_sha256": "67164bbaeabfab8a0010384bc1aa40213bb553fd45347e095b46dce6d11092f1",
+      "text": "Magnemite, por esse grito animado, você{NEWLINE}conseguiu, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#186",
+      "source_sha256": "83d69395237073039dc406c0571494dfe7a8dc3799a9f1e17c123a0d63fa1213",
+      "text": "Conseguimos, pessoal! A anomalia{NEWLINE}do espaço no labirinto de pedras{CLEAR}se desfez!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#187",
+      "source_sha256": "cd3a9d58f43761225fb3ed1ed90adfb30ff228f055e6a8a25bb73da3b3db888b",
+      "text": "Será...? Não parece que mudou nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#188",
+      "source_sha256": "388259aee724ea9c30f8d400ff3295feb64661d83f19ce434db7854cb5951935",
+      "text": "Ah, uma coisa dessas é só testar{NEWLINE}para saber.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#189",
+      "source_sha256": "661ec5e8fb95501b3d6ea5b410e544d2e25965b4af15a2b82bbc6cfc3963d2c2",
+      "text": "Pessoal! Passei por aquele lugar{NEWLINE}esquisito. Dá mesmo para vir agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#190",
+      "source_sha256": "157a011733b9ff3d5b00a61130070a41c95ae7f4f1e231cc5ca399dde941deb8",
+      "text": "Que ótimo! Eu já perdia as esperanças,{NEWLINE}mas me preocupei à toa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#191",
+      "source_sha256": "1e21ce6e4ed5e8b9bb87ffdbe350c9c6f255462a5d79a0cf6bd71698c32f0ea6",
+      "text": "Vamos em frente. A origem do caos no{NEWLINE}espaço deve estar logo adiante. Talvez{CLEAR}seja esse o segredo do fundo do Monte{CLEAR}Mortar. É hora de desvendá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#192",
+      "source_sha256": "859051e831aa125febaf30affc00b2a41c40ac4b8d2ac6c3e681bad9b0d37a18",
+      "text": "Uf...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#193",
+      "source_sha256": "cf34667a409bf5fa4c4f55c9d4b0de73a2acad8e89e89d5097f5bc9fbf1cfe2c",
+      "text": "Todo mundo se uniu e se ajudou, e enfim{NEWLINE}chegamos ao fundo do Monte Mortar. Que{CLEAR}jornada difícil! Vou aproveitar muito{CLEAR}antes de ir embora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#194",
+      "source_sha256": "4bbd8d214f486f32b0558314b207f92e0edac54b999917e87ff823e0edaa8dc7",
+      "text": "Ah... Esta estátua antiga{NEWLINE}transborda uma energia estranha.{CLEAR}Foi ela que distorceu o espaço no{CLEAR}labirinto de pedras.{SCROLL}Ainda deve guardar muitos segredos.{NEWLINE}Preciso estudá-la a fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#195",
+      "source_sha256": "24e04181cf46a64b27db46f5bf033eed7031aaf27a55214d63253e3f33fbc34f",
+      "text": "Se estes degraus são um altar, então{NEWLINE}aquela estátua de pedra lá em cima deve{CLEAR}ser o deus que cultuavam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#196",
+      "source_sha256": "77390629ed58af20ec96d2a33cdfe7d52d46d1cbabda8bafb6db5c1c22dbee8c",
+      "text": "O nosso amigo de óculos disse que há um{NEWLINE}poder misterioso aqui. Será que, se eu{CLEAR}treinar bastante neste lugar, absorvo{CLEAR}esse poder e fico mais forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#197",
+      "source_sha256": "26c658606529debd00b5bea8067e1695c05e0fc0e66b304e1e5b07b35dbf41ec",
+      "text": "Descobriram uma base secreta da Equipe{NEWLINE}Rocket na caverna adiante. Ela vai do{CLEAR}Monte Mortar até a Cidade de Mahogany.{CLEAR}É gigantesca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#198",
+      "source_sha256": "26474cfff79869341ed037ca1dc31bcb7b067b4130a1e4730bb8537d116088ad",
+      "text": "Foi aqui que todo mundo explorou junto.{NEWLINE}Não queira o lugar só para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#199",
+      "source_sha256": "5778d70d3bde55b28f7bbfca2429558b26db64d4d1e80f03ef9285803a02e405",
+      "text": "Isso mesmo! A gente também suou para{NEWLINE}chegar aqui. Com que direito você nos{CLEAR}proíbe de ficar?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#200",
+      "source_sha256": "691bf4d9146ccb677b3026919dcacb261cd7f28bec24f17e901e4c0f40b24441",
+      "text": "Esta mulher tem uma aura sinistra...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#201",
+      "source_sha256": "5ae294bdb93691541a58d5ba815151bdd8d6ea35d5895e3f44d0da50c58b58ed",
+      "text": "Quem liga para a aura dela?! Não se{NEWLINE}pode ser tão grosso assim! Peça{CLEAR}desculpas à gente já!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#202",
+      "source_sha256": "6b8c79a493bd91cff63a00b2d0569d25133e96f583b3e4b3afed803642a1ff3e",
+      "text": "Ariana: Que bando de tagarelas. Se não{NEWLINE}querem morrer, sumam daqui e parem com{CLEAR}essa ladainha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#203",
+      "source_sha256": "d9a564081086f207d2b4af8686a48b77ff6c455acffdfa5992d4fd87df287f7b",
+      "text": "{VAR:0103:0}: Ariana! Então vocês vieram{NEWLINE}mesmo ao Monte Mortar. Cadê o Giovanni?{CLEAR}Já foi atrás de Palkia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#204",
+      "source_sha256": "5f48f7228299f63586a44c39bb4470886797cd4f67aa8d4056ee62534d4af28a",
+      "text": "Que bom que você chegou! Agora há{NEWLINE}pouco, esta mulher e um homem de{CLEAR}sobretudo preto vieram aqui e quiseram{CLEAR}expulsar a gente da caverna. Não é o{CLEAR}cúmulo do abuso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#205",
+      "source_sha256": "40b0e66c4067e0edd6196a381ac281d1582193e021db87a93ac911ff3af26b71",
+      "text": "{VAR:0103:0}: O homem de sobretudo preto{NEWLINE}deve ser o Giovanni, o chefe da Equipe{CLEAR}Rocket. E esta mulher é a Ariana, uma{CLEAR}Executiva da Equipe Rocket.{SCROLL}Os dois são muito perigosos. Deixem{NEWLINE}comigo. Para trás, todos vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#206",
+      "source_sha256": "f5d94806f4ee8e8ab589b1498eb8b2174947e94dfb3f9b57d0217312a50f71d5",
+      "text": "O quê? Aquele sujeito de preto era o{NEWLINE}Giovanni, o famoso vilão?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#207",
+      "source_sha256": "f559309b325a4be7dc6ac30a6eb462e6ae7c52cb47d58c55bfbe2c2ceaeb7c1a",
+      "text": "Agora entendi por que eles têm uma aura{NEWLINE}de dar calafrios.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#208",
+      "source_sha256": "57948e0cfcc4f663a485771c75d38eb381f13df1e4c6cff4bb327d3d1a9bef29",
+      "text": "E-Equipe Rocket?! Aquela quadrilha de{NEWLINE}criminosos cruéis?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#209",
+      "source_sha256": "4825fbbeface5a7105a4b627b580ba9a95eeb49e7411602669e46b00a973fb8b",
+      "text": "Quer enfrentar os dois por conta{NEWLINE}própria? É perigoso demais. Fuja com{CLEAR}a gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#210",
+      "source_sha256": "68176f0af6be55d7359ae24f06ce5497359a3bdc6dbc618d50426ac80aca10a8",
+      "text": "Ariana: Ha-ha-ha, que ridículo. Esses{NEWLINE}zés-ninguém que você tanto quer{CLEAR}proteger nem sabem do seu título de{CLEAR}Campeão da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#211",
+      "source_sha256": "925ebd4039d759a745a713439e36e30d41af2a4e4bbbb62d08b459a1e83cb385",
+      "text": "{VAR:0103:0}: É que o meu rosto não é muito{NEWLINE}marcante. Ninguém pediu a sua opinião.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#212",
+      "source_sha256": "a017ac188cf48c44a8e9a57f131850c6738238092dca76d9c023429212d45c9b",
+      "text": "{VAR:0103:0}: O visual de uma garota muda{NEWLINE}rápido. O que uma velha acabada como{CLEAR}você entende disso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#213",
+      "source_sha256": "354fc1a732ebc0b4f14cf30f957e8f754a3c72d3dc58f96415acbf21b0363e8e",
+      "text": "Você é {VAR:0103:0}, do título de Campeão{NEWLINE}da Liga?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#214",
+      "source_sha256": "7376eed3e4026f1cf187495613c1b56997ec51e757fd30a2c0d16dcc26b96046",
+      "text": "Por isso esse ar tão especial.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#215",
+      "source_sha256": "f7483c645ef6c67913cf9ea8a647a608cc1f0eeba7d28b02b31510f7110fb715",
+      "text": "Que bom, agora não há o que temer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#216",
+      "source_sha256": "f6fb881cce2b3681934b57671a4d8a8bdde67abc6b73bac6afa8875eb32dfe86",
+      "text": "Opa! Nunca pensei que veria com os meus{NEWLINE}próprios olhos o título da Liga dar uma{CLEAR}lição na Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#217",
+      "source_sha256": "661dfa3376dd0959c3b4007464cb465ed026dc90ef892c93dab4b793fb536556",
+      "text": "{VAR:0103:0}: Vim aqui para impedir o{NEWLINE}plano da Equipe Rocket. Então deixem{CLEAR}a luta comigo. Vocês só precisam{CLEAR}ficar em segurança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#218",
+      "source_sha256": "4ea1bb426315af241116032816348410b13c42166b643fbfe80af8080b728400",
+      "text": "É verdade... O nosso nível é muito{NEWLINE}diferente. A gente não vai atrapalhar.{CLEAR}Força, acabe com a Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#219",
+      "source_sha256": "54ce5981946278daacd326ac0aa9463334476cc4c88beeec688628a4bb2fb3d8",
+      "text": "Força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#220",
+      "source_sha256": "5e1e9cfb65663717a4f3a24c636ae48a1193e617ed56042e3f56d22a990419ab",
+      "text": "Ariana: Humpf. Por mais que essa{NEWLINE}gentinha se anime, ninguém vai deter o{CLEAR}nosso plano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#221",
+      "source_sha256": "17b556dfb403d22c12912be25126ac408d7736ba741b9ac17d0842be9320b8e9",
+      "text": "{VAR:0103:0}: Só tentando para saber!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#222",
+      "source_sha256": "17b556dfb403d22c12912be25126ac408d7736ba741b9ac17d0842be9320b8e9",
+      "text": "{VAR:0103:0}: Só tentando para saber!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#223",
+      "source_sha256": "e19f922c2f8fd1bd4b2d599148ef57831f5367036e122a8ea68fe28fc55bffa2",
+      "text": "Ariana: Ha... ha... E daí que me venceu?{NEWLINE}Depois de tanto tempo, o Chefe Giovanni{CLEAR}já deve ter capturado Palkia. Você{CLEAR}chegou tarde demais, ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#224",
+      "source_sha256": "9f758ec4d4b6e959a8a899653024ff819572dce4a78c33fac0ab6a602fe564ca",
+      "text": "{VAR:0103:0}: Pessoal, o Giovanni, chefe da{NEWLINE}Equipe Rocket, está em outro espaço{CLEAR}dentro da caverna. Vou atrás dele para{CLEAR}lutar. Pela segurança de vocês, saiam{CLEAR}daqui, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#225",
+      "source_sha256": "fe5310ce1672b8a5bcc2542a38c5a51b382d476137c4932657df0141d73719e1",
+      "text": "Na luta a gente não pode ajudar, mas{NEWLINE}confiamos em quem tem o título de{CLEAR}Campeão da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#226",
+      "source_sha256": "f3d74b82d4396f45fde6d117a0d70a41e03d165c6138a84c930db684a0a95766",
+      "text": "Pela paz da região, esmague a{NEWLINE}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#227",
+      "source_sha256": "cf8ab8a8d6dca2b4dd9c4bcc31613d56c0d67745bd985eb0eb0244500d684e9b",
+      "text": "Não deixe os vilões rirem por último!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#228",
+      "source_sha256": "9940779d45320986e91b7e999404c46921cda433cece42f0f67da2cdba5408c1",
+      "text": "Força! Estamos sempre do seu lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#229",
+      "source_sha256": "643f15f341b9b7e0a95ce2b21e9041a98f1fe623fe34e41206aad6d1a26e82cb",
+      "text": "Bom, chega de dar trabalho. Vamos{NEWLINE}voltar para a caverna de cima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#230",
+      "source_sha256": "35d8a9e5f515535353e62babcbb7459cc111c0a7d836bc9aa0137658ffc4c6d0",
+      "text": "Um poder misterioso emana da estátua!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#231",
+      "source_sha256": "690a33eb7bde7283b2163ef43c8002759f44d8f4b7866fdfbfd2ff99b5902c14",
+      "text": "Com ou sem título da Liga, você faz{NEWLINE}parte da nossa expedição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#232",
+      "source_sha256": "e5f60f6bdeb95db6d59fd53a242db9bf1f2517ac6921e653850e3a051ed3f95f",
+      "text": "Obrigado por nos proteger. É porque{NEWLINE}existe gente como você que podemos{CLEAR}explorar por aí sem medo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#233",
+      "source_sha256": "8bbd4102862a798d0b2fa87fcee8a520a9ec149c839d5bc48cac1a3136432302",
+      "text": "He-he, agora entendi por que você{NEWLINE}manda tão bem. É o título da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0119#234",
+      "source_sha256": "70d0b12d7f3e3febf847fce34283d32517afa7078e01afb6147075eab217a5bb",
+      "text": "Ir ao fundo de uma caverna e{NEWLINE}descobrir o plano da Equipe Rocket ao{CLEAR}lado do Campeão... Para mim, foi uma{CLEAR}bela aventura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

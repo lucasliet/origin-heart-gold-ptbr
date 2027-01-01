@@ -1,0 +1,837 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 626,
+  "source_bank_sha256": "03dd8fa7d446247f66663224dad0873d975c93cdacd39162c29967d0e7ab5e56",
+  "strings": [
+    {
+      "ref": "a027/0626#0",
+      "source_sha256": "19c5bee6de119a92664354b99b9a320498eeceb7c0956cedb728d75609ed3519",
+      "text": "Hã... Quem é você mesmo?{SCROLL}... ... ... ... ... ...{SCROLL}Eu? Sou o Apagador de Golpes!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#1",
+      "source_sha256": "311ad181a05a0a365c4269830602ea753564602e37f70a868c8384c70aec300d",
+      "text": "Veio fazer um Pokémon seu{NEWLINE}esquecer golpes? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#2",
+      "source_sha256": "4f2d8a1b78121dd2f99543698dc8b62465fbdce49d1df6fe709cd642e8c87b0c",
+      "text": "Qual vai ser o Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#3",
+      "source_sha256": "f0cf4766ed7f2cf4b469811cd45ad38b9e30ad8026b9ce6bd2bbeb88763608ad",
+      "text": "Quando quiser esquecer um golpe, é só{NEWLINE}me procurar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#4",
+      "source_sha256": "158f5d1c0fbc91ac7d960b3e02df66727a6564043a34a9a7068b0bb7eab519f6",
+      "text": "O quê? Esse Pokémon só sabe um golpe!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#5",
+      "source_sha256": "a44e130cefa624161164b5c77d73ebcf6e797d1880bb38f823275a845710c58c",
+      "text": "O quê? Isso é um Ovo! Ele ainda não{NEWLINE}aprendeu golpe nenhum...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#6",
+      "source_sha256": "1b7e49a8c2b14ed932bffa7c1d08d91d786822862fda4862b5d5bb75fbd0bd90",
+      "text": "Hmm... Então, qual golpe ele{NEWLINE}deve esquecer?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#7",
+      "source_sha256": "21deda1ba673aa15353b80c9a0c1b1ad42a4c559d1a6c64b59a246eea646a89b",
+      "text": "Hmm! O golpe {VAR:0106:0}? É para{NEWLINE}esquecer esse? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#8",
+      "source_sha256": "2d19f3a8ef9d6f8b803a0e4e5f8a784ec33e1d0a9e62b79c0997ec03c70982f0",
+      "text": "Deu tudo certo!{SCROLL}O seu Pokémon esqueceu {VAR:0106:0}{NEWLINE}por completo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#9",
+      "source_sha256": "db132cfbbb49df08da4bf9bdc0a5615b28ca843ee22c604c64d1dfd2652492b1",
+      "text": "Eu? Sou louco por golpes.{SCROLL}Conheço todos os golpes que os Pokémon{NEWLINE}aprendem enquanto crescem,{SCROLL}então posso fazer o seu Pokémon{NEWLINE}relembrar os que ele já{CLEAR}esqueceu. He-he!{SCROLL}Mas não trabalho de graça.{SCROLL}Se me der uma Escama de Coração, ajudo{NEWLINE}você a relembrar um golpe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#10",
+      "source_sha256": "63af5da8c695e8711a99630cef09d98aaed7a6bd77b5b271426d0879122a0894",
+      "text": "É isso! É uma Escama de Coração!{SCROLL}Com ela, posso ajudar você a relembrar{NEWLINE}um golpe!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#11",
+      "source_sha256": "04d8077469c2ab0e500aa008e033cdce009426bc212b3fc7436cb4894bf8bb3e",
+      "text": "Se quiser relembrar algum golpe, traga{NEWLINE}uma Escama de Coração!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#12",
+      "source_sha256": "616e4af269549ea2ef14bf905a68a30cee4f75e0ea9a18845a7e5681c1ef8c0d",
+      "text": "Qual vai ser o Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#13",
+      "source_sha256": "09e0fe151b1ff3842ba1237cfba6a1641f09bfd093849d645e68619e6accb119",
+      "text": "Qual golpe ele deve relembrar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#14",
+      "source_sha256": "e88cd2dca3187b1f743f2892907825d4536860d5a388488ed3e7066a73da8a1a",
+      "text": "Desculpe...{SCROLL}Não há nenhum golpe que esse Pokémon{NEWLINE}possa relembrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#15",
+      "source_sha256": "23c55da057656a451bfe6bdd4a74d0c21cb389c47cc24cec8285c78e9be6d743",
+      "text": "Hã?{SCROLL}Um Ovo relembrar um golpe? Aí já é pedir{NEWLINE}demais, não acha?{SCROLL}Ele nem nasceu ainda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#16",
+      "source_sha256": "bebc75271ee681be57fae82b889fb9128c866d4585d7c6051b7dfa62e9a90368",
+      "text": "Qual golpe {VAR:0100:0} deve relembrar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#17",
+      "source_sha256": "37af45fa31396e11bdcb46f8e4e33e2392f8ca3d6ba37f9ac2e0eba502e7f6cc",
+      "text": "Relembrar {VAR:0106:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#18",
+      "source_sha256": "7ca299a5af006ded84dfe19cf15ca6e3420c8eb35259835f5f6645a5dfb92670",
+      "text": "Desistir de fazer {VAR:0100:0}{NEWLINE}relembrar um golpe? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#19",
+      "source_sha256": "a2f67b7f8314f0f5899ed9ae3962de39c6d11ed449af674376021abfc96c6c33",
+      "text": "{VAR:0100:0} relembrou {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#20",
+      "source_sha256": "973c3880625bf44d299ef4087c26d157d683bcd8ca566f9cdc2e420411d12394",
+      "text": "{VAR:0100:0} quer relembrar{NEWLINE}{VAR:0106:1}...!{SCROLL}Mas {VAR:0100:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}relembrar {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#21",
+      "source_sha256": "6e93c80803b71ef70f3e9cc8c2fd8b95bbd9c4c062b4ee2870479336afa2a7ec",
+      "text": "Então quer desistir de{NEWLINE}relembrar {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#22",
+      "source_sha256": "805b6acdc7f3350b72d2dcd451bf987ce0e336ba4612756f49ae19c8ebbe6805",
+      "text": "{VAR:0100:0} não{NEWLINE}relembrou {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#23",
+      "source_sha256": "90c39baa5f4a9035a928067e6315b2ef22e15c2baf6d761e1ce1cd8653d9d34b",
+      "text": "Esquecer {VAR:0106:1}. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#24",
+      "source_sha256": "8f8699d600c1952208892be55b2926cce87227dd750995a5a4f1a7221f32cdfc",
+      "text": "1, 2 e... Pronto! {VAR:0100:0} esqueceu{NEWLINE}{VAR:0106:1} por completo! E...{CLEAR}{VAR:0100:0} relembrou {VAR:0106:2}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#25",
+      "source_sha256": "75732c1b95d2aeb1352ded37c28b286e99176cacb86063534ab5870335604158",
+      "text": "{VAR:0103:3} entregou uma Escama de{NEWLINE}Coração como agradecimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#26",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "A qual Pokémon devo ensinar o golpe?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#27",
+      "source_sha256": "c4b018f4ceac5a0c4985f87dc7608c106a34533eeca287985ad259f2654d9fe4",
+      "text": "Ho-ho! Olá, jovem. Quer aprender{NEWLINE}o golpe mais forte do tipo Dragão{CLEAR}que conheço? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#28",
+      "source_sha256": "0d6d0f1fcbfde771952f889bcb2252a7103e2fa1f632f29113d00b1f82d78e05",
+      "text": "É mesmo? Bom, se mudar de ideia,{NEWLINE}volte aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#29",
+      "source_sha256": "a11b4b73a28209682d8b1f17401c389902b58a9f0ae869498bf7c06902ee5c3d",
+      "text": "Entendo... Gostei da sua vontade! Mas{NEWLINE}parece que nenhum dos seus Pokémon{CLEAR}pode aprender este golpe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#30",
+      "source_sha256": "baf1240b9a2990017eeaaf2ba483730e0306cb45203b9c8ee471d4c1554e73de",
+      "text": "Qual Pokémon vai aprender o golpe?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#31",
+      "source_sha256": "cbcdb70ae20524577fab2a75c953933cf6528a87db387abe0c346bc034132cae",
+      "text": "{VAR:0100:0} já sabe Meteoro do Dragão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#32",
+      "source_sha256": "39445abb5e91fa4c8a89c6a1bd88a5dad5b45a197d95b6c3e073ddde6a957626",
+      "text": "Desculpe...{SCROLL}Pelo visto, este Pokémon não pode{NEWLINE}aprender o golpe.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#33",
+      "source_sha256": "20d868ecc9279a4cab391c1855e81d18d6301781f562b4cd9108d76c1727da8e",
+      "text": "Hmm... Querer que um Ovo aprenda este{NEWLINE}golpe é um pouco demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#34",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#35",
+      "source_sha256": "448c2965f6698e1e29531a6b5ee8a8c19650a1163e914068759b2dc615eb855d",
+      "text": "{VAR:0101:0} aprendeu Meteoro{NEWLINE}do Dragão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#36",
+      "source_sha256": "fb51af635431179d3b9cae95a9f68a762e3a77b38caa528676f6be253ecc6179",
+      "text": "Pronto, {VAR:0100:0} aprendeu Meteoro{NEWLINE}do Dragão!{SCROLL}Meteoro do Dragão é poderosíssimo! Mas{NEWLINE}também reduz o Ataque Especial de quem{CLEAR}usa, então escolha bem a hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#37",
+      "source_sha256": "4c82fbf7212bd7cc81ecbbd39b50771e0740cc5df666e1285ba9e77055ed5548",
+      "text": "{VAR:0100:0} quer aprender o novo{NEWLINE}golpe {VAR:0106:1}...!{SCROLL}Mas {VAR:0100:0} já sabe quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender {VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#38",
+      "source_sha256": "6b4f9816d90a0199f22442fe36f51e9099379e6deec68367ba16258dcdbbfe55",
+      "text": "Então quer desistir de{NEWLINE}aprender {VAR:0106:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#39",
+      "source_sha256": "6e533fa3c2d359a168b29fca8f336cb3552b35a499fa9a1cc8d4bc419b43f5d6",
+      "text": "{VAR:0100:0} não aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#40",
+      "source_sha256": "2a17959c9b2a5f305b8a2ad561e32826b9eb8a5ab9992446b69037b38c772bab",
+      "text": "Esquecer {VAR:0106:1}. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#41",
+      "source_sha256": "fe71688a72613524fb00bb1ba93e2934c46e246ffd46a117bbc16ba46813d22e",
+      "text": "1, 2 e... Pronto! {VAR:0100:0}{NEWLINE}esqueceu {VAR:0106:1} por completo!{CLEAR}E... {VAR:0100:0} aprendeu o novo{CLEAR}golpe {VAR:0106:2}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#42",
+      "source_sha256": "ad9e3af17b88fc0cbc5421207827cf83e7d562cdd2da5700cf81d84455c393db",
+      "text": "Meteoro do Dragão é poderosíssimo!{NEWLINE}Mas também reduz o Ataque Especial de{CLEAR}quem usa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#43",
+      "source_sha256": "b3cfe1e80c34de1a82fd27a1d88e2f95a160cc3aee2cb4d4bd4df8336e11e4e1",
+      "text": "{VAR:0101:0} quer aprender Meteoro{NEWLINE}do Dragão...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Meteoro do Dragão? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#44",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#45",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#46",
+      "source_sha256": "fa81465e475e31dd73722ee8ba1a19ecd72ce3ec581e3188fa7e8f4a492d864f",
+      "text": "Os PE fazem uma diferença enorme na{NEWLINE}força de um Pokémon. Com muitos PE de{CLEAR}Ataque Especial, os ataques especiais{CLEAR}ficam bem mais fortes.{SCROLL}Se me der uma Fruta Chesto, ajudo você{NEWLINE}a treinar os PE de Ataque Especial do{CLEAR}seu Pokémon.{SCROLL}E aí, quer treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#47",
+      "source_sha256": "525fa6d3f8ed094d926a5f775b5067652cdba7763ad399eeec739cb932a227fa",
+      "text": "Desistir de ensinar Meteoro{NEWLINE}do Dragão? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#48",
+      "source_sha256": "04dde4d7e9e3b3d7ec8bf9e67bff5acf02fef756388609b070e904b49e333bd3",
+      "text": "Você não tem uma Fruta Chesto. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#49",
+      "source_sha256": "871e3d15cd12eac3fe7e4af1c7fb817177e7f44d39a191e3946dbd444bd017d9",
+      "text": "Os meus Pokémon não têm nível muito{NEWLINE}alto, então pode lutar à vontade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#50",
+      "source_sha256": "42fcd42ce04e82b10e848bc746428d502470d04875c13b2eaf7229a1ad55c32a",
+      "text": "Os PE fazem uma diferença enorme na{NEWLINE}força de um Pokémon. Com muitos PE de{CLEAR}Ataque, os ataques físicos ficam bem{CLEAR}mais fortes.{SCROLL}Se me der uma Fruta Rawst, ajudo você a{NEWLINE}treinar os PE de Ataque do seu Pokémon.{SCROLL}E aí, quer treinar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#51",
+      "source_sha256": "3f203ad135f6734da8153a344ac481312f18b3cd72982f66a9b8bb0d30c3cc18",
+      "text": "Você não tem uma Fruta Rawst. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#52",
+      "source_sha256": "5489a93fde449157edeaeb4f4009cb700f4bbda2e59448bf8621a5731eaf1236",
+      "text": "Flaaffy: Flaaa-fy!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#53",
+      "source_sha256": "dbf472a7054a4456ae28eea439381cfc279607409692694ad42a774246408b9c",
+      "text": "Dragonair: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#54",
+      "source_sha256": "3bcafc5fec26f7503c6377e28eb3e6cbba2b5a9f12dfe8dfb287e4ab4ca819e4",
+      "text": "O nosso filho saiu de casa há quase 3{NEWLINE}anos para viajar e treinar, com o{CLEAR}sonho de ser Treinador Ás, e até{CLEAR}agora não voltou.{SCROLL}Ele usa um Dragonair, não tem lá muito{NEWLINE}talento e vive dizendo que é Treinador{CLEAR}da Cidade de Blackthorn.{SCROLL}Se o encontrar nas suas viagens,{NEWLINE}convença-o a voltar logo para casa,{CLEAR}por favor.{SCROLL}Na verdade, tanto faz se ele vai ser{NEWLINE}Treinador Ás. A mãe dele e eu só{CLEAR}queremos que volte logo, são e salvo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#55",
+      "source_sha256": "928f822484ff73db340eb452369d45876c8256cbd8ec8c859f7548cbf2c2f67e",
+      "text": "Como será que o meu filho está por aí?{NEWLINE}Queria tanto que ele voltasse logo{CLEAR}para casa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#56",
+      "source_sha256": "e0c0435c7fd43ce427e9d62aac1ddc39feda10654e22760aa61fa6110dbe6b8e",
+      "text": "Desde que o meu filho voltou são e{NEWLINE}salvo, nunca mais tive aqueles{CLEAR}pesadelos horríveis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#57",
+      "source_sha256": "2a17959c9b2a5f305b8a2ad561e32826b9eb8a5ab9992446b69037b38c772bab",
+      "text": "Esquecer {VAR:0106:1}. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#58",
+      "source_sha256": "28d5aae0994a6e0ba4f0ad564687e3838dc7c53df8fa014d87f5cd83092327f8",
+      "text": "Obrigado por convencer o nosso filho a{NEWLINE}voltar. Senão, ele podia ficar zanzando{CLEAR}por aí muito tempo ainda.{SCROLL}Um presente comum não deve interessar{NEWLINE}a alguém tão forte.{SCROLL}Então façamos assim: vi muita gente{NEWLINE}que vem desafiar Blackthorn ensinar{CLEAR}ao Pokémon o golpe Jogo Duro, do{CLEAR}tipo Fada.{SCROLL}De tanto ver, também peguei uns{NEWLINE}truques. Se os seus Pokémon quiserem{CLEAR}aprender Jogo Duro, posso ensinar{CLEAR}quando quiser.{SCROLL}E aí, quer ensinar Jogo Duro a um{NEWLINE}Pokémon seu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#59",
+      "source_sha256": "8e768308f01ebf1574326d97a9d6dd4c6f2e2a6f8ddef1e498825f5f1f3b32e9",
+      "text": "Eu já conhecia o ditado: quando o filho{NEWLINE}viaja para longe, a mãe não tem{CLEAR}sossego. Mas, quando cheguei em casa e{CLEAR}os meus pais me abraçaram,{SCROLL}é que entendi de verdade o peso{NEWLINE}dessas palavras.{SCROLL}Snif... Depois de andar por tantos{NEWLINE}lugares, descobri que não há lugar como{CLEAR}o nosso lar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#60",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#61",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#62",
+      "source_sha256": "e6ef7152f996e5349400918bab486fd9c1d75645e19ad720708f9199acd37ea1",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Jogo Duro.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#63",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#64",
+      "source_sha256": "54ee4ffcd0c2ec815a800c41007de3fbee953f3382d1d05ea3b9d96ae8b898d6",
+      "text": "{VAR:0100:0} já sabe Jogo Duro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#65",
+      "source_sha256": "df34731c7386a5905308841f60b5319b334b82f98f8da440035c13f509559901",
+      "text": "{VAR:0101:0} aprendeu Jogo Duro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#66",
+      "source_sha256": "225e3239130050b019c397f43b7f22b240ae1f70b6f971566fef5baaba58e718",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Jogo Duro!{SCROLL}Este golpe é supereficaz contra{NEWLINE}Pokémon do tipo Dragão. Se quiser{CLEAR}desafiar o Ginásio de Blackthorn, vai{CLEAR}ajudar com certeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#67",
+      "source_sha256": "706fb71512232a74b2d90f6e97de0d312519b710fd93588c9c3fc9f6846b7ade",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Jogo Duro...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Jogo Duro? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0626#68",
+      "source_sha256": "11f1baa0eb514222e4e83121980938cd69720d13335bd5e5946653075b822162",
+      "text": "Desistir de ensinar Jogo Duro? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

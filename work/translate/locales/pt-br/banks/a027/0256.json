@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 256,
+  "source_bank_sha256": "c42609da8a81293f2cb635053c1eee4c6a000f821958b4a0a51861bd3ae27335",
+  "strings": [
+    {
+      "ref": "a027/0256#0",
+      "source_sha256": "4407c5fb9fd57f3d7355a7bf6a77196ce2a03dd9f66232b2c51ab0dc47c5d350",
+      "text": "Hã? Que estranho. Tenho certeza de que{NEWLINE}comprei sal antes de embarcar!{SCROLL}Como é que vou preparar o{NEWLINE}jantar agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#1",
+      "source_sha256": "d312b5dd68bd38f220a62e2f189c7d6d5b07c92af3e4a0ad3c803779d4cb4e39",
+      "text": "Hm? Você veio para...{SCROLL}Ah, você quer mel.{SCROLL}Mel a gente ainda tem, mas são{NEWLINE}todos ingredientes que custaram um{CLEAR}bom dinheiro...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#2",
+      "source_sha256": "8ea92c4ab09dff08ab3d0743aa4cbf1cbd429e84efc9b4450c31fb4880898273",
+      "text": "Já sei!{SCROLL}Você tem cara de quem resolve as{NEWLINE}coisas. Se me trouxer um pouco de sal,{CLEAR}eu lhe dou um pouco de mel.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#3",
+      "source_sha256": "d31e24a92b6e70ca68be5e47313f521ce1c3cd23868d1babb5a945d2e3f01fa7",
+      "text": "Aha! Isso aí com você não é{NEWLINE}Sal Praieiro?{SCROLL}Pode me dar? Eu troco por mel!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#4",
+      "source_sha256": "a565e2a05de03d0e9e341523fd04baf91893a691c80e825eacba70d4a48b544a",
+      "text": "Preciso muito de sal. Se resolver{NEWLINE}trocar, venha me ver quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#5",
+      "source_sha256": "c2062ebb5424d122875468e632a5bbca33a9ada43ffa8b2309828252b5ee665d",
+      "text": "Valeu! Você salvou a minha pele!{SCROLL}Este pote de Mel é seu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#6",
+      "source_sha256": "54f5b81827d86e963de2b0dd43875ebd9898061d3afab3a110244222f8794c01",
+      "text": "Teddiursa: Teddi!{SCROLL}O Teddiursa está todo feliz comendo o{NEWLINE}mel da geladeira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#7",
+      "source_sha256": "cd4aef8b6c2e215b58d710d0d483590a2940f06624019a3337fbbc452752f014",
+      "text": "Teddiursa: Teddi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#8",
+      "source_sha256": "c2c8fe2f45c2c956d80610535b57ee0f1651987e81097cb78732e8f3392c7504",
+      "text": "{VAR:0103:0}: Agora que já comeu, vamos{NEWLINE}voltar. A sua dona está preocupada{CLEAR}com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#9",
+      "source_sha256": "fd928a9277e76b2e9092d40c17b26e21ba9be861049acbaba54f0d7f219cf8ec",
+      "text": "{VAR:0103:0}: Que gulosinho. Se já encheu a{NEWLINE}barriga, volte logo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#10",
+      "source_sha256": "276d90dfba11e77e1de863c55bc188894598e9a873abb469fa1e4fdc201334d6",
+      "text": "A tripulação está descansando. Por{NEWLINE}favor, não incomode.{SCROLL}Volte ao salão principal e aproveite{NEWLINE}a festa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#11",
+      "source_sha256": "c4d0ccaeb3e991105fc9b68d7e11e6666bd9df8f5a4f01275f4357d902b0137f",
+      "text": "A cabine do capitão fica ali na frente.{NEWLINE}Ele está descansando, então não vá{CLEAR}incomodá-lo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#12",
+      "source_sha256": "b812e88dc56e4e1d9066406d03c397fa482142ffade04678bd839bfced821825",
+      "text": "Ei! Agora há pouco ficou bem barulhento{NEWLINE}lá em cima. Aconteceu alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#13",
+      "source_sha256": "da649f5c201cbba07f8dec343d7ea8fca39aaea7036805edaa2c34a31e2cbc62",
+      "text": "Não, não, é preocupação à toa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#14",
+      "source_sha256": "f9df8b44963f1653e9d84e30a04667a08a3901318a69bd25761681af4039058d",
+      "text": "Não minta para mim! Com certeza{NEWLINE}aconteceu alguma coisa.{SCROLL}Saia da frente. Vou falar com o capitão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#15",
+      "source_sha256": "ef6b250427af4545ff52e1355c2e3f6d7e7d4d1181d9ad8108c49e7c4236133e",
+      "text": "Falo sério, é impressão sua. Não{NEWLINE}aconteceu nada. A festa é que deve{CLEAR}estar animada e barulhenta.{SCROLL}O capitão mandou todos descansarem{NEWLINE}aqui, então sigam as ordens dele,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#16",
+      "source_sha256": "a0d806b3679c39d13389b16d0792e75034cf5d4efb4d39c52d4da0ee3f1ffb5d",
+      "text": "{VAR:0103:0}: A Equipe Rocket está no navio.{NEWLINE}É uma quadrilha muito perigosa.{SCROLL}Por favor, me deixe falar com o capitão{NEWLINE}para explicar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#17",
+      "source_sha256": "9620a00281dec62b1d99fd502a3bc9ef44de74af00986d42acf86c558bf45e90",
+      "text": "{VAR:0103:0}: Quanto mais olho para você,{NEWLINE}mais suspeito você parece.{SCROLL}A Equipe Rocket está por toda parte, e{NEWLINE}você age como se não fosse nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#18",
+      "source_sha256": "90150ece3aaf06d7960e1086e13ec7a7770e4de131767d9b651fc0e61f5c0acc",
+      "text": "O que a Equipe Rocket tem de perigosa?{NEWLINE}O perigo mesmo é você, que vive{CLEAR}estragando os nossos planos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#19",
+      "source_sha256": "e477bafcd2f0b8608bc6cb0bd46fddd534272581ba12c1c2ac57315ed3864f53",
+      "text": "Hahahaha! Porque EU SOU da{NEWLINE}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#20",
+      "source_sha256": "b1c817209de94b4b097cc2027270fc6f1b9bca652208035fa662706384517640",
+      "text": "Hmm, se eu puser isto aqui, vai atingir o{NEWLINE}eixo da hélice de lado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#21",
+      "source_sha256": "ac5ed0f2902d898b17503d238970ec9b20c1c3bc81c91c2b45308b40817a691d",
+      "text": "Ha-ha-ha, não é nada. Só estou fazendo{NEWLINE}a manutenção do motor do navio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#22",
+      "source_sha256": "c64de3cc273ef90e3e37a5a98694ea0e53b1581de8bc2965bae29b21e91b03a1",
+      "text": "Você achou a bomba que acabei{NEWLINE}de instalar?{SCROLL}Não tem jeito. Primeiro vou ter que{NEWLINE}calar a sua boca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#23",
+      "source_sha256": "e8ba17a068408e20e743454294e20ff919fd5cfab408d48be7ef7a60e285fb44",
+      "text": "Eu me rendo, eu me rendo! Vou tirar{NEWLINE}a bomba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#24",
+      "source_sha256": "b36d50667fd31cf5db959b3f43047aa264d30d259a8037025f0b23e26f31ffde",
+      "text": "Se o Mestre Archie souber que{NEWLINE}não consegui instalar a bomba,{CLEAR}estou perdido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#25",
+      "source_sha256": "46709b3e8536a523f466795559a8059fe8bcf19a89f173a919ad8d48caf5694c",
+      "text": "Você teve coragem de vir até aqui{NEWLINE}por conta própria? Desta vez não{CLEAR}vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#26",
+      "source_sha256": "f4ddc11161b8a3090b57ea80fbb0b88346403b50eb755e4b1db39fe98e025041",
+      "text": "Nem com Pokémon novos eu consigo{NEWLINE}vencer você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#27",
+      "source_sha256": "bb496733a78458450755984f4478c359aec99c39d0f32dea8a65b1d7f1a08c51",
+      "text": "Não sou páreo para você, mas{NEWLINE}você também não é páreo para o{CLEAR}Mestre Archie.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#28",
+      "source_sha256": "782294032ae5764adc45c06db7f072f3e7693bf0162d201b4621e63c671f4903",
+      "text": "Você não dá mais nem um passo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#29",
+      "source_sha256": "7750f74aa5c93a23eb0a384132fb7f7005cda9636795f1a6ab7410fe2062587d",
+      "text": "Lá se vai o meu banquete...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#30",
+      "source_sha256": "80467417063bbd8211dd149eeee3529bf82118f59645770296172e26da6aac88",
+      "text": "Entrando para a Equipe Rocket, dá para{NEWLINE}comer banquete quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#31",
+      "source_sha256": "68ef8696c82b92cd724ecf4c690fe54a34dbcf821044214396e18d15c8dbace4",
+      "text": "Humpf. Pode se gabar. Espere só o{NEWLINE}S.S. Anne afundar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#32",
+      "source_sha256": "4598361bfcc33e56ba2d9e875500218791a3b29e27abdb18048fbf54a9f7094b",
+      "text": "Fedelho, deixe a mana aqui mostrar de{NEWLINE}novo do que é capaz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#33",
+      "source_sha256": "a1c195048194a99eed251e3650d8f88910cc10b7182a4dde3c7aaae87ed8c293",
+      "text": "Olá, esta é a sala de descanso{NEWLINE}da tripulação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#34",
+      "source_sha256": "e06d719afcf4be1aff013749f41de037be26d905c787854a4a60f830ed6784bd",
+      "text": "Uurgh... Passei a noite bebendo com o{NEWLINE}imediato e o segundo imediato.{SCROLL}Me deixe dormir mais um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#35",
+      "source_sha256": "885aaecd0dd5d1b96cc271d1805f9b2202caf0211a1e2b1886b597827c183823",
+      "text": "Olá, esta é a cozinha do S.S. Anne.{SCROLL}Os cozinheiros e os garçons estão lá{NEWLINE}dentro, nos últimos preparativos da{CLEAR}comida da festa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#36",
+      "source_sha256": "1ea95316521a43d72d58b97328d39a5af560873c75dd9e4b38e9f2a027306ea6",
+      "text": "Olá! A comida da festa com certeza vai{NEWLINE}ser... uma... grande... surpresa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#37",
+      "source_sha256": "ac47493f208f1d5758caa8ad2bd943f7aaa696ef8fe3096fda5a291ab429a101",
+      "text": "É o que se espera de um cruzeiro de{NEWLINE}luxo com passagem tão cara. A comida{CLEAR}daqui é uma delícia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#38",
+      "source_sha256": "30fb1a263318fca79553e3d09b09e019bcdf5e929e11d27c2478753344f70a3b",
+      "text": "Coma, coma. Daqui a pouco temos um{NEWLINE}grande trabalho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#39",
+      "source_sha256": "e209c5695c99f4a4cf203bdf9ffb7c3ea34fd90747178f43784f5beb3daed896",
+      "text": "Meowth: Há séculos que não...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#40",
+      "source_sha256": "aa7b5f675d6a82ba7a3edd82084c783fff61f1fcadc6cbe779b28dbc01171b27",
+      "text": "Meowth: Meow!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#41",
+      "source_sha256": "20dd9db9ed52cd253e5cb81a8e684df593421def9c6c779c141c266c205267b5",
+      "text": "Subindo a escada da casa de máquinas,{NEWLINE}você chega à cabine do capitão. É de lá{CLEAR}que se pilota o navio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#42",
+      "source_sha256": "9a44e4d1d652b6b7ab32117e9df291e0310f674490529703ae993be5e7313716",
+      "text": "He-he-he, enquanto o Mestre Archie{NEWLINE}estiver aqui, vocês não têm chance!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#43",
+      "source_sha256": "57ebb89dcf9a065b91f157c986e01cc5fae1561bbba6f2496ddc46c287aba745",
+      "text": "Com este Sal Praieiro, com certeza vou{NEWLINE}fazer uns pratos deliciosos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#44",
+      "source_sha256": "943052ccd2515bfee9f602d280d1ebf024fee57326cabd64d71ca60483378c9e",
+      "text": "{VAR:0103:0}: Não é hora de descansar! A{NEWLINE}Equipe Rocket apareceu na festa para{CLEAR}sequestrar o navio.{SCROLL}Talvez o capitão já esteja nas{NEWLINE}mãos deles!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#45",
+      "source_sha256": "90d4e7b958efd1d62d9b1a02652ddf3a53a68410d9adcb2cf3cb8fc8cf28a809",
+      "text": "{VAR:0103:0}: Essa confusão toda e você diz{NEWLINE}que não é nada? Por que está prendendo{CLEAR}os marinheiros aqui?{SCROLL}Aposto que você trabalha com a{NEWLINE}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#46",
+      "source_sha256": "490aacc4bc684e179e17fc01828e8c49f577202fd38b869ec33707dc0cf69ea9",
+      "text": "Tsc. Você é o fedelho que estragou a{NEWLINE}nossa operação na festa.{SCROLL}Veio me atrapalhar de novo? Deve ter{NEWLINE}cansado de viver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#47",
+      "source_sha256": "2cd07d9db674dd57d99d6770a211c446ea12d62183f260b8fecb92046061f96b",
+      "text": "Tentar estragar uma operação da{NEWLINE}Equipe Rocket? É muita areia para o{CLEAR}seu caminhãozinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#48",
+      "source_sha256": "f193b5f06d0c137a168f7a6de03395a06519c5a88ae95d6f2e8d669c969cf011",
+      "text": "Obrigado por desmascarar o plano da{NEWLINE}Equipe Rocket.{SCROLL}Eles levaram todos os nossos Pokémon,{NEWLINE}então não temos como lutar agora.{SCROLL}Por favor, salve o capitão primeiro.{NEWLINE}Contamos com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#49",
+      "source_sha256": "9db6f75815c6db15a25d7fc04ff8c79e1f7cb57aeb2b09b5d311cb262e9b2543",
+      "text": "Provei o alimento especial dos Pokémon,{NEWLINE}e agora a minha cabeça está girando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#50",
+      "source_sha256": "ef4bb3f9d584f922b9ce4bb69502343a0454825fa5d7ccdeb7538da4fc7ef2aa",
+      "text": "Imperdoável! A Equipe Rocket{NEWLINE}armou essa cilada toda, e nós{CLEAR}caímos direitinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#51",
+      "source_sha256": "5debdcecd9cae8ab7a115d933c46c78b51bb5eb95a1abc4a342e257e5fdd6aa8",
+      "text": "Um homem de verdade não nasceu para{NEWLINE}passar a vida debaixo do pé dos outros!{SCROLL}Servir aquele capitão caquético o{NEWLINE}dia inteiro... Já estou de saco{CLEAR}cheio, droga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#52",
+      "source_sha256": "dfcfb4d8d3a75f3ec4883b93ffb98e10f8a6164b180b88fb5de962767a5369c6",
+      "text": "Estou saboreando a refeição gourmet{NEWLINE}exclusiva do capitão. Não me incomode!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#53",
+      "source_sha256": "80be336f2d54f226667ea9d1eca6b7b770e67e114c02aa82f25c287d33c7aeef",
+      "text": "Fiquei no turno da noite ontem. Me deixe{NEWLINE}dormir mais um pouco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#54",
+      "source_sha256": "a0e8aed75bfe32402a862aee51b45d924d4eccdf0c500a2db73381f19edbd925",
+      "text": "A comida é uma parte importante de{NEWLINE}qualquer viagem. Preciso fazer o melhor{CLEAR}pelos nossos passageiros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#55",
+      "source_sha256": "482d8eddc11d6fae5ac7d702d2b6f7ee89091d590c0520f273cd01d51f3a584b",
+      "text": "Olá, esta é a cozinha do navio.{NEWLINE}Por favor, cuide da limpeza{CLEAR}durante a visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#56",
+      "source_sha256": "2e923e11501932bc1f829c815aa87f78c9e43fd2c8da3077e5e34951fe46b1ae",
+      "text": "É aqui que a tripulação descansa. Por{NEWLINE}favor, fale baixo durante a visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#57",
+      "source_sha256": "c010c09d89a8f5800bb2ab63c5c76e8e3d0cc836059c4e354922a99a0d46fd44",
+      "text": "Esta é a casa de máquinas. Está cheia{NEWLINE}de equipamentos de precisão, então não{CLEAR}toque em nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#58",
+      "source_sha256": "e1b82bb9a0aa5d1a668e9b89cf94074269a66d01c9d71035c9d183e67ddf90aa",
+      "text": "Você já me derrotou. Por que ainda está{NEWLINE}no meu pé? O quê, quer brigar de novo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#59",
+      "source_sha256": "5d632168e8eedc399f12cc70d67e62cd41d113b86048815214cbeb81e5d51f44",
+      "text": "Se não quer briga, vá cuidar da sua vida{NEWLINE}e me deixe comer em paz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#60",
+      "source_sha256": "52cb8cc2e981363fbbfa93894e241a59a3745c66080580aed0ed3d200833d347",
+      "text": "Humpf. Não consigo vencer você, mas{NEWLINE}também não tenho medo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0256#61",
+      "source_sha256": "f236ec89f17b69ca076dc2014e00b83f75bd33121e8b2696a90cc0651dd4890d",
+      "text": "Tudo bem, você venceu de novo. Agora{NEWLINE}vá cuidar da sua vida e pare de{CLEAR}atrapalhar a minha refeição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

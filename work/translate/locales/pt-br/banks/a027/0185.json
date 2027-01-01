@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 185,
+  "source_bank_sha256": "f93b30547c9cce457eba39823681a4e9770a9b6eaafdc08d10b14871d4cba4b0",
+  "strings": [
+    {
+      "ref": "a027/0185#0",
+      "source_sha256": "430e283e2649582733f2d921348b0f3188b8129a9c2525a70b645ba04e410a14",
+      "text": "O Ovo chocou,{NEWLINE}e nasceu {VAR:0100:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0185#1",
+      "source_sha256": "880eb37363f393d7a445fa42391ce9e645b74ed7e89f8133f12aa8416385f623",
+      "text": "Quer dar um apelido a{NEWLINE}{VAR:0100:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0185#2",
+      "source_sha256": "ec68c63511bc9636f7a37571dfbd54cb9c0a65aecc0f5dd3f170d34a256769e8",
+      "text": "{VAR:0205}Sim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0185#3",
+      "source_sha256": "165a82cf1234052e1a2011c466cb6c3fa4c975c46fb9cfce0520dcfbffc31522",
+      "text": "{VAR:0205}Não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 104,
+  "source_bank_sha256": "7ec2763a1d8596e5807357eed656ede82468844fb009e62ff64da4f92395d1b6",
+  "strings": [
+    {
+      "ref": "a027/0104#0",
+      "source_sha256": "9f5618eeaa0326616457d52c51ed07e39ec6c2a385853c87a9a9d5d071c7bb78",
+      "text": "Sou o Tutor de Golpes, aqui para{NEWLINE}ajudar quem é louco por batalha{CLEAR}como você!{SCROLL}Por um pouquinho de BP, ensino{NEWLINE}golpes cheios de técnica aos{CLEAR}seus Pokémon!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#1",
+      "source_sha256": "a06e0a2c3a9e53c9a47ca52ccfd1cd596624b2ed113ebaf57c7711678df4eca6",
+      "text": "Ah, que azar! Não há golpe que eu possa{NEWLINE}ensinar a esse Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#2",
+      "source_sha256": "f2566953cbe9d7ac37564b90171c2f8cef96b3d8a41ada5e895b0247a2b2fa70",
+      "text": "Ah, que decepção! Você não tem{NEWLINE}BP suficientes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#3",
+      "source_sha256": "2da368c63cb4ae5c93600768a94296e63a3f7d8a915ad70fb9349b4c75d937ed",
+      "text": "Desistir de ensinar um golpe a{NEWLINE}{VAR:0100:0}! É isso que você quer?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#4",
+      "source_sha256": "4e55baecdf34ae7f56dcd17438661f17822e07b7a6244f4472199a08cfa6185c",
+      "text": "{VAR:0100:0} quer aprender o{NEWLINE}golpe {VAR:0106:1}...{SCROLL}Mas {VAR:0100:0} já sabe quatro{NEWLINE}golpes, então não dá!{SCROLL}Esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#5",
+      "source_sha256": "e34e460298556f1a32e1e42c9023b31ac50ff9038e3b1f020a250effb7d288ae",
+      "text": "O golpe {VAR:0106:1} será{NEWLINE}esquecido. Tudo bem, né?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#6",
+      "source_sha256": "2870999d7b79b6a679db3b9ebb6209f628084729d71c73e127e990a286644812",
+      "text": "Então você quer desistir de{NEWLINE}{VAR:0106:1}, é isso?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#7",
+      "source_sha256": "746057e3f8aa61fa9a4aed068c4b7fa19bc29a64fced69a293ba1eb2de7fba3a",
+      "text": "{VAR:0100:0} desistiu de {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#8",
+      "source_sha256": "0d3a44cf450b08d6a9ff44b10575b3cbbf03f3f85f4c0d935067ca4d60c7884e",
+      "text": "1, 2 e... Pronto!{SCROLL}{VAR:0100:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E...!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#9",
+      "source_sha256": "9e463480c9a10b3d6b0d7ce16666bde351fadd8f301f642aa8fdc34759ffef63",
+      "text": "{VAR:0100:0} aprendeu{NEWLINE}{VAR:0106:1}. Uau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#10",
+      "source_sha256": "d7eeba165e8decffd03140963acf4039db3b99eab075d4e03c17b0eddbb3b51f",
+      "text": "Muito bem! Até a próxima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#11",
+      "source_sha256": "78ba1314242bb4b8888f148ed34f0fc9cae10004ba0cca06541986e6ba338094",
+      "text": "Sou o Tutor de Golpes, o grande{NEWLINE}aliado de quem arrisca a vida em{CLEAR}batalhas Pokémon!{SCROLL}Por um pouquinho de BP, ensino{NEWLINE}golpes poderosos aos seus Pokémon!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#12",
+      "source_sha256": "834ff469ef30e1e0ab3192b2102095c1c97f0a0c0168f832dd08e1dd53e1a8eb",
+      "text": "Ah, não! Não há golpe que eu possa{NEWLINE}ensinar a esse Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#13",
+      "source_sha256": "29168b1aae3ef1ff1d88b11683982edd5c5031bce39a9a6ee78790b485ff98fb",
+      "text": "Ah, não! Você não tem BP suficientes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#14",
+      "source_sha256": "da2e01af780ff3eb47a8bcde59f245957d1b9690b6a8f6b5081b34b3018e96c2",
+      "text": "Parar de tentar ensinar golpes{NEWLINE}a {VAR:0100:0}??{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#15",
+      "source_sha256": "6e8356c291d6712ee735672c1e8bff7b67cf9562d751d7b73588fdd902db6442",
+      "text": "{VAR:0100:0} quer aprender o{NEWLINE}golpe {VAR:0106:1}...{SCROLL}Mas {VAR:0100:0} já sabe quatro{NEWLINE}golpes! Não cabe mais nenhum!{SCROLL}Esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#16",
+      "source_sha256": "9c1c5d1441dcca6dc651845a32935adb3502ce6bae4dbaec0a1414517d92b979",
+      "text": "Esquecer {VAR:0106:1}. Pode ser?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#17",
+      "source_sha256": "f304d31fda91005721a1a6c2950130c020f914806dafe8d0b270c1c98dd6ce71",
+      "text": "Hmm... Então você quer desistir de{NEWLINE}{VAR:0106:1}, é?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#18",
+      "source_sha256": "fdcc1e99a6c0ebd92adae59de577ce4b77ce32c2776b35ccfdd380240d82203c",
+      "text": "{VAR:0100:0} desistiu de{NEWLINE}aprender {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#19",
+      "source_sha256": "0d3a44cf450b08d6a9ff44b10575b3cbbf03f3f85f4c0d935067ca4d60c7884e",
+      "text": "1, 2 e... Pronto!{SCROLL}{VAR:0100:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E...!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#20",
+      "source_sha256": "5ad9d9f34d6bb20958a8c5b75a47b6498855b44092b4c514718f3f2b0e94b352",
+      "text": "{VAR:0100:0} aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#21",
+      "source_sha256": "c0ae6dc840f517bcd0c6f06a1e9bb4df2db7343e234b3122377a54243562a9e0",
+      "text": "Muito bem! Volte para me ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#22",
+      "source_sha256": "36e0fba19c1822c9774c18fdc40d9293a97b48bb556da5b0436657dd69df557e",
+      "text": "Sou o Tutor de Golpes, o gentil{NEWLINE}aliado de quem põe a alma nas{CLEAR}batalhas Pokémon!{SCROLL}Por um pouquinho de BP, ensino{NEWLINE}aos seus Pokémon golpes que{CLEAR}tocam o coração.{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#23",
+      "source_sha256": "c580dd2c9e0ae9480120622120e91f906548d4a363ab37ef4bf234571cc75d26",
+      "text": "Hmm... Não há golpe que eu possa{NEWLINE}ensinar a esse Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#24",
+      "source_sha256": "55495cebea1bbe0a42f0e629bfe88df9d245929d9adab4ee139c91ceeff53224",
+      "text": "Puxa vida... Parece que você não tem{NEWLINE}BP suficientes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#25",
+      "source_sha256": "061e4648053cc6847b0e18e36cb0fc69cc191dc1c5f70e454e24623bcda47121",
+      "text": "Desistir de ensinar um golpe{NEWLINE}a {VAR:0100:0}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#26",
+      "source_sha256": "93e6d9c4adbd0764f9ff14c048e6101a0da756ae91ac6029bf88a443461bfd16",
+      "text": "{VAR:0100:0} quer aprender o{NEWLINE}golpe {VAR:0106:1}...{SCROLL}Mas não cabem mais golpes{NEWLINE}em {VAR:0100:0}!{SCROLL}Esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#27",
+      "source_sha256": "3c06120002e8dcd90759c4be7057ef188390666d31129621bac110515a50b4b5",
+      "text": "O golpe {VAR:0106:1} será{NEWLINE}esquecido. Entendi certo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#28",
+      "source_sha256": "3396ab6040a6c54910b74a2655034a87818b6c8770def1527a94ed6617749c55",
+      "text": "Então... você quer desistir{NEWLINE}de {VAR:0106:1}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#29",
+      "source_sha256": "746057e3f8aa61fa9a4aed068c4b7fa19bc29a64fced69a293ba1eb2de7fba3a",
+      "text": "{VAR:0100:0} desistiu de {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#30",
+      "source_sha256": "895a8d6ebe6771aec1770bcc7e678839a1459c14218877374175740342f6ab5d",
+      "text": "1, 2 e... Pronto!{SCROLL}{VAR:0100:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E...!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#31",
+      "source_sha256": "5ad9d9f34d6bb20958a8c5b75a47b6498855b44092b4c514718f3f2b0e94b352",
+      "text": "{VAR:0100:0} aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0104#32",
+      "source_sha256": "81885ac3b9dc924825179c7a6dd4967b410be3d7735205bec1c53a4f1c1e310d",
+      "text": "Até mais! Volte quando juntar mais BP!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

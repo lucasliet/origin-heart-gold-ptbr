@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 385,
+  "source_bank_sha256": "be8ec1b7717710690688e9112f7ac13a0f9e28cb7ecda8d8db970af7b2f75c78",
+  "strings": [
+    {
+      "ref": "a027/0385#0",
+      "source_sha256": "60c473fae080d3abe6fbbd595eb61f0a911c95f6b35fc641b55e5eeb9dfd8208",
+      "text": "Há Pokémon que você só acha no parque!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#1",
+      "source_sha256": "adc8557495f948772bda11f994ce7ccbcf218350374aa2df06b25892586fd68f",
+      "text": "O Concurso de Insetos acontece às{NEWLINE}terças, quintas e sábados.{SCROLL}Além de participar, você ainda fica com o{NEWLINE}Pokémon Inseto que pegar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#2",
+      "source_sha256": "da6dc60b638e2919b2c26c8dbaee511a9d76479458421022bd47733c945acdb1",
+      "text": "Hoje é terça, dia do Concurso{NEWLINE}de Insetos!{SCROLL}As regras são simples!{SCROLL}Com um único Pokémon da sua equipe,{NEWLINE}pegue Pokémon Inseto. Quem pegar o{CLEAR}mais forte vence.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#3",
+      "source_sha256": "fccf0cf1eac66dff170f841afb5ef4b835c976f35a847f5d9c48d646f095b1cc",
+      "text": "Hoje é quinta, dia do Concurso{NEWLINE}de Insetos!{SCROLL}As regras são simples!{SCROLL}Com um único Pokémon da sua equipe,{NEWLINE}pegue Pokémon Inseto. Quem pegar o{CLEAR}mais forte vence.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#4",
+      "source_sha256": "988a901fa22a5239b2308e721903344c457ae3a96062449223649e9c8b0f1b23",
+      "text": "Hoje é sábado, dia do Concurso{NEWLINE}de Insetos!{SCROLL}As regras são simples!{SCROLL}Com um único Pokémon da sua equipe,{NEWLINE}pegue Pokémon Inseto. Quem pegar o{CLEAR}mais forte vence.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#5",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#6",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#7",
+      "source_sha256": "6753abf42886fa2707bdac822bc1ec4f3a820b17761dd40cbb4e29fddf811b2b",
+      "text": "Hã? Você tem mais de um Pokémon!{SCROLL}Tudo bem participar com o primeiro{NEWLINE}da equipe, {VAR:0101:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#8",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#9",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#10",
+      "source_sha256": "eaf0aeef770acce422d1a9de72b0d6edd0f1b3d6a8721508e6823dede049a719",
+      "text": "{VAR:0103:0} deixou os outros Pokémon com a{NEWLINE}equipe do parque!{SCROLL}Vamos cuidar deles aqui por enquanto.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#11",
+      "source_sha256": "127b0d18fa8b2a74fdddf988c47033d087fc1a6afc8049dfcb947e70fba34812",
+      "text": "Estas são as Bolas do Parque usadas{NEWLINE}no Concurso!{SCROLL}{VAR:0103:0} recebeu 20 {VAR:0108:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#12",
+      "source_sha256": "eef0d4a7508783a2087087b9b14c891887f74851f5aeb2b1bb2ad9563c03582a",
+      "text": "Quem pegar o Pokémon mais forte vence!{SCROLL}O tempo limite é de 20 minutos!{SCROLL}O Concurso também acaba se as suas{NEWLINE}Bolas do Parque acabarem!{SCROLL}Você fica com o último Pokémon{NEWLINE}que pegar!{SCROLL}Pessoal, deem o melhor de si para pegar{NEWLINE}o Pokémon mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#13",
+      "source_sha256": "e3bc8e30b706320ec43caea4b06336f97c35f70db5f176c23bdac8970f92e059",
+      "text": "Que pena!{SCROLL}Parece que você não pode pegar{NEWLINE}mais Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#14",
+      "source_sha256": "5046cee3dec665f46ecfa63f6da819d9a7cc826d1fee88c12954cfe6d11e242d",
+      "text": "Entendi. Participe da próxima vez!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#15",
+      "source_sha256": "92a4083eb0d79905b86622a11072ade42fcf5e3aaa4b30e118ad01613ec99668",
+      "text": "O concurso de hoje já acabou.{SCROLL}Volte outro dia, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#16",
+      "source_sha256": "3f862cf19d7fa79f84177504e442fd18069a6b710cd3d18196d0f352f73d0b48",
+      "text": "O parque faz concursos de vez em{NEWLINE}quando. Que tal participar também?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#17",
+      "source_sha256": "a44c723ed181ccdc9c002db546998e9c89f4fc5e3c1a7c868c4cb5116b2db461",
+      "text": "Você é {VAR:0103:0}, certo? Aqui está o{NEWLINE}seu prêmio.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#18",
+      "source_sha256": "748abc49537a3c15913e5e492dca032ae3588dc153e331a4206b0fe167f48a00",
+      "text": "Oh? Parece que a Mochila de {VAR:0103:0}{NEWLINE}está cheia...{SCROLL}Se hoje não dá, eu guardo para você.{SCROLL}Volte depois de organizar os seus itens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#19",
+      "source_sha256": "b72294a1f7baacb2ba11be5085222d3f6221b7985a8fbcbdc7c03657f1033ec2",
+      "text": "Participe também do próximo Concurso{NEWLINE}de Insetos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#20",
+      "source_sha256": "92092c7e141bc256678ea47f1fc4309d438d63fc2a226cce62166a1750f3b45c",
+      "text": "Você ainda tem {VAR:0133:0} minuto(s). Quer{NEWLINE}terminar agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#21",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#22",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#23",
+      "source_sha256": "034aa02d03f366effce7156d98b5a4b89b3ca880f50eb0b1a942f7cd025239c5",
+      "text": "Entendi. Ainda há um tempinho, então{NEWLINE}continue firme!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#24",
+      "source_sha256": "3c94bb09a3768a28ee06c590e0b303269c317e2b095e87cfc8b34486a86824c6",
+      "text": "Entendi. Então espere os resultados no{NEWLINE}Parque Nacional, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#25",
+      "source_sha256": "ab485240f1aea50f24b781b23a11178af6fbe07d862b12fc9625cd17651b86fc",
+      "text": "Vi o meu filho entrar todo feliz no{NEWLINE}Parque Nacional com uma menininha. Ele{CLEAR}ainda está no primário! Como pode sair{CLEAR}com uma menina num lugar destes?{SCROLL}Não posso ignorar o namorico do meu{NEWLINE}filho, mas, se eu mesma for atrás, acho{CLEAR}que ele vai desconfiar.{SCROLL}Pode ir ao Parque Nacional por mim e{NEWLINE}pegar o meu filho de namorico no flagra?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#26",
+      "source_sha256": "0a82d4fcb81cc2c7bd5874a42d80918bab6b2fe66fd74c22730b56fd0565eca3",
+      "text": "Obrigada por aceitar ajudar! O meu filho{NEWLINE}é um aluno do primário, de óculos. Deve{CLEAR}ser fácil de achar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#27",
+      "source_sha256": "d3c2501951c9137f9c324fcab8aa1e2ca050246a854c27a75f9a80f590664c46",
+      "text": "Pegue o meu filho de namorico no flagra,{NEWLINE}por favor, para ele não ter o que dizer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#28",
+      "source_sha256": "a849577a7419fa2a3c199fd761ac8abf6a6091aecc40efd469fdd45319673b9e",
+      "text": "Com a sua ajuda, acabei com o{NEWLINE}namorico do meu filho bem a tempo.{CLEAR}Muito obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#29",
+      "source_sha256": "f8b06d0bafa39246b87fe89661134103f16fc9d85a3d6069498cf65d97a91e81",
+      "text": "{VAR:0103:0}: Achei o seu filho e perguntei.{NEWLINE}Na verdade, ele veio ao Parque Nacional{CLEAR}com uma colega para fazer um trabalho{CLEAR}sobre Pokémon.{SCROLL}É uma atividade da escola, então não{NEWLINE}precisa se preocupar tanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#30",
+      "source_sha256": "347f98b4e998ca28dd52578f9d9e57864f937915032678923069f89280c4f2c4",
+      "text": "Hã? Só um trabalho da escola, normal?{NEWLINE}Será que eu exagerei...{SCROLL}Bom, tomara que não seja namorico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#31",
+      "source_sha256": "eb6d075333c0e22a85e555da986de00802ec88a297c7c435e11adfd390dc1e7c",
+      "text": "Tomara que seja só exagero meu. Não{NEWLINE}quero que um namorico atrapalhe o meu{CLEAR}filho a virar Treinador Ás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#32",
+      "source_sha256": "abb51313353e22b0d43537b2b3e93a7dbc9317de66d8f1edd7e21c1aa2dff9b4",
+      "text": "Eu só queria que o Weepinbell e a{NEWLINE}Bellossom se vissem mais vezes. Por{CLEAR}que todo mundo fica dizendo que estou{CLEAR}de namorico?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0385#33",
+      "source_sha256": "802f042439723a0fd8486b167358d83b14a8112994000c12416322e708f0803e",
+      "text": "Weepinbell: Weee...{SCROLL}Weepinbell está com o olhar perdido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

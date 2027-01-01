@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 705,
+  "source_bank_sha256": "1168492cac133def0f503334a80240db93a475c85faf1245942750222c45a12b",
+  "strings": [
+    {
+      "ref": "a027/0705#0",
+      "source_sha256": "cf9eb9b5aaf81890b6a17befcdb62840aa127b27035e27569bc6b757639cb4c3",
+      "text": "Arnie",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#1",
+      "source_sha256": "6e4390a86ae74d0dc14c08e04354d528cc3c53b41e80582de0acf08e83393051",
+      "text": "Que tal trocar telefones comigo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#2",
+      "source_sha256": "d4495b7a2639da4292dd04b98fab3ff70010cec8742c02330b00a01270b037f7",
+      "text": "Se quiser batalhar de novo, é só{NEWLINE}me ligar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#3",
+      "source_sha256": "f741fa6efe95c0cb58abc51671ccf743fbc874a496d9fb49a93fbdc8892cb4f4",
+      "text": "Ah, que pena. Se quiser batalhar comigo{NEWLINE}de novo, é só vir me procurar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#4",
+      "source_sha256": "6e4390a86ae74d0dc14c08e04354d528cc3c53b41e80582de0acf08e83393051",
+      "text": "Que tal trocar telefones comigo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#5",
+      "source_sha256": "370fe78cf6616bfb9d55ae0f10055a34e017c35b6fe3fec9783c0fcbb6ae4d31",
+      "text": "Estou ouvindo! Aqui é a céu aberto,{NEWLINE}então o sinal é ótimo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#6",
+      "source_sha256": "dd81f633d39d367c82a1203335172ed9ed250dda8825cdb694b6eb34d03bcb81",
+      "text": "Vou ficar para sempre com o meu{NEWLINE}{VAR:0100:10}! Ele é fofo demais!{SCROLL}Ah, sim! Outro dia, encontrei um{NEWLINE}{VAR:0100:11}. Achei que ia ser difícil, mas{CLEAR}ganhei fácil, fácil!{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#7",
+      "source_sha256": "6dee60b0d61b85fb78de4e3d691dd23b17ae7ee7c2b0041af08f493eb15f34a9",
+      "text": "Vou ficar para sempre com o meu{NEWLINE}{VAR:0100:10}! Ele é fofo demais!{SCROLL}Ah, sim! Você tem um {VAR:0100:11}?{SCROLL}Não consigo pegar um de jeito nenhum.{NEWLINE}Qual será o ponto fraco dele?{SCROLL}Depois a gente se fala!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#8",
+      "source_sha256": "7f7f97f847b3824d681ac26a3a597c2673d22a0d6f4a34c49ba98447fbd79bc5",
+      "text": "Vamos a uma batalha Pokémon!{SCROLL}Local: {VAR:0104:3}. Quando{NEWLINE}chegar, avise!{SCROLL}Se tocar em {VAR:0104:3} no mapa{NEWLINE}do Pokégear, aparece um “!”. Assim,{CLEAR}você não se esquece do lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#9",
+      "source_sha256": "a05e08e1ee38efbe32eca0021ca5d51c2581b656bb6cfa76a291f7b8e283c399",
+      "text": "Venha logo batalhar! Local:{NEWLINE}{VAR:0104:3}! Estou esperando!{SCROLL}Se não se lembrar de onde fica, veja no{NEWLINE}mapa do Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0705#10",
+      "source_sha256": "7bbad06b9af02d04466b85f2665fdd0646d3f796ed3befe5b91e058038539b98",
+      "text": "Por um Pokémon do tipo Inseto,{NEWLINE}enfrento qualquer parada!{SCROLL}Mesmo assim, não saio da Rota 35.{NEWLINE}Aqui tem lagoa, tem grama, e o{CLEAR}Parque Nacional fica a 28 passos.{CLEAR}Adoro este lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

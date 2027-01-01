@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 1,
+  "source_bank_sha256": "af6efdf6a91fd06732b6a0192b1360939d21e29d99314f6ec8932605a87b81f2",
+  "strings": [
+    {
+      "ref": "a027/0001#0",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#1",
+      "source_sha256": "1696fe47d2beaccf9d52886cc83a7abda08723cb9ce395fcfeabe5a4f89f5fad",
+      "text": "{VAR:0205}Relatório Unown",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#2",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#3",
+      "source_sha256": "09d154606c67cb28d741a87b4977231393c8bf0444a3c982fbbddde89cb9d8b3",
+      "text": "{VAR:0205}Total de Unown",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#4",
+      "source_sha256": "c977a9f9ff39f243b19e3453e307579587c652e649bcc6746576e4e273a4f7e0",
+      "text": "{VAR:0205}Formas atuais: {VAR:0133:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#5",
+      "source_sha256": "d1d97773f1acb2c90e09525673720495664666a1657fadbe45fb4ea592f3ffba",
+      "text": "{VAR:0205}{VAR:0132:0}/{VAR:0132:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#6",
+      "source_sha256": "229f1f3e1d842c699f917309d5fbc150844fbb753980570279d2ac45e0cbc397",
+      "text": "Achei nas ruínas um{NEWLINE}quebra-cabeça estranho. Assim que{NEWLINE}o montei, abriu-se um buraco no{NEWLINE}chão e fui parar na sala de baixo!{NEWLINE}Só podia ser uma ruína antiga para{NEWLINE}ter um mecanismo desses.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#7",
+      "source_sha256": "9057215df337f768e6c2332768e0060b2a30aba2c76aed7bf529651a43cbb97d",
+      "text": "Fui parar em um salão cheio de{NEWLINE}estátuas de pedra e, de repente, os{NEWLINE}Unown apareceram. Ou seja, aquele{NEWLINE}quebra-cabeça era a chave que{NEWLINE}despertava os Unown.{NEWLINE}Que ruínas enigmáticas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#8",
+      "source_sha256": "e555d603475fa559114ef3d4d786a535a308d0e3d394038be2a9cda54144aa5e",
+      "text": "Com o rádio ligado nas ruínas,{NEWLINE}dá para captar ondas misteriosas!{NEWLINE}É a prova de que os Unown se{NEWLINE}comunicam entre si por ondas{NEWLINE}de rádio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#9",
+      "source_sha256": "ad2be88bb1ef8cb0380888276dbb9808039f6cbbe6553bc6a4b0e8b35ede34f5",
+      "text": "Há tantos tipos de Unown quanto{NEWLINE}letras no alfabeto. São 26 letras{NEWLINE}confirmadas e 26 tipos de Unown{NEWLINE}confirmados, ou seja, 26 tipos{NEWLINE}ao todo. Será que dá para{NEWLINE}capturar todos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#10",
+      "source_sha256": "c6770daa2b84aa8ecbb37c2162a420ff2c5b56f767e67cb7dd9ee55eedc17357",
+      "text": "Agora sabemos que os Unown também{NEWLINE}seguem uma ordem. Na natureza, tudo{NEWLINE}parece solto e ao acaso, mas, na{NEWLINE}verdade, segue as próprias leis.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#11",
+      "source_sha256": "3a7eca2e17df3a41a20ddab8e7a70e8ec92b90274c54a45219926041268bed3b",
+      "text": "O pessoal do centro de pesquisa{NEWLINE}organizou os Unown que estavam{NEWLINE}anotados sem ordem neste relatório.{NEWLINE}Assim fica muito mais fácil{NEWLINE}entender os Unown.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#12",
+      "source_sha256": "47e5242eb95cb4f21d4709160b36152418f2db8a1eb114aa503bca1166f7f7d6",
+      "text": "Achei nas ruínas uma sala com{NEWLINE}letras Unown gravadas no chão.{NEWLINE}Parece uma grande descoberta!{NEWLINE}O pessoal do centro de pesquisa{NEWLINE}ficou animado e disse que{NEWLINE}vai até lá investigar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#13",
+      "source_sha256": "e8af9fbfeb191d50e9793cc9737de707f2209c4d3ba8b23711052f15c0bd785b",
+      "text": "Não existem só 26 tipos de letras{NEWLINE}Unown. Mais duas foram achadas!{NEWLINE}Quer dizer que também há mais{NEWLINE}dois tipos de Unown.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#14",
+      "source_sha256": "0d43d23b02674a9c13e2c99b8f6126d0bcadebd8db16973c5b039f183d26ebc4",
+      "text": "{VAR:0204:24}As letras gravadas na placa de{NEWLINE}pedra da sala pequena também{NEWLINE}foram anotadas neste relatório.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#15",
+      "source_sha256": "64d21b6b0162df397b7edc30157460bed4500f2956aaccbbde77121080c1a5c5",
+      "text": "{VAR:0204:72}NAKAMATACHI{NEWLINE}WARERA MIAGE{NEWLINE}SYUKUFUKU SURU",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#16",
+      "source_sha256": "f029f520adf5f89822965766347a43fb274ac141d865a897814966b14087a53e",
+      "text": "{VAR:0204:120}Ainda não sabemos o que{NEWLINE}isso quer dizer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#17",
+      "source_sha256": "ef67380c7347ebb749a52130dbf061bb9030e3be086ef64651f584006a804c8c",
+      "text": "O pessoal do centro de pesquisa diz{NEWLINE}que ainda precisa investigar{NEWLINE}as ruínas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#18",
+      "source_sha256": "d0af33b0780ecbba32e9039621bc352394e0b63f7ebe261e352ee0b39a67d796",
+      "text": "Parece que, há muito tempo, Unown{NEWLINE}e humanos já viviam juntos aqui.{NEWLINE}As estátuas embaixo das ruínas{NEWLINE}foram feitas por esse povo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#19",
+      "source_sha256": "fe05632e3a256687638afef54c2d5c903158df3ffe77b753e549194625ab9413",
+      "text": "Os Unown são muito medrosos e quase{NEWLINE}nunca saem das ruínas. Aos poucos,{NEWLINE}mais gente veio morar por perto,{NEWLINE}e o povo que sonhava em viver{NEWLINE}junto dos Unown acabou{NEWLINE}indo embora daqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#20",
+      "source_sha256": "14b68d2eb68d2dba486c6bd0cc552d9b50dd31f2b26bb6c974e0f1cb4d8760f6",
+      "text": "ANGRY",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#21",
+      "source_sha256": "c43f989edffaa02cd9050957c5a25a93b4f5377b3299b0f7a6c8602d85fa25cd",
+      "text": "BEAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#22",
+      "source_sha256": "123531ac9646f17e309631dcf86611e9e3fc822e900b61b4e5fb2ee9a3c0a103",
+      "text": "CHASE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#23",
+      "source_sha256": "5b196d41da99d8a63f73aa39ecf3b65ff89a57c19589e29b21e49d661ae68d87",
+      "text": "DIRECT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#24",
+      "source_sha256": "3c01c9fb2b5493287e391952195651afb5f9e63b2efac1f241c60b9e8a434603",
+      "text": "ENGAGE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#25",
+      "source_sha256": "7786e60e45d65be0b871a25bba4ab28532f257dda40a154e673326d75a866322",
+      "text": "FIND",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#26",
+      "source_sha256": "98255c664d9b669ac6eafad5bb168eda4cd4907d8acc23aef7763352c0c45653",
+      "text": "GIVE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#27",
+      "source_sha256": "37a6760fa43caf5b1ea02f22251b1456c39e060a4918ba3e963dbde336f16148",
+      "text": "HELP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#28",
+      "source_sha256": "42984bc825621b4aa8d5a18fd2f17146c92ae03abd151cde54336aaf02c15e88",
+      "text": "INCREASE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#29",
+      "source_sha256": "a9e153ee4bba25399f1e4e4ece065ef4dcc877c084fb53a367b1411b36c8fbeb",
+      "text": "JOIN",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#30",
+      "source_sha256": "1dd17190a2f261044d8e04d099db4ebe2754ff402e5c2b8b759498176ddd343a",
+      "text": "KEEP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#31",
+      "source_sha256": "bbcf60aeea8becaba030f4091cea5deb578650d4a88826b5298aeb3992482f2a",
+      "text": "LAUGH",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#32",
+      "source_sha256": "1fc8ffa5cdc21d0b250f123c397289330eb24aedd65e5c2524cafbda5a4926ee",
+      "text": "MAKE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#33",
+      "source_sha256": "6a51aa400a0ce8973e3db6865fa1af5f0c24e8667c49af6c7b7ab5330fcd6edc",
+      "text": "NUZZLE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#34",
+      "source_sha256": "48dc0f9f94dc6184a3841fd8bd7d04d347024cbb857b309fc565f13d27c3717d",
+      "text": "OBSERVE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#35",
+      "source_sha256": "fc123d2273c12efcad27b9768f0f4fe0dde154a57b9e1cc69a701d6e47546691",
+      "text": "PERFORM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#36",
+      "source_sha256": "26e8b24b28bc3650849de328884a7fe4ec96b27dfe97fddf6739ff2e99bedc36",
+      "text": "QUICKEN",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#37",
+      "source_sha256": "592b06b70459bea88e4c05b73dedcde14ca0579d8da22d0fa03a566c5c75e346",
+      "text": "REASSURE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#38",
+      "source_sha256": "56f21695a65057f1cca400061794e05d72d294e6af64f6ee2be8c03f0287021e",
+      "text": "SEARCH",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#39",
+      "source_sha256": "7beb7d582c3f27674d98c5501bfdc55961f1d811f9d2feae1789a92b2a748b73",
+      "text": "TELL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#40",
+      "source_sha256": "6f8365b681f85c9b5633a7fdbc28b969c70b736a47c7a0de3b6a39561927f7a4",
+      "text": "UNDO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#41",
+      "source_sha256": "a715b2ee62e500775e7eca86facd327f5cdc6501f4064dd322f8fc6e1ddbf96b",
+      "text": "VANISH",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#42",
+      "source_sha256": "c298d548642a2d837fc33c8b0363b15c818d813d170bf2bcf40e75c3745ca1bb",
+      "text": "WANT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#43",
+      "source_sha256": "42beadde059683fa9e8d24cf9251baeb40e485e7b657556faffe27344bf07a79",
+      "text": "XXXXX",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#44",
+      "source_sha256": "dca681c2b794f98613fe17b846be4a0db5de2c5e0bf8fab09ff13bd9a92cb002",
+      "text": "YIELD",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#45",
+      "source_sha256": "b842a849cdda253cb5b9cc12afbb5d60093c15d29b2076a3f07ddb245d030e7b",
+      "text": "ZOOM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#46",
+      "source_sha256": "aa4a235a84e55afea8c7f11203ede0a62bc374f7154839acaa3f7a1007ddcc57",
+      "text": "!!!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0001#47",
+      "source_sha256": "e348d8d0564992652cc3e8e5ae7dbcbed9ecdea4db96c573d8b2087643ee2569",
+      "text": "?????",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

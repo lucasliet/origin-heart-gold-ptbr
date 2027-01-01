@@ -1,0 +1,1893 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 267,
+  "source_bank_sha256": "dac40ef02d4cbc24ffdd9a574f711d473a98a670c33a9b73dc45012dee4318e5",
+  "strings": [
+    {
+      "ref": "a027/0267#0",
+      "source_sha256": "206633d754c6c94a991ad6c75235d95f042a6666e371b02add350c4097928066",
+      "text": "Boas-vindas!{VAR:0207} Aqui você pode escolher{NEWLINE}um Pokémon da sua Caixa do PC{VAR:0208} e{CLEAR}colocá-lo no Pokéwalker{VAR:0207} para levá-lo a{CLEAR}um Passeio.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#1",
+      "source_sha256": "403dc05533193dd75276a60d50bdeaf5618dfae580d2bebaca21b96645423056",
+      "text": "Escolha o Pokémon que vai ao Passeio{NEWLINE}com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#2",
+      "source_sha256": "78bf96debc632a1793f5f87ec196fd80a6aff01d168804a103cf132cb7280f24",
+      "text": "Receba o Pokémon que foi passear e{NEWLINE}os presentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#3",
+      "source_sha256": "a056b6e34feb2c40e30ed5100d13c345929c9413fce7b199d1b957574e8ab0a0",
+      "text": "Atenção!{VAR:0207} Todos os dados de registro do{NEWLINE}Pokéwalker serão apagados.{VAR:0208} Antes de{CLEAR}apagar, não deixe{VAR:0208} de conferir as{CLEAR}informações do Pokéwalker.{VAR:0207} O Pokémon{CLEAR}que está no Passeio vai voltar, mas{VAR:0207}{CLEAR}todos os dados do Pokéwalker serão{CLEAR}apagados.{VAR:0207} Apagar os dados do{CLEAR}Pokéwalker mesmo assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#4",
+      "source_sha256": "74c4a267c67d000e12668ba323c9852c26c1f1a6e37f8227d12ffb498a8f8253",
+      "text": "Todos os registros do Pokéwalker{NEWLINE}serão apagados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#5",
+      "source_sha256": "f77de51158bcd0d9db6a136cdaa32f5ea4d62d77099a83f290d33a1af419a5fd",
+      "text": "Aponte-o para o Cartão DS e{NEWLINE}escolha “CONECTAR”.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#6",
+      "source_sha256": "6f1f109535bf9721ca5da540dfb189eb06b7d059e9f6b25810e9c75302a80ac6",
+      "text": "Conectando ao Pokéwalker. Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#7",
+      "source_sha256": "e39fd3a3169b985d19d8584ed06a6a533a017ad6d81bff826954219727c4805a",
+      "text": "Em um lugar onde o Pokéwalker possa{NEWLINE}fazer barulho,{VAR:0207} aponte-o para o{CLEAR}Cartão DS, aperte o botão e espere{CLEAR}5 segundos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#8",
+      "source_sha256": "dc32919c448b47fd07077bc740f9c3568f305f29d669e537f400bc7e23c0074d",
+      "text": "O seu Pokémon já pode passear{NEWLINE}no Pokéwalker.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#9",
+      "source_sha256": "2f9a333246f7039326e7ea2fa403f7269ba7fbbd694a3c962c7384ebe555fe84",
+      "text": "Manter a contagem de passos{NEWLINE}do Pokéwalker?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#10",
+      "source_sha256": "59384397a9a1cff76e1b8da9d6bc73b1645455b613af82299967f774e9469438",
+      "text": "Um novo Trajeto de Passeio{NEWLINE}foi adicionado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#11",
+      "source_sha256": "99c517fa907987110e190849ae76b2c280e1e875fbeeaa8e8f3642a53e1b0777",
+      "text": "Escolha um Pokémon da sua Caixa do PC.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#12",
+      "source_sha256": "b94e127bef1f8646f525bd4920b4a50b0fa134ab24b1da7a197ef65b471dacd5",
+      "text": "Escolha o Trajeto do seu Passeio.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#13",
+      "source_sha256": "0a8f41b368156827695b747332ddffb5d5a19a83f3a92c3ceea57ab2d25b5159",
+      "text": "Salvando o jogo... Não desligue{NEWLINE}o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#14",
+      "source_sha256": "daecee5e8f7e5781e73144af34b92de1e20bfab1d4a10f0951097f8269fa0d61",
+      "text": "Reiniciar o Pokéwalker sem apagar o{NEWLINE}total de passos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#15",
+      "source_sha256": "e23ef6f19b9cca09912d9cdae3a34caa1bd6fcec1b7e11e184adfd3edc5d97ce",
+      "text": "Para usar o Pokéwalker, são{NEWLINE}necessários pelo menos 5 espaços livres{VAR:0208}{CLEAR}nas Caixas do PC.{VAR:0207} Libere pelo menos 5{CLEAR}espaços e volte.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#16",
+      "source_sha256": "ee1370a82720ac098c15dd08097bfdc2b83a30eb380bbb35e79202eca477c2fd",
+      "text": "O DS vai se conectar ao Pokéwalker.{VAR:0201:90}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#17",
+      "source_sha256": "e1b778d56c6dc6aeb84a495c1e9d3694a396fd00e4ee8d84e778fed6bc676774",
+      "text": "Você pode registrar{NEWLINE}um Pokéwalker.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#18",
+      "source_sha256": "ccacbed656df940ca6c650597321922cb91397d69915b23a0ae481cb57fb3cb5",
+      "text": "Atenção!{VAR:0207} Você pode trazer de volta o{NEWLINE}Pokémon que está passeando no{CLEAR}Pokéwalker,{VAR:0208} mas, se fizer isso,{VAR:0207} não{CLEAR}poderá receber os Pokémon que estão{CLEAR}dentro dele.{VAR:0207} Trazer o Pokémon de volta{CLEAR}mesmo assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#19",
+      "source_sha256": "da435fd3f7f53cdf671d8d3ffa07ea2ba291f1cca6edc092dd6e9791eae7caba",
+      "text": "O Pokémon será trazido de volta{NEWLINE}do Passeio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#20",
+      "source_sha256": "dcbd6d435e6a5b9a6fe5b65a0934cce8be257fb96ced2ae4f2d6c5c3cfadb6e1",
+      "text": "Os Pokémon recebidos voltaram para{NEWLINE}a natureza.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#21",
+      "source_sha256": "513904e607a1e00ca70ab61bd0a4c8a1bfa032270952bc79bd677ca93402962e",
+      "text": "Passear no Trajeto{NEWLINE}{VAR:0104:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#22",
+      "source_sha256": "7a70c08b87499d5834ac3e3ca2f7590fdf419de2fddea28601727d1e61c44e47",
+      "text": "Boas-vindas!{VAR:0207} Aqui você pode escolher um{NEWLINE}Pokémon da sua Caixa do PC{VAR:0208} e colocá-lo{CLEAR}no Pokéwalker{VAR:0207} para levá-lo a um{CLEAR}Passeio.{VAR:0207} Deixe pelo menos um Pokémon na{CLEAR}Caixa do PC{VAR:0208} e volte aqui.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#23",
+      "source_sha256": "468a71dd92860700c1883792bb41ff617cd9c1e97307a7cc848206484d9b54e0",
+      "text": "Vai! {VAR:0101:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#24",
+      "source_sha256": "e064a4ac157078c223d648a97d25390b3ec9a1449f512417d06f32bf5f763667",
+      "text": "{VAR:0101:1} entrou no Pokéwalker!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#25",
+      "source_sha256": "49cc208cb30f01813e0937e0b649b589bdb6b1e7802d8ec4b94538b75abac25f",
+      "text": "O Pokéwalker foi registrado neste{NEWLINE}Cartão DS.{VAR:0208} Quando for devolver{CLEAR}Pokémon,{VAR:0208} devolva-os a este Cartão DS.{VAR:0207}{CLEAR}Aproveite o Passeio com o seu Pokémon!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#26",
+      "source_sha256": "39c3762555b2f0f9458ea11ee0b241eb1f52959821a3fb083092ffef96c359e5",
+      "text": "Volte, {VAR:0101:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#27",
+      "source_sha256": "4cf85d4740e6b7571309af001729ddd198161a7c2df6a0dcc3751767a5f204f4",
+      "text": "{VAR:0101:1}{NEWLINE}voltou!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#28",
+      "source_sha256": "a3fe68677beb8144e962f9c3d8fbcc48309b2fc1620e5bcdfec1e8b5de74f791",
+      "text": "Recebendo os presentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#29",
+      "source_sha256": "f73c82256b01ec850c97be16db5aaaa485d9bf4d9a11b99be081e2182e13bd67",
+      "text": "Você recebeu os presentes!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#30",
+      "source_sha256": "c0996fbc5f450cdfd1437611f06d12f489c9f1a21dfcf10926830a7de203a1f9",
+      "text": "Reiniciando os registros{NEWLINE}do Pokéwalker.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#31",
+      "source_sha256": "9c492d97f871a736ec21b9b9dff54313a627d499015c4fabc912fd913ccf3087",
+      "text": "Os registros do Pokéwalker{NEWLINE}foram reiniciados.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#32",
+      "source_sha256": "2613b4e430240ebd01550348bc7122f3b851eb300a54a3ae1f667ed30e2cf706",
+      "text": "O Pokémon{NEWLINE}voltou!{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#33",
+      "source_sha256": "a43aa0e5e1e4c41a4ccd589582eec42f732b8f0bc6b874a2e9b53d7839a3958c",
+      "text": "A conexão com o Pokéwalker{NEWLINE}foi cancelada.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#34",
+      "source_sha256": "60bd61e90246c6f5caaba8ca3a0a7bd2d2eb96da99d3da72813b0177d2e1c65c",
+      "text": "Este Pokéwalker já está registrado.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#35",
+      "source_sha256": "9b352a6d9f657b95aa99a990fc50414c1d5446dce6fcdf84f75a49c2081391c0",
+      "text": "A conexão{NEWLINE}falhou.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#36",
+      "source_sha256": "315ca85a941eb56e8a549d384f7724161d8143f58d0cd8fcba0e82e9096af6e5",
+      "text": "Este Pokéwalker ainda não{NEWLINE}foi registrado.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#37",
+      "source_sha256": "ec2e6a90ba9050ff44868afaae4eed99973cb2cc7121f7ecdce46ca5397a3783",
+      "text": "Já há um Pokémon neste Pokéwalker.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#38",
+      "source_sha256": "48ca36faf2bbe2b021c52226fed2378d5bb1333b63ff5d744f8156b73828f549",
+      "text": "Este não é o Pokéwalker registrado.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#39",
+      "source_sha256": "48ca36faf2bbe2b021c52226fed2378d5bb1333b63ff5d744f8156b73828f549",
+      "text": "Este não é o Pokéwalker registrado.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#40",
+      "source_sha256": "b3ce0d1261dfefad09343271939413d6b14ed0ed59e17f8b7266d8c7366da21d",
+      "text": "Você ainda não recebeu a{NEWLINE}sua recompensa.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#41",
+      "source_sha256": "5183b4afdb6e7d109bf4151861a8f5f2702dcfa54c297418e55bcabaa6fcf1b4",
+      "text": "A conexão com o Pokéwalker{NEWLINE}foi interrompida.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#42",
+      "source_sha256": "85628c741bc008a9903de92f8502dcf06704ebda29443fb677b69c064a4dd258",
+      "text": "A conexão caiu no meio. Tente se{NEWLINE}conectar de novo.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#43",
+      "source_sha256": "5beaa7dd824f6385dfa80516e71fbe3d5cbfe765f50014e36a4759858b36977d",
+      "text": "Não há Pokémon neste Pokéwalker.{VAR:0201:120}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#44",
+      "source_sha256": "4cae86c39e12627af700b9a81dd226a11212b587c9b382897dc2768f9380dc46",
+      "text": "{VAR:0101:1} voltou do Passeio{NEWLINE}em {VAR:0104:2}!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#45",
+      "source_sha256": "5093406d8186ac60c0c97d4d586277682e68507cf3455c7745efa153f7a7814b",
+      "text": "Você juntou {VAR:0136:3}{NEWLINE}W no Passeio!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#46",
+      "source_sha256": "a791bee42d3062153a3e001a79e9caf35e68f43a3c7b957309b1042764e73177",
+      "text": "Passeie de novo{NEWLINE}e ande bastante!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#47",
+      "source_sha256": "9151bcaa5abce1fc0f1462d14315231f7767b1c0517f9851f598561eb6bedd3f",
+      "text": "Ande bastante com o Pokémon que está{NEWLINE}no Pokéwalker!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#48",
+      "source_sha256": "ec497a9235270fb0a1f8bcdf1200fe48f5d6d5d7219911e85d79b5731111beda",
+      "text": "... ... ... Oh?{VAR:0207} O Pokéwalker está{NEWLINE}reagindo aos Watts que você juntou!{VAR:0207}{CLEAR}O Pokéwalker achou um novo Trajeto{CLEAR}de Passeio!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#49",
+      "source_sha256": "2afad02d4271974d07b9d03f327ef7a8f8e5177e685219cdabac7e6318a06afa",
+      "text": "O Pokémon trazido do Passeio foi para a{NEWLINE}sua Caixa do PC!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#50",
+      "source_sha256": "9bb547e1645e0f394078c7ba0c61956290314b1a75ca810f4ad787239c70d27f",
+      "text": "Os itens achados no Passeio foram para{NEWLINE}a sua Mochila!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#51",
+      "source_sha256": "1a410a588dc2dad7653f7330158cfb5c0dafd6db334ec665611073b8dffba88c",
+      "text": "{VAR:0101:1} andou{NEWLINE}{VAR:0138:3} passos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#52",
+      "source_sha256": "521a5f9f0022a63c3133e82d0791a3ef72ee42e2fcce0422c38c3ea8f40a1cbf",
+      "text": "{VAR:0101:1} andou com vontade e subiu{NEWLINE}1 nível!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#53",
+      "source_sha256": "9fc1839a79f35e4fbc1817dfa08f89c4f67be8f026fabdb851ee0f50bf7e8c43",
+      "text": "Parabéns!{VAR:0207} O seu Pokéwalker finalmente{NEWLINE}chegou a 9999999 passos!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#54",
+      "source_sha256": "c7df443a706b8d0385932c8456c8a748d2cb19c088530e010b5eb44c840d48a7",
+      "text": "Como recompensa, você recebeu uma{NEWLINE}Fruta Starf!{VAR:0207} Ela foi para a sua Mochila!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#55",
+      "source_sha256": "c1e9c5be8b99578c79f39a83bb288b7b358ef5ef53c46082482bef39d3a8d1b3",
+      "text": "Agora você pode ir a{NEWLINE}{VAR:0104:4}!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#56",
+      "source_sha256": "295fd5e28248d99880d012f1e5b514817b8a087f879067936b89b63486df3107",
+      "text": "Em {VAR:0104:2}:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#57",
+      "source_sha256": "ad9bcd0b7301f39d3be4d625ab22559bd332511a05a2ee0a391c58ad840aa288",
+      "text": "andou {VAR:0138:5} passos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#58",
+      "source_sha256": "876a05773e038b9f83b1f1ef6b795b62cd928fbd6ee758307f89fc8c90cecbb6",
+      "text": "juntou {VAR:0136:3} W.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#59",
+      "source_sha256": "b051b7eaf1cbbf64e5e430205b9f2044c078276e02c6c2c161859840f229bd34",
+      "text": "Passos até hoje:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#60",
+      "source_sha256": "e6346fd2543eefb37ee1c6d77bc0e6a7cf3866f9028bf1265887a2131a466d3e",
+      "text": "{VAR:0138:6}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#61",
+      "source_sha256": "9f487ffd9e2373515e1de5ebdcb7b18528546b176d8a580c652bf80c9d92c20e",
+      "text": "Watts até hoje:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#62",
+      "source_sha256": "bd1990bd0a2f3a4d73ccc340905aac93d0a3f3260ae256bbede475647a44be10",
+      "text": "{VAR:0138:7} W",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#63",
+      "source_sha256": "eb4179d03a23aef0d3682daef37807452fc2b235f4bc074d33ef686bf1576843",
+      "text": "Resultado deste Passeio:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#64",
+      "source_sha256": "a3c790d6ab928dd82ae76923462225ef36bb8495bb9fc7e328494d22598b1935",
+      "text": "Presentes recebidos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#65",
+      "source_sha256": "661b57e9c465b869921ce85f14958eb500102da5857e118adc283d519e20c8f2",
+      "text": "Registros do Pokéwalker:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#66",
+      "source_sha256": "5cdadf51703df20bf9306f403f4cd98e2f0a155a7dbd6b6b932b05726fc78be5",
+      "text": "Pokémon trazidos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#67",
+      "source_sha256": "58875cb534f4e307bca78b17a47d7d86afe55fc9a3a917c71f7dd79ef2ad9d48",
+      "text": "{VAR:0100:8}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#68",
+      "source_sha256": "a802d0374bc6175494fc79f16dccc9d696f3d1dc0f673f96f6a5e03c2ebb98c4",
+      "text": "{VAR:0100:9}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#69",
+      "source_sha256": "78f5b0cddd25fbdc860017fd504b03961536c57cbc1e9fca4aa6a7ec79cad5d7",
+      "text": "{VAR:0100:10}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#70",
+      "source_sha256": "49fdc6cac1a815cbffe84d329202b8b7bbd50ae98733350ca7890b0eecf245d0",
+      "text": "{VAR:0100:11}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#71",
+      "source_sha256": "417426b5b318e63d14fa11d4355b67b2cd7c99eae2e96ab5a2bb6f100cb272bd",
+      "text": "Itens obtidos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#72",
+      "source_sha256": "7def331df388ad4202f5c989a157f68834147f54d91ffab6aeac9a9201623587",
+      "text": "{VAR:0108:9}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#73",
+      "source_sha256": "0cdec8f458e62dae31fd001f13c8df2aeed490cd1159d3bbb6ee4551b7d6e122",
+      "text": "Ir a um Passeio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#74",
+      "source_sha256": "9bad0f94ec8053848e73964e9ad22b712c2d3e6048e0bb2323a0574e131b5cd7",
+      "text": "Receber presentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#75",
+      "source_sha256": "b23761e681095519a41f5cc11dc46030a3284a459d0fede2acd20b1ef7345102",
+      "text": "Voltar do Passeio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#76",
+      "source_sha256": "3e0d9a8effa852af6a4731f618dc21a223aef7ff5077f603dcab8de2f8f27233",
+      "text": "Apagar os registros do Pokéwalker.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#77",
+      "source_sha256": "c19afe5fabbc0fa8d35fd2a519086792b94c7c8d1c2029a1c1c60ad08ceaade8",
+      "text": "Registrar e ir a um Passeio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#78",
+      "source_sha256": "7a2124c69f62362e3d3fc458133c1da64673afd625b9685856ba6ace024b7e83",
+      "text": "Trazer o seu Pokémon de volta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#79",
+      "source_sha256": "c844fb2f1d6ff05a3deaf6101a44ebf44263100d9e82da758bdb5a48b96047cc",
+      "text": "{VAR:0205}Sair",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#80",
+      "source_sha256": "9b012c8347da28e9099ec40d9ab5ab5e619068aad5118bf8c7ea9f8ded0faecf",
+      "text": "Confirmar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#81",
+      "source_sha256": "511531d9d3865ad4288ebea6d03e43b51c0c083a23e463441a80c08b6cfeb0e5",
+      "text": "{VAR:0132:10}/{VAR:0132:11}P",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#82",
+      "source_sha256": "9426ea0ddd45faeeb00d2a1b9e063f3743e3e4dea02b82c87cb454e2da9bb0cd",
+      "text": "Total de Watts:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#83",
+      "source_sha256": "385f06310544712275036b0d3094c7f0b75913cd5615fde3b18399f1de11984e",
+      "text": "{VAR:0138:7} W",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#84",
+      "source_sha256": "0a676cd49ec376b86fb7e67273f237b43b39ecfeca44a4b39f41714e37c1a7bc",
+      "text": "{VAR:0138:6}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#85",
+      "source_sha256": "1841fa9b54c4139e5555f38d58ed69c8ddd1d8cc87bb060f282f83d335722fc9",
+      "text": "Total de passos:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#86",
+      "source_sha256": "2a422ec057bfe87bd940667baacdcfd7fa2cb360bfbd42fbd452bc489dc5292e",
+      "text": "Faltam para o próximo 　Trajeto:{NEWLINE}{VAR:0138:12} W",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#87",
+      "source_sha256": "533184aa068cf344e3ef1a850b576ed30d91eddc58906b2c3b38e5c1d4a0f4ef",
+      "text": "Parece que logo vai surgir 　um{NEWLINE}novo Trajeto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#88",
+      "source_sha256": "2212b9de76ac2a15aa2c1d858ffdb2dd5890494f4eacb530a4df1ae31692ab41",
+      "text": "Você pode escolher aonde ir 　entre{NEWLINE}vários Trajetos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#89",
+      "source_sha256": "347ae9f0358c264916a56e90bef02c55832ade3ea93e540308e651fe4b96a958",
+      "text": "{VAR:0101:13} está{NEWLINE}passeando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#90",
+      "source_sha256": "79e06cfbe7a09a598d016c3d443d14cdc2b76078e0d201756867decfb6ec72ea",
+      "text": "Dia {VAR:0132:14} do Passeio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#91",
+      "source_sha256": "07c916dff5c7c8bde8644371550888b1bff57ae7846e2a672c44b905f064c0e5",
+      "text": "Campo Refrescante",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#92",
+      "source_sha256": "e3a33ab7a020f66e9e5e023df84021435a6065c614226095469140a40597159b",
+      "text": "Floresta Barulhenta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#93",
+      "source_sha256": "aaaa00bf0fb2cbae142a37438c130c2bf65faf8745e98a8e019b47203908c34b",
+      "text": "Estrada Acidentada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#94",
+      "source_sha256": "bd61a73c7a2ab79f76977628c37d041206c13ef38b03ba1a6cb5f6ce7f50011d",
+      "text": "Praia Bonita",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#95",
+      "source_sha256": "0854665d246be3ac295cfa98714c2eea267752ad97c73fb79e39b0624c0e7dbd",
+      "text": "Área Residencial",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#96",
+      "source_sha256": "ef764330b04ce7a689db694dff8ad5265a1ad733f9a492a4c1ec453f8a3e60e0",
+      "text": "Caverna Sombria",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#97",
+      "source_sha256": "3cb661de7fe9e703b84a49a9e740dca09090be6f2198eb397544e84dfe1a13f3",
+      "text": "Lago Azul",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#98",
+      "source_sha256": "2781f553e9fee7cebce48d4cb3ca70db741dc8975ebfd408c81b2f2d4b7e8606",
+      "text": "Arredores da Cidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#99",
+      "source_sha256": "7271a6ee384e22109de024983070f47390acf0d7d637c0d570edad632898980c",
+      "text": "Campo de Hoenn",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#100",
+      "source_sha256": "24327b23d4388aec4ecd4a0c97d753066171a6f67b6c407fa12b083267d2d0b3",
+      "text": "Praia Quente",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#101",
+      "source_sha256": "f810204747bf66b3bc826f5f29fda470b89569f7df04849d1a16314bcf87ed43",
+      "text": "Trilha do Vulcão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#102",
+      "source_sha256": "d269b26f812436fbe853b8f354f7a0aa4f323ea20bac6e4b21599bb96ba22537",
+      "text": "Casa na Árvore",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#103",
+      "source_sha256": "a25aa011e6983f0dbe9630795d1372c2fc992b4a17bb3e77ad7270298ecd6db5",
+      "text": "Caverna Assustadora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#104",
+      "source_sha256": "a2876e0f81b0a9f406e0c6151e9a8d5c3e3b435093af4631e83c2db8dfd3fd74",
+      "text": "Campo de Sinnoh",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#105",
+      "source_sha256": "dec2fc5a114d72a892c2e5b357ec53173f5a46ec04af5e2845fef2939ffd7c50",
+      "text": "Estrada Gelada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#106",
+      "source_sha256": "a6a28814aa23eec26f9944268d9558891fc6a75505a9e8a27819c8d26c57a081",
+      "text": "Floresta Grande",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#107",
+      "source_sha256": "7abce605c4c883e9d65e25f43c891496ea1879e4460df9984d4c1bd938be6419",
+      "text": "Lago Branco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#108",
+      "source_sha256": "a2001fd6781fb06b35360629b8f7de0101db52b1cae306cff262e97ab67410e7",
+      "text": "Praia Tempestuosa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#109",
+      "source_sha256": "7a96edef0caf0ada6429cba80f3033bccf43c428431e083af8bbf56523387b0f",
+      "text": "Resort",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#110",
+      "source_sha256": "6c90f370fecf4e9e861a8aeffb2147dd6f1724f01963f3bfda6a0ccf6293ae4c",
+      "text": "Caverna Silenciosa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#111",
+      "source_sha256": "3c1d3106ffddc5481c90cce1897b0b9a0b316e2b4915232291d448069b778627",
+      "text": "Além do Mar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#112",
+      "source_sha256": "c0f482491c4212014c521b60a40fc45ca4313b2d6010455b1dc172d102e4ee26",
+      "text": "Fim do Céu Noturno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#113",
+      "source_sha256": "47a12f36d34d59655b2e5af63fef03aa2f8cfa7515a1671ea9e6ba9284d008fc",
+      "text": "Floresta Amarela",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#114",
+      "source_sha256": "8092ea181101f1490818cf0373a616acb312537ac8b1774ffc0862c5b55b149d",
+      "text": "Rali",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#115",
+      "source_sha256": "33d594834b1af6cf018111ea85dbc53e463ab102c0a0bda4d9a23692e800966d",
+      "text": "Turismo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#116",
+      "source_sha256": "ff2210382a96222801668b5d41e867cc43555b0b4163d80ae18de4ee592084c0",
+      "text": "Trilha do Campeão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#117",
+      "source_sha256": "dd1d7ee857085b8cbedbaefab4e97c44b910ee537807c9b4088acf8b094b6b16",
+      "text": "Campo da Amizade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#118",
+      "source_sha256": "e0d5f8f8a954cb9ec8276b621c8b2a6b0151c3a3c7fd54720bf4d36c13b1caee",
+      "text": "--------",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#119",
+      "source_sha256": "e86ff95bcb461e2b7233c6c436727b03d9c10bdd9b516cef36e2eb0382c6c8da",
+      "text": "Um campo refrescante, perfeito para{NEWLINE}passear. Aqui você encontra Pokémon de{CLEAR}todo tipo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#120",
+      "source_sha256": "0061feb2b9acc2cf3c38c49c0dafe2120407342defca4d1c60633ca78750db61",
+      "text": "Uma grande floresta em estado natural.{NEWLINE}Muitos Pokémon vivem na mata fechada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#121",
+      "source_sha256": "a6158d0a7e0453e3a2f4060ac530989b3076bdf5bc422d53b00b94d53d3ca392",
+      "text": "Uma estrada de montanha cheia de{NEWLINE}subidas. A vista lá do alto é linda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#122",
+      "source_sha256": "30342e0f2acaca7e59fe9e1c86283bef9aaf70fa83e1f73b52a78edacaaf88e8",
+      "text": "Uma bela praia, muito procurada para{NEWLINE}passear com Pokémon. Há muitos do{CLEAR}tipo Água.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#123",
+      "source_sha256": "94e94000d49749906446829f6a9484ed406c429858295aea768a2a0411422e36",
+      "text": "Uma área residencial qualquer. Até{NEWLINE}aqui dá para encontrar Pokémon em{CLEAR}um passeio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#124",
+      "source_sha256": "0bf1aa7478a5719517c1639ed19b9ea4ca37a49ae422e7657456c698b617a09d",
+      "text": "Uma caverna escura, usada em{NEWLINE}provas de coragem. Olhe bem e{CLEAR}achará muitos Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#125",
+      "source_sha256": "0f73aebcb167600f1e1065a15081aede9e713b4d76e496a19729d8b624eade7c",
+      "text": "Um lago de água bem azul. Dizem que{NEWLINE}Pokémon raros vivem lá no fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#126",
+      "source_sha256": "1cc00be0266ce7dbfbf8a4a6fb7aa83072e7644ceb44074314b408197465bb8f",
+      "text": "Os arredores de uma cidade. Os{NEWLINE}Pokémon ocuparam o lugar que as{CLEAR}pessoas deixaram.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#127",
+      "source_sha256": "a52cd0fd11781ea5dade4a0ada06f680ecd46df6c9bc27ac321f61a89fbe59d1",
+      "text": "Um Trajeto até a distante Hoenn.{NEWLINE}Veja Pokémon que não há em Johto{CLEAR}nem em Kanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#128",
+      "source_sha256": "10b33e05045a5b8b8c1b30444133843646865a84b9a4cdb49e5413eee4f97f28",
+      "text": "Uma praia bem quente em Hoenn.{NEWLINE}Veja Pokémon que não há em Johto{CLEAR}nem em Kanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#129",
+      "source_sha256": "6795ed724734b643aae153cd71af8000b430ed69ae8a1f73fa7d37b2f638fd8b",
+      "text": "Uma trilha em um vulcão ainda ativo.{NEWLINE}É muito quente, e Pokémon raros{CLEAR}vivem aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#130",
+      "source_sha256": "cb3bdaa233a4ead86311b331de1cb68e27e5346c1e416bab91238aef13c56092",
+      "text": "Uma cidade que aproveita as{NEWLINE}árvores e respeita a natureza. Há{CLEAR}Pokémon diferentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#131",
+      "source_sha256": "dabee3d4d999c80883aea0867a8332ad6fa02aa2ba95dbde3193df635fb9aaa9",
+      "text": "Uma caverna escura, com sons ao{NEWLINE}longe. Dizem que muitos Pokémon vivem{CLEAR}no fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#132",
+      "source_sha256": "6ef12cbd21f9a619d3a0266d4963b9c562a17a66774562fdcbeeea2caa3f190f",
+      "text": "Um Trajeto em Sinnoh, longe de Johto e{NEWLINE}de Kanto. Pokémon raros vivem aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#133",
+      "source_sha256": "569e1dd91eafbab0d1204ec098856853abecbd03621bc8f65e72d9b716a654ef",
+      "text": "Uma longa estrada nevada: um passo{NEWLINE}em falso, e você cai. Testa a{CLEAR}confiança no Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#134",
+      "source_sha256": "d2361a5bd55cf8cc4e5c64e23af4b154e6ef7c0a08e314f8613769706c623dcc",
+      "text": "Uma floresta de árvores enormes,{NEWLINE}igual a antigamente. Muitos Pokémon{CLEAR}vivem aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#135",
+      "source_sha256": "bd801135aa4a365384c29b58bd94954d6c950c1a9d7389fb6ef4422014f87470",
+      "text": "Um lago coberto de névoa branca.{NEWLINE}Não se vê longe, mas o lugar tem um{CLEAR}ar misterioso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#136",
+      "source_sha256": "540a61d50f4ebd541f0f81867e2c8b8f2397737108afb38ace02bc97704b4b86",
+      "text": "Uma costa de ondas fortes. Pouca gente{NEWLINE}vem aqui, por isso há Pokémon raros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#137",
+      "source_sha256": "e568c7f8eeee53253579529bbc9d0521348fff2d40660847839270342c05d53d",
+      "text": "Um resort de luxo, o sonho de todos. É{NEWLINE}famoso e tem Pokémon fofinhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#138",
+      "source_sha256": "77e35043d024b951c31e7507761f8a9dcaa1cca0450c159247f2414816bf110e",
+      "text": "Uma longa caverna, tão quieta que{NEWLINE}parece vazia. Olhe bem e verá{CLEAR}Pokémon raros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#139",
+      "source_sha256": "22f599412cb03e92b242d505ba447362294ba7c753dbf97cc61ef6296ff3d85d",
+      "text": "Uma ilhota nos confins do mar. Na água{NEWLINE}limpa, dá para ver os Pokémon nadando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#140",
+      "source_sha256": "94291a1b5b91dea603ee8ebb7d85831d45c90eb8345a30c15e71a925c96416c6",
+      "text": "Passe por esta trilha escura{NEWLINE}como a noite, e parecerá que{CLEAR}voltou à Antiguidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#141",
+      "source_sha256": "2b2afe28e7b8e6aadeab99b8acedde1b0adae6d1fc60aa229909872840fb4bd7",
+      "text": "Pikachu de todo tipo vivem juntos{NEWLINE}nesta floresta! Ande bastante e{CLEAR}procure por eles!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#142",
+      "source_sha256": "d88a0d716c41a30ca03f7103561b6d1e36e373a4aa842db7aa588e29280e8db7",
+      "text": "Um Trajeto para curtir sem pressa com o{NEWLINE}Pokéwalker. Passeie por vários lugares!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#143",
+      "source_sha256": "adf7d33d653d414640f715a3ee1451ddf0f52a65ef09d1deed06e112b903692b",
+      "text": "Pokémon ligados aos Centros Pokémon{NEWLINE}se escondem aqui! Você consegue{CLEAR}pegar todos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#144",
+      "source_sha256": "a4bcb81c623383856c8135d2aea1f01ba42e89cdc5000129ac7f095881b3013c",
+      "text": "Uma estrada obrigatória para quem{NEWLINE}quer ser Campeão! Há Pokémon de{CLEAR}confiança aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#145",
+      "source_sha256": "cc89ff0a532df983f63483f08d536de95d4b4306813240e1d339f35569755615",
+      "text": "Pokémon fofos que evoluem com a{NEWLINE}amizade! Também há itens para evoluir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#146",
+      "source_sha256": "5cd72f554ba852248430444705d0d72a44b9409819aafb3e1bfb326dd3b9757f",
+      "text": "Texto comum de explicação{NEWLINE}para conexões.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#147",
+      "source_sha256": "281e82c4fe9cbb89d5b30944c2056329cccd1941651610bef9519cf8937fe6be",
+      "text": "Para usar o PHC, a sua Caixa{NEWLINE}precisa ter{SCROLL}espaço para 5 {VAR:FF02:1,0} Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#148",
+      "source_sha256": "32d050287cc257858635303ea7f55d24344e86a843a8962e033e2e717f98f407",
+      "text": "{VAR:0205}Sim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#149",
+      "source_sha256": "c057d1cf352acfe69b3239eb536ef05782bcef7a68a981ed3cb4f4e9f355b460",
+      "text": "{VAR:0205}Não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#150",
+      "source_sha256": "24d31486016a7b3f51043506a231abc4b7ad92940d0d58e539b3ea0341322222",
+      "text": "{VAR:0205}Manter passos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#151",
+      "source_sha256": "33d6f797ea082e362da5774eef0a0a3823545270d99750919a0204633bdb2f9f",
+      "text": "{VAR:0205}Apagar passos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#152",
+      "source_sha256": "6fa3964a33065f3fc7a6234c8541f154d254071594df8d67f8d4b7a09acd8d1b",
+      "text": "Reinício total do PHC",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#153",
+      "source_sha256": "d50fc6be8362ceeb0247525b7bb95ebbc7619ff2a4557520927d1e72180cfbdf",
+      "text": "Registro inicial do PHC",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#154",
+      "source_sha256": "0eba9e93a96711db75aa7b28e2723b9b7f3963a934efde357ddabab9ee9b6f9b",
+      "text": "Deixar no PHC",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#155",
+      "source_sha256": "275d35ca6d43e742852610c03bfcad3aa50ab4941f49d33a952d06caad894707",
+      "text": "Receber do PHC",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0267#156",
+      "source_sha256": "ab1acd2bc5d5533288a0700e30243965c8ca8e1f5fa9800e076dd3830409ac01",
+      "text": "Erro: sem espaço na Caixa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

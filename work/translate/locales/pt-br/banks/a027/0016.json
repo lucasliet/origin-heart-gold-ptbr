@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 16,
+  "source_bank_sha256": "9883c16f6f44c79656babdc5c9d162785b01920dbd83c604bd982439be694209",
+  "strings": [
+    {
+      "ref": "a027/0016#0",
+      "source_sha256": "08dc749eaa7fa046097d3cac5d6b188a7781b8df27614cec6256f6f92009420b",
+      "text": "Chegou uma mensagem de{NEWLINE}recrutamento do Pokémon Ranger.{NEWLINE}{NEWLINE}Você pode receber um{NEWLINE}{VAR:FF00:1}Ovo de Manaphy{VAR:FF00:0} do{NEWLINE}Pokémon Ranger!{NEWLINE}{NEWLINE}Na próxima tela, escolha{NEWLINE}{VAR:FF00:1}CONECTAR AO POKéMON RANGER{VAR:FF00:0}.{NEWLINE}Toque na tela para continuar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#1",
+      "source_sha256": "78d13912d13cfd57ed902e495077c155c3a3f41bcccc00ceded18cc21e78d2df",
+      "text": "Um sinal de Presente Misterioso{NEWLINE}foi encontrado!{NEWLINE}{NEWLINE}Você pode receber um{NEWLINE}Presente Misterioso!{NEWLINE}{NEWLINE}Na próxima tela, escolha{NEWLINE}{VAR:FF00:1}Presente Misterioso{VAR:FF00:0}.{NEWLINE}Toque na tela para continuar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#2",
+      "source_sha256": "4663001eff5cd2a23543eed42745599d48e6922ca669c784ce6eccf596e4ee63",
+      "text": "Chegou uma mensagem de{NEWLINE}recrutamento do Pokémon Ranger.{NEWLINE}{NEWLINE}Mas, para se conectar ao{NEWLINE}Pokémon Ranger, avance mais na{NEWLINE}sua aventura e consiga uma{NEWLINE}Pokédex.{NEWLINE}Toque na tela para continuar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#3",
+      "source_sha256": "ca72527681394f022f0b3281b50c1feb956a3ed731d318b62b33e53dd87ca437",
+      "text": "Um sinal de Presente Misterioso{NEWLINE}foi encontrado.{NEWLINE}{NEWLINE}Mas, para receber um Presente{NEWLINE}Misterioso, avance mais na sua{NEWLINE}aventura e consiga uma{NEWLINE}Pokédex.{NEWLINE}Toque na tela para continuar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#4",
+      "source_sha256": "35dbb4b33d6a99fd065187e1d26494953b97f7b2793e95d2e974292b6fe3faf9",
+      "text": "Toque para continuar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#5",
+      "source_sha256": "a1bd94bd6cf31e1423eab424c842ef19a80ba1b22af118607a8b46be986d67d7",
+      "text": "{VAR:FF00:1}ATENÇÃO!{NEWLINE}{VAR:FF00:0}Isto será salvo em outro{NEWLINE}arquivo. Não dará para salvar{NEWLINE}durante a aventura que vem a{NEWLINE}seguir. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#6",
+      "source_sha256": "63659616a8117949d9b35659e1e74754bb4f1de230a01b29121f49d3bcd5d297",
+      "text": "Começar a aventura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0016#7",
+      "source_sha256": "e884a1620ead9900a3af8cca23ef50a22432bfea0e426c514e0fc809ec7d099f",
+      "text": "Voltar ao menu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

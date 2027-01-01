@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 485,
+  "source_bank_sha256": "5e80d8eb55135fec4c3233f2ca1abcee415dad51f03d6f601fe32a1b6ccdcf69",
+  "strings": [
+    {
+      "ref": "a027/0485#0",
+      "source_sha256": "a5feaffc3dc15bb34ab4d6725a1098d8ef9d683829c66222d82883a537a8a087",
+      "text": "Erika: Quantos desafiantes hoje. Que{NEWLINE}dia animado.{SCROLL}Já nos vimos na Loja de Departamentos,{NEWLINE}mas permita que eu me apresente.{SCROLL}Eu sou Erika, a Líder do Ginásio de{NEWLINE}Celadon. Sou uma Treinadora que pratica{CLEAR}tanto o arranjo de flores quanto o{CLEAR}treino de Pokémon.{SCROLL}Erika: Você tem três Insígnias. Agora,{NEWLINE}deixe-me ver se tem força para ganhar{CLEAR}a quarta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#1",
+      "source_sha256": "308d770850bdfeac3aa6b34371608a461a56a1f70dbc84373e58dc16d09c2d37",
+      "text": "Erika: Assim como os outros que me{NEWLINE}desafiaram hoje, você tem uma força{CLEAR}muito além da de um Treinador com{CLEAR}quatro Insígnias.{SCROLL}Todos devem ter passado por muitas{NEWLINE}dificuldades na viagem para ficar{CLEAR}tão fortes.{SCROLL}Erika: Então, pelas regras, esta{NEWLINE}Insígnia do Arco-Íris é...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#2",
+      "source_sha256": "222f4786b6ba53f5b407cc17b4f846ca4f9e3cc9717ae4066daf4bb9cec170e7",
+      "text": "{VAR:0103:0} recebeu a Insígnia{NEWLINE}do Arco-Íris.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#3",
+      "source_sha256": "60d42c9c127be86df5f857c4bd8e5bc11d5170b016e8b479b6a719fc7af27e51",
+      "text": "Erika: Foi uma partida encantadora.{NEWLINE}Fiquei emocionada.{SCROLL}Por favor, aceite esta MT19 como uma{NEWLINE}lembrança especial.{SCROLL}É Gigadreno... um golpe assustador, que{NEWLINE}recupera PS do usuário no valor de{CLEAR}metade do dano drenado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#4",
+      "source_sha256": "4f84e3a75fba1294238b1bbe967592da6918cc15234fe32d90b33c8bcd33b62f",
+      "text": "Erika: Foi graças à ajuda de vocês que a{NEWLINE}Equipe Rocket foi varrida da Cidade de{CLEAR}Celadon. Muitíssimo obrigada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#5",
+      "source_sha256": "6af6dc36ac411cd7a13a6322b7c0f058708d4dd1590b937aa75c5889df827918",
+      "text": "Ginásio Pokémon da Cidade de Celadon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#6",
+      "source_sha256": "038b102156099c2bb305e33947a02d2315b82a011dc2242bab9696af229a80d2",
+      "text": "Ginásio Pokémon da Cidade de Celadon{SCROLL}Líder: Erika Treinadores vencedores:{NEWLINE}Misty, Blue, Green, {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#7",
+      "source_sha256": "fca650897f3cfb79bf96fa81c5b2fd36016a281c9bbeeffa1d624e58b8e911df",
+      "text": "Goh: Ha-ha, ganhei! Então a Insígnia do{NEWLINE}Arco-Íris é minha agora, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#8",
+      "source_sha256": "8157579ac29970c8019c256d13a2bb1c0c59080a7ef06358910467ebeb83a75c",
+      "text": "Erika: Você realmente usa uma{NEWLINE}grande variedade de Pokémon, alguns{CLEAR}até bem raros.{SCROLL}Mas parece que não os conhece muito{NEWLINE}bem. A sua equipe dá a impressão de ter{CLEAR}sido montada às pressas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#9",
+      "source_sha256": "6224cfe74b80b6393be3d00839372733d1fbcecbdf620ebff0399df7c6bfd1e0",
+      "text": "Goh: He-he. Sou especialista em{NEWLINE}capturar Pokémon, então claro que{CLEAR}tenho de todo tipo.{SCROLL}E, como são tantos, os que quase não{NEWLINE}uso ficam nas Caixas. É normal eu não{CLEAR}conhecê-los tão bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#10",
+      "source_sha256": "4cbe94b687835583a1f2b2f3a33da3a456af585a591efca3abb9d2c7d1f83929",
+      "text": "Erika: Muito bem...{SCROLL}De todo modo, a sua força atual é digna{NEWLINE}da quarta Insígnia.{SCROLL}Com ela, você é oficialmente um{NEWLINE}Treinador Intermediário. Espero que{CLEAR}continue assim e vá ainda mais longe no{CLEAR}caminho de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#11",
+      "source_sha256": "c92064ed63e45b1bfbdf01987269d6762d3bd29d1556e407075bdfedb0e0c118",
+      "text": "Goh: Não vou ser só o Treinador{NEWLINE}mais forte, viu? O meu objetivo é{CLEAR}ser o Treinador mais forte com a{CLEAR}Pokédex completa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#12",
+      "source_sha256": "33f07a7db916b511158d4c5f4f562c1d49026e65bc960d230ab6aa5b0de3ea0a",
+      "text": "Erika: Espero que o seu sonho{NEWLINE}se realize.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#13",
+      "source_sha256": "2bfc1475130ffafa6fb0360c315ae467200c1356a9757cb8b4510937421aa875",
+      "text": "Goh: He-he, valeu. Então já vou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#14",
+      "source_sha256": "9f797cb5f9e0eee61ba5c6462effbb57ab3b29db1b130d28e3409e1ac55e1ad8",
+      "text": "Goh: Com licença, deixe eu passar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#15",
+      "source_sha256": "05e2732dc26787f1075283ae35102afe7958e9c22f06ae5b4dfbea681bf7f52d",
+      "text": "{VAR:FF01:200}Mana! Mana!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#16",
+      "source_sha256": "96b99d64fb6684aa4b6b0dd3ad6541eca22bfb7efe2967098e267511930dbc5e",
+      "text": "Alguém acabou de invadir o Ginásio e{NEWLINE}levou o Gloom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#17",
+      "source_sha256": "61e9d0b26e92c76b314c3075c100bafb8a8a96774657484dde3f039870fca902",
+      "text": "Erika: O quê?! Isso é...{SCROLL}Erika: Alguém entrou no meu Ginásio em{NEWLINE}plena luz do dia para roubar um{CLEAR}Pokémon?! Você não está brincando,{CLEAR}está, Kaya?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#18",
+      "source_sha256": "6ac9329d3a1ed7dfcb897cb0c303e3f8924c98f9329b4e699ade478c9669fc8b",
+      "text": "O que está dizendo, mana?! Eu nunca{NEWLINE}brincaria com uma coisa dessas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#19",
+      "source_sha256": "38fb995f25c614e655a81ce9ab655e98b4e6ab113c8aea0235da199cc66f6850",
+      "text": "Erika: Claro que não...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#20",
+      "source_sha256": "d15a1959c31d359453dd5f5abbb74aadd392e6c608a0cbc512dd50fdc00b201d",
+      "text": "Erika: Venha, Kaya.{SCROLL}Vou reunir agora mesmo todo mundo do{NEWLINE}Ginásio, e vamos recuperar o Gloom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#21",
+      "source_sha256": "9c1e20e4132f74e163cecce800b2101c9b46d1880333689fd1f1ca85efef2b37",
+      "text": "Erika: Misty, o Gloom é um parceiro muito{NEWLINE}querido para mim.{SCROLL}Se você e os seus amigos tiverem tempo,{NEWLINE}por favor, nos ajudem a procurá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#22",
+      "source_sha256": "f08271ffc5e13a32f9de36ffc5b81ec558f7990f5d906def36a1a9957112d57b",
+      "text": "Misty: Não se preocupe, Erika. Vamos{NEWLINE}ajudar com certeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#23",
+      "source_sha256": "2317895c5e3ffcd05d4d5c745ff7e127b8afa20fc7723bce3e8df55717ba7eaf",
+      "text": "Erika: Obrigada, Misty. Eu vou{NEWLINE}na frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#24",
+      "source_sha256": "75f4ae570cb3286d3ce97b4cbd6f09d33a73eec678364fc2a2588f94e96c0b48",
+      "text": "Misty: {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#25",
+      "source_sha256": "82e8f4a3fbc5c84ff7829592c381eb904960f608e633747cddc8ee1330b741e4",
+      "text": "Hi-hi! Este é o Gloom da mana Erika. Eu{NEWLINE}também sou muito amiga dele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#26",
+      "source_sha256": "cfbd1358f221012d078141f5cc56300f9cc1980901a8fe65e16fd82c6274b17d",
+      "text": "Gloom: Glooo-oom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#27",
+      "source_sha256": "7b54dbf48b87e1d09bb3d38e90441ab1736a7fa339290ea9676a562e6a19d21f",
+      "text": "Blue: O meu Wartortle finalmente{NEWLINE}evoluiu para Blastoise! Ha-ha-ha-ha!{CLEAR}Que demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#28",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#29",
+      "source_sha256": "2054ace1861a6026bae243048eb166319deed7fbc5ee67d270b08ac423c4bc47",
+      "text": "Green: Quem faz uma coisa dessas deve{NEWLINE}ter ligação com a Equipe Rocket.{CLEAR}Precisamos investigar isso direito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#30",
+      "source_sha256": "6ebf5c24e0b93c3c951d54a422a3c72334d528b474d4910df03dae99aec4ed2c",
+      "text": "Red: Não se preocupe, Misty. Não vamos{NEWLINE}deixar um bandido desses escapar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#31",
+      "source_sha256": "3a8cded27f19277a1931e7314c169857ba1bc1ebce2862a0fa43f2680030d9d4",
+      "text": "Misty: Ótimo, obrigada, pessoal. Vamos{NEWLINE}procurar pelas ruas agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#32",
+      "source_sha256": "d53f299f224a4cafb0b3151787cda5481edbe512a297eefca585a19021811212",
+      "text": "Green: O meu Ivysaur virou um{NEWLINE}Venusaur! Pelo jeito, todo aquele{CLEAR}esforço valeu a pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#33",
+      "source_sha256": "f7a27c506c776f67900facc269fc3ef2906b29501183052f77faf4b24b4fee19",
+      "text": "Red: Depois de uma viagem tão longa,{NEWLINE}o meu Ivysaur finalmente evoluiu.{CLEAR}Pelo jeito, todo aquele esforço valeu{CLEAR}a pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#34",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#35",
+      "source_sha256": "e0604d1f2fb35667d689a56ccad1cec3ed3d5be6a441b03902e690f9ef10b965",
+      "text": "Misty: Treinar contra o tipo Planta da{NEWLINE}Erika me ensinou muito sobre como cobrir{CLEAR}a fraqueza do meu tipo Água.{SCROLL}{VAR:0103:0}, tente batalhar com{NEWLINE}ela também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#36",
+      "source_sha256": "a635fab34320b64387ea58d7364f7df3ee9217e58d5b086cd60f07d1493a2aae",
+      "text": "Starmie: Sta-mi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#37",
+      "source_sha256": "72e126824d8f53e15cfd92387fd7ff962c54661f0e16c1a1407c4948996517f9",
+      "text": "Steven: Faz muito tempo que não desafio{NEWLINE}um Ginásio. É melhor eu me preparar{CLEAR}direito antes de enfrentar a Erika.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#38",
+      "source_sha256": "38bf7fcc693187bb7483812f0e032da744447d188be815713b3c7e763deebb5a",
+      "text": "Metang: Me-tang!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#39",
+      "source_sha256": "8efa9f6d0b81435af272f8180e184da7c4492fe747867b753658a844b1cbd33d",
+      "text": "Cynthia: Vou treinar bastante no{NEWLINE}Ginásio de Celadon para o meu Gabite{CLEAR}evoluir logo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#40",
+      "source_sha256": "a3f24389a5a46fc560cc0c5d80c6d000b5437bbfa7868d6e4d3e089d710eed7d",
+      "text": "Gabite: Gaaaa-bi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#41",
+      "source_sha256": "4df90e0e99d1cee119e779715d354c90b4a156cc707f72c04b0b33afb7889c30",
+      "text": "Espero que nunca mais apareça{NEWLINE}gente ruim que rouba o Pokémon dos{CLEAR}outros. Seria tão bom se todo mundo{CLEAR}se desse bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#42",
+      "source_sha256": "19e056df1c9967e237d09fcd2cc67c76629520de6336162b6e3f5752c1fab83d",
+      "text": "Também veio desafiar a senhorita Erika?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#43",
+      "source_sha256": "78e9fd2fe922e25c3166eb895e3283a7342b9c7047029523cc732769057f59d0",
+      "text": "Por aqui você não chega à senhorita{NEWLINE}Erika. Tem que dar a volta pelo{CLEAR}outro lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#44",
+      "source_sha256": "68fdc64c2f8f6f0da44a439f572e415699634307c7091d201c907c506f1b8fe7",
+      "text": "Misty: E Blue e Green!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#45",
+      "source_sha256": "842a0a35a11483c3646837f7dd9843f3639892a1cd01108fd4508918d1b21dc6",
+      "text": "Misty: E Blue e Red!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#46",
+      "source_sha256": "df0b0246aa905694e9a294f1551dda73ba9cb982125e01659cf07f434b3288c4",
+      "text": "Misty: O Gloom que acabaram de roubar{NEWLINE}do Ginásio da Erika é muito importante{CLEAR}para ela. Por favor, pessoal, ajudem a{CLEAR}procurá-lo pela Cidade de Celadon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#47",
+      "source_sha256": "816766007b800326f93c874798e6f56185a662a4a18f652b67ea9f84ca1f5e22",
+      "text": "Blue: Que ladrãozinho baixo, invadir um{NEWLINE}Ginásio para roubar um Pokémon. Vou{CLEAR}achar esse sujeito de qualquer jeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#48",
+      "source_sha256": "2054ace1861a6026bae243048eb166319deed7fbc5ee67d270b08ac423c4bc47",
+      "text": "Green: Quem faz uma coisa dessas deve{NEWLINE}ter ligação com a Equipe Rocket.{CLEAR}Precisamos investigar isso direito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#49",
+      "source_sha256": "6ebf5c24e0b93c3c951d54a422a3c72334d528b474d4910df03dae99aec4ed2c",
+      "text": "Red: Não se preocupe, Misty. Não vamos{NEWLINE}deixar um bandido desses escapar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#50",
+      "source_sha256": "3a8cded27f19277a1931e7314c169857ba1bc1ebce2862a0fa43f2680030d9d4",
+      "text": "Misty: Ótimo, obrigada, pessoal. Vamos{NEWLINE}procurar pelas ruas agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#51",
+      "source_sha256": "64630bf45d157c1f340b4c1c9d1a4a27dde0fd1a7eb7788a563054e58d7b87af",
+      "text": "Parece que você ganhou a aprovação{NEWLINE}da senhorita Erika. Então agora{CLEAR}posso ajudar a treinar os PE de PS do{CLEAR}seu Pokémon.{SCROLL}Por apenas 1 Fruta Sitrus, dou um{NEWLINE}treino focado para aumentar os PE de PS{CLEAR}do seu Pokémon.{SCROLL}E aí? Quer treinar comigo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#52",
+      "source_sha256": "2c1a8744210695fd1426534f3756357eca397577162de8c25d2cc0300ddd602c",
+      "text": "Se quiser treinar os PE de PS, venha ao{NEWLINE}Ginásio de Celadon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#53",
+      "source_sha256": "39b8e1c9942b42347d61405b21d5641ac6120e0a048cad605cfd62616efada67",
+      "text": "Então, que comece o treino!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#54",
+      "source_sha256": "24f77fe1b697deb21fe7a58b82002115a0db1ed63925cde9a481cdcf9033ee5c",
+      "text": "Parece que você não tem uma Fruta{NEWLINE}Sitrus para pagar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#55",
+      "source_sha256": "b6a4bed83f035441851a9a1fecf7d97e5bd428149f4ef2a581739b8c0156bb6c",
+      "text": "A senhorita Erika acabou de me nomear{NEWLINE}parceira de treino do Ginásio de{CLEAR}Celadon. Ofereço treino focado para{CLEAR}quem já ganhou a Insígnia do Arco-Íris.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#56",
+      "source_sha256": "e83e61b210e7fa62082c2502658c03c6c6d413a1e61d543a41b48f18f49c03f9",
+      "text": "Ginásio Pokémon da Cidade de Celadon{SCROLL}Líder: Erika Treinadores vencedores:{NEWLINE}Misty, Blue, Red, {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#57",
+      "source_sha256": "166351de8beba53ea3c5ca92bc62cc3fea8623c80933ddbfb4aee0f35dc94d2a",
+      "text": "Erika: {VAR:0103:0}, que alegria ver que{NEWLINE}você conquistou o título da Liga e a{CLEAR}admiração de todos.{SCROLL}Erika: Por acaso, tenho treinado{NEWLINE}batalhas ultimamente. Aceita me dar{CLEAR}uma lição?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#58",
+      "source_sha256": "e43f657000cbd57144411951cf0b8b2d17f255dbd914f234fe2e85e51fe0fef1",
+      "text": "Erika: Hi-hi. Então lá vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#59",
+      "source_sha256": "12ecfdc3067cad8ad569b9a672ed490c4ab886e577a5745f76ba91c2005a294b",
+      "text": "Erika: A sua habilidade em batalha é{NEWLINE}simplesmente divina. Espero que um dia o{CLEAR}seu gosto para perfumes esteja à{CLEAR}altura de tanta força. Ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#60",
+      "source_sha256": "019fa4c792d2351e03da3a1791671040f749cd06e6aa410749ddf325e85325da",
+      "text": "Erika: Que partida esplêndida.{SCROLL}Volte quando quiser para outra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#61",
+      "source_sha256": "a40a771d707f9bd016d82f17096ea32deec36cef317230889723fab400a95e35",
+      "text": "Erika: Você prefere uma Batalha{NEWLINE}Individual ou em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#62",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#63",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#64",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#65",
+      "source_sha256": "8b9161844c9bd9f35de2266f49d4192a7d0a8d91ca95e953e21e30e82916bda3",
+      "text": "Erika: Você não tem Pokémon suficientes{NEWLINE}para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#66",
+      "source_sha256": "ca502eb0cbedacb2cb51db4063a7b3a6e3fcce6bc8a34b3a17138ca51e31b42a",
+      "text": "Obrigada por ajudar a salvar a mana{NEWLINE}Erika e o Gloom, irmãozão!{SCROLL}Os meus Pokémon sabem um golpe muito{NEWLINE}útil do tipo Planta, Bomba de{CLEAR}Sementes. Se os seus quiserem{CLEAR}aprender, eu ensino!{SCROLL}E aí? Quer aprender Bomba de Sementes?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#67",
+      "source_sha256": "b21d7b90193720ae715230dfe29798891b954da17969dcd148489138686eb2ea",
+      "text": "Obrigada por ajudar a salvar a mana{NEWLINE}Erika e o Gloom, irmãzona!{SCROLL}Os meus Pokémon sabem um golpe muito{NEWLINE}útil do tipo Planta, Bomba de{CLEAR}Sementes. Se os seus quiserem{CLEAR}aprender, eu ensino!{SCROLL}E aí? Quer aprender Bomba de Sementes?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#68",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "A qual Pokémon devo ensinar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#69",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, volte{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#70",
+      "source_sha256": "e0778efe6d3a60280772a0a6a2ec15de50fe4eea3472f19c8a2d49926fb9e9e1",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Bomba de Sementes.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#71",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#72",
+      "source_sha256": "ed4697e1102575cc67f7ba7afc29f191fe5597ccb206789f0ed3cc3db50cae9f",
+      "text": "{VAR:0100:0} já sabe Bomba de Sementes!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#73",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#74",
+      "source_sha256": "1ca881defb47b25915c57633e8194d940ffc1bf34c4d935ff75245588570b010",
+      "text": "{VAR:0101:0} aprendeu Bomba{NEWLINE}de Sementes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#75",
+      "source_sha256": "a309d741cb3e64322eb03fa96cb6146ae2dcc46a1c4df79779a7be81c5b58559",
+      "text": "E, com isso, {VAR:0100:0} aprendeu Bomba{NEWLINE}de Sementes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#76",
+      "source_sha256": "6ce889925ff8905d098949d3ab0011eba138ceda1b8415ef2504ddf355ef1098",
+      "text": "{VAR:0101:0} quer aprender Bomba{NEWLINE}de Sementes...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Bomba de Sementes?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#77",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#78",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#79",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#80",
+      "source_sha256": "1ca881defb47b25915c57633e8194d940ffc1bf34c4d935ff75245588570b010",
+      "text": "{VAR:0101:0} aprendeu Bomba{NEWLINE}de Sementes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0485#81",
+      "source_sha256": "59183a96b231fae17b7e71a111ac511bf0411601a63eb5ed7bc67493698fa692",
+      "text": "Desistir de ensinar Bomba{NEWLINE}de Sementes?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

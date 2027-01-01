@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 239,
+  "source_bank_sha256": "9850cc9a7a76e95d0d07a776cea9d88ed145eb73983153a0a338812b91e90cc4",
+  "strings": [
+    {
+      "ref": "a027/0239#0",
+      "source_sha256": "120c5d18cd5bd83d48cd5511274b1fce93509b43a2803d7deb005e3dc88f2ccb",
+      "text": "Ding-dong! Acabou o tempo! O Concurso{NEWLINE}de Insetos terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#1",
+      "source_sha256": "d05c32f80a5a7a337f4c6b54eb6d36477fc817f5a82a7c43de789f9530068f09",
+      "text": "Ding-dong! As suas Bolas acabaram. O{NEWLINE}Concurso de Insetos terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#2",
+      "source_sha256": "09b95a448c3df25e0a06dbc10c60d6e64041be0856be5d8d2d6720d4bce9d8e0",
+      "text": "Ding-dong! Você não pode pegar{NEWLINE}mais Pokémon. O Concurso de{CLEAR}Insetos terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#3",
+      "source_sha256": "f7960e55dd769f0b847b18ceb03dded4e21e2ef40b4dcbf8748e090ae5c603d5",
+      "text": "Ainda restam {VAR:0133:0} minuto(s). Quer{NEWLINE}terminar agora?{VAR:0200:0}{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#4",
+      "source_sha256": "b6088259b900ca55dfaad956f48526ada1cf22dcfc3580c825f6c600890ce777",
+      "text": "Hoje é terça-feira.{SCROLL}Dia de Concurso de Insetos!{SCROLL}As regras são simples.{SCROLL}Usando um dos seus Pokémon, pegue{NEWLINE}o Pokémon Inseto mais forte que{CLEAR}puder para a avaliação.{SCROLL}Quer participar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#5",
+      "source_sha256": "49cdb3eec5bddbf92ad5cba53c86ca8fd424a6eafc3250005c6450a929db241e",
+      "text": "Hoje é quinta-feira.{SCROLL}Dia de Concurso de Insetos!{SCROLL}As regras são simples.{SCROLL}Usando um dos seus Pokémon, pegue{NEWLINE}o Pokémon Inseto mais forte que{CLEAR}puder para a avaliação.{SCROLL}Quer participar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#6",
+      "source_sha256": "772c28e5b7cdd4eba7c4fc2a40355981b85bc8066641702112f3d013ad064cd2",
+      "text": "Hoje é sábado.{SCROLL}Dia de Concurso de Insetos!{SCROLL}As regras são simples.{SCROLL}Usando um dos seus Pokémon, pegue{NEWLINE}o Pokémon Inseto mais forte que{CLEAR}puder para a avaliação.{SCROLL}Quer participar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#7",
+      "source_sha256": "cfd47747464b5ff009f39044ce68a95beaecd97a9384a05a2d670ce74fd3ea52",
+      "text": "É aqui que acontece o Concurso{NEWLINE}de Insetos...{SCROLL}Ele só é realizado às terças, quintas e{NEWLINE}sábados, e você pode levar para casa o{CLEAR}Pokémon Inseto que pegar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#8",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#9",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#10",
+      "source_sha256": "4bdcc3da9ccea0b92671abd574b5f1e29d677030764a67c77b694882362de440",
+      "text": "Opa... Você está com mais de{NEWLINE}um Pokémon.{SCROLL}Vai participar com {VAR:0101:0}, o{NEWLINE}primeiro da sua equipe.{SCROLL}Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#11",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#12",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#13",
+      "source_sha256": "be41a8dd7deb5f1bbcd43c739ea3f99d2a78759b5cf90a90de13de732e2c0e53",
+      "text": "{VAR:0103:0} deixou os Pokémon com{NEWLINE}a organização!{SCROLL}Vamos cuidar bem dos seus{NEWLINE}outros Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#14",
+      "source_sha256": "a27559bbb81f06a0e7608ad7e0533d756edf51f2adefad05c50ccb6ea5c983eb",
+      "text": "Aqui estão as Bolas Esporte{NEWLINE}do Concurso.{SCROLL}{VAR:0103:0} recebeu 20 Bolas Esporte.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#15",
+      "source_sha256": "de04e8a93a95dd8fc37be312e76a66b712b3addf6607ad4c650f35793fd2ebe6",
+      "text": "Vence quem pegar o Pokémon Inseto que{NEWLINE}parecer mais forte.{SCROLL}Você tem 20 minutos.{SCROLL}Se as Bolas Esporte acabarem, o{NEWLINE}Concurso termina para você.{SCROLL}O último Pokémon que pegar fica{NEWLINE}com você.{SCROLL}Capriche e pegue o Pokémon Inseto mais{NEWLINE}forte que achar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#16",
+      "source_sha256": "68c97680aae803b11f209dc605912a177ea4492a1856c0a37d93bbf86139bde7",
+      "text": "Que pena!{SCROLL}Parece que você não pode pegar{NEWLINE}mais Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#17",
+      "source_sha256": "0324b34c17cf0921ea1988b3a5eb192d665c50a2a6ffeaca07a74bcd520d679a",
+      "text": "Certo. Participe da próxima vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#18",
+      "source_sha256": "d58d0e4b981b3b1eb1ec2ff6faee97ef26e3a89727acbfe703017f74baa4f9c8",
+      "text": "O Concurso de Insetos de hoje{NEWLINE}já terminou.{SCROLL}Participe da próxima vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#19",
+      "source_sha256": "0a5710e8e7b5d678f6b7618e2b8b0bdd4f002afc4f41d4ba880ef064f0d5fec5",
+      "text": "Alguns Pokémon só aparecem no Parque.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#20",
+      "source_sha256": "662240714ca442072f8c7aad8c8374668d6a11a953d805b5040a0f5d57be3400",
+      "text": "{VAR:0103:0}, certo?{SCROLL}Aqui está o prêmio que guardamos{NEWLINE}para você.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#21",
+      "source_sha256": "1dea715462e551f28925422a1e671bacf2e7bfd6cf0bac0b93f1c740dd6f3f15",
+      "text": "Opa... {VAR:0103:0}, a sua Mochila{NEWLINE}está cheia.{SCROLL}Vou guardar o prêmio. Abra espaço e{NEWLINE}volte aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#22",
+      "source_sha256": "00d234ef5ecace6317ef6292767c1161f2e8b00da9db6ac810e74cc2750ddcea",
+      "text": "Participe também do próximo Concurso{NEWLINE}de Insetos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#23",
+      "source_sha256": "a06304674522761f040689b014dc278aa1b49d161d4d6722f5cd7a3b9ab62d21",
+      "text": "Ainda restam {VAR:0133:0} minuto(s). Quer{NEWLINE}terminar agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#24",
+      "source_sha256": "05b580d20f2f0f5fe15a9eded8ab456226443f8e8dfc221d74cf23dcf2718078",
+      "text": "Sim{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#25",
+      "source_sha256": "3bd1ab7701e80ea89e08a34abee6f5796ed3a28e8aeee2ff6092571038f44cfb",
+      "text": "Não{VAR:0205}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#26",
+      "source_sha256": "ecbd7ea5a928ca5b42cf79654970b695bc893ac37131c00bfedf3df3301b5df8",
+      "text": "Entendi. Então capriche no tempo{NEWLINE}que resta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#27",
+      "source_sha256": "2064a614fe926c4b32562f59528d0a0321411f3e04118169ecebed42d641aa8a",
+      "text": "Certo. Aguarde o anúncio do resultado{NEWLINE}no Parque Nacional.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#28",
+      "source_sha256": "b3b5d3d2e5816e023b6480c15e1d521cb4c93c520862239839a2e3883e2c314d",
+      "text": "Abra espaço na Mochila e volte aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#29",
+      "source_sha256": "df0aa73605381fd8627f9affb55eae4faf166891a306c0cb44d8f7dbbf99c9f9",
+      "text": "Agora vamos avaliar os Pokémon que{NEWLINE}vocês pegaram!{SCROLL}...... ......{SCROLL}E o resultado é... Tcharam!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#30",
+      "source_sha256": "49adb5bf476eda52b19cfb49062acf131f231550f8758311376286c15276d8bc",
+      "text": "O terceiro lugar vai para {VAR:0103:0}, que{NEWLINE}pegou um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#31",
+      "source_sha256": "a1c5cd7beb2d3a743fae29eb50453aea5d9c9f1fa72ffdda214d7b6486083485",
+      "text": "O terceiro lugar vai para {VAR:010E:2}{NEWLINE}{VAR:0103:0}, que pegou um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#32",
+      "source_sha256": "0bcb11c9d108b1c7c2abaa705a51e861c46e4e547f811a4c2ed30ed2e1fec6e4",
+      "text": "Foram {VAR:0134:3} pontos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#33",
+      "source_sha256": "5b63eb8eb08567a37965557040591bcc0bfed0657a879815e8e957e66ea61a6e",
+      "text": "O segundo lugar vai para {VAR:0103:0}, que{NEWLINE}pegou um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#34",
+      "source_sha256": "da3a45af642627d9d10ec5561a2f9aca4b06d8c6c816cc23f6fc10eeae22e06c",
+      "text": "O segundo lugar vai para {VAR:010E:2}{NEWLINE}{VAR:0103:0}, que pegou um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#35",
+      "source_sha256": "3314ea5dc74cb15fef9ed2d20592f2e6610322e40a5ea497c02971028a0eb2fd",
+      "text": "E o primeiro lugar do Concurso é de...{SCROLL}{VAR:0103:0}, que pegou um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#36",
+      "source_sha256": "7580c02c8cafe8632b34469594436e3c285872b09500d34bfebf2b2590930c8c",
+      "text": "E o primeiro lugar do Concurso é de...{SCROLL}{VAR:010E:2} {VAR:0103:0}, que pegou{NEWLINE}um {VAR:0100:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#37",
+      "source_sha256": "4e3fb855285960504f8371307acb4b7f4681783501b68972da56be7afff3ebaa",
+      "text": "O prêmio de primeiro lugar, para{NEWLINE}{VAR:0103:0}: {VAR:0108:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#38",
+      "source_sha256": "623c1ecaa750d4988cd769306e312ea3e9ef95e82eafc2d8426b4733fb824e4a",
+      "text": "O prêmio de segundo lugar, para{NEWLINE}{VAR:0103:0}: {VAR:0108:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#39",
+      "source_sha256": "aeaaaf24c2039aeee693209be533a42fe6e67a162dabdebdaa8de89a59c5bbfb",
+      "text": "O prêmio de terceiro lugar, para{NEWLINE}{VAR:0103:0}: {VAR:0108:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#40",
+      "source_sha256": "75d67f2d9930e5fbd655902df00ef47637ac7731419441deee1dddf0ff902feb",
+      "text": "E, para quem não se classificou, o{NEWLINE}prêmio de consolação: {VAR:0108:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#41",
+      "source_sha256": "f9535bdbb915e4228c98c3b083ee44bdc5426df73ea3320cc0da38c812e84673",
+      "text": "Opa... {VAR:0103:0}, a sua Mochila{NEWLINE}está cheia.{SCROLL}Vou guardar o prêmio. Abra espaço e{NEWLINE}volte aqui.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#42",
+      "source_sha256": "b0bff30dd7b4f2439a87f2782edb6b53a152fc4faa63438013aa1c245c1a6e84",
+      "text": "Participem também do próximo Concurso{NEWLINE}de Insetos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#43",
+      "source_sha256": "f522d57dae553b058af4b43171a709d4d8738a0f8007c8ea1559aa7d4c766370",
+      "text": "Dar um apelido ao {VAR:0100:1} que{NEWLINE}você pegou? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#44",
+      "source_sha256": "2c9d76699d02962677058009b9ff8b8eb3114a3adcc01a8093d4dbc9824a5ff1",
+      "text": "{VAR:0103:0}, certo?{SCROLL}Aqui está o prêmio que guardamos{NEWLINE}para você.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#45",
+      "source_sha256": "f2b854b16d5a85837a4c720c848adfcdfe29b4c8d565b21bb34ff385cb7eb95a",
+      "text": "Opa... {VAR:0103:0}, a sua Mochila{NEWLINE}está cheia.{SCROLL}Vou guardar o prêmio. Abra espaço e{NEWLINE}volte aqui.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#46",
+      "source_sha256": "447ac6ebf53aff2dde279fe0160b8e663106601401d7ef0abe954d15d1484ede",
+      "text": "A sua equipe está completa, então{NEWLINE}{VAR:0101:5} foi para a Caixa.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#47",
+      "source_sha256": "e8ab1b964ec614dcffc78a6d2b11497e315863cb05acc3f8d8d75dae07c43364",
+      "text": "Aqui estão os Pokémon que guardamos{NEWLINE}para você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#48",
+      "source_sha256": "836104cd080c1c4933d9e96006d9d7a0ce49b4baaaf241092825c4374fc97907",
+      "text": "Don: Escute bem! Quem vai ganhar sou{NEWLINE}eu! Não me atrapalhe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#49",
+      "source_sha256": "d7b6a21d9ab6b1b3a61e0638d2aed6b958c7751d3dde98679fa33ee2ed5bc781",
+      "text": "Don: Aqui a sorte conta muito.{SCROLL}Nunca se sabe se um Pokémon forte{NEWLINE}vai aparecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#50",
+      "source_sha256": "4b6cb10b06431aadc4787329f70d9d0768b28554f5b75c1e73226f6ea067edaa",
+      "text": "Don: Você ganhou? O primeiro lugar{NEWLINE}é seu?!{SCROLL}Que inveja... Ganhar deve ser{NEWLINE}bom demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#51",
+      "source_sha256": "991fb997e129f73fed4a6ad3e3e5a5bfdc5663911604abf4aa25875fe3d4deaf",
+      "text": "Ed: O meu Parasect põe os Pokémon para{NEWLINE}dormir com Esporo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#52",
+      "source_sha256": "d9943877056174aeb7a403d7e33dbada3fc856e0915581ef6f9b53dfb65fcef0",
+      "text": "Ed: Não dá para ganhar com um Pokémon{NEWLINE}abatido ou com poucos PS.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#53",
+      "source_sha256": "33fba82211584f8e0e306345a8b472ad5c7319b38487c10768079790707218ac",
+      "text": "Ed: Que inveja. É que desta vez eu não{NEWLINE}estava num bom dia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#54",
+      "source_sha256": "90fd8e2a0d91430025f660279825297d3210d5d13547580aa3581659fa110392",
+      "text": "Abby: Para este Concurso,{NEWLINE}trouxe Pokémon que causam{CLEAR}condições negativas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#55",
+      "source_sha256": "b3d145f395a42ddece24e244cc5b7df5109cdd97466d63a665d5059ad874ea8f",
+      "text": "Abby: Dizem que Pokémon Inseto{NEWLINE}bonitos e coloridos têm mais chance de{CLEAR}ganhar. Será?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#56",
+      "source_sha256": "9b6b14a24c770bec70f236bf8130f49b33eae7c4cd10aa0803c05b8c533ddca5",
+      "text": "Abby: Que maravilha! Você está{NEWLINE}brilhando agora. Está mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#57",
+      "source_sha256": "de584af0a6e7a311552cc88d8428d54d72f1d882952375fd08724393d65e3fc6",
+      "text": "William: Ganhar? Prefiro achar{NEWLINE}Pokémon raros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#58",
+      "source_sha256": "bd5d2aa797ee6628bb4b6abe26fca54f8bad1247e6b847038b704e3548242f09",
+      "text": "William: Bom, peguei o Pokémon que eu{NEWLINE}queria. Já estou satisfeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#59",
+      "source_sha256": "9a15412e81706cc58b1c77817f76116860a0dc2c0ea4369b028e5f7ede01ccc5",
+      "text": "William: O primeiro lugar é seu? O que{NEWLINE}você pegou? Me mostre, me mostre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#60",
+      "source_sha256": "568822ffe9820a19ad0552094965dda8efa001061caf7d67c52a41765f5c84a9",
+      "text": "Benny: ...... ...... ...... ......{NEWLINE}...... Psiu!{SCROLL}Assim o Scyther foge. Depois a{NEWLINE}gente conversa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#61",
+      "source_sha256": "9c7180869deef0231fe15bd179d312c07ec52df1bc2722cf5e607f8e78f000ef",
+      "text": "Benny: Escute só: uma vez peguei um{NEWLINE}Scyther e mesmo assim não ganhei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#62",
+      "source_sha256": "7c54e54eb1fcbcb47b828ad2c8feb8b93ea9a422324ec6c7e0abde55aba9466a",
+      "text": "Benny: Hoje só vim dar uma{NEWLINE}olhada, sabe?{SCROLL}Da próxima vez é para valer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#63",
+      "source_sha256": "2568357d306b35ec0f1766e936884aa6dcd38a0997bd0734d8aeb36d97231edc",
+      "text": "Barry: Até com Pokémon Inseto,{NEWLINE}primeiro enfraqueça e só depois jogue a{CLEAR}Poké Bola.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#64",
+      "source_sha256": "33f8cd9c3c482e7b1411c4eae2eb80fea59ac6c0fbd42b01a1789db3a57649ef",
+      "text": "Barry: Com um Pokémon de nível alto é{NEWLINE}mais fácil ganhar. Mas acho que eles{CLEAR}também olham outras coisas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#65",
+      "source_sha256": "76c588c72f6b7dd3eacd3997aac3d1a3a89913642b695e9be1c249744313f295",
+      "text": "Barry: Esse Pokémon que você pegou{NEWLINE}é demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#66",
+      "source_sha256": "e0439e07cf69bf7d5bc3cb956d8bd7adff808c0871378592f518cd00bf533301",
+      "text": "Cindy: Adoro Pokémon Inseto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#67",
+      "source_sha256": "15ac1313246407c154c92bfb382f8445b269b1b5061f097e248ac1d08b06c6e0",
+      "text": "Cindy: Adoro Pokémon Inseto!{SCROLL}Já falei isso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#68",
+      "source_sha256": "66bab5c5651762f68b2fc709bc4d7592e0e8d5168c56d372590ba5933853256c",
+      "text": "Cindy: Parabéns pela vitória! Aliás...{SCROLL}Adoro Pokémon Inseto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#69",
+      "source_sha256": "69ce505f1d041718bfb534d17bad3b838bd34b7e400ae8cf24137a81a4a69be9",
+      "text": "Josh: Desde que nasci, só pego{NEWLINE}Pokémon Inseto.{SCROLL}Não tem como eu perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#70",
+      "source_sha256": "7f241565f15f73ed1279474c0df6bd68d8f016b1ff77e402d03fa718df66f9bd",
+      "text": "Josh: Ouvi dizer que alguém ganhou com{NEWLINE}um Caterpie!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#71",
+      "source_sha256": "fe38f6d7c9e0823d96331f51e880bb7bfab5e9c51064877d943d19c66b0dd889",
+      "text": "Josh: É um Concurso de Insetos, não de{NEWLINE}plantas ou pássaros!{SCROLL}Quem ganhou, como você, deve saber bem{NEWLINE}disso, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#72",
+      "source_sha256": "8a5c2a7f8932eaeb3d9dac3a6a9af200f39e994cad66fae53fd1e2f0af5e78d0",
+      "text": "Samuel: O quê? Se tem tempo para{NEWLINE}conversa, vá procurar mais{CLEAR}Pokémon Inseto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#73",
+      "source_sha256": "c5a8a1ce2cae9848e288fb860056ff917e693673200bcd5a775f82acaa7d0e00",
+      "text": "Samuel: Hmm... Achei que a minha{NEWLINE}pontuação seria maior...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#74",
+      "source_sha256": "7f377d416598138b34c35c626b8c5449c3d8d63daaa74499cc4ed0d821b86b35",
+      "text": "Samuel: Que raiva... Vou aprender com{NEWLINE}esta derrota...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#75",
+      "source_sha256": "1df1da93a8fcb71659c159136231cf11b5238cd95fbe21bf68778e684c608e7a",
+      "text": "Kipp: Já estudei tudo sobre os Pokémon{NEWLINE}Inseto. Vou ganhar com certeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#76",
+      "source_sha256": "226842081525f060fd540f8efacae59508eb944d31fa6eb494a61d4b0926aa8d",
+      "text": "Kipp: Só estudar não basta{NEWLINE}para ganhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#77",
+      "source_sha256": "8ddcb814795cefd94d287a49cfaabf6d5a45b9ba9222be0185ba825e4d4d9a96",
+      "text": "Kipp: Pode me dar umas dicas? Eu{NEWLINE}quero ganhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#78",
+      "source_sha256": "9ea94630db993c8060925ef6a50e19c7b0a92716b97aa7a95fb2a4837c03d3a7",
+      "text": "Don",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#79",
+      "source_sha256": "a4ef1b3c94ce6c7e945b68e7d9b6b4228534222cfd8b10ba4867061e6fb771c3",
+      "text": "Ed",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#80",
+      "source_sha256": "920f68f7f2627571e95ee3161c7ad1c9724462413cb6121fc3939a0241343956",
+      "text": "Abby",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#81",
+      "source_sha256": "47bb402a67b547a32d5c634043e2568df8d990028473879f58e8a25b911c6b8e",
+      "text": "William",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#82",
+      "source_sha256": "10c4aab981315e47fa7dbd953f619cd5329fdec9639c5b419f0ae415ea3fe670",
+      "text": "Benny",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#83",
+      "source_sha256": "703b7dd6b07e236057b8c1b0292ff24e45acb2c24dc26e6f3e98c7438fde91d5",
+      "text": "Barry",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#84",
+      "source_sha256": "a722eeb78b4a118e6f6057e9a33b785cf246b8ebed5d425409ad51fbc73e05ff",
+      "text": "Cindy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#85",
+      "source_sha256": "0fe00e45af404240ac1affe689e847550d72cbc41b0dccfeed9675d7490947bb",
+      "text": "Josh",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#86",
+      "source_sha256": "a2e98e2f483dca0e1920b88a75ea3fc25646fb9b69a2ae24fb5da6dc45854496",
+      "text": "Samuel",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0239#87",
+      "source_sha256": "9693b3c7620748a4c3ed2a3c7f3442946ffbaef453e2e4f93641bb56b0a78384",
+      "text": "Kipp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

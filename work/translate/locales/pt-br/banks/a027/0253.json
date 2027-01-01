@@ -1,0 +1,921 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 253,
+  "source_bank_sha256": "0180fab77941907c737390544e419037408c3f71a5165fcc3ecf8b53ee6b43d8",
+  "strings": [
+    {
+      "ref": "a027/0253#0",
+      "source_sha256": "7eb6847294239b1809fc34f368b9b8944eef60b5d07d0514ef686a7a39556914",
+      "text": "Archie: Quando os meus homens{NEWLINE}terminarem de pegar todos os Pokémon e{CLEAR}objetos de valor...{SCROLL}...você e o S.S. Anne podem se{NEWLINE}apresentar no fundo do mar.{SCROLL}Archie: Ha-ha-ha! Um fim digno de um{NEWLINE}velho lobo do mar como você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#1",
+      "source_sha256": "54b34a616a7c1d391aa72dbc501f71752262aadae16604e47fa433804044ca7a",
+      "text": "Capitão: Por que está fazendo isto,{NEWLINE}Archie...? Você é um ótimo marinheiro e{CLEAR}um ótimo Treinador.{SCROLL}Por que entrou para uma quadrilha como{NEWLINE}a Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#2",
+      "source_sha256": "a2a647486b6da168b076adeee6de92ffc7b716c2282bff420b20e537021951ad",
+      "text": "Archie: Por quê? Eu, o grande Archie,{NEWLINE}sou um Treinador Ás com 12 Insígnias e{CLEAR}colocação na Liga Índigo!{SCROLL}E mesmo assim me largam nesta lata{NEWLINE}velha, sorrindo todo dia para{CLEAR}passageiros imprestáveis...{SCROLL}...até eu virar, aos poucos, alguém tão{NEWLINE}comum quanto eles...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#3",
+      "source_sha256": "42897a19636e733c63061bddd9de7bc91c2f57266e49f8f2121c146fbf7d303e",
+      "text": "Archie: Oh? Um ratinho entrou aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#4",
+      "source_sha256": "ffa6c823e2df090b3000311d9faf3eda6fc487ed477efefd7d794ca1b27b63bc",
+      "text": "Archie: Se chegou até aqui, deve ter{NEWLINE}alguma habilidade.{SCROLL}E então? Quer entrar na Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#5",
+      "source_sha256": "723e691bb4dd9ad55f0b9d997380bd177a7e39f343db6a7de8f26982fbebcb4b",
+      "text": "{VAR:0103:0}: Eu tenho orgulho de vir de{NEWLINE}Pallet! Jamais entraria em uma quadrilha{CLEAR}como a de vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#6",
+      "source_sha256": "210b95d36ec64cb3a0abbd6fb65b202c07cb71f2e568d163f3dedb9317b9e9f9",
+      "text": "{VAR:0103:0}: Que piada. Faria mais sentido a{NEWLINE}Equipe Rocket trabalhar para mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#7",
+      "source_sha256": "15546472932ff82a4e4a23cf6312c92a78153ebf5324845da8552f84b7544971",
+      "text": "Archie: Humpf. A quem quer enganar?{NEWLINE}Não há um pingo de interesse nos{CLEAR}seus olhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#8",
+      "source_sha256": "7e0eefb2c685fc924f52830aa62127c4436be1c9914fd288c03d69544d83ebdb",
+      "text": "Archie: Nesse caso, a sua cabeça vai{NEWLINE}ser um degrau para a Equipe Rocket{CLEAR}conquistar o mundo.{SCROLL}Pegue, Crawdaunt!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#9",
+      "source_sha256": "1f7d38d9520c3ec773fe55fcd5840495004cec5b16b4b48c3ef4f876588a2dd6",
+      "text": "Archie: Ha-ha-ha-ha! Como se alguém{NEWLINE}como você pudesse vencer o grande{CLEAR}Archie! Voltem, meus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#10",
+      "source_sha256": "2032ea78c306b00f742fdb48698fc64a8975cf261b29d451fcfc6bb0f535a170",
+      "text": "Archie: Que esse bando de fracassados{NEWLINE}afunde neste mar junto com o S.S. Anne!{SCROLL}Hahahahahaha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#11",
+      "source_sha256": "6ec01c3fae8c0682e2e16e2673eb709d41fc41d853586d2a908bd5ccd3d14c9d",
+      "text": "Blue: Ei, ei! O que está acontecendo com{NEWLINE}este navio...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#12",
+      "source_sha256": "e4d70cb511695c9219068228ef505cba087713567bdeb54326c317ebaa70d75a",
+      "text": "Green: Não me diga que a Equipe Rocket{NEWLINE}quer mesmo afundar o navio?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#13",
+      "source_sha256": "a50a1fb12cc6d6f81c5941083c785a14a0fc61a0d3f73f1c2ae6eb698f3a6675",
+      "text": "Red: A Equipe Rocket está mesmo{NEWLINE}tentando afundar o navio?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#14",
+      "source_sha256": "616a6915f838255da27db3a41817197a60b7cdf6859e42679d84d30c37103451",
+      "text": "Capitão: Vocês três, venham aqui,{NEWLINE}rápido! Tenho exatamente três{CLEAR}coletes salva-vidas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#15",
+      "source_sha256": "a1224d04cd65c5c01d936c7b68b5594e840702a3659cd74726fadfb89e17c7a6",
+      "text": "Archie: Fedelhos malditos! Como ousam{NEWLINE}estragar os planos do grande Archie!{CLEAR}Nunca vou perdoar vocês!{SCROLL}Afundem neste mar junto com{NEWLINE}o S.S. Anne!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#16",
+      "source_sha256": "aba15054156dc0b99877b520e72839f2c16349ac69877de45b587bf81471a2fb",
+      "text": "O que está achando da viagem{NEWLINE}no S.S. Aqua?{SCROLL}Ele praticamente desliza sobre{NEWLINE}as ondas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#17",
+      "source_sha256": "2395fb3c3e37a16e154179a68f0883c2f9476b14b3b363c4cd15d752274dd733",
+      "text": "Há quanto tempo! Como vai?{SCROLL}O S.S. Aqua navega que é uma beleza!{SCROLL}Aliás, achei uma coisa misteriosa quando{NEWLINE}fui a Sinnoh outro dia.{SCROLL}Já que nos reencontramos, quero que{NEWLINE}fique com ela.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#18",
+      "source_sha256": "5ab31df33748648165eb7fca539f8be49147e9eb44124b4bc14a92068574b2da",
+      "text": "Archie: Parece que você tem mesmo{NEWLINE}habilidade. Mas o grande Archie também{CLEAR}não é de brincadeira.{SCROLL}Agora vou mostrar o poder de um{NEWLINE}Executivo da Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#19",
+      "source_sha256": "1a60f058bce77b31efa2327b769c703c2d880bd81e1dca9f6383cbe0588d3c26",
+      "text": "Archie: Apareçam, meus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#20",
+      "source_sha256": "fb26cdeeef34c2d12c0d9d825134569141a3d4f5a308786270ca3d7e67f33ea8",
+      "text": "Whiscash: Whiiii-ca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#21",
+      "source_sha256": "82133bd7b183f022e508a3632e296ec3e867bd4bd9b6f6241887af0df2d5e136",
+      "text": "Kingdra: King-dra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#22",
+      "source_sha256": "d33b16a36c8bb8c2e8ec0726618b55380b2917e15cd1ab481d2e9dfa5bf7a4df",
+      "text": "Walrein: Wal-rein!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#23",
+      "source_sha256": "71d39c0f7dc5ea363345edb81ee74bdd49de999b59039dbe1fe8d76f35570d44",
+      "text": "Sharpedo: Shar-pe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#24",
+      "source_sha256": "101b70b271448df82d8b5f70aa627ac5abade300bc3c1c13c4bd6fd574e0d870",
+      "text": "Kabutops: Ka-buto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#25",
+      "source_sha256": "119124dc1198b56617d8e78a2c03733578435a86e0c191e6d83837657b5a47e0",
+      "text": "Crawdaunt: Craw-daun!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#26",
+      "source_sha256": "5908cdc9639fd455713c364a1b9a699fb24eee866857174a5ded085619dae4ba",
+      "text": "Archie: Ha-ha-ha-ha! Acha que alguém{NEWLINE}como você pode deter o grande Archie{CLEAR}com força total? É um inseto tentando{CLEAR}parar um trem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#27",
+      "source_sha256": "f8e135737e41be5dd3b8d65d003a9a53e044f046abce88c4f55b495f528674e5",
+      "text": "Blue: Curar a confusão me atrasou um{NEWLINE}pouco. Como estão as coisas, {VAR:0103:0}?{CLEAR}Ainda não acabaram com você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#28",
+      "source_sha256": "d069e57e5451c3f6683c0d3a0b8119dcb914f67eb5e9ad0a9da9bb274694e6cc",
+      "text": "Blue: Curar a confusão demorou{NEWLINE}um pouco, mas agora pode{CLEAR}relaxar, {VAR:0103:0}.{SCROLL}Vou ajudar você a acabar com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#29",
+      "source_sha256": "e6565f3cc3a8741decb31ae22d524852c9680fadbdc209c77f599e6abfccb919",
+      "text": "Green: A Equipe Rocket está cada vez{NEWLINE}mais ousada. Assaltar um navio de{CLEAR}cruzeiro assim, na cara dura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#30",
+      "source_sha256": "4e7ed0c72c6d88de26f1006f5006bbbe1268f807968ce8c72307dd1a999fed93",
+      "text": "Red: A Equipe Rocket está cada vez mais{NEWLINE}ousada. Assaltar um navio de cruzeiro{CLEAR}assim, na cara dura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#31",
+      "source_sha256": "a787f48bfb33c025575348a73a96f8ffda2dfb2b4a44f75b5f8a9d011ed7496b",
+      "text": "Archie: Ralé como vocês adora{NEWLINE}tagarelar. Se querem tanto morrer,{CLEAR}faço a vontade de vocês com prazer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#32",
+      "source_sha256": "a3153ad456be80a4b812eb7195cee71d7d1ab37b01ed4aba07157434ad245bb4",
+      "text": "Archie: Desgraçados! Fedelhos{NEWLINE}intrometidos! Um dia ainda torço o{CLEAR}pescoço de vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#33",
+      "source_sha256": "4535dbfa40532c7be60b4119d217e305968c955033e1cd9e93cd5a29ea288d96",
+      "text": "Capitão: Vocês conseguiram expulsar o{NEWLINE}Archie. São jovens admiráveis.{SCROLL}Graças à ajuda de vocês, retomamos o{NEWLINE}controle do S.S. Anne.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#34",
+      "source_sha256": "834dcd8f762bf60e1f4958a194d6d0788c3bb2d39d8dacc92f6c81d8d41e7040",
+      "text": "Capitão: Para evitar mais problemas,{NEWLINE}esta viagem do S.S. Anne está suspensa{CLEAR}por ora.{SCROLL}Vou levar o navio de volta ao Porto de{NEWLINE}Vermilion agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#35",
+      "source_sha256": "bb9f162e94eb820f7975510971d2b64437f62c09b14ac137c7068fd55cdf2219",
+      "text": "Blue: Até que enfim saiu, {VAR:0103:0}. Essa{NEWLINE}viagem foi por um triz, mas aprendi muito{CLEAR}com ela.{SCROLL}Pena que não deu para viajar por Johto.{NEWLINE}Enfim, haverá outras chances.{SCROLL}Por ora, vou atrás das 8 Insígnias{NEWLINE}de Kanto. {VAR:0103:0}, não fique muito{CLEAR}para trás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#36",
+      "source_sha256": "6619ce9cd3db5b5f3725e4324b7dfd1cd56fa6163d3c9d6309559e2c023ced1d",
+      "text": "Green: Nunca se sabe o que a Equipe{NEWLINE}Rocket vai aprontar. Tome cuidado na{CLEAR}sua viagem daqui para a frente...{SCROLL}...e não caia nos truques deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#37",
+      "source_sha256": "4ab8ca273181a853563d8b5324c503bd83763d09dd96c5ee5db2338a0e39ed64",
+      "text": "Red: Nunca se sabe o que a Equipe{NEWLINE}Rocket vai aprontar. Tome cuidado na{CLEAR}sua viagem daqui para a frente...{SCROLL}...e não caia nos truques deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#38",
+      "source_sha256": "a2906b92dc7520ade73fcb2d36d3ee162701fae847e1affd6a3fdc89e1e37824",
+      "text": "Blue: Aí está você, {VAR:0103:0}. Essa{NEWLINE}viagem foi por um triz, mas aprendi muito{CLEAR}com ela.{SCROLL}Pena que não deu para viajar por Johto.{NEWLINE}Enfim, haverá outras chances.{SCROLL}Por ora, vou atrás das 8 Insígnias de{NEWLINE}Kanto. {VAR:0103:0}, continue firme também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#39",
+      "source_sha256": "1082503a28d0985e9da99975dbfb116eb12f48f4c03dc28943bc65b28ea6a288",
+      "text": "Joy: Você acordou? Que alívio. Os seus{NEWLINE}amigos estavam tão preocupados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#40",
+      "source_sha256": "61c07c73884a8d2ed2aff3ba778675eaa9a90403bf67e6878029dc57369182ef",
+      "text": "Lt. Surge: Até que enfim acordou.{NEWLINE}Quando tirei vocês da água...{SCROLL}...achei que eram mais três vítimas.{SCROLL}Lt. Surge: Os seus dois amigos me{NEWLINE}contaram tudo o que aconteceu{CLEAR}no S.S. Anne.{SCROLL}Vocês lutaram contra a Equipe Rocket{NEWLINE}até o fim. Isso é admirável.{SCROLL}Lt. Surge: Deu para ver do que vocês{NEWLINE}são capazes.{SCROLL}Então, não importa o que tenha{NEWLINE}acontecido antes, quero que continue{CLEAR}firme nesta jornada.{SCROLL}Lt. Surge: Assim, quando vier a próxima{NEWLINE}crise, você vai ter força para proteger{CLEAR}todo mundo.{SCROLL}Esforce-se e vire um grande Treinador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#41",
+      "source_sha256": "0d9ce81888f53398e5bc3a28dad81c93cf63576bfd087a57e38a9ffaa16e517b",
+      "text": "Blue: A Equipe Rocket explodiu o motor{NEWLINE}do S.S. Anne e afundou o navio...{SCROLL}Foi a Equipe Rocket... Aquela Equipe{NEWLINE}Rocket que trata a vida dos outros{CLEAR}como se fosse nada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#42",
+      "source_sha256": "c9fdb52462a607ba2620c0c95b578595ffce5fad7386bb5c71965d7116549305",
+      "text": "Blue: Então, {VAR:0103:0}, a gente precisa{NEWLINE}ficar mais forte. Temos que proteger{CLEAR}todo mundo de gente ruim assim!{SCROLL}Um dia vamos fazer a Equipe Rocket{NEWLINE}pagar pelo que fez hoje!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#43",
+      "source_sha256": "2084a27f6507a7bdf78f892dc2acfbfb0456b2930f5f39c85029cfa293d86b3f",
+      "text": "Green: A culpa é minha, por não ter{NEWLINE}pensado bem nas coisas...{SCROLL}Lido com a Equipe Rocket desde{NEWLINE}pequena. Eu sabia que eram uma{CLEAR}quadrilha perigosa...{SCROLL}...mas nunca imaginei que fossem tão{NEWLINE}desumanos. Eu os subestimei...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#44",
+      "source_sha256": "0ca3db9daa643de773a1040aeb8fe7d30f8b25154bee88d8a66cb52fb467ae98",
+      "text": "Red: A culpa é minha, por não ter{NEWLINE}pensado bem nas coisas...{SCROLL}Lido com a Equipe Rocket desde{NEWLINE}pequeno. Eu sabia que eram uma{CLEAR}quadrilha perigosa...{SCROLL}...mas nunca imaginei que fossem tão{NEWLINE}longe. Eu os subestimei...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#45",
+      "source_sha256": "7e2becd33d4ea2c7a22cb25aead201b88d65b64e4fea28c5f1ba3e6300f8ff8d",
+      "text": "Green: {VAR:0103:0}, talvez você cruze{NEWLINE}de novo com a Equipe Rocket nas{CLEAR}suas viagens.{SCROLL}Tome muito cuidado quando acontecer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#46",
+      "source_sha256": "bfffe547c5792096fbb2571724b68b15a2183b9ec21e384d072496eddbacc83c",
+      "text": "Red: {VAR:0103:0}, talvez você cruze{NEWLINE}de novo com a Equipe Rocket nas{CLEAR}suas viagens.{SCROLL}Tome muito cuidado quando acontecer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#47",
+      "source_sha256": "9f99688d78e9a832c43868bf38ae13a02e3730e7b62cefb2b03397d08ee971ea",
+      "text": "Capitão: Todo mundo tem sentido e{NEWLINE}valor. Ser comum não quer dizer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#48",
+      "source_sha256": "486caadd1c681fb088d657a555a88f50879104af789d4ee33542a8fe9ae51008",
+      "text": "Archie: Cale a boca! Eu sou da elite!{NEWLINE}Nasci para estar no centro do mundo,{CLEAR}acima de todos!{SCROLL}Nunca vou afundar em um amontoado de{NEWLINE}gente comum!{SCROLL}Archie: Vou seguir o Chefe da{NEWLINE}Equipe Rocket até o topo do poder{CLEAR}deste mundo...{SCROLL}...e sentir o prazer de esmagar todos{NEWLINE}vocês sob os meus pés!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#49",
+      "source_sha256": "b16e44a77965307646ed9ad367617dcec28ee5be3a90cb72cb265eeda45b4b52",
+      "text": "Blue: Wartortle, golpe final!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#50",
+      "source_sha256": "c2fd88b7bec336f4a9d9452eae5fce7f21b74ea78915108fa7a959e5ef9b9bec",
+      "text": "Green: É com você, Bulbasaur!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#51",
+      "source_sha256": "b8068ae9899d0b18c518a15118e77ff766ac42db71adf6db6f09204b7744285c",
+      "text": "Red: É agora! Bulbasaur!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#52",
+      "source_sha256": "415ad1ab868b55d5e8ec31bf2242c4ebf7b416be901d70e0807b0aef1cc8dfef",
+      "text": "Lt. Surge: Ei, você! Já soube de tudo.{NEWLINE}Vocês deram uma surra naqueles{CLEAR}capangas da Equipe Rocket no navio.{SCROLL}Graças a vocês, os passageiros e a{NEWLINE}tripulação estão sãos e salvos.{SCROLL}Lt. Surge: Esta é a recompensa pelo que{NEWLINE}fizeram. Tome.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#53",
+      "source_sha256": "720dcee851c1afe3797e150e7bb961cea08568d4cd006d7182f0d3acd99d3d30",
+      "text": "Sou o camareiro que cuida do capitão.{SCROLL}Se ele ainda tem saúde para navegar{NEWLINE}nessa idade, é em boa parte graças{CLEAR}a mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#54",
+      "source_sha256": "e1c519b93febe35e8908db5f2961b7c2525192270db4931307d23a563c6c4a4c",
+      "text": "Sou o segundo imediato. Normalmente{NEWLINE}quem pilota o navio sou eu. Aprendi tudo{CLEAR}de navegação com o imediato Archie.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#55",
+      "source_sha256": "7f71ff5891145ce9d995a952859c13eed9c17a7c52eeb7b1c5212915f47ab5a4",
+      "text": "Capitão: Uurgh... Agora que vomitei,{NEWLINE}estou um pouco melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#56",
+      "source_sha256": "e092a0105e790a2e69e7e9bd16e90c70683fc40f586aa64632d186c997ca6b5c",
+      "text": "Capitão: Oh, alguém veio nos{NEWLINE}visitar! Quer conhecer a cabine?{CLEAR}Fique à vontade.{SCROLL}Capitão: E então, o nosso S.S. Anne{NEWLINE}não é uma beleza? Infelizmente, logo{CLEAR}vou me aposentar.{SCROLL}Quantas vezes mais será que ainda vou{NEWLINE}navegar nele?{SCROLL}Capitão: Por sorte, já recomendei um{NEWLINE}ótimo sucessor à Liga Pokémon: o nosso{CLEAR}imediato, Archie.{SCROLL}É perito em navegação e Treinador Ás{NEWLINE}certificado pela Liga. Ninguém melhor{CLEAR}para cuidar do S.S. Anne.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#57",
+      "source_sha256": "dab6ce9de35aec6867a9c6962f373d5ab31cfae89df798f0e017383d5d180346",
+      "text": "Capitão: Um dos encantos de navegar é{NEWLINE}conhecer estranhos e fazer amigos.{SCROLL}E então, quantos passageiros você{NEWLINE}já cumprimentou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#58",
+      "source_sha256": "9f5e0f835d42e023e80ed50381271afbbd6de979682853396d777145beb73cc4",
+      "text": "Capitão: Ha-ha, eu me empolguei{NEWLINE}contando tudo sobre o navio. Obrigado{CLEAR}por ouvir com tanta paciência.{SCROLL}Fique com isto, de lembrança da sua{NEWLINE}visita ao S.S. Anne.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#59",
+      "source_sha256": "66d29a837a4f4a00f1e133ed34cddfd41fc7acefdfc976bd4342102baba0e133",
+      "text": "Capitão: Ensine Cortar a um Pokémon, e{NEWLINE}ele poderá cortar as arvorezinhas no{CLEAR}seu caminho. É um golpe muito útil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#60",
+      "source_sha256": "038885751bf8658157fae61540fea6fa9ed38f2366d7fdc6902596e9606dc8a8",
+      "text": "Aviso: Atenção, senhores passageiros.{NEWLINE}A nossa grande festa já vai começar.{SCROLL}Venham ao salão principal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#61",
+      "source_sha256": "ad070bb670c989028fb344f69ad2331e7bba214f2ed877dacb931b72b7dd105d",
+      "text": "Capitão: Nossa, parece que a festa{NEWLINE}começou. Vá logo participar.{SCROLL}As festas do S.S. Anne são{NEWLINE}sempre animadas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#62",
+      "source_sha256": "a6277df8e8a9c686cf0e39ef81082b7801071842a5953ea07db127d8ec357460",
+      "text": "Capitão: A festa já começou. Vá{NEWLINE}logo participar.{SCROLL}As festas do S.S. Anne são{NEWLINE}sempre animadas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#63",
+      "source_sha256": "7881a3cad81262b17401a4366639e6f907456b292335f2600177ee8b48b5bd14",
+      "text": "Lt. Surge! Achamos o corpo de mais{NEWLINE}uma vítima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#64",
+      "source_sha256": "98e459b8c1e0208924d802e1b09067ccdccb3b324371ae537a33f818f29d74c3",
+      "text": "Lt. Surge: Esperem! Se está de{NEWLINE}colete salva-vidas...{SCROLL}Lt. Surge: Ainda respira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#65",
+      "source_sha256": "c08eaed86cdc70d2e1b7d51b17b10b52ffe69fd89f527f757e781ac36f07e683",
+      "text": "Lt. Surge: Aqui! Temos um sobrevivente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#66",
+      "source_sha256": "172d8dd2f45aeaaa311a300ac5f6a72d2c5b10db88973cc4a0a592a342c01f79",
+      "text": "Lt. Surge! Estes dois de colete{NEWLINE}salva-vidas também ainda respiram!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#67",
+      "source_sha256": "af08cb315e5bd06d66b89e43c7be182c127092b147eb7791e4a7dc00b2809c49",
+      "text": "Lt. Surge: Então o que estão{NEWLINE}esperando?! Levem todos para a{CLEAR}emergência, agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#68",
+      "source_sha256": "c0910027c7701c901f8f632411d2994bbbb8778789fc6541d10bc23372261ed6",
+      "text": "Olá, sou o capitão do novo S.S. Anne. O{NEWLINE}navio todo está aberto a visitas.{SCROLL}Espero que se divirta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#69",
+      "source_sha256": "c23a0e3ddcf2b0b92b7cf63c08e16fbfb4f692539570b230c1014bd6edc46d99",
+      "text": "Olá, boas-vindas ao novo S.S. Anne.{NEWLINE}Você é o nosso visitante número 1000...{SCROLL}...então aceite este presente especial{NEWLINE}que preparei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#70",
+      "source_sha256": "1dcd0a19e5e613e6bdfbb92a65d8499f05a884c1453ddf9cb5c508214aaaeead",
+      "text": "Aproveite a viagem no novo S.S. Anne.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#71",
+      "source_sha256": "d11186e6b0c879b86b8a9af1e0814403763c41062680eebe76d07bdd9a0284eb",
+      "text": "{VAR:0103:0}: Droga, a diferença de nível é{NEWLINE}grande demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#72",
+      "source_sha256": "2e455dafd8e3fab6282f8e7a07c1376c39512a76876387599a09ab8cf434c142",
+      "text": "Archie: Ha-ha-ha! Você está cavando a{NEWLINE}própria cova. Crawdaunt, dê um fim{CLEAR}neste fedelho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#73",
+      "source_sha256": "d39a449e724256b5fc2733fd7911c117915bae2249beeef3fb41e27c408339d4",
+      "text": "{VAR:0103:0}: Como você queria, estou no{NEWLINE}maior sufoco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#74",
+      "source_sha256": "8c3743ca2e7a85f4160cc032bab4191e6163e18e6e17631e79e0b6a6a8e2bde4",
+      "text": "{VAR:0103:0}: Que bom que você veio.{NEWLINE}Esse cara é muito mais forte que um{CLEAR}inimigo normal.{SCROLL}Acho que eu não ia aguentar muito mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0253#75",
+      "source_sha256": "2084f73bea72b6b2a62e70dbbe0045052ed587e977c69fed64f132e683b53de9",
+      "text": "Archie: Quem atrapalha os meus planos{NEWLINE}só tem um fim...{SCROLL}...a morte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

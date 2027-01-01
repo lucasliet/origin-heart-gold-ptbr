@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 442,
+  "source_bank_sha256": "553dc75bafdd924e44d9003edb6ba25e7b1b3a2b8ccdc51c640800e681d881e7",
+  "strings": [
+    {
+      "ref": "a027/0442#0",
+      "source_sha256": "84bddc9b945bb7223e2686f9598c485694788337e5df8478444bdd7178396185",
+      "text": "Daisy: Olá, {VAR:0103:0}! Por mais{NEWLINE}empolgante que seja a viagem, volte{CLEAR}sempre para casa, na Cidade de Pallet!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#1",
+      "source_sha256": "ea3436722e388b18bed1c1eb31cf164334228136ff7a099f501285b0ff26037d",
+      "text": "Daisy: Olá! Chegou bem na hora do{NEWLINE}chá. Ué? O seu Pokémon parece meio{CLEAR}sujinho! Se eu escovar o pelo dele,{CLEAR}vai ficar mais bonito e às vezes até{CLEAR}sentir menos calor. E aí? Quer que{CLEAR}eu escove um?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#2",
+      "source_sha256": "d1732371faa6aa31e421e2b0921cbd5d0fcc198adcdf1cc9d50bf14e7ba2aa85",
+      "text": "Daisy: Qual deles devo escovar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#3",
+      "source_sha256": "22736e27302d62802ec5948b6b8e1003a6a09188c4b421780728261d5b6e6bae",
+      "text": "{VAR:0100:0} parece muito à vontade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#4",
+      "source_sha256": "fd663e71e8751492fcebaa04f82cebf474effe642544177c50437cc773a661e5",
+      "text": "Daisy: Pronto! Ficou tão bonito! Oh{NEWLINE}ho-ho, que Pokémon fofo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#5",
+      "source_sha256": "73b7ee9dc81bb2684bfd99473b600714ba05ddff95192c08aa589e228cdcb84a",
+      "text": "Daisy: Sirvo chá todos os dias a esta{NEWLINE}hora. Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#6",
+      "source_sha256": "58a9cd18e658d3cdc37a3c0e4db914a24d160a5f4f14be1dc824d5c3383066f5",
+      "text": "Daisy: Não quer escovar nenhum? Tudo{NEWLINE}bem, vamos só tomar chá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#7",
+      "source_sha256": "f2aa72e96f45cb8c17c51f00d83ee53d1d6552fb6cd769ed05376ebacc180cf0",
+      "text": "Daisy: Oh ho-ho! Não dá para escovar{NEWLINE}um Ovo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#8",
+      "source_sha256": "fae0deb3864354ecfd0efd477917ed6aaee9d1844c2a0538a38f05f2385d1b6e",
+      "text": "Daisy: Oh ho-ho, você cuida mesmo{NEWLINE}dos seus Pokémon com carinho! Ah,{CLEAR}já sei! Vou lhe dar o telefone do{CLEAR}meu irmãozinho. Ele é o Líder do{CLEAR}Ginásio de Viridian. Já o desafiou? E{CLEAR}então? Quer registrar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#9",
+      "source_sha256": "84ac44d2e02ac141d1a27ca4fd36dbb27252420c232f64885852883eaa77f197",
+      "text": "{VAR:0103:0} registrou Blue no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#10",
+      "source_sha256": "e1f68629f629c0270bac9df06e8cbdae1435bfa0b56778afd735d3e5631bb019",
+      "text": "Daisy: Se mudar de ideia, ligue para ele.{SCROLL}Ele pode ser meio arrogante, mas na{NEWLINE}verdade é muito tímido...{SCROLL}Deve estar livre nos domingos à{NEWLINE}noite... Hi-hi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#11",
+      "source_sha256": "8720c16d65bb054ea465c2858485ddab65a7d5b2e08ee62fffe8b939cb63f3c7",
+      "text": "Daisy: É mesmo? Não quer? Entendo...{NEWLINE}Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#12",
+      "source_sha256": "80c61c7b3d88a6ffd2e0bfdadf4cd5ed50e73c86faca0ca262612f216837dd32",
+      "text": "Daisy: Quer registrar o número do{NEWLINE}meu irmãozinho? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#13",
+      "source_sha256": "be05d661dcc8f7e0842d21fa1ade3a2e5a725a1c8eb7a5a0e67beb8743298363",
+      "text": "Daisy: Ah, é {VAR:0103:0}!{SCROLL}Soube que você vai partir em uma{NEWLINE}jornada Pokémon, igual ao meu{CLEAR}irmãozinho Blue.{SCROLL}Daisy: Por acaso, tenho algo que deve{NEWLINE}ajudar nas suas viagens.{SCROLL}Aqui está!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#14",
+      "source_sha256": "fcb97026d13d269106e61bf4a193446c4b18b4c547fe032995ca485933f91767",
+      "text": "Daisy: Hum? {VAR:0103:0}? Você não tinha que{NEWLINE}ir hoje ao laboratório do vovô buscar{CLEAR}um Pokémon para a viagem?{SCROLL}Daisy: O meu irmãozinho Blue já foi há{NEWLINE}séculos. É melhor você correr também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#15",
+      "source_sha256": "ba8e28ab46a534075e09cf4b3fe759d71ae00a6559808d4ab22a2ef2c16fb268",
+      "text": "Daisy: Este é o Mapa. Consulte{NEWLINE}sempre durante a viagem, e você{CLEAR}nunca vai se perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#16",
+      "source_sha256": "610f9c8fc0254951675935aa8227c40c9d40d093f35b8bb59248ad95376d5a81",
+      "text": "Tem um Switch aqui!{SCROLL}O Switch também faz sucesso em Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#17",
+      "source_sha256": "8da96b9383f1e8498a4313516aad8aab3044692b25a4ed3282127aa4a46e18a1",
+      "text": "...Não está na tomada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#18",
+      "source_sha256": "09b2d313aff188f002898933cc7e101f5b0cbee63a897b5095cdafb172f702bf",
+      "text": "{VAR:0103:0} recebeu o Mapa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#19",
+      "source_sha256": "2b46de3027556c94719eef9fd868c68fa9af6ab1023c8c3942bf4b4b22047435",
+      "text": "{VAR:0103:0}: Mãe, cheguei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#20",
+      "source_sha256": "0297f46727276700d420d1e3a8390585bf5be333c8bd707cda74213d7f5bc567",
+      "text": "Mãe: {VAR:0103:0}! Foi uma viagem curta.{NEWLINE}Já voltou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#21",
+      "source_sha256": "9e823a940b6461d7179121180d5653220ee2165bb534bef6a8893e195ccfde2f",
+      "text": "{VAR:0103:0}: Na verdade, eu{NEWLINE}trouxe companhia.{SCROLL}A minha namorada veio comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#22",
+      "source_sha256": "890b7364dd9cf4a9772738662d58c91572bc5b512c3ad002caa903626706292e",
+      "text": "{VAR:0103:0}: Na verdade, eu{NEWLINE}trouxe companhia.{SCROLL}O meu namorado veio comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#23",
+      "source_sha256": "aa3a1ef1809dd377d4cdf6dbbd818f03b3aa26397634e1772989d145ff0fdc85",
+      "text": "Mãe: Minha nossa! Olhe só o meu menino,{NEWLINE}já crescido e trazendo a namorada para{CLEAR}casa! Convide-a logo para entrar.{CLEAR}Quero conhecê-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#24",
+      "source_sha256": "b5f5f87db586c3f36cfd1b2e2d4112fbfe2ea6e93d024e0af0b96772d2f7810d",
+      "text": "Mãe: Minha nossa! Olhe só a minha{NEWLINE}menina, já crescida e trazendo o{CLEAR}namorado para casa! Convide-o logo{CLEAR}para entrar. Quero conhecê-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#25",
+      "source_sha256": "b5f7c82abcfc96b984e4363854a0e0a31195e0ab0623bcf607d9739d95eba29c",
+      "text": "{VAR:0103:0}: Pode entrar, Yellow.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#26",
+      "source_sha256": "210797407dc7f1980e848099776b2d3b038ede4102ef67aa2eac85e2b0a0d88b",
+      "text": "{VAR:0103:0}: Mãe, quero apresentar{NEWLINE}direito. Esta é a minha namorada, a{CLEAR}Yellow. A gente se conheceu na Cidade{CLEAR}de Viridian, há uns três anos. A Yellow{CLEAR}até foi ao Monte Silver curar os meus{CLEAR}ferimentos. Ela me ajudou muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#27",
+      "source_sha256": "47e690baa8a0807793e5b9951c2da45c241c1fb8fe7cb26a4904bcb952f3915b",
+      "text": "Yellow: O-olá! É um prazer conhecer{NEWLINE}a senhora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#28",
+      "source_sha256": "1eac48755581cd4a633e0c72d1abe1fae7859644a0fa818acf1b6dd8541b6fe4",
+      "text": "Mãe: Ah, então você é a Yellow! Lembro{NEWLINE}que você venceu a Liga Índigo um ano{CLEAR}desses. E é ainda mais fofa{CLEAR}pessoalmente do que na TV!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#29",
+      "source_sha256": "deaef540152dda8d088fd4aa4c4ab1b2448349bfed3976bf89f223bca565d200",
+      "text": "Yellow: Ah... I-imagina, que nada. É{NEWLINE}muita gentileza sua.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#30",
+      "source_sha256": "677ba62a769aed665df881ec4d1be02cbecde7b72e3daae80d3261e3b7e32050",
+      "text": "Mãe: Sinta-se em casa. Sem cerimônia,{NEWLINE}sente-se onde quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#31",
+      "source_sha256": "ebd523be468ce7751ab129bf71add1c2290351e2d49a9131a34b4d894283ceac",
+      "text": "Yellow: Ah, sim! Obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#32",
+      "source_sha256": "3ece761476bbe6e6ee5dcca4faea551d8df047fcd27b9c6a6bf6e70393dbb3b5",
+      "text": "Mãe: {VAR:0103:0}, agora que está{NEWLINE}namorando esta moça adorável, trate-a{CLEAR}bem, ouviu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#33",
+      "source_sha256": "7abe8a7232629cc845fae5a8534f41a52d1527974cc2aafe31338d516591a949",
+      "text": "Mãe: {VAR:0103:0}, agora que está{NEWLINE}namorando este rapaz tão simpático,{CLEAR}trate-o bem, ouviu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#34",
+      "source_sha256": "ec1561bef7a2bb0f95bf26cadc37b67eae67609d8b15fcb4d730615b9f7f16f6",
+      "text": "Yellow: Irmãozão {VAR:0103:0}, a sua mãe é{NEWLINE}tão calorosa e acolhedora. Eu estava{CLEAR}meio nervosa antes de vir, mas agora{CLEAR}já passou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#35",
+      "source_sha256": "a97d0d44e1d4b15156478e9cc41d2d75a0c74d7a6e13747240318a29182cdde1",
+      "text": "Poliwag: Pooo-li!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#36",
+      "source_sha256": "02399fcea3dd157eebf4785432bcd9b5cee6df982a89abae56d45f6e987e50f3",
+      "text": "Mr. Mime: Bar...ri...{SCROLL}O Mr. Mime sempre ajuda a mamãe na{NEWLINE}limpeza da casa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#37",
+      "source_sha256": "41595afcb46626175ae82436476352118c099177568ce8d61f29a35ff67da094",
+      "text": "{VAR:0103:0}: Pode entrar, Green.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#38",
+      "source_sha256": "2484196ff916ba3e2db40ece4c0197a3a7058f2a26af4c90e7adcb2b3629196c",
+      "text": "Green: Hi-hi! Oi! Há quanto tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#39",
+      "source_sha256": "0122e5ddf8354f9b50c11729113fa3b574f78ff78e4fddb400e7abc3a76e0caa",
+      "text": "Red: Olá! Há quanto tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#40",
+      "source_sha256": "2a837a17285b90e6c6c83bfa9f589d48ff7b2981427a2740ac05b0083d8569c6",
+      "text": "Mãe: Minha nossa, é a Green! Como você{NEWLINE}cresceu! Não lembra em nada aquela{CLEAR}menininha. Está cada vez mais bonita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#41",
+      "source_sha256": "5e26dd1442f4da3638383be716bf3b73c367bc7223868b7411a9410b34d75a1d",
+      "text": "Mãe: Minha nossa, é o Red! O tempo voa{NEWLINE}mesmo. Não lembra em nada aquele{CLEAR}menininho magrinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#42",
+      "source_sha256": "256ac8ae28f1a898e02058d8b5a6d2874b7699a7b5b3a3b131b2ddabca4af45a",
+      "text": "Green: Ora, olhe quem fala! Eu cresci{NEWLINE}tanto, mas a senhora não mudou nadinha{CLEAR}em mais de dez anos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#43",
+      "source_sha256": "7116c8993951e3269544a51a99ae949e93ec184e1f464d70fa4e31f97122bb67",
+      "text": "Red: É, já faz tantos anos. Mas{NEWLINE}todo mundo na Cidade de Pallet{CLEAR}continua igual. Voltar aqui é como{CLEAR}voltar para casa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#44",
+      "source_sha256": "8c4969b7e4749a71f8037602df0498bbddffa68f4cdecae38168389b1fb318f8",
+      "text": "Mãe: Que doçura de conversa! Sinta-se{NEWLINE}em casa. Você já é de casa, sente-se{CLEAR}onde quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#45",
+      "source_sha256": "8d7b8a66edcba9deea3b6e40d76d854450692b7ada13d6497d7cc989805d4335",
+      "text": "Green: Tá bom, então com licença!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#46",
+      "source_sha256": "07af5846e4fe46684c6f909d2a0a076d616608c203d68af5b211055a479cf35b",
+      "text": "Red: Tá bom, obrigado. Com{NEWLINE}licença, então.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#47",
+      "source_sha256": "06344c8715e599ff12037d691825f58c2dcb8ec8f1b631ae4c6bdb6a1c4ddd81",
+      "text": "{VAR:0103:0}: Mãe, quero apresentar{NEWLINE}direito. Esta é a minha namorada, a{CLEAR}Green. É, a mesma Green que morava aqui{CLEAR}do lado quando a gente era pequeno.{CLEAR}Falei dela depois da Liga Índigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#48",
+      "source_sha256": "70f15f27097d56bacffb6cafd9bd1bd7e6068f76c80f89502f0ba165e91e1c85",
+      "text": "{VAR:0103:0}: Mãe, quero apresentar{NEWLINE}direito. Este é o meu namorado, o Red.{CLEAR}É, o mesmo Red que morava aqui do lado{CLEAR}quando a gente era pequeno. Falei dele{CLEAR}depois da Liga Índigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#49",
+      "source_sha256": "20510ac755cf1cc15bae2ebb9ac799af7a5ab35db94761bf32215ef60f1a5076",
+      "text": "Green: Só de pensar em morar aqui na{NEWLINE}Cidade de Pallet, perto de {VAR:0103:0}, já{CLEAR}fico tão feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#50",
+      "source_sha256": "c45ef0e2b053e5a1d21f84ab18f472ac28f6e3656b573e3ab25b85a9e9978420",
+      "text": "Red: Só de pensar em morar aqui na{NEWLINE}Cidade de Pallet, perto de {VAR:0103:0}, já{CLEAR}fico tão feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#51",
+      "source_sha256": "9e68c029fd506cb4e5c30142033ac769fbb56a8b194fd5ca22b918cce12376b3",
+      "text": "{VAR:0103:0}: Pode entrar, Misty.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#52",
+      "source_sha256": "4991acf951b3954baa723cf5424de4b99a85218a3a7a81267777cb741bed1d20",
+      "text": "{VAR:0103:0}: Mãe, quero apresentar{NEWLINE}direito. Esta é a minha namorada, a{CLEAR}Misty. A gente se conheceu quando eu{CLEAR}viajava por Kanto. Agora ela é a Líder{CLEAR}do Ginásio de Cerulean!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#53",
+      "source_sha256": "d5dbf0a4a4b0a5a655925e07cf35482baec88a33bc9855b491471c25cacc375a",
+      "text": "Misty: Olá! É um prazer conhecer{NEWLINE}a senhora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#54",
+      "source_sha256": "feaee7710b7c2a3cb4c44845a5d3f813d0bec4347ee916b4b305306f5ca90d7a",
+      "text": "Mãe: Minha nossa, a Misty é Líder de{NEWLINE}Ginásio da Cidade de Cerulean?{CLEAR}{VAR:0103:0} tem sorte de ter uma{CLEAR}namorada tão maravilhosa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#55",
+      "source_sha256": "083820babf87fb8ddd1125e386359c71ad7b510082d118235df7badff9339357",
+      "text": "Misty: Ha-ha, é muita gentileza sua. Com{NEWLINE}o título da Liga e tudo, quem tem sorte{CLEAR}de estar com {VAR:0103:0} sou eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#56",
+      "source_sha256": "929a36f4a7713e620f9454d2e4ad29e6399442b988f6cf6f75b061f5e9fe8213",
+      "text": "Misty: Tá bom, então com licença!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#57",
+      "source_sha256": "cfa87bbfd2a5f09375701579661bf7867692f5ee3f1954ec7609c33af1471720",
+      "text": "Misty: Não é sempre que venho à casa de{NEWLINE}{VAR:0103:0}. Quero ficar mais um pouco aqui{CLEAR}com {VAR:0103:0}, então o Ginásio de{CLEAR}Cerulean pode esperar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#58",
+      "source_sha256": "875d2a97997372e21369563d12dbe1959d591e0159c733432c67b9e26ae2a78c",
+      "text": "{VAR:0103:0}: Pode entrar, Cynthia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#59",
+      "source_sha256": "48ad456231f91b504191d8224ee2e5f100df80ed7e9c621bf6fa0f0c57fa26d0",
+      "text": "{VAR:0103:0}: Mãe, quero apresentar{NEWLINE}direito. Esta é a minha namorada, a{CLEAR}Cynthia. A gente se conheceu quando eu{CLEAR}viajava por Kanto. Agora ela é a Campeã{CLEAR}da Liga de Sinnoh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#60",
+      "source_sha256": "68ec8796b74f87e6a685424fd2bfb02ef272321e764543dd3efead32d82574b5",
+      "text": "Cynthia: Olá! É um prazer conhecer{NEWLINE}a senhora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#61",
+      "source_sha256": "4b95bb8cf18d30f4458392305d4e23f9a73780914dd8c4c0effc76d1ceacc65d",
+      "text": "Mãe: Minha nossa, a Cynthia é a Campeã{NEWLINE}da Liga de Sinnoh? {VAR:0103:0} tem sorte de{CLEAR}ter uma namorada tão maravilhosa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#62",
+      "source_sha256": "1ae9dabe9073e379958ca432f82f5c6d45729eb29097076dc47dd2605520f34e",
+      "text": "Cynthia: É muita gentileza sua. Com o{NEWLINE}título da Liga e tudo, quem tem sorte de{CLEAR}estar com {VAR:0103:0} sou eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#63",
+      "source_sha256": "f234e4c02e86090d0776d02d4f441fbb4791ed76060a786b33889e582118d738",
+      "text": "Cynthia: Está bem. Então, com licença.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#64",
+      "source_sha256": "0de02d9946f394c5b37f3dec68e34d0bb63083b5af83b747724a1b8dbcc71777",
+      "text": "Cynthia: Estou mesmo na casa de{NEWLINE}{VAR:0103:0}... Parece irreal, como um{CLEAR}sonho. Vou guardar com carinho cada{CLEAR}momento que passarmos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0442#65",
+      "source_sha256": "8b57eb7b099a49c8061479a0da4c26fdf0f3be5d7e9b506eb00f4b6fe44b8c5e",
+      "text": "{VAR:0103:0}: Pode entrar, Red.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

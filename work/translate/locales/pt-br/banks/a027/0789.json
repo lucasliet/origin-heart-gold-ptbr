@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 789,
+  "source_bank_sha256": "ed5b9f8292ef4c6314e7d06a401c8695ba2ce20ea162ab82c05814d120d9d810",
+  "strings": [
+    {
+      "ref": "a027/0789#0",
+      "source_sha256": "54667d2dc7d344379571da30991cc82acab792e64bec4845948bbe26d60ad5df",
+      "text": "Aperte o Botão X sobre um ponto{NEWLINE}para ver as informações.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0789#1",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0789#2",
+      "source_sha256": "e47de72febe37374e86c0bbc0484eadcef16d4da81558792b9fca4c8148d2610",
+      "text": "LOCAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0789#3",
+      "source_sha256": "3203850c1f37ec375afa6c0f993a4dad3399cac28101ba812bb64dbaa9f14e15",
+      "text": "{VAR:0124:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0789#4",
+      "source_sha256": "50b18ef619f65900482aa1784aa76d182eef0d1f2fdb139c423175323cf687d8",
+      "text": "{VAR:0125:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0789#5",
+      "source_sha256": "582217d44f2efe5fa244ae0d3f459ca5f1aa4dbb7354367346931576afb8d8e7",
+      "text": "Parar de olhar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

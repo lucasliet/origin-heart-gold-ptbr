@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 163,
+  "source_bank_sha256": "758b3c5729f11ee9fb2c6a409d47cd14c768c6bdea729eb32ad8df147e07d095",
+  "strings": [
+    {
+      "ref": "a027/0163#0",
+      "source_sha256": "a0354684e1d28c94a550aa9ffe5deef8d2801ce7cd0ca973f932deb2e695c52a",
+      "text": "Wipe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#1",
+      "source_sha256": "e9eae261bb85ec183ccec5806230ed18cec1ed7dd71bb373a00e59ae91000aef",
+      "text": "Encounter",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#2",
+      "source_sha256": "8a535a3f4dcd2c396db11b7c1e54221d04375c9f9be96bce47dc2fdb237e86c9",
+      "text": "Test",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#3",
+      "source_sha256": "75986036c3cd020e9bb060d9867af806c5fd0877aa6db4c6d716db0c976403b6",
+      "text": "Track sync",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#4",
+      "source_sha256": "681b09307e342c26ab4c4759abd2b4bf08d062becf1852b2a1e01ad1b2703958",
+      "text": "Record drawing data",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#5",
+      "source_sha256": "17531dd18e0fc29b31f9a92bca92e1227f781781baa9c880e5a2d8250e350783",
+      "text": "Mic test",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#6",
+      "source_sha256": "df64121080e36e39f33d341b51facd47391e3fd0b55bf5990a5d00f615507191",
+      "text": "Previous choice",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#7",
+      "source_sha256": "0af58228c22b133c5bdd0f6445db6da234ebb2d2fa326d774ee81421630a0c3b",
+      "text": "Stage",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#8",
+      "source_sha256": "56bd2a0e92afc76023650f328640de3e68e6fb0d375e71fd05ec4b1127a99a94",
+      "text": "Castle",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#9",
+      "source_sha256": "6785638cf2ef2d03a1250ab88240093632d1d81a3e4aa33aa1f0b98393459610",
+      "text": "Factory R",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#10",
+      "source_sha256": "f2c9b8df5057819407726aff614a54a5cdda2bb8599b1930f4ea0e4243aa7db1",
+      "text": "Factory C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#11",
+      "source_sha256": "572da90f062b10ced54911a35ca8ff67db9861e8383dcb7f08faf42165e531fd",
+      "text": "Close",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#12",
+      "source_sha256": "8d1fea4126f74a1fcdfc7e8bdac9013aa725fa63acd7cd8bacacd24ac2221590",
+      "text": "Apps",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#13",
+      "source_sha256": "7f87539099d35e46cbbff032aeff266b65c09a1e2cb210489327f3969987d693",
+      "text": "Utilities",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#14",
+      "source_sha256": "8015cc760c9e4d4118e31e5be3c0679d9335c60a97346115d3f2d43ed0452d5b",
+      "text": "Effects",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#15",
+      "source_sha256": "76389aaa773041a5dc393a13ff8106c6aaf8d668b8865dcad1cc11417b3f4f6f",
+      "text": "Tools",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#16",
+      "source_sha256": "67d46702379bdb2fb7c228f2c63d639bbabce3d18f4c42915ee0ee09180a7d47",
+      "text": "DP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#17",
+      "source_sha256": "30fd12c0ea29df10f178b91c2e757567fefea6a75cfb0067a3053e22a758839b",
+      "text": "GS machine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#18",
+      "source_sha256": "1558acd74bd47ab6d90c92e9f74f00bbaa8df573abb468f4302621e3746fda26",
+      "text": "　　　　　　　　　　　　　　　　　　　　",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0163#19",
+      "source_sha256": "0b58cb0db0a4c44344fd348668b24f6627e3770f74a7923508ef2a060b40a755",
+      "text": "Grass 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#20",
+      "source_sha256": "39d31e403322a71ca771c71d47b05120f8cfbf201141523376930e5ec93462a2",
+      "text": "Grass 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#21",
+      "source_sha256": "e1f80fbe4710495b09532c5b034f280ae169396d86ea1fdd0f563476ed327f37",
+      "text": "Water 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#22",
+      "source_sha256": "b38b8a56d28ddd93ccfe3692496a77fe71be0f6629fc499a6837beaef88088c5",
+      "text": "Water 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#23",
+      "source_sha256": "37292f023d235edd96ebb2cb635a5b393241a0183af45da9f4cd367297715d14",
+      "text": "Dungeon 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#24",
+      "source_sha256": "640f1119132c929a864e562b34271456ba1e53eda2312f19b3bc8658d37f834c",
+      "text": "Dungeon 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#25",
+      "source_sha256": "4842513e2c00b17cabc4adb101e98f34294c7840befb5eef24e1660d7a124c05",
+      "text": "TR Grass 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#26",
+      "source_sha256": "69d5559bb585c555308c49e203145dcf80cccfcb380dd8533a96c32d25328adf",
+      "text": "TR Grass 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#27",
+      "source_sha256": "14f33157117bdc8d23c5902a6229112131a681198828b1578c83dbbd114345b0",
+      "text": "TR Water 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#28",
+      "source_sha256": "19e8c94abc8b98ac9c3979f1d6ad4e9959911fe4b02f86c092ebd4246072c2f3",
+      "text": "TR Water 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#29",
+      "source_sha256": "53eda417345c440d1e1cee04f5b4963b1b0b98aa1bade1e58c444817b600e64e",
+      "text": "TR Dungeon 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#30",
+      "source_sha256": "26826e9ce9046161a0d0e7e5279ff295c009dfb5115519c0f137e48f5a3229b4",
+      "text": "TR Dungeon 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#31",
+      "source_sha256": "e30c21088190175c50305d58d54ea5ea2128fdaf843ab789ad8e288613dccd1f",
+      "text": "sp Tower",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#32",
+      "source_sha256": "36aa8f91f7af66254a089e214db0435e435842ccca6f77349f2d25baf623d226",
+      "text": "sp Double",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#33",
+      "source_sha256": "a9cf8a2a63ac1daca02eb2e563521ec87963d65060f765e33e12549d200a96f2",
+      "text": "GINGA 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#34",
+      "source_sha256": "d12fb1af76f4d262962ad367d5d6b6898ab98a3e17fb16087a98e33513e5192f",
+      "text": "GINGA 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#35",
+      "source_sha256": "3d8403ce9957075c6138d7b7c531654667b9c2771410e4c6e314c44674ec1791",
+      "text": "LEGEND",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#36",
+      "source_sha256": "af43c5aad68d2856a90b3cf4eee5c50c8af8d14d4d8dfa27ea6d85734dc413be",
+      "text": "Lugia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#37",
+      "source_sha256": "d32b66cb5171efa914f0a325f5fe13513000d4b853718a218d2a4f14730dca0e",
+      "text": "GYM Falkner",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#38",
+      "source_sha256": "d469059b6d7170c731a4292fb6757d3b30b1f5a831c96667cdc499ea3017b292",
+      "text": "GYM Bugsy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#39",
+      "source_sha256": "3d2c02b69121f320e15db308f15398f012c1165943fac3ca99bc62c38d42ac88",
+      "text": "GYM Whitney",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#40",
+      "source_sha256": "e0662c6e8a7119151225960b4d91afa21afb9fb7e60094e2c52cceda5908112f",
+      "text": "GYM Morty",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#41",
+      "source_sha256": "338a382128257c2719b0dee5f1acae4e3c02ecce8f3d5d80727d0da985e6c430",
+      "text": "GYM Jasmine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#42",
+      "source_sha256": "2531b2ec8d2174c1f1c9fa03467e29b323b0caed7d12eafe1d210d41f59829f4",
+      "text": "GYM Chuck",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#43",
+      "source_sha256": "984c2bd0fe5777e60c016515afe6aff067af7895c3b9ef4fbdcfc93e4e30b8a6",
+      "text": "GYM Pryce",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#44",
+      "source_sha256": "fcebfde62202a10eba9ce46e136d57faff770d4aae827a2e4ff4b336ce6b4425",
+      "text": "GYM Clair",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#45",
+      "source_sha256": "f3259736a73a8284ee68eb022207557fbaaad6edead66d59079df74817628c4f",
+      "text": "SITEN 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#46",
+      "source_sha256": "cd4c2e9800c3db6490b4ce8c835e426818f2601e4861d4da3c9c1f9e7ca4dadf",
+      "text": "SITEN 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#47",
+      "source_sha256": "82840faba48a77d211d6ee6dc21056bbede95ae375ed80071f723c9123118503",
+      "text": "SITEN 02",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#48",
+      "source_sha256": "d418833ac010b497b10c953712f54ee915499a0db7314275b92fe403a2188eb5",
+      "text": "SITEN 03",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#49",
+      "source_sha256": "70b5f9f1982f936581014c863bfc8e6820d3d248a61124918ad75492605043fd",
+      "text": "CHANP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#50",
+      "source_sha256": "1461580a08313e25b08e4bc3e583b05a1405df1bc88cb656d19179ad06aca3c7",
+      "text": "R Grunt",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#51",
+      "source_sha256": "6589e7d9a59b780afd13d314654450a2db69024c83ac88d82f4d497c6520fe82",
+      "text": "R Petrel",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#52",
+      "source_sha256": "df4bb623a44b8e7a8a1d07ff7a63f5f16b5f3726adff02e7151627a50f6aff61",
+      "text": "R Proton",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#53",
+      "source_sha256": "75bec1483a3566c928d93b4edf010ea1aed9ca12288871ee441c6acc7fb76b1f",
+      "text": "R Archer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#54",
+      "source_sha256": "5a1ce4d29c752d3151bac13b6d823cfd51d2b64f2f6c4825c737d791af75372a",
+      "text": "R Ariana",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#55",
+      "source_sha256": "28a1a3e28eb6a787d198eaa8768ab45dee15bb5d711ce390cd22caae0a6699cc",
+      "text": "R Giovanni",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#56",
+      "source_sha256": "64b980df60ac43e56b91804cb005821dfe0495956ea8a53937c63af361fa36b6",
+      "text": "Sliding door",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#57",
+      "source_sha256": "010f6f14b6786d27c40de165ca8fcf60e88b14023abb3825baefaeeaafa4580a",
+      "text": "Past",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#58",
+      "source_sha256": "cf731a2b09a1fd0efe4fd82f84fdb58ed5b4e3ba3c248bc607ffe955b9714070",
+      "text": "Rival",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#59",
+      "source_sha256": "8d666ea98252e26fa9e2979880495a3645446f131dccfc51829d3e60c42995cb",
+      "text": "GYM Brock",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#60",
+      "source_sha256": "d813e4b3da81268c577b6534b8e101ee3fdd14b7eb89ca309cbdb87453ff70a0",
+      "text": "GYM Misty",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#61",
+      "source_sha256": "b5038de73744e66cbb047b7de724737533895d428c9606d5d916a6b6e6134d7b",
+      "text": "GYM Lt. Surge",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#62",
+      "source_sha256": "ae5a41513346271a202314f82eaa2d35e3f4332cd5580a0148e803036569b346",
+      "text": "GYM Erika",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#63",
+      "source_sha256": "7e740633e02d83a9d9abc8fd6bd1352a1501eea94976246f8793daf647df83b5",
+      "text": "GYM Janine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#64",
+      "source_sha256": "88efede9ca5f9bfd1ee023717738254ef2b363414151a6aacb7282831d4934d3",
+      "text": "GYM Sabrina",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#65",
+      "source_sha256": "dfeac5047a4a6e5f33593ac170d486ef2a3c76d1b0733cac378e15e2cb9d3c22",
+      "text": "GYM Blaine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#66",
+      "source_sha256": "3f864146e841922767d3205925c92b81f358754b64874da8c4541212f0793b6e",
+      "text": "GYM Blue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#67",
+      "source_sha256": "65c4e109de4f0aa284020599ff9d1f786a856f856157c7deb268c09646472d76",
+      "text": "Ho-Oh",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#68",
+      "source_sha256": "4525805ab36b54b8c3a01b1c766abaf743e49ae6b80be7791efdcc63a6315371",
+      "text": "Controls{NEWLINE}　Play: A　Stop: B　Quit: Y{NEWLINE}　Change BGM: Left/Right{NEWLINE}　Change variable: Up/Down{NEWLINE}Data{NEWLINE}　Syncs:{NEWLINE}　BGM no.:{NEWLINE}　Variable no.:{NEWLINE}　Variable value:{NEWLINE}　Ticks:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0163#69",
+      "source_sha256": "e233f07c3becf932fbbf91ccb86c2bcf346024b0f996e0151c9c472622515c08",
+      "text": "Notes{NEWLINE}　Records data to replay hand-drawn input{NEWLINE}　Shown in the debugger window{NEWLINE}　Copy and paste from here to here{NEWLINE}Controls{NEWLINE}　Touch to start recording{NEWLINE}　Release to stop recording{NEWLINE}　Hold L or R to keep going on release{NEWLINE}　Hold Up or X to detect triggers only{NEWLINE}　A to view the check effect{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 740,
+  "source_bank_sha256": "68bff2d9c586fb8f33fbf5cc8865fd335756effb4b399427d1a722f2cd387755",
+  "strings": [
+    {
+      "ref": "a027/0740#0",
+      "source_sha256": "31f016b0b6193b639f656ebc345728f9c563cc7d689be296362c1709e4688fbe",
+      "text": "Monica: Sou Monica, da segunda-feira.{SCROLL}Como sinal da nossa amizade, tenho um{NEWLINE}presente para você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#1",
+      "source_sha256": "d2b4301e7af39c37d11b440d4101f4431124ccb4d0cd7f7d423947b63a5fb454",
+      "text": "Monica: É um item que aumenta o poder{NEWLINE}dos golpes do tipo Voador.{SCROLL}Dê para um Pokémon pássaro segurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#2",
+      "source_sha256": "32d424eb4d0687f1981dfbb728bcf8197105ac98c6b8db35c4fea532fd7b0a99",
+      "text": "Monica: Os meus irmãos mais novos estão{NEWLINE}espalhados por aí.{SCROLL}Veja se consegue encontrar todos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#3",
+      "source_sha256": "9e2489b98a1c3d76b3b8b4d91d02e5f6644c7e47af50b5210cf088fa7b2908d6",
+      "text": "Monica: Ah, não! Hoje não é segunda.{NEWLINE}Até outro dia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#4",
+      "source_sha256": "6a0881dd44fa914a7556fae96f5d41160e4375e63089d3f6271707bc2f13ab7b",
+      "text": "Tuscany: Eu sou Tuscany,{NEWLINE}da terça-feira.{SCROLL}Queira aceitar isto como{NEWLINE}um cumprimento.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#5",
+      "source_sha256": "56cc7281fa0f8bf5c7d34682b6c0b27c7eaf0a52387819c7f6a6a25050a1a041",
+      "text": "Tuscany: Acha estranho o formato desta{NEWLINE}colher, não é?{SCROLL}É um item que fortalece os golpes do{NEWLINE}tipo Psíquico. Com certeza será útil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#6",
+      "source_sha256": "c974c68950dc0fca04be9a7d0a7c50e1712409fcafecb34194e8bebcb23c16ef",
+      "text": "Tuscany: Já conheceu Monica, a minha{NEWLINE}irmã mais velha?{SCROLL}Ou Wesley, o meu irmão mais novo?{SCROLL}Sou a segunda de sete irmãos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#7",
+      "source_sha256": "c4f61ea43425dbae4456817c078d1807728e12d0104705f1674b7efe82391200",
+      "text": "Tuscany: A terça-feira acabou antes{NEWLINE}que eu percebesse...{SCROLL}Até a próxima terça...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#8",
+      "source_sha256": "52d096c0d71bcb987cf1276c47bc57cbfce66b2ce62fdb254599a6cabe5b2fb2",
+      "text": "Wesley: Sou Wesley, da quarta-feira!{SCROLL}O nosso encontro deve ser destino.{NEWLINE}Isto é para você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#9",
+      "source_sha256": "a935fc5edd0cd3303d3c95bd8bc2a520aa43b9e1c9de3ffeca924102f294f952",
+      "text": "Wesley: Esta Faixa Preta fortalece os{NEWLINE}golpes do tipo Lutador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#10",
+      "source_sha256": "d2759519f5c57cf1adc01943665ad0f0c8374218108ccee0792ea38746e6906d",
+      "text": "Wesley: Se você me achou, é porque já{NEWLINE}conheceu as minhas irmãs mais velhas?{SCROLL}Ou foi só sorte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#11",
+      "source_sha256": "411f6ba1f25f722247386f1bbdb5a2173af7f79f47d09830a2e3aba69e231e0c",
+      "text": "Wesley: Não acredito! A quarta-feira já{NEWLINE}acabou! Volte outro dia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#12",
+      "source_sha256": "2ba93f9f2d233adfa6479dbd06dcbfe7fce5664fa872332047e608e9f55c8964",
+      "text": "Arthur: Quem é você?{SCROLL}Sou Arthur, da quinta-feira.{SCROLL}Tome, fique com isto!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#13",
+      "source_sha256": "a3962fd370738b3ebf8888314cec5ab028a5ed66e3fc3d790b787ee96d86b65f",
+      "text": "Arthur: Se você usa golpes do tipo{NEWLINE}Pedra, dê isso ao seu Pokémon.{SCROLL}Aumenta a força dos golpes do{NEWLINE}tipo Pedra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#14",
+      "source_sha256": "3557f0ab2c064c2d762aca64975da6c59cea8f7906189e079e64c42566cac106",
+      "text": "Arthur: Sou Arthur, da{NEWLINE}quinta-feira! Sou o segundo filho{CLEAR}homem de sete irmãos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#15",
+      "source_sha256": "ab0d0f9ac24f99f45e2fec356a5c424da75d53c41797e2bcf53234b250dfa6b6",
+      "text": "Arthur: Para você, o meio da semana é{NEWLINE}quarta ou quinta-feira?{SCROLL}De qualquer jeito, até a próxima quinta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#16",
+      "source_sha256": "28fb30b4fcdbd12a74c7378e1cd4695bdc23cca6e68eaa83ff0006bd64a491f8",
+      "text": "Frieda: Iuhu!{SCROLL}Sou Frieda, da sexta-feira! Prazer!{SCROLL}Tome uma Farpa Venenosa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#17",
+      "source_sha256": "aed8e5a5cdaef9b32a3587ae3ca00db3bc9ab2c97f9b94de7cb833039091246d",
+      "text": "Frieda: Dê para um Pokémon que saiba{NEWLINE}golpes do tipo Venenoso!{SCROLL}Você vai se surpreender com o tanto{NEWLINE}que esses golpes ficam fortes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#18",
+      "source_sha256": "ba043706e4cc1fea51adb88c41baa836bb199a89026b10592c24f5118a44e053",
+      "text": "Frieda: Oi, oi! Qual é o seu dia favorito?{SCROLL}Eu amo sexta-feira! Com certeza!{SCROLL}Você também acha, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#19",
+      "source_sha256": "b99110cce0a91b25a315988aecc3a439d18b2aa4158ba0083dd0977dc7fa9365",
+      "text": "Frieda: Ah, hoje não é sexta-feira?{SCROLL}Bem que todo dia podia ser sexta-feira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#20",
+      "source_sha256": "d0c696690e8c031a61df094357395688be9b56fa3fa33e8fa146919bc569043b",
+      "text": "Santos: ... ... ...{SCROLL}Sou Santos, do sábado...{SCROLL}Isto é para você...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#21",
+      "source_sha256": "3b44efe94e9ef3e9b43802a352e76fbd82b1bb7330f7a5243819737de1746618",
+      "text": "Santos: ... ... ...{SCROLL}Isto...{SCROLL}Fortalece os golpes do tipo{NEWLINE}Terrestre... Dá até susto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#22",
+      "source_sha256": "036daf3931219a6d328fbb017f75dbfa8468600ee3c8bd40d95b1aee67fe1967",
+      "text": "Santos: ... ... ...{SCROLL}Até o próximo sábado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#23",
+      "source_sha256": "fe0770136a718276cdac4c3610601130708a9725794a755051da36aaa0a1faa8",
+      "text": "Santos: Hoje é sábado... ...Não é...{SCROLL}Então, até o próximo sábado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#24",
+      "source_sha256": "c6f4ad1ca7ce14864eaa7652dbbbb6f2cdd53d286b6742183cb86ff4b1b187dc",
+      "text": "Sunny: Sou Sunny, do domingo!{SCROLL}Me pediram para dar isto se eu{NEWLINE}visse você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#25",
+      "source_sha256": "15c74e8d56be7a3f4e08f954b1a167d013effa0f4d780f8bf7b34863478ec44a",
+      "text": "Sunny: Essa coisa aí...{SCROLL}Hã...{SCROLL}...O que era mesmo...{SCROLL}... ... ...{SCROLL}Ah! Lembrei!{SCROLL}É para dar a um Pokémon que saiba{NEWLINE}golpes do tipo Elétrico.{SCROLL}A minha irmã Monica disse que fortalece{NEWLINE}os golpes do tipo Elétrico!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#26",
+      "source_sha256": "ffb43a5822705e121087993a02f5da2fa8bb9554115638c9bc3f3535bfa8bbbf",
+      "text": "Sunny: A Monica, a Tuscany, o Wesley, o{NEWLINE}Arthur, a Frieda e o Santos!{SCROLL}Eu sou o caçula!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#27",
+      "source_sha256": "ff367a86aecdae725c434f7b929f564e3b2df8ddfa704721b79031fbc33d2905",
+      "text": "Sunny: Hã? Hoje não é domingo?{NEWLINE}Hum... Esqueci!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#28",
+      "source_sha256": "1828194ed6d8e559b727c0d8dbd8a7e72fc2c5e94070c95a4ac941f2fe47c812",
+      "text": "Monica: Nossa, foi você quem achou{NEWLINE}todos os meus irmãos, né!{SCROLL}Agora temos uma amizade de verdade!{SCROLL}Como sinal dela, tome esta Fita Alerta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#29",
+      "source_sha256": "9094534b59911a7b4d1ff8649a59e4f18149397f8408bd05cb344bbe470a1c3b",
+      "text": "Monica: Essa Fita Alerta ficou ótima no{NEWLINE}seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#30",
+      "source_sha256": "e788acf139505644d7855481220a743e128845495346bff0e40db3eff1e32ade",
+      "text": "{VAR:0100:0} ganhou a Fita Alerta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#31",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#32",
+      "source_sha256": "500724aeab50fe054407f719c7452bd14c702e3b570fa6bbb579fa96545ebce8",
+      "text": "Tuscany: Ora, foi você quem encontrou{NEWLINE}todos os meus irmãos, não foi?{SCROLL}Agora temos uma amizade verdadeira.{SCROLL}Como sinal dela, dou a você esta{NEWLINE}Fita Choque!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#33",
+      "source_sha256": "80b4255b6d5e7daf49b766723302a7902383e21e8e92248d01e0bba21ea083b2",
+      "text": "Tuscany: Essa Fita Choque ficou ótima{NEWLINE}no seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#34",
+      "source_sha256": "9a851452ecf1dcdacd21c2333782f4b841eb4da5a24f26931fd9db6631258a0d",
+      "text": "{VAR:0100:0} ganhou a Fita Choque!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#35",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#36",
+      "source_sha256": "6bbad5c7c1aa99fb350f6f470b8e55f85fd5007b8766a202c1e254c753f92b5a",
+      "text": "Wesley: Uuuh! Foi você quem achou todos{NEWLINE}os meus irmãos, né!{SCROLL}Agora temos uma amizade de verdade!{SCROLL}Como sinal dela, tome esta{NEWLINE}Fita Tristeza!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#37",
+      "source_sha256": "80273edbd3deac3ce3290dc3e72905565a6c14463ed05c8d5a07180bf7070a8b",
+      "text": "Wesley: Essa Fita Tristeza ficou ótima{NEWLINE}no seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#38",
+      "source_sha256": "b77dedba5d5b57b73d210fd19ccf746adc06f0663c0f25352e74a774654ad11a",
+      "text": "{VAR:0100:0} ganhou a Fita Tristeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#39",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#40",
+      "source_sha256": "56fcdb63e5922010af82e5a37f7adece7f7d00fc607f022844eb092d8620a099",
+      "text": "Arthur: Ah! Você achou todos os meus{NEWLINE}irmãos, né!{SCROLL}Agora temos uma amizade de verdade!{SCROLL}Como sinal dela, tome esta{NEWLINE}Fita Descuido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#41",
+      "source_sha256": "4987dd7e9ab529478f4e9fbcca5dff5ffa2b0518c23d9bb901e82bee82b4729a",
+      "text": "Arthur: Essa Fita Descuido ficou ótima{NEWLINE}no seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#42",
+      "source_sha256": "7a2e95e1c0baaa435dc6719ff86ca3bc4cd5fddcde4b1b8254729226b0206a44",
+      "text": "{VAR:0100:0} ganhou a Fita Descuido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#43",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#44",
+      "source_sha256": "f27092db618849c0a7c7bf580abdd26c8a2278b7bcd540d198c6808b98f204a8",
+      "text": "Frieda: Iuhu! Foi você quem achou todos{NEWLINE}os meus irmãos, né!{SCROLL}Agora temos uma amizade de verdade!{SCROLL}Como sinal dela, tome esta{NEWLINE}Fita Descanso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#45",
+      "source_sha256": "d0cefe67bfbcbc05c0ee0c5fe73304f11ee4f04afa528f8ad9d3e827da2f39f1",
+      "text": "Frieda: Essa Fita Descanso ficou ótima{NEWLINE}no seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#46",
+      "source_sha256": "c6e57bc6025fb381af56ba63c684ab430dbd66f17dd358c6bfd5dbe584832957",
+      "text": "{VAR:0100:0} ganhou a Fita Descanso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#47",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#48",
+      "source_sha256": "3d47da5cd28ecca36e1b97bfe687162e8040b67fcde288640ef64a9493b92577",
+      "text": "Santos: ... ... ... Você achou todos os{NEWLINE}meus irmãos...{SCROLL}Já temos... uma amizade.{SCROLL}Como sinal dela... tome esta{NEWLINE}Fita Soneca.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#49",
+      "source_sha256": "b1f7bd73045ae7363ccd6b0628d22894e9524e84624e3e2e4bdf2625982c9aae",
+      "text": "Santos: Essa Fita Soneca ficou boa no{NEWLINE}seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#50",
+      "source_sha256": "781fd0bd4f0c010f36c1a2c3094c52c5e85b4e31deef8bcf5e5a2b9d5801ee98",
+      "text": "{VAR:0100:0} ganhou a Fita Soneca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#51",
+      "source_sha256": "549ead60a9a1d682af72d36f76a339abc5b55a85dca70a7456c891fdc8025d82",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#52",
+      "source_sha256": "98f729280a280ab5111e1a466e654a5b86fe389b1b439842a5d1e1a77af0a6a7",
+      "text": "Sunny: Ah! Foi você quem achou todos os{NEWLINE}meus irmãos!{SCROLL}Agora a nossa amizade é bem grande!{SCROLL}Como sinal dela, tome esta Fita Sorriso.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#53",
+      "source_sha256": "409dc14ddfa1a799974fddad56f00fe7b0f58c37199a823a452d44d7f239e4de",
+      "text": "Sunny: Essa Fita Sorriso ficou ótima no{NEWLINE}seu Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#54",
+      "source_sha256": "8f706646d98f1f24ff1f0dab91a4888fc9c90379422bf4ec1c9185402d22cf7c",
+      "text": "{VAR:0100:0} ganhou a Fita Sorriso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0740#55",
+      "source_sha256": "12191cc41e77f77de2a87d8d18bd082b444d812f450e81e846475b6c1da9a2c5",
+      "text": "Você só pode ganhar uma fita{NEWLINE}por semana...{SCROLL}Se quiser outra, venha me procurar na{NEWLINE}semana que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

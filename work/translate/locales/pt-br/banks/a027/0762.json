@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 762,
+  "source_bank_sha256": "a2fc85baee75aa35201a925f013e2619e3256989aad463f789a2be4158d88aa1",
+  "strings": [
+    {
+      "ref": "a027/0762#0",
+      "source_sha256": "92b4763f15d6768caa06fed3f14b8dda0cf35ce324ec7af21b9f2f4edcbe522b",
+      "text": "Digite o número da Sala de{NEWLINE}Batalha. (01{VAR:FF02:1,0}-{VAR:0133:0}) {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#1",
+      "source_sha256": "6f9da771051ba9aab839f0960895e0eeaaeb4f4433e10ad8b881af3f75c794b6",
+      "text": "Recebendo dados do Nível {VAR:0133:1},{NEWLINE}Sala {VAR:0134:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#2",
+      "source_sha256": "106eba48ed715c62223c0794151eb69023f6fa26c9c24d6344ad323eebcd69d1",
+      "text": "Não é possível desafiar essa Sala de{NEWLINE}Batalha até a próxima atualização.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#3",
+      "source_sha256": "121e597fca4bb828d6348f6a59ea8a9748d96a468f8cfa50ba7c902f55402fd1",
+      "text": "Os dados foram recebidos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#4",
+      "source_sha256": "ddcd0073f2488462bc6db630e44be7da2892b284e6a62e304deeb2621a83aeff",
+      "text": "Cancelar o desafio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#5",
+      "source_sha256": "f6cf68e71051a39f1265a23e70ba4d89b4c021d39686a8c5301ea51a70292a07",
+      "text": "Digite o Nível da Sala de{NEWLINE}Batalha (01-10).{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#6",
+      "source_sha256": "ea6df227a3543753e8eadb12d0f8666bf1e43221812ff579a6950158ae674af8",
+      "text": "Digite o número da Sala de{NEWLINE}Batalha. (01{VAR:FF02:1,0}-{VAR:0133:0}) {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#7",
+      "source_sha256": "29bb05ab43185f8179f3e66556aefe54c6b98922b9a2b32fc6c66be89fdfd3a1",
+      "text": "Enviando os dados do seu recorde...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#8",
+      "source_sha256": "293ac82bf060399932ef508a7339d1694758f4289fb6a8210d2271106ef1b38e",
+      "text": "Os seus dados foram enviados.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#9",
+      "source_sha256": "2403359492141cbec0a4627090678086569d8cc89a45a7a2c321124d7e1d7d7e",
+      "text": "Quer cancelar o download dos dados?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#10",
+      "source_sha256": "0b3d92e6adfa658ed05f2aa6652dc18fae78b7ce55e3a5782eddee40dc1fd579",
+      "text": "Digite o número da Sala de{NEWLINE}Batalha. (001{VAR:FF02:1,0}-{VAR:0134:0}) {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#11",
+      "source_sha256": "0b3d92e6adfa658ed05f2aa6652dc18fae78b7ce55e3a5782eddee40dc1fd579",
+      "text": "Digite o número da Sala de{NEWLINE}Batalha. (001{VAR:FF02:1,0}-{VAR:0134:0}) {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#12",
+      "source_sha256": "1fae7b56acc1f63d473c14ae1c2db440efd26d343e7f57a22f15b1735e5013dc",
+      "text": "Conexão Nintendo Wi-Fi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#13",
+      "source_sha256": "249834d561322e2ac99d31ee5cac7dda19157c7b106e20b20d44d17ba875e82d",
+      "text": "A Torre de Batalha Wi-Fi está em{NEWLINE}manutenção. Tente de novo mais tarde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#14",
+      "source_sha256": "661faf3c55da41cdefab5741a2a817a7ff82b9df7e3490dd60601f25624ec433",
+      "text": "O servidor da Torre de Batalha Wi-Fi{NEWLINE}está ocupado.{SCROLL}Tente de novo mais tarde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#15",
+      "source_sha256": "88f2513907ff780ca886cb8d0f6f52c20c428559479076d6c887ff9300838fea",
+      "text": "Não foi possível conectar à Torre de{NEWLINE}Batalha Wi-Fi.{SCROLL}Voltando à recepção.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#16",
+      "source_sha256": "5eb4f5f3279ea4258bd521a5a935c8b7ddb27f882d12e291d211e9ed1ead6916",
+      "text": "Você foi desconectado da Torre de{NEWLINE}Batalha Wi-Fi.{SCROLL}Voltando à recepção.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#17",
+      "source_sha256": "4195577851d55e15c2a83fcc20110dd5921b75a46c0d780c42ca418968eada8b",
+      "text": "Esse número não pode ser usado na{NEWLINE}Torre de Batalha Wi-Fi.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#18",
+      "source_sha256": "a5dfd446d58de4d9597ac1c0ea88d0369e2cca46aa7ef6c1f39ec68d56d45eb9",
+      "text": "Desconectando da Conexão{NEWLINE}Nintendo Wi-Fi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#19",
+      "source_sha256": "a5dfd446d58de4d9597ac1c0ea88d0369e2cca46aa7ef6c1f39ec68d56d45eb9",
+      "text": "A Conexão Nintendo Wi-Fi foi encerrada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#20",
+      "source_sha256": "8aeef876587ad19a95d56f08fb48379487be4499cc511d127e8ce2490de64ee1",
+      "text": "{VAR:0205}Voltar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#21",
+      "source_sha256": "5a5868cfe712baae698acad0e987f167b4524c9e68dad9a728b10e6a0ffbfe5b",
+      "text": "{VAR:0205}Confirmar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0762#22",
+      "source_sha256": "74ff2aede63d2759cbf802272faff3281ccec7b8c03f21f966cdfb2b04b9564b",
+      "text": "{VAR:0205}Sair",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

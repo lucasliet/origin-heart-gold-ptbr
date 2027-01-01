@@ -1,0 +1,1161 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 110,
+  "source_bank_sha256": "4a01df2be283ae4ecfc21f731669a1bf56c2cac62044d1bf13df1a3351b86a6c",
+  "strings": [
+    {
+      "ref": "a027/0110#0",
+      "source_sha256": "4a33b667346d6db07c9fac8ecfc042291cd838f3b72728b336f27442ee11bd67",
+      "text": "Ei! Achei alguém invadindo a base!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#1",
+      "source_sha256": "565bbf828c06d20e1037d9cc320abdf5ab31cc0c8fb60f5bb32f4b33c2c85ce7",
+      "text": "Não deixem escapar! Todos juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#2",
+      "source_sha256": "c0b059e0ffb702a422a56ab9df56da3c8eced82888d024124befc9a4383319ac",
+      "text": "Os olhos da estátua de Persian brilham{NEWLINE}em vermelho...!{SCROLL}Parece que alguém está observando de{NEWLINE}algum lugar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#3",
+      "source_sha256": "c52f25e6709bab0e5493b2970806ca73e2556b454c81c4f49eaecac257da45eb",
+      "text": "É uma estátua de Persian... Os olhos{NEWLINE}brilham em azul...{SCROLL}A sensação de ser alvo de um{NEWLINE}olhar sumiu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#4",
+      "source_sha256": "b240ab8a092c54acdad7d169daf4f21fb7fd60da71be55b307077dec48ab7985",
+      "text": "Os olhos da estátua de Persian pararam{NEWLINE}de brilhar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#5",
+      "source_sha256": "65e2eecb1a01924d7894bd9222b83e8491a7e5f3be122a1ec5ce724c3eba83c5",
+      "text": "Um botão secreto!{SCROLL}Uma luz vermelha está piscando.{NEWLINE}Quer apertá-lo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#6",
+      "source_sha256": "c2b47d5363daf0c5b416b75b2dc03da760154536b55ed47f17892eb8e6f80fd9",
+      "text": "Um botão secreto!{SCROLL}Uma luz azul está piscando.{NEWLINE}Quer apertá-lo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#7",
+      "source_sha256": "ef335ca091643fa149d3b5e52736e25cf78cda79a00bd08ebf7912ac8c7b8798",
+      "text": "...Clique!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#8",
+      "source_sha256": "0990df97654f146105d9a4d62f72a312dc9e3a45b5b42ffc48d386b07e0bd73a",
+      "text": "A luz do botão secreto se apagou...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#9",
+      "source_sha256": "dda804cffac8f0c2bfdbdc203388ccd91d10b9363762e0d4cf7691b1aa667729",
+      "text": "O sistema de vigilância foi desligado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#10",
+      "source_sha256": "ff046e0eb9c5c57e9173dd6ad262681e49db1116664565fa67e495b32fa2f8a2",
+      "text": "O sistema de vigilância foi ligado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#11",
+      "source_sha256": "7f570dd4b0e88c116b933256d054c7b6a6f4c16a05b8a1e7268540b378e1d109",
+      "text": "Green: Venusaur, Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#12",
+      "source_sha256": "9426911d2ee89a75d91c34babbf11ba1273beb455b5aa9dba2149680d90eb243",
+      "text": "Red: Venusaur, Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#13",
+      "source_sha256": "c636ae0226b615b3219c598a1ca3681aa84aa308ee685b4323c43978d9400d32",
+      "text": "Venusaur: Veee-nu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#14",
+      "source_sha256": "a088899c1dd4e5f1570e082e35895ffc8428ad6fdbdd9478908b4880c52a74f1",
+      "text": "Droga, estão levando a melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#15",
+      "source_sha256": "4258bdf6fa54629b45c7136603befd38bcc50c9cae26483b73591f01257a6735",
+      "text": "Mais alguém querendo morrer? Pois vou{NEWLINE}acabar com a sua raça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#16",
+      "source_sha256": "99edf115a48e3bc37309535618d4e685357578afee644d3224a50dc964a5a281",
+      "text": "V-v-você... Você não é {VAR:0103:0}, do{NEWLINE}título de Campeão da Liga?! Agora a{CLEAR}coisa ficou feia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#17",
+      "source_sha256": "88904d3a6ab941e4ab4d3bbf10f4de13d896717061b3bd95ca037ac6c82efbf4",
+      "text": "Ah! Nem os Pokémon dopados{NEWLINE}conseguem vencer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#18",
+      "source_sha256": "178954f4f2590d76e77f326ee136a00ee2f6a73daae956b68a8f51167d40bcfc",
+      "text": "Silver: Feraligatr, acerte-o com{NEWLINE}Aqua Cauda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#19",
+      "source_sha256": "8435f4d1674ddacdfdb6994ab206b9b73ef0c5427652a944b362e3339d19ee4b",
+      "text": "Feraligatr: Feee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#20",
+      "source_sha256": "04e290e24d8fa011cf8bc29d0654c9d14225aa21c0a2f9143b7bdbf02ba7e707",
+      "text": "Por quê, Mestre Silver? Por que o{NEWLINE}senhor está ajudando gente de fora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#21",
+      "source_sha256": "52e49b3ab52e07b45e51fe76e392d84ba8fbaa5d01cfe1cc6949b1dac2985fd4",
+      "text": "Não dá, a diferença de força é grande{NEWLINE}demais. Recuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#22",
+      "source_sha256": "bde0379b0249e0a1ab79878a0bf85de79aaf4313a99407272a48f7c104274a4c",
+      "text": "Green: A segurança da Equipe Rocket{NEWLINE}continua rígida. Mesmo com a gente{CLEAR}invadindo de repente, eles mandaram{CLEAR}gente para defender na mesma hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#23",
+      "source_sha256": "9bb781f1b2923b264e061f2d36699653e736b08ea2e98f72c0b64e5d6eb290f5",
+      "text": "Red: A segurança da Equipe Rocket{NEWLINE}continua rígida. Mesmo com a gente{CLEAR}invadindo de repente, eles mandaram{CLEAR}gente para defender na mesma hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#24",
+      "source_sha256": "c218a57cacd056627347325aa266d8745fc9d57d53522e3fa3244b50749fbecd",
+      "text": "Silver: A Equipe Rocket não passa de um{NEWLINE}bando qualquer. Não há o que temer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#25",
+      "source_sha256": "24ca02b2bfed3cf2fbbe1c85fc2bc767f5445c1ec14498123ef83e19965b4f8b",
+      "text": "{VAR:0103:0}: Green, Silver! O Sr. Lance, o{NEWLINE}Pryce e mais uns amigos estão na saída{CLEAR}da loja da Cidade de Mahogany.{SCROLL}Primeiro, vamos achar um jeito de{NEWLINE}abri-la para eles entrarem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#26",
+      "source_sha256": "4cd41b73ffe94d8e6810badc8ade9136b7fa2c79f97a115dc9d667112dfefc94",
+      "text": "{VAR:0103:0}: Red, Silver! O Sr. Lance, o{NEWLINE}Pryce e mais uns amigos estão na saída{CLEAR}da loja da Cidade de Mahogany.{SCROLL}Primeiro, vamos achar um jeito de{NEWLINE}abri-la para eles entrarem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#27",
+      "source_sha256": "e16e77c7e6514ae3f33a3634d0c11002c2ebdb3850ea5b7f30776e3e307b6edf",
+      "text": "Green: Oh? Então os seus “amigos”{NEWLINE}são até da Elite dos Quatro e Líder{CLEAR}de Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#28",
+      "source_sha256": "19af26c2109ade6d8d641c14e0b468ac3ef5b90e35c690cc382dbe214e9cffe9",
+      "text": "Red: Então os seus “amigos” são até da{NEWLINE}Elite dos Quatro e Líder de Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#29",
+      "source_sha256": "3df31272261614c57e20a0f27eb669bdad2db52b38c09080f82183f1d1ec760f",
+      "text": "Silver: Para derrotar a Equipe Rocket,{NEWLINE}eu me basto. Não preciso da ajuda de{CLEAR}Campeão nem de Elite dos Quatro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#30",
+      "source_sha256": "b751b73b029251bba5e1898a379790f155739a763741bc4d62adbc7261bb14c0",
+      "text": "Green: Este garoto continua obcecado{NEWLINE}em superar o pai com a própria força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#31",
+      "source_sha256": "60585efd9129ccd59af6ee21d4269d4369d8cebff8ff6e26b88d922338cf875d",
+      "text": "Red: Este garoto continua obcecado em{NEWLINE}superar o pai com a própria força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#32",
+      "source_sha256": "aa16e06e12024c7d3c764e2f18e76095ad411cd7618eeb8579c648477ea04ab2",
+      "text": "Perdi, assim? Que sensação horrível.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#33",
+      "source_sha256": "0b84033bbee4044755785fa611d014d75dc8675550229d0f879eea8e5bc59be7",
+      "text": "Sendo assim, vamos recuar por ora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#34",
+      "source_sha256": "25a2e2e75dca08e9751637aa0f6b606fec49a22ec984a3ea7268356e5f921de7",
+      "text": "Green: {VAR:0103:0}, hoje você e o Sr. Lance{NEWLINE}estão aqui, e a gente está ajudando.{CLEAR}Talvez dê para acabar de vez com a{CLEAR}Equipe Rocket.{SCROLL}Vamos dar o máximo juntos por{NEWLINE}esse objetivo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#35",
+      "source_sha256": "545ff92f1ef10550e706b8950bc5ab4b306b75fbf512a5a9ea47ded63a91562c",
+      "text": "Red: {VAR:0103:0}, hoje você e o Sr. Lance{NEWLINE}estão aqui, e a gente está ajudando.{CLEAR}Talvez dê para acabar de vez com a{CLEAR}Equipe Rocket.{SCROLL}Vamos dar o máximo juntos por{NEWLINE}esse objetivo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#36",
+      "source_sha256": "95e4012bf31f74f46802dc39e76be5c7cb9a7d9764be74a43531e1ac637a973c",
+      "text": "Guardas!!! Cadê os guardas?!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#37",
+      "source_sha256": "04e786cbee269ca70420ed4dc17681882f2dc92c70c1b189cddd0f37711382a6",
+      "text": "Green: A entrada desta base é bem{NEWLINE}escondida, sim. Mas entrar não foi{CLEAR}nada difícil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#38",
+      "source_sha256": "ac5ace2ee57c020fe0ce49380742a74ac3d1448470136400442f7c3056b4417d",
+      "text": "Red: A entrada desta base é bem{NEWLINE}escondida, sim. Mas entrar não foi{CLEAR}nada difícil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#39",
+      "source_sha256": "1a83f43940fa6d59ec80b0dbfa5ed8c624ef4490c3744d64cb508e1ceac1c333",
+      "text": "Green: Já derrotamos todos os guardas{NEWLINE}lá na frente. Ninguém vem ajudar você.{SCROLL}Green: Esse PC na sua frente parece{NEWLINE}um painel de controle. Dá para abrir{CLEAR}com ele as passagens fechadas da{CLEAR}base, não dá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#40",
+      "source_sha256": "9da25dcedfcec37f1c672d173ca7d283c82a4e5ef250f6a2b98624dec1b944a6",
+      "text": "Red: Já derrotamos todos os guardas lá{NEWLINE}na frente. Ninguém vem ajudar você.{SCROLL}Red: Esse PC na sua frente parece um{NEWLINE}painel de controle. Dá para abrir com{CLEAR}ele as passagens fechadas da base,{CLEAR}não dá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#41",
+      "source_sha256": "24f6ddf443b1411a8e756e0e8d69fde24190e92b0dfaff6661a592fac15f4b33",
+      "text": "Vocês são da Liga Pokémon, não são?{NEWLINE}Se eu não obedecer a vocês, no máximo{CLEAR}vou preso.{SCROLL}Mas, se eu abrir as passagens sem ordem{NEWLINE}do Mestre Archer, ele me mata.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#42",
+      "source_sha256": "8be68616265e0e7e1cccc5290db79fd6728cae11b9f5af7b3479829dfacb0bcd",
+      "text": "Green: Se não quer beber, faça o que a{NEWLINE}gente diz e abra todas as passagens{CLEAR}fechadas deste andar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#43",
+      "source_sha256": "0f48a2c2946cf5f15e04d1bf1394bbc01acf66c07ef5732b37d4707c553eafa2",
+      "text": "Red: Se não quer beber, faça o que a{NEWLINE}gente diz e abra todas as passagens{CLEAR}fechadas deste andar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#44",
+      "source_sha256": "ffadc733912dc370571ca8463fd35557ebe541ac226924777256442ada137de1",
+      "text": "Urgh... Chega. Só de ouvir já me dá{NEWLINE}vontade de vomitar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#45",
+      "source_sha256": "7bf2c64a0bfad137ba187c09c95dd9e835dd68b8ef79cdf2b0e5c6d8de6e0e20",
+      "text": "Ei, você aí é {VAR:0103:0}, do título de{NEWLINE}Campeão da Liga, não é?! Querem me{CLEAR}torturar e fazer justiça com as{CLEAR}próprias mãos! Não vai fazer nada?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#46",
+      "source_sha256": "35ed29fcb98107bd137097fd8b99e1674bdfa35b5b70504b39fea11f90d7e964",
+      "text": "{VAR:0103:0}: Hã...? Hmm...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#47",
+      "source_sha256": "9d84e9aec12a02aec7694e615044525f4b99d4ebdcd593ed3388869919e9c7c7",
+      "text": "{VAR:0103:0}: Hã? O que você disse? Com as{NEWLINE}passagens fechadas, não dá para ouvir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#48",
+      "source_sha256": "f9c6ab9777bf270a170e324a8fe5142f6bcd89392885395755a53b3ab8af5843",
+      "text": "Green: Ai, ai, o nosso Campeão da{NEWLINE}Liga parece meio ruim de ouvido. Só{CLEAR}se você abrir as passagens é que ele{CLEAR}vai escutar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#49",
+      "source_sha256": "84bb4b93540b452ef908b1909ce728f8afe167fcabd9c4a54a461cae54eb6af3",
+      "text": "Red: Como pode ver, a nossa Campeã{NEWLINE}da Liga parece meio ruim de ouvido. Só{CLEAR}se você abrir as passagens é que ela{CLEAR}vai escutar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#50",
+      "source_sha256": "bb577ac6c183800a25db097e5d43aaf587bb1e5eeb1de37ad5b9a74968c38d0c",
+      "text": "Vocês são todos farinha do mesmo saco,{NEWLINE}usando violência para impor a lei! São{CLEAR}piores que a Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#51",
+      "source_sha256": "a22f0a0c6bacf5c6b5ad8e7a2e625a9950e26311c1a8a0a0fc160bb637863eca",
+      "text": "Green: Pare de ficar pensando na Equipe{NEWLINE}Rocket. Estamos dando uma chance,{CLEAR}então trate logo de se redimir.{SCROLL}Quando a gente prender o Archer e os{NEWLINE}outros Executivos, ninguém mais vai{CLEAR}machucar você. Não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#52",
+      "source_sha256": "77ca334d0e395f2dd1bdcf28c3a12316e564a73f430368cb53db2d865456cdf2",
+      "text": "Red: Pare de ficar pensando na Equipe{NEWLINE}Rocket. Estamos dando uma chance,{CLEAR}então trate logo de se redimir.{SCROLL}Quando a gente prender o Archer e os{NEWLINE}outros Executivos, ninguém mais vai{CLEAR}machucar você. Não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#53",
+      "source_sha256": "86e37279b7566a3ca9023fa6d1a9d5a3e57488854f524798fb13c9673fd90b0a",
+      "text": "Bem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#54",
+      "source_sha256": "05d3e634e6033c28c2ab86af70a29e3959d9f91a7e8083fff2cdf39162dec90d",
+      "text": "Está bem. Vou abrir todas{NEWLINE}as passagens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#55",
+      "source_sha256": "2696120abbdfb55538f5704a9bb02ce997fa3212232579a52ec35a52e41fbe95",
+      "text": "Primeiro ele confere rosto, digitais,{NEWLINE}veias do dedo e íris...{SCROLL}Depois, digito a senha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#56",
+      "source_sha256": "7c9aef2aa876423f4ee9141a9a38db846998ad60aa223e1d4d9f5f62ed7837be",
+      "text": "Certo, entrei no sistema. Agora vou{NEWLINE}destravar todas as passagens...{SCROLL}É bom vocês derrotarem a Equipe{NEWLINE}Rocket. Se perderem, estou frito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#57",
+      "source_sha256": "b7b6c817210dbddf4a4fb34862555c8142b13e19b6492a231cb59c12fa41e4f5",
+      "text": "Green: Com esse PC na sua frente dá{NEWLINE}para abrir as passagens fechadas,{CLEAR}não dá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#58",
+      "source_sha256": "e27ca87161cad63b200bee7cb2270cbbe94d671151163debe1b0028e1da5b046",
+      "text": "Red: Com esse PC na sua frente dá para{NEWLINE}abrir as passagens fechadas, não dá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#59",
+      "source_sha256": "48093566f9dcdaea6366d0851d6e293e47e46da6cb04662b2b14149d6bb1a672",
+      "text": "E se der? Este PC verifica a{NEWLINE}identidade. Fora eu, ninguém entra no{CLEAR}sistema de controle.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#60",
+      "source_sha256": "d90bf3f9e40b849dfd099fa90fc7627cf8495276cabd278a5671cc64c6bb6fa2",
+      "text": "Quem são vocês? Como chegaram aqui?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#61",
+      "source_sha256": "abbf0ff5d36e9f10ac2e0a37e8e7ddbac72b6832065faac4c73257807ebb3552",
+      "text": "Green: Os nossos amigos cercaram este{NEWLINE}lugar. É melhor não resistir e{CLEAR}cooperar direitinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#62",
+      "source_sha256": "83c486153dd278018d9ce27528c5d309277b8ff09d812c0e72ffd8cc77425e06",
+      "text": "Red: Os nossos amigos cercaram este{NEWLINE}lugar. É melhor não resistir e{CLEAR}cooperar direitinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#63",
+      "source_sha256": "bd2305a00d8a616b8def99dd13cf3365be40bf9ef0da39e2e5481c94cdd47146",
+      "text": "Silver: Quem tem o título da Liga ali,{NEWLINE}{VAR:0103:0}, é mesmo da Liga Pokémon. Mas{CLEAR}eu não sou.{SCROLL}Então não vou perder tempo com leis nem{NEWLINE}regras. Se não fizer o que a mana Green{CLEAR}diz, vai beber lodo de Muk!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#64",
+      "source_sha256": "4bc49ac89bee95d7868e28d7fb2b4110f812a9701152cbe263f157662ed54a8e",
+      "text": "Silver: Quem tem o título da Liga ali,{NEWLINE}{VAR:0103:0}, é mesmo da Liga Pokémon. Mas{CLEAR}eu não sou.{SCROLL}Então não vou perder tempo com leis nem{NEWLINE}regras. Se não fizer o que o Red diz, vai{CLEAR}beber lodo de Muk!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#65",
+      "source_sha256": "77248a482155b8e393986e2dbdcf53dc42564d11e1361a03d196f3a3233b5fb2",
+      "text": "V-você é o Mestre Silver?! Por que{NEWLINE}está com essa gente? O que está{CLEAR}acontecendo aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#66",
+      "source_sha256": "91f0efe892a5ae209f9b15cfa6e1f83d83ac9bbb8c519abb75687ac44c6a4a80",
+      "text": "Green: Para falar a verdade, quando{NEWLINE}era pequena, aprendi uma receita no{CLEAR}campo de treinamento: lodo de Muk com{CLEAR}pólen de Gloom. Que tal uma xícara{CLEAR}bem quentinha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#67",
+      "source_sha256": "d32d5735d481de3b3c958a81ac715a624ea9a52061a97e585362184edfe0abb5",
+      "text": "Red: Para falar a verdade, quando{NEWLINE}era pequeno, aprendi uma receita no{CLEAR}campo de treinamento: lodo de Muk com{CLEAR}pólen de Gloom. Se quiser, preparo{CLEAR}uma xícara.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#68",
+      "source_sha256": "5c677ed736c1bfc073609327f3e0eb0d7a26482b6174570e1d015a534d78d5a1",
+      "text": "O quê?! Como é que a passagem abriu?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#69",
+      "source_sha256": "43059f933f41eed24c8a8662b89c63b23c166f9621a43b0a6f4a81cc32712908",
+      "text": "Lance: Então a sua loja tem mesmo uma{NEWLINE}passagem secreta. A prova é{CLEAR}irrefutável. Agora confesse logo qual é{CLEAR}a sua ligação com a Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#70",
+      "source_sha256": "f39e092950dae0b887a2092c40217d69b53cc5345e2a795b5da2ca7f945c9f52",
+      "text": "N-não, e-eu não sei de nada! Como é que{NEWLINE}uma passagem apareceu assim na loja?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#71",
+      "source_sha256": "c04277cffa1daf08aebb973f52d0efdc12f02380aa4507432a88220d1cc39f07",
+      "text": "Lance: Que teimosia. Dragonite, dê um{NEWLINE}aviso a ele com Avanço Dragão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#72",
+      "source_sha256": "cff5b12f2fa0f4d5670c887c989fdee95076426bf102c34a3e7486e908e50147",
+      "text": "Dragonite: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#73",
+      "source_sha256": "2aec86e146153b684cdac96fc5ea392a2bf4869a3b7b225d9026956062680484",
+      "text": "N-n-não! Vamos conversar! Não precisa{NEWLINE}partir para a violência!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#74",
+      "source_sha256": "b6d9f560bcbb1ac4e186daff0c744c5325bfc8b1093a698335e7c2d16eb23b0e",
+      "text": "Lance: Então fale desta passagem{NEWLINE}secreta. Aqueles três vestidos de{CLEAR}pesquisador desceram por aqui?{SCROLL}É a base da Equipe Rocket lá embaixo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#75",
+      "source_sha256": "5ce603a9795bbfe9ae95bfdf010e5a9a99a210ba228df5021436bcde00c5dd07",
+      "text": "É-é, sim. Lá embaixo fica a base secreta{NEWLINE}da Equipe Rocket. Eles nos ameaçaram e{CLEAR}subornaram para vigiar a porta.{SCROLL}Mas o que a Equipe Rocket faz não tem{NEWLINE}mesmo nada a ver com a gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#76",
+      "source_sha256": "017659f3ea41a726bfc19de06a911e686b536b52ad99b0546bb12cfb4f1157c7",
+      "text": "Lance: Nada a ver com vocês? Que{NEWLINE}desculpa esfarrapada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#77",
+      "source_sha256": "1a8f8d4591c7c6c0e9b7c784f4c4a6f2753f9e89d5797e4a53bb8f9902fef71d",
+      "text": "Lance: Sr. Pryce, Gold, Crystal, vocês{NEWLINE}ouviram. A base secreta da Equipe{CLEAR}Rocket fica aqui embaixo.{SCROLL}{VAR:0103:0} não está aqui agora, mas a{NEWLINE}passagem pode se fechar de novo. Temos{CLEAR}que aproveitar a chance e entrar na{CLEAR}base já.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#78",
+      "source_sha256": "c93e708ae83e633589cf93d59008e30f6fcf3aa18341397e51e29023995ec599",
+      "text": "Pryce: Uma chance perdida não volta{NEWLINE}mais. Em frente, então!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#79",
+      "source_sha256": "f82c9abdca9812c6a863f474d5d6d02f248342c8149bc1d81da6fbd54e8eba90",
+      "text": "Gold: Isso. Mesmo sem o meu ídolo{NEWLINE}aqui, a Equipe Rocket não é páreo{CLEAR}para a gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#80",
+      "source_sha256": "abb3e10e62b5bb239284b85bf63eb1ff0c257fa863a63decb635b8fcda5b5802",
+      "text": "Crystal: Já que sabemos que esta é a{NEWLINE}base da Equipe Rocket, não há por{CLEAR}que hesitar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#81",
+      "source_sha256": "8c342c7e326ce471908d27944d38ec5f22ed77d42b3016cb4751b03e3fa886c1",
+      "text": "Lance: Saia do caminho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#82",
+      "source_sha256": "22c56874b78dc82b83c2178836fae0d566d3758a7efda96fed3964581481bb5d",
+      "text": "{VAR:0103:0}: Sr. Lance!{NEWLINE}Lance: {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#83",
+      "source_sha256": "1ab5e49ce9ad753b2a96b08fe5a585cb8eeee7b4196131369bda7904eb1d2759",
+      "text": "Pryce: Ora, que surpresa nos{NEWLINE}encontrarmos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#84",
+      "source_sha256": "7aebee1540f154fdeb34330d5d77d7ad30722f57fe7cc63677e155f669ca24f9",
+      "text": "Gold: Ah! O ruivo carrancudo está com o{NEWLINE}meu ídolo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#85",
+      "source_sha256": "d1e166b0ba7643695b5a8ffc85a6c7bc96c1f2b9aa5100513ac96ffd67d09bf4",
+      "text": "Crystal: O Silver... está{NEWLINE}ajudando, senpai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#86",
+      "source_sha256": "077ffc18658458fa2f5fb33679aa2bd2e258dd2fb8398fb4e8efb3aa59518780",
+      "text": "Green: Silver, aquele deve ser o Gold de{NEWLINE}quem você me falou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#87",
+      "source_sha256": "9ef44d9e8eb96914da9f0abd49e6e9756d0a03b8d5ecb4fcb6582b325684b62b",
+      "text": "Silver: Tsc. Até ele veio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#88",
+      "source_sha256": "ba793e06573b4eb5d91e016d4f5fbd2f084577397423817fc9006e3ee619ed62",
+      "text": "{VAR:0103:0}: Sr. Lance, vocês entraram{NEWLINE}pela passagem da loja?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#89",
+      "source_sha256": "3e0faa77ba21e30f037bfc8943b616ae84bff4c433e1fdd5ccc0b72256f8a1a6",
+      "text": "Lance: Isso. A Equipe Rocket abriu a{NEWLINE}passagem de repente, e{CLEAR}aproveitamos para descer. E vocês,{CLEAR}por onde entraram?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#90",
+      "source_sha256": "e4c9b9e0c53fa072b5cad1a3850e6c1b550f69010bf13fc4273cffbb0edf65d5",
+      "text": "{VAR:0103:0}: Na base da Equipe Rocket no{NEWLINE}Monte Mortar há uma passagem{CLEAR}secreta que vem até aqui. A gente{CLEAR}entrou por lá.{SCROLL}Mas acho que não foi a Equipe Rocket{NEWLINE}que abriu de propósito a entrada da{CLEAR}loja em Mahogany.{SCROLL}É que a gente acabou de obrigar um{NEWLINE}Rocket a abrir todas as passagens{CLEAR}da base.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#91",
+      "source_sha256": "ee06b8adee639e302259e5e3d1806090eddeca8cdb8f9c10207b85f4b847e6e0",
+      "text": "Lance: Só podia ser você. E já acharam{NEWLINE}o transmissor de ondas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#92",
+      "source_sha256": "47dc607d25eceba2a27e192f47a0689af2feade94c5f2037a49fca436d0798f3",
+      "text": "{VAR:0103:0}: Ainda não. A gente só abriu{NEWLINE}as passagens. Agora íamos mais para{CLEAR}o fundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#93",
+      "source_sha256": "82c391da251890e5057cd5f2224b6f0af777ee3e325d32077db4d8fff747f69b",
+      "text": "Lance: Sendo assim, vamos todos juntos{NEWLINE}investigar o fundo da base.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#94",
+      "source_sha256": "0f546657d8433603e6733434df294287967731d750ba3496dd5851c0a1a7ad69",
+      "text": "Lance: Muito bem, vamos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0110#95",
+      "source_sha256": "aecebb1a84d9ae20445e0786e4a59d38d68c1edf62849cd2529cedc7b76159c2",
+      "text": "Você tem o título de Campeão da{NEWLINE}Liga, não tem? Por favor, derrote a{CLEAR}Equipe Rocket. Senão, vou ter uma{CLEAR}morte horrível.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

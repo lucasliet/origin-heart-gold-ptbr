@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 21,
+  "source_bank_sha256": "cad67e317d1417173b7eac9503bb7d9ff01e63e2b80976a537e83aa8b56e7136",
+  "strings": [
+    {
+      "ref": "a027/0021#0",
+      "source_sha256": "8380a2107756cbf88981e5aba9cb5b1eb6d293451cc11acac8d9b6948a8d772a",
+      "text": "Desempenho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#1",
+      "source_sha256": "45fad596ed53279f3c209170cdc8c889155e6a6c6d9ef90604190657a1ed128b",
+      "text": "{VAR:0203:11}Usar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#2",
+      "source_sha256": "a46a450cc163aa0abba28cbace6740990c12410179e8ce6b0308444105e076c9",
+      "text": "{VAR:0203:11}Voltar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#3",
+      "source_sha256": "046c5e4f68079979ade58bc7bc607245d7f1bb941ad1a9e85dc6a8f1d9016bf2",
+      "text": "{VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#4",
+      "source_sha256": "d5bdd44e0d729ff200dab1a349acfe049bc8c4caa18f9b9a60fbe548f1822eee",
+      "text": "Lv.{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#5",
+      "source_sha256": "16b7568de4799d09bbbb19f5204861c39fbcde3d70e28eb355db830db91fe450",
+      "text": "Força",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#6",
+      "source_sha256": "1eb7b22d65855362454e1b30aa17d02113bc83d9a006948704dd6a082ad321db",
+      "text": "Vigor",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#7",
+      "source_sha256": "aa614928a6505c32d9c36e4cb533a6afe70a86e98200be898a9426bd02baf35c",
+      "text": "Perícia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#8",
+      "source_sha256": "92a089f61937e38a88a90ba1a087baba1c8a1b44020c1fb64931e2c1f8495cda",
+      "text": "Salto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#9",
+      "source_sha256": "0e14d148b46b8c0bcb53c2a69c9cc859763761443121eb2c2dd35bdb814d75b9",
+      "text": "Veloc.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0021#10",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "♂",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#11",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "♀",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#12",
+      "source_sha256": "3d4f897e2eb6acd5faae6fb3320e0c7e94889d7a7d9ecd3a6dd4ed71ba70c0ca",
+      "text": "Usou o Suco sem Gosto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#13",
+      "source_sha256": "5c5d71d6bf8a0ded0d3755d611c4623f5607b69d5e4f7546ec45aeedde828ac8",
+      "text": "Usou o Suco Força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#14",
+      "source_sha256": "48cda6ff91e08675604fc62c91e06dc851bd019cbb429855314f96650751f484",
+      "text": "Usou o Suco Vigor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#15",
+      "source_sha256": "d607e13d032dce97f14dc34aa0fce46612b0f0ad57f09f626d003d3d401dbd8a",
+      "text": "Usou o Suco Perícia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#16",
+      "source_sha256": "472606558df3aa952037f4f1a00e0ec4780aef0b86e0fca9bf6edafe5172694d",
+      "text": "Usou o Suco Salto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#17",
+      "source_sha256": "73552fa216b62351fb4309f5153d7b17109234879e102232e52bea3d995d1773",
+      "text": "Usou o Suco Veloc.!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#18",
+      "source_sha256": "a5676002dc91119987957d02b7aefa60b75a6cecfad820099c1018b6a0889620",
+      "text": "Nada mudou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#19",
+      "source_sha256": "6481ad497912bad8d2781572eb5ebedc917b403466041c89a8d010c0dbc01c15",
+      "text": "O Desempenho de Força aumentou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#20",
+      "source_sha256": "b4dff5023c6dbd2362b9c1f7476793490d2e52f5c4c2df728cdaa6d34463b2b6",
+      "text": "O Desempenho de Vigor aumentou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#21",
+      "source_sha256": "74be4a5bffd0cfffa66ff3f1e89bedbbe23b32968db188a288243ac324147310",
+      "text": "O Desempenho de Perícia aumentou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#22",
+      "source_sha256": "16618767f9425313623936e51d2f162c1ee8ec7773d86040b455fda1ac0d1f98",
+      "text": "O Desempenho de Salto aumentou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#23",
+      "source_sha256": "9c08be5e396a8ce5adace17692cee88895788fe08f72b533d1198a7b99631adf",
+      "text": "O Desempenho de Velocidade aumentou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#24",
+      "source_sha256": "6481ad497912bad8d2781572eb5ebedc917b403466041c89a8d010c0dbc01c15",
+      "text": "O Desempenho de Força diminuiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#25",
+      "source_sha256": "b4dff5023c6dbd2362b9c1f7476793490d2e52f5c4c2df728cdaa6d34463b2b6",
+      "text": "O Desempenho de Vigor diminuiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#26",
+      "source_sha256": "74be4a5bffd0cfffa66ff3f1e89bedbbe23b32968db188a288243ac324147310",
+      "text": "O Desempenho de Perícia diminuiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#27",
+      "source_sha256": "16618767f9425313623936e51d2f162c1ee8ec7773d86040b455fda1ac0d1f98",
+      "text": "O Desempenho de Salto diminuiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#28",
+      "source_sha256": "9c08be5e396a8ce5adace17692cee88895788fe08f72b533d1198a7b99631adf",
+      "text": "O Desempenho de Velocidade diminuiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#29",
+      "source_sha256": "e9b738656204e4f56211ad70f6d23e1635d4d8c2c2c2bb2e96167f332e9ce0f5",
+      "text": "Antes de dar o suco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#30",
+      "source_sha256": "88ff1f84614f414802808c2102f7808e2fc71e8a333b9d165ea6ec9d97b5437d",
+      "text": "Depois de dar o suco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0021#31",
+      "source_sha256": "7b340d32001743633867467d785d56991fa128aa0bacee93326d1eca5320c02a",
+      "text": "♢cond{VAR:0133:0} rev{VAR:0133:1} add{VAR:0133:2} base{VAR:0133:3} min{VAR:0133:4}{NEWLINE}max{VAR:0133:5} result{VAR:0133:6}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

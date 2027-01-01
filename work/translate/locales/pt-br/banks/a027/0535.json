@@ -1,0 +1,1305 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 535,
+  "source_bank_sha256": "82a539c5f5485b3ff54979a1d6f0473c84f0064dc9fc34d5e5518c66a8c4c385",
+  "strings": [
+    {
+      "ref": "a027/0535#0",
+      "source_sha256": "5668fa31dfa6338c2fb12138fec6b2abfb75b865190ee0248b9a2bf0fe33157a",
+      "text": "{VAR:0103:0}: Olá, Professor Elm. Sou{NEWLINE}{VAR:0103:0}, da Cidade de Pallet.{SCROLL}O Professor Carvalho me pediu para{NEWLINE}trazer esta Pokédex.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#1",
+      "source_sha256": "e8e864c44aac0ae761f8d064e02fe38cfee59be1048a565ba5dd1edf5dff7b86",
+      "text": "Gold: Professor Elm, já posso ir com{NEWLINE}o Exbo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#2",
+      "source_sha256": "b4cc61553f3b502d66d4dc4eec101a78d4545aaf7c9f069fe1694d317b4d75bc",
+      "text": "Prof. Elm: Espere um pouco.{SCROLL}Pedi ao meu mestre, o Professor{NEWLINE}Carvalho, que fizesse uma Pokédex{CLEAR}para você.{SCROLL}Não dá para viajar sem ela.{SCROLL}Prof. Elm: Ele acabou de me dizer ao{NEWLINE}telefone que a entrega deve chegar a{CLEAR}qualquer momento.{SCROLL}Espere mais um pouquinho e saia quando{NEWLINE}estiver com ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#3",
+      "source_sha256": "df1c9e6b3a163b6741040cce78ad69f40af8f3861147100539778f216f1efac2",
+      "text": "Prof. Elm: Veio mesmo entregar em{NEWLINE}pessoa! E com o título da Liga!{SCROLL}O Professor Carvalho me falou ao{NEWLINE}telefone, mas não acreditei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#4",
+      "source_sha256": "52049cfb5f80ffc4afb1b23df5b5a0658d75ab93fa021e31dc2dfd98317d6af3",
+      "text": "Gold: Uau, uau, uau! Não é você,{NEWLINE}{VAR:0103:0}, que venceu a Liga?{SCROLL}Vi ao vivo todas as suas batalhas da{NEWLINE}Liga Índigo!{SCROLL}E soube que você derrotou o Giovanni e{NEWLINE}o Mewtwo dele na Caverna de Cerulean,{CLEAR}no ano passado!{SCROLL}Gold: Nem acredito que estou vendo o{NEWLINE}meu ídolo em pessoa. Que sorte!{SCROLL}Por favor, me dá um autógrafo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#5",
+      "source_sha256": "970fba50ba508690694bac7d10ab196e83da6701539fa4993eaf0d3eadac573e",
+      "text": "Prof. Elm: Gold! {VAR:0103:0} veio de tão{NEWLINE}longe só para trazer a sua Pokédex.{SCROLL}Tenha modos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#6",
+      "source_sha256": "169dad5347e6799f3685d73cb468a27f88e11d93e29b44042307d1dc092b6110",
+      "text": "Gold: Tá bom, tá bom... É que me{NEWLINE}empolguei demais de ver o meu ídolo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#7",
+      "source_sha256": "b54f0ade2e7d0209b253b123ed974b581e7f697316bcefe93785415a15ee50f8",
+      "text": "Prof. Elm: Desculpe por isso.{SCROLL}Ninguém na cidade entende mais de{NEWLINE}Pokémon do que o Gold, nem tem{CLEAR}tanta energia.{SCROLL}É a maior qualidade dele, mas às vezes{NEWLINE}ele dá um pouco de trabalho.{SCROLL}Não leve a mal, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#8",
+      "source_sha256": "4196df935a51a3a9ed8bc93fa8b4b5b2a446f3c4ae7ddbd29a2e7e40ef2cda5f",
+      "text": "{VAR:0103:0}: Tudo bem, Professor Elm.{SCROLL}{VAR:0103:0}: Aqui está a Pokédex que eu{NEWLINE}trouxe. Pode pegar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#9",
+      "source_sha256": "a1d43c424543f4017cd31a7635e6eca1ee01f47283fff6189febda9b39d17e98",
+      "text": "Prof. Elm: Obrigado! Desculpe por todo{NEWLINE}o trabalho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#10",
+      "source_sha256": "c8a602078213d6988039f505d46f9f20b8f1c3874d38957832968a2188bdad47",
+      "text": "Prof. Elm: O Professor Carvalho{NEWLINE}me disse que você nunca tinha{CLEAR}vindo a Johto.{SCROLL}Pretende passear um pouco, já que{NEWLINE}está aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#11",
+      "source_sha256": "dfcdfad7ee2b527bb3f57daa0a542a00bbbd5f098926394b07b60ff040c98574",
+      "text": "{VAR:0103:0}: Sim.{SCROLL}Vou viajar por Johto e juntar as{NEWLINE}Insígnias daqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#12",
+      "source_sha256": "f240438f1bba7c496cb6b82b7f58a1e4a8ee734b03c02811ec18331a0abb7291",
+      "text": "Gold: Oh? O mesmo objetivo que eu!{SCROLL}Também vou viajar por toda Johto e{NEWLINE}juntar Insígnias para a Liga Índigo do{CLEAR}ano que vem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#13",
+      "source_sha256": "d242f4ca8d6178338f61a4b7117187666d57277b26a2c9406cc057bcef2d1bab",
+      "text": "Gold: Ei, Ídolo, que tal uma competição?{SCROLL}Vamos ver quem junta primeiro as oito{NEWLINE}Insígnias de Johto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#14",
+      "source_sha256": "5b5f205f7631e6b0d0321a5f41618458c32a9ed1785ef06150d040e36b125bc3",
+      "text": "{VAR:0103:0}: Claro. Isso vai me dar{NEWLINE}mais ânimo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#15",
+      "source_sha256": "d6e8b62b8a760c8926847d3b8f99f4d9b9716e22652ee2fc5aa9e11db995e357",
+      "text": "Gold: He-he, você pode ser meu ídolo,{NEWLINE}mas não vou perder para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#16",
+      "source_sha256": "ee99f35783739b0ab425cf6e927b772b769389a0aefd51cf90154bc5009c7d26",
+      "text": "Prof. Elm: Esse espírito de luta é{NEWLINE}ótimo, Gold.{SCROLL}Mas você é afobado e distraído, então{NEWLINE}tome cuidado na estrada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#17",
+      "source_sha256": "ded24defc31e6b739c14591b657263fe7485caca388f1ad8a15399eb2f83dc50",
+      "text": "Gold: Relaxe, Professor Elm. Vai dar{NEWLINE}tudo certo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#18",
+      "source_sha256": "c36378b75c3706ad7fe73182277109d85b0f5c6da837c5c7628fc478cb7a1914",
+      "text": "Prof. Elm: Ótimo. Agora, pegue isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#19",
+      "source_sha256": "341be629614089d16176005b2f26a79a63bb10a67093be078347a71a018675c3",
+      "text": "Gold: Oh? Então isto é uma Pokédex?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#20",
+      "source_sha256": "471e339dc6a1c34ce7bfae57b5d90cc5a9fcb1ee24b7efa3ebb6bb2ac36f4fc0",
+      "text": "Prof. Elm: Isso mesmo.{SCROLL}Mas não é um daqueles modelos feitos em{NEWLINE}série na fábrica.{SCROLL}É uma peça rara, feita à mão pelo{NEWLINE}próprio Professor Carvalho.{SCROLL}Ela me envia os dados de todos os{NEWLINE}Pokémon que você encontrar na viagem.{SCROLL}Serve para a sua jornada e para a{NEWLINE}minha pesquisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#21",
+      "source_sha256": "61268a9ff7ff4d540bec3966776686081b73f708fd72cfeb283cacabb11ea211",
+      "text": "Gold: Hã? Por que parece que estou{NEWLINE}trabalhando para o senhor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#22",
+      "source_sha256": "945f023779e60477bc8d7e0caae0b8495a7f2df41d296630c070caca46ad6cc7",
+      "text": "Prof. Elm: Ha-ha, pior que parece um{NEWLINE}pouco mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#23",
+      "source_sha256": "038f5b6aa833eeb893fef1e78f6ab4f813b2707b7e5649c0f5c5ec364c6cdfb3",
+      "text": "Gold: Professor, se não tem mais nada,{NEWLINE}já vou indo!{SCROLL}O meu ídolo é tão forte que preciso sair{NEWLINE}na frente se quiser ganhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#24",
+      "source_sha256": "c28c5763495430c492e4dd88a0312948a1ed439b8b7906caddc0a7fb34098671",
+      "text": "Prof. Elm: Certo, pode ir.{SCROLL}Não se esqueça de se despedir da sua{NEWLINE}mãe antes de partir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#25",
+      "source_sha256": "6e40a304e2a128de40647c20d508e283684cc463978785962e5f1599a72b3e46",
+      "text": "Gold: He-he, claro. Quero levar o Aibo{NEWLINE}comigo na jornada também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#26",
+      "source_sha256": "be860303179cbfc137ffbbe90540f3aec674bc478c901e8f7c1a69652c64d9cf",
+      "text": "Gold: Ídolo, não se esqueça da{NEWLINE}nossa competição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#27",
+      "source_sha256": "d9df4cb21d73d1bf2b442624b4b563c9c8dbfe5bdd8f7f9593ed2822ffdc1637",
+      "text": "Prof. Elm: Ainda não decidi para quem{NEWLINE}vão as outras duas Pokédex.{SCROLL}Se encontrar alguém promissor{NEWLINE}começando como Treinador na sua{CLEAR}viagem, me avise.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#28",
+      "source_sha256": "de4f0bb3f70ec8995ae14ba7d1d443967d5990f80aafab10daf1f49c68c74f1f",
+      "text": "{VAR:0103:0}: Pode deixar. Vou ficar de olho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#29",
+      "source_sha256": "615ec24d5b117f559bd1a4131541bc3c69b3d1904a71510ef8b495d8530b225b",
+      "text": "Prof. Elm: Este é o meu telefone.{SCROLL}Se acontecer alguma coisa enquanto{NEWLINE}estiver em Johto, é só ligar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#30",
+      "source_sha256": "7f57d873f8d2d9a7143beccc31f0c8bf6b3bdcf9a856f2d0ace28f6e70969111",
+      "text": "{VAR:0103:0} registrou o Professor Elm{NEWLINE}no Pokégear!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#31",
+      "source_sha256": "aaf3457d50de73360be6b8ed8c4a8d68ceab96aca32bc3efb2752b03bba0675b",
+      "text": "Prof. Elm: Obrigado mais uma vez por ter{NEWLINE}o trabalho de trazer a Pokédex.{SCROLL}Aqui está uma lembrancinha para{NEWLINE}agradecer. Aceite, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#32",
+      "source_sha256": "a36d3674d0f4471c15624e0591857ce2790d95cca2410f2ce7c623a984f81fc4",
+      "text": "Prof. Elm: {VAR:0103:0}, como vai a viagem{NEWLINE}por Johto?{SCROLL}Já juntou alguma Insígnia daqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#33",
+      "source_sha256": "88794d350c3d2dd0b135d3a380edb62f9a529610ee0432796c7be2b48d61538d",
+      "text": "Prof. Elm: Ah, é você, {VAR:0103:0}.{SCROLL}Vejo que já conquistou Insígnias{NEWLINE}de Johto!{SCROLL}Prof. Elm: Venha me ver quando tiver as{NEWLINE}oito Insígnias de Johto.{SCROLL}Vou deixar um presente pronto{NEWLINE}para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#34",
+      "source_sha256": "1beb00c245bb8341dadb1f8fc6f0b9616ca716db93908abf9f5a73b36f2420ea",
+      "text": "Uau, você é {VAR:0103:0}, que venceu a Liga,{NEWLINE}não é?{SCROLL}O Professor Elm disse que você viria{NEWLINE}entregar a Pokédex, e achei que era só{CLEAR}papo dele.{SCROLL}Nunca pensei que fosse encontrar você{NEWLINE}tão cedo.{SCROLL}O Professor está lá dentro, dando{NEWLINE}um Pokémon a um Treinador novato.{CLEAR}Pode entrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#35",
+      "source_sha256": "97a5c12cac190319823ead9310cb88e4ec7bb3abe116234ff8654df073b52ee0",
+      "text": "Os três Pokémon que o Professor Elm{NEWLINE}preparou para os novatos são raros em{CLEAR}toda Johto.{SCROLL}São Chikorita com Presente Floral,{NEWLINE}Cyndaquil com Chama Rápida e Totodile{CLEAR}com Força Bruta!{SCROLL}Vale muito a pena criar cada um deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#36",
+      "source_sha256": "4e46a63965d013ff85e61ca3c4ce0af0063b8e15a3844ec5df33f1a4734e614c",
+      "text": "Prof. Elm: Que incrível, {VAR:0103:0}.{SCROLL}Você juntou as oito Insígnias de Johto{NEWLINE}tão rápido.{SCROLL}Com a sua ajuda, o Gold e a Crystal{NEWLINE}também cresceram muito.{SCROLL}E o Gold me contou que até o Silver, o{NEWLINE}garoto que roubou a Pokédex, parece{CLEAR}ter se emendado e cortado os laços com{CLEAR}a Equipe Rocket.{SCROLL}Prof. Elm: Ter alguém tão notável com o{NEWLINE}título da Liga é uma bênção para a{CLEAR}região inteira.{SCROLL}Este é o presente que preparei. Aceite,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#37",
+      "source_sha256": "2e506d65310981dc552015f3d926661c780f45c778be02a77ff03879fbd46f77",
+      "text": "Prof. Elm: Com Escalada, os Pokémon{NEWLINE}sobem paredões de pedra que têm onde{CLEAR}se apoiar.{SCROLL}Agora você pode chegar a{NEWLINE}lugares novos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#38",
+      "source_sha256": "c3039bdae8dbffbe23b573103770e900525e2d477e49ea255622c56a0d6694f4",
+      "text": "Prof. Elm: Ter alguém tão notável como{NEWLINE}você, {VAR:0103:0}, com o título da Liga é{CLEAR}uma bênção para a região inteira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#39",
+      "source_sha256": "701154df2109c2e810d86b8b890235e003636fff724978af95b977622ee56e47",
+      "text": "Gold: Professor Elm, voltei. Pegaram{NEWLINE}o ladrão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#40",
+      "source_sha256": "a56cfd9311710749fde2430851f8b23b1c6c8a337978afb6e78ef43cfdf1d0bf",
+      "text": "Gold: Ei, ei, ei, nada de sair{NEWLINE}inventando teorias!{SCROLL}Voltei correndo para ajudar o{NEWLINE}Professor a pegar o ladrão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#41",
+      "source_sha256": "ea170afa2acbda8ec0f3aee90503694d0446ec92d22319e01e311049dea22498",
+      "text": "Quem é você? Estou investigando o roubo{NEWLINE}do laboratório...{SCROLL}Regra n.º 1 da investigação: “O culpado{NEWLINE}sempre volta à cena do crime!”{SCROLL}Então você só pode ser... o CULPADO?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#42",
+      "source_sha256": "cd094ffffe48c4db6362ccfd9dafe8d182d86f6739a41a541d5538a728778c9a",
+      "text": "Prof. Elm: É verdade, fui eu que chamei{NEWLINE}o Gold de volta.{SCROLL}Já confiei o Cyndaquil a ele.{SCROLL}Ele jamais voltaria para roubar{NEWLINE}o Totodile.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#43",
+      "source_sha256": "b01640d47a6f21a115a77d151c6ffe78672207f2fcff2f42410484aaf56927c1",
+      "text": "Não se deixe enganar, Professor. A{NEWLINE}ganância não tem limites.{SCROLL}Vai ver que o Cyndaquil não{NEWLINE}bastou, e ele voltou para roubar o{CLEAR}Totodile também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#44",
+      "source_sha256": "2047a13f42e4a608d6ce1a5d9eab4c238d65cccd759e5c9072daafed944ebd24",
+      "text": "{VAR:0103:0}: Eu garanto que o Gold é{NEWLINE}inocente! Agora há pouco, encontrei{CLEAR}com ele na Cidade de Cherrygrove.{SCROLL}Não tem como ele ter roubado{NEWLINE}o Totodile.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#45",
+      "source_sha256": "4a81b925b0c75a0a768aaee7c521a6bb97a5769f0a2ae9a7e1619023a61d6127",
+      "text": "E quem é você? Por que eu acreditaria?{SCROLL}Vai que vocês são cúmplices...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#46",
+      "source_sha256": "dae0c80cd281bd704564855a120933fbe5fec0cd3c62c2f2f0589d3687a8323c",
+      "text": "Ah! Espere, olhando bem... É mesmo{NEWLINE}{VAR:0103:0}, que venceu a Liga!{SCROLL}Mil desculpas, {VAR:0103:0}!{SCROLL}Ao vivo, você é um pouco diferente da{NEWLINE}TV, então não reconheci de primeira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#47",
+      "source_sha256": "1f3025cbeef81a4026eb178c7d48f7151ae432aa0f6559d3651a1ed58d1e4803",
+      "text": "Gold: Professor, o senhor disse que foi{NEWLINE}o Totodile que sumiu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#48",
+      "source_sha256": "67f6956c3a6a7f01fd41ded4d31fa212ce0271870aafeb62e085efa5434cd0ab",
+      "text": "Prof. Elm: Isso mesmo. Roubaram o{NEWLINE}Totodile e uma Pokédex.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#49",
+      "source_sha256": "348db3251f99d7ae5ef430b64b5a34508dbb2be4737b6f3fdd10ab288367fc3e",
+      "text": "Oh? Pelo jeito, você tem uma pista.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#50",
+      "source_sha256": "533f5596188e9bd726edaea89c0be859660ce6b21f4b1276f344e378ff273ed2",
+      "text": "Gold: Tenho. No caminho para cá, a{NEWLINE}gente cruzou com alguém que estava com{CLEAR}um Totodile.{SCROLL}Deve ser o nosso suspeito. {VAR:0103:0}{NEWLINE}estava comigo e também viu.{SCROLL}Se não acredita, pode perguntar a ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#51",
+      "source_sha256": "591449050c8617b5be3185a63ff7cb9fc3b7fa1d2e0ce445e72f4bba58f12339",
+      "text": "Gold: Tenho. No caminho para cá, a{NEWLINE}gente cruzou com alguém que estava com{CLEAR}um Totodile.{SCROLL}Deve ser o nosso suspeito. {VAR:0103:0}{NEWLINE}estava comigo e também viu.{SCROLL}Se não acredita, pode perguntar a ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#52",
+      "source_sha256": "7d629b2637d06e0ab953ef32b7560fc64fdb9c502a9d67d3513b1ed6b4728d55",
+      "text": "{VAR:0103:0}: Aquela pessoa era{NEWLINE}mesmo suspeita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#53",
+      "source_sha256": "a30363a5b20cefa76d3dfbf851584284caaccaaf59e8d5f13d0d79c28b13bc5c",
+      "text": "E vocês se lembram de como ele era?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#54",
+      "source_sha256": "973c164e2c58f3c3dac720ba01e2c5288191cace6f836fd269d7cacff593949e",
+      "text": "Gold: Eu me lembro bem. Tinha cabelo{NEWLINE}verde e olhos caídos.{SCROLL}E era surpreendentemente educado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#55",
+      "source_sha256": "b7bc2b71ecc515ab76e67f5c6f9cafd78d3eea8dc3e9706886538506e98200a2",
+      "text": "Traços tão marcantes assim? Perfeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#56",
+      "source_sha256": "d10cc5d914dcbf35ae7fe405103ea0050773a21d9e0ee5b6a992cedaf8acdeae",
+      "text": "Professor Elm, agora que temos uma{NEWLINE}pista do culpado, vou atrás dele com{CLEAR}essa descrição.{SCROLL}Entro em contato assim que souber{NEWLINE}de algo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#57",
+      "source_sha256": "705a440de9ec2a644e0263377ba8738cfcc438205ac1794ed52ad902125c5862",
+      "text": "Prof. Elm: Conto com o senhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#58",
+      "source_sha256": "3c5bb345c156ff13c8c417e38eebaf81e3492f1294309342bacffa8677bc138e",
+      "text": "Não precisa se incomodar com um caso{NEWLINE}pequeno destes.{SCROLL}Pode deixar comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#59",
+      "source_sha256": "de176570b9b94c982e7f46307b4a5679f45625135ce1b862f6f30e8255117c23",
+      "text": "{VAR:0103:0}: Gold, essa descrição que{NEWLINE}você deu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#60",
+      "source_sha256": "d82a130f3d7fc6be3617bbab34bf46ce3021fa6e3f453bf1ee0e9c8fe845de37",
+      "text": "Gold: He-he, aquele Silver é um{NEWLINE}metido, e levou o Totodile bem debaixo{CLEAR}do meu nariz.{SCROLL}Eu mesmo vou recuperar o Totodile e,{NEWLINE}depois, dar uma boa lição nele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#61",
+      "source_sha256": "4e17e7a33a59a6528318e420f75cbbcd2e731d9376c3d67246ddf7affed4f297",
+      "text": "Prof. Elm: Gold, desculpe por fazer{NEWLINE}você voltar de tão longe.{SCROLL}Se encontrar o ladrão na sua{NEWLINE}jornada, tente trazer de volta o{CLEAR}Totodile e a Pokédex.{SCROLL}Quem sabe o que um bandido faria com um{NEWLINE}Pokémon e um aparelho tão preciosos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#62",
+      "source_sha256": "01f8e56f29ca2e5e7c4f185ebb26d5cf44d3f44afde348ab608d32d1dbcea3f7",
+      "text": "Gold: Não se preocupe, Professor. Não{NEWLINE}vou deixar esse ladrão escapar de{CLEAR}jeito nenhum.{SCROLL}Gold: Vou agora mesmo pelo caminho{NEWLINE}por onde ele fugiu. Vou pegá-lo,{CLEAR}com certeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#63",
+      "source_sha256": "fd1bcb9cfbc33701fb3253803c6275c2a5c945013db268425afaf22258e69e1a",
+      "text": "Gold: Ídolo, mesmo juntando Insígnias e{NEWLINE}caçando um ladrão ao mesmo tempo, não{CLEAR}vou perder para você.{SCROLL}Então, nada de pegar leve comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#64",
+      "source_sha256": "f07250dc5b4507d3cb8c75bc8aae03b5cf7600a2725d6b377467a5e0181201e5",
+      "text": "Prof. Elm: Desculpe por ter que voltar{NEWLINE}até aqui com o Gold.{SCROLL}Aceite isto como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#65",
+      "source_sha256": "ed9c1335a095887cb035653bff13115511bc5a9373e8a3fb8bf328db0ffea79c",
+      "text": "Gold: Ele é o Campeão da Liga! Você nem{NEWLINE}o reconhece?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#66",
+      "source_sha256": "8aa6bfcd4fe44c3f83c3c1b438bffec83c303765e144894adfe21ef6857e04cd",
+      "text": "Gold: Ela é a Campeã da Liga! Você nem{NEWLINE}a reconhece?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#67",
+      "source_sha256": "0b082fcad0e034e9a840ad77c751eb0c72ec9bf79f6dce009796a2ae2fc0fe14",
+      "text": "Gold: Humpf. Agora acredita que sou{NEWLINE}inocente, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#68",
+      "source_sha256": "b3ee204331e3ff5586fa616a12cf36046a591da249b9156e2d4bc0b72c725b3c",
+      "text": "Se alguém com o título da Liga garante{NEWLINE}por você, então não é o ladrão.{SCROLL}Mas aí fica bem mais difícil adivinhar{NEWLINE}quem foi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#69",
+      "source_sha256": "cb93d1e6aee0461860fbaa303456b10062b5af9ffd20f9ce0db306723f8708d2",
+      "text": "Prof. Elm: Boa viagem por Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#70",
+      "source_sha256": "4a776ceb491da1f8a5a3453a69e76d8c21815440fd8dca519e547b4289e55a42",
+      "text": "{VAR:0103:0}: Professor, na Cidade de{NEWLINE}Cherrygrove conheci uma garota ótima{CLEAR}em capturar Pokémon.{SCROLL}Acho que ela seria a pessoa perfeita{NEWLINE}para ter uma Pokédex e poderia{CLEAR}coletar dados de Pokémon para o{CLEAR}senhor em campo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#71",
+      "source_sha256": "243e81b7b05115d4ff38484046b71fdd15fb467d31515a57f51f480e8c612741",
+      "text": "Prof. Elm: Oh? Há um talento desses na{NEWLINE}Cidade de Cherrygrove?!{SCROLL}Onde ela mora lá? Quero conhecê-la{NEWLINE}em pessoa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#72",
+      "source_sha256": "226f0095143b0c8bae8355afc463cdff6f5eb50145264779a5e0b2de3c069f7e",
+      "text": "{VAR:0103:0}: O nome dela é Crystal.{SCROLL}No momento, ela está ajudando no{NEWLINE}orfanato da Cidade de Cherrygrove.{SCROLL}O senhor vai encontrá-la lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#73",
+      "source_sha256": "801a955d9be79097ef87dddf835f41a95818feefdaa38af729ec4344d32e353f",
+      "text": "Prof. Elm: Obrigado, {VAR:0103:0}. Vou agora{NEWLINE}mesmo conhecer essa Crystal.{SCROLL}Se tiver tempo, venha também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#74",
+      "source_sha256": "c038bfe6a71dba0b94d679d1147542a29b2a5a064d056ced05a3592775749b16",
+      "text": "Prof. Elm: Este Bilhete do S.S. é para o{NEWLINE}navio veloz que sai da Cidade de Olivine!{SCROLL}...Espere, {VAR:0103:0}, você já sabia, né?{SCROLL}Afinal, já viajou por toda parte com os{NEWLINE}seus Pokémon.{SCROLL}Bom, quando chegar a Kanto,{NEWLINE}mande lembranças minhas ao{CLEAR}Professor Carvalho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#75",
+      "source_sha256": "fb7f629284485af01b36c169be993ba2126b182a366c48fd092a9912fea7dd5d",
+      "text": "Prof. Elm: É um Pichu bem raro esse aí!{NEWLINE}Posso ver de perto?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#76",
+      "source_sha256": "91909bc2d2ee33e09f098f6d233622beaa1078ef34a62658ef78e5e2c018cc90",
+      "text": "Hum... Uma das orelhas dele tem pontas.{NEWLINE}Que curioso.{SCROLL}É um pouco diferente dos Pichu que{NEWLINE}conheço. É mesmo raro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#77",
+      "source_sha256": "f14a0e69938299cebb756e14ff933dea37b3d944c8a150a934cd783ca80d8c92",
+      "text": "Você o encontrou na Floresta Ilex?{SCROLL}Na Floresta Ilex vive um Pokémon{NEWLINE}misterioso chamado Celebi, que aparece{CLEAR}de vez em quando!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#78",
+      "source_sha256": "7210ae74710c27ebb2d862677730bddb2770b1e0493d612b87ee0931bb562614",
+      "text": "Por falar nisso...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#79",
+      "source_sha256": "922f67443cdeed1a80bb53e5fa106a2017c293df6bef3bdc3b02cdda966ce11b",
+      "text": "O Professor Carvalho já escreveu sobre{NEWLINE}o Celebi e a {VAR:FF00:1}Viagem no Tempo{VAR:FF00:0} em um{CLEAR}artigo que apresentou em um congresso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#80",
+      "source_sha256": "90080f40bdf28f84fb18af83b2104699a029f9e73010b48edcfa948e95dc5d52",
+      "text": "Prof. Elm: A {VAR:FF00:1}Viagem no Tempo{VAR:FF00:0} do Celebi...{SCROLL}Ele vai e volta livremente entre o{NEWLINE}passado e o futuro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#81",
+      "source_sha256": "5a850ffd610cce05cb5b0a19d47e40d6395b6f2c2c5db9964280f91aa00f22f8",
+      "text": "Se este Pichu veio pelo tempo, não o{NEWLINE}entregue a ninguém assim, sem mais nem{CLEAR}menos. Cuide você dele, {VAR:0103:0}!{SCROLL}Pelo visto, ele atravessou muito tempo{NEWLINE}com o Celebi, e isso causou alguma{CLEAR}mudança no corpo dele.{SCROLL}Vou falar com o Centro Pokémon.{SCROLL}Se algo afetar este Pichu, a enfermeira{NEWLINE}vai avisar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#82",
+      "source_sha256": "5a850ffd610cce05cb5b0a19d47e40d6395b6f2c2c5db9964280f91aa00f22f8",
+      "text": "Se este Pichu veio pelo tempo, não o{NEWLINE}entregue a ninguém assim, sem mais nem{CLEAR}menos. Cuide você dele, {VAR:0103:0}!{SCROLL}Pelo visto, ele atravessou muito tempo{NEWLINE}com o Celebi, e isso causou alguma{CLEAR}mudança no corpo dele.{SCROLL}Vou falar com o Centro Pokémon.{SCROLL}Se algo afetar este Pichu, a enfermeira{NEWLINE}vai avisar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#83",
+      "source_sha256": "d474199eb6e123fe37aaaed0d226443d8bbc5e6e8a9049522fcf083c1931a66c",
+      "text": "Prof. Elm: Este Pichu não parece um{NEWLINE}Pichu comum.{SCROLL}Vou pesquisar mais sobre ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#84",
+      "source_sha256": "f604e3fc4e326a584f78c060aa62f4deb281ad4893abc990e657accf832187d7",
+      "text": "Prof. Elm: Oi, {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#85",
+      "source_sha256": "f604e3fc4e326a584f78c060aa62f4deb281ad4893abc990e657accf832187d7",
+      "text": "Prof. Elm: Oi, {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#86",
+      "source_sha256": "71ceb93870d142858de09cb52ed528ebe14fc4f1954d65977353f87c9dbbfdb1",
+      "text": "Oh, nossa, o seu Pichu de Orelha{NEWLINE}Espetada parece já gostar muito de{CLEAR}você, {VAR:0103:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#87",
+      "source_sha256": "71ceb93870d142858de09cb52ed528ebe14fc4f1954d65977353f87c9dbbfdb1",
+      "text": "Oh, nossa, o seu Pichu de Orelha{NEWLINE}Espetada parece já gostar muito de{CLEAR}você, {VAR:0103:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#88",
+      "source_sha256": "596030f45b3ce1db688ba3a5c374322eec16ddc08fcaeebbb783484dff1ca680",
+      "text": "Que estranho... Gostando tanto assim{NEWLINE}do Treinador, ele já devia ter evoluído{CLEAR}para Pikachu...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#89",
+      "source_sha256": "dc3c61e28afb10628102c056c26d4184ce9c5c02a50df8869fef89b513e7cfb7",
+      "text": "Deixe-me ver...{SCROLL}Hum...{SCROLL}Será que...{SCROLL}Como eu pensava!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#90",
+      "source_sha256": "76a20d028be9ec4575c5c1abde2614910db19e372a4fd2b26d935610cfc9c2a3",
+      "text": "Parece que este Pichu nunca vai evoluir.{NEWLINE}Que coisa curiosa!{SCROLL}A constituição dele e a viagem pelo{NEWLINE}tempo devem ter afetado o DNA.{SCROLL}Nunca se ouviu falar de um Pokémon que{NEWLINE}não evolui quando deveria...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#91",
+      "source_sha256": "5af9936b16d17968652df36c79f550b88c894e5b535e58c406c79a2c6b81c7e1",
+      "text": "Prof. Elm: O seu Pichu de Orelha{NEWLINE}Espetada está cheio de saúde!{SCROLL}Nunca nem ouvi falar de um Pichu que não{NEWLINE}evolui. Cuide bem dele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#92",
+      "source_sha256": "278dc4e98a37744113c50d7d1559cfbc0785157865261bb1511e3eb3d57e9685",
+      "text": "Quer curar os seus Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#93",
+      "source_sha256": "feecd89c8456e899b50aa353f317f3f4ae003a8326ae5323fd71f5e4ca00c7cd",
+      "text": "{VAR:0103:0} pegou um livro.{SCROLL}Dica de viagem 1: Toque no Botão A na{NEWLINE}tela de baixo!{SCROLL}Dá para falar com as pessoas e examinar{NEWLINE}as coisas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#94",
+      "source_sha256": "afeb786f2d3e629b98520b57fd89d86112851c1b251e0ea18c910cfb430a26f1",
+      "text": "{VAR:0103:0} pegou um livro.{SCROLL}Dica de viagem 2{SCROLL}O Cartão de Treinador é o documento de{NEWLINE}quem viaja com Pokémon!{SCROLL}Ele registra tudo o que acontece na{NEWLINE}sua jornada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#95",
+      "source_sha256": "4483257c1327604ff89d6b5930d9159bef0963bb2943f0fb24b2692c83affb77",
+      "text": "{VAR:0103:0} pegou um livro.{SCROLL}Dica de viagem 3: A Mochila tem vários{NEWLINE}bolsos, e cada bolso guarda um tipo{CLEAR}de item!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#96",
+      "source_sha256": "ebe4f18959bf7ee091b5fb642a0397fc23d0f36c61b6863c4114b3e02f075032",
+      "text": "{VAR:0103:0} abriu um livro.{SCROLL}Dica de viagem 4: O Pokégear é{NEWLINE}muito útil.{SCROLL}Com ele, dá para ligar, ouvir rádio, ver{NEWLINE}o mapa e muito mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#97",
+      "source_sha256": "3a3a515a7742a00057efb230119dd293bcfc1749a55cf7e94b0144e5d41d307f",
+      "text": "Alguém jogou fora uma anotação...{SCROLL}“Se um Pokémon estiver{NEWLINE}evoluindo, aperte o Botão B para{CLEAR}cancelar a evolução.”",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#98",
+      "source_sha256": "ae4ab53a018439fcb9d20ef0e6557e25c5475a3948d65d4a083aa5f2ee500339",
+      "text": "Prof. Elm: Oi, {VAR:0103:0}! Como vai?{SCROLL}Quem cuidou tão bem daquele Ovo{NEWLINE}com certeza pode conquistar o{CLEAR}título da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#99",
+      "source_sha256": "ae4ab53a018439fcb9d20ef0e6557e25c5475a3948d65d4a083aa5f2ee500339",
+      "text": "Prof. Elm: Oi, {VAR:0103:0}! Como vai?{SCROLL}Quem cuidou tão bem daquele Ovo{NEWLINE}com certeza pode conquistar o{CLEAR}título da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#100",
+      "source_sha256": "c7dc9b68595e945504fd9ec0772b3f2e5613b2709b12981840d7096a1643ec21",
+      "text": "Eu adoraria ver o Pokémon que nasceu{NEWLINE}daquele Ovo, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#101",
+      "source_sha256": "c7dc9b68595e945504fd9ec0772b3f2e5613b2709b12981840d7096a1643ec21",
+      "text": "Eu adoraria ver o Pokémon que nasceu{NEWLINE}daquele Ovo, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#102",
+      "source_sha256": "8f95af208f414ce7fe8c30a7c7b6886cdd7d20c2ff10bde06489fcd5f2ebd60b",
+      "text": "Prof. Elm: {VAR:0103:0}! Estou{NEWLINE}muito impressionado!{SCROLL}Por quê? Porque tenho alguém tão{NEWLINE}incrível bem aqui, ao meu lado!{SCROLL}Graças a você, {VAR:0103:0}, comecei a{NEWLINE}entender, só um pouco, o que é caminhar{CLEAR}com os Pokémon.{SCROLL}É que...{SCROLL}o laço entre pessoas e Pokémon{NEWLINE}nunca termina!{SCROLL}{VAR:0103:0}, quero agradecer mais uma vez.{SCROLL}Obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#103",
+      "source_sha256": "a8658169619beb807af16f2f08f0610764306ba38d637eb2f3cbebdcb57b83b9",
+      "text": "Prof. Elm: {VAR:0103:0}! Estou{NEWLINE}muito impressionado!{SCROLL}Por quê? Porque tenho alguém tão{NEWLINE}incrível bem aqui, ao meu lado!{SCROLL}Graças a você, {VAR:0103:0}, comecei a{NEWLINE}entender, só um pouco, o que é caminhar{CLEAR}com os Pokémon.{SCROLL}É que...{SCROLL}o laço entre pessoas e Pokémon{NEWLINE}nunca termina!{SCROLL}{VAR:0103:0}, quero agradecer mais uma vez.{SCROLL}Obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#104",
+      "source_sha256": "2efbd00e60e639cbc37087b677d8c1861cacf96d3b89583406e868b8dd338d0d",
+      "text": "Hum... Até onde sei, nunca acharam um{NEWLINE}Pokémon assim em Johto...{SCROLL}É como o Sr. Pokémon disse ao telefone.{NEWLINE}Nesse caso, o Pokémon lendário...{SCROLL}Ah, não, não é nada!{SCROLL}Enfim, com certeza muitas coisas{NEWLINE}incríveis vão acontecer ao seu redor{CLEAR}daqui em diante, {VAR:0103:0}!{SCROLL}Muito bem! Você me deixou tão empolgado{NEWLINE}que vou lhe dar um presente! Pegue,{CLEAR}não faça cerimônia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#105",
+      "source_sha256": "2efbd00e60e639cbc37087b677d8c1861cacf96d3b89583406e868b8dd338d0d",
+      "text": "Hum... Até onde sei, nunca acharam um{NEWLINE}Pokémon assim em Johto...{SCROLL}É como o Sr. Pokémon disse ao telefone.{NEWLINE}Nesse caso, o Pokémon lendário...{SCROLL}Ah, não, não é nada!{SCROLL}Enfim, com certeza muitas coisas{NEWLINE}incríveis vão acontecer ao seu redor{CLEAR}daqui em diante, {VAR:0103:0}!{SCROLL}Muito bem! Você me deixou tão empolgado{NEWLINE}que vou lhe dar um presente! Pegue,{CLEAR}não faça cerimônia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#106",
+      "source_sha256": "5ec3f5b6e90761fc2336b5422872cd9b6b78ee4c6b30c1a39af1a90a4b2e043b",
+      "text": "Crystal: Tem tanto trabalho no{NEWLINE}laboratório do Professor Elm.{SCROLL}Sinto falta dos dias em que eu viajava{NEWLINE}por aí.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0535#107",
+      "source_sha256": "d527bca2f5846fe0ae8d5819822a46c9707c0679cc391f81101612743e44eefe",
+      "text": "Megaree: Meee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1737 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 164,
+  "source_bank_sha256": "965db2e0f2794103d4a46fc93b2f70e0e716ddd29021da02b0daaa069debe46a",
+  "strings": [
+    {
+      "ref": "a027/0164#0",
+      "source_sha256": "e608180c74020914194a6de2f1a223c1ec5471908bab02fdc2ad263352b5dc31",
+      "text": "{VAR:FF00:1}Estado{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#1",
+      "source_sha256": "d7e0d632469a91506f0ae0dce654194714136434c4be999353d158aac4c7ae1c",
+      "text": "{VAR:FF00:1}Demo VS{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#2",
+      "source_sha256": "e22194f495be81d59d72214513f6b02b266ba8a739bef7b8b8a4903b5befb206",
+      "text": "{VAR:FF00:1}Tutor de Golpes{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#3",
+      "source_sha256": "d82c8e923abcf6d298f2ac6771df4858d28666dc2e37a383c8f30ac9619c55e8",
+      "text": "{VAR:FF00:1}Diário{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#4",
+      "source_sha256": "84e975827d89f3844077318534797133bd3fe5a3795112923164a362fafafc35",
+      "text": "{VAR:FF00:1}Recordes{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#5",
+      "source_sha256": "6b5e4f1d71a990c38bc92346ce1e1cc7042c1743602b967499cf0e476920b98e",
+      "text": "{VAR:FF00:1}Estilo{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#6",
+      "source_sha256": "01324e540d059cfc7acd971b6e2def26391371114fae2ab5a4b3c52c85684725",
+      "text": "Sono",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#7",
+      "source_sha256": "76ad06cb5abe2f70b92720169344e5aaa6d2e5f36e658cf8f9b983bc27869abb",
+      "text": "Tela de toque",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#8",
+      "source_sha256": "b36fe86720c04ee23ea6acfaa35b3629b67394b80a38a00769676ecb2ed95869",
+      "text": "Posição msg",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#9",
+      "source_sha256": "f84510613f302376ec0d9159ea0b07157a05cc93e62e04b48ba950766da2adc0",
+      "text": "Tela de teste",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#10",
+      "source_sha256": "5d4f709636eedc04f0726cd225444770dd600e0b4d57864d8d1c3286100be097",
+      "text": "Script",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#11",
+      "source_sha256": "41ab2e0ecbec6674679cf06ce2e2e184fe4fa74b84784f5de53f62e3523eb218",
+      "text": "Mapa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#12",
+      "source_sha256": "90c951d8671a9eb53fca166fc0e98a56148208243132c3e9bedfa85592f7f26d",
+      "text": "Pokétch",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#13",
+      "source_sha256": "61f96c6aac6a0745843ec7e914783710191b01fc260d74829fed9e9858567172",
+      "text": "Loja",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#14",
+      "source_sha256": "14ed510552527cd7b459d695ad9d6075d49a8710414a83c138cdad49a7ef0d8a",
+      "text": "Max Frutas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#15",
+      "source_sha256": "a3aef3c3335af88601c51fc5a510a5576104e0993c35d06507b3f530bc682176",
+      "text": "Max MT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#16",
+      "source_sha256": "93464a24552bc6a865ce34bf11030366e6fa58264e284f2eccd3acf0248b8c28",
+      "text": "Nota F ADD",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#17",
+      "source_sha256": "e1d28b717f1ece33508c6997564c1f0b38c20e7ccfc2eafc5bb89dde202c4512",
+      "text": "Terreno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#18",
+      "source_sha256": "a138ff064a912f269f1a0d638544918b6816965fdc1b903fd8b8eb8afd97b992",
+      "text": "Tutor de Golpes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#19",
+      "source_sha256": "87f4602da3521aeb539994b62aa9ce4f35713221b4b1dea381587f0d3eeb73ce",
+      "text": "Apagador Golpes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#20",
+      "source_sha256": "ae86f9a1daef052f893872151a137ce5d59088a491992aa5e24f6341e7af141e",
+      "text": "Uva",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#21",
+      "source_sha256": "16bb1d2b098c2b2fe3a05081964960cae3e7266ac3e72b8daa44e06076a515d3",
+      "text": "Condição",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#22",
+      "source_sha256": "a6601e44ab27661a9d90a90f1e43b991285db7fa47211ed23462f6e7c0be592e",
+      "text": "Batalha 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#23",
+      "source_sha256": "2c2ad9cf3f391c046da237efb6de9f62d7b3641c5c0a01a639d04b4788bf2249",
+      "text": "Início 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#24",
+      "source_sha256": "f424572e6306b6c4bed0925ae4097dd58a5f9eda235bdb870efb2acff8258e7a",
+      "text": "Fim 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#25",
+      "source_sha256": "cf2357eb02890ed060fdabe3a5132ce96d8397e1f47b199062c7602697eab1b8",
+      "text": "Batalha 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#26",
+      "source_sha256": "677704ff56b5da451e82175173464ca2063eb2211e0187e6c2ac9725225c7258",
+      "text": "Início 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#27",
+      "source_sha256": "b8b997dc15ad6a50bf700a35fdf66d00093335540b7e50b7abd201f35f106739",
+      "text": "Fim 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#28",
+      "source_sha256": "dbdc5660274af1687e7b24f037808df1671c9cd44ae7c0d5e4d390cbbeb7645e",
+      "text": "Fim 3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#29",
+      "source_sha256": "068b9b40559a20e404d61f5661bd13347b0e200d66831fb9c094aa45d5d78c92",
+      "text": "Tutor de Golpes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#30",
+      "source_sha256": "7f31c88abc8697f09591723bb611211fb7e030cc963028400f33262cc5cd02a7",
+      "text": "Lembrador Golpes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#31",
+      "source_sha256": "c8fc38bc1e01712268c301d22f88497ebf5aad29659cf8c0e56dcd788e5002b8",
+      "text": "Kit de Fitas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#32",
+      "source_sha256": "9f033753cff785ab7cb5725a03ca66d9d1bf9bb1dffa2f4ed2d2fa952130a546",
+      "text": "Ícone Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#33",
+      "source_sha256": "e531643f63d70a737a3d23931c052fd99873a008c8f149db9302a36e77b7e64b",
+      "text": "Ícone de item",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#34",
+      "source_sha256": "6d335fbce7332d1e109d0b5df3178de4dd8cff29f33f7af7bc571430c31baa46",
+      "text": "Limpar Nota F",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#35",
+      "source_sha256": "b3b1dcfda3a44b01739d1173bb959c9a76567db1ec70b2d515716c3130a7c92f",
+      "text": "Torre de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#36",
+      "source_sha256": "5c331171b102d0019519e21be3d4022cfb9ec163f387948c4b414f025918e7f3",
+      "text": "Fábrica de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#37",
+      "source_sha256": "f6f854a2bc966f15d7b5480e4d5d9e7e7ed342f86fa0274ee8e30722f08994ae",
+      "text": "Castelo de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#38",
+      "source_sha256": "84b0b9f63b9b0e7e3dce4c7d44cafe2ab09e2b6446112df15eada3e9657d5205",
+      "text": "Roleta de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#39",
+      "source_sha256": "16d2a5db83d2126458382991190b0adc12d36e37755b146abf9e02ec64d557f9",
+      "text": "Palco de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#40",
+      "source_sha256": "2dedebfd8ac0a58c223d2f93602570cb72afa1ebcf1637198bca123c8c5a1c60",
+      "text": "Recordes BT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#41",
+      "source_sha256": "5ad345e0fdce80a350c9f97ea9513b87192841b7178822c1ed9bcadb4b10fdf4",
+      "text": "Líder BT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#42",
+      "source_sha256": "49fe3132471659edab6aae2eafc47159a4a628f9960b31f6f22a70fdce5a420d",
+      "text": "Lugia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#43",
+      "source_sha256": "14ce045666f6162a3ddcf54161eb96ee879420e4ee082523bcd0e16f8068f17c",
+      "text": "Ho-Oh 2A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#44",
+      "source_sha256": "87101b9fd10ecdb2b2e392ba049b9eb6bc1df618b72900cf1b7a953073fde0f2",
+      "text": "Ho-Oh 2B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#45",
+      "source_sha256": "78d1e17238a83786e425b77ac614145eb31838241d9427a4b37b5f4d9c103049",
+      "text": "Ho-Oh 2C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#46",
+      "source_sha256": "668486a92d80fd6e99557ca5a08d90c14c34f27306f75f85be02ea483ab527c8",
+      "text": "Ho-Oh 3A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#47",
+      "source_sha256": "c943ef287208a6eb0d147f172ee596c1c01e17cb60fa28bafcc508aa270d60d9",
+      "text": "Ho-Oh 3B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#48",
+      "source_sha256": "ff82e5dc5f8831d699a2d087f745660a52dc9443f41390757efd9a77b5120f7b",
+      "text": "Ho-Oh 3C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#49",
+      "source_sha256": "73075237fd0f05f024dfe25d9b5289d70c27b9232a94ddb5dbb43eb0e9292f49",
+      "text": "Correio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#50",
+      "source_sha256": "74e3bc8755fb32ac6499e3c143739c520b45db2b0cfe008d1439486f508c3933",
+      "text": "Arceus",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#51",
+      "source_sha256": "2aa8fcd8184e3df0c8b1a81c18eab35da94417c8096ad518fb82785033b31f8c",
+      "text": "x",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#52",
+      "source_sha256": "2aead321a2fe6431d128d4979f0c5e160c57b5834e33389a21485149b05909e5",
+      "text": "{VAR:0108:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#53",
+      "source_sha256": "0afdb1db98320687746423f350715ccd70285a051705806ec01f635e77cd96f7",
+      "text": "{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#54",
+      "source_sha256": "a28cf187c617333ffb68f62e3e8dc2426f30344ecfa2347a84900a88ab625452",
+      "text": "Espécie",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#55",
+      "source_sha256": "3d9d02e83d396eb7e785bdc1ba78cdb9bd95f44fe5c772beaa9e2acf7b146aec",
+      "text": "Nível",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#56",
+      "source_sha256": "3d2343c45d457536c9a3246ed6de5d68f33bd8f87010329df56bb61f65947f71",
+      "text": "Pontos de Exp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#57",
+      "source_sha256": "5e73e970b9cff404a00590ccc49c966925b712a643fe858467c6a8f1a4311d54",
+      "text": "ID",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#58",
+      "source_sha256": "2f188df173cb92337fb98b047bb47db1d2dee98d65582611cb51dfe59e3b0db5",
+      "text": "Valor aleat.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#59",
+      "source_sha256": "a752a7d8c127ff1554a7ebecdd46eb22982981aadfc1485655dfe64987affa11",
+      "text": "Gênero",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#60",
+      "source_sha256": "eac170cddbc4dccad418bfa144a6c5ede5a8c9551ed7555949c1e7b651da0f5d",
+      "text": "Natureza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#61",
+      "source_sha256": "ae659cd970f51cfb598856f80e9995f7c41b9328243219b9e97d769720fb377a",
+      "text": "Golpe 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#62",
+      "source_sha256": "356ba4b8a00e04e9ae52fd66e6f85d0c97a2ec4a15f2b38cf17a45905c1af838",
+      "text": "Golpe 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#63",
+      "source_sha256": "68ab0bc019b23163136b6f9f46c7df8fa9b5c2d29aea4a28d54c2112cbabd1ba",
+      "text": "Golpe 3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#64",
+      "source_sha256": "ce397479c90b7d32729895e93bc42735bc3feacb25289564527c54438af3a72b",
+      "text": "Golpe 4",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#65",
+      "source_sha256": "5cb8035b22cb67c76a4651945fff3d8f213596b4383aaa8702d2ab689d6c0d74",
+      "text": "Item segurado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#66",
+      "source_sha256": "adcf64ba14be2a0a532fa3296033df172f7e3b0364a381d109b16e745d8428a3",
+      "text": "Habilidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#67",
+      "source_sha256": "153f64c8f2ea0f65df4f5f35d54379691a8a7e258ed03aeefa355ceccebfc51b",
+      "text": "HP rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#68",
+      "source_sha256": "8ace6da48779acf1a80fcf98f000122a499951f1da07d3ccd3e90c5339a9ede5",
+      "text": "HP exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#69",
+      "source_sha256": "e9d1d383f6ab812459f4a3a9586334ec4f56f03d3fbb3b23d5efc5b0d3c45f02",
+      "text": "Ataque rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#70",
+      "source_sha256": "df70e35da5c5c770c2efdfbc2e146eb7a0f1468040362ccb99357317f39e3059",
+      "text": "Ataque exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#71",
+      "source_sha256": "d73ea1584bce1af8f60c3a415b6c0ecf2a519f99c35c843da15199e1a279173e",
+      "text": "Defesa rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#72",
+      "source_sha256": "1834a3bd4ee8fc9a401cce1ff6157a4994d97eec88264c3ab8eabffe8d271a0d",
+      "text": "Defesa exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#73",
+      "source_sha256": "5e60d9224d2da4c2dadb79c5c3b6bde20f5df34ed5b8baf474f743d719c0e212",
+      "text": "Veloc. rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#74",
+      "source_sha256": "2ef0c2b16825443f4e7a1c0143fb28ee69ca70334fe081809243d92e051dd658",
+      "text": "Veloc. exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#75",
+      "source_sha256": "38c033e1d02eea565862e73583b3ec7b37c6c8cdd431e1a18a24659717da8317",
+      "text": "Atq. Esp. rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#76",
+      "source_sha256": "f022c1bb4ccf3d33a7138c2de9e447793b76ce2c1e88f11b7d6b19ad60ba7e4e",
+      "text": "Atq. Esp. exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#77",
+      "source_sha256": "1e932d465abcfef223626f0c6bae3fb78e077aa82d7b7de5d6890052a59f787f",
+      "text": "Def. Esp. rnd",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#78",
+      "source_sha256": "7451d21dd3bdd8350eae53a2b37e630e88f4de9db5bb972fb0e4541a4d344896",
+      "text": "Def. Esp. exp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#79",
+      "source_sha256": "ea1442e878bb2e2ce5688a007b7339abb698f43d355d7aacc30e0b0f4166e648",
+      "text": "Estilo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#80",
+      "source_sha256": "430a671a5d3bb270111acbe8947bc7f6532dbae131f8c52d9bd563e4fecb7189",
+      "text": "Beleza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#81",
+      "source_sha256": "19ec1e6752a70b7510b73cc6104d2f5d42be880174c9c9b2b9a8d4bc7963f3dc",
+      "text": "Fofura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#82",
+      "source_sha256": "12279b07b5de0a1501e9256415fb91012cb506ba7d0c04311f6f73ba423e5eb3",
+      "text": "Esperteza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#83",
+      "source_sha256": "7fb955882f5f112e30228fdd48e71fdafd7834bd171b53b6255a3338ea8f1ae4",
+      "text": "Firmeza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#84",
+      "source_sha256": "6782987633269d78c6021185ea84b541b7b62ba530f525853fd6fa0854669736",
+      "text": "Brilho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#85",
+      "source_sha256": "e8886265b1aeb6fd73e1908d0ed2ccde34224579f00d6b53b1df96cccf285ca8",
+      "text": "Amizade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#86",
+      "source_sha256": "29edd066d17f045b103b8e79dc12a503571b668e0b21f1acbe96079119e409a4",
+      "text": "Pokérus",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#87",
+      "source_sha256": "edebdbaab63d7f389bb72e2cf86f3c7cda56275faeb183134fbf30d24fcc40a7",
+      "text": "Ovo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#88",
+      "source_sha256": "6320b4a8722a851fb99566e4eac1cfd4b93bc684b3a33d9f5cae37a116b8c734",
+      "text": "Estado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#89",
+      "source_sha256": "40d4ffff0f30d58f9a1a0f65e7e47f232ad06fe5a14523cb56384bcd1ef5794c",
+      "text": "PS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#90",
+      "source_sha256": "724a52ad36077556e5930a43112dcf0dc172f3bff153920874b52c560e5e3bee",
+      "text": "Ataque",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#91",
+      "source_sha256": "73f5fa18928eeccbfc565bf75b5b1906965b7957a0bb2524306d88fc872e5a98",
+      "text": "Defesa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#92",
+      "source_sha256": "0e14d148b46b8c0bcb53c2a69c9cc859763761443121eb2c2dd35bdb814d75b9",
+      "text": "Velocidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#93",
+      "source_sha256": "7130c0c89825d3d54ed654439edf32cb1b973a52be2eecf79d91e5fad5b86375",
+      "text": "Ataque Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#94",
+      "source_sha256": "68cf98e326ead8d352458325098ab2129105ff3b687081ec6b38308d2424c0c2",
+      "text": "Defesa Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#95",
+      "source_sha256": "d8864ad66e5cb5ca09ad355e9a77994cb1d9e4a3c52557f1bad6c2478b317d8a",
+      "text": "Enc. Fatídico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#96",
+      "source_sha256": "eab78c03cb7d2bfdb84d4c1abbfd3d556773575ad34d27691db9222dbbce63a6",
+      "text": "Área 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#97",
+      "source_sha256": "b72893555787d5716e718c188bb9467fb37109dd7132ebad680758bb1235daae",
+      "text": "Nível captura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#98",
+      "source_sha256": "512200824d95666623f0ae60e5f29f2ff9fd273201e44e0f7b4c68e15d6d8220",
+      "text": "Versão jogo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#99",
+      "source_sha256": "8e3280e89cfef5e1e1ded48635f314460ec1e8471f6a2a27f9d584ad9949f62e",
+      "text": "Bola captura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#100",
+      "source_sha256": "fe2f74bb78991f544baf21d946a5e72f31c2e11ae2b5a35502d72fb2250d9c46",
+      "text": "Idioma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#101",
+      "source_sha256": "3b52a4f3f31e1636fc4d5c9e9436fe1da33c5a32f052fab25c6e69437eb3a047",
+      "text": "N.º Forma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#102",
+      "source_sha256": "49ac2a44499ca85bf48d68a0f0e055ea99d83b2048c6c1b2561921ba489adb29",
+      "text": "Área 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#103",
+      "source_sha256": "1e12984543da893ddcc2f6480a48e8f41fdde891ffd0ae1fdb410c432488b8e5",
+      "text": "ano",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#104",
+      "source_sha256": "bee088d9a7dcc59f20f445b9da1b83ad9c51058f00dae3dce02139a10c376385",
+      "text": "mês",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#105",
+      "source_sha256": "3154a700141660f1814947fa5368b4743b8f125687648d57db0badf248ea785e",
+      "text": "dia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#106",
+      "source_sha256": "7a1e2b964b67224c75ff57ffd9fc81f91042cde766bcabfe83cfc5c42d2988eb",
+      "text": "Apelido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#107",
+      "source_sha256": "de907d10df98b498985b3f8f88402858e8817869a114aacc6919a0cec71fb3d6",
+      "text": "Normal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#108",
+      "source_sha256": "01324e540d059cfc7acd971b6e2def26391371114fae2ab5a4b3c52c85684725",
+      "text": "Sono",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#109",
+      "source_sha256": "3af01c498fe41db0acebedaf95e2414ec01ada1e1df9168e964eb88853938d03",
+      "text": "Veneno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#110",
+      "source_sha256": "1ad366f4b28037470c4db588b2ff93af12687f12b8763e3139576e28c410da20",
+      "text": "Queimado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#111",
+      "source_sha256": "e8399f36630b8da4c053de0c234582bf2c5eda5fc85b6a48ba40496686471146",
+      "text": "Congelado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#112",
+      "source_sha256": "f6f37d69c0574cc03d9fec57e487c7bd77253f006ee12366399f3c0a1dbf18c5",
+      "text": "Paralisado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#113",
+      "source_sha256": "e198edea34566b57893524b8b252d0aaa45bf3c7f936b1bdf86be8eedfe5cd07",
+      "text": "Muito envenenado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#114",
+      "source_sha256": "484d55613910eb8c0917fe308b499d474115ced993cd002a17d7cc75254330a4",
+      "text": "Nenhum",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#115",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "♂",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#116",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "♀",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#117",
+      "source_sha256": "1e1acf2ad9d955e41c3b62bc863c793bc86c8a00b21aa6cb5f2e4770caf0e07b",
+      "text": "-",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#118",
+      "source_sha256": "3e01fc596e81731611a09368c4f7f8463b643b3fce3b2510f45a64cadda11fb2",
+      "text": "ON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#119",
+      "source_sha256": "69b80525c5a9382fca353ac38b71516e0465ce7689e7ac2307d0528c4ae4c8f9",
+      "text": "OFF",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#120",
+      "source_sha256": "bda65c342ae32d999b0ca2151ad658beaad2dffabcef7c195d139cfa5299e8a6",
+      "text": "{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#121",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#122",
+      "source_sha256": "d1263b4b38868d301c6882f6b60ecbf7cd375438760bca8cebfdedddd28071e9",
+      "text": "{VAR:0106:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#123",
+      "source_sha256": "2aead321a2fe6431d128d4979f0c5e160c57b5834e33389a21485149b05909e5",
+      "text": "{VAR:0108:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#124",
+      "source_sha256": "12436027ac93681f394f8f978ac60d64cc08a8c6dece4b3cfd0eac1092d2af14",
+      "text": "{VAR:0105:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#125",
+      "source_sha256": "0ad9df88c5084f97464da1da079316b211c0f8e8ee7a40ae847463cb5573031e",
+      "text": "{VAR:0107:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#126",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#127",
+      "source_sha256": "ebee3d2ea17fa38d9fd170b48d0899ba88dee0c99bc28ac1acfbe38677492eaf",
+      "text": "Pokémon adicionado à equipe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#128",
+      "source_sha256": "6f6239c91b5e1a2b366e6dbdc13d4b83f35f87142830f11293e4dae6c33b5dc6",
+      "text": "Pokémon adicionado à Caixa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#129",
+      "source_sha256": "cad0722f52b1b48e71b28f527ef276a9f07b25e308c4d3a01fd1d07bf1a45e0d",
+      "text": "Repetir Pokémon{NEWLINE}LR: Trocar START: Adicionar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#130",
+      "source_sha256": "66fc4cafb8a91ec0a1861673749f01f27d4783ec5c3e7dd2e8a8e99829f4b9b0",
+      "text": "DBPoke1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#131",
+      "source_sha256": "edebdbaab63d7f389bb72e2cf86f3c7cda56275faeb183134fbf30d24fcc40a7",
+      "text": "Ovo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#132",
+      "source_sha256": "7121d75272526f90f3d0633023b06bf918d288c01fe6858ddbaf8da5c93c4c92",
+      "text": "A mensagem de teste usou um golpe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#133",
+      "source_sha256": "8f6c204b2518e8dac2588de64dcb13d54c33ff513929a6d88450d393fdd3049c",
+      "text": "Diamond",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#134",
+      "source_sha256": "cc0e95d79e4cd6557cad8ca164247c37f62181ea91e97f865738a9ac9970370a",
+      "text": "Pearl",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#135",
+      "source_sha256": "d9cc5f1d4bef75c5999b7331a2e589803b3d377fa04a22dd18686b7ce9078ecd",
+      "text": "Emerald",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#136",
+      "source_sha256": "310597e356bfe92ed5cc1754471415dfc2ee1af52b63ab81899bbe44dd29fb4d",
+      "text": "Sapphire",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#137",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#138",
+      "source_sha256": "2aead321a2fe6431d128d4979f0c5e160c57b5834e33389a21485149b05909e5",
+      "text": "{VAR:0108:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#139",
+      "source_sha256": "ef3026760c2074b66e2316387d3c19b2c29d39f718242aeee377d71af866a498",
+      "text": "ID atual:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#140",
+      "source_sha256": "6f5a92354c51231f608cc39555511c17f21688c412672dadfff12c6d6cd3ed4d",
+      "text": "Novo ID:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#141",
+      "source_sha256": "bda65c342ae32d999b0ca2151ad658beaad2dffabcef7c195d139cfa5299e8a6",
+      "text": "{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#142",
+      "source_sha256": "4487f6716bb1d8cc6ab3450431657f2d358b0b1de8dc1f497cd411656eae43f3",
+      "text": "A: Confirmar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0164#143",
+      "source_sha256": "67c1e3e3f434e0965f216c32b588790ae702b1f81a8da850474034b7442247b5",
+      "text": "B: Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

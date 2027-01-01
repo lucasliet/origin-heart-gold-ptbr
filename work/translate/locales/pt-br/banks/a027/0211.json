@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 211,
+  "source_bank_sha256": "b63e380be2cf30336bce98ee74f5dd1bbf07b5eb96cc7eb9c3b578c3dbf17b2b",
+  "strings": [
+    {
+      "ref": "a027/0211#0",
+      "source_sha256": "a19aa5b37cdeb736ec32dd3eb2c6b96ac72845e62209356dca08f33a4adec922",
+      "text": "Prof. Rowan: Oh, oh, {VAR:0103:0}!{SCROLL}Veio me mostrar como vai a{NEWLINE}sua Pokédex! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#1",
+      "source_sha256": "c8e768315f868178a5aa0a220b4ba8648945a3f53bf9fc74fe5a94b42dc745e3",
+      "text": "Hum...{SCROLL}Pokémon encontrados em Sinnoh: {VAR:0134:0}...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#2",
+      "source_sha256": "151ab302b4fbc3583a9c326b2b9a2e834ade62f4951bcb790d60b8e0090eba25",
+      "text": "O que houve?{SCROLL}Vai me mostrar a Pokédex sem ter{NEWLINE}capturado nenhum Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#3",
+      "source_sha256": "dfb3137767092ab1f9ce94d49a367581d70306e86883de67ebbfcbd0c31732fa",
+      "text": "Prof. Rowan: Você está se dedicando à{NEWLINE}Pokédex Nacional!{SCROLL}Estou torcendo por você!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#4",
+      "source_sha256": "bf09b82ae392121498688852731f0c91e59e3b96c74dfa99f9b54f12c78f320b",
+      "text": "Ora, ora!{SCROLL}Você já encontrou todos os Pokémon{NEWLINE}de Sinnoh!{SCROLL}{VAR:0103:0}! Volte ao meu laboratório.{NEWLINE}Espero você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#5",
+      "source_sha256": "77bc998b92a9957dd651f408cb49006eabf9ae4304d69de0cf778d1639bd85d3",
+      "text": "Ora, ora!{SCROLL}Você já encontrou todos os Pokémon{NEWLINE}de Sinnoh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#6",
+      "source_sha256": "a89bf5dfac1d0532ac51ae1d603eaadbe3fb49db180b2ff1adba0e4179e9f123",
+      "text": "Não tenha medo da grama alta. Procure{NEWLINE}mais Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#7",
+      "source_sha256": "3e02bbb7666d9857ed7f55c2c556682fdd2fc333e19acf6c8a2bf7f5cce2d6a0",
+      "text": "Você está pegando o jeito! Mal posso{NEWLINE}esperar para ver o que vem por aí!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#8",
+      "source_sha256": "ccc1b869bf10b9541e92f07a282388504877fa98888ee05ce7ed3a2bb1d32612",
+      "text": "Alguns Pokémon aparecem em{NEWLINE}lugares específicos. É só não{CLEAR}desistir de procurar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#9",
+      "source_sha256": "e77764f74ad31656af4bb509ab1baa8e725d1ba3e8858c68a8a66a9fc96c15ba",
+      "text": "Não é só na grama: cavernas e outros{NEWLINE}lugares também têm muitos Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#10",
+      "source_sha256": "9903231a9900485b639a98d23d7b077e562530e295df09565b0b73d5b92618f7",
+      "text": "A sua Pokédex está tomando forma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#11",
+      "source_sha256": "f2911c5859b9839fa572efeb022d910edf5b0f56702e0ab4b28a4e58bda17591",
+      "text": "Sabe usar uma vara de pescar?{SCROLL}Os Pokémon que vivem na água podem ser{NEWLINE}pescados com ela!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#12",
+      "source_sha256": "375c742364f410d556814e82cefe915c9f3cf09c673b5a1376d3ad6de48a359a",
+      "text": "Os Treinadores que esperam o seu{NEWLINE}desafio pelo mundo também têm{CLEAR}muitos Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#13",
+      "source_sha256": "5160bafed74c29b481f04ab80868842e383feed48d53bda21d4828b1f28a3654",
+      "text": "A sua Pokédex está bem completa!{SCROLL}Dá para dizer que ela guarda as pegadas{NEWLINE}da sua aventura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#14",
+      "source_sha256": "e01db5f5b61d5a0a4e2738ead554dc15c6ba25d7a20c2c18c46f7e5bd65f263e",
+      "text": "Falta só um pouco para encontrar todos{NEWLINE}os Pokémon de Sinnoh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#15",
+      "source_sha256": "99e66ba7ec7cac5a1c2d9216023d2e7b0120dd18ca3d763e39db98327b8cd5db",
+      "text": "Prof. Carvalho: Oh, oh, {VAR:0103:0}!{SCROLL}Veio me mostrar como vai a{NEWLINE}sua Pokédex! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#16",
+      "source_sha256": "99e66ba7ec7cac5a1c2d9216023d2e7b0120dd18ca3d763e39db98327b8cd5db",
+      "text": "Prof. Carvalho: Oh, oh, {VAR:0103:0}!{SCROLL}Veio me mostrar como vai a{NEWLINE}sua Pokédex! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#17",
+      "source_sha256": "7c3d20745351e83c1103769e1f186ab40619fbd73c066580564e3579e42bf24f",
+      "text": "Hum...{SCROLL}Pokémon capturados: {VAR:0134:0}...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#18",
+      "source_sha256": "4883c18382eefee497342f18036d02e9b4e6d1bd5942ca9cbfa41d6f431615b3",
+      "text": "Entendi...{SCROLL}Quando quiser que eu avalie a sua{NEWLINE}Pokédex, venha aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#19",
+      "source_sha256": "6424fe606d43f13e2f47fbdd7e59c7e7c202f72ebe7e536432e705d32b27146f",
+      "text": "Existem mais de 400 espécies de Pokémon{NEWLINE}no país.{SCROLL}Capturar todas exige{NEWLINE}muita determinação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#20",
+      "source_sha256": "cfc425b99c680d189f79ca55e0135a2da7f4019654da53bc1aae14f5f44a8e0c",
+      "text": "Hum! Vai devagar, mas o número de{NEWLINE}Pokémon capturados{SCROLL}está mesmo aumentando!{SCROLL}Continue se esforçando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#21",
+      "source_sha256": "2f4cb4e63e50589a0144633b8b5dc54ebae4858ca0dfeebff3ee1ee0a86299c5",
+      "text": "Para capturar um Pokémon selvagem,{NEWLINE}reduza bastante os PS dele e só então{CLEAR}jogue uma Poké Bola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#22",
+      "source_sha256": "bdb3182b342fb022819c43f0399960b1bc2b0d653a22aed2c7b6d9a2b19650bc",
+      "text": "Mesmo que você não capture um{NEWLINE}Pokémon, se fizer uma troca, ele entra{CLEAR}na Pokédex!{SCROLL}Troque bastante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#23",
+      "source_sha256": "41a604a0622e14e8e13aaf506e8c8f1a3472f0bb31aba2e215e2134a3d2389a6",
+      "text": "Vai ao Grande Pântano?{SCROLL}Lá há Pokémon que não aparecem em{NEWLINE}nenhum outro lugar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#24",
+      "source_sha256": "357b90f68955ac2517d6af49b3db8e9b7ed62b21cfbe1f968dc4e583be40b92e",
+      "text": "Alguns Pokémon evoluem.{SCROLL}Isso é muito importante, então não{NEWLINE}se esqueça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#25",
+      "source_sha256": "4ec0d0e4cd97b1f994d8189f76fe4d30c4228ad27f5137a9834bdea41d2be3c8",
+      "text": "Com você cuidando da Pokédex, eu não{NEWLINE}me preocupo!{SCROLL}Continue assim e capture ainda{NEWLINE}mais Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#26",
+      "source_sha256": "854db7f7585913d92f4d18c80f1ca2445221d510ea995821ad96545d8715c603",
+      "text": "Cada espécie de Pokémon evolui de um{NEWLINE}jeito. Você sabia disso?{SCROLL}Há até Pokémon que evoluem sem{NEWLINE}precisar de nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#27",
+      "source_sha256": "24b9a24f60b379f5bc521c7132ab021236453f2b01bc3409fc43b075f876fde3",
+      "text": "Às vezes, os Pokémon aparecem{NEWLINE}aos montes!{SCROLL}Não perca essa chance!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#28",
+      "source_sha256": "99ea8eb93ccd56a85d69a1006fd1a7674c78ef795bd9573b8bb55162fd7abc07",
+      "text": "Não acredito! Já são mais de{NEWLINE}300 espécies!{SCROLL}É impressionante, mas dá para ir ainda{NEWLINE}mais longe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#29",
+      "source_sha256": "5ab0896247b57bf2dbf0f19ca4e8463a5cf7634574b35b5f6aec82dbcf26f372",
+      "text": "Os Pokémon selvagens que aparecem{SCROLL}mudam conforme a hora do dia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#30",
+      "source_sha256": "312a630afc05b9a82c8a5b5222cfd2240b5799592d208b7d59eb059bffc897ad",
+      "text": "Ah, sim! Pokémon que não apareciam na{NEWLINE}região de Sinnoh{SCROLL}agora surgem por toda parte!{SCROLL}Mesmo num lugar que você já visitou,{SCROLL}pode haver Pokémon novos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#31",
+      "source_sha256": "01d1f8340f5f3c2d38367d4433cbc819f399b103cb062d941213c061e8fed739",
+      "text": "{VAR:0103:0}, já foi ao Parque dos Amigos?{SCROLL}Lá, talvez dê para capturar muitos{NEWLINE}Pokémon raros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#32",
+      "source_sha256": "a9e1c0be6070d9d87be4fa30923777c93d748e9a29ba7aa092e57e881cb8fa79",
+      "text": "{VAR:0103:0}, vai ao Parque dos Amigos?{SCROLL}Lá, às vezes, dá para capturar{NEWLINE}Pokémon preciosos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#33",
+      "source_sha256": "2e855002ad01e43a36b9f984587d3f474d7e5f0be5d9fc2017838c37969a0eec",
+      "text": "Hum! A sua Pokédex está{NEWLINE}quase completa!{SCROLL}Não gostaria de seguir a carreira de{NEWLINE}Professor Pokémon um dia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#34",
+      "source_sha256": "8f11ae618435525a87ad46d2a46d78482d40db5e137cb6d40c2b3ab30f268ef6",
+      "text": "Oh... Você já capturou um bom número{NEWLINE}de Pokémon.{SCROLL}É o resultado de tanta procura!{SCROLL}Com um Poké Radar, dá para achar{NEWLINE}Pokémon novos na grama que se mexe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#35",
+      "source_sha256": "7335487608a6e1f1d74f22fbce625a36395af8e58ad579ffa96244fe5cc9d1f3",
+      "text": "A diversidade dessas criaturas{NEWLINE}chamadas Pokémon me espanta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#36",
+      "source_sha256": "b4e20106bfa81e6cbfd5af3a96c585af0e53313c498a1e5d88bfd186eb1687ba",
+      "text": "Muito bem, muito bem! Falta só um pouco{NEWLINE}para completar a Pokédex!{SCROLL}Quando terminar, você com certeza{NEWLINE}vai entender{SCROLL}o que os seus Pokémon significam{NEWLINE}para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#37",
+      "source_sha256": "a40aad04b01bcf5da0baeeec4c363b6adc2e7f33d96dfb90bd032ddca71dffe6",
+      "text": "Hum, falta só um tiquinho{NEWLINE}para completar!{SCROLL}Veja se não deixou nada para trás e{NEWLINE}termine logo a Pokédex!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#38",
+      "source_sha256": "33e5cda7da2dda7016ea3a4a2b2a9744918c164608f03ad4b9bea349ac546bac",
+      "text": "{VAR:0103:0}! Você conseguiu!{SCROLL}Enfim completou a Pokédex Nacional!{SCROLL}Mais do que pela descoberta de Pokémon{NEWLINE}raros, sou grato{SCROLL}por ter encontrado alguém como você{NEWLINE}no caminho!{SCROLL}Agradeço do fundo do coração! Muito,{NEWLINE}muito obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#39",
+      "source_sha256": "883bb9b5130337bee31a75e2a0e0178bceb1deb395c84459fa63b7244c0a81e0",
+      "text": "{VAR:0103:0}! Você conseguiu!{SCROLL}Enfim completou a Pokédex Nacional!{SCROLL}Mais do que pela descoberta de Pokémon{NEWLINE}raros, sou grato{SCROLL}por ter encontrado alguém como você{NEWLINE}no caminho!{SCROLL}Agradeço do fundo do coração! Muito,{NEWLINE}muito obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#40",
+      "source_sha256": "33827018b046cfee077ae253eaef4755e550393e84fcd215357e257bac74be40",
+      "text": "Conectado ao PC do Professor Rowan!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0211#41",
+      "source_sha256": "d0a9eefe1e45a6d4a310f66ad511d9c21a95558ced76b75b411f9bcaa5114edc",
+      "text": "Conectado ao PC do Prof. Carvalho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

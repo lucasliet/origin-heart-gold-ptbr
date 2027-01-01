@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 17,
+  "source_bank_sha256": "0236be5cf87dec36e25907ce30eef1f8882309e58df42f23cf48e5b66ed7c5f5",
+  "strings": [
+    {
+      "ref": "a027/0017#0",
+      "source_sha256": "7c78b7839ca58a03e59d6435a31c3d628d5e3abb24b73f825022300c24ee219f",
+      "text": "Qual instalação você quer desafiar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#1",
+      "source_sha256": "dc115afa22cee4f10d43cc1ea62d8db5cfc5b7a61e80b3bfa6e3d03cf489ba1c",
+      "text": "A conexão de {VAR:0103:0} parece instável.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#2",
+      "source_sha256": "a27cf3ec9bfec482e0c7c45f9ac3458267ae85a1bbc15e6c06e1e70709f120e0",
+      "text": "Escolha os Pokémon que vão participar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#3",
+      "source_sha256": "ba3dde5738092bad291cb920ce09df8837722c2465d2efd1112e0a932db3455a",
+      "text": "A instalação ou o nível é diferente do{NEWLINE}que a outra pessoa escolheu. Escolha{CLEAR}de novo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#4",
+      "source_sha256": "5d6656d497bfa18087bb8ea5b5c24503d1e02bf7706d796dae54924df4652049",
+      "text": "Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#5",
+      "source_sha256": "0a812f7ff3ca329a2d70e4419e8ee7de5f51be3ac2c932f57acce7c30e4bc03d",
+      "text": "A sua sequência de vitórias é diferente{NEWLINE}da outra pessoa.{SCROLL}O desafio vai começar do zero.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#6",
+      "source_sha256": "9b63c3601cc3b7b3240bf5f471df6a207ba43260e9951053c8ba679103387861",
+      "text": "As duas pessoas{NEWLINE}escolheram {VAR:0100:0}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#7",
+      "source_sha256": "a9f84946da3072d8ccc12b62d83b0488fab5ea091902315c77582ab618867de9",
+      "text": "As duas pessoas escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#8",
+      "source_sha256": "c92301807bdfeaa9bf09ec5104e9f74bdbd33628dbc05729e1f28394f7b0fee5",
+      "text": "Há itens repetidos entre as{NEWLINE}duas equipes!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#9",
+      "source_sha256": "9b63c3601cc3b7b3240bf5f471df6a207ba43260e9951053c8ba679103387861",
+      "text": "As duas pessoas{NEWLINE}escolheram {VAR:0100:0}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#10",
+      "source_sha256": "a9f84946da3072d8ccc12b62d83b0488fab5ea091902315c77582ab618867de9",
+      "text": "As duas pessoas escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#11",
+      "source_sha256": "946dd068778010a265cf211d241508c5da5f0ade7258dd364f4ca6b55cb2f2b8",
+      "text": "Não pode haver Pokémon iguais! Não dá{NEWLINE}para participar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#12",
+      "source_sha256": "f55bcceb79883cdc0a296eeb14ecb816ecf6f4bd08867807091f12efee82fc8e",
+      "text": "As duas pessoas{NEWLINE}escolheram {VAR:0100:0}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#13",
+      "source_sha256": "56e53cb85bcf4adfb174c051b743173653ff036f876329002a1c61275527c09a",
+      "text": "As duas pessoas escolheram {VAR:0100:0}{NEWLINE}ou {VAR:0100:1}!{SCROLL}Conversem e escolham de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#14",
+      "source_sha256": "f4f70d7220e312775b973acf952318b3eeeffc3e0ffe03ba924abfeca8a7af8a",
+      "text": "Qual quer desafiar: Nível 50 ou{NEWLINE}Nível Livre? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0017#15",
+      "source_sha256": "7c8890c6f72589ab8fa1dd894ab3abf56c1758b4da9b9026c95a407a6da49f55",
+      "text": "Há uma sequência de vitórias em{NEWLINE}andamento no {VAR:0100:0}.{SCROLL}Quer apagar esse registro e{NEWLINE}começar de novo no {VAR:0100:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#16",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#17",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#18",
+      "source_sha256": "39ecc16c6484e27156b10eb9942a1c7ff3e674fb6ba72228a3a1beb3b1fa0df9",
+      "text": "Escolha de novo, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#19",
+      "source_sha256": "e26e2d9086b352c70df8ce54d2950850d5f952f5bc445b1d02242ab45e678595",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#20",
+      "source_sha256": "6192fde55dc9a686faa5dcb21cefd385efc0fd4ffef5bf3c5c5a8229d73714e5",
+      "text": "Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#21",
+      "source_sha256": "361111bf0686fc95fe77015ba3ce5f0a2a002ebaca0bf6e85f82777ada02664d",
+      "text": "Quer jogar com {VAR:0103:0} de novo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#22",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#23",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#24",
+      "source_sha256": "dbbdcbc822d0968563390eb5ba5daef598662e555c84932f5847a4db99408316",
+      "text": "Aguardando a escolha da outra pessoa.{NEWLINE}Espere um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#25",
+      "source_sha256": "dc115afa22cee4f10d43cc1ea62d8db5cfc5b7a61e80b3bfa6e3d03cf489ba1c",
+      "text": "A conexão de {VAR:0103:0} parece instável.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#26",
+      "source_sha256": "2cb0023f5478a2dd4e43e2942a77e64953c9ca240c9465f5fa1c6779307bb5cb",
+      "text": "TORRE DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#27",
+      "source_sha256": "360fb375f8bfbbe995d25ddf5c2e93f1e5c39342e85b8afe8a384a6fc8c2c8c9",
+      "text": "FÁBRICA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#28",
+      "source_sha256": "587cac2bfb250b4cc60dcaf8e9aa3ff09cb356ff9ce3857799cb618f81314999",
+      "text": "CASTELO DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#29",
+      "source_sha256": "ba0898df12ff02a09be935b3cc57bb7abb389a1d09cc698eaa01710aaecdb300",
+      "text": "PALCO DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#30",
+      "source_sha256": "8fb8f5874018742dcc32babe6000c8cf118c281bd4296e42df51a4c43820db1f",
+      "text": "ROLETA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#31",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#32",
+      "source_sha256": "693663cf3b1d23da68596b702e465f7025f4d59bee9518fe1a89ce38495cad86",
+      "text": "NÍVEL 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0017#33",
+      "source_sha256": "9ee3c076a148a2972a7f42fc1f4a0506235540f11cc71dc4fa9ecd31297499cf",
+      "text": "NÍVEL LIVRE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0017#34",
+      "source_sha256": "d8d6d64fceac98189ebfb82ff9edeabfecb6aca95b5041c64bff82d4528d0988",
+      "text": "O seu progresso é diferente do da{NEWLINE}outra pessoa.{SCROLL}Desligue o console, escolha os Pokémon{NEWLINE}de novo e volte a tentar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

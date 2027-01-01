@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 764,
+  "source_bank_sha256": "81e4dee39ca9b931c2a3bf66ef8a0d4738cde8a73f03f7006675ed7a43d7331a",
+  "strings": [
+    {
+      "ref": "a027/0764#0",
+      "source_sha256": "6a7e32647e285f1f3f03b4a9a398116bcae947d9b842c55b08e8cc94d0209a12",
+      "text": "Quer jogar {VAR:0300:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#1",
+      "source_sha256": "041ef3e9eb873e90b4d8315a2191b1122dabbe898d4c8be7c063de1c4ef8155a",
+      "text": "PARTICIPAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#2",
+      "source_sha256": "9238d83c2f309c99c1298e2f283817c726ec0c2f840c345cbdcea9363d5595b0",
+      "text": "REGRAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#3",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#4",
+      "source_sha256": "aecb89aa89a772a78cc6f5ee29e6f4d2f37dbdce7624d46c44f6f106739420ea",
+      "text": "Não foi possível entrar no grupo{NEWLINE}de {VAR:0300:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#5",
+      "source_sha256": "286253bdea6c0463d6223049215e1d7aecd7cfd85c6a4ce0e54b07c1be011afe",
+      "text": "Uma partida está em andamento. Espere{NEWLINE}terminar para participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#6",
+      "source_sha256": "3ae7a7d208df41326c7247b2b3bc6f96b249d9e1dd64a9691532774bac5ad0c6",
+      "text": "Inscrição em {VAR:0300:0} concluída!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#7",
+      "source_sha256": "77885695f57b4dd81d5dcc753284234fc0de3fa5c020fa44f8aecb2416242171",
+      "text": "Aguarde até os{NEWLINE}preparativos terminarem.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#8",
+      "source_sha256": "d35e1a38b76cabb522ca6396197224a9c2de2103a11172e469638eea91a6bea5",
+      "text": "A conexão de um membro falhou.{NEWLINE}{VAR:0300:0} foi cancelado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#9",
+      "source_sha256": "e70405367d2135994d2703ef1ca8cfd571899354046e00ca998e88aa276945b8",
+      "text": "Aguardando os outros membros...{NEWLINE}Botão B: Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#10",
+      "source_sha256": "e70405367d2135994d2703ef1ca8cfd571899354046e00ca998e88aa276945b8",
+      "text": "Aguardando os outros membros...{NEWLINE}Botão B: Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#11",
+      "source_sha256": "b3fad0127a6f3247438eb2cade1ff6a0b65d7ce8595ceaf0ed7bfac4ff093ea5",
+      "text": "O jogo já vai começar! Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#12",
+      "source_sha256": "7256881bb0ae39e4cbe362d00ce614d50e32243d3bb0de13a95238dd9ddd6cee",
+      "text": "{VAR:0300:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#13",
+      "source_sha256": "1016d445427cbd252f6697e19144460cb8a1a27dbcfa3a26573add513e230e20",
+      "text": "Inscritos: {VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#14",
+      "source_sha256": "3eb93fe2349074172e001d7faa1fa142c1eadfad5d26d9fc22b89a05e3ce4ce7",
+      "text": "Vagas restantes: {VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#15",
+      "source_sha256": "795593bc01c0d1016be7d3a6cf3d469684b4c1cca5e0f9123021ecb7d728d54e",
+      "text": "Faltam {VAR:0133:0} segundos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#16",
+      "source_sha256": "8e550e1647231f7d198c510f3368e7ba23bd87058d25794bb1c4a83b9e5510ee",
+      "text": "Já há jogadores suficientes. Que comece{NEWLINE}o jogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#17",
+      "source_sha256": "59a045b778cb53582e33208bee2d7b1daab7ccde04e26d48d621b3b895352158",
+      "text": "A conexão de um membro falhou.{SCROLL}Inscreva-se de novo, desde o começo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#18",
+      "source_sha256": "184074cac2fd58836b0cbec33ae5f0b932cfee8e6be6dd218d69eec43dca18fc",
+      "text": "O tempo acabou. Que comece o jogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#19",
+      "source_sha256": "b8796971c3ceba75bfc91e2d07b868aa1427cff374095867b008c79e5f7b9d64",
+      "text": "Não apareceram membros suficientes{NEWLINE}a tempo.{SCROLL}Inscreva-se de novo, desde o começo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#20",
+      "source_sha256": "58d935b3a4bfcf200593cd92582af5aca6aca6dad39644d58bdb41fcb7875f7b",
+      "text": "Desculpe, já está cheio. Não dá para{NEWLINE}entrar agora.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#21",
+      "source_sha256": "f0b1857c845d7621c7673ed631a24e4cb329cc6e93380b96b3e0dfcac87f26a9",
+      "text": "O tempo acabou. {VAR:0300:0}{NEWLINE}foi cancelado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#22",
+      "source_sha256": "50b09cfc367b7b4b0f1463edc05d045cc1fbb902a983dbf1265ad9eb00d50cac",
+      "text": "{VAR:0300:0} está fechado agora.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#23",
+      "source_sha256": "65bc541d22b6110ee568914d4d3ae8beb2dae6de60bd9907dd3b1e7d439f13da",
+      "text": "Sair de {VAR:0300:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#24",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#25",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#26",
+      "source_sha256": "56ce2fac5945ae8ef9a2068f84587317bb1718fb65d741c2232a3a2886d0a31d",
+      "text": "Você foi a primeira pessoa a entrar.{SCROLL}Se sair, o grupo será desfeito.{NEWLINE}Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#27",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#28",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#29",
+      "source_sha256": "ecadb4fc303cc4ba444afe89eedc1362d235ef717dfc35a223316d40df89fa95",
+      "text": "Você escolheu sair.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#30",
+      "source_sha256": "e32330f868ac2bcfd7977f107f25127ae5eca6e2445cf84cda0fed85782f8301",
+      "text": "O Desfile é mais tarde. Espere por ele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#31",
+      "source_sha256": "eeee728c48146f7ccd3e73eb7d8041ec98a1825ba53d85ded6ffcb7bf380e742",
+      "text": "Esperando o Desfile passar...{NEWLINE}Botão B: Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#32",
+      "source_sha256": "6ee981b0d91e2dfe975e958fc94b91242225d6b0a816b830eec4f1565f9fb4c0",
+      "text": "Parece que não há mais lugar{NEWLINE}nos Carros...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#33",
+      "source_sha256": "d9d0458c090af4c3f97bcfc0e9c8b108a955a1abfc6e5ebf1165e0a99fd9a6fb",
+      "text": "O Desfile acabou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#34",
+      "source_sha256": "30e0370c549ef55221ea9175e9a6475dfc5a09ff0ca00d6e64bd337fb23f3564",
+      "text": "{VAR:0300:0}{SCROLL}Lance frutas na boca de um{NEWLINE}Swalot giratório.{SCROLL}Ganhe pontos extras acertando frutas{NEWLINE}em sequência.{SCROLL}Marque ainda mais durante a Hora{NEWLINE}da Febre.{SCROLL}Mire com calma ou jogue sem parar: a{NEWLINE}escolha é sua!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#35",
+      "source_sha256": "6f33c0bd5df3d74800068dad92b5ca3e877a2672e8ddec23e5a91b96b53e7b14",
+      "text": "{VAR:0300:0}{SCROLL}Role a bola mantendo um Mime Jr.{NEWLINE}equilibrado em cima.{SCROLL}Se o Mime Jr. não cair, luzes piscam e{NEWLINE}começam os aplausos.{SCROLL}Se todos conseguirem continuar, as{NEWLINE}cortinas sobem.{SCROLL}Tente manter o seu Mime Jr. equilibrado{NEWLINE}na bola!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0764#36",
+      "source_sha256": "7b4c0d54ad5eb0a361764a0199afb882925097baa7700971d876f51af85e684d",
+      "text": "{VAR:0300:0}{SCROLL}Aperte a bomba bem de cima para encher{NEWLINE}um balão até estourar.{SCROLL}Aperte várias vezes, até a bomba ficar{NEWLINE}vermelha, para entrar mais ar.{SCROLL}Os Wynaut que dão voltas{NEWLINE}também ajudam.{SCROLL}Alinhe um Wynaut com a bomba para{NEWLINE}aumentar o ar, mas cuidado:{SCROLL}com um Wynaut magrinho, entra{NEWLINE}menos ar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

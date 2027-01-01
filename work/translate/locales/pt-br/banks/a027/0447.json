@@ -1,0 +1,1989 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 447,
+  "source_bank_sha256": "08402a4280fc31296eb430d56755ae7893bb09c200b9f866a29b1c23db1385a4",
+  "strings": [
+    {
+      "ref": "a027/0447#0",
+      "source_sha256": "38f98ac92849d8a990fe8727734098b69415cf9ef6f91b06686c20f9de7f2b54",
+      "text": "Giovanni: Eu me perguntava que{NEWLINE}barulheira era aquela na porta. Então{CLEAR}alguém entrou.{SCROLL}Invadir o meu Ginásio à força... Você{NEWLINE}tem coragem e ousadia, jovem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#1",
+      "source_sha256": "e86ed77c7dcaf08e0f8c2b98afefd949628919816f019e72ea8ad75589c5e050",
+      "text": "Blue: Não pode ser!{SCROLL}Como é que fui perder para você?!{SCROLL}...{SCROLL}Tsc, fazer o quê... Tome, é a Insígnia{NEWLINE}da Terra.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#2",
+      "source_sha256": "4dd24df795d219665b5a56baa3a333a1737f1849fe92ca5d666b56d3697a0814",
+      "text": "{VAR:0103:0} recebeu a Insígnia da Terra{NEWLINE}de Giovanni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#3",
+      "source_sha256": "2d2df058f24c1dfb5da2ca479c5689215855ef58cf32dbc10981d40b2ed64e0e",
+      "text": "Blue: Com essa Insígnia, você pode usar{NEWLINE}Escalada, o golpe da MO! E tem mais!{SCROLL}Leve isto também!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#4",
+      "source_sha256": "ced018c5993ae01bfc39ba93fa9b1e6c9d3dbef50ef173c77e22abdc8e168bfe",
+      "text": "Blue: Ela contém Sala de Truques!{SCROLL}Por um tempo, os Pokémon mais lentos{NEWLINE}atacam antes dos mais rápidos.{SCROLL}É um golpe tão traiçoeiro quanto o{NEWLINE}nome, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#5",
+      "source_sha256": "fde1d67f30b95b20d6703051ffe6b72bb2e41781da08cfca4da442e06d5ec3bd",
+      "text": "Blue: ... ... ...{SCROLL}Eu me enganei. Você sabe mesmo treinar{NEWLINE}Pokémon! Eu admito!{SCROLL}Mas olhe lá! Não se esqueça! Um dia, eu{NEWLINE}ainda vou vencer você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#6",
+      "source_sha256": "90734bcd06d6eddcf487655a499b7f5c3da208b4121a62d54cb8fec5bab84136",
+      "text": "Quem é você? O que veio fazer aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#7",
+      "source_sha256": "917a8ff76bf84e3f99bdfe9c640b14db13426fa2b57096de0386f2670699e3c3",
+      "text": "{VAR:0103:0}: Eu me chamo {VAR:0103:0} e venho{NEWLINE}da Cidade de Pallet. Vim desafiar o Líder{CLEAR}de Ginásio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#8",
+      "source_sha256": "2eade80e72bb885ef70625875ab5f8b7d1987fd1add85e99a1c5fcda5fee6aed",
+      "text": "{VAR:0103:0}: Nossa, que susto! Não{NEWLINE}precisa gritar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#9",
+      "source_sha256": "d1511de5b0ec51d5fcd62237de5f71bc3924f1a67dbacd3537de6d021051fb3f",
+      "text": "Ginásio Pokémon da Cidade de Viridian",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#10",
+      "source_sha256": "ed12b5a85d4d0769c457b8bf8f28942d7aa1d0ff06b0414804f8a4a0779b9f4d",
+      "text": "Ginásio Pokémon da Cidade de Viridian{SCROLL}Líder: Giovanni Treinadores{NEWLINE}vencedores: {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#11",
+      "source_sha256": "60ddfaed7522d22e81b6720b7a24fe0492477669abb263d8c3de320d737421ae",
+      "text": "{VAR:0103:0}: O chão parece meio{NEWLINE}escorregadio. É mais seguro guardar o{CLEAR}meu Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#12",
+      "source_sha256": "9fb0cd432de4b5d039e10153dab38892ddfd374fed53caaa33725b7b23e941be",
+      "text": "{VAR:0103:0}: Ai, que chão escorregadio mais{NEWLINE}chato! É melhor guardar o meu Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#13",
+      "source_sha256": "21bdb39a2884dec80c0df0faa95bb5d12902ed7e02f26592182606d1704893d6",
+      "text": "Vá embora! O Líder de Ginásio não tem{NEWLINE}tempo para você agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#14",
+      "source_sha256": "6f0efff8d111fab7a457553a8c65ea08fcbe7b6568c38194f34f4b692546a0c7",
+      "text": "{VAR:0103:0}: Desculpe, mas ainda quero{NEWLINE}desafiar o Líder de Ginásio. Por favor,{CLEAR}me deixe passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#15",
+      "source_sha256": "9f40c08f7cfa45b1252df2821f52caea52b73d5fa170b61596785fd9be6ea413",
+      "text": "{VAR:0103:0}: Ei! Ei! Que atitude é essa?!{SCROLL}Os Ginásios não são lugares para{NEWLINE}Treinadores aprenderem e batalharem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#16",
+      "source_sha256": "bc88e6779b41a33ea3c52441e0ef88a545708b3a6b9039689e7d9b0df1677cf1",
+      "text": "Não gostou? Então vá para casa! Não{NEWLINE}tenho tempo para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#17",
+      "source_sha256": "13488f7367dbb9fa41e82e238464e9a9e75c86b30fe0bf6a15894fde4e711db4",
+      "text": "Você está pedindo para apanhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#18",
+      "source_sha256": "2aac668193cba8e17c8e30cfbd867838c5c71540de5a0d9e3769eab2390a1af6",
+      "text": "Olá. O Líder de Ginásio Giovanni está{NEWLINE}fora no momento. O Ginásio de{CLEAR}Viridian não está aceitando desafios{CLEAR}por enquanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#19",
+      "source_sha256": "035d97b64e64eef4dadc2c769b31a6592379eb205cc0f8454e5acb764e0100b7",
+      "text": "Ir embora agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#20",
+      "source_sha256": "e6827cd286a343dfc509aba705663f18e060d596073c807ff26b9ea3bab76df4",
+      "text": "Ótimo. Agora suma daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#21",
+      "source_sha256": "752f7af43ae2f90a1cf922bbfc130dc64def80f307f4f2be4a3b76322d775e51",
+      "text": "O Ginásio não está recebendo ninguém{NEWLINE}agora. Fora daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#22",
+      "source_sha256": "15cffd7672f1206b960835101e7023a7f52e75f36ef0f9e0b11810b9f809e390",
+      "text": "{VAR:0103:0}: Olá, vim desafiar o Ginásio{NEWLINE}de Viridian.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#23",
+      "source_sha256": "5b6b5da2fcfd2e1c37cd3147b5baa07add199d30ea33ecb116d12e5840003647",
+      "text": "{VAR:0103:0}: Aquele guarda era tão{NEWLINE}mal-encarado... Não esperava que o{CLEAR}Líder de Ginásio fosse tão cavalheiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#24",
+      "source_sha256": "f99272efdcd5b591b8a668694ca41512aa0debbe7d4b52aaf0c58ec5e37e9ffd",
+      "text": "Giovanni: Ha-ha-ha-ha! Que{NEWLINE}pessoa interessante.{SCROLL}Depois de tanto esforço para chegar{NEWLINE}até aqui, seria deselegante recusar o{CLEAR}seu desafio.{SCROLL}Giovanni: Venha. Vou mostrar a minha{NEWLINE}força como Líder de Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#25",
+      "source_sha256": "fedab9cb279911cbcf555c23f3ddf975c9bdf2feced19c470621214af305b76e",
+      "text": "Archer: Como um pirralho entrou aqui?{NEWLINE}Para que servem aqueles guardas?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#26",
+      "source_sha256": "75c968fd2121104bf4e884bfab9a04831d5c1dfd290ccb118a8ebd07fea5a20f",
+      "text": "Archer: Ah! Esse pirralho não{NEWLINE}é brincadeira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#27",
+      "source_sha256": "7daae3500eb1f15f5cd81855019e5f260003f5838efce20b0f8e87499e6116f3",
+      "text": "Giovanni: Espere. Parece que está{NEWLINE}chegando uma mensagem urgente.{SCROLL}...{SCROLL}...{SCROLL}Giovanni: Ele fugiu?! ...{SCROLL}Giovanni: Que pena, jovem. Parece que{NEWLINE}hoje não vou poder sentir o seu{CLEAR}espírito de luta.{SCROLL}Quando você ficar mais forte,{NEWLINE}batalharemos de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#28",
+      "source_sha256": "95a537ac8c45856b45ab5d285f9f23369dc4536ce30e39acdc376b8e113ab3f4",
+      "text": "Oh? Você ajudou uma menininha a{NEWLINE}capturar o primeiro Pokémon da{CLEAR}vida dela?{SCROLL}Hum. Ajudar os outros a realizar{NEWLINE}pequenos desejos, transmitir carinho{CLEAR}com pequenas gentilezas...{SCROLL}Isso prova muito bem a sua virtude. Tem{NEWLINE}a minha aprovação. Pode passar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#29",
+      "source_sha256": "c554cede2fa5b9d2a4678df9063dba777613d742640c1cb1ff097080080de751",
+      "text": "Olá, desafiante. O Líder de Ginásio{NEWLINE}Giovanni voltou de viagem, e o Ginásio de{CLEAR}Viridian está aberto a desafios de novo.{SCROLL}Mas o Giovanni é o Treinador mais forte{NEWLINE}da região. Não é qualquer pessoa que{CLEAR}pode encontrá-lo.{SCROLL}Para ver o Giovanni, você precisa{NEWLINE}passar por três provas: Virtude,{CLEAR}Sabedoria e Técnica.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#30",
+      "source_sha256": "779c61a4bbb26c74b34aa4f79af6233916236ed40e0c26dc0a987540b5aa61c0",
+      "text": "Sou o examinador da prova da Virtude.{SCROLL}Para provar a sua virtude, você precisa{NEWLINE}fazer algo que ajude alguém na Cidade{CLEAR}de Viridian. Só então poderá seguir.{SCROLL}Se não souber o que fazer,{NEWLINE}experimente dar uma volta pelas ruas{CLEAR}da Cidade de Viridian.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#31",
+      "source_sha256": "f534beef112c7b23e18cac50697a26d42d03f82c31bf2142a8f4a56377c62095",
+      "text": "A sua virtude é mais do que digna de um{NEWLINE}encontro com o Líder de Ginásio{CLEAR}Giovanni. Por favor, siga em frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#32",
+      "source_sha256": "91856736208dfdbcd8b78fd6620555b479fc59e6921fb2364b03ab22acdad6a1",
+      "text": "{VAR:0103:0}: Você é o chefe da Equipe{NEWLINE}Rocket?! Onde está o Sr. Giovanni? O{CLEAR}que vocês fizeram com ele?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#33",
+      "source_sha256": "773b57f5a64c940e1339e3dea35adea45e11204463819a6bd1a145763fb3ae7c",
+      "text": "Chefe da Equipe Rocket: Ha-ha-ha-ha!{NEWLINE}Eu sabia que, mais cedo ou mais tarde,{CLEAR}você chegaria até aqui.{SCROLL}Obrigado por se preocupar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#34",
+      "source_sha256": "e3a8021c8b8fa59b8920c4f346f506c6ac8eb90295089ac1642095516b0ed0be",
+      "text": "{VAR:0103:0}: O quê?! Me preocupar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#35",
+      "source_sha256": "09851e385efaf86028103797e33f993d3c637045a1927a16f23211dab0a838f6",
+      "text": "Chefe da Equipe Rocket: Permita que eu{NEWLINE}me apresente. Sou o Líder do Ginásio{CLEAR}de Viridian...{SCROLL}e também o chefe supremo da Equipe{NEWLINE}Rocket... Giovanni.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#36",
+      "source_sha256": "02bcc69730457559d70db3d75e216ecf66b546222dc5648dfc2c6246626e8c71",
+      "text": "{VAR:0103:0}: É m-mentira...! Você não pode{NEWLINE}ser o Sr. Giovanni!{SCROLL}O Líder de Ginásio que criou as{NEWLINE}três provas de Virtude, Sabedoria{CLEAR}e Técnica...{SCROLL}que ensina todos a dar valor ao caráter{NEWLINE}e à mente... não pode ser o chefe da{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#37",
+      "source_sha256": "b57c6e2ebbe367f7730bd520ece698f52b1576167c97b4ce25ccc4138d765a13",
+      "text": "Giovanni: Aquelas provas ridículas só{NEWLINE}serviam para polir a minha imagem.{SCROLL}Era teatro para a Liga Pokémon. Nada{NEWLINE}além de um truque para despistar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#38",
+      "source_sha256": "b700f3dfb0f38b05c6177117aa7d628130a5299d826f31aeba75b378b6bc17b3",
+      "text": "{VAR:0103:0}: Como pode... O Treinador{NEWLINE}exemplar que a região inteira admira...{SCROLL}é o chefe da Equipe Rocket?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#39",
+      "source_sha256": "a226b06c0de549b967b093d1fae557b00691a58e8d2f2e62fad4986c02c1b26e",
+      "text": "Giovanni: Admira?{SCROLL}Giovanni: Desde os doze anos, lutei ao{NEWLINE}lado do Goodshow em todas as batalhas.{SCROLL}Eu o ajudei a fundar a Liga Pokémon, que{NEWLINE}governa toda esta região...{SCROLL}e, em troca, fui excluído do centro{NEWLINE}do poder.{SCROLL}Quando eu quis ganhar um dinheirinho e{NEWLINE}aproveitar a vida...{SCROLL}a Liga fechou a minha usina, acabou com{NEWLINE}o meu comércio de Pokémon...{SCROLL}e tomou os terrenos do meu{NEWLINE}negócio imobiliário...{SCROLL}É isso que você chama de admirar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#40",
+      "source_sha256": "d8e1784eb03509912a044041085996506dce45230d42bfd8af0718ede4e49063",
+      "text": "{VAR:0103:0}: Na minha viagem por Kanto, vi o{NEWLINE}que a Equipe Rocket faz:{SCROLL}atacar o Mew em bando, assaltar{NEWLINE}um cruzeiro, maltratar idosos,{CLEAR}roubar Pokémon...{SCROLL}atentados por vingança, experimentos{NEWLINE}em pessoas!{SCROLL}{VAR:0103:0}: Vocês não têm limites.{SCROLL}É claro que a Liga Pokémon não vai{NEWLINE}permitir isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#41",
+      "source_sha256": "220f884d0e490a18f02f0989869d9404a2620353f7bea201eb66231fc6aeb32f",
+      "text": "Giovanni: Eu sou o Treinador mais forte.{NEWLINE}Deveria estar no topo do poder da Liga.{SCROLL}Ela não tem o direito de me controlar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#42",
+      "source_sha256": "8204c18d71829ce1aff74ba3fc84c4d382e038933f3937ed79eee61fc998c3c4",
+      "text": "{VAR:0103:0}: Dá para sentir a sua ganância{NEWLINE}sem fim e a sua arrogância.{SCROLL}O Presidente Goodshow já deve ter{NEWLINE}percebido quem você é há muito tempo.{SCROLL}Deixar você continuar como Líder de{NEWLINE}Viridian já foi uma gentileza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#43",
+      "source_sha256": "d7b79dfd4f43c5cfb5256a1d09d96cb9d9783fb32533b0e865ad1675cfc93700",
+      "text": "Giovanni: Ganancioso e arrogante, eu? O{NEWLINE}mundo deve ser governado pelos fortes!{SCROLL}Eu sou o Treinador mais forte, então{NEWLINE}tenho o direito de governar tudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#44",
+      "source_sha256": "7d5ee20515e26278d158763761d3918fe98cefdae14860243106f1cee45c347c",
+      "text": "{VAR:0103:0}: O mundo deve ser protegido{NEWLINE}pelos fortes!{SCROLL}Quando a Liga contém você, está{NEWLINE}protegendo todos nós!{SCROLL}{VAR:0103:0}: E, com essa arrogância e essa{NEWLINE}frieza com os Pokémon...{SCROLL}você não merece ser chamado de{NEWLINE}Treinador mais forte.{SCROLL}Os meus amigos, os Líderes de Ginásio, a{NEWLINE}Elite dos Quatro... todos são muito mais{CLEAR}fortes do que você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#45",
+      "source_sha256": "5829ec7c8d84604a4bcff389f6f808047202cd5ad80541c0dc4e8d45ab40d7e5",
+      "text": "Giovanni: Ha-ha, eu não sou o Treinador{NEWLINE}mais forte?{SCROLL}Desde que me tornei Treinador, nunca{NEWLINE}perdi uma única batalha Pokémon.{SCROLL}É por isso que me chamam de O{NEWLINE}Mais Forte.{SCROLL}Giovanni: A Equipe Rocket ousa desafiar{NEWLINE}a Liga porque quem a lidera sou eu, O{CLEAR}Mais Forte.{SCROLL}Se eu não fosse, a Equipe Rocket podia{NEWLINE}se dissolver aqui mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#46",
+      "source_sha256": "baf25312cc4ab23c86d439872b8aaefdff0ca68b4d4cd09910cb19f680a5f3bb",
+      "text": "Giovanni: Humpf. Você ainda trata a{NEWLINE}fundação da Liga Pokémon como um{CLEAR}grande feito...{SCROLL}Você confunde completamente o certo{NEWLINE}com o errado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#47",
+      "source_sha256": "4c31d83bcc2afb212c53741aa500b84e950767e1df42b8efc48fc8982bd68936",
+      "text": "{VAR:0103:0}: Não me compare com você!{SCROLL}Eu ajudo a Liga a acabar com a{NEWLINE}maldade. Você só machuca os outros em{CLEAR}benefício próprio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#48",
+      "source_sha256": "09fcd81e982497c5f567384b7b3b8edb39be20bc3e7fe90ece364f8ba9fa4bd6",
+      "text": "Giovanni: Estar do lado da Liga Pokémon{NEWLINE}é estar do lado da justiça... Quando{CLEAR}foi que fizeram essa lavagem cerebral{CLEAR}em você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#49",
+      "source_sha256": "765621555e06ee758336e32bfd0af2e2894802eac30a36b435822b2b74b3030b",
+      "text": "Giovanni: No fim das contas, não{NEWLINE}somos diferentes. Somos só{CLEAR}ferramentas do Goodshow.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#50",
+      "source_sha256": "3e0961a64f947bd5b46372704622d81fde94dab2abb8abc2263852d49f1d7e6c",
+      "text": "{VAR:0103:0}: Ferramentas???",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#51",
+      "source_sha256": "c095763767d91cd0eed58d66dcb40e74f6b748867caceaadef34bac3aa96025f",
+      "text": "Giovanni: Goodshow é uma cobra ingrata.{NEWLINE}Usou a minha força para eliminar os{CLEAR}adversários e criar a Liga que governa{CLEAR}toda esta região.{SCROLL}Depois, guardou todo o poder para si e{NEWLINE}me excluiu do comando da Liga.{SCROLL}Preferiu preparar um novato como o{NEWLINE}Lance a me entregar o poder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#52",
+      "source_sha256": "c50b3e52911527d61ba8cc1a4bf14b35de67e58d57823a07f00e93ae9f61e9fe",
+      "text": "{VAR:0103:0}: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#53",
+      "source_sha256": "bc39a56b11a990fe998457f1dea8abf6bab711581b3d7c7b4c8c01b24aa4e358",
+      "text": "Giovanni: Se você ajudar o Goodshow a{NEWLINE}enfrentar a Equipe Rocket hoje, é claro{CLEAR}que ele vai encher você de elogios.{SCROLL}Mas, quando a Equipe Rocket sumir{NEWLINE}amanhã, você vai virar a pedra no{CLEAR}sapato dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#54",
+      "source_sha256": "c50b3e52911527d61ba8cc1a4bf14b35de67e58d57823a07f00e93ae9f61e9fe",
+      "text": "{VAR:0103:0}: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#55",
+      "source_sha256": "14d86232b95fda340645a9d95ab46438d43083e055e8ab79e9094164d92f14a4",
+      "text": "Giovanni: Nem eu, o Treinador mais{NEWLINE}forte, recebi o tratamento que merecia.{SCROLL}Você vai receber menos ainda. Por que{NEWLINE}não entra na Equipe Rocket?{SCROLL}Dou a você um cargo de Executivo{NEWLINE}agora mesmo.{SCROLL}Depois, derrubamos juntos a{NEWLINE}Liga Pokémon e dividimos todas as{CLEAR}riquezas do mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#56",
+      "source_sha256": "718093c3e6299868261fdd958a994a0355b375fed32217b0336645480b36e609",
+      "text": "{VAR:0103:0}: Que...{SCROLL}{VAR:0103:0}: Que ideia mais ridícula!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#57",
+      "source_sha256": "e7e7307cb7042556128d0f4f8f3956b84ba86876da9354e3a48124433e236cff",
+      "text": "{VAR:0103:0}: Neste ano de viagem por{NEWLINE}Kanto, vi os crimes da Equipe Rocket:{SCROLL}atacar o Mew em bando, assaltar{NEWLINE}um cruzeiro, maltratar idosos,{CLEAR}roubar Pokémon...{SCROLL}atentados por vingança, experimentos{NEWLINE}em pessoas.{SCROLL}{VAR:0103:0}: Vi vocês pisarem em vidas e não{NEWLINE}ligarem para ninguém.{SCROLL}Vi no seu coração uma ganância sem fim e{NEWLINE}muita arrogância!{SCROLL}O Presidente Goodshow já deve ter{NEWLINE}percebido quem você é há muito tempo.{SCROLL}Poder continuar como Líder do Ginásio{NEWLINE}de Viridian já é a maior recompensa que{CLEAR}você vai ter!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#58",
+      "source_sha256": "cc44f93886ef24d1f0865ca30dc59d2e4de7d59ea32e62e47f58d1850f6e31c7",
+      "text": "Giovanni: Recusar a minha oferta em uma{NEWLINE}situação dessas... Você não tem medo de{CLEAR}desaparecer deste mundo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#59",
+      "source_sha256": "8e63b88561332b5a97096fbfbf6df5dc38beb7a579f010cae313da6b9ff39551",
+      "text": "{VAR:0103:0}: Tirando você, já venci todo{NEWLINE}mundo aqui.{SCROLL}Se eu derrotar você agora, quem{NEWLINE}vai desaparecer do mundo é a{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#60",
+      "source_sha256": "51799507104bc522d46820a3d95a05c894d6359828952e4be28e391a155fc5fc",
+      "text": "Giovanni: Em número e em{NEWLINE}dinheiro, a Equipe Rocket não se{CLEAR}compara à Liga Pokémon.{SCROLL}Mesmo assim, temos coragem{NEWLINE}de desafiá-la...{SCROLL}porque temos a mim, um Treinador que{NEWLINE}ninguém consegue vencer.{SCROLL}Giovanni: Se você conseguir me{NEWLINE}derrotar, a Equipe Rocket pode se{CLEAR}dissolver aqui mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#61",
+      "source_sha256": "7892d3101270a02be904f8f60012874fdc8f052b8c0f3fc86350ff65a95631c5",
+      "text": "{VAR:0103:0}: Então preciso mesmo vencer{NEWLINE}você hoje!{SCROLL}Não como desafiante do Ginásio...{SCROLL}mas para derrotar o chefe da Equipe{NEWLINE}Rocket pelas pessoas e pelos Pokémon{CLEAR}de Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#62",
+      "source_sha256": "d869419c83d991cdbf151d03aa43fff83f6e042c5d7259e98e0437c22ec84f0a",
+      "text": "Giovanni: He-he. É ingenuidade, mas{NEWLINE}admito que é preciso coragem.{SCROLL}Giovanni: Muito bem. Vou lhe dar uma{NEWLINE}chance de sair daqui com vida.{SCROLL}Derrote os meus 3 Pokémon, e você{NEWLINE}poderá deixar o Ginásio de Viridian...{SCROLL}levando o segredo da minha vida dupla.{SCROLL}Giovanni: Se perder, ou você entra na{NEWLINE}Equipe Rocket... ou morre aqui mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#63",
+      "source_sha256": "15604788bd17f39a3ea9eceb76b614ea31b9cdea4bbbcd0baf3deff2bb388df0",
+      "text": "Giovanni: Eu... perdi?! Eu, O Mais{NEWLINE}Forte... Eu, que nunca fui{CLEAR}derrotado... perdi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#64",
+      "source_sha256": "b4166fb3e4775ee0783a3c28b21c2ce38a4d002a4f65f11ac6121af8c5989a88",
+      "text": "{VAR:0103:0}: Ha... ha-ha... Uf... uf... Isso{NEWLINE}mesmo, a vitória é minha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#65",
+      "source_sha256": "b9b3b6b8a3506d4cc12b93c9b46988980871281270ddccc572fb14f784c83234",
+      "text": "Archer: Chefe, os Pokémon desse{NEWLINE}pirralho quase não têm mais PS. Permita{CLEAR}que eu dê o golpe final!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#66",
+      "source_sha256": "bf53c631b96ef236dfabf05214e5776941e157f2ffc32b4b246072dfe7505426",
+      "text": "Giovanni: Não, Archer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#67",
+      "source_sha256": "bddfe31f454cbc2c6c49c4628a9a5d29a2db9b8c4ff04ee32f422736e32bc52b",
+      "text": "Giovanni: Foi uma bela vitória.{SCROLL}Nesta nossa batalha, pela primeira vez{NEWLINE}em muito tempo, eu me diverti batalhando{CLEAR}com Pokémon.{SCROLL}Quem consegue me fazer sentir isso é{NEWLINE}mesmo extraordinário.{SCROLL}Giovanni: Esta é a Insígnia da Terra, do{NEWLINE}Ginásio de Viridian. Aceite.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#68",
+      "source_sha256": "2c6acc81d66ec80c25e60c3c72dc512ef81f5f9383336fbdd4316aa88fa20757",
+      "text": "{VAR:0103:0}: Não quero!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#69",
+      "source_sha256": "53662971a905b4739b8563ac4cd6e73fee1b59362c2e283e2819a870a3077359",
+      "text": "Giovanni: Hum? Por que não?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#70",
+      "source_sha256": "f9cea058e292a178a7c6316d8909583f23b45824d5f6694afdbb655a1aff81af",
+      "text": "{VAR:0103:0}: Não preciso de uma Insígnia do{NEWLINE}chefe da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#71",
+      "source_sha256": "86036ee321fb3ee86a2b5c1ca911445259cff14d121f4cdb2ba543c22dd5f0eb",
+      "text": "Giovanni: Humpf. Você sabe mesmo como{NEWLINE}me irritar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#72",
+      "source_sha256": "5828410bca7d1efb616409fc868b7ffcf16e6d7c06263e8451c1be512d891606",
+      "text": "Giovanni: Archer, avise a todos os{NEWLINE}membros da Equipe Rocket...{SCROLL}A partir de agora, a Equipe Rocket está{NEWLINE}dissolvida. Todos devem voltar às suas{CLEAR}antigas identidades, como planejado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#73",
+      "source_sha256": "1bea8ce33b571df27630f174e738a7ad9980cb54f411f11dd7952ba12bf9c258",
+      "text": "Archer: Chefe! O que está fazendo?!{SCROLL}A Equipe Rocket está mais forte do{NEWLINE}que nunca. Não há por que dissolvê-la{CLEAR}às pressas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#74",
+      "source_sha256": "ea7dd326dd9d4a2f7a23486e5caa50539c64d8f080dc271982b22aec864c7726",
+      "text": "Giovanni: Perdi a batalha de hoje. Como{NEWLINE}prometi a este pirralho, ele pode sair{CLEAR}daqui com vida.{SCROLL}Logo o mundo vai saber que sou o chefe{NEWLINE}da Equipe Rocket.{SCROLL}Giovanni: Quando a minha identidade for{NEWLINE}revelada, a Equipe Rocket vai bater de{CLEAR}frente com a Liga Pokémon.{SCROLL}Para evitar uma batalha para a qual{NEWLINE}não estamos prontos, a Equipe{CLEAR}Rocket deve se dissolver e se{CLEAR}esconder, como planejado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#75",
+      "source_sha256": "9e10ff3dba3f2d9ef9db4d26fb18e6508df2f618d13423adf07af0c2338f0cfe",
+      "text": "Archer: Mas, Chefe, não há por que{NEWLINE}deixar esse pirralho sair daqui com vida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#76",
+      "source_sha256": "4b2368bffd682c8d8d72bc3c8b77e1929402673e24d1609ff53d4de8bca3b108",
+      "text": "Archer: Chefe!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#77",
+      "source_sha256": "455d6a6bcfa63b18c729f26616b75c5b5206c8764cf2bf89194b2b78ff8e57e8",
+      "text": "Giovanni: Archer. Joy. Quem quer{NEWLINE}fazer grandes coisas precisa cumprir{CLEAR}a palavra.{SCROLL}Transmitam a ordem a todos os membros,{NEWLINE}como eu disse.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#78",
+      "source_sha256": "a112cbc27021325e357987d1abb813aa7f387d539c42f51fefee9666ee441118",
+      "text": "Joy: Chefe Giovanni, o Lorde Archer{NEWLINE}tem razão. Não podemos deixar esse{CLEAR}pirralho viver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#79",
+      "source_sha256": "81f203ad5affa52214983914da3f42108eaf736f3555de6dbb0f00dcc9d6db86",
+      "text": "O Líder de Ginásio Giovanni está logo à{NEWLINE}frente. Por favor, pode passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#80",
+      "source_sha256": "3785c040d485f8cf9ac8a8bb5ac8a470dba8a03b0bd221aff192477f34b89393",
+      "text": "Giovanni: Apostei nesta batalha com o{NEWLINE}pirralho. Como eu poderia voltar atrás{CLEAR}só porque perdi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#81",
+      "source_sha256": "4426d2c2ed44a90483396846e4f0182205ab0c18e4f0998ffc32f2eab983f4c2",
+      "text": "Archer: Então acabamos com ele no{NEWLINE}instante em que passar pela porta{CLEAR}do Ginásio.{SCROLL}Assim, não quebramos a aposta, e o{NEWLINE}nosso segredo fica seguro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#82",
+      "source_sha256": "6fb79e472b8149a6cb3a7e7c1236fac43d905b59e98d646de148369789101e83",
+      "text": "Jessie, James e Meowth:{NEWLINE}Chefe Giovanni...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#83",
+      "source_sha256": "f22579b8160be3a6b90c5ac44b34bd0c491801734742dd42f637bdc27c5f8c09",
+      "text": "Giovanni: Mantive a minha honra{NEWLINE}de Treinador.{SCROLL}Cheguei a dissolver a Equipe Rocket por{NEWLINE}ora, só para cumprir a nossa aposta.{SCROLL}Agora você aceita esta Insígnia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#84",
+      "source_sha256": "73ee017fcde5827042380791b4dab44db65d9459541fa1dbebec259c6ffc3756",
+      "text": "{VAR:0103:0}: Bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#85",
+      "source_sha256": "deedbcac986109ca7b5e8a62f215d1e615c1cd04a4a371ab05ae4b445e34be84",
+      "text": "Giovanni: Aproveitem bem enquanto a{NEWLINE}Equipe Rocket estiver dissolvida. Um{CLEAR}dia, nós voltaremos.{SCROLL}Giovanni: Espero ansioso pelo nosso{NEWLINE}próximo encontro, em uma batalha que{CLEAR}valha o título de O Mais Forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#86",
+      "source_sha256": "77465691ce229223421686440c96811af37273c976888dbd1267a7b7a9f2bfa9",
+      "text": "Vovó Kin: Giovanni, meu querido, você{NEWLINE}não pode resolver as coisas assim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#87",
+      "source_sha256": "24c21dca8a6620157273ac1b3db00e2c59b09b45d7ea1e43b3ff36890a56b2e9",
+      "text": "Você veio desafiar o Líder de Ginásio{NEWLINE}Giovanni, não é? Se chegou até mim, tem{CLEAR}uma bela virtude.{SCROLL}Mas só a virtude não basta para{NEWLINE}encontrar o Líder.{SCROLL}Só se responder certo às{NEWLINE}minhas perguntas e mostrar{CLEAR}sabedoria suficiente...{SCROLL}você poderá falar com o Líder de{NEWLINE}Ginásio Giovanni.{SCROLL}Então, vamos começar as perguntas?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#88",
+      "source_sha256": "35808abc44c10719a2f7172e59d3353265fa1e932ddd93ed25839869fbf4bb14",
+      "text": "Quando estiver tudo pronto, é só{NEWLINE}me dizer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#89",
+      "source_sha256": "1682cee007a9f999998fcf603ec9cb65b6ab46b80e33f470fd2c0abd489110d7",
+      "text": "O que é mais importante para manter{NEWLINE}unida uma organização tão grande{CLEAR}quanto a Liga Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#90",
+      "source_sha256": "5a019c60211bc418f27b9cec39c6767c63de9c1837d4359a3937a53658683f4f",
+      "text": "A sabedoria do Presidente",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#91",
+      "source_sha256": "c91b8a9bad4179aea293413bd9cc2526e95693eda42ea20b868acf75390989c2",
+      "text": "Disciplina rígida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#92",
+      "source_sha256": "b762afe9b159ccca8995c56d3a25ed2e9b39d1efa1d42ab8d7f2dd4d20a9498b",
+      "text": "Recompensas em dinheiro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#93",
+      "source_sha256": "1ca8ecbd4a70f8f0cfff9e1c5426c23c7f3beab2794cfc0ed298c91a9ff33583",
+      "text": "Ideais em comum",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#94",
+      "source_sha256": "1ca8ecbd4a70f8f0cfff9e1c5426c23c7f3beab2794cfc0ed298c91a9ff33583",
+      "text": "Ideais em comum",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#95",
+      "source_sha256": "015fadcd0c271affed55ca40c6dcd4ba5298c1ff6cbb514e663058bca395ce2a",
+      "text": "Como você vê os Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#96",
+      "source_sha256": "de37f9c970d400e3da709bac441abcf05bb5d7ba20c00528949332f0634d4248",
+      "text": "Parceiros de batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#97",
+      "source_sha256": "11820e8a814debb742d37f699e198bdc7109c5e847ba94d6b204f333fa48467d",
+      "text": "A família com quem vivo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#98",
+      "source_sha256": "bc7a7596e89c0fa5e0a2bda000c136c84d2622327063a43592aa53f171142ff2",
+      "text": "Meios para os meus fins",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#99",
+      "source_sha256": "188f2f3f0f62b08e3c0e363b6d6c0c2df41dc08c5953afaa2dd5698d7b77d084",
+      "text": "Companhia na solidão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#100",
+      "source_sha256": "4ea80cd9a6ea4eb51971ba4248e1b6544d69f7c90bdedeac9243133a2eba96fe",
+      "text": "Por que você quer ser um{NEWLINE}Treinador Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#101",
+      "source_sha256": "269f17057b254d6b167c96ba31a3f6e17e253e36009d0e0b2a764b1efa8ec32f",
+      "text": "Pela emoção da batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#102",
+      "source_sha256": "bd79a2135f3aca9b4a9596fe6a336d45b8661f08084d5fcf212049f0a00fedec",
+      "text": "É o meu sonho de infância",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#103",
+      "source_sha256": "5fc1740933a3be53a90c465f204f93647f59ac9daf9842616e731f3c6e95423f",
+      "text": "Os meus pais querem",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#104",
+      "source_sha256": "84e57e0832089daab4d60670203f0cd81319e067d2de667b8e82ea6c89383c35",
+      "text": "Para ganhar dinheiro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#105",
+      "source_sha256": "1707aa4d3ddf82e3ceb64ab5a6692d35874d770fbfb549cdb19d58db9efafc2b",
+      "text": "Na sua opinião, do que depende{NEWLINE}capturar Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#106",
+      "source_sha256": "e14865cd0254bcdce850e58f5044bae20bc61e8a9e1475fcd50c7aba9e5e9651",
+      "text": "De um ótimo arremesso",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#107",
+      "source_sha256": "101957b1df94fb860d0527196dc476d9a52455d6a020efec1a011e1c2977e697",
+      "text": "Da força e do domínio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#108",
+      "source_sha256": "1f8aed1e0ffc6998af63d080ce98741f7d0f24a1b548c3625795f187ccbab7ef",
+      "text": "Da hipnose da Poké Bola",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#109",
+      "source_sha256": "60a3d78fe9349dae5b1732405a175034a3e9e8548dca698ef6ba5e6eb7b7bfdf",
+      "text": "Da confiança mútua",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#110",
+      "source_sha256": "c9d21329ed24b358fede16eca634f2896437e1614d8f09070999b11fc997167c",
+      "text": "Para um Treinador Pokémon, qual é a{NEWLINE}chave para vencer o adversário?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#111",
+      "source_sha256": "75724869c49b8ad03f8b3d33bac4e98dba2a9271ad21928673b637c7ccbd5516",
+      "text": "Pokémon poderosos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#112",
+      "source_sha256": "15b075e0475e458f6e7373978dd81120ac216f976a9312dee6e16a5dd0567134",
+      "text": "Técnica de batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#113",
+      "source_sha256": "45107acb7348ace27718052140212c349bbcb68dd2dec160dac0ee28d80aadcb",
+      "text": "Laços com os Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#114",
+      "source_sha256": "0d64a811eec3f17438b45c45445f3b3925d05a8133444e81d0a8619154d219a9",
+      "text": "Vontade de vencer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#115",
+      "source_sha256": "f37f0a778435810865caa37e6d5f549ab57c6adbacba3fb65378b386f5938b40",
+      "text": "As suas respostas me mostram o seu{NEWLINE}amor pelos Pokémon e o quanto você{CLEAR}reflete sobre o mundo.{SCROLL}A sua sabedoria é digna de um encontro{NEWLINE}com o Líder de Ginásio Giovanni.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#116",
+      "source_sha256": "5382e61a76d0a2574d3f6f33fc83d4a805e10da6cd83dfc45b840c41df64087f",
+      "text": "Já conheço a sua sabedoria. Você pode{NEWLINE}encontrar o Líder de Ginásio Giovanni.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#117",
+      "source_sha256": "a75dde787b782a91521400b2d5545349b40e1330ea06bf3e334965f1538e8158",
+      "text": "Não sinto sabedoria suficiente nas suas{NEWLINE}palavras. É melhor não incomodar o{CLEAR}Líder de Ginásio Giovanni.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#118",
+      "source_sha256": "7e652384f246fe38c8801f527db860417155c0ebfbb55e7c9b2fd6ce4d57f3fb",
+      "text": "Você ignorou os slogans vazios e disse a{NEWLINE}verdade. Tem a verdadeira sabedoria,{CLEAR}igual a nós.{SCROLL}Merece um encontro com o{NEWLINE}Lorde Giovanni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#119",
+      "source_sha256": "c7daf8170d43ed6b5debfa17fd047f2ddc69212a9dbeb92d313074370da268c5",
+      "text": "Esse pessoal do Ginásio de Viridian é{NEWLINE}cheio de frescura.{SCROLL}Disseram que falar palavrão e{NEWLINE}andar de regata e chinelo é sinal{CLEAR}de mau caráter...{SCROLL}e não me deixam entrar para desafiar!{SCROLL}Que piada! Se eu sou forte, é só isso{NEWLINE}que importa.{SCROLL}O que eles têm a ver com o que eu falo{NEWLINE}ou visto? Não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#120",
+      "source_sha256": "1385b2a0724268403cca7d95b3232281d2a547c6a63d194be8ec1916ae0c889a",
+      "text": "Ei! Acabei de ver todo o pessoal do{NEWLINE}Ginásio de Viridian sair correndo. O que{CLEAR}está acontecendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#121",
+      "source_sha256": "67e7ffeb9ff03f4b2cdf4dceab503fba57b606e83670c3cb595f03dcf4717277",
+      "text": "{VAR:0103:0}: Aconteceu o seguinte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#122",
+      "source_sha256": "e053fd5b328217479ad226a2d8d30290407734fd8d63248832d78aba8cd56592",
+      "text": "O quê?! O Líder do Ginásio de Viridian{NEWLINE}era o chefe da Equipe Rocket?!{SCROLL}E, porque perdeu para você, dissolveu a{NEWLINE}Equipe Rocket na mesma hora?!{SCROLL}Uau, que notícia bombástica! Tenho que{NEWLINE}contar para todo mundo agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#123",
+      "source_sha256": "96ccd2d81ce05ca32b980aeb944c0a0fa2c4034b82caa26dd33ad74a2e80b524",
+      "text": "Brock: Muito bem, parabéns, Blue.{NEWLINE}Agora você é oficialmente o Líder do{CLEAR}Ginásio de Viridian.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#124",
+      "source_sha256": "ff9857f95c9444ed86ca10b65cd8ed66c0bad0a0bcb86d3fd46da1b8eff38a49",
+      "text": "Blue: Não vou decepcionar a{NEWLINE}Liga Pokémon. Vou devolver ao Ginásio de{CLEAR}Viridian a glória de antes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#125",
+      "source_sha256": "a246c75ca2b4c059a22ed39759ec40019c5395373f288ad6231739d4effe1726",
+      "text": "{VAR:0103:0}: Já estão anunciando o Blue{NEWLINE}como Líder de Ginásio? Não ia ter{CLEAR}uma avaliação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#126",
+      "source_sha256": "c65ec2111388a79dd10ccaad723ad50315afb2f6dcb190142d6925a671c67eca",
+      "text": "{VAR:0103:0}: O que está acontecendo? Eu{NEWLINE}ainda nem fiz a avaliação. Como é que o{CLEAR}Blue já é Líder de Ginásio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#127",
+      "source_sha256": "94182f035c633afee45701d890f1c409a41debe8f7160100eb6bef6dcd26cc0d",
+      "text": "Brock: Por que demorou tanto, {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#128",
+      "source_sha256": "8f3cae1fddd8e002fd3ab4fa62630eaf376e63167fe79f44202b7254677ae7bf",
+      "text": "{VAR:0103:0}: Dei uma passada na Floresta de{NEWLINE}Viridian e acabei me atrasando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#129",
+      "source_sha256": "0d21d84f1fc8d45b6ef8e0c4846429fc830bdd1b7adf1c6fa44e1814a3a2e3f4",
+      "text": "Brock: Ai, ai... A avaliação para Líder{NEWLINE}de Ginásio tem prazo. Você não apareceu{CLEAR}a tempo...{SCROLL}e, como chefe da banca, não tive{NEWLINE}escolha a não ser desclassificar você.{SCROLL}Brock: O Blue agora é oficialmente o{NEWLINE}Líder do Ginásio de Viridian.{SCROLL}Sei que é uma pena, mas você vai ter{NEWLINE}que aceitar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#130",
+      "source_sha256": "cf4e0785cf81fb04af7aa44ab87e9ac3c090e89c6fbd6f68c0659c31adb0c976",
+      "text": "{VAR:0103:0}: Bom...{SCROLL}{VAR:0103:0}: Tá bom...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#131",
+      "source_sha256": "068d77dcb77c5030ece247f9800f831a99aab448706f843faf080a3c3644a8a9",
+      "text": "Brock: Mas as avaliações para Líder de{NEWLINE}Ginásio em Kanto ainda não acabaram.{SCROLL}Estou indo agora mesmo à Cidade de{NEWLINE}Cerulean conduzir a avaliação do Ginásio{CLEAR}de lá.{SCROLL}Brock: Se ficou triste por perder{NEWLINE}esta vaga, pode tentar a do Ginásio{CLEAR}de Cerulean.{SCROLL}Com a sua força, ninguém{NEWLINE}seguraria você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#132",
+      "source_sha256": "a865c0aab5c861d95eae8b7b7dd6e8cb91e7ed93f4aa28c4a1742f40fe54b1ea",
+      "text": "{VAR:0103:0}: Não, eu passo. O sonho da{NEWLINE}Misty é ser a Líder oficial do Ginásio{CLEAR}de Cerulean.{SCROLL}Como é que eu ia competir com ela?{SCROLL}{VAR:0103:0}: Mas vou lá torcer por ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#133",
+      "source_sha256": "c11b53661b28d47964d9c4c72f0cc842b046527df72fdc066ac3975fa9cb24a6",
+      "text": "Brock: Então vou na frente cuidar da{NEWLINE}avaliação. Até o Ginásio de Cerulean!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#134",
+      "source_sha256": "f8a73fb6518df3a934543b6f8a5a7d1034b9373c0f5c8cb2db9f52dba112f192",
+      "text": "Blue: {VAR:0103:0}, você vive se{NEWLINE}atrasando, hein?{SCROLL}Eu tinha montado uma estratégia inteira{NEWLINE}só para vencer você, e você escapou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#135",
+      "source_sha256": "441a99722b79c48e7e87be71450751e7fa08bf49ca2a33f6dabf3efaa3aff6d6",
+      "text": "Blue: {VAR:0103:0}, eu queria mais uma{NEWLINE}batalha justa e honrada com você{CLEAR}na avaliação.{SCROLL}Nunca pensei que fosse acabar assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#136",
+      "source_sha256": "68ea9fcb9ac2e30453ea37b49e51c7ca2259f1fca315a310402acac6edc59570",
+      "text": "{VAR:0103:0}: He-he. Acho que é o destino.{SCROLL}Pensando bem, não faz o meu tipo ficar{NEWLINE}em um Ginásio treinando.{SCROLL}Treinar com liberdade, pela estrada,{NEWLINE}combina mais comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#137",
+      "source_sha256": "c7ea3402e9cfe6b4b5e8b964dea87c1351f03bae7204d668a5f07c0d760e098c",
+      "text": "{VAR:0103:0}: Como Líder de Ginásio, você{NEWLINE}agora é responsável pela segurança da{CLEAR}cidade inteira. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#138",
+      "source_sha256": "6a851b8fd03d4187b30d6cde08b5549437c803f20b4ef71d413772148dfc13bf",
+      "text": "Blue: Bom...{SCROLL}Blue: Pode ficar sem preocupação. Vou{NEWLINE}me sair melhor do que você com o título{CLEAR}da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#139",
+      "source_sha256": "b06a9785d1c947cec88fcf899a2b8dc3b7011b35588fb47e22a2be2137894440",
+      "text": "Blue: É. Vou honrar o nome dos{NEWLINE}Treinadores da Cidade de Pallet!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#140",
+      "source_sha256": "763bccca0cd885eafd62a84ff186ff7d54b5e32f9723ba305e45411652b0c4c5",
+      "text": "{VAR:0103:0}: A avaliação da Misty para{NEWLINE}Líder de Ginásio é daqui a pouco. Quer ir{CLEAR}torcer por ela comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#141",
+      "source_sha256": "3223599ec2bccab6334921425d9595d64d570d28485c79e47ddf223dffb4ca88",
+      "text": "Blue: Acabei de assumir como Líder, e há{NEWLINE}muito que arrumar no Ginásio de Viridian.{SCROLL}Estou cheio de trabalho, então desta{NEWLINE}vez não vai dar.{SCROLL}Blue: Torça pela Misty por mim também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#142",
+      "source_sha256": "ed164217d310b4f724b61db535e81b9fd78249920442f987ff9e98d9136b930a",
+      "text": "Blue: {VAR:0103:0}, há muito que arrumar no{NEWLINE}Ginásio de Viridian.{SCROLL}Estou cheio de trabalho. Dá para não me{NEWLINE}incomodar por um tempo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#143",
+      "source_sha256": "3b576a517faf815606bc80326958023016d0bae51bf06bf64e41f1e1fde5a37f",
+      "text": "Blue: {VAR:0103:0}, as coisas no Ginásio de{NEWLINE}Viridian finalmente entraram nos eixos.{SCROLL}Agora posso ficar tranquilo e treinar{NEWLINE}de verdade.{SCROLL}Blue: Que tal uma batalha de{NEWLINE}treino comigo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#144",
+      "source_sha256": "8e16cd9e63ff6fdfcb0866e3e5c5ed11055a9bb495b5615b0931b9e2b16d6f46",
+      "text": "Blue: Então pode vir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#145",
+      "source_sha256": "3c8214f1ae95140888efb78c2fc8fab005760e4ed6cd78912635ebb6fefbe883",
+      "text": "Blue: Humpf. Você ficou ainda mais{NEWLINE}forte, não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#146",
+      "source_sha256": "e10bd5e1c42768164c4241d6800d606a8a0ef60f8ffbbc3d0385e7372e28bc72",
+      "text": "Blue: Forte como sempre, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#147",
+      "source_sha256": "7bd7bf2397adb42fca48271066aabed2f4a3d1e64dd778253e6e97031a8e7c2e",
+      "text": "Blue: Tsc. Que sem graça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#148",
+      "source_sha256": "65af907b51539ad29ae29038c8ed8eedef933166aaef6df7ece9b5b605826bff",
+      "text": "Blue: Tá bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#149",
+      "source_sha256": "8583870fc65963e476df95a95df8ae4391f18a4957cae79b3e5d109378c6293a",
+      "text": "Oh ho! É o senhor {VAR:0103:0}.{NEWLINE}Boas-vindas! Por favor, venha dar umas{CLEAR}dicas ao nosso Ginásio de Viridian.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#150",
+      "source_sha256": "0285f8bd20d0caf9c954308e2dac89cbcd9d81b2c568ec502b486254cc2dfb94",
+      "text": "Oh ho! É a senhorita {VAR:0103:0}.{NEWLINE}Boas-vindas! Por favor, venha dar umas{CLEAR}dicas ao nosso Ginásio de Viridian.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#151",
+      "source_sha256": "d406b7c40c439d351d2bae49b58ea61d97b9863b3d3940bd7e34b86d9e5905bb",
+      "text": "Blastoise: Blas-to!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#152",
+      "source_sha256": "977fffac20fd2c5d5bee6694a6bcb1bce12302c983253ea05f807a00d89c1d0d",
+      "text": "O Líder de Ginásio Blue venceu a Elite{NEWLINE}dos Quatro na Liga Índigo. É uma honra{CLEAR}treinar com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#153",
+      "source_sha256": "78aadcf688f55551c300445417ce9595f604c9b0888bc20fa7e8ef94519d3412",
+      "text": "Vou treinar muito os meus Pokémon e{NEWLINE}tentar vencer a Liga Índigo também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#154",
+      "source_sha256": "92582f6386e086777ef9a4c27023b035768d7ab920149c3eb0678b69ce35bea3",
+      "text": "Treinar com um Líder de Ginásio do nível{NEWLINE}de um Campeão é muita pressão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#155",
+      "source_sha256": "04cd18e8251dcfb439f4ca0a7a4292885925c49c0ab67ed7ddeb7a07e940fb8c",
+      "text": "Hum... O Líder de Ginásio Blue é sempre{NEWLINE}tão sério. De que tipo de garota será{CLEAR}que alguém assim gosta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#156",
+      "source_sha256": "c17f12c670d64042baa73e2a5b41c695a56f9594e40e3d10af8fbaf9e5f80196",
+      "text": "{VAR:0103:0}: Não vou perder para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#157",
+      "source_sha256": "85fa6c818b6e86818cbddc195a4c45e3a1e4c9dfdcb7eb52fad0b7b5cc08a2ec",
+      "text": "Giovanni: Você não conhece os{NEWLINE}seus limites!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#158",
+      "source_sha256": "e37257b470a675be24c5f18835b73ea0a9035e4ed10b21ccb2343afb454b8693",
+      "text": "Archer: Então acabamos com ela no{NEWLINE}instante em que passar pela porta{CLEAR}do Ginásio.{SCROLL}Assim, não quebramos a aposta, e o{NEWLINE}nosso segredo fica seguro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#159",
+      "source_sha256": "b8db313a5b2905608febddf8a3980214baaf1bfa850fdd2fd3fe06b3c1fbbceb",
+      "text": "Archer: Às suas ordens.{NEWLINE}Joy: Às suas ordens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#160",
+      "source_sha256": "c470ced47713e9f4f263574a121cbf01fc87aed570457b3540ee3caccb1b6b55",
+      "text": "Blue: Batalha Individual ou em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#161",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#162",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#163",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0447#164",
+      "source_sha256": "934757003ce2e8260f3a20272c343fcdc945be8cd2100282345015e2a7dd27b1",
+      "text": "Blue: Você não tem Pokémon suficientes{NEWLINE}para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 39,
+  "source_bank_sha256": "9c8b5cb8a97c10f59435253e3c4788387354b346418b490db9292100eb5956de",
+  "strings": [
+    {
+      "ref": "a027/0039#0",
+      "source_sha256": "216300f26b3e2afe0e59feeecae45859e3f36e5b0f02968445342ffc60d03bfb",
+      "text": "A conexão parece fraca... {VAR:0136:9}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#1",
+      "source_sha256": "659a73000b74436d43329a99e6a556072f7f070c7e7c8f771cd1fa7fe44a82d7",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}{NEWLINE}Se você está na Sala União, aperte{NEWLINE}o Botão A{VAR:FF02:2,0} para iniciar a{NEWLINE}Comunicação Sem Fio DS e voltar{NEWLINE}à sala, ou o Botão B para voltar{NEWLINE}à tela de título.{NEWLINE}Nos outros casos, o Botão A{NEWLINE}reinicia o jogo de onde você{NEWLINE}salvou pela última vez.{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#2",
+      "source_sha256": "bd74c08208fdadf3a0ac79942f83ce658da547891df8258e5cf9ddb9bfd1011c",
+      "text": "Ocorreu um erro ao tentar se{NEWLINE}comunicar. ({VAR:0136:0}){NEWLINE}Desligue o console e ligue{NEWLINE}de novo.{NEWLINE}{NEWLINE}Se esta mensagem aparecer,{NEWLINE}entre logo em contato com{NEWLINE}a central de atendimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#3",
+      "source_sha256": "296900e2881ef1f6a8ecb0c3b2d3fdbb83d2137c17834dcddac7728b0ddc57fe",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}{NEWLINE}Você vai voltar à tela de título.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#4",
+      "source_sha256": "a7e502adcf0b14b186f6aa8d5f5f4aa739ed2034d3a1d2df21b62be1681755b3",
+      "text": "A GTS está muito cheia agora.{NEWLINE}Espere um pouco e tente{NEWLINE}de novo.{NEWLINE}{NEWLINE}A Conexão Nintendo Wi-Fi{NEWLINE}foi encerrada.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#5",
+      "source_sha256": "c4e8c6dd9e3468dca3ea52d47a55a05130365cae2ddb7fba8aed6c877b63c537",
+      "text": "Ocorreu um erro ao tentar se{NEWLINE}comunicar.{NEWLINE}Desligue o console e ligue{NEWLINE}de novo.{NEWLINE}{NEWLINE}Se esta mensagem aparecer,{NEWLINE}entre logo em contato com{NEWLINE}a central de atendimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#6",
+      "source_sha256": "7dfff4ff58e747e4138f390b0cc7da6b8acaf4f13676c26fa8fbf775b6ad9dcc",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}{NEWLINE}A Conexão Nintendo Wi-Fi{NEWLINE}foi encerrada.{NEWLINE}Você vai voltar ao lugar onde{NEWLINE}salvou pela última vez.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#7",
+      "source_sha256": "bce0905aff4080ee12a8e6fbcaa54cd3fadf66777ef76712faabe55036295747",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}{NEWLINE}A Conexão Nintendo Wi-Fi{NEWLINE}foi encerrada.{NEWLINE}Você vai voltar à tela{NEWLINE}de título.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#8",
+      "source_sha256": "1498584741675e0c5d7a7c28ddad4ad04ed5aaef5c214c4a41872500c02cc845",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}({VAR:0136:0}){NEWLINE}{NEWLINE}A Conexão Nintendo Wi-Fi{NEWLINE}foi encerrada.{NEWLINE}Você vai voltar ao lugar onde{NEWLINE}salvou pela última vez.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0039#9",
+      "source_sha256": "0a9edadc877fada9d796d8bb78962b6277b22fd328427aa4c221ee6eaaaed342",
+      "text": "Ocorreu um erro de comunicação.{NEWLINE}({VAR:0136:0}){NEWLINE}{NEWLINE}A Conexão Nintendo Wi-Fi{NEWLINE}foi encerrada.{NEWLINE}Você vai voltar à tela{NEWLINE}de título.{NEWLINE}Aperte o Botão A.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

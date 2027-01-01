@@ -1,6 +1,7 @@
 import {editorReference} from '../core/editor-reference.js';
 import {advancedPokemon, boxTools, pokedexTile, metadataFields, type EditorContext} from './advanced.js';
-import { editorErrorMessage } from '../core/errors.js';
+import { errorTextPt } from './error-text.js';
+import { localizedAbility, localizeOriginData } from './localize.js';
 import { SaveImportRequest } from '../core/save-import.js';
 import { wrapSave, type SaveContainer } from '../core/save-container.js';
 import { readSave, readStorage, patchBoxRecord, BOX_COUNT, BOX_CAPACITY, patchPartyRecord, addPartyRecord, removePartyRecord } from '../core/save.js';
@@ -15,7 +16,7 @@ import { POCKETS, fillBag, MONEY_MAX, readInventory, patchMoney, patchInventoryP
 import { mapStats, calculateStats, type StatValues, type StatKey } from '../core/stats.js';
 import { readTrainer, patchBadge, patchCoins, patchPlayTime, patchTrainerProfile, COINS_MAX, HOURS_MAX } from '../core/trainer.js';
 import { hiddenPowerType, ivsForHiddenPower, HIDDEN_POWER_TYPES } from '../core/hidden-power.js';
-import { FORM_CHOICES, speciesSelection, selectionId, hisuiName, speciesInfo, typeName, ABILITIES, getAbility, TYPE_NAMES, defaultMoves, possibleGenders, type Gender } from '../core/species-info.js';
+import { FORM_CHOICES, speciesSelection, selectionId, hisuiName, speciesInfo, typeName, ABILITIES, TYPE_NAMES, defaultMoves, possibleGenders, type Gender } from '../core/species-info.js';
 import { h, svg } from './dom.js';
 import { PC_WALLPAPERS } from './pc-wallpapers.js';
 import { BADGE_SPRITES } from './badge-sprites.js';
@@ -50,7 +51,9 @@ themeToggle.addEventListener('click', () => {
 systemTheme.addEventListener('change', updateThemeToggle);
 updateThemeToggle();
 
-const data = loadBundledOriginData();
+const source = loadBundledOriginData();
+const data = localizeOriginData(source);
+const englishItemName = (id: number) => source.inventory.getItem(id)?.name ?? '';
 const NATURES = ['Robusta','Solitária','Brava','Firme','Travessa','Ousada','Dócil','Tranquila','Arteira','Desleixada','Tímida','Apressada','Séria','Alegre','Ingênua','Modesta','Branda','Quieta','Acanhada','Imprudente','Calma','Gentil','Atrevida','Cuidadosa','Excêntrica'];
 const TYPE_PT: Record<string, string> = {
   Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra',
@@ -59,13 +62,13 @@ const TYPE_PT: Record<string, string> = {
   Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada',
 };
 const POCKET_LABELS: Record<PocketId, string> = {
-  items: 'Itens', keyItems: 'Itens-Chave', tmHm: 'TMs e HMs', mail: 'Cartas',
-  medicine: 'Remédios', berries: 'Berries', balls: 'Pokébolas', battle: 'Batalha',
+  items: 'Itens', keyItems: 'Itens-Chave', tmHm: 'MTs e MOs', mail: 'Cartas',
+  medicine: 'Remédios', berries: 'Frutas', balls: 'Poké Bolas', battle: 'Batalha',
 };
 const BADGE_PT: Record<string, string> = {
   Boulder: 'Rocha', Cascade: 'Cascata', Thunder: 'Trovão', Rainbow: 'Arco-Íris',
   Marsh: 'Pântano', Soul: 'Alma', Volcano: 'Vulcão', Earth: 'Terra',
-  Zephyr: 'Zéfiro', Hive: 'Colmeia', Plain: 'Planalto', Fog: 'Névoa',
+  Zephyr: 'Zéfiro', Hive: 'Colmeia', Plain: 'Planície', Fog: 'Névoa',
   Storm: 'Tempestade', Mineral: 'Mineral', Glacier: 'Geleira', Rising: 'Ascensão',
 };
 const POKERUS_PT: Record<PokerusStatus, string> = { none: 'Nenhum', infected: 'Infectado', cured: 'Curado' };
@@ -103,7 +106,7 @@ function toast(text: string, error = false): void {
   clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => { toastNode.className = 'toast'; }, error ? 4200 : 2000);
 }
-const errorText = (error: unknown) => editorErrorMessage(error, id => data.inventory.getItem(id)?.name);
+const errorText = (error: unknown) => errorTextPt(error, id => data.inventory.getItem(id)?.name);
 const speciesName = (id: number, form = 0) => { const choice = speciesSelection(id); return hisuiName(choice.speciesId, form || choice.form) ?? data.catalog.getSpecies(choice.speciesId)?.name ?? `Espécie #${id}`; };
 const itemName = (id: number) => id === 0 ? 'Nenhum' : data.inventory.getItem(id)?.name ?? `Item #${id}`;
 const typeKey = (id: number) => typeName(id).toLowerCase();
@@ -171,10 +174,10 @@ function heroTile(mon: DecodedPokemon): HTMLElement {
   const name = mon.isEgg ? 'Ovo' : mon.nickname ?? speciesName(mon.speciesId, mon.form);
   const types = info ? [...new Set(info.types)] : [];
   const tile = h('section', {class: 'tile hero span-2 row-2', style: types[0] !== undefined ? `--tint: var(--t-${typeKey(types[0])})` : undefined});
-  const star = h('button', {type: 'button', class: 'star', 'aria-pressed': String(mon.shiny), 'aria-label': 'Shiny',
-    title: mon.naturalShiny ? 'Shiny natural (não pode ser removido)' : mon.shiny ? 'Shiny: clique para remover' : 'Tornar shiny',
+  const star = h('button', {type: 'button', class: 'star', 'aria-pressed': String(mon.shiny), 'aria-label': 'Brilhante',
+    title: mon.naturalShiny ? 'Brilhante por natureza (não pode ser removido)' : mon.shiny ? 'Brilhante: clique para remover' : 'Tornar brilhante',
     disabled: mon.isEgg || (mon.naturalShiny && mon.shiny),
-    onclick: () => editMon(r => patchPokemonShiny(r, !mon.shiny), mon.shiny ? 'Não é mais shiny' : 'Agora é shiny')},
+    onclick: () => editMon(r => patchPokemonShiny(r, !mon.shiny), mon.shiny ? 'Não é mais brilhante' : 'Agora é brilhante')},
   svg('<svg viewBox="0 0 16 16"><path d="M8 1.5l1.6 4.3 4.4.3-3.4 2.8 1.1 4.4L8 10.9l-3.7 2.4 1.1-4.4L2 6.1l4.4-.3z" fill="currentColor"/></svg>'));
   const genderInfo = speciesInfo(mon.speciesId, 0);
   const genders = genderInfo ? possibleGenders(genderInfo.genderRatio) : [];
@@ -182,7 +185,7 @@ function heroTile(mon: DecodedPokemon): HTMLElement {
     h('span', {class:'gender-selection', 'aria-hidden':'true'}));
   for (const gender of ['male','female'] as const) {
     genderIcon.append(h('button', {type:'button', class:'gender-choice', 'aria-label':gender === 'male' ? 'Macho' : 'Fêmea',
-      title:'Altera o PID; nature, habilidade e status shiny são mantidos. Manchas de Spinda ou evolução de Wurmple podem mudar.',
+      title:'Altera o PID; a Natureza, a Habilidade e o brilho são mantidos. Manchas de Spinda ou evolução de Wurmple podem mudar.',
       'aria-pressed':String(mon.gender === gender), disabled:mon.isEgg || !genders.includes(gender) || genders.length < 2,
       onclick:event => {
         const previous = mon.gender === 'female' ? 'translateX(30px)' : 'translateX(0)';
@@ -201,10 +204,10 @@ function heroTile(mon: DecodedPokemon): HTMLElement {
   else if (hisuiName(mon.speciesId, mon.form)) art.append(h('span', {class: 'missing'}, hisuiName(mon.speciesId, mon.form)!));
   else art.append(img(artworkUrl(mon.speciesId, mon.shiny), speciesName(mon.speciesId, mon.form), '', fallbackArtworkUrl(mon.speciesId, mon.shiny)));
   tile.append(art, h('div', {class: 'types'}, ...types.map(t => typeChip(t))));
-  const ability = getAbility(mon.ability);
+  const ability = localizedAbility(mon.ability);
   const facts = h('dl', {class: 'hero-facts'});
   const fact = (k: string, v: string) => facts.append(h('div', {}, h('dt', {}, k), h('dd', {title: v}, v)));
-  fact('Nature', NATURES[mon.nature] ?? '—');
+  fact('Natureza', NATURES[mon.nature] ?? '—');
   fact('Habilidade', ability?.name ?? `#${mon.ability}`);
   fact('Item segurado', itemName(mon.heldItem));
   if (mon.party) fact(view === 'pc' ? 'PS calculado' : 'PS', `${mon.party.currentHp} / ${mon.party.stats.hp}`);
@@ -243,14 +246,14 @@ function movesTile(mon: DecodedPokemon): HTMLElement {
       }}));
     if (move.id && meta) {
       const max = maxMovePp(meta, move.ppUps);
-      const ups = h('span', {class: 'pp-ups', title: 'PP Ups'}, ...[1, 2, 3].map(n => h('button', {type: 'button', class: n <= move.ppUps ? 'on' : '', 'aria-label': `${n} PP Up${n > 1 ? 's' : ''}`, disabled: mon.isEgg,
-        onclick: () => { const target = move.ppUps === n ? n - 1 : n; setMove(index, {id: move.id, ppUps: target, pp: maxMovePp(meta, target)}, `PP Ups: ${target}`); }})));
+      const ups = h('span', {class: 'pp-ups', title: 'Mais PP'}, ...[1, 2, 3].map(n => h('button', {type: 'button', class: n <= move.ppUps ? 'on' : '', 'aria-label': `${n} Mais PP`, disabled: mon.isEgg,
+        onclick: () => { const target = move.ppUps === n ? n - 1 : n; setMove(index, {id: move.id, ppUps: target, pp: maxMovePp(meta, target)}, `Mais PP: ${target}`); }})));
       card.append(h('div', {class: 'move-meta'}, typeChip(meta.type, true),
         h('span', {}, 'Pod. ', h('span', {class: 'num'}, meta.power || '—')),
         h('span', {}, 'Prec. ', h('span', {class: 'num'}, meta.accuracy ? meta.accuracy : '—'))));
       card.append(h('div', {class: 'move-pp'}, h('span', {}, 'PP'),
         numberInput({id: `pp-${index}`, value: move.pp, min: 0, max, label: `PP do golpe ${index + 1}`, disabled: mon.isEgg}, pp => setMove(index, {...move, pp}, `PP ajustado para ${pp}`)),
-        h('span', {class: 'num'}, `/ ${max}`), h('span', {style: 'margin-left:auto'}, 'PP Ups'), ups));
+        h('span', {class: 'num'}, `/ ${max}`), h('span', {style: 'margin-left:auto'}, 'Mais PP'), ups));
     } else if (move.id) card.append(h('p', {class: 'note'}, `Golpe sem nome #${move.id} — mantido como está salvo se substituído.`));
     grid.append(card);
   });
@@ -268,7 +271,7 @@ function abilityTile(mon: DecodedPokemon): HTMLElement {
   }
   const own = slots.some(s => s.id === mon.ability);
   const list = h('div', {class: 'abilities'}, ...slots.map(s => {
-    const ability = getAbility(s.id);
+    const ability = localizedAbility(s.id);
     const active = mon.ability === s.id && (mon.abilitySlot === s.slot || !slots.some(o => o.id === s.id && o.slot === mon.abilitySlot));
     return h('button', {type: 'button', class: 'ability', 'aria-pressed': String(active), disabled: mon.isEgg,
       onclick: () => editMon(r => patchPokemonAbility(r, s.id, s.slot), `Habilidade: ${ability?.name ?? s.id}`)},
@@ -278,13 +281,13 @@ function abilityTile(mon: DecodedPokemon): HTMLElement {
   const custom = h('div', {class: 'custom-ability'},
     h('label', {class: 'field', for: 'ability-any'}, 'Qualquer habilidade'),
     combobox({id: 'ability-any', label: 'Qualquer habilidade', value: own ? undefined : mon.ability, disabled: mon.isEgg, placeholder: 'Buscar entre todas as habilidades…',
-      choices: ABILITIES.map(a => ({id: a.id, name: a.name, meta: () => a.description.length > 38 ? `${a.description.slice(0, 36)}…` : a.description})),
+      choices: ABILITIES.map(a => localizedAbility(a.id)!).map(a => ({id: a.id, name: a.name, meta: () => a.description.length > 38 ? `${a.description.slice(0, 36)}…` : a.description})),
       onSelect: id => {
         const slot = slots.find(s => s.id === id)?.slot;
-        editMon(r => patchPokemonAbility(r, id, slot), `Habilidade: ${getAbility(id)?.name ?? id}`);
+        editMon(r => patchPokemonAbility(r, id, slot), `Habilidade: ${localizedAbility(id)?.name ?? id}`);
       }}));
   if (!own && !mon.isEgg) {
-    const current = getAbility(mon.ability);
+    const current = localizedAbility(mon.ability);
     custom.append(h('p', {class: 'note warn'}, `${current?.name ?? `#${mon.ability}`} não pertence a esta espécie. Ao evoluir ela pode voltar ao padrão.`));
   } else custom.append(h('p', {class: 'note'}, 'Escolher uma habilidade fora da espécie mantém o slot, então evoluir pode trocá-la de volta.'));
   return h('section', {class: 'tile span-2 glow glow-bl alt'}, h('h2', {}, 'Habilidade'), list, custom);
@@ -292,12 +295,12 @@ function abilityTile(mon: DecodedPokemon): HTMLElement {
 
 function detailsTile(mon: DecodedPokemon): HTMLElement {
   const disabled = mon.isEgg || !mon.party;
-  const nature = h('select', {id: 'nature', disabled, 'aria-label': 'Nature'}, ...NATURES.map((n, i) => {
+  const nature = h('select', {id: 'nature', disabled, 'aria-label': 'Natureza'}, ...NATURES.map((n, i) => {
     const up = NATURE_STATS[Math.floor(i / 5)]!, down = NATURE_STATS[i % 5]!;
     return h('option', {value: i}, up === down ? `${n} (neutra)` : `${n}  +${STAT_SHORT[up]} −${STAT_SHORT[down]}`);
   }));
   nature.value = String(mon.nature);
-  nature.addEventListener('change', () => editStats({nature: Number(nature.value)}, `Nature: ${NATURES[Number(nature.value)]}`));
+  nature.addEventListener('change', () => editStats({nature: Number(nature.value)}, `Natureza: ${NATURES[Number(nature.value)]}`));
   const level = numberInput({id: 'level', value: mon.party?.level ?? 1, min: 1, max: 100, label: 'Nível', disabled},
     lv => editStats({level: lv}, `Nível ${lv}`));
   const seg = h('div', {class: 'seg', role: 'group', 'aria-label': 'Pokérus'}, ...(['none', 'infected', 'cured'] as PokerusStatus[]).map(status =>
@@ -305,12 +308,12 @@ function detailsTile(mon: DecodedPokemon): HTMLElement {
       onclick: () => editMon(r => patchPokemonPokerus(r, status), `Pokérus: ${POKERUS_PT[status]}`)}, POKERUS_PT[status])));
   const held = combobox({id: 'held-item', label: 'Item segurado', value: mon.heldItem, disabled: mon.isEgg, placeholder: 'Nenhum — buscar itens',
     choices: [{id: 0, name: 'Nenhum'}, ...data.inventory.items.filter(i => i.pocket !== 'keyItems' && i.pocket !== 'tmHm' && i.name && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name,
-      icon: () => img(itemSpriteUrl(i.name, i.pocket), '')}))],
+      icon: () => img(itemSpriteUrl(englishItemName(i.id), i.pocket), '')}))],
     onSelect: id => editMon(r => patchPokemonHeldItem(r, id), id ? `Segurando ${itemName(id)}` : 'Item segurado removido')});
   return h('section', {class: 'tile span-2 glow glow-br'}, h('h2', {}, 'Detalhes'),
     h('div', {class: 'kv'},
       h('div', {class: 'inline'}, h('label', {class: 'field', style: 'width:88px'}, 'Nível', level),
-        h('label', {class: 'field', style: 'flex:1'}, 'Nature', nature)),
+        h('label', {class: 'field', style: 'flex:1'}, 'Natureza', nature)),
       h('div', {class: 'field'}, h('span', {}, 'Item segurado'), held),
       h('div', {class: 'field'}, h('span', {}, 'Pokérus'), seg),
       mon.pokerus.status === 'infected' ? h('p', {class: 'note'}, `${mon.pokerus.days} dia${mon.pokerus.days === 1 ? '' : 's'} restante${mon.pokerus.days === 1 ? '' : 's'}. O tempo decorrido desde o último save pode curar ao carregar.`) : null));
@@ -378,12 +381,12 @@ function statsTile(mon: DecodedPokemon): HTMLElement {
   }
   live();
   const hp = hiddenPowerType(mon.ivs);
-  const hpSelect = h('select', {id: 'hidden-power', disabled, 'aria-label': 'Tipo do Hidden Power'}, ...HIDDEN_POWER_TYPES.map((t, i) => h('option', {value: i}, `Hidden Power ${TYPE_PT[t] ?? t}`)));
+  const hpSelect = h('select', {id: 'hidden-power', disabled, 'aria-label': 'Tipo do Poder Oculto'}, ...HIDDEN_POWER_TYPES.map((t, i) => h('option', {value: i}, `Poder Oculto ${TYPE_PT[t] ?? t}`)));
   hpSelect.value = String(hp);
   hpSelect.addEventListener('change', () => {
     const type = Number(hpSelect.value);
     const label = TYPE_PT[HIDDEN_POWER_TYPES[type]!] ?? HIDDEN_POWER_TYPES[type];
-    editStats({ivs: ivsForHiddenPower(mon.ivs, type)}, `Hidden Power ${label} (IVs ajustados em 1 onde necessário)`);
+    editStats({ivs: ivsForHiddenPower(mon.ivs, type)}, `Poder Oculto ${label} (IVs ajustados em 1 onde necessário)`);
   });
   const all = (v: number): StatValues => mapStats(() => v);
   const hpTypeId = TYPE_NAMES.indexOf(HIDDEN_POWER_TYPES[hp]!);
@@ -538,7 +541,7 @@ function walletTile(): HTMLElement {
     h('div', {class: 'kv'},
       h('div', {class: 'field'}, h('label', {for: 'money'}, 'Dinheiro ($)'), h('div', {class: 'money'}, money,
         h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchMoney(b, MONEY_MAX), 'Dinheiro maximizado')}, 'Máx'))),
-      h('div', {class: 'field'}, h('label', {for: 'coins'}, 'Fichas do Game Corner'), h('div', {class: 'money'}, coins,
+      h('div', {class: 'field'}, h('label', {for: 'coins'}, 'Fichas do Cassino'), h('div', {class: 'money'}, coins,
         h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchCoins(b, COINS_MAX), 'Fichas maximizadas')}, 'Máx')))));
 }
 
@@ -576,14 +579,14 @@ function bagTile(): HTMLElement {
     list.append(h('button', {type: 'button', class: 'game-item-row', id: `bag-item-${stack.id}`, 'aria-pressed': String(stack.id === bagSelectedId),
       onclick: () => { bagSelectedId = stack.id; render(); }},
       h('span', {class: 'game-cursor', 'aria-hidden': 'true'}, stack.id === bagSelectedId ? '▶' : ''),
-      meta ? img(itemSpriteUrl(meta.name, meta.pocket), '', 'game-row-icon') : h('span', {class: 'ph'}),
+      meta ? img(itemSpriteUrl(englishItemName(meta.id), meta.pocket), '', 'game-row-icon') : h('span', {class: 'ph'}),
       h('span', {class: 'game-item-name'}, itemName(stack.id)), h('span', {class: 'num'}, `×${stack.quantity}`)));
   });
   if (!stacks.length) list.append(h('p', {class: 'game-empty'}, 'Este bolso está vazio.', h('small', {}, 'Adicione um item abaixo para preencher.')));
   const detail = h('aside', {class: 'game-item-detail', 'aria-label': 'Item selecionado'});
   if (chosen) {
     const meta = data.inventory.getItem(chosen.id), name = itemName(chosen.id);
-    detail.append(h('div', {class: 'game-item-art'}, meta ? img(itemSpriteUrl(meta.name, meta.pocket), '', '') : h('span', {class: 'ph'})),
+    detail.append(h('div', {class: 'game-item-art'}, meta ? img(itemSpriteUrl(englishItemName(meta.id), meta.pocket), '', '') : h('span', {class: 'ph'})),
       h('span', {class: 'game-detail-label'}, pocketLabel), h('h2', {}, name),
       h('label', {class: 'field', for: `bag-qty-${chosen.id}`}, 'Quantidade',
         numberInput({id: `bag-qty-${chosen.id}`, value: chosen.quantity, min: 1, max: def.maxQuantity, label: `Quantidade de ${name}`},
@@ -594,8 +597,8 @@ function bagTile(): HTMLElement {
         h('button', {type: 'button', class: 'btn danger', onclick: () => setPocket(stacks.filter(s => s.id !== chosen.id), `${name} removido`)}, 'Remover')));
     const ref = editorReference.items[chosen.id];
     if (ref) detail.append(h('dl', {class: 'bag-reference'},
-      ...[['Preço', `$${ref.price.toLocaleString('pt-BR')}`], ['Poder de Fling', String(ref.flingPower)],
-        ['ID de efeito segurado', `${ref.hold} / ${ref.holdParameter}`], ['ID de efeito de Fling', String(ref.flingEffect)],
+      ...[['Preço', `$${ref.price.toLocaleString('pt-BR')}`], ['Poder de Arremessar', String(ref.flingPower)],
+        ['ID de efeito segurado', `${ref.hold} / ${ref.holdParameter}`], ['ID de efeito de Arremessar', String(ref.flingEffect)],
         ['IDs de uso · mapa / batalha / equipe', `${ref.fieldUse} / ${ref.battleUse} / ${ref.partyUse}`]]
         .map(([label, value]) => h('div', {}, h('dt', {}, label), h('dd', {class: 'num'}, value)))));
   } else detail.append(h('div', {class: 'game-item-art'}, img(itemSpriteUrl(POCKET_ICONS[pocket], pocket), '', '')), h('h2', {}, pocketLabel), h('p', {class: 'note'}, 'Selecione um item para alterar a quantidade ou removê-lo.'));
@@ -611,17 +614,17 @@ function bagTile(): HTMLElement {
   };
   const picker = combobox({id: 'add-item', label: `Adicionar em ${pocketLabel}`, value: undefined, disabled: full,
     placeholder: full ? 'Bolso cheio' : 'Buscar item para adicionar…',
-    choices: data.inventory.items.filter(i => i.pocket === pocket && !present.has(i.id) && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name, icon: () => img(itemSpriteUrl(i.name, i.pocket), '')})),
+    choices: data.inventory.items.filter(i => i.pocket === pocket && !present.has(i.id) && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name, icon: () => img(itemSpriteUrl(englishItemName(i.id), i.pocket), '')})),
     onSelect: id => { pendingId = id; qty.focus(); qty.select(); }});
   qty.addEventListener('keydown', e => { if (e.key === 'Enter') add(); });
   return h('section', {class: 'tile span-6 game-bag'},
     h('div', {class: 'game-bag-title'}, h('h1', {}, 'Mochila'), h('button', {type: 'button', class: 'btn small',
-      title: 'Preenche os espaços livres; itens-chave não mudam. TMs/HMs usam ×99.',
+      title: 'Preenche os espaços livres; itens-chave não mudam. MTs/MOs usam ×99.',
       onclick: () => {
         try {
           const result = fillBag(session!.working, data.inventory);
           commit(() => result.bytes, 'Mochila preenchida');
-          toast(`Mochila preenchida: ×999 (TMs/HMs ×99). ${result.omitted} itens não couberam. Itens-chave mantidos.`);
+          toast(`Mochila preenchida: ×999 (MTs/MOs ×99). ${result.omitted} itens não couberam. Itens-chave mantidos.`);
         } catch (error) { toast(errorText(error), true); }
       }}, 'Adicionar todos os itens ×999'), h('span', {}, pocketLabel), h('span', {class: 'num'}, `${stacks.length} / ${def.capacity} espaços`)),
     pockets, h('div', {class: 'game-bag-screen'}, list, detail),
@@ -813,7 +816,7 @@ function renderAddDialog(): void {
     h('button', {type: 'button', 'aria-pressed': String(draft.gender === g), disabled: !genders.includes(g), onclick: () => { draft.gender = g; renderAddDialog(); }},
       g === 'male' ? '♂ Macho' : g === 'female' ? '♀ Fêmea' : 'Sem gênero')));
   const abilities = h('div', {class: 'abilities'}, ...slots.map(s => {
-    const ability = getAbility(s.id);
+    const ability = localizedAbility(s.id);
     return h('button', {type: 'button', class: 'ability', 'aria-pressed': String(draft.slot === s.slot), onclick: () => { draft.slot = s.slot; renderAddDialog(); }},
       h('span', {class: 'a-name'}, ability?.name ?? `#${s.id}`), h('span', {class: 'a-slot'}, s.label));
   }));
@@ -827,10 +830,10 @@ function renderAddDialog(): void {
     h('div', {class: 'field'}, h('label', {for: 'add-species'}, 'Espécie'),
       combobox({id: 'add-species', label: 'Espécie', value: draft.species, choices: speciesChoices, placeholder: 'Buscar entre 1.025 Pokémon…', limit: 60,
         onSelect: id => { setSpecies(id); renderAddDialog(); addDialog.querySelector<HTMLInputElement>('#add-level')?.focus(); }})),
-    h('div', {class: 'row'}, h('label', {class: 'field'}, 'Nível', level), h('label', {class: 'field'}, 'Nature', nature)),
+    h('div', {class: 'row'}, h('label', {class: 'field'}, 'Nível', level), h('label', {class: 'field'}, 'Natureza', nature)),
     h('div', {class: 'field'}, h('span', {}, 'Habilidade'), abilities),
     h('div', {class: 'field'}, h('span', {}, 'Gênero'), gender),
-    h('div', {class: 'inline', style: 'justify-content:space-between;align-items:center'}, ivs, h('label', {class: 'check'}, shiny, 'Shiny')));
+    h('div', {class: 'inline', style: 'justify-content:space-between;align-items:center'}, ivs, h('label', {class: 'check'}, shiny, 'Brilhante')));
 
   if(creationMetadata){
     const customOT=h('input',{type:'text',value:creationOT.name,maxlength:7,'aria-label':'Nome do TO do novo Pokémon'});customOT.addEventListener('change',()=>{creationOT.name=customOT.value;});

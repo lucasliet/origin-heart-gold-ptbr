@@ -2,7 +2,7 @@
 
 [← Índice do guia](README.md)
 
-Estes são suspeitos bugs da hack original em chinês, encontrados ao ler os arquivos do jogo. A tradução mantém o comportamento da hack exatamente como ele é, então eles são relatados aqui, não corrigidos. Vários deles já vêm corrigidos no patch PT-BR. **Entradas marcadas com "Corrigido no patch PT-BR" não acontecem na v1.0.0; elas continuam listadas para quem joga a hack original em chinês.** A maioria ainda não foi confirmada dentro do jogo; as entradas que foram testadas em emulador informam isso.
+Estes são suspeitos bugs da hack original em chinês, encontrados ao ler os arquivos do jogo. A tradução mantém o comportamento da hack exatamente como ele é, então eles são relatados aqui, não corrigidos. Vários deles já vêm corrigidos no patch PT-BR. **Entradas marcadas com "Corrigido no patch PT-BR" não acontecem no patch atual; elas continuam listadas para quem joga a hack original em chinês.** A maioria ainda não foi confirmada dentro do jogo; as entradas que foram testadas em emulador informam isso.
 
 Cada entrada explica o que você faria no jogo, o que dá errado e como evitar ou recuperar. A maior parte trata de um item, cena ou batalha perdidos. Alguns podem travar o jogo (uma derrota em Rock Tunnel ou contra o Magcargo da Torre Pokémon, entrar em Goldenrod City em um estado incomum da história; a Double Battle da Loja de Departamentos com apenas um Pokémon já vem corrigida no patch PT-BR), e duas cenas gravam além do fim dos registros de história do jogo, invadindo os dados da sua Pokédex (veja [Registros de história fora do limite (dados do save)](#registros-de-história-fora-do-limite-dados-do-save)).
 

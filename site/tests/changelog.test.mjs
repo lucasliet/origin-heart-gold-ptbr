@@ -4,7 +4,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { readPatchManifest, resolveReleases } from '../src/lib/latest-release.mjs';
 
+const SITE_DIR = fileURLToPath(new URL('../', import.meta.url));
 const changelog = readFileSync(new URL('../../CHANGELOG.md', import.meta.url), 'utf8');
 const { releases } = JSON.parse(readFileSync(new URL('../src/data/releases.json', import.meta.url), 'utf8'));
 const contributors = JSON.parse(readFileSync(new URL('../src/data/contributors.json', import.meta.url), 'utf8'));
@@ -51,7 +54,8 @@ test('built changelog, home release strip, llms files and 404 page', { skip: pro
 	assert.match(home, /<title>Pokémon Origin HeartGold — Patch PT-BR e Guia<\/title>/);
 	assert.match(home, /class="home-hero/);
 	assert.match(home, /<h1 id="_top"[^>]*>[^]*?Tradução em Português<\/span><\/h1>/);
-	assert.ok(home.includes(`v${releases[0].version}`));
+	const [latest] = resolveReleases(releases.filter((r) => !r.base), readPatchManifest(SITE_DIR));
+	assert.ok(home.includes(`v${latest.version}`));
 	const llms = readFileSync(new URL('llms.txt', dist), 'utf8');
 	assert.match(llms, /^# /);
 	assert.match(llms, /discord\.gg/);

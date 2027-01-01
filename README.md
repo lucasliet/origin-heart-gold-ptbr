@@ -18,7 +18,7 @@ Travou em alguma missão? O [Guia de missões](https://lucasliet.github.io/origi
 
 Não encontra algum Pokémon? A [Pokédex](https://lucasliet.github.io/origin-heart-gold-ptbr/pokemon/) lista os golpes por nível, TMs, tutores e Egg Moves de cada espécie, como evoluir, onde capturar e muito mais.
 
-**Status: v1.0.0 (baseada na v1.0.0-rc8 em inglês).** Todas as 67.078 strings traduzíveis foram localizadas para português brasileiro: golpes, habilidades e itens usam os nomes oficiais em português (referência: Pokémon GO), lugares traduzem só a palavra genérica (“Cidade de Pallet”) e as espécies de Pokémon seguem em inglês, passando pelas verificações automatizadas de caixa de texto e largura de fonte.
+**Status:** versão atual na [release mais recente](https://github.com/lucasliet/origin-heart-gold-ptbr/releases/latest), baseada na v1.0.0-rc8 em inglês. Todas as 67.078 strings traduzíveis foram localizadas para português brasileiro: golpes, habilidades e itens usam os nomes oficiais em português (referência: Pokémon GO), lugares traduzem só a palavra genérica (“Cidade de Pallet”) e as espécies de Pokémon seguem em inglês, passando pelas verificações automatizadas de caixa de texto e largura de fonte.
 
 ## Como funciona
 

@@ -8,6 +8,7 @@ import { Aside } from '@astrojs/starlight/components';
 import Patcher from '../../components/Patcher.astro';
 import { REPO_URL } from '../../../site.config.mjs';
 import { OFFICIAL_LINE, latestRelease, formatDate, releaseUrl } from '../../lib/site-meta';
+import { releaseChangeHtml } from '../../lib/release-text';
 
 <Aside type="danger" title="Aviso de conteúdo: público adulto">
 Este jogo de fã contém linguagem forte, temas e insinuações sexuais, violência, morte e humor ácido. É destinado ao público maduro e não é recomendado para crianças.
@@ -33,17 +34,12 @@ As versões europeia, japonesa e coreana não funcionam, nem arquivos já modifi
 - **Depois é só jogar** o `.nds` salvo em um emulador. O patch base foi testado no [melonDS](https://melonds.kuribo64.net/) e no DeSmuME. Vai jogar em um DS, DSi ou 3DS real? Veja as [Perguntas frequentes](../faq/#posso-jogar-em-um-ds-dsi-ou-3ds-real).
   Mais ajuda na página [Como usar este guia](../about/#o-que-você-precisa-para-jogar).
 
-## Novidades da v1.0.0
+## Novidades desta versão
 
-A **v1.0.0** (exibida como 4.0.3-PTBR dentro do jogo) é a primeira versão em português brasileiro. Ela parte da v1.0.0-rc8 em inglês e traz todas as correções dela; veja o [histórico de versões](../changelog/).
+<p>{latestRelease.summary}</p>
+<ul>{latestRelease.changes.map((change) => <li set:html={releaseChangeHtml(change)} />)}</ul>
 
-- **O jogo inteiro em português:** história, Treinadores, batalhas, Pokédex, golpes, itens, menus e placas.
-- **Nomes oficiais:** golpes, itens e habilidades usam os nomes do Pokémon GO em português. As espécies continuam em inglês.
-- **Lugares:** a palavra genérica foi traduzida e o nome continua em inglês, como "Cidade de Pallet".
-- **Travamentos corrigidos:** os da hack original em Victory Road, na Safari Zone, na Loja de Departamentos de Goldenrod e em outras cenas. A lista está em [Problemas conhecidos](../guide/known-issues/).
-- **Dificuldade opcional:** limite de nível, EXP compartilhada e itens de batalha, na segunda página de Opções. Veja [Configurações de dificuldade](../difficulty/).
-
-Botões e ícones desenhados, como YES/NO e os tipos, ainda aparecem em inglês.
+O jogo mostra 4.0.3-PTBR na tela de abertura. As versões anteriores estão no [histórico de versões](../changelog/).
 
 <details id="manual">
 <summary>Se o aplicador no navegador não funcionar: aplique manualmente</summary>

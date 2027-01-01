@@ -3,6 +3,7 @@
 import { REPO_URL, SITE_URL } from '../../site.config.mjs';
 import releasesJson from '../data/releases.json';
 import contributorsJson from '../data/contributors.json';
+import { readPatchManifest, resolveReleases } from './latest-release.mjs';
 
 export const SITE_NAME = 'Origin HeartGold PT-BR';
 export const HOME_TITLE = 'Pokémon Origin HeartGold — Patch PT-BR e Guia';
@@ -18,13 +19,14 @@ export const TITLE_MAX = 60;
 
 /** One public release. `github: false`: not a GitHub release of this project; `base`: a release of the English patch this
  * translation is built on; `includes`: earlier, never released versions folded into this one. */
-export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; base?: boolean; note?: string; includes?: string[] }
+export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; base?: boolean; url?: string; note?: string; includes?: string[] }
 export const releases = (releasesJson as { releases: Release[] }).releases;
-export const ownReleases = releases.filter((r) => !r.base);
+/** Newest first; the newest one is the latest GitHub release, whatever releases.json says. */
+export const ownReleases: Release[] = resolveReleases(releases.filter((r) => !r.base), readPatchManifest());
 export const baseReleases = releases.filter((r) => r.base);
 export const latestRelease = ownReleases[0];
 export const contributors = contributorsJson as Record<string, string[]>;
-export const releaseUrl = (r: Release) => r.github ? `${REPO_URL}/releases/tag/${r.tag}` : undefined;
+export const releaseUrl = (r: Release) => r.url ?? (r.github ? `${REPO_URL}/releases/tag/${r.tag}` : undefined);
 export function formatDate(iso: string) {
 	return new Date(iso + 'T12:00:00Z').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }

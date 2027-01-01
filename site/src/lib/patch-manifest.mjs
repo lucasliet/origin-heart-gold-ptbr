@@ -7,5 +7,6 @@ export function isPatchManifest(value) {
     && Number.isSafeInteger(value.size) && value.size > 0
     && typeof value.patched_sha1 === 'string' && /^[0-9a-f]{40}$/i.test(value.patched_sha1)
     && (value.prerelease === undefined || typeof value.prerelease === 'boolean')
+    && (value.date === undefined || typeof value.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value.date))
     && (value.release_url === undefined || typeof value.release_url === 'string' && /^https:\/\//.test(value.release_url));
 }

@@ -4,12 +4,8 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { ownReleases, baseReleases, contributors, releaseUrl, formatDate, OFFICIAL_LINE, DISCORD_URL, RELEASES_URL } from '../../lib/site-meta';
 import { url } from '../../lib/data';
-import { splitCjk } from '../../lib/rehype-a11y.mjs';
+import { releaseChangeHtml as inline } from '../../lib/release-text';
 import Cjk from '../../components/Cjk.astro';
-const escape = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-/** The summaries use **bold** only. */
-const inline = (s: string) => splitCjk(escape(s)).map((p) => typeof p === 'string' ? p : `<span lang="${p.lang}">${p.text}</span>`).join('')
-	.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const id = (version: string) => `v${version.replace(/\./g, '-')}`;
 const heading = (r: { version: string }) => ({ depth: 3, slug: id(r.version), text: `v${r.version}` });
 const sections = [
@@ -42,7 +38,7 @@ const headings = [
 		<p class="release-meta">Lançado em <time datetime={r.date}>{formatDate(r.date)}</time>{link && <> · <a href={link}>Lançamento e download no GitHub</a></>}</p>
 		<p><Cjk text={r.summary} /></p>
 		{r.note && <p class="release-note">{r.note}</p>}
-		<ul>{r.changes.map((c) => <li set:html={inline(c)} />)}</ul>
+		{r.changes.length > 0 && <ul>{r.changes.map((c) => <li set:html={inline(c)} />)}</ul>}
 		{thanks.length > 0 && <p class="release-thanks"><strong>Agradecimentos a</strong> <Cjk text={thanks.join(', ')} /></p>}
 	</section>;
 })}

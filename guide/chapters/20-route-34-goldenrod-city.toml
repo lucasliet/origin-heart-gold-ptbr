@@ -1,64 +1,64 @@
 id = "ch20-route-34-goldenrod-city"
 order = 20
-title = "Chapter 20: Route 34, Goldenrod City and the Plain Badge"
-summary = "Route 34 and the big city of Goldenrod: the Radio Tower recording, Whitney's Gym and a long list of city jobs."
+title = "Capítulo 20: Rota 34, Goldenrod City e a Insígnia da Planície"
+summary = "A Rota 34 e a grande cidade de Goldenrod: a gravação na Torre de Rádio, o Ginásio de Whitney e uma longa lista de missões na cidade."
 kind = "story"
-hidden_items = ["Route 34", "Goldenrod City", "Goldenrod Department Store", "Goldenrod Tunnel Warehouse"]
+hidden_items = ["Rota 34", "Goldenrod City", "Loja de Departamentos de Goldenrod", "Depósito do Túnel de Goldenrod"]
 intro = """
-Goldenrod City is the biggest town so far, with a Department Store, an underground shopping street, a Game Corner, a Radio Tower and a Gym. **Whitney** is not in her Gym when you arrive: she is at the Radio Tower, where a radio show called "The Strongest Trainer" is about to record its first guest. How you answer the director decides how you earn the **Plain Badge**.
+Goldenrod City é a maior cidade até agora, com uma Loja de Departamentos, uma galeria de compras subterrânea, um Cassino, uma Torre de Rádio e um Ginásio. **Whitney** não está no Ginásio quando você chega: ela está na Torre de Rádio, onde um programa chamado "O Treinador Mais Forte" vai gravar seu primeiro convidado. A forma como você responde ao diretor decide como você conquista a **Insígnia da Planície**.
 
-**Main quest in this chapter:** reach Goldenrod City through Route 34, record the show on Radio Tower 4F (let Whitney do it, or do it yourself) and win the **Plain Badge** at the Goldenrod Gym.
+**Missão principal neste capítulo:** chegar a Goldenrod City pela Rota 34, gravar o programa na Torre de Rádio 4F (deixando Whitney fazer ou fazendo você mesmo) e vencer a **Insígnia da Planície** no Ginásio de Goldenrod.
 
-**Before the Plain Badge:** Prof. Rowan's Chimchar (he leaves with the Gym win) and the underground battlers. **Before Silver's scene on Route 37 (Chapter 21 onwards):** Goh and the Lopunny owner, the Purugly girl's "act" and Mary's secret photos. **Before the Glacier Badge:** the Game Corner magnet cheater. The **love reading** at the fortune-teller must be done before the League HQ's round-3 order (see the romance entry).
+**Antes da Insígnia da Planície:** o Chimchar do Prof. Rowan (ele vai embora quando você vence o Ginásio) e os lutadores subterrâneos. **Antes da cena de Silver na Rota 37 (a partir do Capítulo 21):** Goh e o dono da Lopunny, a "atuação" da garota do Purugly e as fotos secretas de Mary. **Antes da Insígnia da Geleira:** o trapaceiro do ímã no Cassino. A **leitura amorosa** na cartomante precisa ser feita antes da ordem da 3ª rodada do Quartel-General da Liga (veja o guia do romance).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Route 34.** North of Ilex Forest's gatehouse the **Day-Care** stands by the road with a police officer and his Arcanine a few steps north-west of its door; a Youngster with a Sunkern in the north-west is still smarting from Whitney (he only helps you after the Plain Badge, and only until the Rising Badge). A **dancer with a twisted ankle** north of the gatehouse tells you about the dance master in a hidden grove at the very south end of the route (bring a Potion). The north end of Route 34, close to Goldenrod, is where the Salamence scene will play later.
+**Rota 34.** Ao norte do portão de Ilex Forest fica o **Day-Care** na beira da estrada, com um policial e seu Arcanine alguns passos a noroeste da porta; um Youngster com um Sunkern no noroeste ainda está ressentido com Whitney (ele só ajuda após a Insígnia da Planície, e apenas até a Insígnia da Ascensão). Um **dançarino com o tornozelo torcido** ao norte do portão conta sobre o mestre da dança em um bosque escondido na ponta bem ao sul da rota (leve uma Potion). A extremidade norte da Rota 34, perto de Goldenrod, é onde a cena do Salamence acontece mais tarde.
 """
 unlocks = ["q-0249", "q-0250", "q-0252"]
-evidence = "guide/09 q-0249, q-0250, q-0252 (script file 237 Route 34; var 0x408b 10 to 13 are set on this route, @3593-@7071). The dancer is not there before the Ilex Forest chapter (guide/09 q-0249). NOCLOSE q-0249: only the pose answer works and every other dance ends the quest (one chance)."
+evidence = "guide/09 q-0249, q-0250, q-0252 (arquivo de script 237 Rota 34; var 0x408b 10 a 13 são definidas nesta rota, @3593-@7071). O dançarino não está lá antes do capítulo de Ilex Forest (guide/09 q-0249). NOCLOSE q-0249: apenas a resposta da pose funciona e qualquer outra dança encerra a missão (chance única)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Goldenrod City.** Things to know in town before the Gym:
+**Goldenrod City.** O que fazer na cidade antes do Ginásio:
 
-- **Magnet Train Station** (east of the Radio Tower): **Prof. Rowan** and his assistant offer a Sinnoh Chimchar (Lv. 5).
-- **West plaza:** Goh and the Lopunny owner (a Normal-types-only battle).
-- **Purugly girl and the clinic:** a choice with two endings (spare Jessie, James and Meowth first).
-- **Department Store:** the Air Balloon girl outside, the blind man with a Poochyena on 6F, the Machop moving company in the basement.
-- **Goldenrod Tunnel (underground):** brawlers drive the shops away; walk in from either end.
-- **Radio Tower:** Mary on 4F suspects someone of photographing her, the quiz attendant is on 1F and Buena's Password on 2F.
-- **Game Corner:** a Pokéfan wins too much; lead with a Magnemite.
-- **North of town:** the fortune-teller's house and the Flower Shop.
+- **Estação do Trem Magnético** (a leste da Torre de Rádio): **Prof. Rowan** e sua assistente oferecem um Chimchar de Sinnoh (Nv. 5).
+- **Praça oeste:** Goh e o dono da Lopunny (uma batalha apenas com tipos Normal).
+- **Garota do Purugly e a clínica:** uma escolha com dois finais (poupe Jessie, James e Meowth primeiro).
+- **Loja de Departamentos:** a garota do Air Balloon do lado de fora, o homem cego com um Poochyena no 6F e a transportadora dos Machop no subsolo.
+- **Túnel de Goldenrod (subterrâneo):** brigões afastam as lojas; entre por qualquer uma das pontas.
+- **Torre de Rádio:** Mary no 4F suspeita que alguém esteja tirando fotos dela, a atendente do quiz fica no 1F e a Senha da Buena no 2F.
+- **Cassino:** um Pokéfan ganha demais; lidere com um Magnemite.
+- **Norte da cidade:** a casa da cartomante e a Floricultura.
 """
 unlocks = ["q-0253", "q-0254", "q-0255", "q-0256", "q-0257", "q-0259", "q-0260", "q-0261", "q-0262", "q-0263", "q-0264", "q-0265", "q-0266", "q-0267", "q-0268"]
-evidence = "guide/09 q-0253 to q-0268 (script files 890 Magnet Train Station, 882 Goldenrod, 883 Gym, 888/889 Department Store, 94 Goldenrod Tunnel B1F, the Radio Tower files and 32). Each quest's own 'Who gets it / when' line gives its window; Rowan and the underground gang end with the Gym win, Goh/Purugly/Mary end with the Route 37 Silver scene, the Game Corner man with the Glacier Badge (Chapters 21 onward). NOCLOSE q-0257: one choice (speaking up for the old man); No makes him leave for good."
+evidence = "guide/09 q-0253 a q-0268 (arquivos de script 890 Estação do Trem Magnético, 882 Goldenrod, 883 Ginásio, 888/889 Loja de Departamentos, 94 Túnel de Goldenrod B1F, os arquivos da Torre de Rádio e 32). A linha 'Quem recebe / quando' de cada missão dá sua janela; Rowan e a gangue subterrânea terminam com a vitória no Ginásio, Goh/Purugly/Mary terminam com a cena de Silver na Rota 37, o homem do Cassino com a Insígnia da Geleira (Capítulos 21 em diante). NOCLOSE q-0257: escolha única (defender o senhor); Não o faz ir embora para sempre."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**The recording and the Plain Badge.** At the top of the Radio Tower the studio director drops Whitney as the first guest in favour of you. Answer **"Let Whitney do it"** and she calls you to the Gym for a plain one-on-one battle (Plain Badge, 10 Air Balloons and her number). Answer **"I'll do the show"** and Whitney storms off; at the Gym she demands a **Multi Battle** with **Gold** against Whitney and **Norman**, and you first have to bring Norman: find his son Ruby and Sapphire in trouble on the north end of Route 34 (a wild **Lv. 60 Salamence** you can catch, one chance), then invite Norman at his Friendship Checker house or at the Magnet Train Station. Either way the recording gives you 3 Max Elixirs and 2 Heart Scales. **This closes for good** (the Gym win): Prof. Rowan's Chimchar and the underground battlers (who leave anyway).
+**A gravação e a Insígnia da Planície.** No topo da Torre de Rádio, o diretor dispensa Whitney como primeira convidada para colocar você. Responda **"Deixar a Whitney fazer"** e ela chama você ao Ginásio para uma batalha simples normal (Insígnia da Planície, 10 Air Balloons e o telefone dela). Responda **"Eu faço o programa"** e Whitney sai furiosa; no Ginásio ela exige uma **Batalha Múltipla** com **Gold** contra Whitney e **Norman**, e você primeiro precisa trazer Norman: encontre o filho dele, Ruby, e Sapphire encrencados na ponta norte da Rota 34 (um **Salamence Nv. 60** selvagem que você pode capturar, chance única), depois convide Norman na casa do Friendship Checker ou na Estação do Trem Magnético. De qualquer jeito a gravação dá 3 Max Elixirs e 2 Heart Scales. **Isso encerra para sempre** (a vitória no Ginásio): o Chimchar do Prof. Rowan e os lutadores subterrâneos (que vão embora de qualquer modo).
 """
 unlocks = ["q-0258", "q-0251"]
 closes = ["q-0253", "q-0260"]
-evidence = "guide/09 q-0258 (Radio Tower 4F recording, two Gym routes; Norman's house; rewards), q-0251 (Route 34 north end, 'during the Goldenrod Gym story, after Norman asks you to find his son Ruby'), q-0253 ('the Gym win removes Rowan and his assistant for good'), q-0260 ('beating Whitney also clears the gang out'). Script file 883 @691 SetVar 0x4098 = 2 (Gym); file 890 @2713/@2852 SetVar 0x40ac = 10, 11 (Magnet Train Station: Norman). NOCLOSE q-0251: one catch chance for the wild Salamence, and only on the Multi Battle route (the other route never offers it)."
+evidence = "guide/09 q-0258 (gravação na Torre de Rádio 4F, duas rotas de Ginásio; casa de Norman; recompensas), q-0251 (ponta norte da Rota 34, 'durante a história do Ginásio de Goldenrod, depois que Norman pede para encontrar Ruby'), q-0253 ('vencer o Ginásio remove Rowan e sua assistente para sempre'), q-0260 ('derrotar Whitney também expulsa a gangue'). Arquivo de script 883 @691 SetVar 0x4098 = 2 (Ginásio); arquivo 890 @2713/@2852 SetVar 0x40ac = 10, 11 (Estação do Trem Magnético: Norman). NOCLOSE q-0251: chance única de captura para o Salamence selvagem, e apenas na rota da Batalha Múltipla (a outra rota nunca o oferece)."
 
 [[quests]]
 id = "q-0249"
 missable = true
-available_note = "Needs a Potion for the dancer, then a free party slot twice. Only 'Strike a battle-command pose' works; every other dance ends it."
-level_note = "The two dancers are Lv. 62-65."
+available_note = "Exige uma Potion para o dançarino, depois um espaço livre na equipe duas vezes. Apenas 'Strike a battle-command pose' funciona; todas as outras danças encerram a missão."
+level_note = "Os dois dançarinos são Nv. 62-65."
 
 [[quests]]
 id = "q-0250"
 missable = true
-available_note = "The reward needs the Plain Badge and must be claimed before you win the Rising Badge."
+available_note = "A recompensa exige a Insígnia da Planície e deve ser pega antes de você vencer a Insígnia da Ascensão."
 
 [[quests]]
 id = "q-0252"
@@ -66,47 +66,47 @@ id = "q-0252"
 [[quests]]
 id = "q-0253"
 missable = true
-available_note = "Pick the Chimchar up before you win the Plain Badge."
+available_note = "Pegue o Chimchar antes de vencer a Insígnia da Planície."
 
 [[quests]]
 id = "q-0254"
 missable = true
-available_note = "Closes with the Route 37 scene with Silver (a later chapter)."
-level_note = "Goh's team is Lv. 84-85."
+available_note = "Encerra com a cena com Silver na Rota 37 (um capítulo posterior)."
+level_note = "A equipe de Goh é Nv. 84-85."
 
 [[quests]]
 id = "q-0255"
 missable = true
-available_note = "Finish the Ilex Forest bug hunt first. Closes with the Route 37 scene with Silver (a later chapter)."
+available_note = "Termine a caça aos insetos de Ilex Forest primeiro. Encerra com a cena com Silver na Rota 37 (um capítulo posterior)."
 
 [[quests]]
 id = "q-0256"
-available_note = "Needs an Air Balloon (Department Store 2F)."
+available_note = "Exige um Air Balloon (Loja de Departamentos 2F)."
 
 [[quests]]
 id = "q-0257"
 missable = true
-level_note = "Suneo and Reina are Lv. 62-65."
+level_note = "Suneo e Reina são Nv. 62-65."
 
 [[quests]]
 id = "q-0259"
 missable = true
-available_note = "Closes with the Route 37 scene with Silver (a later chapter): report back to Mary before it."
-level_note = "Chaz is Lv. 62-65; the photographer Moose is Lv. 70."
+available_note = "Encerra com a cena com Silver na Rota 37 (um capítulo posterior): avise Mary antes dela."
+level_note = "Chaz é Nv. 62-65; o fotógrafo Moose é Nv. 70."
 
 [[quests]]
 id = "q-0260"
 missable = true
-available_note = "Optional. Beating Whitney clears the gang out anyway."
-level_note = "The gang's six Trainers are Lv. 62-65."
+available_note = "Opcional. Derrotar Whitney expulsa a gangue de qualquer jeito."
+level_note = "Os seis Treinadores da gangue são Nv. 62-65."
 
 [[quests]]
 id = "q-0261"
-level_note = "Gentleman Jack is Lv. 65."
+level_note = "Gentleman Jack é Nv. 65."
 
 [[quests]]
 id = "q-0262"
-available_note = "Needs the Pokégear radio."
+available_note = "Exige o rádio do Pokégear."
 
 [[quests]]
 id = "q-0263"
@@ -114,24 +114,24 @@ id = "q-0263"
 [[quests]]
 id = "q-0264"
 missable = true
-available_note = "Before the Glacier Badge (Mahogany Town). Lead with a Magnemite."
-level_note = "Pokéfan Wells is Lv. 62-64."
+available_note = "Antes da Insígnia da Geleira (Mahogany Town). Lidere com um Magnemite."
+level_note = "Pokéfan Wells é Nv. 62-64."
 
 [[quests]]
 id = "q-0265"
-available_note = "$10,000, one reading per game."
+available_note = "$10.000, uma leitura por jogo."
 
 [[quests]]
 id = "q-0266"
 missable = true
-available_note = "A mixed entry. The love reading in Goldenrod must be done before the League HQ's round-3 order (after the Silver Conference); the Dream World choice, the confessions in the final chapter and the dates come much later."
+available_note = "Um tópico misto. A leitura amorosa em Goldenrod precisa ser feita antes da ordem da 3ª rodada do Quartel-General da Liga (após a Conferência Silver); a escolha no Dream World, as declarações no capítulo final e os encontros vêm bem depois."
 
 [[quests]]
 id = "q-0267"
 
 [[quests]]
 id = "q-0268"
-available_note = "The shops and the Haircut Brothers open once the underground battlers are gone."
+available_note = "As lojas e os Haircut Brothers abrem depois que os lutadores subterrâneos vão embora."
 
 [[quests]]
 id = "q-0258"
@@ -139,5 +139,5 @@ id = "q-0258"
 [[quests]]
 id = "q-0251"
 missable = true
-available_note = "Only on the Multi Battle route (you chose 'I'll do the show')."
-level_note = "The wild Salamence is Lv. 60."
+available_note = "Apenas na rota da Batalha Múltipla (você escolheu 'Eu faço o programa')."
+level_note = "O Salamence selvagem é Nv. 60."

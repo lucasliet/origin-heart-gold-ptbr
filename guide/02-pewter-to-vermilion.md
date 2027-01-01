@@ -1,412 +1,412 @@
-# Pewter City to Vermilion City
+# Pewter City a Vermilion City
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Pewter City: finding Brock (the Gym Leader's errands)](#pewter-city-finding-brock-the-gym-leaders-errands)
-- [Pewter City: the Apricorn Ball maker](#pewter-city-the-apricorn-ball-maker)
-- [Pewter Pokémon Center: Elite Four Bruno (one attempt, before Mt. Moon)](#pewter-pokémon-center-elite-four-bruno-one-attempt-before-mt-moon)
-- [Route 3: the old painter's Ralts (Fresh Water errand; before the Cascade Badge)](#route-3-the-old-painters-ralts-fresh-water-errand-before-the-cascade-badge)
-- [Route 3: the Scyther chase (Charmander starters) / Bug Catcher Kenji (others)](#route-3-the-scyther-chase-charmander-starters--bug-catcher-kenji-others)
-- [Route 3: Misty's Gyarados, "Comfort Misty?" (romance choice)](#route-3-mistys-gyarados-comfort-misty-romance-choice)
-- [Mt. Moon: what opens the fake guards' roadblock](#mt-moon-what-opens-the-fake-guards-roadblock)
-- [Mt. Moon: the fossil seller](#mt-moon-the-fossil-seller)
-- [Mt. Moon Square: Asher's gang and the spring (after the Cascade Badge)](#mt-moon-square-ashers-gang-and-the-spring-after-the-cascade-badge)
-- [Mt. Moon: Groudon (post-game, Red Orb)](#mt-moon-groudon-post-game-red-orb)
-- [Route 5: the Pokémon shelter raid (after the Cascade Badge)](#route-5-the-pokémon-shelter-raid-after-the-cascade-badge)
-- [Underground Path: the underground battle (story, Cascade Badge)](#underground-path-the-underground-battle-story-cascade-badge)
-- [Route 24 / Cerulean City: the burglary case → TM Case → TM28 Dig](#route-24--cerulean-city-the-burglary-case--tm-case--tm28-dig)
-- [Cerulean City: King's Rock for TM04](#cerulean-city-kings-rock-for-tm04)
-- [Cerulean City: lend the kid your Bicycle (→ Amulet Coin)](#cerulean-city-lend-the-kid-your-bicycle--amulet-coin)
-- [Route 25: Nugget Bridge's "tasty treat" (say No)](#route-25-nugget-bridges-tasty-treat-say-no)
-- [Route 25: the Cerulean Cape Battle Festival (quiz and placing)](#route-25-the-cerulean-cape-battle-festival-quiz-and-placing)
-- [Sea Cottage: Bill's grandfather (show him five Pokémon)](#sea-cottage-bills-grandfather-show-him-five-pokémon)
-- [Route 25: Suicune (post-game)](#route-25-suicune-post-game)
-- [Cerulean Gym / Cerulean Cape: Misty's romance](#cerulean-gym--cerulean-cape-mistys-romance)
-- [Gym sparring partners: EV training for a Berry](#gym-sparring-partners-ev-training-for-a-berry)
-- [Vermilion City: feed the Wingull and the Horsea](#vermilion-city-feed-the-wingull-and-the-horsea)
-- [Vermilion City: after the construction-site clash](#vermilion-city-after-the-construction-site-clash)
+- [Pewter City: encontrando Brock (as tarefas do Líder de Ginásio)](#pewter-city-encontrando-brock-as-tarefas-do-líder-de-ginásio)
+- [Pewter City: o artesão de Apricorn Balls](#pewter-city-o-artesão-de-apricorn-balls)
+- [Centro Pokémon de Pewter: Bruno da Elite dos Quatro (uma tentativa, antes de Mt. Moon)](#centro-pokémon-de-pewter-bruno-da-elite-dos-quatro-uma-tentativa-antes-de-mt-moon)
+- [Rota 3: o Ralts do velho pintor (recado da Fresh Water; antes da Insígnia da Cascata)](#rota-3-o-ralts-do-velho-pintor-recado-da-fresh-water-antes-da-insígnia-da-cascata)
+- [Rota 3: a caçada ao Scyther (iniciais de Charmander) / Caça-Insetos Kenji (outros)](#rota-3-a-caçada-ao-scyther-iniciais-de-charmander--caça-insetos-kenji-outros)
+- [Rota 3: o Gyarados da Misty, "Consolar Misty?" (escolha de romance)](#rota-3-o-gyarados-da-misty-consolar-misty-escolha-de-romance)
+- [Mt. Moon: o que libera o bloqueio dos falsos guardas](#mt-moon-o-que-libera-o-bloqueio-dos-falsos-guardas)
+- [Mt. Moon: o vendedor de fósseis](#mt-moon-o-vendedor-de-fósseis)
+- [Mt. Moon Square: a gangue do Asher e a fonte (após a Insígnia da Cascata)](#mt-moon-square-a-gangue-do-asher-e-a-fonte-após-a-insígnia-da-cascata)
+- [Mt. Moon: Groudon (pós-jogo, Red Orb)](#mt-moon-groudon-pós-jogo-red-orb)
+- [Rota 5: o ataque ao abrigo Pokémon (após a Insígnia da Cascata)](#rota-5-o-ataque-ao-abrigo-pokémon-após-a-insígnia-da-cascata)
+- [Caminho Subterrâneo: a batalha subterrânea (história, Insígnia da Cascata)](#caminho-subterrâneo-a-batalha-subterrânea-história-insígnia-da-cascata)
+- [Rota 24 / Cerulean City: o caso do roubo → TM Case → TM28 Dig](#rota-24--cerulean-city-o-caso-do-roubo--tm-case--tm28-dig)
+- [Cerulean City: King's Rock por TM04](#cerulean-city-kings-rock-por-tm04)
+- [Cerulean City: empreste sua Bicicleta ao garoto (→ Amulet Coin)](#cerulean-city-empreste-sua-bicicleta-ao-garoto--amulet-coin)
+- [Rota 25: o "petisco delicioso" da Nugget Bridge (diga Não)](#rota-25-o-petisco-delicioso-da-nugget-bridge-diga-não)
+- [Rota 25: o Festival de Batalha do Cabo de Cerulean (quiz e classificação)](#rota-25-o-festival-de-batalha-do-cabo-de-cerulean-quiz-e-classificação)
+- [Cabana do Mar: o avô de Bill (mostre cinco Pokémon)](#cabana-do-mar-o-avô-de-bill-mostre-cinco-pokémon)
+- [Rota 25: Suicune (pós-jogo)](#rota-25-suicune-pós-jogo)
+- [Ginásio de Cerulean / Cabo de Cerulean: o romance da Misty](#ginásio-de-cerulean--cabo-de-cerulean-o-romance-da-misty)
+- [Parceiros de treino de Ginásio: treino de EVs por uma Berry](#parceiros-de-treino-de-ginásio-treino-de-evs-por-uma-berry)
+- [Vermilion City: alimente os Wingull e o Horsea](#vermilion-city-alimente-os-wingull-e-o-horsea)
+- [Vermilion City: após o conflito do canteiro de obras](#vermilion-city-após-o-conflito-do-canteiro-de-obras)
 
-## Pewter City: finding Brock (the Gym Leader's errands)
+## Pewter City: encontrando Brock (as tarefas do Líder de Ginásio)
 <!-- quest: kind=main; id=q-0023 -->
 
-**Where:** Pewter Gym, then the **house in the northeast of town** (about 21 steps east and 5 steps north of the Gym door), then the Museum of Science, then Anemone's flower garden on the hill.
+**Onde:** Ginásio de Pewter, depois a **casa no nordeste da cidade** (cerca de 21 passos a leste e 5 passos ao norte da porta do Ginásio), depois o Museu de Ciência e depois o jardim de flores da Anemone na colina.
 
-**Who gets it / when:** everyone. This is required for the Boulder Badge. Players get stuck because Brock keeps leaving.
+**Quem recebe / quando:** todo mundo. Isso é obrigatório para a Insígnia da Rocha. Jogadores travam aqui porque Brock vive saindo.
 
-**How it works:**
-1. *(Optional)* In the northeast house, the woman says her Nidoran♂ keeps throwing up and asks you to fetch Brock.
-2. Talk to Brock in the Gym. He hurries off to that northeast house. If you did step 1, you pass on the message. If not, he says he just heard about it himself.
-3. Northeast house: talk to Brock while he treats Nidoran♂. He then leaves "to go back to the Gym".
-4. The Gym guide now says Brock took his little brother and sister to the **museum**.
-5. Museum: talk to Brock. He asks you to keep his siblings busy. Answer **both** quizzes:
+**Como funciona:**
+1. *(Opcional)* Na casa nordeste, a mulher diz que o Nidoran♂ dela não para de vomitar e pede para você chamar o Brock.
+2. Fale com Brock no Ginásio. Ele corre para a casa nordeste. Se você fez o passo 1, transmite o recado. Se não, ele diz que acabou de ficar sabendo por conta própria.
+3. Casa nordeste: fale com Brock enquanto ele trata do Nidoran♂. Depois ele sai "para voltar ao Ginásio".
+4. O guia do Ginásio agora diz que Brock levou seu irmãozinho e sua irmãzinha para o **museu**.
+5. Museu: fale com Brock. Ele pede que você mantenha os irmãos ocupados. Responda aos **dois** quizzes:
 
-   **Brother (fossil quiz):** a wrong answer doesn't stop the quiz. You still hear every question and are told at the end ("that doesn't sound right"). Retry at once.
-   | # | Question | Answer (position) |
+   **Irmão (quiz dos fósseis):** errar uma resposta não interrompe o quiz. Você ainda ouve todas as perguntas e recebe o aviso no final ("isso não parece certo"). Tente novamente na hora.
+   | # | Pergunta | Resposta (posição) |
    |---|---|---|
-   | 1 | Fewest type weaknesses? | **Anorith** (2nd) |
-   | 2 | How many Fossil Pokémon are not Rock types? | **0** (1st) |
-   | 3 | Highest base Defense? | **Bastiodon** (4th) |
-   | 4 | Which is not a Fossil Pokémon? | **Relicanth** (3rd) |
+   | 1 | Menos fraquezas de tipo? | **Anorith** (2ª) |
+   | 2 | Quantos Pokémon Fósseis não são do tipo Pedra? | **0** (1ª) |
+   | 3 | Maior Defesa base? | **Bastiodon** (4ª) |
+   | 4 | Qual não é um Pokémon Fóssil? | **Relicanth** (3ª) |
 
-   **Sister ("my big brother's acting weird"):**
-   | # | Question | Answer (position) |
+   **Irmã ("meu irmão mais velho está agindo estranho"):**
+   | # | Pergunta | Resposta (posição) |
    |---|---|---|
-   | 1 | What is he secretly writing? | **Cheesy love lines** (3rd) |
-   | 2 | Why does he keep spacing out? | **He's in love** (3rd) |
-   | 3 | What do we mean in his life? | **A loving family** (2nd) |
-   | 4 | Why is he acting so strange? | **Because of love** (4th) |
+   | 1 | O que ele está escrevendo escondido? | **Cantadas cafonas** (3ª) |
+   | 2 | Por que ele vive viajando? | **Ele está apaixonado** (3ª) |
+   | 3 | O que significamos na vida dele? | **Uma família amorosa** (2ª) |
+   | 4 | Por que ele está tão estranho? | **Por causa do amor** (4ª) |
 
-   Like her brother, she asks every question even after a wrong answer and only tells you at the end ("My woman's intuition tells me that's not right"). Retry at once. Declining her ("How can you refuse...") just ends the talk.
-6. Talk to Brock again. He thanks you and leaves. The siblings go back to the Gym and mention a "goddess".
-7. Walk up to **Anemone's garden**, about 16 steps east of the Pokémon Center door. The cutscene starts when you walk onto the path 4 steps south of Anemone: Brock is hitting on Anemone, you step in, and he heads back to the Gym.
-8. Gym: Brock finally battles you. Losing whites you out; you can try again.
+   Assim como o irmão, ela faz todas as perguntas mesmo após um erro e só avisa no final ("Minha intuição feminina diz que isso não está certo"). Tente de novo na hora. Recusá-la ("Como você pode recusar...") apenas encerra a conversa.
+6. Fale com Brock novamente. Ele agradece e vai embora. Os irmãos voltam ao Ginásio e mencionam uma "deusa".
+7. Suba até o **jardim da Anemone**, cerca de 16 passos a leste da porta do Centro Pokémon. A cena começa quando você pisa no caminho 4 passos ao sul de Anemone: Brock está dando em cima dela, você intervém e ele volta para o Ginásio.
+8. Ginásio: Brock finalmente batalha com você. Perder faz você desmaiar; você pode tentar novamente.
 
-**Reward:** the Boulder Badge (story), **5 × TM39 Rock Tomb** and Brock's phone number. The treated Nidoran♂ has no reward.
+**Recompensa:** a Insígnia da Rocha (história), **5 × TM39 Rock Tomb** e o número de telefone de Brock. O Nidoran♂ tratado não dá recompensa.
 
-*Source:* files 750 (Gym, L485/L850; the win gives item 366 = TM39 ×5 at L604), 754 (script 1, script 3), 753 (scripts 16, 17, 20; L3143, L3543, L4622 sets 1315 and clears 1316), 748 (script 27, L4562 clears 1322). Step 1 sets flag 1321. The Nidoran♂ room is the west half (local 4,8) of the shared "Pewter Northeast house" map, entered from the city door at 1068,87; the garden cutscene is the step trigger at 1064–1065,111, var 0x4082 = 1 (Pewter events: Gym door 1047,92, Anemone 1064,107, Pokémon Center door 1048,106).
+*Fonte:* arquivos 750 (Ginásio, L485/L850; a vitória dá item 366 = TM39 ×5 em L604), 754 (script 1, script 3), 753 (scripts 16, 17, 20; L3143, L3543, L4622 ativa 1315 e limpa 1316), 748 (script 27, L4562 limpa 1322). O passo 1 ativa a flag 1321. A sala do Nidoran♂ é a metade oeste (local 4,8) do mapa compartilhado "Pewter Northeast house", acessada pela porta da cidade em 1068,87; a cena do jardim é o gatilho por passo em 1064–1065,111, var 0x4082 = 1 (eventos de Pewter: porta do Ginásio 1047,92, Anemone 1064,107, porta do Centro Pokémon 1048,106).
 
-## Pewter City: the Apricorn Ball maker
+## Pewter City: o artesão de Apricorn Balls
 <!-- quest: kind=side; id=q-0024; missable=yes -->
 
-Continues [Route 2, north of Viridian Forest: Nidoran♀ and the Apricorn Ball maker](01-pallet-to-pewter.md#route-2-north-of-viridian-forest-nidoran-and-the-apricorn-ball-maker-non-pikachu-starters).
+Continua [Rota 2, ao norte da Viridian Forest: Nidoran♀ e o artesão de Apricorn Balls](01-pallet-to-pewter.md#rota-2-ao-norte-da-viridian-forest-nidoran-e-o-artesão-de-apricorn-balls-iniciais-que-não-sejam-pikachu).
 
-**Where:** the small house in the southwest of town, about 11 steps west and 5 steps south of the Pokémon Center door.
+**Onde:** a casinha no sudoeste da cidade, cerca de 11 passos a oeste e 5 passos ao sul da porta do Centro Pokémon.
 
-**Who gets it / when:** Bulbasaur and Charmander starters who saved Nidoran♀ on Route 2. Pikachu starters find him here from the start, with no Nidoran♀ story ("I learned to make Apricorn Balls from Mr. Kurt").
+**Quem recebe / quando:** iniciais de Bulbasaur e Charmander que salvaram Nidoran♀ na Rota 2. Iniciais de Pikachu o encontram aqui desde o começo, sem a história da Nidoran♀ ("Aprendi a fazer Apricorn Balls com o Sr. Kurt").
 
-**How it works:** talk to him with Apricorns in your Bag. He takes one, and the ball is ready **about a day later**. Then talk to him again to collect it. It's free.
+**Como funciona:** fale com ele tendo Apricorns na Mochila. Ele pega um, e a bola fica pronta **cerca de um dia depois**. Então fale com ele novamente para buscar. É de graça.
 
-**Notes:**
-- He and Kurt in Azalea share the same "ball in progress" slot, so only one of them can be making a ball at a time. His balls also count toward Kurt's ball counter. Reaching 10 balls has no effect that we could find.
-- **The service ends for good** once you've been through the Slowpoke Well event in Johto. After that he says he's putting ball-making aside to spend time with Nidoran♀.
-- If you let its former Trainer take Nidoran♀, he just mopes and never makes balls.
+**Observações:**
+- Ele e Kurt em Azalea compartilham o mesmo espaço de "bola em produção", então apenas um deles pode fazer uma bola por vez. As bolas dele também contam para o contador de bolas do Kurt. Chegar a 10 bolas não tem nenhum efeito que tenhamos encontrado.
+- **O serviço termina para sempre** assim que você passar pelo evento do Slowpoke Well em Johto. Depois disso, ele diz que vai deixar de lado a produção de bolas para passar tempo com Nidoran♀.
+- Se você deixou o antigo Treinador levar Nidoran♀, ele só fica cabisbaixo e nunca faz bolas.
 
-*Source:* file 754 (script 4, L697, L829, L840); flags 415 (file 60, Slowpoke Well), 2722 and 0x413b (file 871). Saved Nidoran♀ = flag 1349 clear. Ball in progress = flag 2722, 10-ball counter = var 0x413b, which sets flag 295 at 10 (no script checks 295). Service ends when flag 415 is set. The room is the east half (local 36,8) of the shared "Pewter Northeast house" map, entered from the city door at 1037,111, not from the northeast door (warp anchors checked).
+*Fonte:* arquivo 754 (script 4, L697, L829, L840); flags 415 (arquivo 60, Slowpoke Well), 2722 e 0x413b (arquivo 871). Nidoran♀ salva = flag 1349 limpa. Bola em produção = flag 2722, contador de 10 bolas = var 0x413b, que ativa flag 295 em 10 (nenhum script verifica 295). O serviço acaba quando a flag 415 é ativada. A sala é a metade leste (local 36,8) do mapa compartilhado "Pewter Northeast house", acessada pela porta da cidade em 1037,111, e não pela porta nordeste (âncoras de warp verificadas).
 
-## Pewter Pokémon Center: Elite Four Bruno (one attempt, before Mt. Moon)
+## Centro Pokémon de Pewter: Bruno da Elite dos Quatro (uma tentativa, antes de Mt. Moon)
 <!-- quest: kind=side; id=q-0025; missable=yes -->
 
-**Where:** Bruno and his Hitmonchan stand about 12 steps straight north of the Pokémon Center entrance.
+**Onde:** Bruno e seu Hitmonchan ficam parados cerca de 12 passos direto ao norte da entrada do Centro Pokémon.
 
-**How it works:** answer Yes to "Challenge Bruno?". His team is Lv. 87–88: Hitmontop, Machamp, Steelix, Hitmonlee, Hitmonchan and Infernape.
+**Como funciona:** responda Sim para "Desafiar Bruno?". O time dele é Nv. 87–88: Hitmontop, Machamp, Steelix, Hitmonlee, Hitmonchan e Infernape.
 
-**Notes:** you get **one try**. The game marks him as done *before* the battle, and losing doesn't white you out. Win or lose, afterwards he only praises your spirit. He leaves once the Mt. Moon roadblock story ends. There's no item reward.
+**Observações:** você tem **uma tentativa**. O jogo o marca como concluído *antes* da batalha, e perder não faz você desmaiar. Vencendo ou perdendo, depois ele apenas elogia seu espírito. Ele vai embora assim que a história do bloqueio de Mt. Moon terminar. Não há recompensa em item.
 
-*Source:* file 751 (script 8, L612). "Done" flag 1328 is set before the battle; he is hidden by flag 1311. Position 7,7 (door 8,19).
+*Fonte:* arquivo 751 (script 8, L612). A flag de "concluído" 1328 é ativada antes da batalha; ele é ocultado pela flag 1311. Posição 7,7 (porta 8,19).
 
-## Route 3: the old painter's Ralts (Fresh Water errand; before the Cascade Badge)
+## Rota 3: o Ralts do velho pintor (recado da Fresh Water; antes da Insígnia da Cascata)
 <!-- quest: kind=side; id=q-0026; missable=yes -->
 
-**Where:** an old man with a Ralts, southwest of the Route 3 Pokémon Center: about 37 steps west and 18 steps south of its door, a few steps south of an item ball.
+**Onde:** um senhor idoso com um Ralts, a sudoeste do Centro Pokémon da Rota 3: cerca de 37 passos a oeste e 18 passos ao sul da porta dele, alguns passos ao sul de uma esfera de item.
 
-**How it works:**
-1. He's ill and moved here for the Mt. Moon spring water. Talk to him with **Fresh Water** in your Bag. He drinks it (1 Fresh Water used) and gives you a **Big Root**.
-2. Talk again. He asks you to take his late wife's Ralts on your journey. Answer Yes with a free party slot.
+**Como funciona:**
+1. Ele está doente e se mudou para cá por causa da água da fonte de Mt. Moon. Fale com ele com **Fresh Water** na Mochila. Ele bebe (1 Fresh Water usada) e dá a você uma **Big Root**.
+2. Fale novamente. Ele pede para você levar o Ralts da falecida esposa em sua jornada. Responda Sim com um espaço livre na equipe.
 
-**Reward:** Big Root, then **Ralts, Lv. 15**. Answering No or having a full party lets you ask again.
+**Recompensa:** Big Root, depois **Ralts, Nv. 15**. Responder Não ou estar com a equipe cheia permite perguntar de novo.
 
-**Getting Fresh Water:** the Mt. Moon Square shop sells it for $600, but only after the Mt. Moon roadblock story. The shop stops selling it while Asher's gang holds the spring (see the Mt. Moon Square entry). So in practice you buy it between the roadblock and your Cascade Badge.
+**Conseguindo Fresh Water:** a loja de Mt. Moon Square vende por $600, mas apenas após a história do bloqueio de Mt. Moon. A loja para de vender enquanto a gangue do Asher ocupa a fonte (veja a entrada de Mt. Moon Square). Então, na prática, você compra entre o bloqueio e a Insígnia da Cascata.
 
-**Missable:** when you win the Cascade Badge (Misty hands you TM03 right after), the painter passes away. If you haven't taken Ralts by then, it stays behind with a letter. Read it and say Yes to "Take Ralts with you?" to fight a **wild Lv. 15 Ralts**. Catch it: knocking it out or running away also removes it for good. Losing whites you out and you can retry. The Big Root is gone once he has died.
+**Perdível:** quando você conquista a Insígnia da Cascata (Misty entrega TM03 logo em seguida), o pintor falece. Se você não tiver pegado o Ralts até lá, ele fica para trás com uma carta. Leia-a e diga Sim para "Levar Ralts com você?" para enfrentar um **Ralts Nv. 15 selvagem**. Capture-o: nocauteá-lo ou fugir também o remove para sempre. Perder faz você desmaiar e permite tentar novamente. A Big Root se perde depois que ele morre.
 
-*Source:* file 175 (script 9, L2396, L2409, L4238; letter L2278); file 758 L3883 sets 1390 (the painter's death); file 6 (shop, needs flag 1994). Fresh Water is not a Route 3 field item (work/docs/items.md lists Route 3 only as where it's needed; the item ball near the painter is TM27, item 354). Position 1130,124; Pokémon Center door 1167,106; item ball 1132,120.
+*Fonte:* arquivo 175 (script 9, L2396, L2409, L4238; carta L2278); arquivo 758 L3883 ativa 1390 (morte do pintor); arquivo 6 (loja, exige flag 1994). Fresh Water não é item de campo da Rota 3 (work/docs/items.md lista a Rota 3 apenas como local onde é necessária; a esfera de item perto do pintor é TM27, item 354). Posição 1130,124; porta do Centro Pokémon 1167,106; esfera de item 1132,120.
 
-## Route 3: the Scyther chase (Charmander starters) / Bug Catcher Kenji (others)
+## Rota 3: a caçada ao Scyther (iniciais de Charmander) / Caça-Insetos Kenji (outros)
 <!-- quest: kind=side; id=q-0027 -->
 
-**Where:** a Bug Catcher about 50 steps west of the Route 3 Pokémon Center door, a few steps east of a man who talks about Dusk Balls. The ledge is about 10 steps west and 7 steps south of him.
+**Onde:** um Caça-Insetos cerca de 50 passos a oeste da porta do Centro Pokémon da Rota 3, alguns passos a leste de um homem que fala sobre Dusk Balls. O degrau fica cerca de 10 passos a oeste e 7 passos ao sul dele.
 
-**Charmander starters:** he says he chased a Scyther here from Viridian Forest but can't beat it. The Scyther then appears on the ledge. Check it: "The Scyther is looking down haughtily. Challenge it?" → Yes starts a wild battle against **Scyther, Lv. 15**. If you lose, you white out and can retry. Winning, catching or running away removes it (running away tested in an emulator).
+**Iniciais de Charmander:** ele diz que perseguiu um Scyther desde Viridian Forest até aqui, mas não consegue derrotá-lo. O Scyther então aparece no degrau. Examine-o: "O Scyther está olhando com arrogância. Desafiá-lo?" → Sim inicia uma batalha selvagem contra **Scyther, Nv. 15**. Se perder, você desmaia e pode tentar novamente. Vencer, capturar ou fugir o remove (fuga testada em emulador).
 
-**Other starters:** he already owns Scyther. Answer Yes to battle him (Scyther Lv. 11, Pinsir Lv. 10). This is a one-time battle with no item.
+**Outros iniciais:** ele já possui o Scyther. Responda Sim para batalhar contra ele (Scyther Nv. 11, Pinsir Nv. 10). É uma batalha única sem item.
 
-*Source:* file 175 (scripts 30, 31; L3512, L3608). Talking to him clears flag 2268 to show the ledge Scyther; `CheckBattleWon` counts a flee as a win, so fleeing sets 2268 too. Emulator (CN and EN): Lv. 15, fled, flag 2268 set, gone after reloading the map. Bug Catcher ≈1117,104, ledge ≈1107,111, Pokémon Center door 1167,106.
+*Fonte:* arquivo 175 (scripts 30, 31; L3512, L3608). Falar com ele limpa a flag 2268 para mostrar o Scyther do degrau; `CheckBattleWon` conta fuga como vitória, então fugir também ativa 2268. Emulador (CN e EN): Nv. 15, fugiu, flag 2268 ativada, desapareceu ao recarregar o mapa. Caça-Insetos ≈1117,104, degrau ≈1107,111, porta do Centro Pokémon 1167,106.
 
-## Route 3: Misty's Gyarados, "Comfort Misty?" (romance choice)
+## Rota 3: o Gyarados da Misty, "Consolar Misty?" (escolha de romance)
 <!-- quest: kind=main; id=q-0028 -->
 
-**Where:** it starts on your way east along Route 3, when you walk past the Trainer standing about 18 steps west and 13 steps south of the Route 3 Pokémon Center door (anywhere in the column running from him to 4 steps south of him).
+**Onde:** começa no seu caminho para leste pela Rota 3, ao passar pelo Treinador parado cerca de 18 passos a oeste e 13 passos ao sul da porta do Centro Pokémon da Rota 3 (em qualquer ponto da coluna que vai dele até 4 passos ao sul dele).
 
-**How it works:** Misty's runaway Gyarados charges you. You battle it (a Lv. 65 Gyarados). The story goes on the same way whether you win or lose, and losing doesn't white you out. Then Misty apologises and asks "Comfort Misty?".
+**Como funciona:** o Gyarados descontrolado da Misty investe contra você. Você batalha contra ele (um Gyarados Nv. 65). A história continua da mesma forma quer você vença ou perca, e perder não faz você desmaiar. Então Misty pede desculpas e pergunta "Consolar Misty?".
 
-**Warning:** answering No closes Misty's romance route (see below).
+**Aviso:** responder Não fecha a rota de romance da Misty (veja abaixo).
 
-- **Yes:** you encourage her and have a battle with her (Starmie Lv. 12, Goldeen Lv. 11, Horsea Lv. 10, Psyduck Lv. 5). Then she goes home.
-- **No:** she goes home without a battle, **and this closes Misty's romance route** (her confession in the Cerulean Gym, in the final chapter, checks it). Only the Island Forest wish on Six Island, made before the Dream World, reopens it ([the romance route's central entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry)).
+- **Sim:** você a anima e faz uma batalha com ela (Starmie Nv. 12, Goldeen Nv. 11, Horsea Nv. 10, Psyduck Nv. 5). Depois ela vai para casa.
+- **Não:** ela vai para casa sem batalhar, **e isso fecha a rota de romance da Misty** (a declaração dela no Ginásio de Cerulean, no capítulo final, verifica isso). Apenas o desejo da Island Forest em Six Island, feito antes do Dream World, reabre a rota ([a entrada central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central)).
 
-**Notes:** either answer puts Misty in Mt. Moon for the roadblock scene.
+**Observações:** qualquer resposta coloca Misty em Mt. Moon para a cena do bloqueio.
 
-*Source:* file 175 (script 17, L3346, L4102); file 758 L7072 (confession check); file 55 L3039 (Six Island wish clears 2142). "No" sets flag 2142; both answers clear flag 1372 (Misty in Mt. Moon). Step trigger at x 1149, z 119–123 (var 0x4086 = 0); Trainer object at 1149,119.
+*Fonte:* arquivo 175 (script 17, L3346, L4102); arquivo 758 L7072 (verificação de declaração); arquivo 55 L3039 (desejo de Six Island limpa 2142). "Não" ativa a flag 2142; ambas as respostas limpam a flag 1372 (Misty em Mt. Moon). Gatilho por passo em x 1149, z 119–123 (var 0x4086 = 0); objeto do Treinador em 1149,119.
 
-## Mt. Moon: what opens the fake guards' roadblock
+## Mt. Moon: o que libera o bloqueio dos falsos guardas
 <!-- quest: kind=main; id=q-0029 -->
 
-**Where:** the "construction" guards blocking the way at the north end of Mt. Moon's first cave, about 37 steps north and 11 steps west of the Route 3 entrance.
+**Onde:** os guardas "da obra" bloqueando o caminho na ponta norte da primeira caverna de Mt. Moon, cerca de 37 passos ao norte e 11 passos a oeste da entrada da Rota 3.
 
-**Why players get stuck:** the guard won't start the scene until **all four** companions are waiting in the cave and you have the **Boulder Badge**. Until then he only repeats "The road ahead is under construction!".
+**Por que jogadores ficam presos:** o guarda não inicia a cena até que **todos os quatro** companheiros estejam esperando na caverna e você tenha a **Insígnia da Rocha**. Até lá, ele só repete "A estrada à frente está em obras!".
 
-| Companion | What puts them there |
+| Companheiro | O que o coloca lá |
 |---|---|
-| Blue | your rival battle in Pewter City, on the path between the Pokémon Center and the Gym (story; it starts on your way to the Gym) |
-| Misty | the Route 3 Gyarados scene (previous entry; either answer) |
-| **Steven** | **beat Steven at the Pewter Museum** (Beldum Lv. 12, Baltoy Lv. 11, Aron Lv. 12). Answer Yes when he offers, then talk to him again inside Mt. Moon: take the passage on the east side of the first cave down to the inner cave, where he stands about 7 steps east of where you arrive, next to an archaeologist. No just ends the talk ("That's a real shame") and you can ask again. |
-| Cynthia | talk to her at the first fork in Mt. Moon, about 11 steps north of the Route 3 entrance, and answer her "left or right?" question. Any answer works. |
+| Blue | sua batalha de rival em Pewter City, no caminho entre o Centro Pokémon e o Ginásio (história; começa a caminho do Ginásio) |
+| Misty | a cena do Gyarados na Rota 3 (entrada anterior; qualquer resposta) |
+| **Steven** | **derrote Steven no Museu de Pewter** (Beldum Nv. 12, Baltoy Nv. 11, Aron Nv. 12). Responda Sim quando ele oferecer, depois fale com ele novamente dentro de Mt. Moon: pegue a passagem no lado leste da primeira caverna até a caverna interna, onde ele fica cerca de 7 passos a leste de onde você chega, ao lado de um arqueólogo. Não apenas encerra a conversa ("Que verdadeira pena") e você pode perguntar de novo. |
+| Cynthia | fale com ela na primeira bifurcação em Mt. Moon, cerca de 11 passos ao norte da entrada da Rota 3, e responda à pergunta dela de "esquerda ou direita?". Qualquer resposta funciona. |
 
-Once all four are there, they wait just south of the guards. Then talk to the guard. Green (Red for female players) exposes them as Team Rocket, and you fight four Multi Battles, one beside each companion. That leads on to the Mt. Moon Square Mew scene.
+Quando os quatro estiverem lá, eles esperam logo ao sul dos guardas. Então fale com o guarda. Green (Red para jogadoras meninas) os desmascara como Equipe Rocket, e você trava quatro Batalhas Múltiplas, uma ao lado de cada companheiro. Isso leva à cena de Mew em Mt. Moon Square.
 
-**Notes:** Nurse Joy inside the cave heals you before and after. Steven is also in the Cerulean Bike Shop until you beat Misty: talking to him starts a battle straight away (Metang Lv. 20, Aron Lv. 15, Baltoy Lv. 16, Anorith Lv. 17). It's a one-time battle with no item, and losing whites you out.
+**Observações:** a Enfermeira Joy dentro da caverna cura você antes e depois. Steven também fica na Loja de Bicicletas de Cerulean até você derrotar Misty: falar com ele inicia uma batalha na hora (Metang Nv. 20, Aron Nv. 15, Baltoy Nv. 16, Anorith Nv. 17). É uma batalha única sem item, e perder faz você desmaiar.
 
-*Source:* file 7 (script 15, L1815, L2575; the guard checks companion flags 1310 Blue, 1372 Misty, 1358 Steven, 1371 Cynthia, then the Boulder Badge), file 748 L4450 (Blue, step trigger 1045,96–98), file 753 (script 21, L4045 clears 1312), file 133 (script 4, L1554 clears 1358), file 7 L4234 (Cynthia clears 1371), file 175 L3490 (Misty), file 764 (bike-shop Steven, trainer 210, L224; hidden by flag 1026, set at the Cascade Badge 758 L3879). Bank 47 #89/#90 (Green/Red). Guards ≈13–14,19 (Mt. Moon first cave, entrance 25,56); Cynthia ≈24,45; Steven in the inner cave ("Mt. Moon, east building") ≈41,53, next to the warp at 34,53 that connects to the first cave's east warp at 40,22.
+*Fonte:* arquivo 7 (script 15, L1815, L2575; o guarda verifica as flags de companheiro 1310 Blue, 1372 Misty, 1358 Steven, 1371 Cynthia, depois a Insígnia da Rocha), arquivo 748 L4450 (Blue, gatilho por passo 1045,96–98), arquivo 753 (script 21, L4045 limpa 1312), arquivo 133 (script 4, L1554 limpa 1358), arquivo 7 L4234 (Cynthia limpa 1371), arquivo 175 L3490 (Misty), arquivo 764 (Steven da loja de bicicletas, treinador 210, L224; ocultado pela flag 1026, ativada na Insígnia da Cascata 758 L3879). Banco 47 #89/#90 (Green/Red). Guardas ≈13–14,19 (primeira caverna de Mt. Moon, entrada 25,56); Cynthia ≈24,45; Steven na caverna interna ("Mt. Moon, prédio leste") ≈41,53, ao lado do warp em 34,53 que conecta ao warp leste da primeira caverna em 40,22.
 
-## Mt. Moon: the fossil seller
+## Mt. Moon: o vendedor de fósseis
 <!-- quest: kind=side; id=q-0030 -->
 
-**Where:** a Super Nerd digging by a fossil in Mt. Moon's inner cave, about 15 steps east and 4 steps north of the exit to Route 4 (and about 17 steps south and 13 steps west of Steven's spot from the previous entry).
+**Onde:** um Super Nerd escavando junto a um fóssil na caverna interna de Mt. Moon, cerca de 15 passos a leste e 4 passos ao norte da saída para a Rota 4 (e cerca de 17 passos ao sul e 13 passos a oeste do ponto de Steven da entrada anterior).
 
-**How it works:** checking the fossil makes him battle you (Super Nerd Zack: Magnemite Lv. 16, Voltorb Lv. 17, Nosepass Lv. 18). Losing whites you out; check the fossil again to retry. After you win, talk to him: he sells **[Helix Fossil](/items/helix-fossil/)** or **Dome Fossil** for **$5,000 each**, as often as you like.
+**Como funciona:** examinar o fóssil faz ele batalhar com você (Super Nerd Zack: Magnemite Nv. 16, Voltorb Nv. 17, Nosepass Nv. 18). Perder faz você desmaiar; examine o fóssil novamente para tentar de novo. Depois de vencer, fale com ele: ele vende **[Helix Fossil](/items/helix-fossil/)** ou **Dome Fossil** por **$5.000 cada**, quantas vezes você quiser.
 
-*Source:* file 133 (scripts 7, 8; L2149, L2216). Fossil ≈28,70, Route 4 exit 13,74.
+*Fonte:* arquivo 133 (scripts 7, 8; L2149, L2216). Fóssil ≈28,70, saída para Rota 4 13,74.
 
-## Mt. Moon Square: Asher's gang and the spring (after the Cascade Badge)
+## Mt. Moon Square: a gangue do Asher e a fonte (após a Insígnia da Cascata)
 <!-- quest: kind=side; id=q-0031 -->
 
-**Where:** Mt. Moon Square. Asher and his two girlfriends block the spring, about 10 steps west and 3 steps south of the shop door.
+**Onde:** Mt. Moon Square. Asher e suas duas namoradas bloqueiam a fonte, cerca de 10 passos a oeste e 3 passos ao sul da porta da loja.
 
-**Who gets it / when:** once you've won the Cascade Badge from Misty. The Square's visitors reappear and Asher's gang moves in. The shop stops selling Fresh Water for now.
+**Quem recebe / quando:** assim que você tiver conquistado a Insígnia da Cascata com a Misty. Os visitantes da praça reaparecem e a gangue do Asher se instala ali. A loja para de vender Fresh Water por enquanto.
 
-**How it works:**
-1. Talk to any visitor who complains about the gang: the couple just southwest of Asher, the old woman or the old man (a couple of steps left of the shop door and a few steps down), or the clerk inside the shop. Before you do, Asher only asks you politely to wait.
-2. Talk to Asher and battle him: Rich Boy Asher, Haunter/Skiploom/Spinda/Lopunny, all Lv. 25. Losing whites you out. Win and the gang leaves.
-3. Collect the thank-you gifts.
+**Como funciona:**
+1. Fale com qualquer visitante que reclame da gangue: o casal logo a sudoeste de Asher, a idosa ou o idoso (alguns passos à esquerda da porta da loja e alguns passos para baixo), ou o atendente dentro da loja. Antes de fazer isso, Asher apenas pede educadamente que você espere.
+2. Fale com Asher e enfrente-o: Riquinho Asher, Haunter/Skiploom/Spinda/Lopunny, todos Nv. 25. Perder faz você desmaiar. Vença e a gangue vai embora.
+3. Recolha os presentes de agradecimento.
 
-**Reward:**
-- **Destiny Knot:** from whichever of the couple southwest of Asher you talk to first. The other one only sings.
-- **Everstone:** from the old woman (the upper one of the old pair near the shop door).
-- The old man only reminisces.
-- The shop sells Fresh Water again ($600).
+**Recompensa:**
+- **Destiny Knot:** de quem você falar primeiro no casal a sudoeste de Asher. O outro só canta.
+- **Everstone:** da idosa (a de cima do casal de idosos perto da porta da loja).
+- O idoso só fica relembrando o passado.
+- A loja volta a vender Fresh Water ($600).
 
-**Notes:** the couple about 11 steps east and 5 steps south of the shop door (also there only after the Cascade Badge) gives a **Soothe Bell** after their little skit, whether or not you beat Asher. The Clefairy Moonblast tutor (costs 1 Moon Stone) is also hidden until the Cascade Badge, and only dances at night.
+**Observações:** o casal cerca de 11 passos a leste e 5 passos ao sul da porta da loja (também presente apenas após a Insígnia da Cascata) dá um **Soothe Bell** depois da pequena encenação deles, quer você tenha derrotado Asher ou não. A Clefairy tutora de Moonblast (custa 1 Moon Stone) também fica oculta até a Insígnia da Cascata e só dança à noite.
 
-*Source:* file 9 (scripts 7, 10–14; L1647, L1863, L1905, L1958), file 6 (shop), file 758 L3895/L3899 (TM03 scene clears flags 1387 and 1994). Talking to a complaining visitor sets flag 1232; beating Asher sets flag 1994. Positions: Asher and girlfriends ≈17–19,46–47; couple ≈16,50–51; old woman ≈26,46, old man ≈26,47; Soothe Bell couple ≈39–40,48; shop door 28,43.
+*Fonte:* arquivo 9 (scripts 7, 10–14; L1647, L1863, L1905, L1958), arquivo 6 (loja), arquivo 758 L3895/L3899 (cena da TM03 limpa as flags 1387 e 1994). Falar com um visitante reclamando ativa a flag 1232; derrotar Asher ativa a flag 1994. Posições: Asher e namoradas ≈17–19,46–47; casal ≈16,50–51; idosa ≈26,46, idoso ≈26,47; casal do Soothe Bell ≈39–40,48; porta da loja 28,43.
 
-## Mt. Moon: Groudon (post-game, Red Orb)
+## Mt. Moon: Groudon (pós-jogo, Red Orb)
 <!-- quest: kind=side; id=q-0032 -->
 
-**Where:** the altar in the deepest part of Mt. Moon's inner cave, where Maxie summoned Groudon. You don't reach it from the main inner cave: in the first cave, take the passage about 22 steps north and 3 steps east of the Route 3 entrance (south of the old roadblock). You can't walk straight up to it: go round by the east side of the cave and come down to the passage from the north. It leads to a small part of the inner cave; the passage at its east end (about 15 steps east of where you arrive) takes you down to the deepest part. From there the altar is about 28 steps east and 15 steps north, but the way winds: go south down the corridor, east along the bottom, north, then back west and up the long corridor heading north; at its top the altar is about 10 steps east. Walked in an emulator.
+**Onde:** o altar na parte mais profunda da caverna interna de Mt. Moon, onde Maxie invocou Groudon. Você não chega lá pela caverna interna principal: na primeira caverna, pegue a passagem cerca de 22 passos ao norte e 3 passos a leste da entrada da Rota 3 (ao sul do antigo bloqueio). Não dá para ir direto até ela: dê a volta pelo lado leste da caverna e desça até a passagem pelo norte. Ela leva a uma pequena parte da caverna interna; a passagem na ponta leste dela (cerca de 15 passos a leste de onde você chega) leva para a parte mais profunda. De lá, o altar fica cerca de 28 passos a leste e 15 passos ao norte, mas o caminho faz voltas: siga para o sul pelo corredor, para leste ao longo da parte de baixo, para o norte, depois volte para oeste e suba o longo corredor rumo ao norte; no topo dele o altar fica cerca de 10 passos a leste. Trajeto percorrido em emulador.
 
-**Who gets it / when:** after your final Hall of Fame entry, with the **Red Orb** in your Bag. After that entry you wake up at home in Pallet Town, and Lance brings you the legendary items Team Rocket had seized, the Red Orb among them ([Pallet Town: Lance's visit home](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame)). This is after the Team Rocket Groudon story.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama, com a **Red Orb** na Mochila. Depois dessa entrada você acorda em casa em Pallet Town, e Lance traz os itens lendários que a Equipe Rocket havia tomado, incluindo a Red Orb ([Pallet Town: a visita de Lance em casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final)). Isso ocorre depois da história de Groudon da Equipe Rocket.
 
-**How it works:** check the altar: "Try summoning Groudon with the Red Orb?" → Yes starts a wild battle against **Groudon, Lv. 95**.
+**Como funciona:** examine o altar: "Tentar invocar Groudon com a Red Orb?" → Sim inicia uma batalha selvagem contra **Groudon, Nv. 95**.
 
-**Notes:** losing whites you out, and you can try again. **Knocking it out or running away counts like catching it: Groudon is gone for good** (running away tested in an emulator).
+**Observações:** perder faz você desmaiar e pode tentar de novo. **Nocauteá-lo ou fugir conta como capturá-lo: Groudon desaparece para sempre** (fuga testada em emulador).
 
-*Source:* file 133 (script 13, L2304, L2351; needs flag 2261 = final Hall of Fame and item 534 Red Orb); flag 2287 set on catch, knockout or flee (emulator, EN: fled, 2287 set); file 842 L1900 (Lance gives the Red Orb). Altar ≈37,115; arrival warp 9,130 (from 57,16). Emulator walk (EN, guide review 2026-10-06, pass2-B `groudon_walk.py`/`groudon_walk2.py`, Mt. Moon trainers' flags set): 107 25,55 → via 42,35/49,44/51,18/35,18/35,29 → warp 28,34 → 524 42,13 → 57,16 → 9,130 → via 9,150/32,141/46,131/38,130/26,133/26,115 → 36,115, facing east: "Try summoning Groudon with the Red Orb?" (line 46). The 57,16 passage is in a closed pocket of map 524 (≈100 tiles) whose only other exit is the warp at 42,12, linked to the first cave's warp at 28,34 (map 107; entrance 25,56); the main inner cave and Steven's pocket don't connect to it (collision-grid flood fill). The ball-sprite object at 36,115 is a cutscene prop (hidden by scratch flag 1366), not a pick-up.
+*Fonte:* arquivo 133 (script 13, L2304, L2351; exige flag 2261 = Hall da Fama final e item 534 Red Orb); flag 2287 ativada em captura, nocaute ou fuga (emulador, EN: fugiu, 2287 ativada); arquivo 842 L1900 (Lance entrega a Red Orb). Altar ≈37,115; warp de chegada 9,130 (vindo de 57,16). Caminho em emulador (EN, revisão do guia 2026-10-06, pass2-B `groudon_walk.py`/`groudon_walk2.py`, flags dos treinadores de Mt. Moon ativadas): 107 25,55 → via 42,35/49,44/51,18/35,18/35,29 → warp 28,34 → 524 42,13 → 57,16 → 9,130 → via 9,150/32,141/46,131/38,130/26,133/26,115 → 36,115, olhando para leste: "Tentar invocar Groudon com a Red Orb?" (linha 46). A passagem em 57,16 fica em um bolsão fechado do mapa 524 (≈100 blocos) cuja única outra saída é o warp em 42,12, ligado ao warp da primeira caverna em 28,34 (mapa 107; entrada 25,56); a caverna interna principal e o bolsão de Steven não se conectam a ele (preenchimento por grade de colisão). O objeto com sprite de esfera em 36,115 é um adereço de cena (ocultado pela flag temporária 1366), não um item coletável.
 
-## Route 5: the Pokémon shelter raid (after the Cascade Badge)
+## Rota 5: o ataque ao abrigo Pokémon (após a Insígnia da Cascata)
 <!-- quest: kind=side; id=q-0033; missable=yes -->
 
-**Where:** outside the Pokémon shelter house on Route 5. The scene starts when you walk south down the middle of the path toward the house, about 11 steps north of its door. The side lanes to the west and east of the house skip it, so walk straight down the middle.
+**Onde:** do lado de fora da casa do abrigo Pokémon na Rota 5. A cena começa quando você anda para o sul pelo meio do caminho em direção à casa, cerca de 11 passos ao norte da porta. As trilhas laterais a oeste e leste da casa pulam o gatilho, então ande direto pelo meio.
 
-**Who gets it / when:** after the Cascade Badge. **Deadline:** if the raid hasn't happened by the time Sabrina laughs in Pokémon Tower ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)), it's lost: the Pokémon disappear and there's no reward.
+**Quem recebe / quando:** após a Insígnia da Cascata. **Prazo:** se o ataque não tiver acontecido até o momento em que Sabrina ri na Torre Pokémon ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)), ele é perdido: os Pokémon desaparecem e não há recompensa.
 
-**How it works:** a Team Rocket grunt tries to steal the shelter girl's Pokémon. Her Swablu escapes. The Pokémon at risk is **Bulbasaur for Pikachu starters** and **Growlithe for everyone else**. The game asks "This looks bad. Step in and help?".
+**Como funciona:** um recruta da Equipe Rocket tenta roubar o Pokémon da garota do abrigo. O Swablu dela foge. O Pokémon em perigo é **Bulbasaur para iniciais de Pikachu** e **Growlithe para todos os outros**. O jogo pergunta "Isso parece ruim. Intervir e ajudar?".
 
-**Warning:** No loses the Pokémon for good, and with it the Cleanse Tag, the Magical Leaf tutor and the Swablu reward on Route 11.
+**Aviso:** Não perde o Pokémon para sempre e, junto com ele, a Cleanse Tag, o tutor de Magical Leaf e a recompensa do Swablu na Rota 11.
 
-- **Yes:** battle the grunt (Mightyena Lv. 20 with a Choice Band, Sudowoodo Lv. 20, Granbull Lv. 23). Win to save the Pokémon. Losing whites you out and the raid plays again.
-- **No:** the grunt takes it away. It doesn't come back.
+- **Sim:** enfrente o recruta (Mightyena Nv. 20 com Choice Band, Sudowoodo Nv. 20, Granbull Nv. 23). Vença para salvar o Pokémon. Perder faz você desmaiar e o ataque toca novamente.
+- **Não:** o recruta o leva embora. Ele não volta.
 
-**Reward (if you saved it):** inside the house:
-- The saved Pokémon wants to travel with you. Talk to it and answer Yes to "Take Bulbasaur/Growlithe along on your journey?" to get **Bulbasaur or Growlithe, Lv. 15** (needs a free party slot).
-- The grandfather gives you a **Cleanse Tag**. After that he also teaches **Magical Leaf** for free, as often as you like.
+**Recompensa (se você o salvou):** dentro da casa:
+- O Pokémon salvo quer viajar com você. Fale com ele e responda Sim para "Levar Bulbasaur/Growlithe com você na sua jornada?" para ganhar **Bulbasaur ou Growlithe, Nv. 15** (precisa de espaço livre na equipe).
+- O avô entrega uma **Cleanse Tag**. Depois disso ele também ensina **Magical Leaf** de graça, quantas vezes você quiser.
 
-**Follow-up:** the escaped Swablu turns up on **Route 11** ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#route-11-the-swablu-from-the-shelter)). To return it you must have won the raid **and** taken the saved Pokémon along. Bring the Swablu home for **3 PP Max**, or let the Route 11 girl keep it for **1 PP Max** from the shelter girl plus **2 Chesto Berries** from the Route 11 girl.
+**Continuação:** o Swablu que escapou aparece na **Rota 11** ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#rota-11-o-swablu-do-abrigo)). Para devolvê-lo você precisa ter vencido o ataque **e** levado o Pokémon salvo com você. Leve o Swablu de volta para ganhar **3 PP Max**, ou deixe a garota da Rota 11 ficar com ele para ganhar **1 PP Max** da garota do abrigo mais **2 Chesto Berries** da garota da Rota 11.
 
-*Source:* file 179 (script 3, L1283, L2144; trainer 966; which Pokémon is decided by flag 1037/1038, set in file 9 L5646), file 183 (scripts 1–4; L669, L904 Cleanse Tag needs raid-won flag 305, L1037 Magical Leaf); file 758 L8040 clears flag 1043 and resets var 0x409e (Cascade Badge); file 17 @12165 closes an unfinished raid (Sabrina scene). Route 11 is file 197 (flags 1445/1451; it checks 1046 and 1047, which file 9 L5538/L5542 sets and the raid win clears for the saved Pokémon only, so taking that one Pokémon is enough). Step trigger x 1297–1302, z 160 (var 0x409e = 0); side lanes x≈1291–1293 and x≈1306–1308; house door 1297,171.
+*Fonte:* arquivo 179 (script 3, L1283, L2144; treinador 966; qual Pokémon é decidido pela flag 1037/1038, ativada no arquivo 9 L5646), arquivo 183 (scripts 1–4; L669, L904 Cleanse Tag exige flag de ataque vencido 305, L1037 Magical Leaf); arquivo 758 L8040 limpa a flag 1043 e reinicia var 0x409e (Insígnia da Cascata); arquivo 17 @12165 encerra um ataque inacabado (cena da Sabrina). A Rota 11 é o arquivo 197 (flags 1445/1451; verifica 1046 e 1047, que o arquivo 9 L5538/L5542 ativa e a vitória no ataque limpa apenas para o Pokémon salvo, então pegar esse Pokémon basta). Gatilho por passo x 1297–1302, z 160 (var 0x409e = 0); trilhas laterais x≈1291–1293 e x≈1306–1308; porta da casa 1297,171.
 
-## Underground Path: the underground battle (story, Cascade Badge)
+## Caminho Subterrâneo: a batalha subterrânea (história, Insígnia da Cascata)
 <!-- quest: kind=main; id=q-0034; missable=yes -->
 
-**Where:** the Underground Path, entered from the Route 5 gatehouse. You need the **Cascade Badge** to take part (the people at the entrance talk about needing "two Badges").
+**Onde:** o Caminho Subterrâneo, acessado pela guarita da Rota 5. Você precisa da **Insígnia da Cascata** para participar (as pessoas na entrada falam sobre precisar de "duas Insígnias").
 
-**When:** the Underground Path's doorways are open only from the end of the Mt. Moon roadblock story until you rescue Prof. Hale in Rock Tunnel, and again from Team Rocket's takeover of Saffron City; in between, an invisible barrier stops you at each doorway. Do the battle on your way to Vermilion City.
+**Quando:** as portas do Caminho Subterrâneo só ficam abertas do fim da história do bloqueio de Mt. Moon até você resgatar o Prof. Hale no Rock Tunnel, e novamente a partir da ocupação de Saffron City pela Equipe Rocket; nesse intervalo, uma barreira invisível barra você em cada porta. Faça a batalha no caminho para Vermilion City.
 
-**How it works:** after Blue's win streak you fight a string of opponents: Blue, then four challengers, then Green (Red for female players). Losing to Blue or any of the four challengers whites you out. You **don't have to win the last battle**. If you lose to Green (or Red), she takes the "prize money", and the police raid ends the event either way.
+**Como funciona:** após a sequência de vitórias do Blue, você enfrenta uma fila de oponentes: Blue, depois quatro desafiantes e depois Green (Red para jogadoras meninas). Perder para Blue ou para qualquer um dos quatro desafiantes faz você desmaiar. Você **não precisa vencer a última batalha**. Se perder para Green (ou Red), ela fica com o "prêmio em dinheiro", e a batida policial encerra o evento de qualquer jeito.
 
-**Reward:** none at the time. Later, the MC is hiding on **Route 6**, at the north end, about 5 steps north and 2 steps east of the Underground Path entrance building's door. Talk to him and he hands over your "prize money" as **1 Fast Ball and 1 Love Ball** (one time only).
+**Recompensa:** nenhuma na hora. Mais tarde, o MC fica escondido na **Rota 6**, na ponta norte, cerca de 5 passos ao norte e 2 passos a leste da porta do prédio de entrada do Caminho Subterrâneo. Fale com ele e ele entrega seu "prêmio em dinheiro" na forma de **1 Fast Ball e 1 Love Ball** (uma única vez).
 
-*Source:* files 181 (script 3 and the battle script check `CheckBadge 1` = Cascade Badge; script 8, L2293/L2389; earlier losses go to L2379 WhiteOut), 184 (script 1, L629; one-time flag 1866). MC ≈1311,260; Underground Path gatehouse door 1309,265. Doorway blockers are hidden by flag 1226 (Route 5 object 22, Route 6 objects 10/20, Route 7 object 22, Route 8 object 9); 1226 is set at the end of the Mt. Moon roadblock story (file 9 script 20 @5598) and the takeover (file 17 @12023) and cleared by the Rock Tunnel rescue (file 129 @1141); emulator (CN, Route 7): blocked with 1226 clear, open with it set (guide-review-20261006/known-issues/C/). The battle (coord script 8, var 0x40a2 = 0) sets 0x40a2 = 1 (L3420) and hides the crowd with flag 1050 (L3358).
+*Fonte:* arquivos 181 (script 3 e o script da batalha verificam `CheckBadge 1` = Insígnia da Cascata; script 8, L2293/L2389; derrotas anteriores vão para L2379 WhiteOut), 184 (script 1, L629; flag única 1866). MC ≈1311,260; porta da guarita do Caminho Subterrâneo 1309,265. Os bloqueadores de porta são ocultados pela flag 1226 (Rota 5 objeto 22, Rota 6 objetos 10/20, Rota 7 objeto 22, Rota 8 objeto 9); 1226 é ativada no fim da história do bloqueio de Mt. Moon (arquivo 9 script 20 @5598) e na ocupação (arquivo 17 @12023) e limpa pelo resgate no Rock Tunnel (arquivo 129 @1141); emulador (CN, Rota 7): bloqueado com 1226 limpa, aberto com ela ativada (guide-review-20261006/known-issues/C/). A batalha (script de coordenada 8, var 0x40a2 = 0) define 0x40a2 = 1 (L3420) e oculta a multidão com a flag 1050 (L3358).
 
-## Route 24 / Cerulean City: the burglary case → TM Case → TM28 Dig
+## Rota 24 / Cerulean City: o caso do roubo → TM Case → TM28 Dig
 <!-- quest: kind=side; id=q-0035; missable=yes -->
 
-**Where:** Cerulean City. The police officer stands 3 steps west of the door of the robbed house, the house north-east of the Pokémon Center. The robbed man is inside that house (it's the **east room of the Cerulean north house**).
+**Onde:** Cerulean City. O policial fica 3 passos a oeste da porta da casa roubada, a casa a nordeste do Centro Pokémon. O morador roubado está dentro dessa casa (é a **sala leste da casa norte de Cerulean**).
 
-**How it works:**
-1. Talk to the two suspects: the **bald jogger up north** (at the north edge of town, straight north of the police officer) and the **fat man in stuffed clothes down south** (a few steps south-west of the Poké Mart door). The witness about 13 steps east of the Gym door and Green give hints.
-2. Talk to the police officer and name a culprit: "The bald man up north" or "The shady fat man down south". Neither is right. Go to the one you named. The officer follows and clears him. The fat man turns out to be a witness who saw "someone dressed in black".
-3. Once you've cleared either suspect, talk to the **dizzy man** in the northeast corner of town, about 20 steps east of the jogger. He remembers a man in black running north, and a Team Rocket grunt appears on **Route 24**, about 8 steps east of the middle Trainer on Nugget Bridge.
-4. Beat the grunt. He hands back the loot: the **TM Case**.
-5. Back in Cerulean: the officer gives you **2 Cheri Berries**. The robbed man in the north house (east room) takes the TM Case and gives you **5 × TM28 Dig**.
+**Como funciona:**
+1. Fale com os dois suspeitos: o **corredor careca lá no norte** (na borda norte da cidade, reto ao norte do policial) e o **homem gordo com roupas enchidas lá no sul** (alguns passos a sudoeste da porta da Loja Pokémon). A testemunha cerca de 13 passos a leste da porta do Ginásio e Green dão dicas.
+2. Fale com o policial e aponte um culpado: "O homem careca lá no norte" ou "O homem gordo suspeito lá no sul". Nenhum dos dois é o culpado. Vá até quem você apontou. O policial acompanha e o inocenta. O homem gordo acaba sendo uma testemunha que viu "alguém vestido de preto".
+3. Depois de inocentar qualquer um dos suspeitos, fale com o **homem tonto** no canto nordeste da cidade, cerca de 20 passos a leste do corredor. Ele lembra de um homem de preto correndo para o norte, e um recruta da Equipe Rocket aparece na **Rota 24**, cerca de 8 passos a leste do Treinador do meio na Nugget Bridge.
+4. Derrote o recruta. Ele devolve o item roubado: o **TM Case**.
+5. De volta a Cerulean: o policial entrega **2 Cheri Berries**. O homem roubado na casa norte (sala leste) pega o TM Case e entrega **5 × TM28 Dig**.
 
-**Deadline:** finish the case before Sabrina laughs in Pokémon Tower ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)). That scene closes the case: if you haven't beaten the Route 24 grunt by then, the TM Case and TM28 are lost for good. If you beat him but didn't go back to the officer, only the 2 Cheri Berries are lost (the robbed man still takes the TM Case).
+**Prazo:** conclua o caso antes de Sabrina rir na Torre Pokémon ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)). Essa cena encerra o caso: se você ainda não tiver derrotado o recruta da Rota 24 até lá, o TM Case e a TM28 se perdem para sempre. Se você o derrotou mas não voltou ao policial, apenas as 2 Cheri Berries se perdem (o homem roubado ainda aceita o TM Case).
 
-**Notes:** you must talk to **both** suspects before the officer lets you name a culprit. Losing to the grunt whites you out; talk to him again to retry. The TM Case is taken from you in step 5.
+**Observações:** você precisa falar com **ambos** os suspeitos antes de o policial deixar você apontar um culpado. Perder para o recruta faz você desmaiar; fale com ele de novo para tentar novamente. O TM Case é entregue no passo 5.
 
-*Source:* file 756 (scripts 5, 16–19, 23; L3038, L3779, L3807, L2103, L1575), file 215 (script 7, L492), file 761 (script 8, L909). Grunt is trainer 961 (Shieldon 18, Elekid 17, Beedrill 18); loss = WhiteOut (215 L470). Officer L1606 needs both suspect flags 1028 (jogger) and 1029 (fat man). Deadline: the Sabrina scene (file 17 @12111/@12115) sets "case closed" 1024 and hides the grunt (1033); the dizzy man (script 16) checks 1039/1024 first, so his `ClearFlag 1033` (756 @2131) is never reached again. Positions: officer ≈1316,123 (house door 1319,123, the north house's east room); jogger ≈1316,106; fat man ≈1304,149; witness ≈1331,135; dizzy man ≈1337,110; Route 24 grunt ≈1336,79.
+*Fonte:* arquivo 756 (scripts 5, 16–19, 23; L3038, L3779, L3807, L2103, L1575), arquivo 215 (script 7, L492), arquivo 761 (script 8, L909). O recruta é o treinador 961 (Shieldon 18, Elekid 17, Beedrill 18); derrota = WhiteOut (215 L470). Policial L1606 exige ambas as flags de suspeito 1028 (corredor) e 1029 (homem gordo). Prazo: a cena da Sabrina (arquivo 17 @12111/@12115) ativa "caso encerrado" 1024 e oculta o recruta (1033); o homem tonto (script 16) verifica 1039/1024 primeiro, então o `ClearFlag 1033` dele (756 @2131) nunca mais é alcançado. Posições: policial ≈1316,123 (porta da casa 1319,123, a sala leste da casa norte); corredor ≈1316,106; homem gordo ≈1304,149; testemunha ≈1331,135; homem tonto ≈1337,110; recruta da Rota 24 ≈1336,79.
 
-## Cerulean City: King's Rock for TM04
+## Cerulean City: King's Rock por TM04
 <!-- quest: kind=side; id=q-0036 -->
 
-**Where:** the Trainer with the dim Slowbro, about 12 steps west and 4 steps north of the Pokémon Center door.
+**Onde:** o Treinador com o Slowbro distraído, cerca de 12 passos a oeste e 4 passos ao norte da porta do Centro Pokémon.
 
-**How it works:** show up with a **King's Rock** and accept his offer. He takes it and gives you **TM04 Calm Mind**. He won't offer the trade while you already have TM04.
+**Como funciona:** apareça com um **King's Rock** e aceite a oferta dele. Ele pega o item e dá **TM04 Calm Mind**. Ele não oferece a troca enquanto você já tiver TM04.
 
-**Where to get the King's Rock:** the Vermilion sailor's thank-you gift after the construction-site clash, townsfolk side only ([Vermilion City: after the construction-site clash](#vermilion-city-after-the-construction-site-clash)). It's also a gift on Cinnabar Island and in Azalea Town.
+**Onde conseguir o King's Rock:** o presente de agradecimento do marinheiro de Vermilion após o conflito do canteiro de obras, apenas no lado dos moradores ([Vermilion City: após o conflito do canteiro de obras](#vermilion-city-após-o-conflito-do-canteiro-de-obras)). Também é um presente em Cinnabar Island e em Azalea Town.
 
-*Source:* file 756 (script 3, L1503, L3003). Position ≈1297,127.
+*Fonte:* arquivo 756 (script 3, L1503, L3003). Posição ≈1297,127.
 
-## Cerulean City: lend the kid your Bicycle (→ Amulet Coin)
+## Cerulean City: empreste sua Bicicleta ao garoto (→ Amulet Coin)
 <!-- quest: kind=side; id=q-0037; missable=yes -->
 
-**Where:** a kid in south Cerulean, just south-west of the Bike Maniac's house door (west of the Poké Mart). The kid is there from the start, but is away during two stretches of the story: from your talk with Blue at the Viridian Gym (after he becomes its Gym Leader) until Misty wins her Cerulean Gym Leader assessment, and again during the League HQ investigation, from one of your League HQ reports until Misty leaves for the Seafoam Islands ([League HQ: the Trainer Affairs Department's investigations](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)).
+**Onde:** um garoto no sul de Cerulean, logo a sudoeste da porta da casa do Maníaco por Bicicletas (a oeste da Loja Pokémon). O garoto fica lá desde o início, mas se ausenta durante dois trechos da história: da sua conversa com Blue no Ginásio de Viridian (depois que ele se torna Líder de Ginásio) até Misty vencer a avaliação de Líder do Ginásio de Cerulean, e novamente durante a investigação do QG da Liga, desde um dos relatórios no QG da Liga até Misty partir para as Seafoam Islands ([QG da Liga: as investigações do Departamento de Assuntos de Treinadores](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)).
 
-**How it works:** talk to the kid while you have the **Bicycle**. "Can I borrow your bike for a couple of days?" Answer **Yes** and the kid takes it. No just ends the talk; you can ask again.
+**Como funciona:** fale com o garoto enquanto você tiver a **Bicycle**. "Posso pegar sua bicicleta emprestada por uns dias?" Responda **Sim** e o garoto a leva. Não apenas encerra a conversa; você pode perguntar de novo.
 
-**Reward:** once you have the **Rainbow Badge**, talk to the kid again. You get the Bicycle back plus an **Amulet Coin**.
+**Recompensa:** assim que você tiver a **Insígnia do Arco-Íris**, fale com o garoto novamente. Você recebe a Bicycle de volta mais uma **Amulet Coin**.
 
-**Timing:** you get the Bicycle from the Cerulean Bike Shop in exchange for the Bike Voucher from the Vermilion Pokémon Fan Club ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#vermilion-city-the-pokémon-fan-club-three-members--bike-voucher)), so you can lend it before the Rainbow Badge; the reward waits until you have that badge. The offer also disappears after Misty's sparring-match scene on Route 7 ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#route-7-mistys-sparring-match-what-closes-the-bicycle-offer)).
+**Momento certo:** você consegue a Bicycle na Loja de Bicicletas de Cerulean em troca do Bike Voucher do Fã-Clube Pokémon de Vermilion ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#vermilion-city-o-fã-clube-pokémon-três-membros--bike-voucher)), então pode emprestá-la antes da Insígnia do Arco-Íris; a recompensa espera até você ter essa insígnia. A oferta também desaparece após a cena da luta de treino da Misty na Rota 7 ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#rota-7-a-luta-de-treino-da-misty-o-que-encerra-a-oferta-da-bicicleta)).
 
-*Source:* file 756 (script 22, L2667, L3560, L3506; the return checks `CheckBadge 3` = Rainbow Badge; Amulet Coin = item 223). The offer closes on flag 1626 (Route 7 scene). He is hidden by flag 1003: not set at new game, set by Blue's Viridian Gym scene (file 741 @2179) and the League HQ briefing (file 31 @4797), cleared when Misty wins her assessment (758 @2695) and when she leaves for Seafoam (758 @6360). Position ≈1295,146.
+*Fonte:* arquivo 756 (script 22, L2667, L3560, L3506; a devolução verifica `CheckBadge 3` = Insígnia do Arco-Íris; Amulet Coin = item 223). A oferta fecha na flag 1626 (cena da Rota 7). Ele é ocultado pela flag 1003: não ativada em jogo novo, ativada pela cena do Ginásio de Viridian do Blue (arquivo 741 @2179) e pelo briefing do QG da Liga (arquivo 31 @4797), limpa quando Misty vence sua avaliação (758 @2695) e quando ela parte para Seafoam (758 @6360). Posição ≈1295,146.
 
-## Route 25: Nugget Bridge's "tasty treat" (say No)
+## Rota 25: o "petisco delicioso" da Nugget Bridge (diga Não)
 <!-- quest: kind=side; id=q-0038; missable=yes -->
 
-**Where:** a man on the path north of Nugget Bridge, about 21 steps north of the bridge's last Trainer, who congratulates you on beating the bridge Trainers.
+**Onde:** um homem no caminho ao norte da Nugget Bridge, cerca de 21 passos ao norte do último Treinador da ponte, que parabeniza você por derrotar os Treinadores da ponte.
 
-**Who gets it / when:** only before you win the Cascade Badge. Beating Misty removes him, so meet him first if you want the battle.
+**Quem recebe / quando:** apenas antes de você conquistar a Insígnia da Cascata. Derrotar Misty o remove, então fale com ele antes se quiser a batalha.
 
-**How it works:** "Accept the tasty treat?"
-- **Yes:** you fall asleep and **he robs you**. He takes $60,000 if you have that much, otherwise $50,000, $40,000, $30,000, $20,000 or $10,000: the highest amount you can cover. With less than $10,000 he takes nothing. You get no battle.
-- **No:** he's a Team Rocket grunt (Waiter Akutsu: Luxio Lv. 17, Magby Lv. 17, Munchlax Lv. 18). It's a one-time battle: if you lose, you white out and he's gone anyway.
+**Como funciona:** "Aceitar o petisco delicioso?"
+- **Sim:** você cai no sono e **ele rouba você**. Ele leva $60.000 se você tiver tudo isso, senão $50.000, $40.000, $30.000, $20.000 ou $10.000: a maior quantia que você puder cobrir. Com menos de $10.000 ele não leva nada. Você não ganha batalha.
+- **Não:** ele é um recruta da Equipe Rocket (Garçom Akutsu: Luxio Nv. 17, Magby Nv. 17, Munchlax Nv. 18). É uma batalha única: se você perder, desmaia e ele vai embora de qualquer forma.
 
-Either way he's gone afterwards.
+De qualquer maneira ele desaparece depois.
 
-*Source:* file 216 (script 12, L1434 sets hide flag 1021 before the battle, L4801 money checks; loss L5000 WhiteOut; trainer 962); file 758 L3875 (the Cascade Badge scene sets 1021). Position ≈1326,53; last bridge Trainer ≈1328,74.
+*Fonte:* arquivo 216 (script 12, L1434 ativa a flag de ocultação 1021 antes da batalha, L4801 verificações de dinheiro; derrota L5000 WhiteOut; treinador 962); arquivo 758 L3875 (a cena da Insígnia da Cascata ativa 1021). Posição ≈1326,53; último Treinador da ponte ≈1328,74.
 
-## Route 25: the Cerulean Cape Battle Festival (quiz and placing)
+## Rota 25: o Festival de Batalha do Cabo de Cerulean (quiz e classificação)
 <!-- quest: kind=main; id=q-0039 -->
 
-**Where:** Route 25 / Cerulean Cape, during the festival (story).
+**Onde:** Rota 25 / Cabo de Cerulean, durante o festival (história).
 
-**Quiz checkpoint:** five questions. Get **all five** right and they heal your party. Otherwise the examiner battles you (Waitress Fifi: Happiny Lv. 17, Duskull Lv. 18); losing that battle whites you out.
+**Posto do quiz:** cinco perguntas. Acerte **todas as cinco** e eles curam sua equipe. Caso contrário, a examinadora batalha com você (Garçonete Fifi: Happiny Nv. 17, Duskull Nv. 18); perder essa batalha faz você desmaiar.
 
-| # | Question | Answer (position) |
+| # | Pergunta | Resposta (posição) |
 |---|---|---|
-| 1 | Accuracy of Thunder Wave? | **90%** (3rd) |
-| 2 | Water move with no added effect? | **Aqua Tail** (3rd) |
-| 3 | What does Choice Scarf do? | **Raises Speed** (1st) |
-| 4 | Effect of a Sassy nature? | **+Sp. Def, -Speed** (4th) |
-| 5 | Which ability can't ignore Intimidate? | **Mold Breaker** (4th) |
+| 1 | Precisão de Thunder Wave? | **90%** (3ª) |
+| 2 | Golpe de Água sem efeito adicional? | **Aqua Tail** (3ª) |
+| 3 | O que Choice Scarf faz? | **Aumenta a Velocidade** (1ª) |
+| 4 | Efeito de uma natureza Sassy? | **+Def. Esp., -Velocidade** (4ª) |
+| 5 | Qual habilidade não consegue ignorar Intimidate? | **Mold Breaker** (4ª) |
 
-**Placing:** you finish according to the two festival battles: the lady Trainer mid-course and the last opponent. Losing either one doesn't white you out.
-- Win both: **1st, 4 Rare Candies**.
-- Lose one: **2nd, 2 Rare Candies**.
-- Lose both: **3rd, 1 Rare Candy**.
+**Classificação:** você termina conforme as duas batalhas do festival: a Treinadora no meio do percurso e o último oponente. Perder qualquer uma delas não faz você desmaiar.
+- Vencer ambas: **1º lugar, 4 Rare Candies**.
+- Perder uma: **2º lugar, 2 Rare Candies**.
+- Perder ambas: **3º lugar, 1 Rare Candy**.
 
-Cynthia and Misty fill the other places.
+Cynthia e Misty ocupam as outras posições.
 
-*Source:* file 216 (script 5, L3909, L8330, L11442, L12244, L12348; quiz-fail battle trainer 641 at L12504, loss L5000 WhiteOut; scripts 6–7 use trainers 517/518 in no-whiteout mode, L4122, L4240, L4299; ceremony L4440/L11645; Rare Candy ×4 @4706, ×2 @8810, ×1 @11732).
+*Fonte:* arquivo 216 (script 5, L3909, L8330, L11442, L12244, L12348; batalha por falha no quiz treinadora 641 em L12504, derrota L5000 WhiteOut; scripts 6–7 usam treinadores 517/518 em modo sem desmaio, L4122, L4240, L4299; cerimônia L4440/L11645; Rare Candy ×4 @4706, ×2 @8810, ×1 @11732).
 
-## Sea Cottage: Bill's grandfather (show him five Pokémon)
+## Cabana do Mar: o avô de Bill (mostre cinco Pokémon)
 <!-- quest: kind=side; id=q-0040 -->
 
-**Where:** Bill's house on Cerulean Cape, after the computer-virus story.
+**Onde:** a casa de Bill no Cabo de Cerulean, após a história do vírus de computador.
 
-**How it works:** he describes a Pokémon. Show it to him from your party to get an item. The requests come one at a time, in this order:
+**Como funciona:** ele descreve um Pokémon. Mostre-o da sua equipe para ganhar um item. Os pedidos vêm um de cada vez, nesta ordem:
 
-| # | Hint | Pokémon | Reward |
+| # | Dica | Pokémon | Recompensa |
 |---|---|---|---|
-| 1 | round, dark, leaves on its head | Oddish | Leaf Stone |
-| 2 | loyal Fire type that loves to bark | Growlithe | Fire Stone |
-| 3 | big round eyes, sings lullabies | Jigglypuff | Everstone |
-| 4 | yellow body, red cheeks, *before it evolves* | **Pichu** (not Pikachu) | Thunder Stone |
-| 5 | blue, round, tail like a float (Johto) | Marill | Water Stone |
+| 1 | redondo, escuro, folhas na cabeça | Oddish | Leaf Stone |
+| 2 | tipo Fogo leal que adora latir | Growlithe | Fire Stone |
+| 3 | olhos grandes e redondos, canta canções de ninar | Jigglypuff | Everstone |
+| 4 | corpo amarelo, bochechas vermelhas, *antes de evoluir* | **Pichu** (não Pikachu) | Thunder Stone |
+| 5 | azul, redondo, cauda como uma boia (Johto) | Marill | Water Stone |
 
-(This is the HeartGold list. The game also contains a separate SoulSilver list that this game never uses.)
+(Esta é a lista de HeartGold. O jogo também contém uma lista separada de SoulSilver que este jogo nunca usa.)
 
-*Source:* file 217 (script 1, L1903, L2293, L2761).
+*Fonte:* arquivo 217 (script 1, L1903, L2293, L2761).
 
-## Route 25: Suicune (post-game)
+## Rota 25: Suicune (pós-jogo)
 <!-- quest: kind=side; id=q-0041; missable=yes -->
 
-**Where:** Cerulean Cape, south-east of Bill's house (the Sea Cottage): about 15 steps south and 4 steps east of its door.
+**Onde:** Cabo de Cerulean, a sudeste da casa de Bill (a Cabana do Mar): cerca de 15 passos ao sul e 4 passos a leste da porta.
 
-**Who gets it / when:** after the post-game Burned Tower scene where the three beasts run off ([Radio Tower, Ecruteak City and Olivine City](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-and-the-three-beasts-post-game-frees-entei-suicune-raikou)).
+**Quem recebe / quando:** após a cena pós-jogo da Burned Tower em que as três feras fogem ([Radio Tower, Ecruteak City e Olivine City](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-e-as-três-feras-pós-jogo-liberta-entei-suicune-e-raikou)).
 
-**How it works:** "Battle Suicune?" → Yes starts a wild battle against **Suicune, Lv. 90**. Losing whites you out, and you can retry. **Knocking it out or running away removes it for good** (running away tested in an emulator).
+**Como funciona:** "Batalhar contra Suicune?" → Sim inicia uma batalha selvagem contra **Suicune, Nv. 90**. Perder faz você desmaiar, e você pode tentar de novo. **Nocauteá-lo ou fugir o remove para sempre** (fuga testada em emulador).
 
-*Source:* file 216 (script 40, L7548; a flee counts as a win and sets 2319; emulator, EN: Lv. 90, fled, gone after reloading). Suicune appears when the Burned Tower script (file 23) clears flag 2319. Position ≈1411,53; Sea Cottage door 1407,38.
+*Fonte:* arquivo 216 (script 40, L7548; fugir conta como vitória e ativa 2319; emulador, EN: Nv. 90, fugiu, sumiu ao recarregar). Suicune aparece quando o script da Burned Tower (arquivo 23) limpa a flag 2319. Posição ≈1411,53; porta da Cabana do Mar 1407,38.
 
-## Cerulean Gym / Cerulean Cape: Misty's romance
+## Ginásio de Cerulean / Cabo de Cerulean: o romance da Misty
 <!-- quest: kind=side; id=q-0042; missable=yes -->
 
-Continues [the Pallet Town to Pewter City romance entry](01-pallet-to-pewter.md#romance-route-victory-road-confessions-yellows-dates-and-your-house). For how the romance works as a whole (love reading, Dream World, locks), see [the central romance entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry).
+Continua [a entrada de romance de Pallet Town a Pewter City](01-pallet-to-pewter.md#rota-do-romance-declarações-na-victory-road-encontros-da-yellow-e-sua-casa). Para entender como o romance funciona como um todo (leitura amorosa, Dream World, bloqueios), veja [a entrada central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central).
 
-**Confession:** male players only, in the **final chapter**: after you're Champion and have made your live broadcast at the Goldenrod Radio Tower, and **before** your final Hall of Fame entry. You also need the Goldenrod fortune-teller's love reading, and you must **not** have answered No to "Comfort Misty?" on Route 3 (or must have reopened her route with the Six Island wish). Talk to Misty in the Cerulean Gym. She asks "aren't you supposed to be off fighting at the Indigo Plateau?" and the confession follows (this uses up your one confession; your party is healed). **Missable:** after the final Hall of Fame she only offers practice battles.
+**Declaração:** apenas jogadores meninos, no **capítulo final**: depois que você se torna Campeão e faz sua transmissão ao vivo na Torre de Rádio de Goldenrod, e **antes** da sua entrada final no Hall da Fama. Você também precisa da leitura amorosa da cartomante de Goldenrod e **não** pode ter respondido Não para "Consolar Misty?" na Rota 3 (ou precisa ter reaberto a rota dela com o desejo de Six Island). Fale com Misty no Ginásio de Cerulean. Ela pergunta "você não deveria estar lutando no Indigo Plateau?" e a declaração acontece em seguida (isso gasta sua única declaração; sua equipe é curada). **Perdível:** após o Hall da Fama final ela só oferece batalhas de treino.
 
-**Dates:** after your final Hall of Fame entry, talk to Misty in the Gym. Her menu ("Let's go somewhere together", "I want to battle you", "I'm busy. See you later") moves your dates along the same way Yellow's does. **Warning:** winning her [Resort Zone date](04-celadon-fuchsia-saffron.md#resort-zone-mistys-date-the-pal-park-and-the-couples-double-battle) leaves her missing from the Gym, so her later dates stall; save before it ([known issue](known-issues.md#misty-missing-from-cerulean-gym); tested in an emulator).
+**Encontros:** após sua entrada final no Hall da Fama, fale com Misty no Ginásio. O menu dela ("Vamos a algum lugar juntos", "Quero batalhar com você", "Estou ocupado. Até mais") avança os encontros da mesma forma que o da Yellow. **Aviso:** vencer o [encontro dela na Resort Zone](04-celadon-fuchsia-saffron.md#resort-zone-o-encontro-da-misty-o-pal-park-e-a-batalha-em-dupla-de-casais) faz com que ela desapareça do Ginásio, travando seus encontros seguintes; salve antes dele ([problema conhecido](known-issues.md#misty-some-do-ginásio-de-cerulean); testado em emulador).
 
-**Cape photo:** the first date takes you to the tip of Cerulean Cape, about 15 steps east and 2 steps south of the Sea Cottage door, where Misty asks for a photo. Say yes for the photo and the longer hug scene.
+**Foto no Cabo:** o primeiro encontro leva você à ponta do Cabo de Cerulean, cerca de 15 passos a leste e 2 passos ao sul da porta da Cabana do Mar, onde Misty pede uma foto. Diga sim para tirar a foto e ver a cena mais longa do abraço.
 
-*Source:* file 758 (script 1: `CheckFlag 2261` → L3665, else first Hall of Fame 2404 + 1805 → L3804 → L6418; L6418 needs flag 2311 clear → L7044 confession; L7044 checks male, flag 1618 love reading, no 2142, no 1645; sets 1645; L3665 date menu; L6644/L6735 first date clears 598 and warps to the Cape), file 216 (script 41, L7584 plain photo / hug for 1645 set and 2142 clear; map script L3164). 2311 is set at new game and at the final Hall of Fame (822 @2454) and cleared by the Radio Tower broadcast (file 34 @3187/@6152). Date progress var 0x40b5. Photo spot ≈1422,40. The Route 25 map script also has a photo for players who didn't confess (after the final Hall of Fame, script 41 → L7584), but its show check at L8294 hides Misty when ScrCmd_522 (the hour, as in file 172's password hour check) ≠ 14 and again when it ≠ 15. No value passes both, so she can never appear for it, whatever the command returns (suspected hack bug).
+*Fonte:* arquivo 758 (script 1: `CheckFlag 2261` → L3665, senão primeiro Hall da Fama 2404 + 1805 → L3804 → L6418; L6418 exige flag 2311 limpa → L7044 declaração; L7044 verifica menino, flag 1618 leitura amorosa, sem 2142, sem 1645; ativa 1645; L3665 menu de encontros; L6644/L6735 primeiro encontro limpa 598 e teleporta para o Cabo), arquivo 216 (script 41, L7584 foto simples / abraço para 1645 ativada e 2142 limpa; script de mapa L3164). 2311 é ativada em jogo novo e no Hall da Fama final (822 @2454) e limpa pela transmissão da Torre de Rádio (arquivo 34 @3187/@6152). Variável de progresso de encontros 0x40b5. Ponto da foto ≈1422,40. O script de mapa da Rota 25 também tem uma foto para jogadores que não se declararam (após o Hall da Fama final, script 41 → L7584), mas a verificação de exibição em L8294 oculta Misty quando ScrCmd_522 (a hora, como na verificação de hora da senha no arquivo 172) ≠ 14 e novamente quando ≠ 15. Nenhum valor passa por ambas, então ela nunca pode aparecer para isso, seja qual for o retorno do comando (suspeita de bug da hack).
 
-## Gym sparring partners: EV training for a Berry
+## Parceiros de treino de Ginásio: treino de EVs por uma Berry
 <!-- quest: kind=side; id=q-0043 -->
 
-**Where:** a sparring partner in each Gym. In this page:
+**Onde:** um parceiro de treino em cada Ginásio. Nesta página:
 
-| Gym | Fee | EVs trained |
+| Ginásio | Taxa | EVs treinados |
 |---|---|---|
-| Pewter | 1 Pecha Berry | Defense |
-| Cerulean | 1 Aspear Berry | Sp. Def |
-| Vermilion | 1 Cheri Berry | Speed |
+| Pewter | 1 Pecha Berry | Defesa |
+| Cerulean | 1 Aspear Berry | Def. Esp. |
+| Vermilion | 1 Cheri Berry | Velocidade |
 
-**Who gets it / when:** each one opens once you have that Gym's Badge (Boulder, Cascade, Thunder). The Cerulean partner is away while the Gym has no Leader (from your talk with Blue at the Viridian Gym until Misty wins her Gym Leader assessment). He also refuses to train you for a while during the League HQ investigation, after Team Rocket's raid on the Cerulean Gym ("We couldn't stop Team Rocket").
+**Quem recebe / quando:** cada um abre assim que você tiver a Insígnia daquele Ginásio (Rocha, Cascata, Trovão). O parceiro de Cerulean fica ausente enquanto o Ginásio está sem Líder (da sua conversa com Blue no Ginásio de Viridian até Misty vencer sua avaliação de Líder de Ginásio). Ele também se recusa a treinar você por um tempo durante a investigação do QG da Liga, após o ataque da Equipe Rocket ao Ginásio de Cerulean ("Não conseguimos impedir a Equipe Rocket").
 
-**How it works:** pay the Berry and battle a low-level team that gives those EVs. You can repeat it as often as you like. Losing whites you out.
+**Como funciona:** pague a Berry e enfrente uma equipe de nível baixo que concede aqueles EVs. Você pode repetir quantas vezes quiser. Perder faz você desmaiar.
 
-*Source:* files 750 (script 7, L907), 758 (script 11, L4217, L4228, L6966; needs flag 1133, set at new game, cleared when Misty leaves for Seafoam at L6368, and `CheckBadge 1`; partner object hidden by flag 1003, a stand-in object by 1132; 2241 only switches to the Champion greeting), 776 (script 28, `CheckBadge 2`, L993/L1384).
+*Fonte:* arquivos 750 (script 7, L907), 758 (script 11, L4217, L4228, L6966; exige flag 1133, ativada em jogo novo, limpa quando Misty parte para Seafoam em L6368, e `CheckBadge 1`; objeto do parceiro ocultado pela flag 1003, um objeto substituto por 1132; 2241 apenas alterna para a saudação de Campeão), 776 (script 28, `CheckBadge 2`, L993/L1384).
 
-## Vermilion City: feed the Wingull and the Horsea
+## Vermilion City: alimente os Wingull e o Horsea
 <!-- quest: kind=side; id=q-0044 -->
 
-**Where:** by the water in south Vermilion, east of the Gym door. Two Wingull sit 8–10 steps east of the Gym door (the first one right next to a woman who tells you to go feed them), and the Horsea is about 10 steps east of the Gym door.
+**Onde:** junto à água no sul de Vermilion, a leste da porta do Ginásio. Dois Wingull ficam de 8 a 10 passos a leste da porta do Ginásio (o primeiro logo ao lado de uma mulher que diz para você alimentá-los), e o Horsea fica cerca de 10 passos a leste da porta do Ginásio.
 
-**Wingull:** "Feed Wingull an Oran Berry?" → Yes uses **5 Oran Berries**. The first time, the Wingull next to the woman brings you a **Big Pearl** and leaves. The other Wingull can be fed again, with no further reward.
+**Wingull:** "Alimentar Wingull com uma Oran Berry?" → Sim consome **5 Oran Berries**. Na primeira vez, o Wingull ao lado da mulher traz uma **Big Pearl** para você e vai embora. O outro Wingull pode ser alimentado de novo, sem outra recompensa.
 
-**Horsea:** "Feed Horsea a Yache Berry?" → Yes uses **5 Yache Berries**. Then "Horsea wants to come with you. Try to catch it?" → Yes starts a wild battle against **Horsea, Lv. 25**. Winning, catching or running away removes it. Losing whites you out. Answering No still uses up the 5 berries.
+**Horsea:** "Alimentar Horsea com uma Yache Berry?" → Sim consome **5 Yache Berries**. Então "Horsea quer ir com você. Tentar capturá-lo?" → Sim inicia uma batalha selvagem contra **Horsea, Nv. 25**. Vencer, capturar ou fugir o remove. Perder faz você desmaiar. Responder Não ainda consome as 5 berries.
 
-**Alternative:** the fisherman about 7 steps east and 2 steps south of the Horsea, just south-east of a house door, is part of the Good Rod quest ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#vermilion-city-the-good-rod-show-ryochi-a-horsea)). He fishes the Horsea up for you, or gives you one if it's already gone: **Horsea, Lv. 25**, once. He only helps after the construction-site clash, if you took the **townsfolk side**, after Ryochi has asked you for a Horsea and before you get the Good Rod, and not while you're carrying Oak's Parcel.
+**Alternativa:** o pescador cerca de 7 passos a leste e 2 passos ao sul do Horsea, logo a sudeste da porta de uma casa, faz parte da missão da Good Rod ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#vermilion-city-a-good-rod-mostre-um-horsea-ao-ryochi)). Ele pesca o Horsea para você, ou dá um caso ele já tenha ido embora: **Horsea, Nv. 25**, uma vez. Ele só ajuda após o conflito do canteiro de obras, se você tiver escolhido o **lado dos moradores**, depois que Ryochi tiver pedido um Horsea a você e antes de você pegar a Good Rod, e não enquanto estiver carregando o Oak's Parcel.
 
-*Source:* file 774 (scripts 35, 36, 44, 20; L4491, L4550, L7843, L7893 (loss L6321 WhiteOut), L3932, L7523; the fisherman needs flags 1056, 1065 and 1419, no item 484, and 1867 clear); Good Rod quest is file 779. Positions: Wingull ≈1303,315 (Big Pearl, flag 1406) and ≈1305,317; Horsea ≈1305,319; fisherman ≈1312,321; Gym door 1295,319.
+*Fonte:* arquivo 774 (scripts 35, 36, 44, 20; L4491, L4550, L7843, L7893 (derrota L6321 WhiteOut), L3932, L7523; o pescador exige flags 1056, 1065 e 1419, sem item 484, e 1867 limpa); missão da Good Rod é arquivo 779. Posições: Wingull ≈1303,315 (Big Pearl, flag 1406) e ≈1305,317; Horsea ≈1305,319; pescador ≈1312,321; porta do Ginásio 1295,319.
 
-## Vermilion City: after the construction-site clash
+## Vermilion City: após o conflito do canteiro de obras
 <!-- quest: kind=side; id=q-0045 -->
 
-**The choice ([Vermilion City to Celadon City](03-vermilion-to-celadon.md#vermilion-city-the-construction-site-dispute-choose-a-side)):** the night before the clash, in the Vermilion Pokémon Center, you choose whether to back Green (or Red) and the townsfolk, or Blue and the law. That choice also **closes a romance route**: siding with the townsfolk closes Blue's (female players), and siding with Blue closes Green's (male players). See [the central romance entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry).
+**A escolha ([Vermilion City a Celadon City](03-vermilion-to-celadon.md#vermilion-city-a-disputa-do-canteiro-de-obras-escolha-um-lado)):** na noite anterior ao conflito, no Centro Pokémon de Vermilion, você escolhe se apoia Green (ou Red) e os moradores, ou Blue e a lei. Essa escolha também **fecha uma rota de romance**: apoiar os moradores fecha a do Blue (jogadoras meninas), e apoiar Blue fecha a da Green (jogadores meninos). Veja [a entrada central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central).
 
-**Thank-you gifts in town (after the clash):**
-- **2 Cheri Berries** from the resident a few steps south-west of the Poké Mart door.
-- **King's Rock** from the sailor about 8 steps north of the Harbor entrance, **only if you sided with the townsfolk**. This is the King's Rock for Cerulean's TM04 trade.
-- **2 Big Mushrooms** from the woman about 7 steps east and 4 steps south of the Pokémon Center door, **only if you sided with the townsfolk**.
-- **Magnet** from the man in the southeast of town, about 16 steps east and 7 steps north of the Harbor entrance.
-- Lt. Surge gives a **Light Ball** (a **Thunder Stone** if your starter was Pikachu) after your Gym battle, together with the Radio Card and his phone number. His line is the same whichever side you took.
+**Presentes de agradecimento na cidade (após o conflito):**
+- **2 Cheri Berries** da moradora alguns passos a sudoeste da porta da Loja Pokémon.
+- **King's Rock** do marinheiro cerca de 8 passos ao norte da entrada do Porto, **apenas se você apoiou os moradores**. Esse é o King's Rock para a troca da TM04 em Cerulean.
+- **2 Big Mushrooms** da mulher cerca de 7 passos a leste e 4 passos ao sul da porta do Centro Pokémon, **apenas se você apoiou os moradores**.
+- **Magnet** do homem no sudeste da cidade, cerca de 16 passos a leste e 7 passos ao norte da entrada do Porto.
+- Lt. Surge dá uma **Light Ball** (uma **Thunder Stone** se o seu inicial foi Pikachu) após a batalha do Ginásio, junto com o Radio Card e o número dele. A fala dele é a mesma qualquer que tenha sido o seu lado.
 
-**The empty lot:** the builder on the empty lot east of the Pokémon Center (about 20 steps east of its door) asks you to ask Lt. Surge whether to make the lot a park. Ask Surge in the Gym, then come back for a **Black Belt**.
+**O terreno vazio:** o construtor no terreno vazio a leste do Centro Pokémon (cerca de 20 passos a leste da porta) pede que você pergunte a Lt. Surge se deve transformar o terreno em um parque. Pergunte a Surge no Ginásio e volte para ganhar um **Black Belt**.
 
-*Source:* file 774 (scripts 1, 21, 23, 24, 31; L2360, L4040, L4104, L7768, L4449), file 776 (L917, L1229, L1351: Pikachu-starter flag 1288 → item 83 at L1462, else item 236), file 777 (L614/L651; the choice). Townsfolk = flag 1065, law = flag 1064; romance exclusions: flag 2153 (Blue) and flag 2141 (Green's scenes; Red's own dates use 2154, which this choice doesn't touch); the King's Rock and Big Mushrooms need flag 1065. Surge's line checks 1064 (L917), which the clash always clears, so everyone hears the townsfolk version. Positions: resident ≈1308,312 (Mart door 1310,309); sailor ≈1308,332 (Harbor door 1309,340); woman ≈1304,298; Magnet man ≈1325,333; builder ≈1317,296 (Pokémon Center door 1297,294).
+*Fonte:* arquivo 774 (scripts 1, 21, 23, 24, 31; L2360, L4040, L4104, L7768, L4449), arquivo 776 (L917, L1229, L1351: flag de inicial Pikachu 1288 → item 83 em L1462, senão item 236), arquivo 777 (L614/L651; a escolha). Moradores = flag 1065, lei = flag 1064; exclusões de romance: flag 2153 (Blue) e flag 2141 (cenas da Green; os encontros do próprio Red usam 2154, que essa escolha não altera); o King's Rock e os Big Mushrooms exigem flag 1065. A fala de Surge verifica 1064 (L917), que o conflito sempre limpa, então todo mundo ouve a versão dos moradores. Posições: moradora ≈1308,312 (porta da Loja 1310,309); marinheiro ≈1308,332 (porta do Porto 1309,340); mulher ≈1304,298; homem do Magnet ≈1325,333; construtor ≈1317,296 (porta do Centro Pokémon 1297,294).
 
-See [Known issues](known-issues.md#pewter-city-to-vermilion-city) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#pewter-city-a-vermilion-city) para suspeitas de bugs da hack nesta área.

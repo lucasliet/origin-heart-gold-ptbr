@@ -242,7 +242,7 @@ export function loadCalc(data: CalcData) {
       if (formSpecies) {
         const slot = baseSpecies.abilityIds.indexOf(abilityId);
         const nextAbility = formSpecies.abilityIds[slot >= 0 ? slot : 0] ?? formSpecies.abilityIds[0];
-        notes.push(`${baseSpecies.name} holding ${gen.items.get(set.itemId!)?.displayName ?? 'its item'} battles as ${formSpecies.name}.`);
+        notes.push(`${baseSpecies.name} segurando ${gen.items.get(set.itemId!)?.displayName ?? 'seu item'} batalha como ${formSpecies.name}.`);
         speciesId = formSpecies.id;
         if (nextAbility) abilityId = nextAbility;
       }
@@ -312,7 +312,8 @@ export function loadCalc(data: CalcData) {
         const setter = [...order].reverse().find(p => p.ability && WEATHER_ABILITIES[p.ability]);
         if (setter && state.weather) {
           weatherFrom = source(setter);
-          caveats.push(CAVEATS.autoWeather(setter.name, state.weather === 'Hail' ? 'Hail' : `${state.weather} weather`));
+          const wName: Record<string, string> = { Sun: 'Sol', Rain: 'Chuva', Sand: 'Tempestade de Areia', Hail: 'Granizo (Hail)', 'Harsh Sunshine': 'Sol abrasador', 'Heavy Rain': 'Chuva intensa', 'Strong Winds': 'Ventos fortes' };
+          caveats.push(CAVEATS.autoWeather(setter.name, wName[state.weather] ?? `Clima ${state.weather}`));
         }
       }
       if (!field.terrain) {
@@ -323,7 +324,7 @@ export function loadCalc(data: CalcData) {
         const setter = [...order].reverse().find(p => p.ability && TERRAIN_ABILITIES[p.ability]);
         if (setter && state.terrain) {
           terrainFrom = source(setter);
-          caveats.push(CAVEATS.autoWeather(setter.name, `${state.terrain} Terrain`));
+          caveats.push(CAVEATS.autoWeather(setter.name, `Terreno ${state.terrain}`));
         }
       }
       // OHG §19: Aurora Shine sets Aurora Veil on entry.
@@ -365,7 +366,7 @@ export function loadCalc(data: CalcData) {
         'Endeavor', 'Final Gambit', 'Flail', 'Reversal', 'Return', 'Frustration', 'Gyro Ball', 'Electro Ball',
         'Fling', 'Wring Out', 'Crush Grip', 'Hard Press', 'Punishment', 'Low Kick', 'Grass Knot', 'Heavy Slam',
         'Heat Crash', 'Pika Papow', 'Veevee Volley'].includes(move.name)) {
-      out.push(`${move.name} has variable power that is not calculated.`);
+      out.push(`${move.name} tem poder variável que não é calculado.`);
       unmodelled = true;
     }
     if (Array.isArray(gen.moves.get(move.id)?.multihit) && !attacker.hasAbility('Skill Link')) out.push(CAVEATS.multiHit);
@@ -457,7 +458,7 @@ export function loadCalc(data: CalcData) {
       } as MoveResult & {_own: string[]});
     }
     // Per-move notes: the move's own verified behaviour plus the matchup's verified facts (not form changes).
-    const shared = uniq(notes).filter(n => / \(checked in game\)\.$/.test(n) && !Object.values(VERIFIED_MOVE_NOTES).includes(n));
+    const shared = uniq(notes).filter(n => / \((?:checked in game|verificado no jogo)\)\.$/.test(n) && !Object.values(VERIFIED_MOVE_NOTES).includes(n));
     for (const m of moves as Array<MoveResult & {_own?: string[]}>) {
       if (m.category !== 'Status') m.notes = uniq([...(m._own ?? []), ...shared]);
       delete m._own;
@@ -482,7 +483,7 @@ export function loadCalc(data: CalcData) {
     for (const p of [a.pokemon, b.pokemon]) {
       if (p.item && SPEED_ITEMS.has(p.item)) caveats.push(CAVEATS.speedItem(p.item));
       if (p.hasAbility('Desert Hawk')) caveats.push(ABILITY_CAVEATS['Desert Hawk'][1]);
-      if (p.hasAbility('Stall')) caveats.push('Stall makes it move last; not included.');
+      if (p.hasAbility('Stall')) caveats.push('Stall faz agir por último; não incluído.');
     }
     let faster: 'a' | 'b' | 'tie' = aSpeed === bSpeed ? 'tie' : aSpeed > bSpeed ? 'a' : 'b';
     if (fieldIn.trickRoom && faster !== 'tie') faster = faster === 'a' ? 'b' : 'a';

@@ -1,69 +1,69 @@
 id = "ch21-routes-35-37-national-park"
 order = 21
-title = "Chapter 21: Routes 35 to 37, the National Park and Silver on Route 37"
-summary = "North of Goldenrod: the National Park, the odd tree on Route 36 and the first rematch scene with Silver on Route 37."
+title = "Capítulo 21: Rotas 35 a 37, National Park e Silver na Rota 37"
+summary = "Ao norte de Goldenrod: o National Park, a árvore estranha na Rota 36 e a primeira cena de revanche com Silver na Rota 37."
 kind = "story"
-hidden_items = ["Route 35", "National Park", "National Park Bug Catching Contest", "Pokéathlon Dome", "Route 36"]
+hidden_items = ["Rota 35", "National Park", "National Park (Concurso de Captura de Insetos)", "Pokéathlon Dome", "Rota 36"]
 intro = """
-With the Plain Badge in your case the roads north of Goldenrod open: Route 35 and the National Park, then Route 36 with its odd tree. Once the tree is gone you walk on to Route 37, where **Silver** is waiting. That scene is the end of this chapter, and it closes several Goldenrod jobs for good.
+Com a Insígnia da Planície no estojo, as estradas ao norte de Goldenrod abrem: a Rota 35 e o National Park, depois a Rota 36 com sua árvore estranha. Assim que a árvore sai do caminho você segue para a Rota 37, onde **Silver** está esperando. Essa cena encerra este capítulo e fecha para sempre várias tarefas de Goldenrod.
 
-**Main quest in this chapter:** get past the odd tree on Route 36 (Crystal waters it), then walk north on Route 37 and meet Silver.
+**Missão principal neste capítulo:** passar pela árvore estranha na Rota 36 (Crystal a rega), depois seguir para o norte na Rota 37 e encontrar Silver.
 
-**Do these first, they close at Silver's scene:** Goh and the Lopunny owner, the Purugly girl's "act" and Mary's secret photos (all in Goldenrod), plus the National Park offer from Will and Karen to teach them a lesson. The Plain Badge also removes Prof. Rowan's Chimchar (Chapter 20).
+**Faça isto primeiro, pois fecha na cena de Silver:** Goh e o dono da Lopunny, a "atuação" da garota do Purugly e as fotos secretas de Mary (todas em Goldenrod), além da oferta de Will e Karen no National Park para dar uma lição neles. A Insígnia da Planície também remove o Chimchar do Prof. Rowan (Capítulo 20).
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Route 35 and the National Park.** Take the north gatehouse out of Goldenrod. Route 35 has several small errands: the **Shuckle juice-maker** wants a Jigglypuff, a **hungry Pidgey** carries a letter that is finished in Ecruteak City later, a Battle Girl's Granbull learns "Dog Fangs", and a heartbroken boy sends you to a couple in the National Park. In the National Park itself, the **mother and the puppy-love kids** have a two-ending story, and on Tuesdays, Thursdays and Saturdays the officer in either gatehouse runs the **Bug-Catching Contest**. Will and Karen (the ex-Elite Four) stand on the west side of the park until Silver's scene on Route 37 and offer a Double Battle at Lv. 90.
+**Rota 35 e o National Park.** Pegue o portão norte para sair de Goldenrod. A Rota 35 tem várias pequenas tarefas: o **fabricante de suco de Shuckle** quer um Jigglypuff, um **Pidgey faminto** carrega uma carta que é concluída em Ecruteak City mais tarde, o Granbull de uma Battle Girl aprende "Dog Fangs" e um garoto de coração partido manda você até um casal no National Park. No próprio National Park, **a mãe e as crianças do namorico** têm uma história com dois finais, e às terças, quintas e sábados o policial em qualquer um dos portões organiza o **Concurso de Captura de Insetos**. Will e Karen (os ex-Elite dos Quatro) ficam no lado oeste do parque até a cena de Silver na Rota 37 e oferecem uma Batalha em Dupla no Nv. 90.
 """
 unlocks = ["q-0270", "q-0271", "q-0272", "q-0273", "q-0274", "q-0278", "q-0279"]
-evidence = "guide/10 q-0270 to q-0274, q-0278, q-0279 (script files 240 Route 35, the National Park files, 243 Route 36 gatehouse). Routes 35 and 36 open with the Plain Badge (guide/10 q-0274, q-0275). The Will and Karen offer in the park lasts 'from the Plain Badge until Silver's scene on Route 37' (guide/10 q-0279)."
+evidence = "guide/10 q-0270 a q-0274, q-0278, q-0279 (arquivos de script 240 Rota 35, os arquivos do National Park, 243 portão da Rota 36). As Rotas 35 e 36 abrem com a Insígnia da Planície (guide/10 q-0274, q-0275). A oferta de Will e Karen no parque dura 'da Insígnia da Planície até a cena de Silver na Rota 37' (guide/10 q-0279)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Route 36 and the odd tree.** The tree at the junction west of the Violet City gatehouse blocks the road to Ecruteak. After the Plain Badge **Crystal and Gold** wait just south of it: talk to Crystal, she waters the tree with the Squirt Bottle and it turns into a **Sudowoodo** that runs off. Do this **before your first visit inside the Pokéathlon Dome**. If you carry a **Rock Incense**, the little girl Lily and her uncle ask about it later, which also deals with the second, unmasked Sudowoodo on the route. An Ace Trainer in the Violet City gatehouse has a runaway Dragonair story that you can only finish in Blackthorn City.
+**Rota 36 e a árvore estranha.** A árvore no cruzamento a oeste do portão de Violet City bloqueia o caminho para Ecruteak. Após a Insígnia da Planície, **Crystal e Gold** esperam logo ao sul dela: fale com Crystal, ela rega a árvore com a Squirt Bottle e ela vira um **Sudowoodo** que foge. Faça isso **antes da sua primeira visita ao interior do Pokéathlon Dome**. Se você carregar um **Rock Incense**, a menininha Lily e seu tio perguntam sobre ele depois, o que também resolve o segundo Sudowoodo, sem disfarce, na rota. Um Ace Trainer no portão de Violet City tem uma história de Dragonair fujão que você só conclui em Blackthorn City.
 """
 unlocks = ["q-0275", "q-0276", "q-0277"]
-evidence = "guide/10 q-0275 (script file 243 Route 36, script 14 L634-L1217; flags 551, 463), q-0276 (Rock Incense after the odd-tree scene), q-0277 (Violet gatehouse Ace Trainer; finished in Blackthorn City). Known issue: do the tree scene before the first Pokéathlon Dome visit (guide/10 q-0275 notes)."
+evidence = "guide/10 q-0275 (arquivo de script 243 Rota 36, script 14 L634-L1217; flags 551, 463), q-0276 (Rock Incense após a cena da árvore estranha), q-0277 (Ace Trainer do portão de Violet; concluída em Blackthorn City). Problema conhecido: faça a cena da árvore antes da primeira visita ao Pokéathlon Dome (observações de guide/10 q-0275)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Route 37: Silver.** North of the tree Route 37 leads towards Ecruteak City. Silver is waiting on the road; after the scene the way on is open. **This closes for good:** Goh and the Lopunny owner, the Purugly girl's "act" and Mary's secret photos in Goldenrod, and the National Park offer from Will and Karen. If you still have to deliver a letter or take a berry in the Momo/Yuichi story (Chapter 15), note that this scene also resets Momo's "letter received" state, so deliver the guard's letter to Momo in Ecruteak **after** this scene.
+**Rota 37: Silver.** Ao norte da árvore, a Rota 37 leva a Ecruteak City. Silver está esperando na estrada; depois da cena o caminho adiante fica aberto. **Isso encerra para sempre:** Goh e o dono da Lopunny, a "atuação" da garota do Purugly e as fotos secretas de Mary em Goldenrod, e a oferta de Will e Karen no National Park. Se você ainda precisar entregar uma carta ou pegar uma fruta na história de Momo/Yuichi (Capítulo 15), note que essa cena também reinicia o estado de "carta recebida" de Momo, então entregue a carta do guarda para Momo em Ecruteak **depois** dessa cena.
 """
 closes = ["q-0254", "q-0255", "q-0259"]
-evidence = "script file 246 (script 6, @271 SetVar 0x4098 = 3, hides the two Silver objects and clears the hide flags 144, 461, 462); file 246 @331 clears flags 576 and 1604 (Momo's letter state, guide/09 q-0185 note). Closes q-0254, q-0255, q-0259 per guide/09 'Who gets it / when' lines and agent 3's handoff (Route 37 scene). q-0279 Will and Karen offer: guide/10 q-0279 ('From the Plain Badge until Silver's scene on Route 37')."
+evidence = "arquivo de script 246 (script 6, @271 SetVar 0x4098 = 3, oculta os dois objetos de Silver e limpa as flags de ocultação 144, 461, 462); arquivo 246 @331 limpa as flags 576 e 1604 (estado da carta de Momo, nota de guide/09 q-0185). Fecha q-0254, q-0255, q-0259 segundo as linhas 'Quem recebe / quando' de guide/09 e o handoff do agente 3 (cena da Rota 37). Oferta de Will e Karen q-0279: guide/10 q-0279 ('Da Insígnia da Planície até a cena de Silver na Rota 37')."
 
 [[quests]]
 id = "q-0270"
 
 [[quests]]
 id = "q-0271"
-available_note = "The chain is finished in Ecruteak City (Chapter 22): the Pidgey's letter goes to the writer there."
+available_note = "A sequência é concluída em Ecruteak City (Capítulo 22): a carta do Pidgey vai para a escritora de lá."
 
 [[quests]]
 id = "q-0272"
 
 [[quests]]
 id = "q-0273"
-available_note = "The couple in the park are hidden during the Bug-Catching Contest."
+available_note = "O casal no parque fica oculto durante o Concurso de Captura de Insetos."
 
 [[quests]]
 id = "q-0274"
 
 [[quests]]
 id = "q-0278"
-available_note = "Tuesdays, Thursdays and Saturdays only, once per day."
+available_note = "Apenas às terças, quintas e sábados, uma vez por dia."
 
 [[quests]]
 id = "q-0279"
-available_note = "A mixed entry. The Will and Karen Double Battle (Lv. 90) in the National Park is only offered until Silver's scene on Route 37, and answering No closes it at once."
-level_note = "Will and Karen are Lv. 90."
+available_note = "Um tópico misto. A Batalha em Dupla de Will e Karen (Nv. 90) no National Park só é oferecida até a cena de Silver na Rota 37, e responder Não encerra na hora."
+level_note = "Will e Karen são Nv. 90."
 
 [[quests]]
 id = "q-0275"
@@ -71,8 +71,8 @@ id = "q-0275"
 [[quests]]
 id = "q-0276"
 needs = ["q-0275"]
-available_note = "Needs a Rock Incense (from the girl at the Ruins of Alph, or an item ball in Diglett's Cave)."
+available_note = "Exige um Rock Incense (da garota nas Ruins of Alph, ou de uma Poké Ball de item em Diglett's Cave)."
 
 [[quests]]
 id = "q-0277"
-available_note = "You can only finish it in Blackthorn City (Chapter 27)."
+available_note = "Você só pode concluir em Blackthorn City (Capítulo 27)."

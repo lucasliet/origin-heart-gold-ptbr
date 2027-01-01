@@ -1,39 +1,35 @@
 ---
-title: Camera and widescreen codes
-description: Action Replay codes for Origin HeartGold that add widescreen, real 3D inside buildings, the game's other camera angles, and a builder for your own camera.
+title: Códigos de câmera e widescreen
+description: Códigos de Action Replay para Origin HeartGold que adicionam widescreen, 3D real dentro de construções, outros ângulos de câmera do jogo e um gerador para sua própria câmera.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import CameraCodes from '../../components/CameraCodes.astro';
 import CameraPresets from '../../components/CameraPresets.astro';
 
-These Action Replay codes change how the overworld looks: a 16:9 widescreen view, real 3D inside buildings,
-a lower or steeper camera angle, or a camera you tune yourself. They are optional and change the view. Widescreen also adjusts the 3D player model in the Bag.
-Forced camera presets can persist in your save until you change maps, as explained below.
+Estes códigos de Action Replay alteram a aparência do mapa: visão widescreen 16:9, 3D real dentro de construções,
+um ângulo de câmera mais baixo ou mais inclinado, ou uma câmera ajustada por você. São opcionais e mudam apenas o visual. O widescreen também ajusta o modelo 3D do personagem na Mochila.
+Presets forçados de câmera podem persistir no save até que você mude de mapa, conforme explicado abaixo.
 
-<Aside type="caution" title="Origin HeartGold only">
-These codes are made for Origin HeartGold v4.0.3 (the English patch v1.0.0-rc5 and v1.0.0-rc6, and the original
-Chinese game). Codes for HeartGold, SoulSilver or other hacks don't work here, and these codes don't work there.
+<Aside type="caution" title="Somente para Origin HeartGold">
+Estes códigos foram feitos para Origin HeartGold v4.0.3 (nos patches base v1.0.0-rc5 em diante e na hack chinesa original). Códigos de HeartGold comum, SoulSilver ou outras hacks não funcionam aqui, e estes códigos não funcionam lá.
 </Aside>
 
-## How to use the codes
+## Como usar os códigos
 
-1. Add a code in your emulator's cheat menu (melonDS and DeSmuME: **Action Replay** codes), or in your
-   flashcart's or TWiLight Menu++'s cheat list.
-2. Turn the code on. **The camera changes the next time you go through a door or load your save**, not instantly.
-3. To go back to normal, turn the camera code off and go through a door. For widescreen, disable **ON**,
-   enable **OFF**, set your emulator’s top screen back to **4:3**, then go through a door or reload your save.
+1. Adicione o código no menu de cheats do emulador (melonDS e DeSmuME: códigos **Action Replay**), ou na lista de cheats do seu flashcart ou TWiLight Menu++.
+2. Ative o código. **A câmera muda na próxima vez que você passar por uma porta ou carregar seu save**, não imediatamente.
+3. Para voltar ao normal, desative o código de câmera e passe por uma porta. No caso do widescreen, desative **ON**, ative **OFF**, volte a tela superior do emulador para **4:3**, depois passe por uma porta ou recarregue o save.
 
-You can combine widescreen with one camera code. Use only **one** camera code at a time.
+Você pode combinar o widescreen com um código de câmera. Use apenas **um** código de câmera por vez.
 
 ## Widescreen (16:9)
 
-Shows more of the world on the left and right. Set your emulator's top screen to 16:9 as well; otherwise the
-picture looks squeezed.
+Mostra mais do cenário à esquerda e à direita. Ajuste também a tela superior do emulador para 16:9; caso contrário a imagem ficará achatada.
 
-![Route 1 in the original 4:3 view and with the widescreen code, stretched to 16:9](../../assets/camera/widescreen.png)
+![Rota 1 na visão original 4:3 e com o código widescreen esticado para 16:9](../../assets/camera/widescreen.png)
 
-**Widescreen ON**
+**Widescreen LIGADO (ON)**
 
 ```
 52023640 00001555
@@ -41,10 +37,10 @@ picture looks squeezed.
 D2000000 00000000
 ```
 
-**Widescreen OFF** (back to 4:3)
+**Widescreen DESLIGADO (OFF)** (volta para 4:3)
 
-Disable the ON code first; never enable both together. Set your emulator’s top screen back to 4:3,
-then go through a door or reload your save.
+Desative o código ON antes; nunca ative os dois juntos. Volte a tela superior do emulador para 4:3,
+depois passe por uma porta ou recarregue o save.
 
 ```
 52023640 00001C72
@@ -52,19 +48,17 @@ then go through a door or reload your save.
 D2000000 00000000
 ```
 
-The code adjusts the 3D projection, including the overworld and the player model in the Bag.
-2D graphics on the top screen are stretched by your emulator’s 16:9 display setting.
+O código ajusta a projeção 3D, incluindo o mapa e o modelo do jogador na Mochila.
+Os gráficos 2D da tela superior são esticados pela configuração 16:9 do emulador.
 
-## Real 3D inside buildings
+## 3D real dentro de construções
 
-Houses, Pokémon Centers, Poké Marts and almost every other interior use a **flat camera**: the room is
-drawn without perspective, so it looks 2D. Players have reported that some emulator renderers (a recent melonDS test build with Vulkan) draw these
-rooms wrongly. These codes give interiors a real 3D camera. Routes, towns, caves and the
-gyms with their own camera angle are not changed.
+Casas, Pokémon Centers, Poké Marts e quase todos os interiores usam uma **câmera plana**: a sala é
+desenhada sem perspectiva, parecendo 2D. Alguns renderizadores de emuladores (como certas versões Vulkan do melonDS) desenham essas salas incorretamente. Estes códigos aplicam uma câmera 3D real aos interiores. Rotas, cidades, cavernas e ginásios que já têm ângulo próprio não mudam.
 
-![A Poké Mart with the original flat camera, real 3D with the same framing, and the outdoor camera](../../assets/camera/interiors.png)
+![Um Poké Mart com a câmera plana original, 3D real com mesmo enquadramento e câmera externa](../../assets/camera/interiors.png)
 
-**Real 3D, same framing.** This looks almost like the original, with a little depth on walls and shelves:
+**3D real, mesmo enquadramento.** Fica quase igual ao original, com leve profundidade nas paredes e prateleiras:
 
 ```
 521E9C54 B084B5F8
@@ -73,7 +67,7 @@ gyms with their own camera angle are not changed.
 D2000000 00000000
 ```
 
-**Outdoor camera indoors.** Rooms are shown at the same angle and distance as routes and towns:
+**Câmera externa em interiores.** Os ambientes internos passam a ser exibidos no mesmo ângulo e distância das rotas e cidades:
 
 ```
 521E9C54 B084B5F8
@@ -88,11 +82,9 @@ D2000000 00000000
 D2000000 00000000
 ```
 
-## Use one camera angle everywhere
+## Usar um ângulo de câmera em todo lugar
 
-The game has 17 built-in camera presets. Most outdoor maps use preset `00`; a few gyms, towers and the Battle
-Frontier have their own. This code makes every map use the preset you choose. Replace `XX` with a preset number
-from the pictures below:
+O jogo tem 17 presets de câmera internos. A maioria dos mapas externos usa o preset `00`; alguns ginásios, torres e a Battle Frontier têm os seus próprios. Este código faz todos os mapas usarem o preset escolhido. Troque `XX` pelo número do preset nas imagens abaixo:
 
 ```
 621CFF30 00000000
@@ -101,53 +93,46 @@ B21CFF30 00000000
 D2000000 00000000
 ```
 
-**Outdoors** (Route 1):
+**Áreas externas** (Rota 1):
 
 <CameraPresets kind="outdoor" />
 
-**Inside buildings** (a Poké Mart):
+**Dentro de construções** (Poké Mart):
 
 <CameraPresets kind="indoor" />
 
-Good choices:
+Boas opções:
 
-| Preset | What it looks like |
+| Preset | Como fica |
 |---|---|
-| `00` | the normal outdoor camera, in buildings too |
-| `02` | a lower angle (40° instead of 49°) |
-| `06` | slightly lower, sees a bit further |
-| `09` | steeper, more top-down |
-| `0A` | close-up with a wide lens |
-| `03` | very low and cinematic; you see the edge of the loaded map |
+| `00` | câmera externa normal, inclusive dentro de construções |
+| `02` | ângulo mais baixo (40° em vez de 49°) |
+| `06` | um pouco mais baixo, enxerga um pouco mais longe |
+| `09` | mais inclinado, visto mais de cima |
+| `0A` | close com lente grande-angular |
+| `03` | bem baixo e cinematográfico; mostra a borda do mapa carregado |
 
-`04` and `0F` are the flat interior cameras. Numbers above `10` don't exist: don't use them.
+`04` e `0F` são as câmeras planas de interiores. Números acima de `10` não existem: não use.
 
-<Aside type="note" title="This code is stored in your save">
-This code changes a value that is saved with your game. If you save with it on and later load without it, you
-keep that camera until you go through the next door. Nothing else is affected.
+<Aside type="note" title="Este código fica gravado no seu save">
+Esse código altera um valor salvo junto com seu jogo. Se você salvar com ele ligado e depois carregar sem o código, manterá essa câmera até passar pela próxima porta. Nada mais é afetado.
 </Aside>
 
-## Build your own camera
+## Monte sua própria câmera
 
-Pick where the camera changes, start from a preset and move the sliders. Then copy the code into your cheat list.
+Escolha onde a câmera muda, comece de um preset e ajuste os controles deslizantes. Depois copie o código para a sua lista de cheats.
 
-![Route 1 with the original camera, preset 02 and a custom 35° tilt](../../assets/camera/outdoors.png)
+![Rota 1 com câmera original, preset 02 e inclinação customizada de 35°](../../assets/camera/outdoors.png)
 
 <CameraCodes />
 
-- **Tilt** is how far the camera looks down. The normal camera tilts 49°; lower values show more of what lies ahead.
-- **Distance** zooms in or out. **Field of view** works like a camera lens: wider shows more, with stronger perspective.
-- **Draw distance**: raise it when you lower the tilt or zoom out, or far-away ground gets cut off.
-- The game only loads the area around you. Very low angles and big zoom-outs show the edge of the map, and
-  people may appear late.
+- **Inclinação (Tilt)** define o quanto a câmera aponta para baixo. A câmera normal inclina 49°; valores menores mostram mais adiante.
+- **Distância** aproxima ou afasta. **Campo de visão (FOV)** funciona como lente: maior mostra mais, com perspectiva mais acentuada.
+- **Distância de renderização:** aumente ao baixar a inclinação ou afastar o zoom, senão o chão distante corta antes.
+- O jogo carrega apenas a área ao seu redor. Ângulos muito baixos e zooms muito abertos exibem a borda do mapa, e personagens podem aparecer tarde.
 
-## Good to know
+## Bom saber
 
-- These codes were tested in an emulator (DeSmuME) on the English patch. They use standard Action Replay code
-  types, but they have not been tested in melonDS, on a DS or with TWiLight Menu++ yet. If you try them there,
-  please [tell us how it went](../contribute/).
-- The interior and preset codes change the overworld camera. Widescreen changes a shared 3D setting,
-  including the Bag model. Tested wild battles and returns to the overworld worked with both code types;
-  this is not an exhaustive test of every battle or animation.
-- The first line of the building and custom codes (`521E9C54 B084B5F8`) is a safety check: it makes sure
-  the code only writes while you are in the overworld. Keep it.
+- Esses códigos foram testados em emulador (DeSmuME). Usam tipos padrão de Action Replay, mas ainda têm poucos testes em melonDS, DS real ou TWiLight Menu++. Se testar neles, [conte para a gente como foi](../contribute/).
+- Os códigos de interiores e presets alteram a câmera do mapa. Widescreen altera uma configuração 3D compartilhada, incluindo o modelo da Mochila.
+- A primeira linha dos códigos de construções e câmera personalizada (`521E9C54 B084B5F8`) é uma verificação de segurança: garante que o código só escreva enquanto você está no mapa. Mantenha-a.

@@ -30,23 +30,23 @@ export const organization = {
 	sameAs: [GITHUB_URL, DISCORD_URL],
 };
 export const website = {
-	'@type': 'WebSite', '@id': `${homeUrl}#website`, name: SITE_NAME, url: homeUrl, inLanguage: 'en',
-	alternateName: ['Pokémon Origin HeartGold English', 'Origin HeartGold English translation', '起源心金 English patch'],
+	'@type': 'WebSite', '@id': `${homeUrl}#website`, name: SITE_NAME, url: homeUrl, inLanguage: 'pt-BR',
+	alternateName: ['Pokémon Origin HeartGold PT-BR', 'Tradução Origin HeartGold PT-BR', '起源心金 Patch PT-BR'],
 	description: OFFICIAL_LINE, publisher: { '@id': `${homeUrl}#organization` },
 };
-/** The English patch: a VideoGame (a SoftwareApplication in schema.org) by the hack's authors, translated by the team. */
+/** The PT-BR patch: a VideoGame (a SoftwareApplication in schema.org) by the hack's authors, translated by the team. */
 export function patchGame() {
 	const url = releaseUrl(latestRelease) ?? RELEASES_URL;
 	return {
 		'@type': 'VideoGame', '@id': `${homeUrl}#game`,
-		name: 'Pokémon Origin HeartGold (English translation)',
-		alternateName: ['Origin HeartGold', '起源心金', 'Pokémon Origin HeartGold English patch'],
-		url: homeUrl, inLanguage: 'en', gamePlatform: 'Nintendo DS', operatingSystem: 'Nintendo DS',
+		name: 'Pokémon Origin HeartGold (Tradução PT-BR)',
+		alternateName: ['Origin HeartGold', '起源心金', 'Patch PT-BR de Pokémon Origin HeartGold'],
+		url: homeUrl, inLanguage: 'pt-BR', gamePlatform: 'Nintendo DS', operatingSystem: 'Nintendo DS',
 		applicationCategory: 'GameApplication',
-		description: 'A free English translation patch for Origin HeartGold (起源心金) v4.0.3, a Chinese fan game built on Pokémon HeartGold. Apply it to your own Pokémon HeartGold Version (USA).',
+		description: 'Patch gratuito de tradução em português brasileiro para Origin HeartGold (起源心金) v4.0.3, uma hack chinesa feita sobre Pokémon HeartGold. Aplique na sua própria cópia de Pokémon HeartGold Version (USA).',
 		softwareVersion: latestRelease.version, datePublished: latestRelease.date,
 		downloadUrl: url, installUrl: abs(`${prodBase}patch/`),
-		offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD', availability: 'https://schema.org/InStock', url },
+		offers: { '@type': 'Offer', price: 0, priceCurrency: 'BRL', availability: 'https://schema.org/InStock', url },
 		creator: [
 			{ '@type': 'Person', name: '雁南飞TB', alternateName: 'Yannanfei TB' },
 			{ '@type': 'Person', name: 'Alex' },
@@ -84,7 +84,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 	if (titleEntry) titleEntry.content = titleHtml; else head.push({ tag: 'title', content: titleHtml });
 	setMeta(head, 'property', 'og:title', isHome ? HOME_TITLE : pagePart);
 	setMeta(head, 'property', 'og:type', isHome ? 'website' : 'article');
-	setMeta(head, 'property', 'og:locale', 'en_US');
+	setMeta(head, 'property', 'og:locale', 'pt_BR');
 	setMeta(head, 'property', 'og:site_name', SITE_NAME);
 	const image = abs(`${prodBase}${SOCIAL_IMAGE.path}`);
 	setMeta(head, 'property', 'og:image', image);
@@ -114,7 +114,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 		const crumbs = breadcrumbs(context.url.pathname, base, data.title); // as shown on the page (PageTitle.astro)
 		const page: Record<string, unknown> = {
 			'@type': rel === '/faq/' ? ['WebPage', 'FAQPage'] : rel.startsWith('/changelog/') ? ['WebPage', 'CollectionPage'] : 'WebPage',
-			'@id': `${url}#webpage`, url, name: isHome ? HOME_TITLE : pagePart, inLanguage: 'en',
+			'@id': `${url}#webpage`, url, name: isHome ? HOME_TITLE : pagePart, inLanguage: 'pt-BR',
 			isPartOf: { '@id': `${homeUrl}#website` }, publisher: { '@id': `${homeUrl}#organization` },
 		};
 		if (data.description) page.description = data.description;

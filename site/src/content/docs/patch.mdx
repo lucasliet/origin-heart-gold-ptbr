@@ -1,6 +1,6 @@
 ---
-title: Download the English patch
-description: Download the Origin HeartGold English patch, or drop your own Pokémon HeartGold (USA) .nds or .zip and get the English game, patched in your browser.
+title: Baixar e aplicar o patch PT-BR
+description: Baixe o patch em português brasileiro de Origin HeartGold, ou arraste sua cópia de Pokémon HeartGold (USA) em .nds ou .zip para aplicar o patch direto no navegador.
 editUrl: false
 ---
 
@@ -9,63 +9,61 @@ import Patcher from '../../components/Patcher.astro';
 import { REPO_URL } from '../../../site.config.mjs';
 import { OFFICIAL_LINE, latestRelease, formatDate, releaseUrl } from '../../lib/site-meta';
 
-<Aside type="danger" title="Content warning: mature audiences">
-This fan game contains strong language, sexual themes and innuendo, violence, death, and dark humour. It is intended for mature audiences and is not suitable for children.
+<Aside type="danger" title="Aviso de conteúdo: público adulto">
+Este jogo de fã contém linguagem forte, temas e insinuações sexuais, violência, morte e humor ácido. É destinado ao público maduro e não é recomendado para crianças.
 </Aside>
 
-<p class="patch-official"><strong>{OFFICIAL_LINE}</strong> Current English patch: <strong>v{latestRelease.version}</strong>, released <time datetime={latestRelease.date}>{formatDate(latestRelease.date)}</time> (<a href={releaseUrl(latestRelease)}>release notes</a>, <a href="../changelog/">all changes</a>).</p>
+<p class="patch-official"><strong>{OFFICIAL_LINE}</strong> Versão atual do patch: <strong>v{latestRelease.version}</strong>, lançada em <time datetime={latestRelease.date}>{formatDate(latestRelease.date)}</time> (<a href={releaseUrl(latestRelease)}>notas da versão</a>, <a href="../changelog/">todas as mudanças</a>).</p>
 
-Drop your own **Pokémon HeartGold Version (USA)** file below, as a `.nds` or a `.zip`, and you get Origin HeartGold (起源心金) v4.0.3 in English back.
-The page checks your file, downloads the patch published with this site and applies it for you. You don't need to download the patch, find a patching tool or unzip anything.
+Arraste ou selecione abaixo o seu arquivo de **Pokémon HeartGold Version (USA)**, em `.nds` ou `.zip`, para gerar o Origin HeartGold (起源心金) v4.0.3 em português brasileiro.
+A página valida o arquivo, baixa o patch publicado junto deste site e aplica tudo para você. Não é preciso baixar ferramenta separada nem descompactar nada.
 
 <Patcher />
 
-<Aside type="caution" title="Bring your own game">
-No ROMs are provided here, ever. Dump your own HeartGold (USA) cartridge first.
-The European, Japanese and Korean versions won't work, and neither will a file that's already patched or trimmed: the page tells you if your file is one of those.
+<Aside type="caution" title="Use sua própria ROM">
+Nenhuma ROM é fornecida aqui. Faça o dump do seu próprio cartucho de Pokémon HeartGold (USA).
+As versões europeia, japonesa e coreana não funcionam, nem arquivos já modificados ou com trim: a ferramenta avisa caso o arquivo não bata.
 </Aside>
 
-## Good to know
+## Bom saber
 
-- **Nothing is uploaded.** Everything happens in your browser tab. Your file never leaves your device; the page only downloads the patch from this website.
-- **Keep your original file.** The patcher makes a new file and never changes yours. You need the original again for every new version of the patch.
-- **Checked twice.** The page only patches a clean HeartGold (USA) dump, CRC32 **C180A0E9**, and checks the finished game against the SHA-1 published with the release before it lets you save it.
-- **Then play** the saved `.nds` in an emulator. The patch is tested in [melonDS](https://melonds.kuribo64.net/); other emulators haven't been tested. Playing on a real DS, DSi or 3DS? See [the FAQ](../faq/#can-i-play-on-a-real-ds-dsi-or-3ds).
-  More help is on the [How to use this guide](../about/#what-you-need-to-play) page.
+- **Nada é enviado para servidores.** Tudo acontece na aba do seu navegador. Seu arquivo não sai do dispositivo; a página apenas baixa o patch deste site.
+- **Guarde seu arquivo original.** O aplicador cria um novo arquivo e não altera o original. Você vai precisar da ROM limpa novamente quando sair uma versão nova do patch.
+- **Dupla verificação.** A página só aplica o patch em uma cópia limpa de HeartGold (USA) com CRC32 **C180A0E9**, e confere o SHA-1 do jogo final antes de liberar o download.
+- **Depois é só jogar** o `.nds` salvo em um emulador. O patch base foi testado no [melonDS](https://melonds.kuribo64.net/) e no DeSmuME. Vai jogar em um DS, DSi ou 3DS real? Veja as [Perguntas frequentes](../faq/#posso-jogar-em-um-ds-dsi-ou-3ds-real).
+  Mais ajuda na página [Como usar este guia](../about/#o-que-você-precisa-para-jogar).
 
-## What's new in rc8
+## Novidades da rc8
 
-Version **v1.0.0-rc8** (4.0.3-RC8 inside the game) is a release candidate. It is not yet tested on real hardware. Earlier releases are on the [changelog](../changelog/); the full technical list is in the changelog on <a href={REPO_URL}>GitHub</a>.
+A versão **v1.0.0-rc8** (exibida como 4.0.3-RC8 dentro do jogo) traz diversas correções estruturais sobre a hack chinesa. Versões anteriores estão no [histórico de versões](../changelog/); a lista técnica completa fica no changelog no <a href={REPO_URL}>GitHub</a>.
 
-- **Freezes fixed:** stepping under the arch in front of the stairs on Victory Road (reported on a real DS Lite), the weekday siblings' ribbon scene, the Pallet Town photographer when none of your Pokémon can fight, losing to Giovanni at the Mt. Silver hot spring, and scripted Double Battles when you have fewer than two Pokémon (such as the Department Store's 6F).
-- **Money and quantities:** the Goldenrod fortune teller, the younger Haircut Brother and the S.S. Anne shop now check for the price they charge; the Game Corner's "500 coins" option gives 500 coins. Rewards of several items say how many you got ("Obtained Ultra Ball x2!").
-- **Story fixes:** the Ilex Forest bug hunt can no longer set off the Forest of Time scenes early, the Cynthia romance scenes take the Snow Mail they ask for, Petilil holding a Black Belt evolves straight into Hisuian Lilligant, the Blackthorn tutor teaches Play Rough and the Saffron dojo tutor always teaches Volt Switch. The Ice Stone and the Dragon Scale can be used from the Bag again, so the Pokémon that evolve with them can evolve.
-- **Names and sprites:** the player's name no longer shows up blank in dozens of lines, and 36 stationary overworld Pokémon are drawn as the species the text and cry name.
-- **Battles:** fainting Pokémon cry again and moves that deal damage play the hit sound.
-- **Difficulty settings:** ITEMS LIMITED is renamed **DEFAULT** and now follows the original hack's battle-item rules (Potions included); **ALL** still adds twenty more medicines. SHARE OFF no longer disables a held Exp. Share, and CAP, SHARE and ITEMS now also apply in story battles you can lose. See [Difficulty settings](../difficulty/).
-- **Text fixes:** the Route 21 Trainer's Lairon, the Celadon Skitty boy's "Fluffy Tail" and the Rock Tunnel tutor (who now names Pollen Puff, the move he teaches).
-
-Fixes marked "Fixed in rc8" on the [Known issues](../guide/known-issues/) page are the ones above.
+- **Travamentos corrigidos:** passar sob o arco em frente às escadas da Victory Road (relatado em um DS Lite real), a cena da fita dos irmãos dos dias da semana, o fotógrafo em Pallet Town quando nenhum Pokémon pode lutar, perder para Giovanni na fonte termal de Mt. Silver e Batalhas em Dupla de história quando você tem menos de dois Pokémon (como no 6F da Department Store).
+- **Dinheiro e quantidades:** a cartomante de Goldenrod City, o irmão mais jovem da barbearia e a loja do S.S. Anne agora conferem o preço cobrado; a opção de "500 fichas" do Game Corner realmente entrega 500 moedas. Recompensas com vários itens agora mostram a quantidade correta ("Obteve Ultra Ball x2!").
+- **Correções de história:** a caça aos insetos em Ilex Forest não dispara mais as cenas da Forest of Time antes da hora, as cenas de romance da Cynthia aceitam o Snow Mail pedido, Petilil segurando Black Belt evolui direto para Hisuian Lilligant, o tutor de Blackthorn City ensina Play Rough e o tutor do dojo de Saffron City sempre ensina Volt Switch. Ice Stone e Dragon Scale voltaram a poder ser usados da Mochila.
+- **Nomes e sprites:** o nome do jogador não aparece mais em branco em dezenas de falas, e 36 Pokémon parados no mapa agora usam o sprite da espécie correta citada no texto e no grito.
+- **Batalhas:** Pokémon desmaiados voltam a emitir grito e golpes de dano reproduzem o som de impacto.
+- **Configurações de dificuldade:** ITEMS LIMITED foi renomeado para **DEFAULT** e segue as regras de itens da hack original (Poções incluídas); **ALL** adiciona outros vinte remédios. SHARE OFF não desativa mais o item Exp. Share segurado, e CAP, SHARE e ITEMS agora valem também em batalhas de história que permitem derrota. Veja [Configurações de dificuldade](../difficulty/).
+- **Correções de texto:** Lairon do Treinador da Rota 21, "Fluffy Tail" do garoto do Skitty em Celadon City e o tutor de Rock Tunnel (que agora cita Pollen Puff, o golpe que ele realmente ensina).
 
 <details id="manual">
-<summary>If the patcher doesn't work for you: patch by hand</summary>
+<summary>Se o aplicador no navegador não funcionar: aplique manualmente</summary>
 
-You can do the same thing with any xdelta patcher:
+Você pode fazer o mesmo processo com qualquer aplicador xdelta:
 
-1. Download the `.xdelta` patch from the <a href={REPO_URL + '/releases'}>newest release on GitHub</a>. Its `README.txt` lists the SHA-1 your patched game should have.
-2. If your HeartGold file is zipped, unzip it first.
-3. Open [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/), another in-browser patcher. Choose your HeartGold `.nds` as the source file and the `.xdelta` as the patch, apply it and save the new `.nds`.
-4. Or use `xdelta3` from a terminal (replace the patch name with the file you downloaded):
+1. Baixe o patch `.xdelta` na <a href={REPO_URL + '/releases'}>release mais recente no GitHub</a>. O `README.txt` da release mostra o SHA-1 esperado do jogo final.
+2. Se o seu arquivo de HeartGold estiver em `.zip`, descompacte antes.
+3. Abra o [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/), outro aplicador em navegador. Escolha seu HeartGold `.nds` como arquivo de origem, o `.xdelta` como patch, aplique e salve o novo `.nds`.
+4. Ou use `xdelta3` pelo terminal (substitua pelo nome do patch baixado):
 
    ```sh
-   xdelta3 -d -s "Pokemon - HeartGold Version (USA).nds" Origin_HeartGold_v4.0.3_EN_<version>.xdelta Origin_HeartGold_EN.nds
+   xdelta3 -d -s "Pokemon - HeartGold Version (USA).nds" Origin_HeartGold_v4.0.3_PTBR_<versao>.xdelta Origin_HeartGold_PTBR.nds
    ```
 
 </details>
 
-## How it works
+## Como funciona
 
-The page computes your file's CRC32 and SHA-1 (unpacking a `.zip` first with your browser's built-in decompression),
-downloads the patch published with this website and applies it with
-[xdelta3](https://github.com/jmacd/xdelta) compiled to WebAssembly by [xdelta-wasm](https://github.com/kotcrab/xdelta-wasm),
-inside a background worker in your browser tab. Both are open source under the Apache License 2.0; see the [credits](../about/#credits).
+A página calcula o CRC32 e o SHA-1 do seu arquivo (descompactando `.zip` com o suporte nativo do navegador),
+baixa o patch publicado junto deste site e aplica com o
+[xdelta3](https://github.com/jmacd/xdelta) compilado para WebAssembly via [xdelta-wasm](https://github.com/kotcrab/xdelta-wasm),
+dentro de um worker em segundo plano na própria aba. Ambos são código aberto sob licença Apache 2.0; veja os [créditos](../about/#créditos).

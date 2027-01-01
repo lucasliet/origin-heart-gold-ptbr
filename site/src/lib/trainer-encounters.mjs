@@ -45,13 +45,13 @@ export function trainerMainIds(profiles) {
 }
 
 export function inactiveEncounter(place) {
-  return place.conds.length > 0 && place.conds.every(c => c.startsWith('never '));
+  return place.conds.length > 0 && place.conds.every(c => c.startsWith('never ') || c.startsWith('nunca '));
 }
 
 export function teamLevelRange(t) {
   const levels = t.team.map(m => m.level);
   const min = Math.min(...levels), max = Math.max(...levels);
-  return min === max ? `Lv. ${min}` : `Lv. ${min}–${max}`;
+  return min === max ? `Nv. ${min}` : `Nv. ${min}-${max}`;
 }
 
 export function buildTrainerProfiles(trainers) {
@@ -69,9 +69,9 @@ export function buildTrainerProfiles(trainers) {
       return places.map(place => ({ team: t, number: index + 1, place }));
     }).sort((a, b) => (a.place.map ?? '').localeCompare(b.place.map ?? '') || a.number - b.number);
     const label = key.startsWith('character:') ? key.slice('character:'.length) :
-      `${teams[0].cls} ${teams[0].name}`.trim() || 'Unnamed trainer';
+      `${teams[0].cls} ${teams[0].name}`.trim() || 'Treinador sem nome';
     const profile = { id: Math.min(...teams.map(t => t.id)), label, teams,
-      note: key === 'character:Molly' ? 'Includes Molly’s dream-world clones. Some teams use the battle name Mei, shown below.' : null,
+      note: key === 'character:Molly' ? 'Inclui os clones de Molly no mundo dos sonhos. Algumas equipes usam o nome de batalha Mei, mostrado abaixo.' : null,
       encounters: encounters.filter(e => !inactiveEncounter(e.place)),
       inactive: encounters.filter(e => inactiveEncounter(e.place)),
       unconfirmed: teams.filter(t => !t.places.length) };

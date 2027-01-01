@@ -14,12 +14,12 @@ const first = `${base}guide/${entry.default}/`;
 const canonical = new URL(first, Astro.site).href;
 ---
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta name="robots" content="noindex" />
     <link rel="canonical" href={canonical} />
-    <title>Guide moved</title>
+    <title>O guia foi movido</title>
     <noscript><meta http-equiv="refresh" content={`0; url=${first}`} /></noscript>
     <script is:inline define:vars={{ entry, base }}>
       const hash = decodeURIComponent(location.hash.slice(1));
@@ -28,6 +28,6 @@ const canonical = new URL(first, Astro.site).href;
     </script>
   </head>
   <body>
-    <p>The quest guide is now split into chapters. <a href={first}>Continue to the guide</a>.</p>
+    <p>O guia de missões agora está dividido em capítulos. <a href={first}>Continuar para o guia</a>.</p>
   </body>
 </html>

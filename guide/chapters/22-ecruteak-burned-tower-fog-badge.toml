@@ -1,62 +1,62 @@
 id = "ch22-ecruteak-burned-tower-fog-badge"
 order = 22
-title = "Chapter 22: Ecruteak City, the Burned Tower and the Fog Badge"
-summary = "The Marauder at the Burned Tower, the Bell Tower gate quiz, Morty's Ghost Gym and Ecruteak's small errands."
+title = "Capítulo 22: Ecruteak City, a Burned Tower e a Insígnia da Névoa"
+summary = "O Marauder na Burned Tower, o quiz do portão da Bell Tower, o Ginásio Fantasma de Morty e as pequenas tarefas de Ecruteak."
 kind = "story"
 hidden_items = ["Ecruteak City", "Burned Tower", "Bellchime Trail"]
 intro = """
-Ecruteak City is a quiet old town with a Dance Theater, the Burned Tower in the north-west and the Bell Tower behind a gatehouse in the north. Team Rocket turns up here too: a man in a red cape, the **Marauder**, is about to smash the Sealing Mirror in the Burned Tower, and he will only listen to **Morty**, who is away at the Bell Tower.
+Ecruteak City é uma cidade antiga e tranquila com um Teatro de Dança, a Burned Tower no noroeste e a Bell Tower atrás de um portão ao norte. A Equipe Rocket aparece aqui também: um homem de capa vermelha, o **Marauder**, está prestes a quebrar o Sealing Mirror na Burned Tower, e ele só vai ouvir **Morty**, que está na Bell Tower.
 
-**Main quest in this chapter:** stop the Marauder in the Burned Tower basement, pass the Bell Tower gate quiz to reach Morty, fight the Marauder and Maxie in the Burned Tower, then win the **Fog Badge** from Morty (Chapter 23 starts at the road west to Olivine).
+**Missão principal neste capítulo:** deter o Marauder no subsolo da Burned Tower, passar pelo quiz do portão da Bell Tower para chegar a Morty, enfrentar o Marauder e Maxie na Burned Tower e conquistar a **Insígnia da Névoa** com Morty (o Capítulo 23 começa na estrada oeste para Olivine).
 
-**Before the Rising Badge** (Chapter 27): Sakura's Water Stone request in the Dance Theater. **Before the Route 39 scene with Gold** (next chapter): Gold's training battles in the Pokémon Center.
+**Antes da Insígnia da Ascensão** (Capítulo 27): o pedido de Water Stone de Sakura no Teatro de Dança. **Antes da cena da Rota 39 com Gold** (próximo capítulo): as batalhas de treino de Gold no Centro Pokémon.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**The Burned Tower and the Bell Tower gate.** In the Burned Tower basement the Marauder is at the Sealing Mirror: pick the option that stops him. He says he will only listen to Morty. Go to the Bell Tower gatehouse in the north of town and tell the guard **"I'm the Champion. I need Morty."** Then answer his six questions, all in one go (a wrong answer starts you over). Walk up Bellchime Trail to Morty and Eusine, then go back to the Burned Tower: Gold and Silver wait at the entrance, and in the basement the Marauder breaks the seal and Team Rocket attacks. You fight the **Marauder and Maxie** together in a Double Battle on your own.
+**A Burned Tower e o portão da Bell Tower.** No subsolo da Burned Tower, o Marauder está junto ao Sealing Mirror: escolha a opção para detê-lo. Ele diz que só vai ouvir Morty. Vá ao portão da Bell Tower no norte da cidade e diga ao guarda **"Sou o Campeão. Preciso do Morty."** Depois responda às seis perguntas dele, todas de uma vez (uma resposta errada faz você recomeçar). Suba por Bellchime Trail até Morty e Eusine, depois volte à Burned Tower: Gold e Silver esperam na entrada, e no subsolo o Marauder quebra o selo e a Equipe Rocket ataca. Você enfrenta **Marauder e Maxie** juntos em uma Batalha em Dupla sozinho.
 """
 unlocks = ["q-0280"]
-evidence = "guide/10 q-0280 (script file 23: script 5 L3965-L5402 sets 0x4098 = 4; script 4 sets 6; script 1 L1482 trainers 800 + 822, L3517 sets 7 and flag 462 which opens the Gym; file 22 script 7 sets 5; file 922 script 1 flag 457). Starts after Silver's scene on Route 37 (guide/10 q-0280)."
+evidence = "guide/10 q-0280 (arquivo de script 23: script 5 L3965-L5402 define 0x4098 = 4; script 4 define 6; script 1 L1482 treinadores 800 + 822, L3517 define 7 e flag 462 que abre o Ginásio; arquivo 22 script 7 define 5; arquivo 922 script 1 flag 457). Começa após a cena de Silver na Rota 37 (guide/10 q-0280)."
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**What the Burned Tower story opens in Ecruteak.** Morty's Gym is open now, and **Gold** appears at the left of the Pokémon Center entrance for a series of training battles (three in a row, 12 Soda Pop in the end). The Bell Tower gatehouse guard now teaches **Aura Sphere**. Around town:
+**O que a história da Burned Tower abre em Ecruteak.** O Ginásio de Morty abre agora, e **Gold** aparece à esquerda da entrada do Centro Pokémon para uma série de batalhas de treino (três seguidas, 12 Soda Pop no fim). O guarda do portão da Bell Tower passa a ensinar **Aura Sphere**. Pela cidade:
 
-- Two kids argue about the strongest legendary beast (one answer per game).
-- A girl at the west end wants to see a Pokémon as stunning as Ho-Oh (Shed Shell).
-- An old man on the east side asks five lantern riddles (2 Power Bands).
-- The wheelchair-bound writer in the house east of the Pokémon Center is waiting for her Pidgey; if you carried the letter from Route 35, she rewards your stories (Wise Glasses).
-- The boy with a Shellos in the right-hand of the two houses below the Burned Tower (a one-time choice).
-- **Sakura**, the Kimono Girl at the right end of the row in the Dance Theater, wants a **Water Stone** for a Spell Tag.
-- Route 37 and the rest of town have small extras (Sunny the Sunday sibling, the S.S. Anne fan, the Eruption tutor and more).
+- Duas crianças discutem qual é a fera lendária mais forte (uma resposta por jogo).
+- Uma garota na ponta oeste quer ver um Pokémon tão deslumbrante quanto Ho-Oh (Shed Shell).
+- Um senhor no lado leste faz cinco charadas de lanterna (2 Power Bands).
+- A escritora cadeirante na casa a leste do Centro Pokémon espera pelo seu Pidgey; se você trouxe a carta da Rota 35, ela recompensa suas histórias (Wise Glasses).
+- O garoto com um Shellos na casa da direita entre as duas abaixo da Burned Tower (uma escolha única).
+- **Sakura**, a Garota Kimono na ponta direita da fila no Teatro de Dança, quer uma **Water Stone** em troca de uma Spell Tag.
+- A Rota 37 e o resto da cidade têm pequenos extras (Sunny o irmão do domingo, o fã do S.S. Anne, o tutor de Eruption e mais).
 """
 unlocks = ["q-0285", "q-0282", "q-0283", "q-0284", "q-0289", "q-0287", "q-0286", "q-0293"]
-evidence = "guide/10 q-0285 ('after the Burned Tower chapter'; Gold leaves when the Route 39 scene plays), q-0282, q-0283, q-0284, q-0286 (hand over a Water Stone; skipped once you hold the Rising Badge), q-0287 (NOCLOSE q-0287: a one-time choice, nothing later closes it), q-0289 (needs the Pidgey letter from q-0271), q-0293 (Aura Sphere tutor after the Burned Tower battle). Gym opens with var 0x4098 = 7 and flag 462 (file 23 script 1, @3517)."
+evidence = "guide/10 q-0285 ('depois do capítulo da Burned Tower'; Gold vai embora quando a cena da Rota 39 acontece), q-0282, q-0283, q-0284, q-0286 (entregue uma Water Stone; pulado quando você já tem a Insígnia da Ascensão), q-0287 (NOCLOSE q-0287: uma escolha única, nada posterior a encerra), q-0289 (exige a carta do Pidgey de q-0271), q-0293 (tutor de Aura Sphere após a batalha da Burned Tower). Ginásio abre com var 0x4098 = 7 e flag 462 (arquivo 23 script 1, @3517)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Morty's Ghost Gym.** Morty only battles a **full party of six**, and the game checks each Pokémon against a fixed list of Psychic and Ghost species, not their actual types. It is a **Double Battle** and he sends out his six two at a time. Win for the **Fog Badge** and TM30 Shadow Ball. **Get the Fog Badge before the League HQ's round 4:** after Ho-Oh is stolen at the Bell Tower Morty will not battle you until your final Hall of Fame entry.
+**O Ginásio Fantasma de Morty.** Morty só enfrenta uma **equipe completa de seis**, e o jogo confere cada Pokémon contra uma lista fixa de espécies Psíquicas e Fantasmas, não seus tipos reais. É uma **Batalha em Dupla** e ele manda os seis de dois em dois. Vença para ganhar a **Insígnia da Névoa** e a TM30 Shadow Ball. **Pegue a Insígnia da Névoa antes da 4ª rodada do Quartel-General da Liga:** depois que Ho-Oh é roubado na Bell Tower, Morty não batalha com você até sua entrada final no Hall da Fama.
 """
 unlocks = ["q-0281"]
-evidence = "guide/10 q-0281 (script file 918 script 2: party-size and species checks, TrainerBattle 31; the Gym refusals in two windows of the League HQ investigation are in its Notes). The story does not check for the Fog Badge on Routes 38 and 39 (no script test of 0x4098 on those routes; the Route 39 Gold scene triggers on var 0x4098 = 7)."
+evidence = "guide/10 q-0281 (arquivo de script 918 script 2: verificações de tamanho da equipe e espécies, TrainerBattle 31; as recusas do Ginásio em duas janelas da investigação do QG da Liga estão nas Observações). A história não verifica a Insígnia da Névoa nas Rotas 38 e 39 (nenhum teste de script de 0x4098 nessas rotas; a cena de Gold na Rota 39 dispara em var 0x4098 = 7)."
 
 [[quests]]
 id = "q-0280"
 
 [[quests]]
 id = "q-0281"
-available_note = "Needs a full party of six accepted Pokémon. Morty also refuses in two windows of the League HQ investigation: do it before round 4."
+available_note = "Exige uma equipe completa de seis Pokémon aceitos. Morty também recusa em duas janelas da investigação do Quartel-General da Liga: faça antes da 4ª rodada."
 
 [[quests]]
 id = "q-0282"
-available_note = "One answer per game."
+available_note = "Uma resposta por jogo."
 
 [[quests]]
 id = "q-0283"
@@ -67,23 +67,23 @@ id = "q-0284"
 [[quests]]
 id = "q-0285"
 missable = true
-available_note = "Gold leaves the Pokémon Center for good when the scene with Gold and Crystal on Route 39 plays."
+available_note = "Gold deixa o Centro Pokémon para sempre quando a cena com Gold e Crystal na Rota 39 acontece."
 
 [[quests]]
 id = "q-0286"
 missable = true
-available_note = "Needs a Water Stone. Once you hold the Rising Badge Sakura no longer makes the request."
+available_note = "Exige uma Water Stone. Depois que você tiver a Insígnia da Ascensão, Sakura não faz mais o pedido."
 
 [[quests]]
 id = "q-0287"
 missable = true
-available_note = "A one-time choice: only 'Then give it to me' gets the Shellos."
+available_note = "Escolha única: apenas 'Então dê para mim' garante o Shellos."
 
 [[quests]]
 id = "q-0289"
 needs = ["q-0271"]
-available_note = "Needs the letter from the hungry Pidgey on Route 35."
+available_note = "Exige a carta do Pidgey faminto na Rota 35."
 
 [[quests]]
 id = "q-0293"
-available_note = "A mixed entry. The S.S. Anne fan and the Eruption tutor only exist if the ship was saved; the Kimono Girls' dance rehearsal needs Koume's Ilex Forest story."
+available_note = "Um tópico misto. O fã do S.S. Anne e o tutor de Eruption só existem se o navio foi salvo; o ensaio de dança das Garotas Kimono exige a história de Koume em Ilex Forest."

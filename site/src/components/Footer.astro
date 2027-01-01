@@ -10,25 +10,25 @@ const issue = `${REPO_URL}/issues/new?template=guide-problem.yml&page=${encodeUR
 const edit = source ? `${REPO_URL}/edit/main/${source}` : undefined;
 ---
 <div class="page-help">
-	<a href={issue} rel="noopener">Report a problem with this page</a>
-	{edit && <a href={edit} rel="noopener">Suggest an edit</a>}
-	<a href={`${REPO_URL}/issues/new?template=screenshot.yml&page=${encodeURIComponent(page)}`} rel="noopener">Send a screenshot</a>
-	<a href="https://github.com/PokeAPI/sprites">Pokémon artwork: PokéAPI</a>
+	<a href={issue} rel="noopener">Relatar um problema nesta página</a>
+	{edit && <a href={edit} rel="noopener">Sugerir edição</a>}
+	<a href={`${REPO_URL}/issues/new?template=screenshot.yml&page=${encodeURIComponent(page)}`} rel="noopener">Enviar captura de tela</a>
+	<a href="https://github.com/PokeAPI/sprites">Artes de Pokémon: PokéAPI</a>
 </div>
 <Default {...Astro.props}><slot /></Default>
 <p class="official">{OFFICIAL_LINE}</p>
-<nav class="official-links" aria-label="Project links">
-	<a href={RELEASES_URL} rel="noopener">GitHub releases</a>
+<nav class="official-links" aria-label="Links do projeto">
+	<a href={RELEASES_URL} rel="noopener">Lançamentos no GitHub</a>
 	<a href={REPO_URL} rel="noopener">GitHub</a>
 	<a href={DISCORD_URL} rel="noopener">Discord</a>
-	<a href={`${import.meta.env.BASE_URL}changelog/`}>Changelog and contributors</a>
-	<a href={`${import.meta.env.BASE_URL}about/#credits`}>Credits</a>
+	<a href={`${import.meta.env.BASE_URL}changelog/`}>Histórico de versões e colaboradores</a>
+	<a href={`${import.meta.env.BASE_URL}about/#credits`}>Créditos</a>
 </nav>
 <p class="disclaimer">
-	A free, non-commercial fan project. Not affiliated with or endorsed by Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.
+	Um projeto gratuito de fãs, sem fins comerciais. Sem vínculo ou endosso da Nintendo, Creatures Inc., GAME FREAK inc. ou The Pokémon Company.
 </p>
 <p class="disclaimer licence">
-	© 2026 Origin HeartGold English translation team. Guide text: all rights reserved — see <a href={`${import.meta.env.BASE_URL}about/#licence`}>licence</a>.
+	© 2026 Projeto de tradução PT-BR de Origin HeartGold. Textos do guia: todos os direitos reservados — veja a <a href={`${import.meta.env.BASE_URL}about/#licence`}>licença</a>.
 </p>
 <style>
 	.official { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); margin-top: 1.5rem; font-weight: 600; }

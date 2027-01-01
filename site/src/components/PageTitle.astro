@@ -11,7 +11,7 @@ const showArt = section && path.length === 1 && path[0] !== 'trainers';
 ---
 <div class="guide-page-heading">
   <div>
-    <nav class="page-breadcrumb" aria-label="Breadcrumb"><ol>{crumbs.map((c, i) => i === crumbs.length - 1
+    <nav class="page-breadcrumb" aria-label="Caminho de navegação"><ol>{crumbs.map((c, i) => i === crumbs.length - 1
       ? <li><span aria-current="page">{c.name}</span></li>
       : <li><a href={c.href}>{c.name}</a><span class="sep" aria-hidden="true">/</span></li>)}</ol></nav>
     <Default {...Astro.props} />

@@ -1,75 +1,75 @@
 id = "ch11-saffron-takeover-marsh-badge"
 order = 11
-title = "Chapter 11: Pokémon Tower, the Saffron Takeover and the Marsh Badge"
-summary = "Make Sabrina laugh in Pokémon Tower, take back Saffron City from Team Rocket and win the Marsh Badge."
+title = "Capítulo 11: Pokémon Tower, a Invasão de Saffron e a Insígnia do Pântano"
+summary = "Faça a Sabrina rir na Pokémon Tower, retome Saffron City da Equipe Rocket e conquiste a Insígnia do Pântano."
 kind = "story"
 intro = """
-Everything is lined up for Sabrina's trial: you did her willpower test in the Saffron Gym (Chapter 8), you have the Volcano Badge and you saw Mewtwo break out in the Detrick lab (Chapter 10). If any of those is missing, Sabrina in Pokémon Tower sends you away.
+Tudo está alinhado para o desafio da Sabrina: você fez o teste de força de vontade no Ginásio de Saffron (Capítulo 8), tem a Insígnia do Vulcão e viu Mewtwo fugir no laboratório Detrick (Capítulo 10). Se faltar qualquer um deles, Sabrina na Pokémon Tower manda você embora.
 
-**Main quest in this chapter:** make Sabrina laugh in Pokémon Tower (the call that ends the scene tells you Team Rocket has taken Saffron City), get into the sealed city through Sabrina's pocket dimension, fight through Silph Co. to the Rocket Boss, and then battle Sabrina for the **Marsh Badge** (Fly).
+**Missão principal neste capítulo:** faça a Sabrina rir na Pokémon Tower (a ligação que encerra a cena avisa que a Equipe Rocket tomou Saffron City), entre na cidade selada pela dimensão de bolso da Sabrina, abra caminho pela Silph Co. até o Chefe da Equipe Rocket e depois enfrente Sabrina pela **Insígnia do Pântano** (Fly).
 
-**Before you go to the tower, finish these, because the takeover closes them for good:** the Route 5 shelter raid, the Cerulean burglary case (if you have not beaten the Route 24 grunt), the Route 11 Swablu, the Route 9 Squirtle Squad (Pikachu starters), the Fuchsia Battle Marathon and its White Flute, Cynthia's and Steven's battles in Fuchsia and Goh at the Tropius display. The employee's Lapras and Grandma's treats for Shota end later in this chapter.
+**Antes de ir à torre, termine isto, pois a invasão fecha tudo para sempre:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean (se você ainda não derrotou o recruta da Rota 24), o Swablu da Rota 11, o Esquadrão Squirtle da Rota 9 (iniciais de Pikachu), a Maratona de Batalhas de Fuchsia e sua White Flute, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. O Lapras do funcionário e os doces da Vovó para Shota terminam mais tarde neste capítulo.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Pokémon Tower, Sabrina's laughing test.** Sabrina waits on the tower's upper floors, with her Alakazam. Accept her willpower training ("Make me laugh"). Her menu starts with only "Tell a joke"; each ghost Pokémon in the tower (a Gastly, a Haunter and a Gengar) gives you one more idea once Sabrina has set the task. Try all four options once each. After the fourth, you say you will not give up and she laughs.
+**Pokémon Tower, o teste do riso da Sabrina.** Sabrina espera nos andares superiores da torre, com seu Alakazam. Aceite o treinamento de força de vontade dela ("Faça-me rir"). O menu dela começa apenas com "Contar uma piada"; cada Pokémon fantasma na torre (um Gastly, um Haunter e um Gengar) dá mais uma ideia depois que Sabrina passa a tarefa. Experimente todas as quatro opções uma vez cada. Depois da quarta, você diz que não vai desistir e ela ri.
 """
 unlocks = ["q-0065"]
-evidence = "guide/03 q-0065 (script file 17 scripts 23, 26, 28, 29; task flag 1504; options 1505-1508; Volcano Badge check at L1383; var 0x40AF != 0 at L3237 or 'deep in her training'). Tower Sabrina's hide flag 1100 is cleared by the Gym scene (830 @927) and set again by the takeover (17 @11987). Ghosts' hide flag 1570 is cleared in the president's office (795)."
+evidence = "guide/03 q-0065 (arquivo de script 17 scripts 23, 26, 28, 29; flag de tarefa 1504; opções 1505-1508; checagem da Insígnia do Vulcão em L1383; var 0x40AF != 0 em L3237 ou 'profundamente concentrada no treino'). A flag de ocultação 1100 da Sabrina da torre é limpa pela cena do Ginásio (830 @927) e definida de novo pela invasão (17 @11987). A flag de ocultação 1570 dos fantasmas é limpa no escritório do presidente (795)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**The call: Team Rocket has taken over Saffron City.** The moment Sabrina laughs, the Saffron takeover starts. **This closes for good everything you have not done yet from this list:** the Route 5 shelter raid, the Cerulean burglary case, the Route 11 Swablu, the Squirtle Squad on Route 9, the Fuchsia Battle Marathon and the White Flute, Cynthia's and Steven's Fuchsia battles, and Goh at the Tropius display. The Saffron townsfolk and shops are gone until the city is freed, and Koga is away from the Fuchsia Gym.
+**A ligação: a Equipe Rocket invadiu Saffron City.** No instante em que Sabrina ri, a invasão de Saffron começa. **Isto fecha para sempre tudo o que você ainda não fez desta lista:** a invasão ao abrigo da Rota 5, o caso do roubo de Cerulean, o Swablu da Rota 11, o Esquadrão Squirtle na Rota 9, a Maratona de Batalhas de Fuchsia e a White Flute, as batalhas contra Cynthia e Steven em Fuchsia e Goh na exibição de Tropius. Os moradores e as lojas de Saffron somem até a cidade ser libertada, e Koga fica fora do Ginásio de Fuchsia.
 """
 unlocks = ["q-0110"]
 closes = ["q-0033", "q-0035", "q-0054", "q-0056", "q-0089", "q-0090", "q-0093", "q-0094"]
-evidence = "script file 17 L11987-L12610 (the end of the tower scene): SetFlag 1100/1511 (Saffron townsfolk hidden, landmarks of zone 59), SetFlag 1683 (Goh), 1207 (Cynthia and Steven in Fuchsia), 755 (Koga), 1226; L12442-L12551 closes the Squirtle Squad (flag 1094) and L12563-L12586 cancels the marathon (var 0x40db = 2). Hide-flag matches checked in the zone listings (landmarks): zone 56 Goh 1683, Cynthia and Steven 1207, zone 480 Koga 755. The Route 5 raid, burglary case and Swablu closes are from guide/02 q-0033, q-0035 and guide/03 q-0054, q-0056; the burglary case only closes if the Route 24 grunt is not beaten yet. Re-checked by agent 3 (2026-10-13) against file 17 L11987-L12610: all eight closes hold. q-0033 and q-0054: L12165 tests var 0x40be (16542) = 1; if the raid never ran it clears flags 305/1045 and sets 1043/1037/1038 (Pokemon gone, Swablu return impossible); a finished raid is left alone. q-0035: SetFlag 1033 @12115 hides the Route 24 grunt (zone 28 object 6 is hidden by 1033). q-0056: SetFlag 1094/1098 @12539-@12543 (Route 9 file 190 tests 1094 first). q-0089: SetFlag 1683 @12119; q-0090: SetFlag 1207 @12127 (cleared again only by the Soul Badge scene, file 806 @1981); q-0093/q-0094: var 0x40db (16603) 0 to 2 @12563-@12580 (stays 1 if the marathon was already finished)."
+evidence = "arquivo de script 17 L11987-L12610 (final da cena da torre): SetFlag 1100/1511 (moradores de Saffron ocultos, marcos da zona 59), SetFlag 1683 (Goh), 1207 (Cynthia e Steven em Fuchsia), 755 (Koga), 1226; L12442-L12551 fecha o Esquadrão Squirtle (flag 1094) e L12563-L12586 cancela a maratona (var 0x40db = 2). Correspondência das flags de ocultação verificada nas listagens de zona (marcos): zona 56 Goh 1683, Cynthia e Steven 1207, zona 480 Koga 755. Os fechamentos do abrigo da Rota 5, caso do roubo e Swablu vêm de guide/02 q-0033, q-0035 e guide/03 q-0054, q-0056; o caso do roubo só fecha se o recruta da Rota 24 ainda não tiver sido derrotado. Reverificado pelo agente 3 (2026-10-13) contra arquivo 17 L11987-L12610: todos os oito fechamentos se mantêm. q-0033 e q-0054: L12165 testa var 0x40be (16542) = 1; se a invasão nunca rodou, limpa flags 305/1045 e define 1043/1037/1038 (Pokémon sumiram, devolução do Swablu impossível); uma invasão concluída não é alterada. q-0035: SetFlag 1033 @12115 oculta o recruta da Rota 24 (zona 28 objeto 6 é ocultado por 1033). q-0056: SetFlag 1094/1098 @12539-@12543 (Rota 9 arquivo 190 testa 1094 primeiro). q-0089: SetFlag 1683 @12119; q-0090: SetFlag 1207 @12127 (limpa novamente apenas pela cena da Insígnia da Alma, arquivo 806 @1981); q-0093/q-0094: var 0x40db (16603) 0 para 2 @12563-@12580 (permanece 1 se a maratona já tivesse terminado)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Getting into Saffron.** An invisible barrier seals all four gates. At the Route 8 gate (the Lavender side) Sabrina, Agatha and your friend explain it and send you to check the other three gates: talk to at least one **person** (not a Pokémon) at the north, south and west gates. Then go back to Sabrina and say Yes: she sends you through her pocket dimension. Inside, the caretaker in the house in the south-east gives you the **Sub. Doll** and sends you into the occupied Saffron Gym. Blue joins you there and you fight off the Rockets together; he suggests sneaking into Silph Co.
+**Entrando em Saffron.** Uma barreira invisível sela todos os quatro portões. No portão da Rota 8 (lado de Lavender) Sabrina, Agatha e seu amigo explicam a situação e mandam você checar os outros três portões: fale com pelo menos uma **pessoa** (não um Pokémon) nos portões norte, sul e oeste. Depois volte até Sabrina e diga Sim: ela envia você pela dimensão de bolso dela. Lá dentro, a guardiã na casa do sudeste entrega a **Sub. Doll** e manda você para dentro do Ginásio de Saffron ocupado. Blue se junta a você lá e vocês expulsam os Rockets juntos; ele sugere infiltrar-se na Silph Co.
 """
 unlocks = ["q-0111"]
-evidence = "guide/04 q-0111 (script file 188 script 16, L618-L2723; gate flags 1494-1496 cleared by talking to people: files 179, 184, 186; Warp 405; Blue's scene in message bank 524 lines 20-44, played in the emulator by the earlier author)."
+evidence = "guide/04 q-0111 (arquivo de script 188 script 16, L618-L2723; flags de portão 1494-1496 limpas ao falar com pessoas: arquivos 179, 184, 186; Warp 405; cena do Blue no banco de mensagens 524 linhas 20-44, jogada no emulador pelo autor anterior)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Silph Co.** Use the elevator to Rotom's Room (guarded by four Grunts and Executive Lawrence, who is Lv. 73-74: bring a healthy team). A glowing floor panel in the south-east corner leads to the hostages' floor. There, after Jessie, James and the Maxie fight, the employee in the hostages' room offers you a **Lv. 70 Lapras**: take it before you go up, because **the hostages leave when the Rocket Boss battle ends**. Outside the Hunyuan Dojo, a Rocket Grunt is bothering Master Ma (optional).
+**Silph Co.** Use o elevador até a Rotom's Room (vigiada por quatro Recrutas e pelo Executivo Lawrence, que está no Nv. 73-74: leve uma equipe saudável). Um painel brilhante no chão no canto sudeste leva ao andar dos reféns. Lá, após Jessie, James e a luta contra Maxie, o funcionário na sala dos reféns oferece um **Lapras Nv. 70**: pegue-o antes de subir, porque **os reféns vão embora quando a batalha contra o Chefe da Equipe Rocket termina**. Do lado de fora do Dojo Hunyuan, um Recruta Rocket está importunando Mestre Ma (opcional).
 """
 unlocks = ["q-0119", "q-0109", "q-0118"]
-evidence = "guide/05 q-0119 (script file 835 scripts 2-8, takeover objects hidden by flag 1208), guide/04 q-0109 (755 script 28 L3176; hostages hidden by flag 1208, set at 834 @5066/@5207), guide/05 q-0118 (824 scripts 37, 38). Rotom's Room is also open before the takeover (flag 1208 hides only the takeover objects); it is placed here because its floor panel is the way onward."
+evidence = "guide/05 q-0119 (arquivo de script 835 scripts 2-8, objetos da invasão ocultados pela flag 1208), guide/04 q-0109 (755 script 28 L3176; reféns ocultados pela flag 1208, definida em 834 @5066/@5207), guide/05 q-0118 (824 scripts 37, 38). A Rotom's Room também fica aberta antes da invasão (flag 1208 oculta apenas os objetos da invasão); ela está colocada aqui porque o painel no chão dela é o caminho para seguir adiante."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**The president's office.** Beat Ariana at the top of Silph Co. to reach the office, where the Rocket Boss presses the president to join Team Rocket. Choose how to act (it changes only a few lines), watch your Sub. Doll take the blow, then battle the **Rocket Boss** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, all Lv. 100). **Losing does not white you out and the story goes on either way.** You wake up in the Pokémon Center and Lance gives you a Vs. Recorder: **Saffron is freed**, the hostages are gone and Grandma's treats errand in Celadon is over.
+**O escritório do presidente.** Derrote Ariana no topo da Silph Co. para chegar ao escritório, onde o Chefe da Equipe Rocket pressiona o presidente para se juntar à Equipe Rocket. Escolha como agir (muda apenas algumas falas), veja sua Sub. Doll absorver o golpe e enfrente o **Chefe da Equipe Rocket** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, todos Nv. 100). **Perder não faz você desmaiar e a história continua de qualquer jeito.** Você acorda no Centro Pokémon e Lance entrega um Vs. Recorder: **Saffron está libertada**, os reféns foram embora e o recado dos doces da Vovó em Celadon acabou.
 """
 unlocks = ["q-0112"]
 closes = ["q-0109", "q-0078"]
-evidence = "guide/04 q-0112 (script file 834 script 30 Ariana L1401, choice L3400/L3756, battle L4755, Vs. Recorder L5641, end flags L5948-L6010; liberation sets 0x40cf = 5 @5994, which closes Grandma's errand, and clears Koga's hide flag 755 @5968)."
+evidence = "guide/04 q-0112 (arquivo de script 834 script 30 Ariana L1401, escolha L3400/L3756, batalha L4755, Vs. Recorder L5641, flags finais L5948-L6010; libertação define 0x40cf = 5 @5994, que fecha o recado da Vovó, e limpa a flag de ocultação 755 do Koga @5968)."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**The Marsh Badge.** With Saffron free again, battle **Sabrina** in her Gym for the **Marsh Badge**, which lets your Pokémon use Fly outside battle. She registers her number and tells you to visit the **Alto Mare Islands**, where Granny Mae has mastered ultimate moves: **the Vermilion harbor has reopened**, so take your S.S. Ticket there. The Marsh Badge also unlocks two strong optional Trainers: Veteran Dawn on Route 9 now, and Ace Trainer Marisa on Route 11 once a later story scene in Johto has played. Koga is back in Fuchsia for anything left in that town.
+**A Insígnia do Pântano.** Com Saffron livre novamente, enfrente **Sabrina** no Ginásio dela pela **Insígnia do Pântano**, que permite aos seus Pokémon usar Fly fora de batalha. Ela registra o número dela e manda você visitar as **Ilhas Alto Mare**, onde a Vovó Mae domina golpes supremos: **o porto de Vermilion reabriu**, então leve seu S.S. Ticket até lá. A Insígnia do Pântano também libera dois Treinadores opcionais fortes: Veteran Dawn na Rota 9 agora, e Ace Trainer Marisa na Rota 11 assim que uma cena posterior da história em Johto tiver acontecido. Koga voltou a Fuchsia para o que tiver restado naquela cidade.
 """
-evidence = "script file 826 (script 1: Marsh Badge only once flag 1166 (Saffron freed) is set, GiveBadge 4 @165; script 3 @830-@1013: Sabrina's number, 'The harbor in Vermilion City is open again. Take your S.S. Ticket there', clears the harbor and island flags 1494-1508/2013-2019, sets 0x4097 = 2); guide/03 q-0066 (Route 9 Dawn: CheckBadge 4; Route 11 Marisa: CheckBadge 4 and flag 759)."
+evidence = "arquivo de script 826 (script 1: Insígnia do Pântano apenas depois que flag 1166 (Saffron libertada) está definida, GiveBadge 4 @165; script 3 @830-@1013: número da Sabrina, 'O porto em Vermilion City está aberto de novo. Leve seu S.S. Ticket até lá', limpa as flags do porto e das ilhas 1494-1508/2013-2019, define 0x4097 = 2); guide/03 q-0066 (Rota 9 Dawn: CheckBadge 4; Rota 11 Marisa: CheckBadge 4 e flag 759)."
 
 [[quests]]
 id = "q-0065"
 needs = ["q-0113", "q-0124"]
-available_note = "Needs the Volcano Badge, the Saffron Gym test (Chapter 8) and the Detrick lab scene (Chapter 10)."
+available_note = "Exige a Insígnia do Vulcão, o teste do Ginásio de Saffron (Capítulo 8) e a cena do laboratório Detrick (Capítulo 10)."
 
 [[quests]]
 id = "q-0110"
@@ -81,14 +81,14 @@ needs = ["q-0065"]
 
 [[quests]]
 id = "q-0119"
-available_note = "You need a Rotom in your party. The room is repeatable and free; before the takeover it is a quiet server room."
+available_note = "Você precisa de um Rotom na equipe. A sala é repetível e gratuita; antes da invasão é uma sala de servidores tranquila."
 
 [[quests]]
 id = "q-0109"
 missable = true
 needs = ["q-0111"]
-available_note = "Take it before the Rocket Boss battle: the hostages leave afterwards."
-level_note = "The Lapras is Lv. 70."
+available_note = "Pegue antes da batalha contra o Chefe da Equipe Rocket: os reféns vão embora depois."
+level_note = "O Lapras está no Nv. 70."
 
 [[quests]]
 id = "q-0118"
@@ -97,4 +97,4 @@ needs = ["q-0111"]
 [[quests]]
 id = "q-0112"
 needs = ["q-0111"]
-available_note = "The first half (President Goodshow's meeting) is in Chapter 8; this is the takeover finale."
+available_note = "A primeira metade (a reunião com o Presidente Goodshow) fica no Capítulo 8; este é o desfecho da invasão."

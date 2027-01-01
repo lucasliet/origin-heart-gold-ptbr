@@ -18,7 +18,8 @@ class QuestTagsTest(unittest.TestCase):
             for kind in ('main', 'side'):
                 count = sum(meta['kind'] == kind for _, meta in entries)
                 self.assertEqual(page.count(f'data-kind="{kind}"'), count)
-                self.assertEqual(page.count(f'>{kind.capitalize()} quest</span>'), count)
+                label = 'Missão principal' if kind == 'main' else 'Missão secundária'
+                self.assertEqual(page.count(f'>{label}</span>'), count)
 
     def test_missing_or_invalid_classification_fails_generation(self):
         for metadata in ('', '<!-- quest: kind=optional -->'):
@@ -28,15 +29,19 @@ class QuestTagsTest(unittest.TestCase):
     def test_postgame_is_independent_of_quest_kind_and_keeps_existing_boundaries(self):
         for heading, postgame in (
             ('Visit (after the final Hall of Fame)', True),
+            ('Visita (após o Hall da Fama final)', True),
             ("Visit (after Lance's visit)", True),
+            ('Visita (após a visita de Lance)', True),
             ('Visit (post-game)', True),
+            ('Visita (pós-jogo)', True),
             ('Visit (after your first Hall of Fame)', False),
+            ('Visita (após o primeiro Hall da Fama)', False),
             ('Visit (final chapter)', False),
         ):
             tags = guide.apply_meta(guide.heading_tags(heading), {'kind': 'side'}, heading)
             self.assertEqual(bool(tags.get('postgame')), postgame)
-            self.assertIn('Side quest', guide.tag_badges(tags))
-            self.assertEqual('Post-game' in guide.tag_badges(tags), postgame)
+            self.assertIn('Missão secundária', guide.tag_badges(tags))
+            self.assertEqual('Pós-jogo' in guide.tag_badges(tags), postgame)
         tags = guide.apply_meta({'postgame': True}, {'kind': 'main', 'postgame': 'no'}, 'mixed entry')
         self.assertNotIn('postgame', tags)
 

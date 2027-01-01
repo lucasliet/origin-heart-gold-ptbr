@@ -1,499 +1,499 @@
-# Sevii Islands and Indigo Plateau
+# Ilhas Sevii e Indigo Plateau
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Two Island: Granny Mae's ultimate-move trial](#two-island-granny-maes-ultimate-move-trial)
-- [Two Island: Fern's "sick" Chatot (Chatot needed)](#two-island-ferns-sick-chatot-chatot-needed)
-- [One Island: the composer's title → Miracle Seed → TM86 Grass Knot](#one-island-the-composers-title--miracle-seed--tm86-grass-knot)
-- [One Island: the Island Restaurant's battle meals (repeatable)](#one-island-the-island-restaurants-battle-meals-repeatable)
-- [Victory Road: the Indigo Conference qualifiers (find the hidden staff member)](#victory-road-the-indigo-conference-qualifiers-find-the-hidden-staff-member)
-- [Indigo Plateau: the Indigo Conference main tournament and the "who do you cheer for?" choice (romance)](#indigo-plateau-the-indigo-conference-main-tournament-and-the-who-do-you-cheer-for-choice-romance)
-- [Three Island: the biker Big Sis who can't ride](#three-island-the-biker-big-sis-who-cant-ride)
-- [Shipyard Ruins (Three Island): the bikers' Chief, a bribe or a fight](#shipyard-ruins-three-island-the-bikers-chief-a-bribe-or-a-fight)
-- [Four Island: the Mystery Stone buyer (don't sell it)](#four-island-the-mystery-stone-buyer-dont-sell-it)
-- [Four Island: small extras (Stone Workshop)](#four-island-small-extras-stone-workshop)
-- [Seven Island: the Island Pilgrimage (start and final trial)](#seven-island-the-island-pilgrimage-start-and-final-trial)
-- [Two Island: Granny Mae's pilgrimage trial](#two-island-granny-maes-pilgrimage-trial)
-- [Three Island: the engineer's trial](#three-island-the-engineers-trial)
-- [Four Island: the guard at the Sky Pillar Peak path](#four-island-the-guard-at-the-sky-pillar-peak-path)
-- [Sky Pillar Peak: the Four Island trial (Team Rocket takes Rayquaza)](#sky-pillar-peak-the-four-island-trial-team-rocket-takes-rayquaza)
-- [Five Island: the Elder's quiz and battle](#five-island-the-elders-quiz-and-battle)
-- [Six Island: the chief's trial and the Fallen Red Star](#six-island-the-chiefs-trial-and-the-fallen-red-star)
-- [Ritual Shrine (Seven Island): Giovanni takes the Azure Flute](#ritual-shrine-seven-island-giovanni-takes-the-azure-flute)
-- [One Island: a photo with Latios or Latias (→ Black Glasses)](#one-island-a-photo-with-latios-or-latias--black-glasses)
-- [Six Island: the Crawdaunt wallet thief (before the Lucky Meowth God)](#six-island-the-crawdaunt-wallet-thief-before-the-lucky-meowth-god)
-- [Seven Island: the Clamperl pearl scam](#seven-island-the-clamperl-pearl-scam)
-- [Seven Island: the snack thief (Kecleon)](#seven-island-the-snack-thief-kecleon)
-- [Victory Road 3F (final chapter): Silver's and Crystal's confessions](#victory-road-3f-final-chapter-silvers-and-crystals-confessions)
-- [Sky Pillar Peak: Rayquaza (post-game, Jade Orb)](#sky-pillar-peak-rayquaza-post-game-jade-orb)
-- [Six Island: Deoxys and the Lucky Meowth God (post-game)](#six-island-deoxys-and-the-lucky-meowth-god-post-game)
-- [Ritual Shrine: borrowing the Azure Flute (post-game; probably unobtainable)](#ritual-shrine-borrowing-the-azure-flute-post-game-probably-unobtainable)
-- [Sevii Islands: small extras](#sevii-islands-small-extras)
+- [Two Island: o desafio dos golpes supremos da Vovó Mae](#two-island-o-desafio-dos-golpes-supremos-da-vovó-mae)
+- [Two Island: o Chatot "doente" da Fern (precisa de Chatot)](#two-island-o-chatot-doente-da-fern-precisa-de-chatot)
+- [One Island: o título do compositor → Miracle Seed → TM86 Grass Knot](#one-island-o-título-do-compositor--miracle-seed--tm86-grass-knot)
+- [One Island: as refeições de batalha do Island Restaurant (repetível)](#one-island-as-refeições-de-batalha-do-island-restaurant-repetível)
+- [Victory Road: as eliminatórias da Conferência de Indigo (encontre o membro da equipe disfarçado)](#victory-road-as-eliminatórias-da-conferência-de-indigo-encontre-o-membro-da-equipe-disfarçado)
+- [Indigo Plateau: o torneio principal da Conferência de Indigo e a escolha de "para quem você torce?" (romance)](#indigo-plateau-o-torneio-principal-da-conferência-de-indigo-e-a-escolha-de-para-quem-você-torce-romance)
+- [Three Island: a Mana dos motoqueiros que não sabe pilotar](#three-island-a-mana-dos-motoqueiros-que-não-sabe-pilotar)
+- [Shipyard Ruins (Three Island): o Líder dos motoqueiros, suborno ou luta](#shipyard-ruins-three-island-o-líder-dos-motoqueiros-suborno-ou-luta)
+- [Four Island: o comprador da Mystery Stone (não a venda)](#four-island-o-comprador-da-mystery-stone-não-a-venda)
+- [Four Island: pequenos extras (Oficina de Pedras)](#four-island-pequenos-extras-oficina-de-pedras)
+- [Seven Island: a Peregrinação das Ilhas (início e desafio final)](#seven-island-a-peregrinação-das-ilhas-início-e-desafio-final)
+- [Two Island: o desafio da peregrinação da Vovó Mae](#two-island-o-desafio-da-peregrinação-da-vovó-mae)
+- [Three Island: o desafio do engenheiro](#three-island-o-desafio-do-engenheiro)
+- [Four Island: o guarda no caminho para Sky Pillar Peak](#four-island-o-guarda-no-caminho-para-sky-pillar-peak)
+- [Sky Pillar Peak: o desafio de Four Island (a Equipe Rocket leva Rayquaza)](#sky-pillar-peak-o-desafio-de-four-island-a-equipe-rocket-leva-rayquaza)
+- [Five Island: o quiz e a batalha do Ancião](#five-island-o-quiz-e-a-batalha-do-ancião)
+- [Six Island: o desafio do chefe e a Fallen Red Star](#six-island-o-desafio-do-chefe-e-a-fallen-red-star)
+- [Ritual Shrine (Seven Island): Giovanni pega a Azure Flute](#ritual-shrine-seven-island-giovanni-pega-a-azure-flute)
+- [One Island: uma foto com Latios ou Latias (→ Black Glasses)](#one-island-uma-foto-com-latios-ou-latias--black-glasses)
+- [Six Island: o Crawdaunt ladrão de carteiras (antes do Deus Meowth da Sorte)](#six-island-o-crawdaunt-ladrão-de-carteiras-antes-do-deus-meowth-da-sorte)
+- [Seven Island: o golpe da pérola do Clamperl](#seven-island-o-golpe-da-pérola-do-clamperl)
+- [Seven Island: o ladrão de lanches (Kecleon)](#seven-island-o-ladrão-de-lanches-kecleon)
+- [Victory Road 3F (capítulo final): as declarações de Silver e Crystal](#victory-road-3f-capítulo-final-as-declarações-de-silver-e-crystal)
+- [Sky Pillar Peak: Rayquaza (pós-jogo, Jade Orb)](#sky-pillar-peak-rayquaza-pós-jogo-jade-orb)
+- [Six Island: Deoxys e o Deus Meowth da Sorte (pós-jogo)](#six-island-deoxys-e-o-deus-meowth-da-sorte-pós-jogo)
+- [Ritual Shrine: pegando a Azure Flute emprestada (pós-jogo; provavelmente inatingível)](#ritual-shrine-pegando-a-azure-flute-emprestada-pós-jogo-provavelmente-inatingível)
+- [Ilhas Sevii: pequenos extras](#ilhas-sevii-pequenos-extras)
 
-## Two Island: Granny Mae's ultimate-move trial
+## Two Island: o desafio dos golpes supremos da Vovó Mae
 <!-- quest: kind=main; id=q-0151 -->
 
-**Where:** Granny Mae's training hall on Two Island, behind the north-east door of the town (the northernmost door). The receptionist stands a few steps inside the entrance.
+**Onde:** o salão de treinamento da Vovó Mae em Two Island, atrás da porta nordeste da cidade (a porta mais ao norte). A recepcionista fica alguns passos após a entrada.
 
-**Who gets it / when:** from your first visit to the islands (after the Saffron incident). **Required for the story:** the Viridian Gym stays closed until you pass this trial. The trial only starts with two challengers. Talk to the receptionist alone first: she tells you to find a partner. Then invite the Johto Trainer on Two Island; **Blue** turns up instead and waits at the reception ([Two Island: a partner for Granny Mae's trial](05-saffron-cinnabar.md#two-island-a-partner-for-granny-maes-trial)).
+**Quem recebe / quando:** desde a sua primeira visita às ilhas (após o incidente de Saffron). **Obrigatório para a história:** o Ginásio de Viridian fica fechado até você passar neste desafio. O desafio só começa com dois desafiantes. Fale primeiro com a recepcionista sozinho: ela manda você encontrar um parceiro. Depois convide o Treinador de Johto em Two Island; **Blue** aparece no lugar dele e espera na recepção ([Two Island: um parceiro para o desafio da Vovó Mae](05-saffron-cinnabar.md#two-island-um-parceiro-para-o-desafio-da-vovó-mae)).
 
-**How it works:** talk to the receptionist with Blue there. There's no quitting halfway; the guards send you back if you try.
-1. **Singles assessment:** Veteran Logan (Flygon 72, Typhlosion 72 …).
-2. **Knowledge quiz:** walk up to the quiz guide. Five questions. You answer all five before she tells you whether you passed. If you got any wrong, walk back up to her to take the quiz again (no penalty).
+**Como funciona:** fale com a recepcionista com Blue lá. Não há como desistir no meio; os guardas mandam você de volta se tentar.
+1. **Avaliação simples:** Veteran Logan (Flygon 72, Typhlosion 72 …).
+2. **Quiz de conhecimento:** vá até a guia do quiz. Cinco perguntas. Você responde a todas as cinco antes de ela dizer se você passou. Se errar alguma, volte até ela para refazer o quiz (sem penalidade).
 
-| # | Question | Answer |
+| # | Pergunta | Resposta |
 |---|---|---|
-| 1 | Highest expected power, counting accuracy? | **Fire Blast** |
-| 2 | Most accurate move with no weather? | **Leaf Storm** |
-| 3 | Most likely to trigger its added effect? | **Fake Out** |
-| 4 | Which is NOT a signature move? | **Sacred Fire** |
-| 5 | Which item does NOT boost a move's power? | **Dragon Scale** |
+| 1 | Maior poder esperado, levando em conta a precisão? | **Fire Blast** |
+| 2 | Golpe mais preciso sem clima? | **Leaf Storm** |
+| 3 | Mais provável de ativar seu efeito secundário? | **Fake Out** |
+| 4 | Qual NÃO é um golpe exclusivo (signature move)? | **Sacred Fire** |
+| 5 | Qual item NÃO aumenta o poder de um golpe? | **Dragon Scale** |
 
-3. **Doubles assessment:** Ace Trainer Charles (Abomasnow, Jynx, Glalie, Mamoswine, all Lv. 73), a Double Battle.
-4. **Aptitude check:** a single battle against **Blue** (Pidgeot 75, Rhydon 74, Alakazam 74, Blastoise 76).
-5. **Granny Mae's test:** a Multi Battle with Blue at your side against **Granny Mae** (Skarmory, Kingdra, Altaria, Dragonite, Lv. 75) and **Aroma Lady Dana** (Vileplume, Tentacruel, Rotom, Azumarill, Lv. 74). Stages 3, 4 and 5 run straight into each other as one scene: once you step up to Charles, you don't get control back until the Multi Battle is over, so nothing heals you between these three battles (only items used during a battle). **Heal before you walk up to Charles.** Your party is healed after the Multi Battle.
+3. **Avaliação em duplas:** Ace Trainer Charles (Abomasnow, Jynx, Glalie, Mamoswine, todos Nv. 73), uma Batalha em Duplas.
+4. **Teste de aptidão:** uma batalha simples contra **Blue** (Pidgeot 75, Rhydon 74, Alakazam 74, Blastoise 76).
+5. **Teste da Vovó Mae:** uma Batalha Múltipla com Blue ao seu lado contra **Vovó Mae** (Skarmory, Kingdra, Altaria, Dragonite, Nv. 75) e **Aroma Lady Dana** (Vileplume, Tentacruel, Rotom, Azumarill, Nv. 74). As etapas 3, 4 e 5 acontecem em sequência direta como uma única cena: assim que você se aproxima de Charles, você não recupera o controle até o fim da Batalha Múltipla, então nada cura sua equipe entre essas três lutas (apenas itens usados durante a batalha). **Cure antes de andar até Charles.** Sua equipe é curada após a Batalha Múltipla.
 
-A loss at any stage whites you out. Talk to the receptionist to try again; she restarts the whole trial **from stage 1**.
-**Reward:**
-- Granny Mae teaches the **ultimate moves** free, as often as you like: **Frenzy Plant**, **Blast Burn** or **Hydro Cannon**, but only to the final forms of every region's starters (Venusaur, Meganium, Sceptile, Torterra, Serperior, Chesnaught, Decidueye; Charizard, Typhlosion, Blaziken, Infernape, Emboar, Delphox, Incineroar; Blastoise, Feraligatr, Swampert, Empoleon, Samurott, Greninja, Primarina). A Pokémon that already knows one of the three can't learn another.
-- Talk to **Aroma Lady Dana**, who stands next to Granny Mae, afterwards: **Ninja Scroll** ("unlocks Greninja's potential"), once.
+Uma derrota em qualquer etapa faz você desmaiar. Fale com a recepcionista para tentar novamente; ela reinicia todo o desafio **desde a etapa 1**.
+**Recompensa:**
+- Vovó Mae ensina os **golpes supremos** de graça, quantas vezes você quiser: **Frenzy Plant**, **Blast Burn** ou **Hydro Cannon**, mas apenas para as formas finais dos iniciais de todas as regiões (Venusaur, Meganium, Sceptile, Torterra, Serperior, Chesnaught, Decidueye; Charizard, Typhlosion, Blaziken, Infernape, Emboar, Delphox, Incineroar; Blastoise, Feraligatr, Swampert, Empoleon, Samurott, Greninja, Primarina). Um Pokémon que já saiba um dos três não pode aprender outro.
+- Fale com **Aroma Lady Dana**, que fica ao lado da Vovó Mae, depois: **Ninja Scroll** ("desperta o potencial de Greninja"), uma vez.
 
-*Source:* script file 782 (scripts 5–10, 14; L1305–L5449, L2545–L8994; vars 0x40b0, 0x40ab; flags 1105, 1705, 2915; stage 3 is coord script 9, and after `TrainerBattle 643` (Charles, L2323) the same script goes on through L4379 to `TrainerBattle 644` (Blue, L4615) and `MultiBattle 645/646/647` (L5001) with no `HealParty` and no `ReleaseAll` in between; heal at L5164; a loss jumps to L4309, the restart; the Ninja Scroll (item 761, L2648) comes from object 4, the examiner Granny Mae calls "Dana" in the scene; the Viridian Gym door guard checks flag 1705, file 741 script 2). Hall entrance: Two Island door ≈116,107 → hall 47–48,126; receptionist ≈48,122; Dana ≈37,39.
+*Fonte:* arquivo de script 782 (scripts 5–10, 14; L1305–L5449, L2545–L8994; vars 0x40b0, 0x40ab; flags 1105, 1705, 2915; a etapa 3 é o script de coord 9, e após `TrainerBattle 643` (Charles, L2323) o mesmo script segue por L4379 até `TrainerBattle 644` (Blue, L4615) e `MultiBattle 645/646/647` (L5001) sem `HealParty` e sem `ReleaseAll` no meio; cura em L5164; derrota pula para L4309, o reinício; o Ninja Scroll (item 761, L2648) vem do objeto 4, a examinadora que Vovó Mae chama de "Dana" na cena; o guarda da porta do Ginásio de Viridian checa flag 1705, arquivo 741 script 2). Entrada do salão: porta em Two Island ≈116,107 → salão 47–48,126; recepcionista ≈48,122; Dana ≈37,39.
 
-## Two Island: Fern's "sick" Chatot (Chatot needed)
+## Two Island: o Chatot "doente" da Fern (precisa de Chatot)
 <!-- quest: kind=side; id=q-0152 -->
 
-**Where:** Pokémon Breeder Fern's clinic on Two Island: the house just east of the man watching the Butterfree (the southernmost house door in town). Fern is right inside, with her admirer Mr. Summers and a Chatot that keeps squawking "My head hurts!".
+**Onde:** a clínica da Pokémon Breeder Fern em Two Island: a casa logo a leste do homem observando o Butterfree (a porta de casa mais ao sul da cidade). Fern fica bem lá dentro, com seu admirador Mr. Summers e um Chatot que não para de grasnar "Minha cabeça dói!".
 
-**Who gets it / when:** any time. The first Pokémon in your party that isn't fainted **must be a Chatot**.
+**Quem recebe / quando:** a qualquer momento. O primeiro Pokémon da sua equipe que não esteja desmaiado **precisa ser um Chatot**.
 
-**How it works:** talk to Fern's Chatot and answer "Have your Chatot try talking to this Chatot?" → Yes. Pick what your Chatot says:
+**Como funciona:** fale com o Chatot da Fern e responda "Fazer seu Chatot tentar conversar com este Chatot?" → Sim. Escolha o que seu Chatot diz:
 
-| Phrase | Result |
+| Frase | Resultado |
 |---|---|
-| Hello! / Have you eaten? / My tummy hurts | flavour; Fern keeps treating it. Try again. |
-| **I'm faking** | the Chatot repeats it, Fern realises Summers taught it to fake the illness, and he runs off. |
+| Olá! / Já comeu? / Minha barriga dói | apenas diálogo; Fern continua tratando dele. Tente de novo. |
+| **Estou fingindo** | o Chatot repete, Fern percebe que Summers o ensinou a fingir a doença, e ele sai correndo. |
 
-**Reward:** **2 Moomoo Milk + 2 Sitrus Berries**. One time.
+**Recompensa:** **2 Moomoo Milk + 2 Sitrus Berries**. Uma vez.
 
-*Source:* script file 782 (scripts 1–3, L1256, L3147–L7333; flag 1637; species check 441 = Chatot). Clinic: Two Island door ≈104,121; Fern ≈5,101 inside.
+*Fonte:* arquivo de script 782 (scripts 1–3, L1256, L3147–L7333; flag 1637; checagem de espécie 441 = Chatot). Clínica: porta em Two Island ≈104,121; Fern ≈5,101 lá dentro.
 
-## One Island: the composer's title → Miracle Seed → TM86 Grass Knot
+## One Island: o título do compositor → Miracle Seed → TM86 Grass Knot
 <!-- quest: kind=side; id=q-0153 -->
 
-**Where:** the composer at the back of the One Island Pokémon Center (straight north from the entrance), and the woman with a Roserade outside, a few steps north of the fountain (about 9 steps north and 6 steps east of the Pokémon Center door).
+**Onde:** o compositor no fundo do Centro Pokémon de One Island (reto para o norte a partir da entrada), e a mulher com uma Roserade lá fora, alguns passos ao norte da fonte (cerca de 9 passos ao norte e 6 passos a leste da porta do Centro Pokémon).
 
-**How it works:**
-1. The composer wants a title for his piece about the islands. Answer **"Mysterious Girl"** ("City of Water" and "Garden of the Sea" are rejected; retry freely). He gives you a **[Miracle Seed](/items/miracle-seed/)**.
-2. Bring a **Miracle Seed** to the Roserade woman: say Yes to learning her technique, then trade the seed. She gives you **TM86 Grass Knot**.
-**Reward:** Miracle Seed, then TM86 Grass Knot (the only TM86 in the game).
+**Como funciona:**
+1. O compositor quer um título para sua música sobre as ilhas. Responda **"Garota Misteriosa"** ("Cidade da Água" e "Jardim do Mar" são recusados; tente quantas vezes precisar). Ele dá uma **[Miracle Seed](/items/miracle-seed/)**.
+2. Leve uma **Miracle Seed** até a mulher da Roserade: diga Sim para aprender a técnica dela e entregue a semente. Ela entrega o **TM86 Grass Knot**.
+**Recompensa:** Miracle Seed, depois TM86 Grass Knot (o único TM86 do jogo).
 
-**Notes:** the woman may never offer the trade. Her "already given" marker is shared with [Misty's Gyarados gift](02-pewter-to-vermilion.md#route-3-mistys-gyarados-comfort-misty-romance-choice) and with the early end of the [Viridian Gym trials](01-pallet-to-pewter.md#viridian-gym-the-wisdom-quiz-two-ways-to-pass). If either of those has happened, she treats you as already served and only explains how Grass Knot works (see [Known issues](known-issues.md#sevii-islands-and-indigo-plateau)).
+**Notas:** a mulher pode nunca oferecer a troca. O marcador de "já entregue" dela é compartilhado com [o presente do Gyarados de Misty](02-pewter-to-vermilion.md#rota-3-o-gyarados-da-misty-consolar-misty-escolha-de-romance) e com o encerramento antecipado dos [desafios do Ginásio de Viridian](01-pallet-to-pewter.md#ginásio-de-viridian-o-quiz-da-sabedoria-duas-formas-de-passar). Se qualquer um dos dois tiver acontecido, ela trata você como se já tivesse sido atendido e apenas explica como Grass Knot funciona (veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau)).
 
-*Source:* script files 889 (script 4, L361–L413; flag 1115), 845 (script 6, L1205–L1324; flag 1081, also set by Misty's Gyarados gift and the early Viridian Gym end). Composer ≈8,7 in the Pokémon Center; Roserade woman ≈148,138 (Pokémon Center door ≈142,147).
+*Fonte:* arquivos de script 889 (script 4, L361–L413; flag 1115), 845 (script 6, L1205–L1324; flag 1081, também definida pelo presente do Gyarados de Misty e pelo fim antecipado do Ginásio de Viridian). Compositor ≈8,7 no Centro Pokémon; mulher da Roserade ≈148,138 (porta do Centro Pokémon ≈142,147).
 
-## One Island: the Island Restaurant's battle meals (repeatable)
+## One Island: as refeições de batalha do Island Restaurant (repetível)
 <!-- quest: kind=side; id=q-0154 -->
 
-**Where:** the Island Restaurant on One Island: the door just west of the Pokémon Center on the south row. The two waiters stand on the right-hand side of the dining room: the upper one serves the snack set, the lower one the fruit set.
+**Onde:** o Island Restaurant em One Island: a porta logo a oeste do Centro Pokémon na fileira sul. Os dois garçons ficam do lado direito do salão: o de cima serve o combo de lanches, o de baixo o combo de frutas.
 
-**How it works:** order a meal. While you wait, three diners challenge you in a row; a loss whites you out and the money is gone.
+**Como funciona:** peça uma refeição. Enquanto você espera, três clientes desafiam você em sequência; uma derrota faz você desmaiar e o dinheiro é perdido.
 
-| Meal | Price | Battles (Lv. 65 teams) | Reward |
+| Refeição | Preço | Batalhas (times Nv. 65) | Recompensa |
 |---|---|---|---|
-| Specialty snack set | $2,000 | three Single Battles: Fisherman Arno, Pokéfan Monte, Psychic Hans | **Lava Cookie + Old Gateau** |
-| Flavorful fruit set | $3,000 | three Double Battles: Sailor Thor, Ace Trainer Wynn, Hiker Dobbs | **Lum Berry + Jaboca Berry + Rowap Berry** |
+| Combo especial de lanches | $2.000 | três Batalhas Simples: Fisherman Arno, Pokéfan Monte, Psychic Hans | **Lava Cookie + Old Gateau** |
+| Combo saboroso de frutas | $3.000 | três Batalhas em Duplas: Sailor Thor, Ace Trainer Wynn, Hiker Dobbs | **Lum Berry + Jaboca Berry + Rowap Berry** |
 
-**Notes:** repeatable as often as you can pay. The snack set is an easy source of the Lava Cookies and Old Gateaux that the [Five Island monk's Snorlax](05-saffron-cinnabar.md#five-island-the-monks-hungry-snorlax--yellow-flute) wants. The Treecko owner in a nearby house (the north-west door of the town) teaches Grass Whistle for a Rare Candy ([tutor list](/tutors/)).
+**Notas:** repetível quantas vezes puder pagar. O combo de lanches é uma fonte fácil dos Lava Cookies e Old Gateaux que o [Snorlax do monge de Five Island](05-saffron-cinnabar.md#five-island-o-snorlax-faminto-do-monge--yellow-flute) quer. O dono de um Treecko em uma casa próxima (a porta noroeste da cidade) ensina Grass Whistle por um Rare Candy ([lista de tutores](/tutors/)).
 
-*Source:* script file 894 (scripts 1, 2; L877–L1658). Restaurant door ≈134,147, waiters ≈11,36 and ≈12,39 inside; the Treecko owner is behind door ≈134,127 (same script file, different building).
+*Fonte:* arquivo de script 894 (scripts 1, 2; L877–L1658). Porta do restaurante ≈134,147, garçons ≈11,36 e ≈12,39 lá dentro; o dono do Treecko fica atrás da porta ≈134,127 (mesmo arquivo de script, prédio diferente).
 
-## Victory Road: the Indigo Conference qualifiers (find the hidden staff member)
+## Victory Road: as eliminatórias da Conferência de Indigo (encontre o membro da equipe disfarçado)
 <!-- quest: kind=main; id=q-0155 -->
 
-**Where:** the Victory Road gate (north of the League reception gate between Route 22 and Route 26), then Victory Road 2F and 3F.
+**Onde:** o portão de Victory Road (ao norte do portão de recepção da Liga entre a Rota 22 e a Rota 26), depois Victory Road 2F e 3F.
 
-**Who gets it / when:** end of Kanto, the first time you enter the gate. The guard a few steps inside the gate's south entrance (the door from the League reception gate) only lets you in with the **Earth Badge** (he talks about "eight Badges", but the Earth Badge is the only one he actually checks).
+**Quem recebe / quando:** fim de Kanto, na primeira vez que você entra no portão. O guarda alguns passos após a entrada sul do portão (a porta vinda da recepção da Liga) só deixa você entrar com a **Insígnia da Terra** (ele fala sobre "oito Insígnias", mas a Insígnia da Terra é a única que ele realmente checa).
 
-**How it works:**
-1. **Opening ceremony.** Walk north into the middle of the hall, where the competitors are gathered, and the MC explains the rules. A League staff member is disguised as one of the competitors. Beat that person to learn the password. You must uncover the disguised staff member to advance; knowing the number alone does not skip the trial.
-2. **No Escape Ropes.** The receptionist standing in front of the cave door at the north end of the hall asks if you've got rid of your Escape Ropes. If any are still in your Bag she turns you back. Sell them to the clerk just beside her and talk to her again.
-3. **Beat Janine on 2F first.** Ninja Girl **Janine** stands openly on Victory Road 2F, west side, a few steps north of the stairs up from 1F: Crobat, Venomoth, Ditto, Swalot, all Lv. 75. Beating her is what unlocks the reveal on 3F. After the battle she disappears.
-4. **Find the disguised Janine on 3F.** Misty (south-east corner of 3F, near the stairs from 2F) passes on Green's/Red's hint: "Just because you've seen someone doesn't mean they're who you saw." Once you've beaten Janine on 2F, **talk to one particular 3F Trainer**. It doesn't matter whether you've battled them before. Who it is depends on your gender, your starter and your Route 11 choice ([Route 11: cut the grass or save it](03-vermilion-to-celadon.md#route-11-cut-the-grass-or-save-it-choose-a-side)):
+**Como funciona:**
+1. **Cerimônia de abertura.** Caminhe para o norte até o meio do salão, onde os competidores estão reunidos, e o apresentador explica as regras. Um funcionário da Liga está disfarçado como um dos competidores. Derrote essa pessoa para descobrir a senha. Você precisa desmascarar o funcionário disfarçado para avançar; saber o número sozinho não pula o desafio.
+2. **Sem Escape Ropes.** A recepcionista parada diante da porta da caverna na ponta norte do salão pergunta se você se livrou de todas as suas Escape Ropes. Se houver alguma na Mochila, ela manda você voltar. Venda-as para o vendedor logo ao lado dela e fale com ela de novo.
+3. **Derrote Janine no 2F primeiro.** A Ninja Girl **Janine** fica visivelmente em Victory Road 2F, lado oeste, alguns passos ao norte da escada vinda do 1F: Crobat, Venomoth, Ditto, Swalot, todos Nv. 75. Derrotá-la é o que libera a revelação no 3F. Após a batalha ela desaparece.
+4. **Encontre a Janine disfarçada no 3F.** Misty (canto sudeste do 3F, perto da escada vinda do 2F) repassa a dica de Green/Red: "Só porque você viu alguém não significa que seja quem você viu." Depois de derrotar Janine no 2F, **fale com um Treinador específico do 3F**. Não importa se você já batalhou contra ele antes. Quem é depende do seu gênero, do seu inicial e da sua escolha na Rota 11 ([Rota 11: cortar o mato ou preservá-lo](03-vermilion-to-celadon.md#rota-11-cortar-a-grama-ou-salvá-la-escolha-um-lado)):
 
-| You | Starter | Route 11: sided with the grass cutter | sided with the environmentalist | made no choice |
+| Você | Inicial | Rota 11: ficou do lado do cortador de grama | ficou do lado do ambientalista | não escolheu |
 |---|---|---|---|---|
-| Male | Charmander | Gentleman Alfred | Aroma Lady Wendy¹ | Ruin Maniac Axel |
-| Male | Pikachu | Aroma Lady Wendy | Firebreather Damon | Lady Danica |
-| Male | Bulbasaur | Firebreather Damon | Lady Danica | Aroma Lady Wendy |
-| Female | Charmander | Lady Danica | Aroma Lady Wendy | Firebreather Damon |
-| Female | Pikachu | Firebreather Damon (Lady Danica if the S.S. Anne sank) | Ruin Maniac Axel | Gentleman Alfred |
-| Female | Bulbasaur | Ruin Maniac Axel | Gentleman Alfred | Gentleman Alfred |
+| Menino | Charmander | Gentleman Alfred | Aroma Lady Wendy¹ | Ruin Maniac Axel |
+| Menino | Pikachu | Aroma Lady Wendy | Firebreather Damon | Lady Danica |
+| Menino | Bulbasaur | Firebreather Damon | Lady Danica | Aroma Lady Wendy |
+| Menina | Charmander | Lady Danica | Aroma Lady Wendy | Firebreather Damon |
+| Menina | Pikachu | Firebreather Damon (Lady Danica se o S.S. Anne afundou) | Ruin Maniac Axel | Gentleman Alfred |
+| Menina | Bulbasaur | Ruin Maniac Axel | Gentleman Alfred | Gentleman Alfred |
 
-¹ If the S.S. Anne sank ([S.S. Anne: defuse the bomb](03-vermilion-to-celadon.md#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance)), Ruin Maniac Axel also works.
+¹ Se o S.S. Anne afundou ([S.S. Anne: desarme a bomba](03-vermilion-to-celadon.md#ss-anne-desarme-a-bomba-ou-o-navio-afunda-chance-única)), Ruin Maniac Axel também funciona.
 
 <!-- solver: janine-picker -->
 
-   Where they stand on 3F:
-   - **Gentleman Alfred** ("This old man will take on any young challenger!"): the middle of the floor, south-west of the exit guards.
-   - **Aroma Lady Wendy**: the west side.
-   - **Ruin Maniac Axel**: the south side, a few steps north of the stairs that come up from the south end of 2F.
-   - **Lady Danica**: the south side, a few steps east of Axel.
-   - **Firebreather Damon**: a few steps south-east of the exit guards.
+   Onde eles ficam no 3F:
+   - **Gentleman Alfred** ("Este velho aceita qualquer jovem desafiante!"): no meio do andar, a sudoeste dos guardas da saída.
+   - **Aroma Lady Wendy**: no lado oeste.
+   - **Ruin Maniac Axel**: no lado sul, alguns passos ao norte da escada que sobe da ponta sul do 2F.
+   - **Lady Danica**: no lado sul, alguns passos a leste de Axel.
+   - **Firebreather Damon**: alguns passos a sudeste dos guardas da saída.
 
-   The right Trainer greets you with a new line (Wendy: "Did you come over because you caught a whiff of my perfume?"; Damon: "Behold my Fire Style: Fireball Jutsu!") and battles you. Beat them and Janine reveals herself: your password is **570819**. A wrong Trainer battles you if you haven't beaten them yet, and otherwise just gives their usual line (Axel, for one, says he hasn't found the staff member either). All five are Lv. 73–74 two-Pokémon teams.
-5. **The exit guards.** With the real password, the two Trainers blocking the exit path fight you: a double battle against Ace Trainer Shane (Gastrodon, Clefairy, Hippowdon, Gallade, Lv. 75) and Guitarist Del (Tyranitar, Golem, Aerodactyl, Probopass, Lv. 75). After the win they stay put: talk to either of them again from the south and he steps aside.
-6. Give the password to the staff member standing in the exit at the north end of 3F. You pass and go up to the Indigo Plateau.
-**Reward:** entry to the main tournament (next entry).
+   O Treinador certo cumprimenta você com uma fala nova (Wendy: "Você veio até aqui porque sentiu o cheiro do meu perfume?"; Damon: "Contemple meu Estilo Fogo: Jutsu Bola de Fogo!") e batalha com você. Derrote-o e Janine se revela: sua senha é **570819**. Um Treinador errado batalha com você se ainda não tiver sido derrotado e, caso contrário, apenas repete a fala comum (Axel, por exemplo, diz que também não achou o funcionário). Todos os cinco têm times de dois Pokémon no Nv. 73–74.
+5. **Os guardas da saída.** Com a senha verdadeira, os dois Treinadores que bloqueiam o caminho da saída enfrentam você: uma batalha em duplas contra Ace Trainer Shane (Gastrodon, Clefairy, Hippowdon, Gallade, Nv. 75) e Guitarist Del (Tyranitar, Golem, Aerodactyl, Probopass, Nv. 75). Após a vitória eles continuam parados: fale com qualquer um deles de novo pelo sul e ele sai da frente.
+6. Dê a senha ao funcionário parado na saída na ponta norte do 3F. Você passa e sobe para o Indigo Plateau.
+**Recompensa:** entrada no torneio principal (próxima entrada).
 
-**Notes:** any lost battle whites you out; the qualifier state is kept, so just go back. Without beating Janine on 2F first, nobody on 3F reveals anything, and that is the usual reason players get stuck. Firebreather Damon may give you a fake password ("Specious") instead; the exit guards just laugh at it. Use the table to find the disguised Janine.
+**Notas:** qualquer derrota faz você desmaiar; o estado das eliminatórias é mantido, então basta voltar. Sem derrotar Janine no 2F primeiro, ninguém no 3F revela nada, e esse é o motivo mais comum de jogadores ficarem presos. Firebreather Damon pode dar uma senha falsa ("Specious") em vez disso; os guardas da saída apenas riem dela. Use a tabela para achar a Janine disfarçada.
 
-*Source:* script file 763 (scripts 3, 4, 34; L2977, L3207, L6234 Escape Rope check; obj 28 is the Mart), file 110 (scripts 8, 11, 13, 14, 18–21; L4251–L4668 and L8952–L10163 starter/gender branches; flags 1287–1289, 1610, 1895, 1093; L10157 sets 1496 = real password; L5224 passes the qualifier; e.g. Wendy L4390 checks Janine's flag 1924, then the right branch goes straight to L9177, the reveal battle, without needing her first-battle flag 1927), file 109 / VR 2F events (Janine #564 at ≈9,24, object hidden by her trainer flag 1924), file 197 (Route 11 sets 1610 / 1895). Fake password: Damon's ordinary branch @9293–9332 (`TrainerBattle 561`, "Specious" @9325, sets 1921); the exit dialogue always uses 570819 (@1014/@5049/@5143) and checks no flag itself: the exit guards (scripts 19, 20) block the way and only battle you with flag 1496 (L4720, `TrainerBattle 579 506`, sets 1939); after that, talking to them from y = 24 moves one aside (L4690 → L9705, L4863 → L9719). Gate: zone 299 is the League reception gate (exits to Route 22, Route 26 and Route 28). Positions: gate guard ≈17,38, hall ≈25,20, receptionist ≈24,11, clerk ≈23,12; 3F: Damon ≈42,27, exit guards ≈38–39,23, exit staff ≈38,14, Misty ≈54,42, Alfred ≈29,32, Wendy ≈11,36, Axel ≈22,39, Danica ≈29,38.
+*Fonte:* arquivo de script 763 (scripts 3, 4, 34; L2977, L3207, L6234 checagem de Escape Rope; obj 28 é a Loja), arquivo 110 (scripts 8, 11, 13, 14, 18–21; L4251–L4668 e L8952–L10163 ramificações de inicial/gênero; flags 1287–1289, 1610, 1895, 1093; L10157 define 1496 = senha real; L5224 aprova na eliminatória; ex.: Wendy L4390 checa flag 1924 de Janine, depois o ramo certo vai direto para L9177, a batalha de revelação, sem precisar da flag 1927 da primeira batalha dela), arquivo 109 / eventos VR 2F (Janine #564 em ≈9,24, objeto ocultado pela flag de treinador 1924 dela), arquivo 197 (Rota 11 define 1610 / 1895). Senha falsa: ramo comum de Damon @9293–9332 (`TrainerBattle 561`, "Specious" @9325, define 1921); o diálogo da saída sempre usa 570819 (@1014/@5049/@5143) e não checa nenhuma flag: os guardas da saída (scripts 19, 20) bloqueiam o caminho e só batalham com flag 1496 (L4720, `TrainerBattle 579 506`, define 1939); depois disso, falar com eles de y = 24 move um para o lado (L4690 → L9705, L4863 → L9719). Portão: zona 299 é o portão de recepção da Liga (saídas para Rota 22, Rota 26 e Rota 28). Posições: guarda do portão ≈17,38, salão ≈25,20, recepcionista ≈24,11, vendedor ≈23,12; 3F: Damon ≈42,27, guardas da saída ≈38–39,23, funcionário da saída ≈38,14, Misty ≈54,42, Alfred ≈29,32, Wendy ≈11,36, Axel ≈22,39, Danica ≈29,38.
 
-## Indigo Plateau: the Indigo Conference main tournament and the "who do you cheer for?" choice (romance)
+## Indigo Plateau: o torneio principal da Conferência de Indigo e a escolha de "para quem você torce?" (romance)
 <!-- quest: kind=main; id=q-0156 -->
 
-**Where:** the Indigo Plateau, after the qualifiers.
+**Onde:** o Indigo Plateau, após as eliminatórias.
 
-**How it works:**
-1. Your friends arrive one by one on the slope above the Victory Road exit. Talk to Blue, Green/Red and Misty, Cynthia and Steven as they come up, then talk to the MC at the top of the slope (just above Blue). He starts the tournament once all 16 finalists are there.
-2. **Round one:** you face Goh on the Water Field (One-Ball Man Goh: Dragonite, Lucario, Charizard, Sceptile, Infernape, Pikachu, all Lv. 80). A loss whites you out.
-3. Blue then asks whether you're coming to cheer for Misty or Steven. **This choice matters for the romance route** ([central romance entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry)):
+**Como funciona:**
+1. Seus amigos chegam um por um na encosta acima da saída de Victory Road. Fale com Blue, Green/Red e Misty, Cynthia e Steven conforme eles sobem, depois fale com o apresentador no topo da encosta (logo acima de Blue). Ele inicia o torneio assim que todos os 16 finalistas estiverem lá.
+2. **Primeira rodada:** você enfrenta Goh no Campo de Água (One-Ball Man Goh: Dragonite, Lucario, Charizard, Sceptile, Infernape, Pikachu, todos Nv. 80). Uma derrota faz você desmaiar.
+3. Blue então pergunta se você vem torcer por Misty ou por Steven. **Esta escolha importa para a rota do romance** ([entrada central do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central)):
 
-| Choice | Effect |
+| Escolha | Efeito |
 |---|---|
-| **Cheer for Misty** | you watch Misty's match. **Steven's** route closes. |
-| **Cheer for Steven** | you watch Steven's match. **Misty's** route closes. |
-| No, get ready for my match | **both** Misty's and Steven's routes close. |
+| **Torcer por Misty** | você assiste à luta de Misty. A rota de **Steven** é fechada. |
+| **Torcer por Steven** | você assiste à luta de Steven. A rota de **Misty** é fechada. |
+| Não, me preparar para a minha luta | **ambas** as rotas, de Misty e de Steven, são fechadas. |
 
-   Misty is a partner for male players, Steven for female players, so a male player who wants Misty should cheer for Misty and a female player who wants Steven should cheer for Steven. The [Island Forest wish](05-saffron-cinnabar.md#island-forest-six-island-before-the-lucky-meowth-god) can reopen a closed route later.
-4. Stage two moves up to the League HQ plaza: you face **Steven** (Skarmory, Aggron, Claydol, Armaldo, Cradily, Metagross, Lv. 82–83), then the semifinal against **Karen** (Skuntank, Weavile, Absol, Houndoom, Honchkrow, Zoroark, Lv. 84–85). Nurses on the plaza heal you between rounds.
-**Reward:** the story continues. There is no item for the choice.
+   Misty é par para jogadores meninos, Steven para jogadoras meninas, então um jogador menino que queira Misty deve torcer por Misty e uma jogadora menina que queira Steven deve torcer por Steven. O [desejo da Island Forest](05-saffron-cinnabar.md#island-forest-six-island-antes-do-deus-meowth-da-sorte) pode reabrir uma rota fechada mais tarde.
+4. A segunda fase sobe para a praça do QG da Liga: você enfrenta **Steven** (Skarmory, Aggron, Claydol, Armaldo, Cradily, Metagross, Nv. 82–83), depois a semifinal contra **Karen** (Skuntank, Weavile, Absol, Houndoom, Honchkrow, Zoroark, Nv. 84–85). Enfermeiras na praça curam você entre as rodadas.
+**Recompensa:** a história continua. Não há item pela escolha.
 
-*Source:* script file 923 (slope MC script 7 at ≈912,227, waits on flags 1505/1515/1422/1421, then warps you to the plaza), file 900 (script 1/7 L1606–L1734 and L8497–L8569; L2778 sets 2155 (Steven closed), L3867 sets 2142 (Misty closed), "No" sets both at L1678/L1682; round one is script 1 L985 `TrainerBattle 986` (Goh, Lv. 80); the Lv. 76–77 copy at L7876 `TrainerBattle 562` only runs if you talk to the MC inside the plaza, which you can't), file 899 (stage two `TrainerBattle` 635, 636), file 815 (plaza hub); romance flags checked in files 758 (Misty) and 923 (Steven).
+*Fonte:* arquivo de script 923 (apresentador da encosta script 7 em ≈912,227, aguarda flags 1505/1515/1422/1421, depois leva à praça), arquivo 900 (script 1/7 L1606–L1734 e L8497–L8569; L2778 define 2155 (Steven fechado), L3867 define 2142 (Misty fechada), "Não" define ambas em L1678/L1682; rodada um é script 1 L985 `TrainerBattle 986` (Goh, Nv. 80); a cópia Nv. 76–77 em L7876 `TrainerBattle 562` só roda se você falar com o apresentador dentro da praça, o que não dá), arquivo 899 (segunda fase `TrainerBattle` 635, 636), arquivo 815 (hub da praça); flags de romance checadas nos arquivos 758 (Misty) e 923 (Steven).
 
-## Three Island: the biker Big Sis who can't ride
+## Three Island: a Mana dos motoqueiros que não sabe pilotar
 <!-- quest: kind=side; id=q-0157; missable=yes -->
 
-Continues [Three Island: the Alto Mare Bikers](05-saffron-cinnabar.md#three-island-the-alto-mare-bikers-save-the-meowth).
+Continua [Three Island: os Motoqueiros de Alto Mare](05-saffron-cinnabar.md#three-island-os-motoqueiros-de-alto-mare-salvar-o-meowth).
 
-**Where:** the southern of Three Island's two house doors (the northern one is the engineer's), during the biker occupation. She's just inside.
+**Onde:** a porta sul das duas casas de Three Island (a do norte é a do engenheiro), durante a ocupação dos motoqueiros. Ela está logo lá dentro.
 
-**Who gets it / when:** once you've beaten the entrance guards and got into the town ([Three Island: the Alto Mare Bikers](05-saffron-cinnabar.md#three-island-the-alto-mare-bikers-save-the-meowth)). A biker at the top of the bridge just south of her house won't let you go south, towards the Shipyard Ruins, until you've talked to her and picked one of the first three answers (tested in an emulator: before that he stops you and sends you back; afterwards you walk straight past). **Missable:** once you clear the Dragon's Den (Clair, Rising Badge), she's gone with the rest of the gang.
+**Quem recebe / quando:** depois que você derrotar os guardas da entrada e entrar na cidade ([Three Island: os Motoqueiros de Alto Mare](05-saffron-cinnabar.md#three-island-os-motoqueiros-de-alto-mare-salvar-o-meowth)). Um motoqueiro no topo da ponte logo ao sul da casa dela não deixa você ir para o sul, rumo às Shipyard Ruins, até que você fale com ela e escolha uma das três primeiras respostas (testado em emulador: antes disso ele barra e manda você voltar; depois você passa direto). **Perdível:** assim que você concluir a Dragon's Den (Clair, Insígnia Ascendente), ela vai embora com o resto da gangue.
 
-**How it works:** she's reading a book on how to ride a bike. Choose:
+**Como funciona:** ela está lendo um livro sobre como andar de bicicleta/moto. Escolha:
 
-| Choice | Result |
+| Escolha | Resultado |
 |---|---|
-| Stop hogging Three Island! | battle Beauty Fiona (Castform 66 … Probopass 69; a loss whites you out); she tells you to see the Chief |
-| The gang knows you can't ride | she panics and runs off |
-| **I'll teach you to ride a bike** | you teach her (your party is healed); she promises to put in a good word with the Chief |
-| Sorry, I wandered in | nothing; talk again later |
+| Parem de monopolizar Three Island! | batalha contra Beauty Fiona (Castform 66 … Probopass 69; derrota faz desmaiar); ela manda você falar com o Líder |
+| A gangue sabe que você não sabe pilotar | ela entra em pânico e sai correndo |
+| **Eu te ensino a pilotar** | você a ensina (sua equipe é curada); ela promete falar bem de você para o Líder |
+| Desculpe, entrei por engano | nada; fale com ela novamente depois |
 
-All three real choices send her to the Shipyard Ruins; only teaching her changes the Chief's fight (next entry).
+Todas as três escolhas reais a enviam para as Shipyard Ruins; apenas ensiná-la altera a luta do Líder (próxima entrada).
 
-*Source:* script file 782 (script 20, L2718–L3035, L5861; var 0x4097 = 3/4/5, flag 2019, her hide flag, cleared when you first sail to the islands, file 826 @983, and set by the Dragon's Den clear, file 112 @4871). Bridge biker: file 735 coord script 11 at ≈180,123 on var 0x4097 = 2 (set at the first sailing, 826 @1007), object 24 at ≈181,123; movement at @7576 steps you back north. Emulator (CN and EN, 2026-10-06, work/build/harness/guide-review-20261006/pass2-C/bridge_*: var 0x4097 = 2 → stopped at 180,122/123 with line 441#135; = 3 → walked on to 180,125). House: Three Island door ≈180,120; Big Sis ≈7,36 inside.
+*Fonte:* arquivo de script 782 (script 20, L2718–L3035, L5861; var 0x4097 = 3/4/5, flag 2019, flag de ocultação dela, limpa quando você navega pela primeira vez às ilhas, arquivo 826 @983, e definida ao concluir a Dragon's Den, arquivo 112 @4871). Motoqueiro da ponte: arquivo 735 script de coord 11 em ≈180,123 em var 0x4097 = 2 (definida na primeira viagem, 826 @1007), objeto 24 em ≈181,123; movimento em @7576 empurra você de volta para o norte. Emulador (CN e EN, 2026-10-06, work/build/harness/guide-review-20261006/pass2-C/bridge_*: var 0x4097 = 2 → parado em 180,122/123 com linha 441#135; = 3 → avançou até 180,125). Casa: porta em Three Island ≈180,120; Mana ≈7,36 lá dentro.
 
-## Shipyard Ruins (Three Island): the bikers' Chief, a bribe or a fight
+## Shipyard Ruins (Three Island): o Líder dos motoqueiros, suborno ou luta
 <!-- quest: kind=side; id=q-0158; missable=yes -->
 
-**Where:** the Shipyard Ruins, the door at the south-west corner of Three Island. **Biker Muramasa** stands in front of the door: beat him to get in (Kangaskhan, Scizor, Shiftry; Lv. 62–64; a loss whites you out). Inside, the biker at the back of the ruins (top right, surrounded by four bikers) asks if you're here to see the Chief.
+**Onde:** as Shipyard Ruins, a porta no canto sudoeste de Three Island. **Biker Muramasa** fica diante da porta: derrote-o para entrar (Kangaskhan, Scizor, Shiftry; Nv. 62–64; derrota faz desmaiar). Lá dentro, o motoqueiro no fundo das ruínas (canto superior direito, cercado por quatro motoqueiros) pergunta se você veio ver o Líder.
 
-**Who gets it / when:** during the Three Island biker occupation, after you've talked to [Big Sis](#three-island-the-biker-big-sis-who-cant-ride) (until then the biker at the top of the bridge south of her house won't let you come this way). **Missable:** once you finish the Dragon's Den (Clair, Rising Badge), the bikers are gone for good and Three Island becomes a tourist spot anyway.
+**Quem recebe / quando:** durante a ocupação dos motoqueiros em Three Island, depois de falar com a [Mana](#three-island-a-mana-dos-motoqueiros-que-não-sabe-pilotar) (até lá, o motoqueiro no topo da ponte ao sul da casa dela não deixa você vir para cá). **Perdível:** assim que você terminar a Dragon's Den (Clair, Insígnia Ascendente), os motoqueiros somem para sempre e Three Island vira ponto turístico de qualquer modo.
 
-**How it works:** the Chief is **Roughneck Paxton**, the old Kanto Speed Alliance leader from [Cycling Road](04-celadon-fuchsia-saffron.md#cycling-road-join-the-kanto-speed-alliance-or-drive-it-out). Whatever you answer to "Do you remember me?", he offers you a red envelope.
-- **Accept the red envelope:** you get **$200,000** and leave. The bikers stay. The next time you walk down the path south of the One Island Pokémon Center (towards the harbour, next to the tourist who asks if it's your first time in the islands), a **League discipline inspector** fines you **$400,000**, double the bribe (all your money if you have less). After that you can come back and fight, but Big Sis is no longer on your side (see the gauntlet's last step).
-- **Refuse:** a gauntlet, with no healing in between (a loss whites you out):
-  1. Bikers Yancy + Hugh (Double Battle, Lv. 62–64).
-  2. Bikers Lucky + Bert (Double Battle).
-  3. Biker Muramasa again (same team as at the door).
-  4. If you **taught Big Sis to ride** and didn't take the bribe, she switches sides and you face **Paxton + Black Belt Doyle** together. Otherwise you face Doyle + Big Sis (Double Battle), then **Paxton** alone (Tentacruel, Lunatone, Snorlax, Cacturne, Rhyperior, Umbreon; Lv. 81–82).
-  The gang gives up Three Island and leaves.
-**Reward:** no item from the Chief. **Win the gauntlet** and a man who wants to rebuild the island appears on Three Island, a few steps west of the northern house door (the same man who asked you, in the One Island Pokémon Center, to drive the bikers off). He gives you a **Protector**. Missable: he's only there between the gauntlet and the Dragon's Den clear, which hides him again. Players who only take the bribe never get it. The tourist spot and the Three Island pilgrimage trial come from finishing the Dragon's Den, whether or not you fought.
+**Como funciona:** o Líder é **Roughneck Paxton**, o antigo líder da Aliança da Velocidade de Kanto da [Cycling Road](04-celadon-fuchsia-saffron.md#rota-de-ciclismo-entrar-para-a-aliança-da-velocidade-de-kanto-ou-expulsá-la). Qualquer que seja sua resposta para "Você se lembra de mim?", ele oferece um envelope vermelho.
+- **Aceitar o envelope vermelho:** você ganha **$200.000** e vai embora. Os motoqueiros ficam. Na próxima vez que você descer o caminho ao sul do Centro Pokémon de One Island (rumo ao porto, perto do turista que pergunta se é sua primeira vez nas ilhas), um **inspetor disciplinar da Liga** multa você em **$400.000**, o dobro do suborno (todo o seu dinheiro, se tiver menos). Depois disso você pode voltar e lutar, mas a Mana não fica mais do seu lado (veja a última etapa da sequência de lutas).
+- **Recusar:** uma sequência de lutas, sem cura entre elas (derrota faz desmaiar):
+  1. Bikers Yancy + Hugh (Batalha em Duplas, Nv. 62–64).
+  2. Bikers Lucky + Bert (Batalha em Duplas).
+  3. Biker Muramasa novamente (mesmo time da porta).
+  4. Se você **ensinou a Mana a pilotar** e não aceitou o suborno, ela muda de lado e vocês enfrentam **Paxton + Black Belt Doyle** juntos. Caso contrário, você enfrenta Doyle + Mana (Batalha em Duplas), e depois **Paxton** sozinho (Tentacruel, Lunatone, Snorlax, Cacturne, Rhyperior, Umbreon; Nv. 81–82).
+  A gangue desiste de Three Island e vai embora.
+**Recompensa:** nenhum item vindo do Líder. **Vença a sequência** e um homem que quer reconstruir a ilha aparece em Three Island, alguns passos a oeste da porta da casa norte (o mesmo homem que pediu, no Centro Pokémon de One Island, para você expulsar os motoqueiros). Ele dá um **Protector**. Perdível: ele só fica lá entre a sequência de lutas e a conclusão da Dragon's Den, que o oculta de novo. Jogadores que só aceitam o suborno nunca o recebem. O ponto turístico e o desafio da peregrinação de Three Island vêm da conclusão da Dragon's Den, tendo você lutado ou não.
 
-**Notes:** you can take the bribe again after the fine, but each time you're fined again at One Island ($400,000) and must beat Muramasa at the door again, so it always loses money. Taking the bribe even once cancels Big Sis's help: after the fine the game treats her as never having been taught, and she has already left her house, so you can't teach her again.
+**Notas:** você pode aceitar o suborno de novo após a multa, mas toda vez é multado em One Island ($400.000) e precisa derrotar Muramasa na porta novamente, então sempre dá prejuízo. Aceitar o suborno uma única vez já cancela a ajuda da Mana: após a multa o jogo a trata como se nunca tivesse aprendido, e ela já saiu de casa, então não dá para ensiná-la de novo.
 
-*Source:* script file 879 (script 1, L357–L2508; var 0x4097 5/6; flags 1663, 2018, 2022; the gauntlet's end L2428 clears 2020, the rebuild man's hide flag), file 735 (rebuild man ≈175,109, script 13: L7006 gives item 321 Protector only with flag 2021, set when you say Yes to his request in the One Island Pokémon Center, file 889 script 6, object 9 with the same sprite; door biker Muramasa ≈169,141, L2590–L2670, `TrainerBattle 656`, hide flag 2016, cleared again by the bribe at 879 L1903), file 845 (coord script 20 at 146,160, var 0x4097 = 6, L1465–L1612; eight `SubMoneyImmediate 50000`; L1612 resets 0x4097 to 1, so the Big Sis check `0x4097 == 5` at 879 L1283 fails afterwards; Big Sis's hide flag 2019 is set at 782 L5861 and never cleared in play), file 112 L4859–L4917 (Dragon's Den clears the bikers, sets 2020, clears 2017 and 2023). Positions: Shipyard Ruins door ≈169,140; biker ≈19,7 inside.
+*Fonte:* arquivo de script 879 (script 1, L357–L2508; var 0x4097 5/6; flags 1663, 2018, 2022; o fim da sequência L2428 limpa 2020, a flag de ocultação do homem da reconstrução), arquivo 735 (homem da reconstrução ≈175,109, script 13: L7006 dá item 321 Protector apenas com flag 2021, definida quando você diz Sim ao pedido dele no Centro Pokémon de One Island, arquivo 889 script 6, objeto 9 com o mesmo sprite; motoqueiro da porta Muramasa ≈169,141, L2590–L2670, `TrainerBattle 656`, flag de ocultação 2016, limpa novamente pelo suborno em 879 L1903), arquivo 845 (script de coord 20 em 146,160, var 0x4097 = 6, L1465–L1612; oito `SubMoneyImmediate 50000`; L1612 zera 0x4097 para 1, então a checagem da Mana `0x4097 == 5` em 879 L1283 falha depois; flag de ocultação 2019 da Mana é definida em 782 L5861 e nunca limpa em jogo), arquivo 112 L4859–L4917 (Dragon's Den limpa os motoqueiros, define 2020, limpa 2017 e 2023). Posições: porta das Shipyard Ruins ≈169,140; motoqueiro ≈19,7 lá dentro.
 
-## Four Island: the Mystery Stone buyer (don't sell it)
+## Four Island: o comprador da Mystery Stone (não a venda)
 <!-- quest: kind=side; id=q-0159; missable=yes -->
 
-**Where:** a stone collector at the far south end of Four Island (well south of the ferry man and the nurse), and a woman with a Misdreavus in the middle of town (east of the man with the Graveler).
+**Onde:** um colecionador de pedras na ponta sul de Four Island (bem ao sul do barqueiro e da enfermeira), e uma mulher com uma Misdreavus no meio da cidade (a leste do homem com o Graveler).
 
-**Who gets it / when:** once you carry Mr. Fuji's **Mystery Stone** ([Lavender Town: Mr. Fuji's gifts](03-vermilion-to-celadon.md#lavender-town-mr-fujis-gifts-after-the-tower)) and before the **Rising Badge**.
+**Quem recebe / quando:** assim que você carregar a **Mystery Stone** do Sr. Fuji ([Lavender Town: presentes do Sr. Fuji](03-vermilion-to-celadon.md#lavender-town-os-presentes-do-sr-fuji-após-a-torre)) e antes da **Insígnia Ascendente**.
 
-**How it works:**
-1. He offers **$100,000** for the Mystery Stone. Selling is a trap: you need the stone for the **Charizardite** ([Dragon Shrine](12-lake-of-rage-to-sinjoh.md#dragon-shrine-the-mystery-stone-becomes-a-charizardite-and-the-dragon-rush-tutor), or [Cerulean Cave](07-league-to-cherrygrove.md#cerulean-cave-giovannis-duel-and-the-charizardite) for Charmander starters).
-2. To get it back you must first have the **Rising Badge**. Ask him "Let me buy back Mr. Fuji's stone": he has sold it to the Misdreavus woman for $1,000,000.
-3. Talk to her, choose "What do you want for the stone?", and give her an **Eviolite**. She hands the Mystery Stone back.
-**Reward:** $100,000 (if you sell), minus an Eviolite to undo it.
+**Como funciona:**
+1. Ele oferece **$100.000** pela Mystery Stone. Vender é uma armadilha: você precisa da pedra para a **Charizardite** ([Santuário do Dragão](12-lake-of-rage-to-sinjoh.md#santuário-do-dragão-a-mystery-stone-vira-uma-charizardite-e-o-tutor-de-dragon-rush), ou [Cerulean Cave](07-league-to-cherrygrove.md#cerulean-cave-o-duelo-contra-giovanni-e-a-charizardite) para iniciais de Charmander).
+2. Para recuperá-la, você precisa primeiro ter a **Insígnia Ascendente**. Peça a ele "Me deixe comprar de volta a pedra do Sr. Fuji": ele já a vendeu para a mulher da Misdreavus por $1.000.000.
+3. Fale com ela, escolha "O que você quer pela pedra?" e entregue um **Eviolite**. Ela devolve a Mystery Stone.
+**Recompensa:** $100.000 (se vender), menos um Eviolite para desfazer.
 
-**Notes:** after the Rising Badge he no longer buys the stone, so you can't sell it then.
+**Notas:** após a Insígnia Ascendente ele não compra mais a pedra, então não dá mais para vendê-la.
 
-*Source:* script file 861 (scripts 10, 16; L1517, L2007, L2074–L2644, L2857–L3048; flags 1571, 2135, 2139, 2140), file 112 L1201 (Dragon's Den takes the stone). Collector ≈38,150; Misdreavus woman ≈53,108.
+*Fonte:* arquivo de script 861 (scripts 10, 16; L1517, L2007, L2074–L2644, L2857–L3048; flags 1571, 2135, 2139, 2140), arquivo 112 L1201 (Dragon's Den pega a pedra). Colecionador ≈38,150; mulher da Misdreavus ≈53,108.
 
-## Four Island: small extras (Stone Workshop)
+## Four Island: pequenos extras (Oficina de Pedras)
 <!-- quest: kind=side; id=q-0160 -->
 
-- **The Garchomp veteran** (in the house next to the Stone Workshop: the south-east of the two house doors in town; he's right inside): accept his battle (Garchomp 65, Butterfree, Pidgeot, Kingler, Muk, Tauros). **Losing** gives you a **Dawn Stone** ("an old man like me could still beat a youngster"); winning gives nothing. No white-out either way. One time.
-- **The rough-stone seller** (inside the Stone Workshop, the north-west of the two house doors): $50,000 for a rock "full of evolution stones". It is always empty. Don't buy it.
-- **The Nugget digger** in town (a few steps south of the cave entrance on the west side) gives a **Nugget**, once.
-- **The Silph Co. salesman** (a few steps east of the Stone Workshop door): give him one each of **HP Up, Protein, Iron, Carbos, Calcium and Zinc** for **Shoal Salt, Shoal Shell, Big Pearl, Star Piece, Nugget and Heart Scale**. Repeatable.
+- **O veterano do Garchomp** (na casa ao lado da Oficina de Pedras: a porta sudeste das duas portas de casas na cidade; ele fica bem na entrada): aceite a batalha dele (Garchomp 65, Butterfree, Pidgeot, Kingler, Muk, Tauros). **Perder** dá uma **Dawn Stone** ("um velho como eu ainda consegue derrotar um jovem"); vencer não dá nada. Não há desmaio de nenhum jeito. Uma vez.
+- **O vendedor de pedra bruta** (dentro da Oficina de Pedras, a porta noroeste das duas casas): $50.000 por uma rocha "cheia de pedras evolutivas". Ela está sempre vazia. Não compre.
+- **O escavador de Nugget** na cidade (alguns passos ao sul da entrada da caverna no lado oeste) dá uma **Nugget**, uma vez.
+- **O vendedor da Silph Co.** (alguns passos a leste da porta da Oficina de Pedras): dê a ele um de cada entre **HP Up, Protein, Iron, Carbos, Calcium e Zinc** em troca de **Shoal Salt, Shoal Shell, Big Pearl, Star Piece, Nugget e Heart Scale**. Repetível.
 
-*Source:* script files 737 (scripts 2, 5; L1527–L1566, L3213, L1585–L3374; flags 2138, 2163), 861 (scripts 8, 9; L1192–L1471; flag 2134). Positions: Garchomp veteran ≈5,5 behind Four Island door ≈43,120 (not the Stone Workshop, which is door ≈38,112); rough-stone seller ≈34,6 in the Stone Workshop; Nugget digger ≈40,93; salesman ≈45,113.
+*Fonte:* arquivos de script 737 (scripts 2, 5; L1527–L1566, L3213, L1585–L3374; flags 2138, 2163), 861 (scripts 8, 9; L1192–L1471; flag 2134). Posições: veterano do Garchomp ≈5,5 atrás da porta em Four Island ≈43,120 (não a Oficina de Pedras, que é a porta ≈38,112); vendedor de pedra bruta ≈34,6 na Oficina de Pedras; escavador de Nugget ≈40,93; vendedor ≈45,113.
 
-## Seven Island: the Island Pilgrimage (start and final trial)
+## Seven Island: a Peregrinação das Ilhas (início e desafio final)
 <!-- quest: kind=main; id=q-0161 -->
 
-**Where:** the Seven Island chief, an old man in the middle of the village, a few steps west of the nurse with the Blissey.
+**Onde:** o chefe de Seven Island, um senhor no meio da vila, alguns passos a oeste da enfermeira com a Blissey.
 
-**Who gets it / when:** during the League HQ investigation, once President Goodshow sends you to the islands (after round 4; [League HQ](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)). Before that he only says the pilgrimage will begin soon. The ferries to Four–Seven Island run from the One Island travel agency ($500).
+**Quem recebe / quando:** durante a investigação do QG da Liga, assim que o Presidente Goodshow enviar você para as ilhas (após a rodada 4; [QG da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)). Antes disso ele só diz que a peregrinação vai começar em breve. As balsas para Four–Seven Island saem da agência de viagens de One Island ($500).
 
-**How it works:**
-1. Say you'll take part. He lists the chiefs: **One Island**, the library director; **Two Island**, Granny Mae; **Three Island**, the League's engineer; **Four Island**, the burly man in the straw hat; **Five Island**, the monks' Elder; **Six Island**, the island's oldest Trainer.
-2. Clear the island trials (any order):
+**Como funciona:**
+1. Diga que vai participar. Ele lista os chefes: **One Island**, o diretor da biblioteca; **Two Island**, Vovó Mae; **Three Island**, o engenheiro da Liga; **Four Island**, o homem forte de chapéu de palha; **Five Island**, o Ancião dos monges; **Six Island**, o Treinador mais velho da ilha.
+2. Conclua os desafios das ilhas (em qualquer ordem):
 
-| Island | Trial | Entry |
+| Ilha | Desafio | Entrada |
 |---|---|---|
-| One | Latios and Latias in the Secret Forest | [Secret Forest](05-saffron-cinnabar.md#secret-forest-one-island-latios-latias-and-the-soul-dew) |
-| Two | Granny Mae and Dana, one against two | [Granny Mae's pilgrimage trial](#two-island-granny-maes-pilgrimage-trial) |
-| Three | help a tourist: the lost daughter | [the engineer's trial](#three-island-the-engineers-trial) → [lost daughter](05-saffron-cinnabar.md#three-island--six-island-the-lost-daughter-three-islands-pilgrimage-trial) |
-| Four | the path guard, then the Sky Pillar Peak scene | [the path guard](#four-island-the-guard-at-the-sky-pillar-peak-path), [Sky Pillar Peak](#sky-pillar-peak-the-four-island-trial-team-rocket-takes-rayquaza) |
-| Five | the monks' trials, then the Elder's quiz and battle | [the monks' trials](05-saffron-cinnabar.md#five-island-the-island-pilgrimage-leg-five-island-trials), [the Elder's quiz and battle](#five-island-the-elders-quiz-and-battle) |
-| Six | the chief's battle (or $50,000) | [the chief's trial](#six-island-the-chiefs-trial-and-the-fallen-red-star) |
+| One | Latios e Latias na Secret Forest | [Secret Forest](05-saffron-cinnabar.md#secret-forest-one-island-latios-latias-e-o-soul-dew) |
+| Two | Vovó Mae e Dana, um contra dois | [Desafio da peregrinação da Vovó Mae](#two-island-o-desafio-da-peregrinação-da-vovó-mae) |
+| Three | ajudar um turista: a filha desaparecida | [o desafio do engenheiro](#three-island-o-desafio-do-engenheiro) → [filha desaparecida](05-saffron-cinnabar.md#three-island--six-island-a-filha-desaparecida-desafio-da-peregrinação-de-three-island) |
+| Four | o guarda do caminho, depois a cena de Sky Pillar Peak | [o guarda do caminho](#four-island-o-guarda-no-caminho-para-sky-pillar-peak), [Sky Pillar Peak](#sky-pillar-peak-o-desafio-de-four-island-a-equipe-rocket-leva-rayquaza) |
+| Five | os desafios dos monges, depois o quiz e a batalha do Ancião | [os desafios dos monges](05-saffron-cinnabar.md#five-island-a-etapa-da-peregrinação-das-ilhas-desafios-de-five-island), [o quiz e a batalha do Ancião](#five-island-o-quiz-e-a-batalha-do-ancião) |
+| Six | a batalha do chefe (ou $50.000) | [o desafio do chefe](#six-island-o-desafio-do-chefe-e-a-fallen-red-star) |
 
-3. Back at Seven Island, the chief gathers an audience: a **Double Battle** against **Elder Donglai** (Meganium, Clefairy, Exeggutor, Leafeon, Claydol, Kecleon; Lv. 82) and his grandson **Camper Penn** (Lv. 81). Bring at least two Pokémon. A loss whites you out; retry.
-**Reward:** the Island Pilgrimage is complete, and you may enter the depths of the **Relic Shrine** north of the town ([the Ritual Shrine](#ritual-shrine-seven-island-giovanni-takes-the-azure-flute)).
+3. De volta a Seven Island, o chefe reúne uma plateia: uma **Batalha em Duplas** contra **Elder Donglai** (Meganium, Clefairy, Exeggutor, Leafeon, Claydol, Kecleon; Nv. 82) e seu neto **Camper Penn** (Nv. 81). Leve pelo menos dois Pokémon. Uma derrota faz você desmaiar; tente de novo.
+**Recompensa:** a Peregrinação das Ilhas está concluída, e você pode entrar nas profundezas do **Relic Shrine** ao norte da vila ([o Ritual Shrine](#ritual-shrine-seven-island-giovanni-pega-a-azure-flute)).
 
-**Notes:** the chief's final check doesn't look at the Six Island trial at all (see [Known issues](known-issues.md#sevii-islands-and-indigo-plateau)). Seven Island's nurse (next to the chief, with a Blissey) heals you for free.
+**Notas:** a checagem final do chefe nem sequer olha para o desafio de Six Island (veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau)). A enfermeira de Seven Island (ao lado do chefe, com uma Blissey) cura você de graça.
 
-*Source:* script file 870 (script 6, L856, L1303–L1457, L2034–L2500; start needs var 0x40a2 ≥ 19; flags 2136, 2137, 2345, 1529; checks 0x40b2 ≥ 7, 2346, 0x40b3 ≥ 5, 0x409e ≥ 3, 2175, 0x40a2 ≥ 3). Chief ≈243,141; nurse ≈247,142.
+*Fonte:* arquivo de script 870 (script 6, L856, L1303–L1457, L2034–L2500; início exige var 0x40a2 ≥ 19; flags 2136, 2137, 2345, 1529; checa 0x40b2 ≥ 7, 2346, 0x40b3 ≥ 5, 0x409e ≥ 3, 2175, 0x40a2 ≥ 3). Chefe ≈243,141; enfermeira ≈247,142.
 
-## Two Island: Granny Mae's pilgrimage trial
+## Two Island: o desafio da peregrinação da Vovó Mae
 <!-- quest: kind=main; id=q-0162 -->
 
-Talk to Granny Mae in the hall during the pilgrimage and say you signed up. She and Dana fight you **one against two**: a Double Battle against **Medium Granny Mae** (Dragonite, Porygon-Z, Chandelure, Golduck, Sceptile, Lucario; Lv. 81–82) and **Aroma Lady Dana** (Charizard, Serperior, Empoleon, Marowak, Slowking, Gardevoir; Lv. 81–82). Win to pass. A loss whites you out. Her ultimate-move lessons stay available afterwards.
+Fale com a Vovó Mae no salão durante a peregrinação e diga que se inscreveu. Ela e Dana enfrentam você **um contra dois**: uma Batalha em Duplas contra **Medium Granny Mae** (Dragonite, Porygon-Z, Chandelure, Golduck, Sceptile, Lucario; Nv. 81–82) e **Aroma Lady Dana** (Charizard, Serperior, Empoleon, Marowak, Slowking, Gardevoir; Nv. 81–82). Vença para passar. Uma derrota faz você desmaiar. As aulas de golpes supremos dela continuam disponíveis depois.
 
-*Source:* script file 782 (script 10, L2477–L2525, L5489, L7555–L8142; flag 2346).
+*Fonte:* arquivo de script 782 (script 10, L2477–L2525, L5489, L7555–L8142; flag 2346).
 
-## Three Island: the engineer's trial
+## Three Island: o desafio do engenheiro
 <!-- quest: kind=main; id=q-0163 -->
 
-The League engineer in his Three Island house (the northern of the island's two house doors; he's right inside) is the chief for now. Say "I'm here for the trial": he asks you to help a tourist. Do the [lost daughter](05-saffron-cinnabar.md#three-island--six-island-the-lost-daughter-three-islands-pilgrimage-trial) quest: once you accept, the tourist's daughter disappears; talk to her father, who stands on the south side of the island (a few steps south-east of the Shipyard Ruins door). Then report back to the engineer to pass.
+O engenheiro da Liga na casa dele em Three Island (a porta norte das duas casas da ilha; ele está bem na entrada) é o chefe por enquanto. Diga "Estou aqui pelo desafio": ele pede para você ajudar um turista. Faça a missão da [filha desaparecida](05-saffron-cinnabar.md#three-island--six-island-a-filha-desaparecida-desafio-da-peregrinação-de-three-island): assim que aceitar, a filha do turista desaparece; fale com o pai dela, que fica no lado sul da ilha (alguns passos a sudeste da porta das Shipyard Ruins). Depois reporte de volta ao engenheiro para passar.
 
-*Source:* script file 782 (script 21, L3041–L6054; var 0x40b3 2→5, flag 2023 = the daughter, hidden at L6042). Engineer ≈5,6 behind Three Island door ≈180,108; father ≈174,144 (there from the Dragon's Den clear, flag 2017), daughter ≈172,144.
+*Fonte:* arquivo de script 782 (script 21, L3041–L6054; var 0x40b3 2→5, flag 2023 = a filha, ocultada em L6042). Engenheiro ≈5,6 atrás da porta de Three Island ≈180,108; pai ≈174,144 (lá a partir da conclusão da Dragon's Den, flag 2017), filha ≈172,144.
 
-## Four Island: the guard at the Sky Pillar Peak path
+## Four Island: o guarda no caminho para Sky Pillar Peak
 <!-- quest: kind=main; id=q-0164 -->
 
-During the pilgrimage the Four Island chief isn't in town. A guard stands next to the northernmost cave entrance at the top of town, blocking the path to the peak: beat **Guitarist Brian** (Ampharos, Drapion, Parasect, Seviper; Lv. 81–82), then climb **Sky Pillar Peak** through the Island Cave. At the top, a Team Rocket scene replaces the chief's trial and counts as your pass (Sky Pillar Peak entry below). A loss whites you out.
+Durante a peregrinação, o chefe de Four Island não está na cidade. Um guarda fica ao lado da entrada de caverna mais ao norte, no topo da cidade, bloqueando o caminho até o pico: derrote **Guitarist Brian** (Ampharos, Drapion, Parasect, Seviper; Nv. 81–82), depois suba o **Sky Pillar Peak** pela Island Cave. No topo, uma cena da Equipe Rocket substitui o desafio do chefe e conta como sua aprovação (entrada de Sky Pillar Peak abaixo). Uma derrota faz você desmaiar.
 
-After the pilgrimage, the chief (Rancher Tian, with his Rampardos in the middle of town) and two Trainers in town (one beside each of the two cave entrances on the west and east sides) offer repeatable Single or Double rematches (Lv. 81–82). Choosing "Doubles" with the chief gives you a Double Battle against Gentleman Bernard's team instead of the chief's (see [Known issues](known-issues.md#sevii-islands-and-indigo-plateau)); pick "Singles" to fight the chief.
+Após a peregrinação, o chefe (Rancher Tian, com seu Rampardos no meio da cidade) e dois Treinadores na cidade (um ao lado de cada uma das duas entradas de caverna nos lados oeste e leste) oferecem revanches repetíveis em Simples ou Duplas (Nv. 81–82). Escolher "Duplas" com o chefe inicia uma Batalha em Duplas contra o time de Gentleman Bernard em vez do time do chefe (veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau)); escolha "Simples" para enfrentar o chefe.
 
-*Source:* script file 861 (scripts 1, 4–6, 19; L948, L1091–L2530; flag 2166; the chief's "Doubles" choice L1985 → L2429 runs `TrainerBattle 378, 378`, Bernard, instead of 845). Guard ≈49,78 (cave door ≈48,77); Tian ≈47,93; Trainers ≈40,89 and ≈54,92.
+*Fonte:* arquivo de script 861 (scripts 1, 4–6, 19; L948, L1091–L2530; flag 2166; a escolha "Duplas" do chefe L1985 → L2429 roda `TrainerBattle 378, 378`, Bernard, em vez de 845). Guarda ≈49,78 (porta da caverna ≈48,77); Tian ≈47,93; Treinadores ≈40,89 e ≈54,92.
 
-## Sky Pillar Peak: the Four Island trial (Team Rocket takes Rayquaza)
+## Sky Pillar Peak: o desafio de Four Island (a Equipe Rocket leva Rayquaza)
 <!-- quest: kind=main; id=q-0165 -->
 
-**Where:** the top of Sky Pillar Peak, reached through the Island Cave (Four Island).
+**Onde:** o topo de Sky Pillar Peak, alcançado pela Island Cave (Four Island).
 
-**Who gets it / when:** during the Island Pilgrimage, after you sign up on Seven Island.
+**Quem recebe / quando:** durante a Peregrinação das Ilhas, depois que você se inscreve em Seven Island.
 
-**How it works:** step through the entrance and a scene plays: Proton's Rampardos knocks out the Four Island chief's Pokémon. You fight two Grunts in a double battle (Lv. 65 teams), then **Executive Proton and a Grunt together** (Proton: Electivire, Wobbuffet, Sableye, Annihilape, Swalot, Rampardos, Lv. 86–87). Ariana catches Rayquaza with the Jade Orb and escapes anyway.
+**Como funciona:** passe pela entrada e uma cena começa: o Rampardos de Proton nocauteia o Pokémon do chefe de Four Island. Você enfrenta dois Recrutas em batalha em duplas (times Nv. 65), depois o **Executivo Proton e um Recruta juntos** (Proton: Electivire, Wobbuffet, Sableye, Annihilape, Swalot, Rampardos, Nv. 86–87). Ariana captura Rayquaza com a Jade Orb e foge mesmo assim.
 
-**Reward:** the chief counts the Four Island trial as passed. Normally that trial would be the Island Cave plus a battle with him, but the scene always replaces it.
+**Recompensa:** o chefe considera o desafio de Four Island aprovado. Normalmente esse desafio seria a Island Cave mais uma batalha com ele, mas a cena sempre substitui isso.
 
-**Notes:** a loss in either battle whites you out, and the scene plays again when you return.
+**Notas:** perder qualquer uma das batalhas faz você desmaiar, e a cena toca novamente quando você voltar.
 
-*Source:* script file 914 (script 4, coord 16,24 on var 0x409e = 2; `TrainerBattle` 811+813 and 486+628; sets 0x409e = 3), file 870 (Seven Island sets 0x409e = 2).
+*Fonte:* arquivo de script 914 (script 4, coord 16,24 em var 0x409e = 2; `TrainerBattle` 811+813 e 486+628; define 0x409e = 3), arquivo 870 (Seven Island define 0x409e = 2).
 
-## Five Island: the Elder's quiz and battle
+## Five Island: o quiz e a batalha do Ancião
 <!-- quest: kind=main; id=q-0166 -->
 
-Continues [Five Island: the Island Pilgrimage leg](05-saffron-cinnabar.md#five-island-the-island-pilgrimage-leg-five-island-trials).
+Continua [Five Island: a etapa da Peregrinação das Ilhas](05-saffron-cinnabar.md#five-island-a-etapa-da-peregrinação-das-ilhas-desafios-de-five-island).
 
-**Where:** the Elder in the monks' hall on Five Island.
+**Onde:** o Ancião no salão dos monges em Five Island.
 
-**How it works:** say you're here for the pilgrimage. Five questions; you hear all five before he tells you whether you passed, and one mistake means you start again.
+**Como funciona:** diga que está aqui pela peregrinação. Cinco perguntas; você ouve todas as cinco antes de ele dizer se passou, e um erro faz você começar de novo.
 
-| # | Question | Answer |
+| # | Pergunta | Resposta |
 |---|---|---|
-| 1 | A Pokémon with 201 HP uses Belly Drum? | **HP drops to 101, Attack rises** |
-| 2 | Gale Wings Pidgeot uses Roost, Garchomp uses Earthquake? | **Normal damage** |
-| 3 | Wobbuffet uses Counter, Spiritomb uses Sucker Punch? | **Wobbuffet hurt, Spiritomb unhurt** |
-| 4 | Which is affected by Arena Trap? | **Froslass** |
-| 5 | Most EVs in a single stat? | **255** |
+| 1 | Um Pokémon com 201 de HP usa Belly Drum? | **O HP cai para 101, Attack sobe** |
+| 2 | Pidgeot com Gale Wings usa Roost, Garchomp usa Earthquake? | **Dano normal** |
+| 3 | Wobbuffet usa Counter, Spiritomb usa Sucker Punch? | **Wobbuffet atingido, Spiritomb ileso** |
+| 4 | Qual é afetado por Arena Trap? | **Froslass** |
+| 5 | Máximo de EVs em um único atributo? | **255** |
 
-Then, "as you are the Champion", he adds a battle: **Elder Huguo** (Infernape, Torkoal, Shiftry, Flareon, Victreebel, Cherrim; Lv. 81–82). Win to pass the Five Island trial. A loss whites you out.
-**Notes:** you can only tell him about the freezing disciple **after** beating him: talk to him again and pick "The man on the snowy mountain?" ([the freezing disciple](05-saffron-cinnabar.md#five-island-the-island-pilgrimage-leg-five-island-trials), step 5; it opens the [Mew hunt](05-saffron-cinnabar.md#mew-the-long-hunt-five-island-finale)).
+Depois, "já que você é o Campeão", ele acrescenta uma batalha: **Elder Huguo** (Infernape, Torkoal, Shiftry, Flareon, Victreebel, Cherrim; Nv. 81–82). Vença para passar no desafio de Five Island. Uma derrota faz você desmaiar.
+**Notas:** você só pode contar a ele sobre o discípulo congelando **depois** de derrotá-lo: fale com ele de novo e escolha "O homem na montanha nevada?" ([o discípulo congelando](05-saffron-cinnabar.md#five-island-a-etapa-da-peregrinação-das-ilhas-desafios-de-five-island), passo 5; isso abre a [caçada ao Mew](05-saffron-cinnabar.md#mew-a-longa-caçada-final-de-five-island)).
 
-*Source:* script file 737 (script 12, L2008–L2514, L3471–L3529, L3416–L4517; flags 2172, 2175; var 0x409c 8→9).
+*Fonte:* arquivo de script 737 (script 12, L2008–L2514, L3471–L3529, L3416–L4517; flags 2172, 2175; var 0x409c 8→9).
 
-## Six Island: the chief's trial and the Fallen Red Star
+## Six Island: o desafio do chefe e a Fallen Red Star
 <!-- quest: kind=main; id=q-0167; missable=yes -->
 
-**Where:** the Six Island chief's room, behind the **east** house door of Six Island (the west house door leads to the inn and the tour guide), and the Fallen Red Star, a red pyramid north of the chief's door on the island's east side.
+**Onde:** a sala do chefe de Six Island, atrás da porta de casa **leste** de Six Island (a porta oeste leva à pousada e ao guia turístico), e a Fallen Red Star, uma pirâmide vermelha ao norte da porta do chefe no lado leste da ilha.
 
-**Who gets it / when:** during the pilgrimage, and only **before your final Hall of Fame entry**. After that he no longer offers the trial.
+**Quem recebe / quando:** durante a peregrinação, e apenas **antes da sua entrada final no Hall da Fama**. Depois disso ele não oferece mais o desafio.
 
-**How it works:**
-1. Talk to the chief and say you're here for the pilgrimage. His rule: beat him **using exactly three Pokémon: Sharpedo, Whiscash and Crawdaunt**, or pay **$50,000**.
-   - **I'll battle:** your party must be exactly those three (otherwise "sort out your party"). Then fight **Elder Wensha** (Walrein, Glalie, Lapras, Abomasnow, Dewgong, Glaceon; Lv. 81–82).
-   - **I'll pay:** $50,000 counts as a pass.
-2. Either way a man bursts in: a gang is stealing the Fallen Red Star. The chief and his old friend run out.
-3. Walk up towards the Red Star (the scene starts a few steps north-west of the chief's door). Team Rocket's Petrel and Marauder beat the chief and his friend, while Maxie and Archie shine the Red and Blue Orbs on the stone. You fight **Executive Marauder** (Tyranitar 90 …) and **Executive Petrel** (Nidoking 87 …) together in a Double Battle. A loss whites you out and you can retry.
-4. After your win, the stone wakes **Deoxys**. Petrel catches it with a special ball and they escape. The chief confirms you've passed the Six Island trial and begs you to bring Deoxys back.
-**Reward:** the Six Island trial pass. Deoxys comes back post-game (below).
+**Como funciona:**
+1. Fale com o chefe e diga que está aqui pela peregrinação. A regra dele: derrote-o **usando exatamente três Pokémon: Sharpedo, Whiscash e Crawdaunt**, ou pague **$50.000**.
+   - **Vou batalhar:** sua equipe precisa ser exatamente esses três (caso contrário, "organize sua equipe"). Depois enfrente **Elder Wensha** (Walrein, Glalie, Lapras, Abomasnow, Dewgong, Glaceon; Nv. 81–82).
+   - **Vou pagar:** $50.000 contam como aprovação.
+2. De qualquer jeito, um homem entra correndo: uma gangue está roubando a Fallen Red Star. O chefe e o velho amigo dele saem correndo.
+3. Caminhe em direção à Red Star (a cena começa alguns passos a noroeste da porta do chefe). Petrel e Marauder, da Equipe Rocket, derrotam o chefe e o amigo, enquanto Maxie e Archie iluminam a pedra com as Red e Blue Orbs. Você enfrenta o **Executivo Marauder** (Tyranitar 90 …) e o **Executivo Petrel** (Nidoking 87 …) juntos em uma Batalha em Duplas. Perder faz você desmaiar e você pode tentar de novo.
+4. Após sua vitória, a pedra desperta **Deoxys**. Petrel o captura com uma bola especial e eles fogem. O chefe confirma que você passou no desafio de Six Island e implora para você trazer Deoxys de volta.
+**Recompensa:** a aprovação no desafio de Six Island. Deoxys volta no pós-jogo (abaixo).
 
-*Source:* script file 737 (script 20, L3023, L4189–L6640; flags 2195, 2347, 2348; party check L5998–L6634), file 943 (script 15, coord 213,78 with var 0x40b4 = 2, L827–L2436; `TrainerBattle 763 816` at L1585, Deoxys wakes after it, L1781–L1929; sets 0x40b4 = 3). Chief's room ≈37,68 behind Six Island door ≈216,81; door ≈168,79 is the inn/tour-guide house; Red Star ≈213,68.
+*Fonte:* arquivo de script 737 (script 20, L3023, L4189–L6640; flags 2195, 2347, 2348; checagem de equipe L5998–L6634), arquivo 943 (script 15, coord 213,78 com var 0x40b4 = 2, L827–L2436; `TrainerBattle 763 816` em L1585, Deoxys desperta depois, L1781–L1929; define 0x40b4 = 3). Sala do chefe ≈37,68 atrás da porta de Six Island ≈216,81; porta ≈168,79 é a casa da pousada/guia turístico; Red Star ≈213,68.
 
-## Ritual Shrine (Seven Island): Giovanni takes the Azure Flute
+## Ritual Shrine (Seven Island): Giovanni pega a Azure Flute
 <!-- quest: kind=main; id=q-0168 -->
 
-**Where:** the shrine at the north edge of Seven Island's village. The map name says **Ritual Shrine**; the islanders call it the **Relic Shrine**. Same place.
+**Onde:** o santuário na extremidade norte da vila de Seven Island. O nome do mapa diz **Ritual Shrine**; os ilhéus o chamam de **Relic Shrine**. É o mesmo lugar.
 
-**Who gets it / when:** only after you've completed the Island Pilgrimage. Before that, the shrine keeper and her Vaporeon stand in the way of the inner chamber ("only those who have completed the Island Pilgrimage may enter").
+**Quem recebe / quando:** apenas depois de você concluir a Peregrinação das Ilhas. Antes disso, a guardiã do santuário e seu Vaporeon ficam bloqueando o caminho para a câmara interna ("apenas quem concluiu a Peregrinação das Ilhas pode entrar").
 
-**How it works:** talk to the shrine keeper (with her Vaporeon) at the far north end of the shrine. Giovanni, Cyrus and Archer appear. You battle **Executive Archer** (Ho-Oh Lv. 95, Torkoal, Houndoom, Electrode, Shiftry, Muk); a loss whites you out. Then Palkia links the shrine to Mt. Silver, snow falls, and Charon picks up the Azure Flute. Team Rocket teleports to the Ruins of Alph.
+**Como funciona:** fale com a guardiã do santuário (com seu Vaporeon) na ponta norte do santuário. Giovanni, Cyrus e Archer aparecem. Você enfrenta o **Executivo Archer** (Ho-Oh Nv. 95, Torkoal, Houndoom, Electrode, Shiftry, Muk); perder faz você desmaiar. Então Palkia liga o santuário a Mt. Silver, começa a nevar e Charon pega a Azure Flute. A Equipe Rocket se teleporta para as Ruins of Alph.
 
-**Reward:** none. Follow them to the **Ruins of Alph**: Giovanni summons Arceus with the Azure Flute and captures it ([Ruins of Alph: Giovanni catches Arceus](08-cherrygrove-to-azalea.md#ruins-of-alph-giovanni-catches-arceus-league-hq-lead)). Then report to President Goodshow at League HQ.
+**Recompensa:** nenhuma. Siga-os até as **Ruins of Alph**: Giovanni invoca Arceus com a Azure Flute e o captura ([Ruins of Alph: Giovanni captura Arceus](08-cherrygrove-to-azalea.md#ruins-of-alph-giovanni-captura-arceus-pista-do-qg-da-liga)). Depois reporte ao Presidente Goodshow no QG da Liga.
 
-**Notes:** the wall carvings ("Rootless snow falls", "The flute's song sounds once more") are flavour for this scene, not a puzzle.
+**Notas:** as inscrições na parede ("Neve sem raiz cai", "A canção da flauta soa mais uma vez") são apenas ambientação para esta cena, não um quebra-cabeça.
 
-*Source:* script file 942 (map script 1: with flag 2137 clear, L226 moves the keeper and her Vaporeon, objects 3 and 4, into the passage at ≈15–16,26; script 4 L295–L1882, `TrainerBattle` 999; sets 0x40b7 = 2), file 870 L2490 (sets 2137). Shrine keeper ≈16,3; shrine entrance ≈15,46 (Seven Island door ≈241,105).
+*Fonte:* arquivo de script 942 (script de mapa 1: com flag 2137 limpa, L226 move a guardiã e o Vaporeon, objetos 3 e 4, para a passagem em ≈15–16,26; script 4 L295–L1882, `TrainerBattle` 999; define 0x40b7 = 2), arquivo 870 L2490 (define 2137). Guardiã ≈16,3; entrada do santuário ≈15,46 (porta em Seven Island ≈241,105).
 
-## One Island: a photo with Latios or Latias (→ Black Glasses)
+## One Island: uma foto com Latios ou Latias (→ Black Glasses)
 <!-- quest: kind=side; id=q-0169 -->
 
-**Where:** a tourist on One Island, a few steps south of the Pokémon Center door, who dreams of a photo with One Island's guardians.
+**Onde:** uma turista em One Island, alguns passos ao sul da porta do Centro Pokémon, que sonha em tirar uma foto com os guardiões de One Island.
 
-**Who gets it / when:** once you have Latios or Latias ([Secret Forest](05-saffron-cinnabar.md#secret-forest-one-island-latios-latias-and-the-soul-dew)).
+**Quem recebe / quando:** depois que você tiver Latios ou Latias ([Secret Forest](05-saffron-cinnabar.md#secret-forest-one-island-latios-latias-e-o-soul-dew)).
 
-**How it works:** put **Latias or Latios first** in your party (it must not be fainted) and talk to her. Agree to the photo.
+**Como funciona:** coloque **Latias ou Latios na liderança** da sua equipe (não pode estar desmaiado) e fale com ela. Aceite a foto.
 
-**Reward:** **Black Glasses**, once.
+**Recompensa:** **Black Glasses**, uma vez.
 
-*Source:* script file 845 (script 7, L1337–L2980; flag 1114). Tourist ≈141,151 (Pokémon Center door ≈142,147).
+*Fonte:* arquivo de script 845 (script 7, L1337–L2980; flag 1114). Turista ≈141,151 (porta do Centro Pokémon ≈142,147).
 
-## Six Island: the Crawdaunt wallet thief (before the Lucky Meowth God)
+## Six Island: o Crawdaunt ladrão de carteiras (antes do Deus Meowth da Sorte)
 <!-- quest: kind=side; id=q-0170; missable=yes -->
 
-**Where:** a tourist admiring a Crawdaunt near the Six Island ferry dock (just south of the ferry man). Its owner, **Sailor John**, stands across the water to the east (south-west of the Fallen Red Star).
+**Onde:** uma turista admirando um Crawdaunt perto do cais de Six Island (logo ao sul do barqueiro). O dono dele, **Sailor John**, fica do outro lado da água, a leste (a sudoeste da Fallen Red Star).
 
-**Who gets it / when:** any time before the Island Forest changes: that only happens if you let Jessie, James and Meowth stay on Six Island and then enter the forest ([post-game entry below](#six-island-deoxys-and-the-lucky-meowth-god-post-game)). In the arrest endings the quest stays open.
+**Quem recebe / quando:** a qualquer momento antes de a Island Forest mudar: isso só acontece se você deixar Jessie, James e Meowth ficarem em Six Island e depois entrar na floresta ([entrada de pós-jogo abaixo](#six-island-deoxys-e-o-deus-meowth-da-sorte-pós-jogo)). Nos finais de prisão, a missão continua aberta.
 
-**How it works:**
-1. Talk to the tourist: the Crawdaunt grabs her wallet and swims off. She can't Surf and asks you to get it back.
-2. **Surf** over to Sailor John and choose "Give the tourist's wallet back". He demands a duel by island tradition: "Bring it. I'm not scared of you" or "Give it back, or I'll make you" both start the battle (Crawdaunt 62, Sneasel 63, Murkrow 64, Banette 65). "Forget it" backs out; you can come back.
-3. Win and you take the wallet back to her automatically. A loss whites you out.
-**Reward:** **$20,000**.
+**Como funciona:**
+1. Fale com a turista: o Crawdaunt agarra a carteira dela e sai nadando. Ela não sabe usar Surf e pede para você recuperá-la.
+2. Use **Surf** até Sailor John e escolha "Devolver a carteira da turista". Ele exige um duelo pela tradição da ilha: "Pode vir. Não tenho medo de você" ou "Devolva, ou eu faço você devolver" iniciam a batalha (Crawdaunt 62, Sneasel 63, Murkrow 64, Banette 65). "Esquece" recua; você pode voltar.
+3. Vença e você devolve a carteira a ela automaticamente. Uma derrota faz você desmaiar.
+**Recompensa:** **$20.000**.
 
-*Source:* script file 943 (scripts 5, 7; L2645–L2854, L2917–L5662; flags 2177, 2178, 2179). Tourist ≈172,86 (ferry man ≈170,83); Sailor John ≈202,85.
+*Fonte:* arquivo de script 943 (scripts 5, 7; L2645–L2854, L2917–L5662; flags 2177, 2178, 2179). Turista ≈172,86 (barqueiro ≈170,83); Sailor John ≈202,85.
 
-## Seven Island: the Clamperl pearl scam
+## Seven Island: o golpe da pérola do Clamperl
 <!-- quest: kind=side; id=q-0171 -->
 
-**Where:** the generous granny's house on Seven Island (the east house door; she's right inside) and the beach just south-east of that door.
+**Onde:** a casa da vovó generosa em Seven Island (a porta da casa leste; ela fica logo na entrada) e a praia logo a sudeste dessa porta.
 
-**How it works:**
-1. Enter the granny's house and talk to the girl standing next to her: the girl sobs that her Clamperl lost its pearl, and the granny lends her a **Big Pearl**.
-2. Outside, the girl and her Clamperl now stand on the beach a few steps south-east of the house door, gloating. Choose "You lied! Give back the Big Pearl" and beat **Lady Mina** (Clamperl 62, Vespiquen 63, Muk 64, Kricketune 65). She hands over the **Big Pearl**.
-3. Tell the granny. Whatever you answer, she lets you keep the pearl.
-**Reward:** **Big Pearl**. One time.
+**Como funciona:**
+1. Entre na casa da vovó e fale com a garota parada ao lado dela: a garota chora dizendo que seu Clamperl perdeu a pérola, e a vovó empresta a ela uma **Big Pearl**.
+2. Do lado de fora, a garota e seu Clamperl agora ficam na praia alguns passos a sudeste da porta da casa, se gabando. Escolha "Você mentiu! Devolva a Big Pearl" e derrote **Lady Mina** (Clamperl 62, Vespiquen 63, Muk 64, Kricketune 65). Ela entrega a **Big Pearl**.
+3. Conte à vovó. Qualquer que seja sua resposta, ela deixa você ficar com a pérola.
+**Recompensa:** **Big Pearl**. Uma vez.
 
-*Source:* script file 737 (scripts 21, 24, 26; L3056, L1182–L1325, L3147, L4252–L5097; flags 2184, 2199; script 21 moves the girl next to the granny on map load, script 24 is the scene when you talk to her), file 870 (script 19, L1155–L2021; flag 2200). Granny ≈37,101 behind Seven Island door ≈249,137; girl on the beach ≈253,140.
+*Fonte:* arquivo de script 737 (scripts 21, 24, 26; L3056, L1182–L1325, L3147, L4252–L5097; flags 2184, 2199; script 21 move a garota para perto da vovó ao carregar o mapa, script 24 é a cena ao falar com ela), arquivo 870 (script 19, L1155–L2021; flag 2200). Vovó ≈37,101 atrás da porta de Seven Island ≈249,137; garota na praia ≈253,140.
 
-## Seven Island: the snack thief (Kecleon)
+## Seven Island: o ladrão de lanches (Kecleon)
 <!-- quest: kind=side; id=q-0172 -->
 
-**Where:** a tourist whose snacks keep vanishing (a few steps south of the Relic Shrine entrance), and an invisible "something blocking the way" a few steps east of the shrine entrance, at the north edge of town.
+**Onde:** uma turista cujos lanches vivem sumindo (alguns passos ao sul da entrada do Relic Shrine), e "alguma coisa invisível bloqueando o caminho" alguns passos a leste da entrada do santuário, na ponta norte da cidade.
 
-**How it works:**
-1. Talk to the tourist first.
-2. Check the blocked spot with an **Alomomola first in your party** (not fainted; Alomomola is found by Surfing on Route 19, Route 30 or at Tohjo Falls). The scene then plays Noctowl's cry and a "Nooo-tow!" line, so it was probably meant for Noctowl, but only Alomomola works (tested in an emulator: with a Noctowl in front nothing happens; see [Known issues](known-issues.md#sevii-islands-and-indigo-plateau)). Your Pokémon spots a **Kecleon** eating snacks, and it attacks: a **wild Kecleon, Lv. 25**. A loss whites you out.
-3. Beat it, catch it or run away (running counts the same as a win; only a loss whites you out): you pick up a **Lava Cookie**. Tell the tourist for an **Old Gateau**.
-**Reward:** Lava Cookie + Old Gateau (and a Kecleon if you catch it).
+**Como funciona:**
+1. Fale primeiro com a turista.
+2. Examine o ponto bloqueado com um **Alomomola na liderança da sua equipe** (não desmaiado; Alomomola é encontrado usando Surf na Rota 19, Rota 30 ou em Tohjo Falls). A cena então toca o grito de Noctowl e uma fala "Nooo-tow!", então provavelmente foi planejada para Noctowl, mas apenas Alomomola funciona (testado em emulador: com um Noctowl na frente nada acontece; veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau)). Seu Pokémon flagra um **Kecleon** comendo os lanches, e ele ataca: um **Kecleon selvagem, Nv. 25**. Uma derrota faz você desmaiar.
+3. Derrote-o, capture-o ou fuja (fugir conta o mesmo que vencer; apenas derrota faz você desmaiar): você pega um **Lava Cookie**. Conte à turista para ganhar um **Old Gateau**.
+**Recompensa:** Lava Cookie + Old Gateau (e um Kecleon se você o capturar).
 
-*Source:* script file 870 (scripts 9, 12; L988–L1498, L1038–L1766; flags 2197, 2198; L1038 compares the first healthy party Pokémon with species 594; `WildBattle 352` at L1703 is followed by `CheckBattleWon`, so fleeing takes the win path, and only a loss jumps to L1032 `WhiteOut`). Tourist ≈240,109; blocked spot ≈245,103 (shrine door ≈241,105). Emulator (`emu_harness.py guide0107 --case kecleon`): Alomomola lead → cries 164 (Noctowl), msgs 33–37 and a wild Kecleon (352); Noctowl lead → msg 33 only.
+*Fonte:* arquivo de script 870 (scripts 9, 12; L988–L1498, L1038–L1766; flags 2197, 2198; L1038 compara o primeiro Pokémon saudável da equipe com a espécie 594; `WildBattle 352` em L1703 é seguido por `CheckBattleWon`, então fugir segue o caminho de vitória, e apenas derrota pula para L1032 `WhiteOut`). Turista ≈240,109; ponto bloqueado ≈245,103 (porta do santuário ≈241,105). Emulador (`emu_harness.py guide0107 --case kecleon`): Alomomola na liderança → grito 164 (Noctowl), msgs 33–37 e um Kecleon selvagem (352); Noctowl na liderança → apenas msg 33.
 
-## Victory Road 3F (final chapter): Silver's and Crystal's confessions
+## Victory Road 3F (capítulo final): as declarações de Silver e Crystal
 <!-- quest: kind=side; id=q-0173; missable=yes -->
 
-**Where:** Victory Road 3F, during the final march on Team Rocket (after the barrier at the gate is broken).
+**Onde:** Victory Road 3F, durante a marcha final contra a Equipe Rocket (depois que a barreira no portão é quebrada).
 
-**How it works:** 3F has two companion scenes. Talk to the companion again afterwards and you get a confession if you've unlocked the romance (any finished love reading from the Goldenrod fortune-teller), that partner isn't closed off, and you haven't confessed to anyone yet. The confession heals your party and uses up your one confession. What closes each partner off is listed in the [central romance entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry).
+**Como funciona:** o 3F tem duas cenas com companheiros. Fale com o companheiro de novo depois e você recebe uma declaração caso tenha desbloqueado o romance (qualquer leitura amorosa concluída com a vidente de Goldenrod), esse par não esteja bloqueado e você ainda não tenha se declarado a ninguém. A declaração cura sua equipe e consome sua única declaração. O que bloqueia cada par está listado na [entrada central do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central).
 
-| Where | Scene first | Partner | Player |
+| Onde | Cena primeiro | Par | Jogador |
 |---|---|---|---|
-| east side of 3F | a Multi Battle with **Silver** against Giovanni's Arceus clone (Giovanni: Arceus Lv. 100, Golem, Garchomp, Gliscor) and a second, unnamed opponent (Nidoqueen, Steelix, Aggron, Whiscash, Lv. 100) | **Silver** (if not closed off) | female |
-| west side of 3F | save **Crystal** and Suicune: beat Pokéfan Tanner (Lv. 81–82), then a Multi Battle at Crystal's side against two Grunts | **Crystal** (if not closed off) | male |
+| lado leste do 3F | uma Batalha Múltipla com **Silver** contra o clone de Arceus de Giovanni (Giovanni: Arceus Nv. 100, Golem, Garchomp, Gliscor) e um segundo oponente sem nome (Nidoqueen, Steelix, Aggron, Whiscash, Nv. 100) | **Silver** (se não estiver bloqueado) | menina |
+| lado oeste do 3F | salve **Crystal** e Suicune: derrote Pokéfan Tanner (Nv. 81–82), depois uma Batalha Múltipla ao lado de Crystal contra dois Recrutas | **Crystal** (se não estiver bloqueada) | menino |
 
-The [Indigo Plateau slope](07-league-to-cherrygrove.md#indigo-plateau-slope-final-chapter-stevens-and-cynthias-confessions) above Victory Road has two more: **Steven** (female players; see the tournament entry for what closes his route) and **Cynthia** (male players).
-**Notes:** the confessions don't depend on your starter. On 3F the starter only decides who the disguised Janine is during the qualifiers. After Crystal's scene, Cassidy & Butch, then Jessie & James, block the exit (two double battles, Lv. 67–82, plus James's Lv. 30 Meowth).
+A [encosta de Indigo Plateau](07-league-to-cherrygrove.md#encosta-de-indigo-plateau-capítulo-final-as-declarações-de-steven-e-cynthia) acima de Victory Road tem mais duas: **Steven** (jogadoras meninas; veja a entrada do torneio para o que fecha a rota dele) e **Cynthia** (jogadores meninos).
+**Notas:** as declarações não dependem do seu inicial. No 3F o inicial decide apenas quem é a Janine disfarçada durante as eliminatórias. Após a cena da Crystal, Cassidy & Butch e depois Jessie & James bloqueiam a saída (duas batalhas em duplas, Nv. 67–82, além do Meowth Nv. 30 do James).
 
-*Source:* script file 110 (script 22 coord 50,32 var 0x409e = 12, `MultiBattle` 1005/496/1006; script 25 L2031–L6395; script 26 coord 17,30 var 0x409e = 13; script 29 L3499–L8106; script 31, `TrainerBattle` 1011+1012, 13+23; L6395 sets 1645), file 923 (Steven L1336–L1379, Cynthia L1801–L1840). Confession checks: flag 1618 (love reading, file 895), 1645 (already confessed), exclusion flags 2157 (Silver), 2145 (Crystal), 2155 (Steven), 2144 (Cynthia). Positions: Silver ≈43,29, Crystal ≈25,31.
+*Fonte:* arquivo de script 110 (script 22 coord 50,32 var 0x409e = 12, `MultiBattle` 1005/496/1006; script 25 L2031–L6395; script 26 coord 17,30 var 0x409e = 13; script 29 L3499–L8106; script 31, `TrainerBattle` 1011+1012, 13+23; L6395 define 1645), arquivo 923 (Steven L1336–L1379, Cynthia L1801–L1840). Checagens de declaração: flag 1618 (leitura amorosa, arquivo 895), 1645 (já declarado), flags de exclusão 2157 (Silver), 2145 (Crystal), 2155 (Steven), 2144 (Cynthia). Posições: Silver ≈43,29, Crystal ≈25,31.
 
-## Sky Pillar Peak: Rayquaza (post-game, Jade Orb)
+## Sky Pillar Peak: Rayquaza (pós-jogo, Jade Orb)
 <!-- quest: kind=side; id=q-0174 -->
 
-**Where:** the top of Sky Pillar Peak, the spot where Rayquaza appeared: walk straight north from where you come out of the cave, to the far end of the summit.
+**Onde:** o topo de Sky Pillar Peak, o ponto onde Rayquaza apareceu: caminhe reto para o norte a partir de onde você sai da caverna, até o extremo norte do cume.
 
-**Who gets it / when:** after your final Hall of Fame entry, with the **Jade Orb** in your Bag (Lance brings it to your house in Pallet Town with the Red and Blue Orbs: [Lance's visit home](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame)).
+**Quem recebe / quando:** após sua entrada final no Hall da Fama, com a **Jade Orb** na Mochila (Lance a leva para sua casa em Pallet Town junto com as Red e Blue Orbs: [a visita de Lance em casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final)).
 
-**How it works:** check the spot. "The Jade Orb... is glowing faintly green. Use the Jade Orb?" → Yes: **wild Rayquaza, Lv. 95**.
+**Como funciona:** examine o ponto. "A Jade Orb... está brilhando com uma luz verde fraca. Usar a Jade Orb?" → Sim: **Rayquaza selvagem, Nv. 95**.
 
-**Notes:** **one chance.** Catching it, knocking it out or running all end it for good; nothing brings it back. A loss whites you out and you can try again. Save first.
+**Notas:** **chance única.** Capturar, derrotar ou fugir encerra tudo para sempre; nada o traz de volta. Uma derrota faz você desmaiar e permite tentar de novo. Salve antes.
 
-*Source:* script file 914 (script 3, L1366–L1682; flag 2261 required, flag 2165 set after the battle and never cleared), file 842 L1932 (Jade Orb). Spot ≈16,11 (cave exit ≈16,25). The final Hall of Fame clears Zapdos's hide flag 1786 once (file 822 L2478); later entries don't.
+*Fonte:* arquivo de script 914 (script 3, L1366–L1682; flag 2261 obrigatória, flag 2165 definida após a batalha e nunca limpa), arquivo 842 L1932 (Jade Orb). Ponto ≈16,11 (saída da caverna ≈16,25). O Hall da Fama final limpa a flag de ocultação 1786 do Zapdos uma vez (arquivo 822 L2478); entradas posteriores não.
 
-## Six Island: Deoxys and the Lucky Meowth God (post-game)
+## Six Island: Deoxys e o Deus Meowth da Sorte (pós-jogo)
 <!-- quest: kind=side; id=q-0175 -->
 
-**Who gets it / when:** after your final Hall of Fame entry, once Lance has brought the seized legendary items to your home ([Lance's visit home](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame)). The Fallen Red Star is back in its spot on Six Island, north of the chief's door.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama, depois que Lance tiver levado os itens lendários apreendidos para a sua casa ([a visita de Lance em casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final)). A Fallen Red Star volta ao lugar dela em Six Island, ao norte da porta do chefe.
 
-**How it works:**
-1. With both the **Red Orb and the Blue Orb** in your Bag, check the Red Star. It moves, and **Deoxys** charges at you: a **wild Deoxys, Lv. 95**. **One chance, and save first:** the Red Star vanishes for good the moment the battle starts. If you knock Deoxys out or run, it's gone. **If you lose, it's gone too**, and so is the rest of this entry: you white out, the chief never makes his claim, and Jessie, James and Meowth never turn up at the Island Restaurant. Reload your save instead. (Tested in an emulator: after a loss the Red Star is gone.)
-2. The chief storms in: you've destroyed the island's only tourist attraction. He wants **100 million** or he'll sue. The alternative: find the legendary **Lucky Meowth God** in the Alto Mare Islands.
-3. Go to the **Island Restaurant on One Island**. Jessie, James and their Meowth are working there as waiters. Talk to any of them and choose:
+**Como funciona:**
+1. Com tanto a **Red Orb quanto a Blue Orb** na Mochila, examine a Red Star. Ela se move, e **Deoxys** avança contra você: um **Deoxys selvagem, Nv. 95**. **Chance única, e salve antes:** a Red Star desaparece para sempre no instante em que a batalha começa. Se você derrotar Deoxys ou fugir, ele já era. **Se você perder, ele também some**, e o mesmo acontece com o resto desta entrada: você desmaia, o chefe nunca faz a cobrança, e Jessie, James e Meowth nunca aparecem no Island Restaurant. Em vez disso, recarregue o save. (Testado em emulador: após uma derrota a Red Star sumiu.)
+2. O chefe entra furioso: você destruiu a única atração turística da ilha. Ele quer **100 milhões** ou vai processar você. A alternativa: encontrar o lendário **Deus Meowth da Sorte** nas Ilhas Alto Mare.
+3. Vá ao **Island Restaurant em One Island**. Jessie, James e o Meowth deles estão trabalhando lá como garçons. Fale com qualquer um deles e escolha:
 
-| Choice | What happens |
+| Escolha | O que acontece |
 |---|---|
-| I'll bring you to justice | battle Jessie & James (Double Battle, Lv. 67–69, plus James's Lv. 30 Meowth). You free Meowth and hand the two over to the League at the Indigo Plateau. |
-| **I need a Meowth God** | they come with you to the chief's house. The talking Meowth is accepted as the Meowth God, and the chief drops the claim. He then wants to throw out Jessie and James, and Meowth insists they stay. Choose again: |
+| Vou entregá-los à justiça | batalhe contra Jessie & James (Batalha em Duplas, Nv. 67–69, além do Meowth Nv. 30 do James). Você liberta Meowth e entrega os dois à Liga no Indigo Plateau. |
+| **Preciso de um Deus Meowth** | eles acompanham você até a casa do chefe. O Meowth falante é aceito como o Deus Meowth, e o chefe retira a cobrança. Ele então quer expulsar Jessie e James, e Meowth insiste que eles fiquem. Escolha de novo: |
 
-   - **Let them stay on Six Island:** all three stay.
-   - **Take Jessie and James away:** battle the chief (Elder Wensha, Lv. 81–82), then Jessie & James, and take them to the League.
-4. **Only if all three stayed:** walk into the **Island Forest** through its west entrance (the door in the north-west of Six Island); the change happens one step inside the entrance. From then on Six Island is a thriving farming island run by the trio, and many NPCs change.
-**Reward:** Deoxys. Either way the chief's claim is settled.
+   - **Deixá-los ficar em Six Island:** os três ficam.
+   - **Levar Jessie e James embora:** batalhe contra o chefe (Elder Wensha, Nv. 81–82), depois contra Jessie & James, e leve-os à Liga.
+4. **Apenas se os três ficarem:** entre na **Island Forest** pela entrada oeste (a porta no noroeste de Six Island); a mudança acontece um passo dentro da entrada. A partir daí Six Island vira uma próspera ilha agrícola administrada pelo trio, e muitos NPCs mudam.
+**Recompensa:** Deoxys. De qualquer jeito a cobrança do chefe é resolvida.
 
-**Notes:** the "let them stay" ending changes the Island Forest for good. Finish the [forest's](05-saffron-cinnabar.md#island-forest-six-island-before-the-lucky-meowth-god) toll thug, stolen doll and **wishing pond** (the romance reset) and the [Crawdaunt wallet quest](#six-island-the-crawdaunt-wallet-thief-before-the-lucky-meowth-god) first. In the two arrest endings Meowth ends up in the chief's house as the Meowth God, but the island doesn't change.
+**Notas:** o final "deixá-los ficar" altera a Island Forest para sempre. Conclua antes o valentão do pedágio, a boneca roubada e a **lagoa dos desejos** (a reinicialização de romance) da [floresta](05-saffron-cinnabar.md#island-forest-six-island-antes-do-deus-meowth-da-sorte) e a [missão da carteira do Crawdaunt](#six-island-o-crawdaunt-ladrão-de-carteiras-antes-do-deus-meowth-da-sorte). Nos dois finais de prisão, Meowth acaba na casa do chefe como o Deus Meowth, mas a ilha não muda.
 
-*Source:* Red Star ≈213,68; forest trigger ≈34,50 (Six Island door ≈175,76 → forest ≈33,51). Script file 943 (script 11, L3552–L4987: `HidePerson 4` at L3623, which sets the Red Star's hide flag 2188, runs before `WildBattle 386` Lv. 95 at L5002; a loss jumps to L3755 `WhiteOut`, skipping the chief's scene L5026–L6407, the only reachable clear of flag 1331, the hide flag of Jessie, James and Meowth in the restaurant; tested in an emulator, CN and EN: 2188 already set when the battle starts, still set after the white-out, Red Star gone and 1331 still set back on Six Island, work/build/harness/guide-review-20261006/ch06/deoxys_*), file 894 (scripts 17–19, L3029–L5349; sets 0x40af = 14, flags 2181, 1331, 1448), file 55 (script 17, coord 34,50 with var 0x40af = 14: clears 2180, sets 2177, 2348), file 842 L2205 (clears 2188), file 737 (scripts 20, 27–29).
+*Fonte:* Red Star ≈213,68; gatilho da floresta ≈34,50 (porta em Six Island ≈175,76 → floresta ≈33,51). Arquivo de script 943 (script 11, L3552–L4987: `HidePerson 4` em L3623, que define a flag de ocultação 2188 da Red Star, roda antes de `WildBattle 386` Nv. 95 em L5002; uma derrota pula para L3755 `WhiteOut`, pulando a cena do chefe L5026–L6407, única limpeza alcançável da flag 1331, a flag de ocultação de Jessie, James e Meowth no restaurante; testado em emulador, CN e EN: 2188 já definida quando a batalha começa, continua definida após o desmaio, Red Star sumiu e 1331 ainda definida de volta a Six Island, work/build/harness/guide-review-20261006/ch06/deoxys_*), arquivo 894 (scripts 17–19, L3029–L5349; define 0x40af = 14, flags 2181, 1331, 1448), arquivo 55 (script 17, coord 34,50 com var 0x40af = 14: limpa 2180, define 2177, 2348), arquivo 842 L2205 (limpa 2188), arquivo 737 (scripts 20, 27–29).
 
-## Ritual Shrine: borrowing the Azure Flute (post-game; probably unobtainable)
+## Ritual Shrine: pegando a Azure Flute emprestada (pós-jogo; provavelmente inatingível)
 <!-- quest: kind=side; id=q-0176 -->
 
-**Where:** the shrine keeper at the far north end of the Ritual Shrine.
+**Onde:** a guardiã do santuário na ponta norte do Ritual Shrine.
 
-**What the keeper offers:** after the final Hall of Fame, the keeper says the Azure Flute was returned and asks "Borrow the Azure Flute?". Yes gives you the **Azure Flute**, which you need to replay the [Arceus scene in the Ruins of Alph](08-cherrygrove-to-azalea.md#ruins-of-alph-giovanni-catches-arceus-league-hq-lead) and for the [Sinjoh Ruins](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-temple-of-arceus-regigigas-and-arceus-after-the-final-hall-of-fame).
+**O que a guardiã oferece:** após o Hall da Fama final, a guardiã diz que a Azure Flute foi devolvida e pergunta "Pegar a Azure Flute emprestada?". Sim entrega a **Azure Flute**, da qual você precisa para repetir a [cena de Arceus nas Ruins of Alph](08-cherrygrove-to-azalea.md#ruins-of-alph-giovanni-captura-arceus-pista-do-qg-da-liga) e para as [Sinjoh Ruins](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-templo-de-arceus-regigigas-e-arceus-após-o-hall-da-fama-final).
 
-**Catch:** the keeper checks your story progress first. Once you've reported to President Goodshow at League HQ after the Arceus scene (a story step before the final Hall of Fame), she only says "Please keep the Azure Flute safe" and never gives it. In a normal playthrough that report always comes before the final Hall of Fame, so the offer can't be reached. The keeper's check was tested in an emulator (after the report she only says "keep it safe"; with the story one step earlier she hands over the flute); that the report always comes first is read from the scripts. See [Known issues](known-issues.md#sevii-islands-and-indigo-plateau).
+**O problema:** a guardiã checa seu progresso na história primeiro. Depois que você tiver se reportado ao Presidente Goodshow no QG da Liga após a cena de Arceus (uma etapa da história antes do Hall da Fama final), ela só diz "Por favor, mantenha a Azure Flute em segurança" e nunca a entrega. Em uma jogada normal, esse relatório sempre vem antes do Hall da Fama final, então a oferta não pode ser alcançada. A checagem da guardiã foi testada em emulador (após o relatório ela só diz "mantenha em segurança"; com a história um passo antes ela entrega a flauta); o fato de o relatório sempre vir primeiro foi lido nos scripts. Veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau).
 
-*Source:* keeper ≈16,3 (with the pilgrimage flag 2137 clear, script 1 moves her to ≈15,26). Script file 942 (script 4 L104–L293, L516–L547; var 0x40b7 ≥ 4 checked before flag 2261), file 31 L3316 (League HQ sets 0x40b7 = 4 before the Hall of Fame), files 49 L694 and 131 L590 (use the flute). Writes to 0x40b7: 17 @2509 (1), 129 @1183 (1), 769 @2423 (0), 49 @5260 (3, Arceus scene), 31 @3316 (4), 942 @539 (5) and @1874 (2), 131 @1288/@1367 (6/7). Emulator (`emu_harness.py guide0107 --case azure_flute`, 2261 and 2137 set): 0x40b7 = 4 → 624#47, no item; 0x40b7 = 3 → 624#45, Yes → item 536, 0x40b7 = 5.
+*Fonte:* guardiã ≈16,3 (com a flag da peregrinação 2137 limpa, script 1 a move para ≈15,26). Arquivo de script 942 (script 4 L104–L293, L516–L547; var 0x40b7 ≥ 4 checada antes da flag 2261), arquivo 31 L3316 (QG da Liga define 0x40b7 = 4 antes do Hall da Fama), arquivos 49 L694 e 131 L590 (usam a flauta). Escritas em 0x40b7: 17 @2509 (1), 129 @1183 (1), 769 @2423 (0), 49 @5260 (3, cena de Arceus), 31 @3316 (4), 942 @539 (5) e @1874 (2), 131 @1288/@1367 (6/7). Emulador (`emu_harness.py guide0107 --case azure_flute`, 2261 e 2137 definidas): 0x40b7 = 4 → 624#47, sem item; 0x40b7 = 3 → 624#45, Sim → item 536, 0x40b7 = 5.
 
-## Sevii Islands: small extras
+## Ilhas Sevii: pequenos extras
 <!-- quest: kind=side; id=q-0177 -->
 
-- **Six Island fisherman** (on the shore between the ferry dock and Sailor John): sells Deep Sea Tooth and Deep Sea Scale for $1,000 and Shoal Shell for $200. The **Shell Bell** is listed at $5,000 but actually costs **$200**.
-- **Ace Trainer Boris, Six Island's security guard** (a few steps west of the chief's door): repeatable Single or Double battle (Arcanine, Mightyena, Houndoom, Smeargle, Absol, Manectric; Lv. 81–82).
-- **Seven Island Firebreather Helios** (with his Magmortar, in the middle of the village): one battle (Lv. 62–65) for a **Rare Candy**.
-- **Seven Island Ace Trainer Echo** (north part of the village, a few steps south-west of the snack tourist): repeatable Single or Double battle (Lv. 81–82).
-- **Seven Island researcher** (behind the west house door; he's right inside): the legend of Regigigas. He only **theorises** that bringing **Regirock, Regice and Registeel** to the Relic Shrine would wake it; nothing happens there. Regigigas is at the Sinjoh Ruins ([Lake of Rage, Blackthorn City and beyond](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-temple-of-arceus-regigigas-and-arceus-after-the-final-hall-of-fame)).
-- **Two Island angler** (with a Super Rod in your Bag): tells you where to find Squirtle, Totodile, Shellder, Horsea, Feebas, Suicune, Kyogre and Manaphy.
-- **Tri Attack** (Six Island researcher, a Lure Ball) and **Grass Whistle** (One Island, a Rare Candy) are in the [tutor list](/tutors/).
+- **Pescador de Six Island** (na praia entre o cais da balsa e Sailor John): vende Deep Sea Tooth e Deep Sea Scale por $1.000 e Shoal Shell por $200. O **Shell Bell** aparece listado a $5.000, mas na verdade custa **$200**.
+- **Ace Trainer Boris, guarda de segurança de Six Island** (alguns passos a oeste da porta do chefe): batalha repetível Simples ou em Duplas (Arcanine, Mightyena, Houndoom, Smeargle, Absol, Manectric; Nv. 81–82).
+- **Seven Island Firebreather Helios** (com seu Magmortar, no meio da vila): uma batalha (Nv. 62–65) por um **Rare Candy**.
+- **Seven Island Ace Trainer Echo** (parte norte da vila, alguns passos a sudoeste do turista dos lanches): batalha repetível Simples ou em Duplas (Nv. 81–82).
+- **Pesquisador de Seven Island** (atrás da porta da casa oeste; ele fica bem na entrada): a lenda de Regigigas. Ele apenas **teoriza** que levar **Regirock, Regice e Registeel** ao Relic Shrine o despertaria; nada acontece lá. Regigigas fica nas Sinjoh Ruins ([Lake of Rage, Blackthorn City e além](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-templo-de-arceus-regigigas-e-arceus-após-o-hall-da-fama-final)).
+- **Pescador de Two Island** (com uma Super Rod na Mochila): diz onde encontrar Squirtle, Totodile, Shellder, Horsea, Feebas, Suicune, Kyogre e Manaphy.
+- **Tri Attack** (pesquisador de Six Island, uma Lure Ball) e **Grass Whistle** (One Island, um Rare Candy) estão na [lista de tutores](/tutors/).
 
-*Source:* script files 943 (scripts 8, 9; L3114–L3340, L3387–L5773), 870 (scripts 10, 15), 737 (script 22; researcher L3093 only states the theory), 782 (script 4). Positions: fisherman ≈186,87, Boris ≈211,80 (chief's door ≈216,81), Helios ≈238,130, Echo ≈236,112, researcher ≈5,101 behind Seven Island door ≈231,137.
+*Fonte:* arquivos de script 943 (scripts 8, 9; L3114–L3340, L3387–L5773), 870 (scripts 10, 15), 737 (script 22; pesquisador L3093 apenas expõe a teoria), 782 (script 4). Posições: pescador ≈186,87, Boris ≈211,80 (porta do chefe ≈216,81), Helios ≈238,130, Echo ≈236,112, pesquisador ≈5,101 atrás da porta de Seven Island ≈231,137.
 
-See [Known issues](known-issues.md#sevii-islands-and-indigo-plateau) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#sevii-islands-e-indigo-plateau) para suspeitas de bugs da hack nesta área.

@@ -17,7 +17,7 @@ class HiddenItems(unittest.TestCase):
             guide.chapter_hidden_items(chapter, self.sections)
             linked.update(chapter.get('hidden_items', []))
         self.assertEqual(linked, set(self.sections))
-        self.assertNotIn('Missing screenshots', linked)
+        self.assertNotIn('Capturas de tela ausentes', linked)
 
     def test_counts_include_spots_without_screenshots(self):
         self.assertEqual(sum(s['count'] for s in self.sections.values()), 210)
@@ -38,7 +38,7 @@ class HiddenItems(unittest.TestCase):
         text = '\n'.join(guide.chapter_hidden_items(chapter, self.sections))
         self.assertNotIn(' open', text)
         self.assertNotIn('<img', text)
-        self.assertIn('(1 without screenshots)', text)
+        self.assertIn('(1 sem captura de tela)', text)
         for source in (text, guide.escape_mdx(text)):
             page = guide.rewrite_links(source, 1, {}, [])
             self.assertIn('(../hidden-items/#digletts-cave)', page)
@@ -46,11 +46,12 @@ class HiddenItems(unittest.TestCase):
             self.assertIn('(../hidden-items/)', page)
 
     def test_areas_carry_pictures_and_directions_but_no_sources(self):
-        chapter = {'_file': 'example.toml', 'hidden_items': ['Route 3', 'Celadon City']}
+        chapter = {'_file': 'example.toml', 'hidden_items': ['Rota 3', 'Celadon City']}
         text = '\n'.join(guide.chapter_hidden_areas(chapter, self.sections))
-        self.assertIn('<section class="chapter-hidden-area" data-area="Route 3" data-spots="1" data-anchor="route-3">', text)
-        self.assertIn('![Route 3: Ultra Ball found', text)
-        self.assertIn('**Missing screenshot.**', text)
+        self.assertIn('<section class="chapter-hidden-area" data-area="Rota 3" data-spots="1" data-anchor="rota-3">', text)
+        self.assertIn('![Rota 3: Ultra Ball obtido', text)
+        self.assertIn('**Sem captura de tela.**', text)
+        self.assertNotIn('*Fonte:*', text)
         self.assertNotIn('*Source:*', text)
         self.assertIn('data-pagefind-ignore="all" hidden>', text)
         self.assertEqual(guide.chapter_hidden_areas({}, self.sections), [])

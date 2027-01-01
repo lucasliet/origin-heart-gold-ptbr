@@ -4,10 +4,10 @@ import { url } from '../lib/data';
 const { item } = Astro.props as { item: number };
 const bands = pickupBands(item);
 ---
-<p>A Pokémon with <a href={url('/abilities/pickup/')}>Pickup</a> can find this item at the levels below. Items go straight into the Bag, even if it already holds an item.</p>
-<p class="small">Pickup has a {pickup.activationPercent}% activation chance per eligible check. The overall chance includes this check.</p>
-<table class="compact pickup-item-rates"><caption class="sr-only">Pickup chance by level</caption>
-	<thead><tr><th scope="col">Pokémon level</th><th scope="col">Chance after activation</th><th scope="col">Overall chance per eligible check</th></tr></thead>
+<p>Um Pokémon com <a href={url('/abilities/pickup/')}>Pickup</a> pode encontrar este item nos níveis abaixo. Os itens vão direto para a Bag, mesmo que o Pokémon já esteja segurando um item.</p>
+<p class="small">Pickup tem {pickup.activationPercent}% de chance de ativação por verificação elegível. A chance geral já inclui essa verificação.</p>
+<table class="compact pickup-item-rates"><caption class="sr-only">Chance de Pickup por nível</caption>
+	<thead><tr><th scope="col">Nível do Pokémon</th><th scope="col">Chance após ativar</th><th scope="col">Chance geral por verificação elegível</th></tr></thead>
 	<tbody>{bands.map(band => <tr><td>{band.min}–{band.max}</td><td>{band.rate}%</td><td>≈{band.rate * pickup.activationPercent / 100}%</td></tr>)}</tbody>
 </table>
-<p class="small"><a href={url('/mechanics/#pickup')}>Full Pickup chart and how the rates work</a></p>
+<p class="small"><a href={url('/mechanics/#pickup')}>Tabela completa de Pickup e como as chances funcionam</a></p>

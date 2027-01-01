@@ -32,9 +32,16 @@ export default defineConfig({
       },
     }),
     starlight({
-      title: "Origin HeartGold English",
+      title: "Origin HeartGold PT-BR",
       description:
-        "The official site of the Origin HeartGold English translation: the English patch, a walkthrough and quest guide, Pokédex, locations, items and trainers for Origin HeartGold (起源心金) v4.0.3.",
+        "O site oficial da tradução em português brasileiro de Pokémon Origin HeartGold (起源心金) v4.0.3: patch PT-BR, detonado e guia de missões, Pokédex, locais, itens e treinadores.",
+      defaultLocale: "root",
+      locales: {
+        root: {
+          label: "Português (Brasil)",
+          lang: "pt-BR",
+        },
+      },
       social: [
         { icon: "github", label: "GitHub", href: REPO_URL },
         { icon: "discord", label: "Discord", href: DISCORD_URL },
@@ -58,17 +65,6 @@ export default defineConfig({
         ...(PREVIEW ? [{ tag: "meta", attrs: { name: "robots", content: "noindex, nofollow" } }] : []),
         ...(!PREVIEW && GOOGLE_VERIFICATION ? [{ tag: "meta", attrs: { name: "google-site-verification", content: GOOGLE_VERIFICATION } }] : []),
         ...(!PREVIEW && BING_VERIFICATION ? [{ tag: "meta", attrs: { name: "msvalidate.01", content: BING_VERIFICATION } }] : []),
-        ...(PREVIEW ? [] : [{
-          tag: "script",
-          // Only load analytics on the configured public site, never local or /preview/ builds.
-          content: `if (location.protocol === "https:" && location.origin === ${JSON.stringify(new URL(SITE_URL).origin)}) {
-            const script = document.createElement("script");
-            script.dataset.goatcounter = "https://originheartgold.goatcounter.com/count";
-            script.async = true;
-            script.src = "https://gc.zgo.at/count.js";
-            document.head.append(script);
-          }`,
-        }]),
       ],
       components: {
         MobileMenuToggle: "./src/components/MobileMenuToggle.astro",
@@ -82,48 +78,48 @@ export default defineConfig({
       },
       sidebar: [
         {
-          label: "Start here",
+          label: "Comece por aqui",
           items: [
-            { label: "Home", link: "/" },
-            { label: "Patch your game", slug: "patch" },
-            { label: "FAQ", slug: "faq" },
-            { label: "Changelog and contributors", link: "/changelog/" },
-            { label: "Save editor", link: "/save-editor/" },
-            { label: "How to use this guide", slug: "about" },
-            { label: "Mechanics and controls", slug: "mechanics" },
-            { label: "Difficulty settings", slug: "difficulty" },
-            { label: "Camera and widescreen codes", slug: "camera-codes" },
+            { label: "Início", link: "/" },
+            { label: "Aplicar patch", slug: "patch" },
+            { label: "Perguntas frequentes", slug: "faq" },
+            { label: "Histórico e colaboradores", link: "/changelog/" },
+            { label: "Editor de save", link: "/save-editor/" },
+            { label: "Como usar este guia", slug: "about" },
+            { label: "Mecânicas e controles", slug: "mechanics" },
+            { label: "Configurações de dificuldade", slug: "difficulty" },
+            { label: "Códigos de câmera e widescreen", slug: "camera-codes" },
           ],
         },
         {
-          label: "Quest guide",
+          label: "Guia de missões",
           items: [{ autogenerate: { directory: "guide" } }],
         },
         {
-          label: "Reference",
+          label: "Referência",
           items: [
             { label: "Pokémon", link: "/pokemon/" },
-            { label: "Team Builder", link: "/team-builder/" },
-            { label: "Damage calculator", link: "/damage-calc/" },
-            { label: "Locations", link: "/locations/" },
-            { label: "Calendar encounters", slug: "calendar" },
-            { label: "Items", link: "/items/" },
-            { label: "Moves", link: "/moves/" },
-            { label: "TMs and HMs", link: "/tms/" },
-            { label: "Abilities", link: "/abilities/" },
-            { label: "Overworld abilities", slug: "overworld-abilities" },
-            { label: "Type changes", link: "/type-changes/" },
-            { label: "Base stat changes", link: "/stat-changes/" },
-            { label: "Apricorn trees", slug: "apricorn-trees" },
-            { label: "Trainers", link: "/trainers/" },
-            { label: "Move tutors", link: "/tutors/" },
-            { label: "Reference sources", link: "/reference-sources/" },
+            { label: "Montador de Equipe", link: "/team-builder/" },
+            { label: "Calculadora de dano", link: "/damage-calc/" },
+            { label: "Locais", link: "/locations/" },
+            { label: "Encontros de calendário", slug: "calendar" },
+            { label: "Itens", link: "/items/" },
+            { label: "Golpes", link: "/moves/" },
+            { label: "TMs e HMs", link: "/tms/" },
+            { label: "Habilidades", link: "/abilities/" },
+            { label: "Habilidades no mapa", slug: "overworld-abilities" },
+            { label: "Mudanças de tipo", link: "/type-changes/" },
+            { label: "Mudanças de atributos base", link: "/stat-changes/" },
+            { label: "Árvores de Apricorn", slug: "apricorn-trees" },
+            { label: "Treinadores", link: "/trainers/" },
+            { label: "Tutores de golpes", link: "/tutors/" },
+            { label: "Fontes de referência", link: "/reference-sources/" },
           ],
         },
         {
-          label: "Help out",
+          label: "Ajude",
           items: [
-            { label: "Report a problem or contribute", slug: "contribute" },
+            { label: "Reportar problema ou contribuir", slug: "contribute" },
           ],
         },
       ],

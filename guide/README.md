@@ -1,44 +1,44 @@
-# Origin HeartGold walkthrough and quest guide
+# Detonado e guia de missões de Origin HeartGold
 
-Main quests, side quests, puzzles and easy-to-miss events in Origin HeartGold (起源心金 v4.0.3), in the order the game unlocks them, chapter by chapter.
+Missões principais, missões secundárias, quebra-cabeças e eventos fáceis de perder em Origin HeartGold (起源心金 v4.0.3), na ordem em que o jogo os desbloqueia, capítulo por capítulo.
 
-The quest instructions are based on the game's event scripts, maps, trainers and wild Pokémon tables, with specific audit findings noted beside the affected steps. Steps that were checked in an emulator say so; most others have not been played through. The English patch doesn't change what happens in quests, so what's described is how the original Chinese hack behaves. Directions are approximate, and steps marked "not confirmed in game" have not been checked by playing. The game starts in Pallet Town in Kanto. Johto opens up after you become Kanto Champion and finish the story scenes that follow (see [Pokémon League, Mt. Silver and New Bark Town](07-league-to-cherrygrove.md)).
+As instruções das missões baseiam-se nos scripts de eventos, mapas, treinadores e tabelas de Pokémon selvagens do jogo, com achados específicos de auditoria anotados ao lado das etapas afetadas. As etapas verificadas em emulador informam isso explicitamente; a maioria das demais não foi jogada do início ao fim. A tradução para português não altera o que acontece nas missões, então o que está descrito aqui reflete o comportamento da hack chinesa original. As direções são aproximadas, e etapas marcadas como "não confirmado em jogo" não foram verificadas jogando. O jogo começa em Pallet Town, em Kanto. Johto se abre depois que você se torna Campeão de Kanto e conclui as cenas de história seguintes (veja [Liga Pokémon, Mt. Silver e New Bark Town](07-league-to-cherrygrove.md)).
 
-Several quests depend on your **starter** (Charmander, Pikachu or Bulbasaur), gender, the weekday, or earlier choices. Each entry says so in its title or under **Who gets it**. "Post-game" in this guide means after your **final** Hall of Fame entry; things that open after your first one say so.
+Várias missões dependem do seu **inicial** (Charmander, Pikachu ou Bulbasaur), do gênero, do dia da semana ou de escolhas anteriores. Cada entrada informa isso no título ou em **Quem recebe**. Neste guia, "pós-jogo" significa após a sua entrada **final** no Hall da Fama; o que se abre após a primeira entrada informa isso claramente.
 
-On the website, every entry has a **Main quest** or **Side quest** tag. Main quests cover story and badge progression, including conditional story routes and walkthroughs; side quests cover optional activities and rewards. **Post-game** tags mark entries that open only after the final Hall of Fame. Use **Quest type** at the top of each chapter to filter them alongside your starter, character and finished quests. Your filters are remembered between chapters, and a quest you follow a direct link to always stays visible.
+No site, cada entrada tem uma etiqueta de **Missão principal** ou **Missão secundária**. Missões principais cobrem a história e a progressão das Insígnias, incluindo rotas condicionais e etapas do detonado; missões secundárias cobrem atividades opcionais e recompensas. Etiquetas de **Pós-jogo** marcam entradas que só se abrem após o Hall da Fama final. Use **Tipo de missão** no topo de cada capítulo para filtrá-las junto com seu inicial, personagem e missões concluídas. Seus filtros são lembrados entre capítulos, e uma missão acessada por link direto permanece sempre visível.
 
-The website also has [moves](/moves/), [abilities](/abilities/), [TMs and HMs](/tms/) and [items](/items/). Their evidence labels separate configured game data, in-game text, attributed author notes and specific gameplay tests. [Reference sources](/reference-sources/) explains coverage and conflicts; an author note or matching data does not prove an event can be reached.
+O site também traz [golpes](/moves/), [habilidades](/abilities/), [TMs e HMs](/tms/) e [itens](/items/). Os marcadores de evidência separam dados configurados do jogo, texto dentro do jogo, notas atribuídas ao autor e testes práticos específicos. [Fontes de referência](/reference-sources/) explica a cobertura e os conflitos; uma nota do autor ou dados compatíveis não provam que um evento possa ser alcançado.
 
-## Chapters
+## Capítulos
 
-Each chapter says where to go next (the main quest), which quests it opens up, and which ones it closes for good. Post-game chapters come last. The chapters are listed on the website; on GitHub they are the files in `guide/chapters/`, and the quest entries themselves are in the numbered files beside this one.
+Cada capítulo mostra para onde ir em seguida (a missão principal), quais missões ele desbloqueia e quais encerra para sempre. Capítulos de pós-jogo vêm por último. Os capítulos estão listados no site; no GitHub eles ficam nos arquivos em `guide/chapters/`, e as entradas das missões ficam nos arquivos numerados ao lado deste.
 
 <!-- chapter-list -->
 
-- [Hidden items](hidden-items.md): every hidden item with a screenshot of where to stand and press A.
-- [Known issues](known-issues.md): suspected bugs in the original hack that affect quests (reported, not fixed).
+- [Itens ocultos](hidden-items.md): cada item oculto com uma captura de tela de onde parar e apertar A.
+- [Problemas conhecidos](known-issues.md): suspeitas de bugs na hack original que afetam missões (relatados, não corrigidos).
 
-## Start here
+## Comece por aqui
 
-- [Romance route: how it's unlocked, how your partner is chosen, and what locks a partner out (central entry)](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry)
-- [Field moves: which Badge each one needs](13-dungeons-and-common.md#field-moves-which-badge-each-one-needs)
-- [Pallet Town: Lance's visit home (after the final Hall of Fame)](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame): what opens up after your final Hall of Fame entry
+- [Rota do romance: como é desbloqueada, como seu par é escolhido e o que bloqueia um par (entrada central)](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central)
+- [Movimentos de campo: de qual Insígnia cada um precisa](13-dungeons-and-common.md#movimentos-de-campo-qual-insígnia-cada-um-exige)
+- [Pallet Town: a visita do Lance em casa (após o Hall da Fama final)](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final): o que se abre após a sua entrada final no Hall da Fama
 
-## Quests that depend on your starter
+## Missões que dependem do seu inicial
 
-- [Pallet Town: send-off gifts (one per starter, before Viridian)](01-pallet-to-pewter.md#pallet-town-send-off-gifts-one-per-starter-before-viridian)
-- [Viridian City: the Meowth thief (Charmander starters only)](01-pallet-to-pewter.md#viridian-city-the-meowth-thief-charmander-starters-only)
-- [Viridian City: the Pikachu thief (Bulbasaur starters only)](01-pallet-to-pewter.md#viridian-city-the-pikachu-thief-bulbasaur-starters-only)
-- [Viridian City: the Mankey thief (Pikachu starters only)](01-pallet-to-pewter.md#viridian-city-the-mankey-thief-pikachu-starters-only)
-- [Route 2: the Rocket warehouse Poké Ball (starter-dependent gift)](01-pallet-to-pewter.md#route-2-the-rocket-warehouse-poké-ball-starter-dependent-gift)
-- [Route 2, north of Viridian Forest: the abandoned Charmander (Pikachu starters only)](01-pallet-to-pewter.md#route-2-north-of-viridian-forest-the-abandoned-charmander-pikachu-starters-only)
-- [Route 2, north of Viridian Forest: Nidoran♀ and the Apricorn Ball maker (non-Pikachu starters)](01-pallet-to-pewter.md#route-2-north-of-viridian-forest-nidoran-and-the-apricorn-ball-maker-non-pikachu-starters)
-- [Viridian Forest: lend her a Pidgeot (Pikachu starters only)](01-pallet-to-pewter.md#viridian-forest-lend-her-a-pidgeot-pikachu-starters-only)
-- [Route 3: the Scyther chase (Charmander starters) / Bug Catcher Kenji (others)](02-pewter-to-vermilion.md#route-3-the-scyther-chase-charmander-starters--bug-catcher-kenji-others)
-- [Route 5: the Pokémon shelter raid (Bulbasaur at risk for Pikachu starters, Growlithe for others)](02-pewter-to-vermilion.md#route-5-the-pokémon-shelter-raid-after-the-cascade-badge)
-- [Route 9: the Squirtle Squad steals your Pokédex (Pikachu starters only)](03-vermilion-to-celadon.md#route-9-the-squirtle-squad-steals-your-pokédex-pikachu-starters-only)
-- [Celadon Gym: sneaking in dressed as a girl (if you insulted Erika; Charmander starters can get Green instead of Misty after a failed attempt)](03-vermilion-to-celadon.md#celadon-gym-sneaking-in-dressed-as-a-girl-if-you-insulted-erika)
-- [Victory Road: the Indigo Conference qualifiers (which 3F Trainer is the disguised Janine depends on your starter, gender and Route 11 choice)](06-sevii-islands-indigo.md#victory-road-the-indigo-conference-qualifiers-find-the-hidden-staff-member)
-- [Cerulean Cave: Giovanni's duel and the Charizardite (the Charizardite is for Charmander starters only)](07-league-to-cherrygrove.md#cerulean-cave-giovannis-duel-and-the-charizardite)
-- [Goldenrod City: the fortune-teller's "ideal Pokémon" reading (gift item depends on your starter)](09-ilex-goldenrod.md#goldenrod-city-the-fortune-tellers-ideal-pokémon-reading-one-per-game)
+- [Pallet Town: presentes de despedida (um por inicial, antes de Viridian)](01-pallet-to-pewter.md#pallet-town-presentes-de-despedida-um-por-inicial-antes-de-viridian)
+- [Viridian City: o ladrão Meowth (apenas iniciais de Charmander)](01-pallet-to-pewter.md#viridian-city-o-meowth-ladrão-apenas-iniciais-de-charmander)
+- [Viridian City: o ladrão Pikachu (apenas iniciais de Bulbasaur)](01-pallet-to-pewter.md#viridian-city-o-pikachu-ladrão-apenas-iniciais-de-bulbasaur)
+- [Viridian City: o ladrão Mankey (apenas iniciais de Pikachu)](01-pallet-to-pewter.md#viridian-city-o-mankey-ladrão-apenas-iniciais-de-pikachu)
+- [Rota 2: a Poké Ball do depósito da Equipe Rocket (presente conforme o inicial)](01-pallet-to-pewter.md#rota-2-a-poké-ball-do-depósito-rocket-presente-que-depende-do-inicial)
+- [Rota 2, ao norte da Viridian Forest: o Charmander abandonado (apenas iniciais de Pikachu)](01-pallet-to-pewter.md#rota-2-ao-norte-da-viridian-forest-o-charmander-abandonado-apenas-iniciais-de-pikachu)
+- [Rota 2, ao norte da Viridian Forest: Nidoran♀ e o artesão de Apricorn Balls (iniciais que não sejam Pikachu)](01-pallet-to-pewter.md#rota-2-ao-norte-da-viridian-forest-nidoran-e-o-artesão-de-apricorn-balls-iniciais-que-não-sejam-pikachu)
+- [Viridian Forest: empreste um Pidgeot a ela (apenas iniciais de Pikachu)](01-pallet-to-pewter.md#viridian-forest-emprestar-um-pidgeot-apenas-iniciais-de-pikachu)
+- [Rota 3: a perseguição ao Scyther (iniciais de Charmander) / Bug Catcher Kenji (outros)](02-pewter-to-vermilion.md#rota-3-a-caçada-ao-scyther-iniciais-de-charmander--caça-insetos-kenji-outros)
+- [Rota 5: a invasão ao abrigo Pokémon (Bulbasaur em risco para iniciais de Pikachu, Growlithe para os outros)](02-pewter-to-vermilion.md#rota-5-o-ataque-ao-abrigo-pokémon-após-a-insígnia-da-cascata)
+- [Rota 9: o Esquadrão Squirtle rouba a sua Pokédex (apenas iniciais de Pikachu)](03-vermilion-to-celadon.md#rota-9-o-esquadrão-squirtle-rouba-sua-pokédex-apenas-iniciais-de-pikachu)
+- [Ginásio de Celadon: entrando disfarçado de menina (se você insultou a Erika; iniciais de Charmander podem ir com a Green em vez da Misty após uma tentativa falha)](03-vermilion-to-celadon.md#ginásio-de-celadon-entrando-escondido-vestido-de-menina-se-você-insultou-erika)
+- [Victory Road: as eliminatórias da Conferência de Indigo (qual Treinador no 3F é a Janine disfarçada depende do seu inicial, gênero e escolha na Rota 11)](06-sevii-islands-indigo.md#victory-road-as-eliminatórias-da-conferência-de-indigo-encontre-o-membro-da-equipe-disfarçado)
+- [Cerulean Cave: o duelo contra Giovanni e a Charizardite (a Charizardite é apenas para iniciais de Charmander)](07-league-to-cherrygrove.md#cerulean-cave-o-duelo-contra-giovanni-e-a-charizardite)
+- [Goldenrod City: a leitura do "Pokémon ideal" com a vidente (o item de presente depende do seu inicial)](09-ilex-goldenrod.md#goldenrod-city-a-leitura-do-pokémon-ideal-da-cartomante-uma-por-jogo)

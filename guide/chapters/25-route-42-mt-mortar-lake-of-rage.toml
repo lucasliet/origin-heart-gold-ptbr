@@ -1,84 +1,84 @@
 id = "ch25-route-42-mt-mortar-lake-of-rage"
 order = 25
-title = "Chapter 25: Route 42, Mt. Mortar and the Lake of Rage"
-summary = "Silver and a brainwashed Entei on Route 42, the Mt. Mortar expedition, Mahogany Town and the red Gyarados at the Lake of Rage."
+title = "Capítulo 25: Rota 42, Mt. Mortar e Lake of Rage"
+summary = "Silver e um Entei com lavagem cerebral na Rota 42, a expedição de Mt. Mortar, Mahogany Town e o Gyarados vermelho em Lake of Rage."
 kind = "story"
-hidden_items = ["Route 42", "Mt. Mortar", "Mt. Mortar 1F, back cave", "Mt. Mortar 2F", "Mt. Mortar B1F", "Lake of Rage"]
+hidden_items = ["Rota 42", "Mt. Mortar", "Mt. Mortar 1F, caverna dos fundos", "Mt. Mortar 2F", "Mt. Mortar B1F", "Lake of Rage"]
 intro = """
-With the Route 42 gatehouse open, Route 42 leads east past three entrances of **Mt. Mortar** to Mahogany Town and, beyond it, to Route 43 and the **Lake of Rage**. The road has a story scene at its east end: **Silver** and Ariana with a brainwashed **Entei**. At the lake a red Gyarados attacks a tourist and **Lance** is there with his Dragonite.
+Com o portão da Rota 42 aberto, a Rota 42 segue para leste passando pelas três entradas de **Mt. Mortar** até Mahogany Town e, além dela, até a Rota 43 e o **Lake of Rage**. A estrada tem uma cena de história na ponta leste: **Silver** e Ariana com um **Entei** sob lavagem cerebral. No lago, um Gyarados vermelho ataca um turista e **Lance** está lá com seu Dragonite.
 
-**Main quest in this chapter:** walk Route 42 to its east end and fight with Silver against Ariana's Entei, then (after Mahogany Town and Route 43) talk to Lance at the Lake of Rage, fight the red Gyarados and the "researcher" who runs the radio transmitter, and report to Pryce.
+**Missão principal neste capítulo:** percorrer a Rota 42 até a ponta leste e lutar ao lado de Silver contra o Entei de Ariana, depois (após Mahogany Town e Rota 43) falar com Lance em Lake of Rage, enfrentar o Gyarados vermelho e o "pesquisador" que opera o transmissor de rádio, e avisar Pryce.
 
-**Before you leave Route 42:** the Eusine, Suicune and Goh scene in Cianwood (Chapter 24) closes at Silver's scene. **Before you win the Mahogany Rocket HQ (Chapter 26):** the girl with the listless Sentret on Route 43. **Before you take HM08 Rock Climb:** Mr. Pokémon's quiz on Route 30 (Chapter 16).
+**Antes de sair da Rota 42:** a cena de Eusine, Suicune e Goh em Cianwood (Capítulo 24) encerra na cena de Silver. **Antes de vencer o Team Rocket HQ de Mahogany (Capítulo 26):** a garota com o Sentret abatido na Rota 43. **Antes de pegar a HM08 Rock Climb:** o quiz do Mr. Pokémon na Rota 30 (Capítulo 16).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Route 42 and the Entei scene.** Smeargle's Sketch (west end), Blissey's Egg, Fisherman Manzo and Hiker Dolan are on the way; at the east end the story scene plays: **Silver and Ariana with a brainwashed Entei**, three Multi Battles at Silver's side and then Ariana's Entei. **This closes for good:** the Eusine, Suicune and Goh scene on the Cianwood beach.
+**Rota 42 e a cena de Entei.** O Sketch de Smeargle (ponta oeste), o Ovo de Blissey, Fisherman Manzo e Hiker Dolan ficam no caminho; na ponta leste toca a cena da história: **Silver e Ariana com um Entei sob lavagem cerebral**, três Batalhas Múltiplas ao lado de Silver e depois o Entei de Ariana. **Isso encerra para sempre:** a cena de Eusine, Suicune e Goh na praia de Cianwood.
 """
 unlocks = ["q-0320"]
 closes = ["q-0310"]
-evidence = "guide/11 q-0320 (Route 42 extras; Dolan moves east after the Entei scene), q-0348 (the story moves on to Route 42 after Route 47), guide/11 q-0310 ('It disappears for good once the Route 42 story scene with Silver plays'; script file 872 script 28 flags 481/482, file 252 sets 481 as well). Script file 252 (Route 42 coord on var 0x4098 = 12; @4813 SetVar 0x4098 = 16; @4745 sets flag 164, which lets Lance start the Lake of Rage scene)."
+evidence = "guide/11 q-0320 (extras da Rota 42; Dolan se muda para leste após a cena de Entei), q-0348 (a história segue para a Rota 42 depois da Rota 47), guide/11 q-0310 ('Desaparece para sempre assim que a cena da história com Silver na Rota 42 acontecer'; arquivo de script 872 script 28 flags 481/482, arquivo 252 também marca 481). Arquivo de script 252 (Rota 42 coord em var 0x4098 = 12; @4813 SetVar 0x4098 = 16; @4745 marca flag 164, que permite a Lance iniciar a cena de Lake of Rage)."
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**Mt. Mortar.** Three entrances on Route 42 lead into the cave. A **Hiker** in the north of the front cave has lost his map to a runaway Hitmontop; chase it to Karate King **Kiyo** in the back cave and bring the **Map** back for **HM08 Rock Climb**. **Taking HM08 closes for good** Mr. Pokémon's Exp. Share quiz on Route 30, so do the quiz first if you want it. A Psychic with a Diglett leads a **five-member expedition** (Battle Girl, a kid who wants a Focus Sash and a quiz man): you can finish it any time, and you need it in League HQ round 4 (Chapter 30) to reach Ariana and the statue.
+**Mt. Mortar.** Três entradas na Rota 42 levam para dentro da caverna. Um **Hiker** no norte da caverna da frente perdeu o mapa dele para um Hitmontop fujão; persiga-o até Karate King **Kiyo** na caverna dos fundos e traga o **Map** de volta para ganhar a **HM08 Rock Climb**. **Pegar a HM08 encerra para sempre** o quiz de Exp. Share do Mr. Pokémon na Rota 30, então faça o quiz primeiro se quiser o item. Um Psychic com um Diglett lidera uma **expedição de cinco membros** (Battle Girl, um garoto que quer um Focus Sash e um homem do quiz): você pode concluí-la a qualquer momento, e precisa dela na 4ª rodada do Quartel-General da Liga (Capítulo 30) para chegar a Ariana e à estátua.
 """
 unlocks = ["q-0321", "q-0322"]
 closes = ["q-0202"]
-evidence = "guide/11 q-0321 (script: Hiker and Kiyo; HM08 hand-over; 'once you carry HM08, Mr. Pokémon no longer offers his Exp. Share quiz', known issue hm08-and-mr-pokémons-quiz), q-0322 ('the members are there from the start, and you can finish the expedition any time'; needed in the final chapter). guide/08 q-0202 (Mr. Pokémon quiz, only while you do not carry HM08)."
+evidence = "guide/11 q-0321 (script: Hiker e Kiyo; entrega da HM08; 'depois que você carrega a HM08, Mr. Pokémon não oferece mais seu quiz de Exp. Share', problema conhecido hm08-and-mr-pokémons-quiz), q-0322 ('os membros estão lá desde o início, e você pode concluir a expedição a qualquer momento'; necessária no capítulo final). guide/08 q-0202 (quiz do Mr. Pokémon, apenas enquanto você não carrega HM08)."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Mahogany Town and Route 43.** Passing through Mahogany: **Magician Colum** and his Girafarig north of the town (a Shell Bell), the souvenir shop annex with the Jigglypuff girl, the Red Scale boy and more. On Route 43 a **girl with a listless Sentret** wants a Chesto Berry. The Mahogany Gym is closed (Pryce is retiring) and the Rocket story only starts after the lake.
+**Mahogany Town e Rota 43.** Passando por Mahogany: **Magician Colum** e seu Girafarig ao norte da cidade (uma Shell Bell), o anexo da loja de lembranças com a garota do Jigglypuff, o garoto da Red Scale e mais. Na Rota 43 uma **garota com um Sentret abatido** quer uma Chesto Berry. O Ginásio de Mahogany está fechado (Pryce está se aposentando) e a história dos Rocket só começa depois do lago.
 """
 unlocks = ["q-0326", "q-0328", "q-0333"]
-evidence = "guide/11 q-0326 (any time), q-0328 (mixed: the shop annex and Red Scale boy now, Pryce's Haze student after the Glacier Badge, doll vendor after the HQ), guide/12 q-0333 ('from your first visit until you clear the Team Rocket HQ under Mahogany'). Mahogany gym closed: guide/11 q-0325."
+evidence = "guide/11 q-0326 (a qualquer momento), q-0328 (misto: o anexo da loja e o garoto da Red Scale agora, o aluno de Haze de Pryce após a Insígnia da Geleira, vendedor de bonecos após o QG), guide/12 q-0333 ('desde a primeira visita até você limpar o Team Rocket HQ sob Mahogany'). Ginásio de Mahogany fechado: guide/11 q-0325."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Lake of Rage.** Walk north from Route 43 to the south shore and **talk to Lance** (the scene does not start by itself). A wild **red Gyarados** (Lv. 30) attacks a tourist; more follow and Lance and Gold catch two. Pryce's radio is being jammed: three people in lab coats have set up a transmitter. Yours is the "researcher" on the north shore: pick "Neat gadget there" and answer Yes to "Investigate the device by force?" to fight **Scientist Yamada**. Then tell Pryce on the south shore. He concludes that the real source is in Mahogany Town. Once that is done, the fossil man in the Route 43 gatehouse gives you **TM25 Thunder**.
+**Lake of Rage.** Siga para o norte a partir da Rota 43 até a margem sul e **fale com Lance** (a cena não começa sozinha). Um **Gyarados vermelho** selvagem (Nv. 30) ataca um turista; outros aparecem e Lance e Gold capturam dois. O rádio de Pryce está sofrendo interferência: três pessoas de jaleco instalaram um transmissor. O seu é o "pesquisador" na margem norte: escolha "Neat gadget there" e responda Sim para "Investigar o aparelho à força?" para enfrentar **Scientist Yamada**. Depois conte a Pryce na margem sul. Ele conclui que a fonte real está em Mahogany Town. Feito isso, o homem do fóssil no portão da Rota 43 dá a você a **TM25 Thunder**.
 """
 unlocks = ["q-0334", "q-0360"]
-evidence = "guide/12 q-0334 (script file 934: script 18 Lance, WildBattle 130 Lv. 30, script 15 TrainerBattle 901, script 16 @5288 SetVar 0x4098 = 17). The scene needs flag 164 from the Route 42 Entei scene (guide/12 q-0334 reachability review 2026-10-06)."
+evidence = "guide/12 q-0334 (arquivo de script 934: script 18 Lance, WildBattle 130 Nv. 30, script 15 TrainerBattle 901, script 16 @5288 SetVar 0x4098 = 17). A cena exige a flag 164 da cena de Entei na Rota 42 (revisão de alcançabilidade de guide/12 q-0334 2026-10-06)."
 
 [[quests]]
 id = "q-0320"
-available_note = "A mixed entry: the Entei scene at the east end is part of the story."
+available_note = "Um tópico misto: a cena de Entei na ponta leste faz parte da história."
 
 [[quests]]
 id = "q-0321"
-available_note = "Rock Climb itself needs the Rising Badge. Taking HM08 closes Mr. Pokémon's quiz."
-level_note = "Karate King Kiyo's team is Lv. 81-82."
+available_note = "O uso de Rock Climb em si exige a Insígnia da Ascensão. Pegar a HM08 encerra o quiz do Mr. Pokémon."
+level_note = "A equipe de Karate King Kiyo é Nv. 81-82."
 
 [[quests]]
 id = "q-0322"
-available_note = "You need it finished for League HQ round 4 (Chapter 30)."
+available_note = "Você precisa dela concluída para a 4ª rodada do Quartel-General da Liga (Capítulo 30)."
 
 [[quests]]
 id = "q-0326"
 
 [[quests]]
 id = "q-0328"
-available_note = "A mixed entry: Pryce's Haze student needs the Glacier Badge and the doll vendor only appears after the Rocket HQ."
+available_note = "Um tópico misto: o aluno de Haze de Pryce exige a Insígnia da Geleira e o vendedor de bonecos só aparece após o Team Rocket HQ."
 
 [[quests]]
 id = "q-0333"
 missable = true
-available_note = "Until you clear the Team Rocket HQ under Mahogany Town."
+available_note = "Até você limpar o Team Rocket HQ sob Mahogany Town."
 
 [[quests]]
 id = "q-0360"
-available_note = "A mixed entry: the Route 43 fossil man needs the transmitter fight above; the Route 44 extras come with Chapter 27."
+available_note = "Um tópico misto: o homem do fóssil na Rota 43 exige a luta do transmissor acima; os extras da Rota 44 vêm no Capítulo 27."
 
 [[quests]]
 id = "q-0334"
-level_note = "The red Gyarados is Lv. 30; Scientist Yamada is Lv. 62-65."
+level_note = "O Gyarados vermelho é Nv. 30; Scientist Yamada é Nv. 62-65."

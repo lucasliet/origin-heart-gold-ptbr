@@ -1,635 +1,635 @@
-# Lake of Rage, Blackthorn City and beyond
+# Lake of Rage, Blackthorn City e além
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-Entries are grouped by place, not by story order. Two of them come earlier in the story: **Route 46** (Crystal taken hostage) plays early in Johto, right after Route 31, and **Route 47's Will and Karen battles** come straight after Chuck's Cianwood Cave battle, before Route 42 and the Lake of Rage. The final chapter runs Reversal Cave → Ice Path B2F → Dialga's and Palkia's spaces.
+Os tópicos estão agrupados por lugar, não por ordem da história. Dois deles acontecem mais cedo na trama: **Rota 46** (Crystal feita refém) ocorre no início de Johto, logo após a Rota 31, e as batalhas de **Will e Karen na Rota 47** acontecem logo após a batalha contra Chuck em Cianwood Cave, antes da Rota 42 e do Lake of Rage. O capítulo final segue Reversal Cave → Ice Path B2F → espaços de Dialga e Palkia.
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Route 46: Team Rocket's dig and Crystal taken hostage (story; romance choice; continues Ilex Forest and Goldenrod City's romance entry)](#route-46-team-rockets-dig-and-crystal-taken-hostage-story-romance-choice-continues-ilex-forest-and-goldenrod-citys-romance-entry)
-- [Route 43: a Chesto Berry for the listless Sentret (→ 2 Lum Berries; before the Rocket HQ is cleared)](#route-43-a-chesto-berry-for-the-listless-sentret--2-lum-berries-before-the-rocket-hq-is-cleared)
-- [Lake of Rage: the red Gyarados and the radio transmitters (story; how to move on)](#lake-of-rage-the-red-gyarados-and-the-radio-transmitters-story-how-to-move-on)
-- [Team Rocket HQ B3F: the two passwords and the Secret Key door (continues Battle Frontier, Cianwood City and Mahogany Town's "Mahogany Town → Team Rocket HQ")](#team-rocket-hq-b3f-the-two-passwords-and-the-secret-key-door-continues-battle-frontier-cianwood-city-and-mahogany-towns-mahogany-town--team-rocket-hq)
-- [Route 43: break up the Pidgeot and Noctowl flock (→ Sharp Beak; after the Rocket HQ)](#route-43-break-up-the-pidgeot-and-noctowl-flock--sharp-beak-after-the-rocket-hq)
-- [Route 44 → Ice Path: the Cleffa con man (→ Dawn Stone)](#route-44--ice-path-the-cleffa-con-man--dawn-stone)
-- [Route 44: the kid with his brother's Heracross (→ Never-Melt Ice)](#route-44-the-kid-with-his-brothers-heracross--never-melt-ice)
-- [Ice Path 1F: the Icy Rock duel (→ Icy Rock)](#ice-path-1f-the-icy-rock-duel--icy-rock)
-- [Ice Path B2F: Nurse Joy's Suicune trap (story)](#ice-path-b2f-nurse-joys-suicune-trap-story)
-- [Blackthorn City: coaching Crystal (before the Rising Badge; missable)](#blackthorn-city-coaching-crystal-before-the-rising-badge-missable)
-- [Blackthorn City → Route 45: the stolen Badges (→ 3 Energy Powder)](#blackthorn-city--route-45-the-stolen-badges--3-energy-powder)
-- [Blackthorn Gym: Clair's dragons-only rule (story; the Rising Badge)](#blackthorn-gym-clairs-dragons-only-rule-story-the-rising-badge)
-- [Blackthorn City: Gold's Badge race (→ PP Max ×5 or PP Up)](#blackthorn-city-golds-badge-race--pp-max-5-or-pp-up)
-- [Route 45: the rampaging Dragonite (→ Outrage tutor)](#route-45-the-rampaging-dragonite--outrage-tutor)
-- [Dragon's Den: the Elder's trial (the Rising Badge)](#dragons-den-the-elders-trial-the-rising-badge)
-- [Dragon Shrine: the Mystery Stone becomes a Charizardite, and the Dragon Rush tutor](#dragon-shrine-the-mystery-stone-becomes-a-charizardite-and-the-dragon-rush-tutor)
-- [Route 47: Will, Karen and the Raikou device (story; five battles in a row)](#route-47-will-karen-and-the-raikou-device-story-five-battles-in-a-row)
-- [Route 48 → Route 47: Gallade, the hurt Buneary and the man afraid of heights (→ Shoal Shell)](#route-48--route-47-gallade-the-hurt-buneary-and-the-man-afraid-of-heights--shoal-shell)
-- [Route 47: the Qwilfish poacher (→ Heart Scale)](#route-47-the-qwilfish-poacher--heart-scale)
-- [Lake of Rage: Petrel at the lake guardian's house (League HQ round 4; continues Pokémon League, Mt. Silver and New Bark Town's League HQ entry)](#lake-of-rage-petrel-at-the-lake-guardians-house-league-hq-round-4-continues-pokémon-league-mt-silver-and-new-bark-towns-league-hq-entry)
-- [Lake of Rage: Uxie, Mesprit and Azelf (knowledge, emotion and willpower; after the Petrel scene)](#lake-of-rage-uxie-mesprit-and-azelf-knowledge-emotion-and-willpower-after-the-petrel-scene)
-- [Lake of Rage: the calm-day visitors (Wednesdays, after the Petrel scene)](#lake-of-rage-the-calm-day-visitors-wednesdays-after-the-petrel-scene)
-- [Reversal Cave: chase Giovanni through the Distortion World (story; warp-pad maze)](#reversal-cave-chase-giovanni-through-the-distortion-world-story-warp-pad-maze)
-- [Ice Path B2F: the cursed tunnel, Swinub and the Anti-Age Spray (needed in the final chapter)](#ice-path-b2f-the-cursed-tunnel-swinub-and-the-anti-age-spray-needed-in-the-final-chapter)
-- [Dialga's and Palkia's spaces: Team Rocket catches Dialga and Palkia (story)](#dialgas-and-palkias-spaces-team-rocket-catches-dialga-and-palkia-story)
-- [Dialga, Palkia and Giratina: catch them (after Lance's visit)](#dialga-palkia-and-giratina-catch-them-after-lances-visit)
-- [Route 47: Raikou (after the final Hall of Fame)](#route-47-raikou-after-the-final-hall-of-fame)
-- [Sinjoh Ruins (temple of Arceus): Regigigas and Arceus (after the final Hall of Fame)](#sinjoh-ruins-temple-of-arceus-regigigas-and-arceus-after-the-final-hall-of-fame)
-- [Lake of Rage → Route 44: small extras](#lake-of-rage--route-44-small-extras)
-- [Ice Path / Blackthorn City: small extras](#ice-path--blackthorn-city-small-extras)
-- [Route 45 to Route 48 and Dragon's Den: small extras](#route-45-to-route-48-and-dragons-den-small-extras)
+- [Rota 46: a escavação da Equipe Rocket e Crystal feita refém (história; escolha de romance; continua o guia de romance de Ilex Forest e Goldenrod City)](#rota-46-a-escavação-da-equipe-rocket-e-crystal-feita-refém-história-escolha-de-romance-continua-o-guia-de-romance-de-ilex-forest-e-goldenrod-city)
+- [Rota 43: uma Chesto Berry para o Sentret abatido (→ 2 Lum Berries; antes de limpar o Quartel-General da Equipe Rocket)](#rota-43-uma-chesto-berry-para-o-sentret-abatido--2-lum-berries-antes-de-limpar-o-quartel-general-da-equipe-rocket)
+- [Lake of Rage: o Gyarados vermelho e os transmissores de rádio (história; como avançar)](#lake-of-rage-o-gyarados-vermelho-e-os-transmissores-de-rádio-história-como-avançar)
+- [Team Rocket HQ B3F: as duas senhas e a porta da Secret Key (continua "Mahogany Town → Team Rocket HQ" de Battle Frontier, Cianwood City e Mahogany Town)](#team-rocket-hq-b3f-as-duas-senhas-e-a-porta-da-secret-key-continua-mahogany-town--team-rocket-hq-de-battle-frontier-cianwood-city-e-mahogany-town)
+- [Rota 43: separe o bando de Pidgeot e Noctowl (→ Sharp Beak; após o Quartel-General da Equipe Rocket)](#rota-43-separe-o-bando-de-pidgeot-e-noctowl--sharp-beak-após-o-quartel-general-da-equipe-rocket)
+- [Rota 44 → Ice Path: o golpista do Cleffa (→ Dawn Stone)](#rota-44--ice-path-o-golpista-do-cleffa--dawn-stone)
+- [Rota 44: o garoto com o Heracross do irmão (→ Never-Melt Ice)](#rota-44-o-garoto-com-o-heracross-do-irmão--never-melt-ice)
+- [Ice Path 1F: o duelo pela Icy Rock (→ Icy Rock)](#ice-path-1f-o-duelo-pela-icy-rock--icy-rock)
+- [Ice Path B2F: a armadilha da Enfermeira Joy para Suicune (história)](#ice-path-b2f-a-armadilha-da-enfermeira-joy-para-suicune-história)
+- [Blackthorn City: treinando Crystal (antes da Insígnia da Ascensão; perdível)](#blackthorn-city-treinando-crystal-antes-da-insígnia-da-ascensão-perdível)
+- [Blackthorn City → Rota 45: as Insígnias roubadas (→ 3 Energy Powder)](#blackthorn-city--rota-45-as-insígnias-roubadas--3-energy-powder)
+- [Ginásio de Blackthorn: a regra de apenas dragões de Clair (história; a Insígnia da Ascensão)](#ginásio-de-blackthorn-a-regra-de-apenas-dragões-de-clair-história-a-insígnia-da-ascensão)
+- [Blackthorn City: a corrida de Insígnias de Gold (→ PP Max ×5 ou PP Up)](#blackthorn-city-a-corrida-de-insígnias-de-gold--pp-max-5-ou-pp-up)
+- [Rota 45: o Dragonite enfurecido (→ tutor de Outrage)](#rota-45-o-dragonite-enfurecido--tutor-de-outrage)
+- [Dragon's Den: o teste do Ancião (a Insígnia da Ascensão)](#dragons-den-o-teste-do-ancião-a-insígnia-da-ascensão)
+- [Santuário do Dragão: a Mystery Stone vira uma Charizardite, e o tutor de Dragon Rush](#santuário-do-dragão-a-mystery-stone-vira-uma-charizardite-e-o-tutor-de-dragon-rush)
+- [Rota 47: Will, Karen e o aparelho de Raikou (história; cinco batalhas seguidas)](#rota-47-will-karen-e-o-aparelho-de-raikou-história-cinco-batalhas-seguidas)
+- [Rota 48 → Rota 47: Gallade, a Buneary ferida e o homem com medo de altura (→ Shoal Shell)](#rota-48--rota-47-gallade-a-buneary-ferida-e-o-homem-com-medo-de-altura--shoal-shell)
+- [Rota 47: o caçador ilegal de Qwilfish (→ Heart Scale)](#rota-47-o-caçador-ilegal-de-qwilfish--heart-scale)
+- [Lake of Rage: Petrel na casa do guardião do lago (4ª rodada do Quartel-General da Liga; continua a entrada do Quartel-General da Liga de Liga Pokémon, Mt. Silver e New Bark Town)](#lake-of-rage-petrel-na-casa-do-guardião-do-lago-4ª-rodada-do-quartel-general-da-liga-continua-a-entrada-do-quartel-general-da-liga-de-liga-pokémon-mt-silver-e-new-bark-town)
+- [Lake of Rage: Uxie, Mesprit e Azelf (conhecimento, emoção e força de vontade; após a cena de Petrel)](#lake-of-rage-uxie-mesprit-e-azelf-conhecimento-emoção-e-força-de-vontade-após-a-cena-de-petrel)
+- [Lake of Rage: os visitantes do dia calmo (quartas-feiras, após a cena de Petrel)](#lake-of-rage-os-visitantes-do-dia-calmo-quartas-feiras-após-a-cena-de-petrel)
+- [Reversal Cave: persiga Giovanni pelo Distortion World (história; labirinto de plataformas de teleporte)](#reversal-cave-persiga-giovanni-pelo-distortion-world-história-labirinto-de-plataformas-de-teleporte)
+- [Ice Path B2F: o túnel amaldiçoado, Swinub e o Anti-Age Spray (necessário no capítulo final)](#ice-path-b2f-o-túnel-amaldiçoado-swinub-e-o-anti-age-spray-necessário-no-capítulo-final)
+- [Espaços de Dialga e Palkia: a Equipe Rocket captura Dialga e Palkia (história)](#espaços-de-dialga-e-palkia-a-equipe-rocket-captura-dialga-e-palkia-história)
+- [Dialga, Palkia e Giratina: capture-os (após a visita de Lance)](#dialga-palkia-e-giratina-capture-os-após-a-visita-de-lance)
+- [Rota 47: Raikou (após o Hall da Fama final)](#rota-47-raikou-após-o-hall-da-fama-final)
+- [Sinjoh Ruins (templo de Arceus): Regigigas e Arceus (após o Hall da Fama final)](#sinjoh-ruins-templo-de-arceus-regigigas-e-arceus-após-o-hall-da-fama-final)
+- [Lake of Rage → Rota 44: pequenos extras](#lake-of-rage--rota-44-pequenos-extras)
+- [Ice Path / Blackthorn City: pequenos extras](#ice-path--blackthorn-city-pequenos-extras)
+- [Rota 45 a Rota 48 e Dragon's Den: pequenos extras](#rota-45-a-rota-48-e-dragons-den-pequenos-extras)
 
-## Route 46: Team Rocket's dig and Crystal taken hostage (story; romance choice; continues Ilex Forest and Goldenrod City's romance entry)
+## Rota 46: a escavação da Equipe Rocket e Crystal feita refém (história; escolha de romance; continua o guia de romance de Ilex Forest e Goldenrod City)
 <!-- quest: kind=main; id=q-0332 -->
 
-**Where:** the north end of Route 46. The scene starts as you walk up to the Dark Cave entrance, two steps south of its door. You can come up from the Route 29 gatehouse or out of Dark Cave.
+**Onde:** a extremidade norte da Rota 46. A cena começa quando você caminha até a entrada de Dark Cave, dois passos ao sul da porta. Você pode subir pelo portão da Rota 29 ou sair de Dark Cave.
 
-**Who gets it / when:** early in the Johto chapter, right after Gold and Crystal argue at the Route 31 Dark Cave entrance ([Route 31: give Crystal your Flash TM](08-cherrygrove-to-azalea.md#route-31-give-crystal-your-flash-tm-the-way-into-dark-cave)). The scene is **required**: the Sprout Tower memorial ceremony in Violet City only starts once it has played.
+**Quem recebe / quando:** no início do capítulo de Johto, logo depois que Gold e Crystal discutem na entrada de Dark Cave da Rota 31 ([Rota 31: dê sua TM Flash para Crystal](08-cherrygrove-to-azalea.md#rota-31-dê-a-crystal-seu-tm-de-flash-o-caminho-para-a-dark-cave)). A cena é **obrigatória**: a cerimônia memorial da Sprout Tower em Violet City só começa depois que ela acontecer.
 
-**How it works:**
-1. Crystal has cornered Cassidy and Butch, who are digging. They recite their motto, then you step in: **Multi Battle** with Crystal as your partner against Rocket Elites Cassidy and Butch (Lv. 67–69, three Pokémon each). Crystal's team is weak (Chikorita Lv. 10, Parasect Lv. 24, Cubone, Natu Lv. 9), so expect to carry the battle.
-2. Executives **Charon and Lawrence** arrive. You refuse Crystal's help and face them in a **Double Battle** (six Pokémon each, Lv. 87–88). There is **no healing** between step 1 and step 2. Losing either battle whites you out, and the scene replays when you walk back in.
-3. Charon's Dugtrio pops out of the ground and grabs Crystal. Gold turns up. Charon orders you both to put your Pokémon away. "Do as Charon says and put your Pokémon away?"
-   - **Yes:** you comply.
-   - **No:** you threaten them instead, and Gold complies for you. **This locks Crystal out of the romance route** (male players; see [the romance route's central entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry)).
-   The scene continues the same way either way: Gold's "cue shot" Poké Balls free Crystal, Charon uses Arena Trap to escape, and Gold and Crystal start a Pokédex race.
-**Reward:** story only. The dig site clears, and the Stantler herd blocking Route 30 leaves ([Cherrygrove City to Azalea Town](08-cherrygrove-to-azalea.md)).
+**Como funciona:**
+1. Crystal encurralou Cassidy e Butch, que estão escavando. Eles recitam o lema, e você entra: **Batalha Múltipla** com Crystal como sua parceira contra os Elites Rocket Cassidy e Butch (Nv. 67–69, três Pokémon cada). A equipe de Crystal é fraca (Chikorita Nv. 10, Parasect Nv. 24, Cubone, Natu Nv. 9), então espere carregar a batalha.
+2. Os Executivos **Charon e Lawrence** chegam. Você recusa a ajuda de Crystal e enfrenta os dois em uma **Batalha em Dupla** (seis Pokémon cada, Nv. 87–88). **Não há cura** entre a etapa 1 e a etapa 2. Perder qualquer uma das batalhas faz você desmaiar, e a cena toca de novo quando você volta lá.
+3. O Dugtrio de Charon sai da terra e agarra Crystal. Gold aparece. Charon ordena que os dois guardem seus Pokémon. "Fazer como Charon diz e guardar o seu Pokémon?"
+   - **Sim:** você obedece.
+   - **Não:** você os ameaça no lugar disso, e Gold obedece por você. **Isso bloqueia Crystal da rota de romance** (jogadores meninos; veja [o guia central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central)).
+   A cena continua do mesmo jeito nos dois casos: os arremessos de Poké Ball de Gold libertam Crystal, Charon usa Arena Trap para fugir, e Gold e Crystal começam uma corrida de Pokédex.
+**Recompensa:** apenas história. O local da escavação é liberado, e a manada de Stantler que bloqueava a Rota 30 vai embora ([Cherrygrove City a Azalea Town](08-cherrygrove-to-azalea.md)).
 
-**Notes:**
-- **Answer Yes** if you want Crystal as a partner. If you answered No, you can still undo it later: give Crystal your Super Rod in Olivine City before the Mineral Badge ([Olivine City: give Crystal your Super Rod](10-ecruteak-olivine.md#olivine-city-give-crystal-your-super-rod-before-the-mineral-badge-romance)), or make the "more attractive" wish at the Six Island pond before the Dream World ([Island Forest (Six Island)](05-saffron-cinnabar.md#island-forest-six-island-before-the-lucky-meowth-god)).
-- **Missable shop:** the man a short walk north-west of the Route 29 gatehouse (about 14 steps north and 8 west of its door) sells items that "roll down" from the dig: Metronome $2,000, Iron Ball $3,000, Smooth Rock $5,000, Metal Powder $2,000. He stops selling for good once this scene has played ("Since the digging up there stopped, I haven't picked up a single thing").
+**Observações:**
+- **Responda Sim** se quiser Crystal como par. Se respondeu Não, ainda dá para desfazer depois: dê sua Super Rod para Crystal em Olivine City antes da Insígnia do Mineral ([Olivine City: dê sua Super Rod para Crystal](10-ecruteak-olivine.md#olivine-city-dê-sua-super-rod-para-crystal-antes-da-insígnia-do-mineral-romance)), ou faça o desejo de ficar "mais atraente" na lagoa de Six Island antes do Dream World ([Island Forest (Six Island)](05-saffron-cinnabar.md#island-forest-six-island-antes-do-deus-meowth-da-sorte)).
+- **Loja perdível:** o homem a uma curta caminhada a noroeste do portão da Rota 29 (cerca de 14 passos ao norte e 8 a oeste da porta) vende itens que "rolam para baixo" da escavação: Metronome $2.000, Iron Ball $3.000, Smooth Rock $5.000, Metal Powder $2.000. Ele para de vender para sempre assim que essa cena acontece ("Desde que a escavação lá em cima parou, não encontrei mais nada").
 
-*Source:* script file 259 (coord script 4 on var 0x40ac = 1; L227–L1789 battles; L2133 Yes, L2267 No sets flag 2145; L3570–L3594 sets flags 1807 and 1808 and var 0x40ac = 2; script 1 shop, flag 1808), file 230 L594 (Route 31 sets 0x40ac = 1), file 18 (Sprout Tower 3F coord needs 0x40ac = 2). Positions: trigger row ≈627–629,331, Dark Cave door 628,329, shop man ≈618,366.
+*Fonte:* arquivo de script 259 (coord script 4 em var 0x40ac = 1; L227–L1789 batalhas; L2133 Sim, L2267 Não marca flag 2145; L3570–L3594 marca flags 1807 e 1808 e var 0x40ac = 2; script 1 loja, flag 1808), arquivo 230 L594 (Rota 31 define 0x40ac = 1), arquivo 18 (Sprout Tower 3F coord exige 0x40ac = 2). Posições: linha do gatilho ≈627–629,331, porta de Dark Cave 628,329, homem da loja ≈618,366.
 
-## Route 43: a Chesto Berry for the listless Sentret (→ 2 Lum Berries; before the Rocket HQ is cleared)
+## Rota 43: uma Chesto Berry para o Sentret abatido (→ 2 Lum Berries; antes de limpar o Quartel-General da Equipe Rocket)
 <!-- quest: kind=side; id=q-0333; missable=yes -->
 
-**Where:** Route 43, the girl with a Sentret beside the sign just north of the gatehouse at the south end of the route (she's on the sign's west side). After the Mahogany Rocket HQ chapter she stands on the other side of the sign, a couple of steps east of it.
+**Onde:** Rota 43, a garota com um Sentret ao lado da placa logo ao norte do portão na ponta sul da rota (ela fica a oeste da placa). Após o capítulo do Team Rocket HQ de Mahogany ela fica do outro lado da placa, dois passos a leste dela.
 
-**Who gets it / when:** from your first visit until you clear the Team Rocket HQ under Mahogany. **Missable:** once the HQ is cleared, she no longer asks for the berry.
+**Quem recebe / quando:** desde a primeira visita até você limpar o Team Rocket HQ sob Mahogany. **Perdível:** depois que o QG é limpo, ela não pede mais a fruta.
 
-**How it works:**
-1. Talk to her. She asks for a Chesto Berry → **Yes** with one in your Bag. She takes it and feeds it to Sentret. It doesn't help ("I should take Sentret to the Pokémon Center"). The real cause is Team Rocket's radio waves.
-2. Clear the Team Rocket HQ, then talk to her again.
-**Reward:** **2 Lum Berries** (once).
+**Como funciona:**
+1. Fale com ela. Ela pede uma Chesto Berry → **Sim** com uma na Mochila. Ela a pega e alimenta o Sentret. Não ajuda ("Eu devia levar Sentret ao Centro Pokémon"). A causa real são as ondas de rádio da Equipe Rocket.
+2. Limpe o Team Rocket HQ e fale com ela novamente.
+**Recompensa:** **2 Lum Berries** (uma vez).
 
-**Notes:** without a Chesto Berry she just says you don't have one. You can come back with one. If you never gave her the berry, after the HQ she only says Sentret has recovered.
+**Observações:** sem uma Chesto Berry ela só diz que você não tem nenhuma. Você pode voltar com uma. Se nunca tiver dado a fruta a ela, depois do QG ela só diz que o Sentret se recuperou.
 
-*Source:* script file 254 (script 7, L776–L1225; flag 507 set at new game, cleared when you give the berry, set again with the reward; flag 202 set at the end of the HQ chapter, file 90 L2861). Positions: girl ≈530,147, after the HQ ≈534,146.
+*Fonte:* arquivo de script 254 (script 7, L776–L1225; flag 507 marcada em novo jogo, limpa quando você entrega a fruta, marcada de novo com a recompensa; flag 202 marcada ao final do capítulo do QG, arquivo 90 L2861). Posições: garota ≈530,147, após o QG ≈534,146.
 
-## Lake of Rage: the red Gyarados and the radio transmitters (story; how to move on)
+## Lake of Rage: o Gyarados vermelho e os transmissores de rádio (história; como avançar)
 <!-- quest: kind=main; id=q-0334 -->
 
-**Where:** Lake of Rage, straight after the Route 42 Entei scene and Mt. Mortar.
+**Onde:** Lake of Rage, logo após a cena de Entei na Rota 42 e Mt. Mortar.
 
-**How it works:**
-1. Walk north from Route 43 to the south shore. Lance stands near the water with his Dragonite. **Talk to him**: the scene doesn't start on its own.
-2. A Gyarados attacks a tourist. You fight a **wild red Gyarados (Lv. 30)**. It's a normal wild battle, so you can catch it. Knocking it out or running away also moves the scene on. Losing whites you out.
-3. More Gyarados follow. A Magikarp suddenly evolves into a red Gyarados; Lance's Dragonite stuns it and Lance catches it. A third one attacks, Pryce's Mamoswine holds it back with an ice wall, and Gold catches that one.
-4. Pryce says his radio is being jammed. Everyone splits up to look for a transmitter. There are three people in lab coats with a boxy radio beside them. Gold takes the one on the west shore and Lance the one on the north-east shore. **Yours is the "researcher" on the north shore, about 9 steps east and 8 steps north of the door of the house in the north-west corner.**
-5. Talk to him and pick **"Neat gadget there"** ("Seen a transmitter?" goes nowhere). At "Investigate the device by force?" answer **Yes**. You fight **Scientist Yamada** (Manectric, Drapion, Porygon2, Vileplume, Lv. 62–65). He then escapes south on a Sharpedo. Answering No just ends the talk. Ask again as often as you like.
-6. Go back to Pryce and tell him. He waits with his Mamoswine on the south shore, just south-west of the sign by the water. He concludes the real source is in Mahogany Town. The Team Rocket HQ chapter starts: next, [Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-the-radio-wave-investigation-story-where-to-go-next).
-**Reward:** story progress. Also see [Lake of Rage → Route 44: small extras](#lake-of-rage--route-44-small-extras) (the Route 43 gatehouse TM).
+**Como funciona:**
+1. Siga para o norte a partir da Rota 43 até a margem sul. Lance está parado perto da água com seu Dragonite. **Fale com ele**: a cena não começa sozinha.
+2. Um Gyarados ataca um turista. Você enfrenta um **Gyarados vermelho selvagem (Nv. 30)**. É uma batalha selvagem normal, então você pode capturá-lo. Nocauteá-lo ou fugir também faz a cena avançar. Perder faz você desmaiar.
+3. Mais Gyarados aparecem. Um Magikarp de repente evolui para um Gyarados vermelho; o Dragonite de Lance o atordoa e Lance o captura. Um terceiro ataca, o Mamoswine de Pryce o segura com uma parede de gelo, e Gold captura esse.
+4. Pryce diz que o rádio dele está sofrendo interferência. Todo mundo se divide para procurar um transmissor. Há três pessoas de jaleco com um rádio quadrado ao lado delas. Gold cuida da que está na margem oeste e Lance da que está na margem nordeste. **O seu é o "pesquisador" na margem norte, cerca de 9 passos a leste e 8 passos ao norte da porta da casa no canto noroeste.**
+5. Fale com ele e escolha **"Neat gadget there"** ("Seen a transmitter?" não leva a lugar nenhum). Em "Investigar o aparelho à força?" responda **Sim**. Você enfrenta **Scientist Yamada** (Manectric, Drapion, Porygon2, Vileplume, Nv. 62–65). Ele então foge para o sul em um Sharpedo. Responder Não só encerra a conversa. Pergunte de novo quantas vezes quiser.
+6. Volte até Pryce e conte a ele. Ele espera com seu Mamoswine na margem sul, logo a sudoeste da placa perto da água. Ele conclui que a fonte real está em Mahogany Town. O capítulo do Team Rocket HQ começa: a seguir, [Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-a-investigação-das-ondas-de-rádio-história-para-onde-ir-depois).
+**Recompensa:** avanço na história. Veja também [Lake of Rage → Rota 44: pequenos extras](#lake-of-rage--rota-44-pequenos-extras) (a TM do portão da Rota 43).
 
-*Source:* script file 934 (script 18 → L1942–L4227, `WildBattle 130, Lv. 30`; script 15 → L4605, L5729, L6125–L6635, `TrainerBattle 901`, flag 201; script 16 → L4688–L5296, sets 0x4098 = 17). Script 18 is Lance's talk script (object ≈533,79); the wild battle is at L2247 (`CheckBattleWon` L2254: only a loss goes to the white-out at L5589, so a flee continues like a win), Lance catches the evolved Magikarp (msgs 14–16, 36), Gold catches the third (msg 26); L4167–L4203 send Lance to ≈541,37 and Gold to ≈490,73. Transmitter people: ≈490,72 (west), ≈541,36 (north-east), ≈506,34 (yours; house door 497,42). After the scene L4219 clears flag 650, so Pryce stands at ≈526,85 (sign at 528,82); the ≈526,91 Pryce (flag 1366) is the cutscene copy. Earlier guide text placed Pryce at ≈526,91 and had Pryce and Gold handle the second Gyarados; corrected from the script. Reachability (review 2026-10-06): Lance (object 0, hide flag 483, clear from new game) starts the scene only with flag 484 set (new game, file 149 L94) and flag 164 set, which the Route 42 Entei scene sets (file 252 L4745); the researchers (flag 201) stand there from the start.
+*Fonte:* arquivo de script 934 (script 18 → L1942–L4227, `WildBattle 130, Nv. 30`; script 15 → L4605, L5729, L6125–L6635, `TrainerBattle 901`, flag 201; script 16 → L4688–L5296, define 0x4098 = 17). O script 18 é o script de conversa de Lance (objeto ≈533,79); a batalha selvagem está em L2247 (`CheckBattleWon` L2254: apenas uma derrota vai para o desmaio em L5589, então fugir continua como vitória), Lance captura o Magikarp evoluído (msgs 14–16, 36), Gold captura o terceiro (msg 26); L4167–L4203 mandam Lance para ≈541,37 e Gold para ≈490,73. Pessoas do transmissor: ≈490,72 (oeste), ≈541,36 (nordeste), ≈506,34 (o seu; porta da casa 497,42). Após a cena, L4219 limpa a flag 650, então Pryce fica em ≈526,85 (placa em 528,82); o Pryce de ≈526,91 (flag 1366) é a cópia da cena. Texto anterior do guia colocava Pryce em ≈526,91 e fazia Pryce e Gold lidarem com o segundo Gyarados; corrigido pelo script. Alcançabilidade (revisão 2026-10-06): Lance (objeto 0, flag de ocultação 483, limpa desde o novo jogo) só inicia a cena com flag 484 marcada (novo jogo, arquivo 149 L94) e flag 164 marcada, que a cena de Entei na Rota 42 marca (arquivo 252 L4745); os pesquisadores (flag 201) ficam lá desde o início.
 
-## Team Rocket HQ B3F: the two passwords and the Secret Key door (continues Battle Frontier, Cianwood City and Mahogany Town's "Mahogany Town → Team Rocket HQ")
+## Team Rocket HQ B3F: as duas senhas e a porta da Secret Key (continua "Mahogany Town → Team Rocket HQ" de Battle Frontier, Cianwood City e Mahogany Town)
 <!-- quest: kind=main; id=q-0335 -->
 
-**Where:** Team Rocket HQ B3F, reached by the stairs from B2F. The Executives' room door is in the middle of the floor. Behind it is the way down to Archer's room.
+**Onde:** Team Rocket HQ B3F, acessível pelas escadas do B2F. A porta da sala dos Executivos fica no meio do andar. Atrás dela fica a descida para a sala de Archer.
 
-**Who gets it / when:** during the HQ chapter, after you pick up the **Secret Key** on B2F ([Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-the-radio-wave-investigation-story-where-to-go-next), step 3).
+**Quem recebe / quando:** durante o capítulo do QG, depois de pegar a **Secret Key** no B2F ([Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-a-investigação-das-ondas-de-rádio-história-para-onde-ir-depois), etapa 3).
 
-**How it works:** the door takes the Secret Key **and two passwords**. You get them from two separate scenes, in either order:
+**Como funciona:** a porta exige a Secret Key **e duas senhas**. Você as obtém em duas cenas separadas, em qualquer ordem:
 
-| Password | Where | What to do |
+| Senha | Onde | O que fazer |
 |---|---|---|
-| **"Slowpoke Tail"** | West room. Walking in triggers the scene: Cyrus and Charon have just knocked out Gold's Typhlosion | Stop them. You fight **Charon and Cyrus in a 2-on-1 Double Battle** (Lv. 87–90: Charon 87–88, Cyrus 89–90; six Pokémon each). Afterwards Gold tells you the password. |
-| **"Raticate Tail"** | East room. Walking in makes Ariana and Lawrence corner Crystal | Crystal joins you for a **Multi Battle vs Ariana and Lawrence** (Lv. 87–90). Crystal then says the password is on the room's PC. Talk to the **Scientist guarding the PC** at the north end of the room and beat **Scientist Watanabe** (Swellow, Hypno, Machamp, Lucario, Lv. 62–65). He gives up the password. |
+| **"Slowpoke Tail"** | Sala oeste. Entrar dispara a cena: Cyrus e Charon acabaram de nocautear o Typhlosion de Gold | Detenha-os. Você enfrenta **Charon e Cyrus em uma Batalha em Dupla 2 contra 1** (Nv. 87–90: Charon 87–88, Cyrus 89–90; seis Pokémon cada). Depois Gold conta a senha a você. |
+| **"Raticate Tail"** | Sala leste. Entrar faz Ariana e Lawrence encurralarem Crystal | Crystal se junta a você para uma **Batalha Múltipla contra Ariana e Lawrence** (Nv. 87–90). Crystal então diz que a senha está no PC da sala. Fale com o **Cientista guardando o PC** na ponta norte da sala e derrote **Scientist Watanabe** (Swellow, Hypno, Machamp, Lucario, Nv. 62–65). Ele entrega a senha. |
 
-1. With both passwords, examine the door. It says "You entered both passwords" and opens. With only one, it says "You entered one password, but there are two!" and stays shut. Without the Secret Key: "It needs a key to open."
-2. Behind the door, "Giovanni" is waiting. He's Petrel in disguise. You fight **Executive Petrel** (Nidoking, Exploud, Slaking, Toxicroak, Skuntank, Muk, Lv. 86–87).
-3. Walk north past him to the top of the room, which takes you to Archer's room ([Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-the-radio-wave-investigation-story-where-to-go-next), step 5).
+1. Com ambas as senhas, examine a porta. Ela diz "Você digitou as duas senhas" e abre. Com apenas uma, diz "Você digitou uma senha, mas são duas!" e continua trancada. Sem a Secret Key: "It needs a key to open."
+2. Atrás da porta, "Giovanni" está esperando. É Petrel disfarçado. Você enfrenta **Executivo Petrel** (Nidoking, Exploud, Slaking, Toxicroak, Skuntank, Muk, Nv. 86–87).
+3. Passe por ele para o norte até o topo da sala, o que leva à sala de Archer ([Mahogany Town → Team Rocket HQ](11-cianwood-mahogany.md#mahogany-town--team-rocket-hq-a-investigação-das-ondas-de-rádio-história-para-onde-ir-depois), etapa 5).
 
-**Notes:**
-- Losing any of these battles whites you out. None of them heals you, and some come back to back, so bring healing items.
-- Lance's fight against Maxie and Archie in the north-east corner is only a scene. He tells you to go on.
-- Crystal's hint names only the PC. The Scientist battles you when you talk to him. Talking to him again repeats the password.
+**Observações:**
+- Perder qualquer uma dessas batalhas faz você desmaiar. Nenhuma delas cura você, e algumas acontecem em sequência, então leve itens de cura.
+- A luta de Lance contra Maxie e Archie no canto nordeste é apenas cena. Ele manda você seguir em frente.
+- A dica de Crystal cita apenas o PC. O Cientista enfrenta você quando você fala com ele. Falar com ele de novo repete a senha.
 
-*Source:* script file 91 (script 8 → L1983–L2262, `TrainerBattle 553/817`, flag 502; script 1 → L2290–L2570, `MultiBattle 911/893/549`, flag 503; script 3, `TrainerBattle 912`, flag 211; script 4 → L2589–L3030, `HasItem 467`, `TrainerBattle 816`, flag 640; script 2 warp to map 133). Positions: Executives' door ≈23,16; west-room trigger ≈20,24; east-room trigger ≈38,23; PC Scientist ≈42,15; warp ≈19,3. Party levels from trainers 553 (Charon, Lv. 87–88) and 817 (Cyrus, Lv. 89–90). Reachability (review 2026-10-06): the west-room trigger needs var 0x40B2 = 2 (set on B1F/B2F, files 89/90); the east-room trigger needs var 0x40B5 = 1, which only the Lavender Town Blue battle sets (file 17 L3796, a forced trigger that replays until won, per guide 03); the later values 3–11 come from post-HQ romance dates. The Scientist (script 3) and the door (script 4, flags 211 and 502) don't depend on either scene's var, so the "Raticate Tail" password is obtainable even if the Crystal scene doesn't play.
+*Fonte:* arquivo de script 91 (script 8 → L1983–L2262, `TrainerBattle 553/817`, flag 502; script 1 → L2290–L2570, `MultiBattle 911/893/549`, flag 503; script 3, `TrainerBattle 912`, flag 211; script 4 → L2589–L3030, `HasItem 467`, `TrainerBattle 816`, flag 640; script 2 warp para mapa 133). Posições: porta dos Executivos ≈23,16; gatilho da sala oeste ≈20,24; gatilho da sala leste ≈38,23; Cientista do PC ≈42,15; warp ≈19,3. Níveis das equipes pelos treinadores 553 (Charon, Nv. 87–88) e 817 (Cyrus, Nv. 89–90). Alcançabilidade (revisão 2026-10-06): o gatilho da sala oeste exige var 0x40B2 = 2 (definida no B1F/B2F, arquivos 89/90); o gatilho da sala leste exige var 0x40B5 = 1, que apenas a batalha de Blue em Lavender Town define (arquivo 17 L3796, um gatilho forçado que repete até vencer, segundo o guia 03); os valores posteriores 3–11 vêm de encontros de romance pós-QG. O Cientista (script 3) e a porta (script 4, flags 211 e 502) não dependem da variável de nenhuma das cenas, então a senha "Raticate Tail" pode ser obtida mesmo se a cena de Crystal não tocar.
 
-## Route 43: break up the Pidgeot and Noctowl flock (→ Sharp Beak; after the Rocket HQ)
+## Rota 43: separe o bando de Pidgeot e Noctowl (→ Sharp Beak; após o Quartel-General da Equipe Rocket)
 <!-- quest: kind=side; id=q-0336 -->
 
-**Where:** Route 43, a flock of three Pidgeot and three Noctowl squabbling in the grass in the middle of the route. A man about 17 steps north of them explains that Pidgeot moved in after the radio-wave incident and started fighting the Noctowl.
+**Onde:** Rota 43, um bando de três Pidgeot e três Noctowl brigando na grama no meio da rota. Um homem cerca de 17 passos ao norte deles explica que os Pidgeot se mudaram para lá após o incidente das ondas de rádio e começaram a brigar com os Noctowl.
 
-**Who gets it / when:** after the Mahogany Team Rocket HQ chapter (the flock appears then).
+**Quem recebe / quando:** após o capítulo do Team Rocket HQ de Mahogany (o bando aparece então).
 
-**How it works:**
-1. Your party must be **exactly two Pokémon: a Pidgeot and a Noctowl**. With anything else (a missing species, or extra Pokémon) you shout at them and "They're in no mood to pay you any attention."
-2. Examine the flock → "Try to break it up?" → **Yes**. You show that your own Pidgeot and Noctowl get along. The flock refuses, so you take them all on in a **Double Battle** against two "Wild Birds" Trainers with six Lv. 50 Pidgeot and Noctowl each (**12 birds in total**). It counts as a Trainer battle, so you can't catch them.
-3. Win, and the flock flies off. Something drops where they stood.
-**Reward:** pick up the **Sharp Beak** (once).
+**Como funciona:**
+1. Sua equipe precisa ter **exatamente dois Pokémon: um Pidgeot e um Noctowl**. Com qualquer outra coisa (espécie faltando, ou Pokémon extras) você grita com eles e "Eles não estão com humor para dar atenção a você."
+2. Examine o bando → "Try to break it up?" → **Sim**. Você mostra que seus próprios Pidgeot e Noctowl se dão bem. O bando recusa, então você enfrenta todos eles em uma **Batalha em Dupla** contra dois Treinadores "Wild Birds" com seis Pidgeot e Noctowl Nv. 50 cada (**12 pássaros no total**). Conta como batalha contra Treinador, então não dá para capturá-los.
+3. Vença, e o bando voa para longe. Algo cai onde eles estavam.
+**Recompensa:** pegue o **Sharp Beak** (uma vez).
 
-**Notes:** losing whites you out, and you can try again. After this the man north of the flock talks about the Lake of Rage's Magikarp.
+**Observações:** perder faz você desmaiar, e é possível tentar de novo. Depois disso o homem ao norte do bando fala sobre os Magikarp do Lake of Rage.
 
-*Source:* script file 254 (script 18, L1169–L4176: `PlayerHasSpecies 18` and `164`, `GetPartyCount = 2`, `TrainerBattle 919, 919`; script 19 gives item 244, flag 511; flag 589 cleared by file 90 L2857). Trainer 919 has six Lv. 50 birds. Positions: flock ≈529–530,122–124, man ≈534,105.
+*Fonte:* arquivo de script 254 (script 18, L1169–L4176: `PlayerHasSpecies 18` e `164`, `GetPartyCount = 2`, `TrainerBattle 919, 919`; script 19 dá item 244, flag 511; flag 589 limpa pelo arquivo 90 L2857). Treinador 919 tem seis pássaros Nv. 50. Posições: bando ≈529–530,122–124, homem ≈534,105.
 
-## Route 44 → Ice Path: the Cleffa con man (→ Dawn Stone)
+## Rota 44 → Ice Path: o golpista do Cleffa (→ Dawn Stone)
 <!-- quest: kind=side; id=q-0337 -->
 
-**Where:** Route 44, the girl with the Cleffa at the west end, a few steps north-east of the sign at the route's west entrance. The con men wait on Ice Path 1F, in the middle of the floor.
+**Onde:** Rota 44, a garota com o Cleffa na ponta oeste, alguns passos a nordeste da placa na entrada oeste da rota. Os golpistas esperam no 1F da Ice Path, no meio do andar.
 
-**Who gets it / when:** any time you pass Route 44 on the way to the Ice Path.
+**Quem recebe / quando:** sempre que você passar pela Rota 44 a caminho da Ice Path.
 
-**How it works:**
-1. Talk to the girl. A man who calls himself a Mossdeep Space Center researcher talks her into giving him her Cleffa "to send it home to the moon", and walks off with it.
-2. On Ice Path 1F you find him with a partner, bragging that Cleffa family Pokémon pick up Moon Stones. "Help the girl get Cleffa back?" → **Yes**.
-3. You fight **Scientist Zenith and Shady Guy Watanabe together** (2-on-1): Muk, Dusknoir, Wobbuffet, Crawdaunt / Flygon, Scyther, Exploud, Carnivine, Lv. 62–65. Losing whites you out; the pair stay put and you can try again.
-4. You take Cleffa, and the game takes you straight back to the girl on Route 44.
-**Reward:** **Dawn Stone** ("the most precious thing I have").
+**Como funciona:**
+1. Fale com a garota. Um homem que se diz pesquisador do Centro Espacial de Mossdeep a convence a entregar seu Cleffa "para mandá-lo de volta à lua", e vai embora com ele.
+2. No 1F da Ice Path você o encontra com um comparsa, se gabando de que Pokémon da família de Cleffa pegam Moon Stones. "Ajudar a garota a recuperar Cleffa?" → **Sim**.
+3. Você enfrenta **Scientist Zenith e Shady Guy Watanabe juntos** (2 contra 1): Muk, Dusknoir, Wobbuffet, Crawdaunt / Flygon, Scyther, Exploud, Carnivine, Nv. 62–65. Perder faz você desmaiar; a dupla fica parada ali e você pode tentar de novo.
+4. Você pega Cleffa, e o jogo leva você direto de volta à garota na Rota 44.
+**Recompensa:** **Dawn Stone** ("a coisa mais preciosa que tenho").
 
-**Notes:** "No" at step 2 does nothing; talk to them again. One-time. Once it's done the con men are gone.
+**Observações:** "Não" na etapa 2 não faz nada; fale com eles de novo. Uma única vez. Depois de concluída, os golpistas somem.
 
-*Source:* script file 99 (Ice Path 1F, script 11, L1829–L3503; flags 594, 203, 199); file 257 (Route 44, script 4, L108–L749 sets 199 and clears 594). Positions: girl ≈555,172; con men ≈31–32,26–27.
+*Fonte:* arquivo de script 99 (Ice Path 1F, script 11, L1829–L3503; flags 594, 203, 199); arquivo 257 (Rota 44, script 4, L108–L749 marca 199 e limpa 594). Posições: garota ≈555,172; golpistas ≈31–32,26–27.
 
-## Route 44: the kid with his brother's Heracross (→ Never-Melt Ice)
+## Rota 44: o garoto com o Heracross do irmão (→ Never-Melt Ice)
 <!-- quest: kind=side; id=q-0338 -->
 
-**Where:** Route 44. A boy and a Sneasel kid are arguing in the middle of the route, on its south side. The boy's older brother stands at the east end, not far west of the Ice Path entrance.
+**Onde:** Rota 44. Um garoto e uma criança com um Sneasel discutem no meio da rota, no lado sul. O irmão mais velho do garoto fica na ponta leste, não muito a oeste da entrada da Ice Path.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:**
-1. Talk to either kid. The boy's Heracross flattens the Sneasel, then he asks if you want "a taste of Heracross's power". Answer **Yes**. If you say No he asks again, and you can say Yes then. You fight **Bug Catcher Nate** (a Lv. 82 Heracross plus three Lv. 7 cocoons). When he loses he blurts out that it's his big brother's Heracross, and he runs off to his brother.
-2. Before this, the brother only says his little brother keeps borrowing his Pokémon. Now talk to the brother and accept his battle: **Ace Trainer Burke** (Politoed, Pinsir, Heracross, Scizor, Armaldo, Butterfree, Lv. 81–82). If you say No to him, he just ends the talk; talk to him again.
-3. He recognises you as the Champion and asks what you thought of his brother. Both answers ("He used Heracross well" / "Never saw his Pokémon") lead to the same talk about growing up with your own Pokémon.
-**Reward:** **Never-Melt Ice** (once).
+**Como funciona:**
+1. Fale com qualquer um dos dois garotos. O Heracross do garoto derruba o Sneasel, e ele pergunta se você quer "sentir o poder do Heracross". Responda **Sim**. Se disser Não ele pergunta de novo, e você pode dizer Sim então. Você enfrenta **Bug Catcher Nate** (um Heracross Nv. 82 mais três casulos Nv. 7). Quando perde, ele deixa escapar que é o Heracross do irmão mais velho, e corre até o irmão.
+2. Antes disso, o irmão só diz que o irmãozinho vive pegando os Pokémon dele emprestados. Agora fale com o irmão e aceite a batalha dele: **Ace Trainer Burke** (Politoed, Pinsir, Heracross, Scizor, Armaldo, Butterfree, Nv. 81–82). Se disser Não para ele, a conversa só termina; fale com ele de novo.
+3. Ele reconhece você como Campeão e pergunta o que você achou do irmão dele. Ambas as respostas ("He used Heracross well" / "Never saw his Pokémon") levam à mesma conversa sobre crescer ao lado dos seus Pokémon.
+**Recompensa:** **Never-Melt Ice** (uma vez).
 
-**Notes:** losing either battle whites you out. You can retry.
+**Observações:** perder qualquer uma das batalhas faz você desmaiar. Você pode tentar de novo.
 
-*Source:* script file 257 (scripts 6/7 → L2092–L3388, `TrainerBattle 920`, flag 2239, clears 488; script 10 → L2419, L3390–L4112, `TrainerBattle 921`, item 246, flag 204). Trainer 921 has six Pokémon (Butterfree Lv. 81 included). Positions: kids ≈591–594,186; brother ≈619,174.
+*Fonte:* arquivo de script 257 (scripts 6/7 → L2092–L3388, `TrainerBattle 920`, flag 2239, limpa 488; script 10 → L2419, L3390–L4112, `TrainerBattle 921`, item 246, flag 204). Treinador 921 tem seis Pokémon (Butterfree Nv. 81 incluído). Posições: crianças ≈591–594,186; irmão ≈619,174.
 
-## Ice Path 1F: the Icy Rock duel (→ Icy Rock)
+## Ice Path 1F: o duelo pela Icy Rock (→ Icy Rock)
 <!-- quest: kind=side; id=q-0339 -->
 
-**Where:** Ice Path 1F, north part of the floor. Two Trainers face off with a Glalie and an Abomasnow. The Icy Rock sits "on the other side of the ice", about 14 steps east of them.
+**Onde:** Ice Path 1F, parte norte do andar. Dois Treinadores se enfrentam com um Glalie e um Abomasnow. A Icy Rock fica "do outro lado do gelo", cerca de 14 passos a leste deles.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:**
-1. Walk up to either Trainer. They play out their "third duel today" and tie again. "Talk to them?" → **Battling over who gets an item?**
-2. → **I want the Icy Rock too.** They agree on a new rule: beat both of them **back to back** and the rock is yours. "Want in?" → Yes.
-3. Battle **Ace Trainer Sue** (Glalie, Piloswine, Aron Lv. 1, Lucario, Swampert; Lv. 81–82) and **Veteran Frost** (Abomasnow, Jynx, Castform, Walrein, Mamoswine; Lv. 81–82), one after the other with **no healing in between**. Which of them goes first depends on where you stand.
-4. Win both and pick up the **Icy Rock** item ball.
-**Reward:** **Icy Rock**. Afterwards Frost stands on the east side of the floor, about 14 steps north and 9 west of the exit to Blackthorn City, and offers a **repeatable rematch**, Single or Double Battle (Double needs two Pokémon).
+**Como funciona:**
+1. Aproxime-se de qualquer um dos dois Treinadores. Eles terminam seu "terceiro duelo hoje" e empatam de novo. "Falar com eles?" → **Battling over who gets an item?**
+2. → **I want the Icy Rock too.** Eles combinam uma nova regra: derrote os dois **em sequência** e a pedra é sua. "Want in?" → Sim.
+3. Enfrente **Ace Trainer Sue** (Glalie, Piloswine, Aron Nv. 1, Lucario, Swampert; Nv. 81–82) e **Veteran Frost** (Abomasnow, Jynx, Castform, Walrein, Mamoswine; Nv. 81–82), um logo após o outro **sem cura no meio**. Quem vai primeiro depende de onde você estiver parado.
+4. Vença os dois e pegue a Poké Ball de item com a **Icy Rock**.
+**Recompensa:** **Icy Rock**. Depois Frost fica no lado leste do andar, cerca de 14 passos ao norte e 9 a oeste da saída para Blackthorn City, e oferece uma **revanche repetível**, Batalha Simples ou em Dupla (em Dupla exige dois Pokémon).
 
-**Notes:** these are Lv. 81–82 teams, far above the route's other Trainers. Losing either battle whites you out, but nothing is lost: talk to them again to retry. "None of my business" or "Never mind" just ends the talk.
+**Observações:** essas equipes estão no Nv. 81–82, muito acima dos outros Treinadores da rota. Perder qualquer uma das batalhas faz você desmaiar, mas nada se perde: fale com eles de novo para tentar novamente. "None of my business" ou "Never mind" apenas encerra a conversa.
 
-*Source:* script file 99 (scripts 3, 5, 8–10; L1369–L4544; flags 2244, 504, 2245). Positions: duelists ≈33,10–13; Icy Rock ≈47,10; Frost's rematch spot ≈46,26.
+*Fonte:* arquivo de script 99 (scripts 3, 5, 8–10; L1369–L4544; flags 2244, 504, 2245). Posições: duelistas ≈33,10–13; Icy Rock ≈47,10; ponto de revanche de Frost ≈46,26.
 
-## Ice Path B2F: Nurse Joy's Suicune trap (story)
+## Ice Path B2F: a armadilha da Enfermeira Joy para Suicune (história)
 <!-- quest: kind=main; id=q-0340 -->
 
-**Where:** Ice Path B2F, from the ledge where you land in the middle of the floor to the south-west corner.
+**Onde:** Ice Path B2F, do degrau onde você cai no meio do andar até o canto sudoeste.
 
-**Who gets it / when:** the story's Ice Path crossing, with Crystal (she studies the "damp soil" Suicune leaves, on 1F and B2F).
+**Quem recebe / quando:** a travessia da história pela Ice Path, com Crystal (ela estuda o "solo úmido" que Suicune deixa, no 1F e no B2F).
 
-**How it works:** you meet Eusine chasing Suicune, and follow the trail to it. The "Joy from Blackthorn City" claims Suicune is hurt and sets up a "treatment device"; it's the Team Rocket Joy, and the device is a brainwashing trap. Then:
-1. Two battles in a row against **Team Rocket Grunts** (Mightyena, Weezing, Magcargo, Honchkrow, Lv. 62–65). Joy heals her Grunts in between.
-2. Goh bursts in and catches Suicune, but it won't obey him.
-3. Battle **Rocket Elite Joy** (Chansey, Seviper, Drapion, Granbull, Mismagius, Persian, Lv. 86–87). Losing any of these battles whites you out and the scene replays.
-4. Crystal's Meganium destroys the device and calms Suicune with Aromatherapy; Suicune runs off, Team Rocket retreats and Goh leaves (he later hangs around Ice Path 1F).
-**Reward:** none (story).
+**Como funciona:** você encontra Eusine perseguindo Suicune, e segue o rastro até ele. A "Joy de Blackthorn City" afirma que Suicune está ferido e monta um "aparelho de tratamento"; é a Joy da Equipe Rocket, e o aparelho é uma armadilha de lavagem cerebral. Em seguida:
+1. Duas batalhas seguidas contra **Recrutas da Equipe Rocket** (Mightyena, Weezing, Magcargo, Honchkrow, Nv. 62–65). Joy cura seus Recrutas no intervalo.
+2. Goh irrompe e captura Suicune, mas ele não o obedece.
+3. Enfrente **Elite Rocket Joy** (Chansey, Seviper, Drapion, Granbull, Mismagius, Persian, Nv. 86–87). Perder qualquer uma dessas batalhas faz você desmaiar e a cena toca de novo.
+4. O Meganium de Crystal destrói o aparelho e acalma Suicune com Aromatherapy; Suicune foge, a Equipe Rocket recua e Goh vai embora (ele depois fica rondando o 1F da Ice Path).
+**Recompensa:** nenhuma (história).
 
-*Source:* script file 101 (scripts 3 and 4; coord triggers at 49,32 and 13,55 on var 0x40a2 = 1 and 2; sets 0x40a2 = 3, flags 2242, 2243).
+*Fonte:* arquivo de script 101 (scripts 3 e 4; coord triggers em 49,32 e 13,55 em var 0x40a2 = 1 e 2; define 0x40a2 = 3, flags 2242, 2243).
 
-## Blackthorn City: coaching Crystal (before the Rising Badge; missable)
+## Blackthorn City: treinando Crystal (antes da Insígnia da Ascensão; perdível)
 <!-- quest: kind=side; id=q-0341; missable=yes -->
 
-**Where:** Blackthorn City, just outside the Gym, a few steps south-east of its door, with her Meganium. Gold and his Pokémon practise nearby.
+**Onde:** Blackthorn City, logo do lado de fora do Ginásio, alguns passos a sudeste da porta, com seu Meganium. Gold e os Pokémon dele treinam por perto.
 
-**Who gets it / when:** when you arrive in Blackthorn. Gold and Crystal have both just lost to Clair. **Missable:** when you receive the Rising Badge she leaves her spot outside the Gym (she and Gold turn up again only for [Gold's Badge race](#blackthorn-city-golds-badge-race--pp-max-5-or-pp-up)), so coach her before you finish the Dragon's Den.
+**Quem recebe / quando:** quando você chega a Blackthorn. Gold e Crystal acabaram de perder para Clair. **Perdível:** quando você recebe a Insígnia da Ascensão ela deixa o lugar dela do lado de fora do Ginásio (ela e Gold só aparecem de novo para [a corrida de Insígnias de Gold](#blackthorn-city-a-corrida-de-insígnias-de-gold--pp-max-5-ou-pp-up)), então treine com ela antes de concluir a Dragon's Den.
 
-**How it works:** Crystal asks for a practice battle → **Yes**. Battle **Crystal** (Meganium, Jynx, Hitmonchan, Xatu, Parasect, Marowak; Lv. 80–81). Losing whites you out; you can ask again.
+**Como funciona:** Crystal pede uma batalha de treino → **Sim**. Enfrente **Crystal** (Meganium, Jynx, Hitmonchan, Xatu, Parasect, Marowak; Nv. 80–81). Perder faz você desmaiar; você pode pedir de novo.
 
-**Reward:** **PP Max**. One-time.
+**Recompensa:** **PP Max**. Uma única vez.
 
-*Source:* script file 937 (script 31, L1274–L2282; flags 499, 2254; badge 15). Crystal ≈672,155 (object 5, hide flag 512; Gold's objects 0, 1, 10, 11 share it). 512 is set by the Rising Badge script itself (file 112 L4855, straight after `GiveBadge 15` at L4728) and never cleared, so the badge branch at L1285 (msg 54, "Gold has gone into the Gym…") never shows in play; earlier guide text said she then only talks about Gold.
+*Fonte:* arquivo de script 937 (script 31, L1274–L2282; flags 499, 2254; insígnia 15). Crystal ≈672,155 (objeto 5, flag de ocultação 512; objetos 0, 1, 10, 11 de Gold a compartilham). 512 é marcada pelo próprio script da Insígnia da Ascensão (arquivo 112 L4855, logo após `GiveBadge 15` em L4728) e nunca é limpa, então o ramo da insígnia em L1285 (msg 54, "Gold has gone into the Gym…") nunca aparece em jogo; texto anterior do guia dizia que ela depois só falava de Gold.
 
-## Blackthorn City → Route 45: the stolen Badges (→ 3 Energy Powder)
+## Blackthorn City → Rota 45: as Insígnias roubadas (→ 3 Energy Powder)
 <!-- quest: kind=side; id=q-0342 -->
 
-**Where:** the Trainer in Blackthorn City, three steps south of the Pokémon Center door; the "Senior Trainer" on Route 45, a few steps south-west of the Dark Cave exit, with two kids listening to him.
+**Onde:** o Treinador em Blackthorn City, três passos ao sul da porta do Centro Pokémon; o "Senior Trainer" na Rota 45, alguns passos a sudoeste da saída de Dark Cave, com duas crianças ouvindo-o.
 
-**Who gets it / when:** talk to the Blackthorn Trainer first. He has lost his seven Johto Badges. Until you do, the Senior Trainer on Route 45 only brags about his "8 Badges".
+**Quem recebe / quando:** fale primeiro com o Treinador de Blackthorn. Ele perdeu suas sete Insígnias de Johto. Até fazer isso, o Senior Trainer na Rota 45 só se gaba das "8 Insígnias" dele.
 
-**How it works:**
-1. On Route 45, the Senior Trainer brags about his seven Johto Badges plus a Cerulean Badge, and the kids are about to pay him for lessons. Talk to him and choose **"Earned those Badges?"**, then **"Tell me your Badge story"**. ("Someone lost their Badges" only makes him threaten to report you.)
-2. He offers four stories. Only one gives him away:
+**Como funciona:**
+1. Na Rota 45, o Senior Trainer se gaba das sete Insígnias de Johto mais uma Insígnia de Cerulean, e as crianças estão prestes a pagar pelas aulas dele. Fale com ele e escolha **"Earned those Badges?"**, depois **"Conte-me a história da sua Insígnia"**. ("Someone lost their Badges" só o faz ameaçar denunciar você.)
+2. Ele oferece quatro histórias. Apenas uma o entrega:
 
-| Question | Result |
+| Pergunta | Resultado |
 |---|---|
-| Been to Sprout Tower? | he complains about the monks' offerings (believable) |
-| Like the Game Corner? | he always loses there (believable) |
-| **What's Jasmine like?** | he calls her "as cold as steel". She's actually gentle, and he's caught out |
-| How'd you beat Chuck? | Pidgeot with Gale Wings (believable) |
+| Já foi à Sprout Tower? | ele reclama das ofertas dos monges (crível) |
+| Gosta do Cassino? | ele sempre perde lá (crível) |
+| **Como é a Jasmine?** | ele a chama de "fria como aço". Na verdade ela é gentil, e ele é desmascarado |
+| Como venceu o Chuck? | Pidgeot com Gale Wings (crível) |
 
-3. After the Jasmine story he battles you: **Guitarist Maha** (Meowth, Murkrow, Lv. 25). Win, and he hands over the **Badge Pouch**. A loss whites you out. You can retry.
-4. Take it back to the Trainer in Blackthorn: "Return the Badges to the owner?" → **Yes**.
-**Reward:** **3 Energy Powder**. The kids thank you for saving their allowance.
+3. Depois da história de Jasmine ele enfrenta você: **Guitarist Maha** (Meowth, Murkrow, Nv. 25). Vença, e ele entrega a **Badge Pouch**. Uma derrota faz você desmaiar. Você pode tentar de novo.
+4. Leve de volta ao Treinador em Blackthorn: "Devolver as Insígnias ao dono?" → **Sim**.
+**Recompensa:** **3 Energy Powder**. As crianças agradecem por você salvar a mesada delas.
 
-**Notes:** wrong stories cost nothing. Ask again as often as you like.
+**Observações:** histórias erradas não custam nada. Pergunte de novo quantas vezes quiser.
 
-*Source:* script file 258 (script 4, L2060–L7207; needs flag 218; `Badge Pouch` item 440; sets flag 234), file 937 (script 33 sets 218; L2669, L3702–L4710 return and reward). Positions: Trainer ≈675,179; Senior Trainer ≈645,202.
+*Fonte:* arquivo de script 258 (script 4, L2060–L7207; exige flag 218; `Badge Pouch` item 440; marca flag 234), arquivo 937 (script 33 marca 218; L2669, L3702–L4710 devolução e recompensa). Posições: Treinador ≈675,179; Senior Trainer ≈645,202.
 
-## Blackthorn Gym: Clair's dragons-only rule (story; the Rising Badge)
+## Ginásio de Blackthorn: a regra de apenas dragões de Clair (história; a Insígnia da Ascensão)
 <!-- quest: kind=main; id=q-0343 -->
 
-**Where:** Blackthorn Gym. Clair is at the far (north) end.
+**Onde:** Ginásio de Blackthorn. Clair fica na ponta distante (norte).
 
-**Who gets it / when:** story. Clair doubts your Champion title and sets terms.
+**Quem recebe / quando:** história. Clair duvida do seu título de Campeão e impõe condições.
 
-**How it works:**
-1. The floor has holes: stepping on the wrong tile drops you back to the entrance.
-2. Clair: "face me in a Single Battle using Dragon-type or dragon-shaped Pokémon." Say yes. She checks your **whole party**. Every Pokémon must be on her list, or she sends you away ("Go sort out your team and come back").
-3. Allowed (Gen 1–4): Charmander, Charmeleon, Charizard, Rhydon, Rhyperior, Kangaskhan, Seadra, Kingdra, Magmar, Gyarados, Lapras, Porygon, Porygon2, Porygon-Z, Aerodactyl, Dratini, Dragonair, Dragonite, Feraligatr, Ampharos, Dunsparce, Steelix, Sceptile, Vibrava, Flygon, Altaria, Corphish, Crawdaunt, Kecleon, Tropius, Bagon, Shelgon, Salamence, Latias, Latios, Rayquaza, Cranidos, Rampardos, Shieldon, Bastiodon, Gible, Gabite, Garchomp, Drapion, Dialga, Palkia, Giratina. **Not** allowed: Horsea, Trapinch, Swablu, Onix, Tyranitar and every other Gen 1–4 Pokémon. About half of the later-generation Pokémon are also allowed (a suspected hack bug; see [the known issue](known-issues.md#clairs-dragon-rule)).
-4. Battle **Clair**: Gyarados, Dragonair, Dragonite, Kingdra, Baxcalibur, Rhyperior, all Lv. 85.
-5. She still won't give the Badge. She sends you to the Elder's shrine in the Dragon's Den, north of the Gym (see [Dragon's Den: the Elder's trial](#dragons-den-the-elders-trial-the-rising-badge)).
-**Reward:** the Dragon's Den opens. The Rising Badge comes from the Dragon's Den.
+**Como funciona:**
+1. O piso tem buracos: pisar no quadrado errado faz você cair de volta à entrada.
+2. Clair: "face me in a Single Battle using Dragon-type or dragon-shaped Pokémon." Diga sim. Ela verifica sua **equipe inteira**. Todo Pokémon precisa estar na lista dela, senão ela manda você embora ("Vá organizar a sua equipe e volte").
+3. Permitidos (Ger. 1–4): Charmander, Charmeleon, Charizard, Rhydon, Rhyperior, Kangaskhan, Seadra, Kingdra, Magmar, Gyarados, Lapras, Porygon, Porygon2, Porygon-Z, Aerodactyl, Dratini, Dragonair, Dragonite, Feraligatr, Ampharos, Dunsparce, Steelix, Sceptile, Vibrava, Flygon, Altaria, Corphish, Crawdaunt, Kecleon, Tropius, Bagon, Shelgon, Salamence, Latias, Latios, Rayquaza, Cranidos, Rampardos, Shieldon, Bastiodon, Gible, Gabite, Garchomp, Drapion, Dialga, Palkia, Giratina. **Não** permitidos: Horsea, Trapinch, Swablu, Onix, Tyranitar e todos os demais Pokémon da Ger. 1–4. Cerca de metade dos Pokémon das gerações posteriores também é permitida (uma suspeita de bug da hack; veja [o problema conhecido](known-issues.md#regra-de-dragão-da-clair)).
+4. Enfrente **Clair**: Gyarados, Dragonair, Dragonite, Kingdra, Baxcalibur, Rhyperior, todos Nv. 85.
+5. Ela ainda não entrega a Insígnia. Ela manda você ao santuário do Ancião na Dragon's Den, ao norte do Ginásio (veja [Dragon's Den: o teste do Ancião](#dragons-den-o-teste-do-ancião-a-insígnia-da-ascensão)).
+**Recompensa:** a Dragon's Den abre. A Insígnia da Ascensão vem da Dragon's Den.
 
-**Notes:** after you have the Rising Badge, Clair offers **repeatable rematches** (Single or Double, Lv. 89–90 team), and the man just inside the entrance, on the left, teaches **Dragon Dance**. After your final Hall of Fame entry, Clair is in the Gym at every hour, and between 6:00 and 9:59 she's also training in the Dragon's Den at the same time (see the Clair photo under [small extras](#route-45-to-route-48-and-dragons-den-small-extras)).
+**Observações:** depois de conseguir a Insígnia da Ascensão, Clair oferece **revanches repetíveis** (Simples ou em Dupla, equipe Nv. 89–90), e o homem logo dentro da entrada, à esquerda, ensina **Dragon Dance**. Após sua entrada final no Hall da Fama, Clair fica no Ginásio a qualquer hora, e entre 6h00 e 9h59 ela também está treinando na Dragon's Den ao mesmo tempo (veja a foto da Clair em [pequenos extras](#rota-45-a-rota-48-e-dragons-den-pequenos-extras)).
 
-*Source:* script file 939 (script 1, L853–L14176 party check, 698 PlayerHasSpecies tests; flag 209; sets 0x40a2 = 4; rematch L14918, trainer 719, Lv. 89–90, Doubles uses the same id twice, a Double Battle against one copy of the team). Of the 532 later-generation species, 252 are banned. Positions: Clair ≈12,3; Dragon Dance tutor ≈11,82. Morning absence: on-load script 2 L54 → after flag 2261 → L726 `CheckBadge 15` (the Rising Badge, given by file 112 `GiveBadge 15`): with it L14906 clears hide flag 751; without it `ScrCmd_522` (hour) 6–9 → L14912 sets 751, other hours L801 clears it. Dragon's Den Clair (file 111 L795 → L1678, flag 521) shows at 6–9 after 2261 with no badge check, so with the badge she is in both places. Vanilla HeartGold (US ROM, file 943 L26–L272) hides her 6–9 when her number isn't registered and 16–18 when it is; the hack replaced the phone check with the badge check.
+*Fonte:* arquivo de script 939 (script 1, L853–L14176 verificação de equipe, 698 testes PlayerHasSpecies; flag 209; define 0x40a2 = 4; revanche L14918, treinador 719, Nv. 89–90, em Dupla usa o mesmo id duas vezes, uma Batalha em Dupla contra uma cópia da equipe). Das 532 espécies de gerações posteriores, 252 são banidas. Posições: Clair ≈12,3; tutor de Dragon Dance ≈11,82. Ausência matinal: on-load script 2 L54 → após flag 2261 → L726 `CheckBadge 15` (a Insígnia da Ascensão, dada pelo arquivo 112 `GiveBadge 15`): com ela L14906 limpa flag de ocultação 751; sem ela `ScrCmd_522` (hora) 6–9 → L14912 marca 751, outras horas L801 a limpa. A Clair da Dragon's Den (arquivo 111 L795 → L1678, flag 521) aparece das 6–9 após 2261 sem verificação de insígnia, então com a insígnia ela fica nos dois lugares. HeartGold original (ROM USA, arquivo 943 L26–L272) a oculta das 6–9 quando o telefone dela não está registrado e 16–18 quando está; a hack trocou a verificação do telefone pela da insígnia.
 
-## Blackthorn City: Gold's Badge race (→ PP Max ×5 or PP Up)
+## Blackthorn City: a corrida de Insígnias de Gold (→ PP Max ×5 ou PP Up)
 <!-- quest: kind=main; id=q-0344 -->
 
-**Where:** Blackthorn City, in front of the Gym, as you come back from the Dragon's Den.
+**Onde:** Blackthorn City, na frente do Ginásio, quando você volta da Dragon's Den.
 
-**Who gets it / when:** automatic, right after you receive the Rising Badge. One chance.
+**Quem recebe / quando:** automática, logo depois de você receber a Insígnia da Ascensão. Chance única.
 
-**How it works:** Gold has just won his 8th Badge and asks if you've got all 8 Johto Badges. The game checks all eight (Zephyr to Rising).
+**Como funciona:** Gold acabou de ganhar a 8ª Insígnia e pergunta se você tem todas as 8 Insígnias de Johto. O jogo verifica todas as oito (Zéfiro até Ascensão).
 
-**Reward:**
-- All eight: Gold admits he lost the race and gives **5 PP Max**.
-- Any missing: Gold gloats and gives **1 PP Up**.
-- Either way Crystal then gives **3 Max Revives**, and they both head home to train for the Indigo Conference.
+**Recompensa:**
+- Todas as oito: Gold admite que perdeu a corrida e dá **5 PP Max**.
+- Faltando alguma: Gold se gaba e dá **1 PP Up**.
+- De qualquer modo Crystal dá **3 Max Revives**, e os dois voltam para casa treinar para a Conferência Silver.
 
-*Source:* script file 937 (script 32, coord trigger 665–671,152–155 on var 0x40a2 = 6; L3263–L4658; sets 0x40a2 = 7, flag 515).
+*Fonte:* arquivo de script 937 (script 32, coord trigger 665–671,152–155 em var 0x40a2 = 6; L3263–L4658; define 0x40a2 = 7, flag 515).
 
-## Route 45: the rampaging Dragonite (→ Outrage tutor)
+## Rota 45: o Dragonite enfurecido (→ tutor de Outrage)
 <!-- quest: kind=side; id=q-0345 -->
 
-**Where:** a man in the south part of Route 45 who looks after badly hurt wild Pokémon. His Dragonite guards them across the river, about 11 steps east of him.
+**Onde:** um homem na parte sul da Rota 45 que cuida de Pokémon selvagens gravemente feridos. O Dragonite dele os guarda do outro lado do rio, cerca de 11 passos a leste dele.
 
-**Who gets it / when:** any time on Route 45.
+**Quem recebe / quando:** a qualquer momento na Rota 45.
 
-**How it works:**
-1. Talk to the man. Dragonite roars, and he rushes back to his Pokémon.
-2. Walk to the spot where he keeps them, right beside the Dragonite. A man with a Zangoose is trying to catch the hurt Pokémon to sell. Dragonite drives him off, then keeps rampaging.
-3. You offer to hold it down: a battle against a **Lv. 90 Dragonite** (Choice Band, Outrage only). A loss whites you out, and the scene replays when you walk back.
-4. Win, and the man recognises you as the Champion.
-**Reward:** talk to him again for a free, repeatable **[Outrage](/moves/outrage/)** move tutor (93 species).
+**Como funciona:**
+1. Fale com o homem. Dragonite ruge, e ele corre de volta para seus Pokémon.
+2. Caminhe até o ponto onde ele os mantém, bem ao lado do Dragonite. Um homem com um Zangoose está tentando capturar os Pokémon feridos para vender. Dragonite o expulsa, mas continua enfurecido.
+3. Você se oferece para contê-lo: uma batalha contra um **Dragonite Nv. 90** (Choice Band, apenas Outrage). Uma derrota faz você desmaiar, e a cena toca de novo quando você volta lá.
+4. Vença, e o homem reconhece você como Campeão.
+**Recompensa:** fale com ele novamente para um tutor de movimento gratuito e repetível de **[Outrage](/moves/outrage/)** (93 espécies).
 
-**Notes:** the tutor needs the Dragonite battle done. The quest shares its progress with earlier Kanto story scenes, which are all over before you can reach Route 45, so this doesn't affect you in normal play ([known issue](known-issues.md#route-45-dragonite-counter)).
+**Observações:** o tutor exige que a batalha contra o Dragonite tenha sido feita. A missão compartilha o progresso com cenas anteriores da história de Kanto, que já acabaram todas antes de você chegar à Rota 45, então isso não afeta você em uma partida normal ([problema conhecido](known-issues.md#contador-do-dragonite-da-rota-45)).
 
-*Source:* script file 258 (script 13, L2233 tutor on var 0x40a5 ≥ 3; L2386 sets 0x40a5 = 2; coord script 14 on 0x40a5 = 2; L2616–L2867, trainer 949, sets 0x40a5 = 3). Var 0x40a5 is shared with Kanto scenes (S.S. Anne, Vermilion, Saffron) and reset by the Saffron takeover (file 17 L12039; known issues, D-1416). Tutor species list: work/docs/trades_tutors.md. Positions: man ≈648,320; Dragonite ≈659,324; scene spot ≈660–662,324.
+*Fonte:* arquivo de script 258 (script 13, L2233 tutor em var 0x40a5 ≥ 3; L2386 define 0x40a5 = 2; coord script 14 em 0x40a5 = 2; L2616–L2867, treinador 949, define 0x40a5 = 3). Var 0x40a5 é compartilhada com cenas de Kanto (S.S. Anne, Vermilion, Saffron) e reiniciada pela tomada de Saffron (arquivo 17 L12039; problemas conhecidos, D-1416). Lista de espécies do tutor: work/docs/trades_tutors.md. Posições: homem ≈648,320; Dragonite ≈659,324; ponto da cena ≈660–662,324.
 
-## Dragon's Den: the Elder's trial (the Rising Badge)
+## Dragon's Den: o teste do Ancião (a Insígnia da Ascensão)
 <!-- quest: kind=main; id=q-0346 -->
 
-**Where:** Dragon's Den (north of Blackthorn City) and the Dragon Shrine on the island in the middle of the lake.
+**Onde:** Dragon's Den (ao norte de Blackthorn City) e o Santuário do Dragão na ilha no meio do lago.
 
-**Who gets it / when:** after Clair's Gym challenge sends you to the Elder (Blackthorn Gym).
+**Quem recebe / quando:** depois que o desafio do Ginásio de Clair manda você ao Ancião (Ginásio de Blackthorn).
 
-**How it works:**
-1. **Gatekeeper:** just inside the Den, four steps in from the entrance, Ace Trainer Ao Run stops you: Charizard, Aerodactyl, Kingdra, Drapion (Lv. 65). A loss whites you out.
-2. **Whirlpool:** the shrine sits behind a whirlpool. Examine it with the **Volcano Badge** (Blaine) to cross; no party Pokémon needs to know Whirlpool, and the game uses your first healthy Pokémon ([Field moves](13-dungeons-and-common.md#field-moves-which-badge-each-one-needs); not confirmed in game). The man by the water on the west side of the Den still says the move comes from the young man with glasses in Olivine City ([Olivine City: … HM05 Whirlpool](10-ecruteak-olivine.md#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-with-a-tentacool)).
-3. **The Elder's battle:** entering the shrine starts it. **Elder Tianyuan**: Dragonite, Salamence, Garchomp, Altaria, Flygon, Kingdra, all **Lv. 90** with competitive sets. A loss whites you out. Retry.
-4. **The quiz:** five questions. A "wrong" answer just gets "Hah? I didn't quite catch that..." and the same question again, so you can't fail.
+**Como funciona:**
+1. **Guardião da entrada:** logo dentro da Toca, quatro passos depois da entrada, Ace Trainer Ao Run para você: Charizard, Aerodactyl, Kingdra, Drapion (Nv. 65). Uma derrota faz você desmaiar.
+2. **Redemoinho:** o santuário fica atrás de um redemoinho. Examine-o tendo a **Insígnia do Vulcão** (Blaine) para atravessar; nenhum Pokémon da equipe precisa saber Whirlpool, e o jogo usa seu primeiro Pokémon saudável ([Movimentos de campo](13-dungeons-and-common.md#movimentos-de-campo-qual-insígnia-cada-um-exige); não confirmado no jogo). O homem perto da água no lado oeste da Toca ainda diz que o movimento vem do jovem de óculos em Olivine City ([Olivine City: … HM05 Whirlpool](10-ecruteak-olivine.md#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-com-um-tentacool)).
+3. **A batalha do Ancião:** entrar no santuário a inicia. **Elder Tianyuan**: Dragonite, Salamence, Garchomp, Altaria, Flygon, Kingdra, todos **Nv. 90** com conjuntos competitivos. Uma derrota faz você desmaiar. Tente de novo.
+4. **O quiz:** cinco perguntas. Uma resposta "errada" só gera "Hah? I didn't quite catch that..." e a mesma pergunta novamente, então não dá para falhar.
 
-| Question | Accepted | Rejected |
+| Pergunta | Aceitas | Rejeitadas |
 |---|---|---|
-| What are Pokémon to you? | ALLY, FRIEND | JUNIOR |
-| What helps you to win battles? | STRATEGY, TRAINING | CHEATING |
-| What kind of Trainer do you wish to battle? | STRONG, ANYONE | WEAK |
-| What is most important for raising Pokémon? | LOVE, KNOWLEDGE | VIOLENCE |
-| Strong Pokémon. Weak Pokémon. Which is more important? | BOTH, WEAKNESS | STRENGTH |
+| O que os Pokémon são para você? | ALLY, FRIEND | JUNIOR |
+| O que ajuda você a vencer batalhas? | STRATEGY, TRAINING | CHEATING |
+| Que tipo de Treinador você deseja enfrentar? | STRONG, ANYONE | WEAK |
+| O que é mais importante ao criar Pokémon? | LOVE, KNOWLEDGE | VIOLENCE |
+| Pokémon fortes. Pokémon fracos. Qual é mais importante? | BOTH, WEAKNESS | STRENGTH |
 
-5. "Are you confident in yourself?" Either answer ends the same way ("No" gets a pep talk, then the question again).
-**Reward:** Clair arrives, apologises and gives you the **Rising Badge** (lets you use Rock Climb), **TM59 Dragon Pulse** and her Pokégear number.
+5. "Você tem confiança em si mesmo?" Qualquer resposta termina igual ("Não" gera um discurso motivacional e depois a pergunta de novo).
+**Recompensa:** Clair chega, pede desculpas e entrega a **Insígnia da Ascensão** (permite usar Rock Climb), **TM59 Dragon Pulse** e o número dela no Pokégear.
 
-**Notes:**
-- Getting the Rising Badge also ends Three Island's biker occupation for good ([Sevii Islands and Indigo Plateau](06-sevii-islands-indigo.md)). Do those quests first.
-- Unlike vanilla HeartGold, there's no gift for answering every question right the first time.
+**Observações:**
+- Conseguir a Insígnia da Ascensão também encerra para sempre a ocupação dos motoqueiros em Three Island ([Ilhas Sevii e Indigo Plateau](06-sevii-islands-indigo.md)). Faça aquelas missões primeiro.
+- Diferente do HeartGold original, não há presente por acertar todas as perguntas de primeira.
 
-*Source:* script file 111 (coord script 1 on var 0x40a2 = 4, trainer 936, sets 0x40a2 = 5; script 15), file 112 (script 4, L128–L4926; trainer 937; menu values from bank 0189#280–294; GiveBadge 15; item 386; sets 0x40a2 = 6 and flags 1663, 2013–2022), file 939 L14168 (Gym sets 0x40a2 = 4); whirlpool prompt: file 146 L2559 `CheckBadge 6` (Volcano), `GetPartySlotWithMove` ignores the move (D-1428). Positions: gatekeeper trigger ≈27–29,10; Whirlpool man ≈6,31.
+*Fonte:* arquivo de script 111 (coord script 1 em var 0x40a2 = 4, treinador 936, define 0x40a2 = 5; script 15), arquivo 112 (script 4, L128–L4926; treinador 937; valores do menu do banco 0189#280–294; GiveBadge 15; item 386; define 0x40a2 = 6 e flags 1663, 2013–2022), arquivo 939 L14168 (Ginásio define 0x40a2 = 4); aviso do redemoinho: arquivo 146 L2559 `CheckBadge 6` (Vulcão), `GetPartySlotWithMove` ignora o movimento (D-1428). Posições: gatilho do guardião ≈27–29,10; homem do Whirlpool ≈6,31.
 
-## Dragon Shrine: the Mystery Stone becomes a Charizardite, and the Dragon Rush tutor
+## Santuário do Dragão: a Mystery Stone vira uma Charizardite, e o tutor de Dragon Rush
 <!-- quest: kind=side; id=q-0347 -->
 
-**Where:** the Elder at the back of the Dragon Shrine.
+**Onde:** o Ancião ao fundo do Santuário do Dragão.
 
-**Who gets it / when:** any time you carry Mr. Fuji's **Mystery Stone** ([Vermilion City to Celadon City](03-vermilion-to-celadon.md); don't sell it on Four Island, [Sevii Islands and Indigo Plateau](06-sevii-islands-indigo.md)).
+**Quem recebe / quando:** a qualquer momento em que você carregar a **Mystery Stone** do Sr. Fuji ([Vermilion City a Celadon City](03-vermilion-to-celadon.md); não a venda em Four Island, [Ilhas Sevii e Indigo Plateau](06-sevii-islands-indigo.md)).
 
-**How it works:**
-1. Talk to the Elder. "I sense something round on you..." → **"A Mystery Stone in my Bag"**.
-2. He asks you to hold the stone and remember your first Pokémon, your first victory, your happiest times, how your Pokémon partners have grown, and your toughest battle.
-3. The Mystery Stone changes into a **Charizardite**.
-**Reward:** **Charizardite**. There's **no starter check** here, unlike Cerulean Cave ([Pokémon League, Mt. Silver and New Bark Town](07-league-to-cherrygrove.md)).
+**Como funciona:**
+1. Fale com o Ancião. "Sinto algo redondo com você..." → **"A Mystery Stone in my Bag"**.
+2. Ele pede para você segurar a pedra e lembrar do seu primeiro Pokémon, da sua primeira vitória, dos momentos mais felizes, de como seus parceiros Pokémon cresceram e da sua batalha mais difícil.
+3. A Mystery Stone se transforma em uma **Charizardite**.
+**Recompensa:** **Charizardite**. **Não há verificação de inicial** aqui, ao contrário de Cerulean Cave ([Liga Pokémon, Mt. Silver e New Bark Town](07-league-to-cherrygrove.md)).
 
-**Notes:**
-- "I don't know what it is" just ends the talk. While you carry the Mystery Stone, the Elder asks about it **instead of** offering his move.
-- **Dragon Rush tutor:** without the stone, the Elder offers **Dragon Rush** for free, as often as you like. Only 21 strong species can learn it: Charizard, Dragonite, Steelix, Flygon, Altaria, Tropius, Salamence, Latias, Latios, Rayquaza, Garchomp, Rhyperior, Haxorus, Hydreigon, Aurorus, Goodra, Kommo-o, Dragapult, Dudunsparce, Baxcalibur and Hydrapple.
+**Observações:**
+- "Não sei o que é" só encerra a conversa. Enquanto você carregar a Mystery Stone, o Ancião pergunta sobre ela **em vez** de oferecer o movimento dele.
+- **Tutor de Dragon Rush:** sem a pedra, o Ancião oferece **Dragon Rush** de graça, quantas vezes quiser. Apenas 21 espécies fortes podem aprendê-lo: Charizard, Dragonite, Steelix, Flygon, Altaria, Tropius, Salamence, Latias, Latios, Rayquaza, Garchomp, Rhyperior, Haxorus, Hydreigon, Aurorus, Goodra, Kommo-o, Dragapult, Dudunsparce, Baxcalibur e Hydrapple.
 
-*Source:* script file 112 (script 1; L663–L3289, `TakeItem 504`, item 325; L3291–L5712 tutor, move 407, species list L5213; the five memories are msgs 55–59). Elder ≈6,9.
+*Fonte:* arquivo de script 112 (script 1; L663–L3289, `TakeItem 504`, item 325; L3291–L5712 tutor, movimento 407, lista de espécies L5213; as cinco lembranças são msgs 55–59). Ancião ≈6,9.
 
-## Route 47: Will, Karen and the Raikou device (story; five battles in a row)
+## Rota 47: Will, Karen e o aparelho de Raikou (história; cinco batalhas seguidas)
 <!-- quest: kind=main; id=q-0348 -->
 
-**Where:** Route 47, west of the Cliff Edge Gate. Gold calls you about 10 steps north-east of the Reversal Cave entrance, then the scene plays further north-west, next to Gold and his Typhlosion.
+**Onde:** Rota 47, a oeste do Cliff Edge Gate. Gold chama você cerca de 10 passos a nordeste da entrada da Reversal Cave, depois a cena acontece mais a noroeste, ao lado de Gold e seu Typhlosion.
 
-**Who gets it / when:** right after the Cianwood Cave battle with Chuck ([Cianwood Gym is closed: find Chuck in Cianwood Cave](11-cianwood-mahogany.md#cianwood-gym-is-closed-find-chuck-in-cianwood-cave-story)).
+**Quem recebe / quando:** logo após a batalha contra Chuck em Cianwood Cave ([Ginásio de Cianwood fechado: encontre Chuck na Cianwood Cave](11-cianwood-mahogany.md#ginásio-de-cianwood-fechado-encontre-chuck-na-cianwood-cave-história)).
 
-**How it works:** Will and Karen have built a device that lures Electric Pokémon, to catch Raikou. You and Gold take them on. These battles follow one another **with no healing in between**:
-1. Multi Battle with Gold (Lv. 60–61) against two Grunts (Lv. 63–65).
-2. Multi Battle with Gold against Scientist Sato and a Grunt (Lv. 62–65).
-3. Multi Battle with Gold against **Rocket Elites Will and Karen** (Will: six Pokémon at Lv. 90; Karen: Weavile, Umbreon, Houndoom, Lv. 90).
-4. Raikou arrives and the device takes control of it. You battle **Will's Raikou (Lv. 90)**.
-5. It absorbs power from the device and recovers. You battle it **again**.
-Gold's Togetic then smashes the device, Raikou breaks free and runs, and the Executives retreat. A loss at any point whites you out.
-**Reward:** story only. The story moves on to Route 42 next ([Route 42: small extras](11-cianwood-mahogany.md#route-42-small-extras), the Entei scene).
+**Como funciona:** Will e Karen construíram um aparelho que atrai Pokémon Elétricos, para capturar Raikou. Você e Gold os enfrentam. Essas batalhas acontecem uma após a outra **sem cura no meio**:
+1. Batalha Múltipla com Gold (Nv. 60–61) contra dois Recrutas (Nv. 63–65).
+2. Batalha Múltipla com Gold contra Scientist Sato e um Recruta (Nv. 62–65).
+3. Batalha Múltipla com Gold contra os **Elites Rocket Will e Karen** (Will: seis Pokémon no Nv. 90; Karen: Weavile, Umbreon, Houndoom, Nv. 90).
+4. Raikou chega e o aparelho assume o controle dele. Você enfrenta o **Raikou de Will (Nv. 90)**.
+5. Ele absorve energia do aparelho e se recupera. Você o enfrenta **de novo**.
+O Togetic de Gold então esmaga o aparelho, Raikou se liberta e foge, e os Executivos recuam. Uma derrota em qualquer ponto faz você desmaiar.
+**Recompensa:** apenas história. A história segue para a Rota 42 em seguida ([Rota 42: pequenos extras](11-cianwood-mahogany.md#rota-42-pequenos-extras), a cena de Entei).
 
-**Notes:** heal fully and bring plenty of restoring items before walking west. Your partner Gold uses his own team.
+**Observações:** cure-se totalmente e leve bastante item de cura antes de andar para oeste. Seu parceiro Gold usa a própria equipe dele.
 
-*Source:* script file 260 (scripts 2 and 4, coords on var 0x4098 = 15; L1314–L4475; ends with flags 2116, 2185 and 0x4098 = 12), file 121 L1630 (Cianwood Cave sets 0x4098 = 15), file 252 (Route 42 coord on 0x4098 = 12). Positions: call ≈95,379; scene ≈79,370.
+*Fonte:* arquivo de script 260 (scripts 2 e 4, coords em var 0x4098 = 15; L1314–L4475; termina com flags 2116, 2185 e 0x4098 = 12), arquivo 121 L1630 (Cianwood Cave define 0x4098 = 15), arquivo 252 (Rota 42 coord em 0x4098 = 12). Posições: chamado ≈95,379; cena ≈79,370.
 
-## Route 48 → Route 47: Gallade, the hurt Buneary and the man afraid of heights (→ Shoal Shell)
+## Rota 48 → Rota 47: Gallade, a Buneary ferida e o homem com medo de altura (→ Shoal Shell)
 <!-- quest: kind=side; id=q-0349 -->
 
-**Where:** Gallade and Buneary at the west end of Route 48; the man on Route 47 by the Cliff Edge Gate, a few steps south-west of the Cianwood Cave entrance.
+**Onde:** Gallade e Buneary na ponta oeste da Rota 48; o homem na Rota 47 perto do Cliff Edge Gate, alguns passos a sudoeste da entrada de Cianwood Cave.
 
-**Who gets it / when:** any time you can reach Route 48 (after the Cianwood Cave battle).
+**Quem recebe / quando:** a qualquer momento em que você puder chegar à Rota 48 (após a batalha de Cianwood Cave).
 
-**How it works:**
-1. Talk to Gallade. It looks anxious. Choose **"Is your friend in trouble?"** ("Are you hungry?" gets a head shake and the same menu again).
-2. Gallade nods. Choose **"I've got Berry Juice"** (you need a Berry Juice in your Bag). Gallade feeds it to Buneary, which perks up. "I've got a Super Potion" doesn't work: Gallade doesn't know how to use it, and you get the menu again.
-3. Go to the man on Route 47 who is scared of heights. He tells you a Gallade caught him when he fell off the cliff. Choose **"I met a Gallade near here"**.
-**Reward:** **Shoal Shell** (once).
+**Como funciona:**
+1. Fale com Gallade. Ele parece ansioso. Escolha **"Seu amigo está em apuros?"** ("Você está com fome?" faz ele balançar a cabeça e repete o menu).
+2. Gallade concorda. Escolha **"I've got Berry Juice"** (você precisa de um Berry Juice na Mochila). Gallade dá para Buneary, que se anima. "I've got a Super Potion" não funciona: Gallade não sabe como usar, e o menu aparece de novo.
+3. Vá até o homem na Rota 47 que tem medo de altura. Ele conta que um Gallade o segurou quando ele caiu do penhasco. Escolha **"I met a Gallade near here"**.
+**Recompensa:** **Shoal Shell** (uma vez).
 
-**Notes:** before step 2 the Route 47 man only tells his story. Afterwards he says he'd like a helpful Pokémon like Gallade, Arcanine or Lucario. The Berry Juice isn't taken from your Bag (a suspected hack bug; see [the known issue](known-issues.md#gallades-berry-juice)). Berry Juice is sold in the Resort Zone, New Bark Town and Viridian City. There's a **Nugget** item ball beside Gallade.
+**Observações:** antes da etapa 2 o homem da Rota 47 só conta a história dele. Depois ele diz que gostaria de ter um Pokémon prestativo como Gallade, Arcanine ou Lucario. O Berry Juice não é retirado da sua Mochila (uma suspeita de bug da hack; veja [o problema conhecido](known-issues.md#berry-juice-do-gallade)). Berry Juice é vendido na Resort Zone, em New Bark Town e em Viridian City. Há uma Poké Ball de item com um **Nugget** ao lado de Gallade.
 
-*Source:* script file 261 (script 6, L680–L1532; `HasItem 43`, sets flag 1283, clears 476), file 260 (script 7, L4510, L5187–L6263; item 71, flag 2123). Positions: Gallade ≈77,336; man ≈144,392.
+*Fonte:* arquivo de script 261 (script 6, L680–L1532; `HasItem 43`, marca flag 1283, limpa 476), arquivo 260 (script 7, L4510, L5187–L6263; item 71, flag 2123). Posições: Gallade ≈77,336; homem ≈144,392.
 
-## Route 47: the Qwilfish poacher (→ Heart Scale)
+## Rota 47: o caçador ilegal de Qwilfish (→ Heart Scale)
 <!-- quest: kind=side; id=q-0350 -->
 
-**Where:** a man at the foot of the waterfall, a few steps from the Cliff Cave entrances, and a Shady Guy with a net in the pond above the waterfall (you need Waterfall).
+**Onde:** um homem ao pé da cachoeira, alguns passos das entradas de Cliff Cave, e um Shady Guy com uma rede na lagoa acima da cachoeira (você precisa de Waterfall).
 
-**Who gets it / when:** any time you can reach Route 47.
+**Quem recebe / quando:** a qualquer momento em que você puder chegar à Rota 47.
 
-**How it works:**
-1. The man by the waterfall says fewer Qwilfish are hatching and blames pollution.
-2. Climb the waterfall and talk to the Shady Guy. Choose **"Catching Qwilfish to eat?"**. He offers you Qwilfish sashimi at $100,000 a fish, then battles you: **Shady Guy Tate** (Victreebel, Shuckle, Beautifly, Mightyena, Chatot; Lv. 62–65). A loss whites you out.
-3. Win, and he flees on a Sharpedo.
-4. Go back to the man and choose **"Someone's poaching them"**.
-**Reward:** **Heart Scale** (once).
+**Como funciona:**
+1. O homem perto da cachoeira diz que menos Qwilfish estão nascendo e culpa a poluição.
+2. Suba a cachoeira e fale com o Shady Guy. Escolha **"Catching Qwilfish to eat?"**. Ele oferece sashimi de Qwilfish a $100.000 por peixe e depois enfrenta você: **Shady Guy Tate** (Victreebel, Shuckle, Beautifly, Mightyena, Chatot; Nv. 62–65). Uma derrota faz você desmaiar.
+3. Vença, e ele foge em um Sharpedo.
+4. Volte até o homem e escolha **"Someone's poaching them"**.
+**Recompensa:** **Heart Scale** (uma vez).
 
-*Source:* script file 260 (script 14, L4770–L6142, flag 1281; script 9, L5364–L6456, item 93, flag 1282). Positions: man ≈128,388; Shady Guy ≈128,367.
+*Fonte:* arquivo de script 260 (script 14, L4770–L6142, flag 1281; script 9, L5364–L6456, item 93, flag 1282). Posições: homem ≈128,388; Shady Guy ≈128,367.
 
-## Lake of Rage: Petrel at the lake guardian's house (League HQ round 4; continues Pokémon League, Mt. Silver and New Bark Town's League HQ entry)
+## Lake of Rage: Petrel na casa do guardião do lago (4ª rodada do Quartel-General da Liga; continua a entrada do Quartel-General da Liga de Liga Pokémon, Mt. Silver e New Bark Town)
 <!-- quest: kind=main; id=q-0351 -->
 
-**Where:** the house in the north-west corner of the Lake of Rage.
+**Onde:** a casa no canto noroeste do Lake of Rage.
 
-**Who gets it / when:** when the League HQ desk sends you to check the Lake of Rage (round 4).
+**Quem recebe / quando:** quando a mesa do Quartel-General da Liga manda você checar o Lake of Rage (4ª rodada).
 
-**How it works:** go into the house. Petrel is threatening the man who lives there about "the Pokémon in the lake". Step in and fight **Petrel with a Grunt** (2-on-1; Petrel Lv. 86–87). Petrel runs away. The man thanks you and tells you about three lake Pokémon (next entry). That completes the Lake of Rage lead.
+**Como funciona:** entre na casa. Petrel está ameaçando o homem que mora lá por causa "do Pokémon no lago". Intervenha e enfrente **Petrel com um Recruta** (2 contra 1; Petrel Nv. 86–87). Petrel foge. O homem agradece e fala sobre três Pokémon do lago (próximo tópico). Isso conclui a pista do Lake of Rage.
 
-**Reward:** story progress. It opens the next entry.
+**Recompensa:** avanço na história. Isso libera o próximo tópico.
 
-**Notes:** losing whites you out.
+**Observações:** perder faz você desmaiar.
 
-*Source:* script file 935 (script 2, L111–L563: `TrainerBattle 816, 630`, sets 0x40b2 = 5, flag 1139). The League HQ report checks 0x40b2 = 5 (file 31 L1702). The trigger condition for script 2 isn't in the script: it's the house's frame script, which starts on entry while 0x40b2 = 4 (set by file 31 L4541). Observed with `emu_harness.py guide0813 --case petrel_scene`: entering with 0x40b2 = 4 starts it (618#46), with 3 nothing happens. House door ≈497,42.
+*Fonte:* arquivo de script 935 (script 2, L111–L563: `TrainerBattle 816, 630`, define 0x40b2 = 5, flag 1139). O relatório do QG da Liga verifica 0x40b2 = 5 (arquivo 31 L1702). A condição de gatilho para o script 2 não está no script: é o script de quadro da casa, que inicia ao entrar enquanto 0x40b2 = 4 (definida pelo arquivo 31 L4541). Observado com `emu_harness.py guide0813 --case petrel_scene`: entrar com 0x40b2 = 4 inicia a cena (618#46), com 3 nada acontece. Porta da casa ≈497,42.
 
-## Lake of Rage: Uxie, Mesprit and Azelf (knowledge, emotion and willpower; after the Petrel scene)
+## Lake of Rage: Uxie, Mesprit e Azelf (conhecimento, emoção e força de vontade; após a cena de Petrel)
 <!-- quest: kind=side; id=q-0352 -->
 
-**Where:** the lake guardian's house (north-west corner) and the Lake of Rage itself.
+**Onde:** a casa do guardião do lago (canto noroeste) e o próprio Lake of Rage.
 
-**Who gets it / when:** after the previous entry. Talk to the man: "Are you interested in these three legendary Pokémon?" → **Yes**. The three trials **must be done in order**. Each one you pass makes one Pokémon appear at the lake.
+**Quem recebe / quando:** após o tópico anterior. Fale com o homem: "Você tem interesse nesses três Pokémon lendários?" → **Sim**. Os três desafios **precisam ser feitos em ordem**. Cada um que você passa faz um Pokémon aparecer no lago.
 
-**How it works:**
+**Como funciona:**
 
-1. **Knowledge (Uxie):** a five-question quiz ("Are you ready?" → Yes). The answers that work:
+1. **Conhecimento (Uxie):** um quiz de cinco perguntas ("Você está pronto?" → Sim). As respostas que funcionam:
 
-| Question | Answer |
+| Pergunta | Resposta |
 |---|---|
-| Disc Catch (Pokéathlon): points for a disc caught in the back row? | **5** |
-| Which Pokémon can't change the weather with its Ability? | **Snorunt** |
-| 10 Mankey, Koffing and Mareep with 26 legs in total: how many Koffing could there be? | **2** |
-| How many orders can Pikachu learn Tail Whip, Quick Attack, Protect and Thunderbolt in? | **14** |
-| Blaziken (Speed Boost) Protects twice, Flaaffy uses Agility twice: which natures (Blaziken / Flaaffy) make Flaaffy faster? | **Relaxed / Naive** |
+| Disc Catch (Pokéathlon): pontos por um disco pego na fileira de trás? | **5** |
+| Qual Pokémon não consegue mudar o clima com sua Habilidade? | **Snorunt** |
+| 10 Mankey, Koffing e Mareep com 26 patas no total: quantos Koffing pode haver? | **2** |
+| Em quantas ordens Pikachu pode aprender Tail Whip, Quick Attack, Protect e Thunderbolt? | **14** |
+| Blaziken (Speed Boost) usa Protect duas vezes, Flaaffy usa Agility duas vezes: quais naturezas (Blaziken / Flaaffy) deixam Flaaffy mais rápido? | **Relaxed / Naive** |
 
-   You always hear all five questions. One wrong answer and he says so at the end. Retry as often as you like.
+   Você sempre ouve todas as cinco perguntas. Uma resposta errada e ele avisa no final. Tente de novo quantas vezes quiser.
 
-2. **Emotion (Mesprit):** "is there one you're especially close to?" → Yes, then choose a Pokémon. It needs **maximum friendship (255)**. Anything less: "Your bond with this Pokémon isn't deep enough yet." Eggs are refused.
-3. **Willpower (Azelf):** "Are you ready to battle me now?" → Yes. You fight **Sailor Silas** (Blastoise, Blissey, Dustox, Kricketune, Lv. 62–65). Losing whites you out, and you can retry.
+2. **Emoção (Mesprit):** "há algum de quem você seja especialmente próximo?" → Sim, depois escolha um Pokémon. Ele precisa estar com **amizade máxima (255)**. Qualquer coisa abaixo disso: "Seu laço com este Pokémon ainda não é profundo o bastante." Ovos são recusados.
+3. **Força de vontade (Azelf):** "Está pronto para batalhar comigo agora?" → Sim. Você enfrenta **Sailor Silas** (Blastoise, Blissey, Dustox, Kricketune, Nv. 62–65). Perder faz você desmaiar, e você pode tentar de novo.
 
-**Catching them:** each Pokémon waits at the Lake of Rage as an overworld Pokémon, **Lv. 90**: **Uxie** by the north-east shore, **Mesprit** in the middle of the lake (you need Surf), **Azelf** by the west shore, about 10 steps south and 5 west of the guardian's house door. **They only appear on Wednesdays** (by the DS clock), the day the storm pauses, as the Route 43 gatehouse man and Prof. Hale say. Talk to one to start the battle.
+**Como capturá-los:** cada Pokémon espera no Lake of Rage como um Pokémon no mapa, **Nv. 90**: **Uxie** perto da margem nordeste, **Mesprit** no meio do lago (você precisa de Surf), **Azelf** perto da margem oeste, cerca de 10 passos ao sul e 5 a oeste da porta da casa do guardião. **Eles só aparecem às quartas-feiras** (pelo relógio do DS), o dia em que a tempestade dá uma trégua, como dizem o homem do portão da Rota 43 e o Prof. Hale. Fale com um deles para iniciar a batalha.
 
-**Reward:** Uxie, Mesprit and Azelf (Lv. 90). After all three trials the man thanks you. His family's mission is complete.
+**Recompensa:** Uxie, Mesprit e Azelf (Nv. 90). Depois de todos os três desafios, o homem agradece. A missão da família dele está completa.
 
-**Notes:**
-- **Save before each battle.** Catching it, knocking it out or running away all remove it **for good**. Only losing lets you try again: you white out, and it stays ([known issue](known-issues.md#uxie-mesprit-and-azelf-one-chance)).
-- The game marks the day as calm when you **enter the Lake of Rage or Route 43 on a Wednesday** after the Rocket HQ is cleared (and the trio only shows up once you've also seen the Petrel scene). If you're already at the lake when Wednesday starts, leave and come back ([when the calm day happens](13-dungeons-and-common.md#lake-of-rage-when-the-calm-day-happens-continues-lake-of-rage-blackthorn-city-and-beyonds-lake-trio-and-calm-day-visitors)). The Wednesday sibling (Wesley) appears on the same days.
+**Observações:**
+- **Salve antes de cada batalha.** Capturar, nocautear ou fugir remove o Pokémon **para sempre**. Apenas perder permite tentar de novo: você desmaia, e ele permanece lá ([problema conhecido](known-issues.md#uxie-mesprit-e-azelf-uma-chance)).
+- O jogo marca o dia como calmo quando você **entra no Lake of Rage ou na Rota 43 em uma quarta-feira** após limpar o Team Rocket HQ (e o trio só aparece depois que você também viu a cena de Petrel). Se você já estiver no lago quando a quarta-feira começar, saia e volte ([quando o dia calmo acontece](13-dungeons-and-common.md#lake-of-rage-quando-acontece-o-dia-calmo-continua-o-trio-do-lago-e-os-visitantes-do-dia-calmo-de-lake-of-rage-blackthorn-city-e-além)). O irmão da quarta-feira (Wesley) aparece nos mesmos dias.
 
-*Source:* script file 935 (script 1: L691/L1418 sets 0x4098 = 33; quiz L923–L1416 clears flag 649, 0x4098 = 34; L803–L1523 `MonGetFriendship = 255` clears 651, 0x4098 = 35; L750–L801 `TrainerBattle 918` clears 652, 0x4098 = 36; L565 closing line), file 934 (script 1 → L1749/L5595–L6658: shows objects 39–41 only if 0x40B2 ≥ 5 (L126, Petrel scene), 0x4037 = 0xF229 (L1749) and 649/651/652 are clear; scripts 29–31, `WildBattle 480/481/482, Lv. 90`, set 649/651/652). Route 42 (file 252 L4761–L4797) sets 649/651/652 earlier in the story, so the Pokémon can't appear before their trial. The day check is var 0x4037. Positions: Uxie ≈542,47, Mesprit ≈527,59, Azelf ≈492,52.
+*Fonte:* arquivo de script 935 (script 1: L691/L1418 define 0x4098 = 33; quiz L923–L1416 limpa flag 649, 0x4098 = 34; L803–L1523 `MonGetFriendship = 255` limpa 651, 0x4098 = 35; L750–L801 `TrainerBattle 918` limpa 652, 0x4098 = 36; L565 fala de encerramento), arquivo 934 (script 1 → L1749/L5595–L6658: exibe objetos 39–41 apenas se 0x40B2 ≥ 5 (L126, cena de Petrel), 0x4037 = 0xF229 (L1749) e 649/651/652 estiverem limpas; scripts 29–31, `WildBattle 480/481/482, Nv. 90`, marcam 649/651/652). A Rota 42 (arquivo 252 L4761–L4797) marca 649/651/652 mais cedo na história, então os Pokémon não podem aparecer antes do respectivo desafio. A verificação do dia é var 0x4037. Posições: Uxie ≈542,47, Mesprit ≈527,59, Azelf ≈492,52.
 
-## Lake of Rage: the calm-day visitors (Wednesdays, after the Petrel scene)
+## Lake of Rage: os visitantes do dia calmo (quartas-feiras, após a cena de Petrel)
 <!-- quest: kind=side; id=q-0353 -->
 
-**Where:** Lake of Rage.
+**Onde:** Lake of Rage.
 
-**Who gets it / when:** once you've cleared the Team Rocket HQ in Mahogany Town **and** seen the Petrel scene at the lake guardian's house (previous entries). They appear only on **Wednesdays** (by the DS clock), the same calm days as the lake trio. On other days they're gone. If you're already at the lake when Wednesday starts, leave and come back ([when the calm day happens](13-dungeons-and-common.md#lake-of-rage-when-the-calm-day-happens-continues-lake-of-rage-blackthorn-city-and-beyonds-lake-trio-and-calm-day-visitors)).
+**Quem recebe / quando:** depois que você tiver limpado o Team Rocket HQ em Mahogany Town **e** visto a cena de Petrel na casa do guardião do lago (tópicos anteriores). Eles aparecem apenas às **quartas-feiras** (pelo relógio do DS), nos mesmos dias calmos que o trio do lago. Nos outros dias eles somem. Se já estiver no lago quando a quarta-feira começar, saia e volte ([quando o dia calmo acontece](13-dungeons-and-common.md#lake-of-rage-quando-acontece-o-dia-calmo-continua-o-trio-do-lago-e-os-visitantes-do-dia-calmo-de-lake-of-rage-blackthorn-city-e-além)).
 
-| Who | Where | What |
+| Quem | Onde | O quê |
 |---|---|---|
-| **Fisherman Carson** | by the water on the south side of the lake, a few steps north-west of the sign on the shore | "Coming to the Lake of Rage on a sunny day?" → Yes → battle (Golduck, Lanturn, Whiscash, Bibarel, Lv. 62–65). Win → **Red Scale** (once). The Red Scale boy in Mahogany Town teaches Water Spout for it ([Mahogany Town: small extras](11-cianwood-mahogany.md#mahogany-town-small-extras)). |
-| **Item on the ground** | by the south-east shore, a few steps north-west of Veteran Dee (see small extras) | an item lying on the ground, one per Wednesday: **PP Max** if you pick it up at night (7 pm to 6:59 am by the DS clock), **Heart Scale** otherwise. It comes back on later Wednesdays, as long as you've visited the lake on a day other than Wednesday in between ([details](13-dungeons-and-common.md#lake-of-rage-when-the-calm-day-happens-continues-lake-of-rage-blackthorn-city-and-beyonds-lake-trio-and-calm-day-visitors)). |
-| **Wesley**, the Wednesday weekday brother | about 6 steps south and 2 west of the guardian's house door | gives a **Black Belt**. If you've met all seven siblings, he gives your lead Pokémon a ribbon instead. The gift ends normally from rc8 (on rc7 and earlier its message stayed on screen until you walked away or pressed X; see [the known issue](known-issues.md#santoss-and-wesleys-ribbon-message)). |
+| **Fisherman Carson** | perto da água no lado sul do lago, alguns passos a noroeste da placa na margem | "Vindo ao Lake of Rage em um dia ensolarado?" → Sim → batalha (Golduck, Lanturn, Whiscash, Bibarel, Nv. 62–65). Vença → **Red Scale** (uma vez). O garoto da Red Scale em Mahogany Town ensina Water Spout por ela ([Mahogany Town: pequenos extras](11-cianwood-mahogany.md#mahogany-town-pequenos-extras)). |
+| **Item no chão** | perto da margem sudeste, alguns passos a noroeste de Veteran Dee (veja pequenos extras) | um item caído no chão, um por quarta-feira: **PP Max** se pegar à noite (19h00 às 6h59 pelo relógio do DS), **Heart Scale** fora desse horário. Ele volta em quartas-feiras futuras, contanto que você tenha visitado o lago em um dia diferente de quarta-feira no intervalo ([detalhes](13-dungeons-and-common.md#lake-of-rage-quando-acontece-o-dia-calmo-continua-o-trio-do-lago-e-os-visitantes-do-dia-calmo-de-lake-of-rage-blackthorn-city-e-além)). |
+| **Wesley**, o irmão da quarta-feira | cerca de 6 passos ao sul e 2 a oeste da porta da casa do guardião | dá uma **Black Belt**. Se você tiver encontrado todos os sete irmãos, ele dá uma fita ao seu Pokémon líder no lugar. O presente termina normalmente a partir da rc8 (na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; veja [o problema conhecido](known-issues.md#mensagem-da-ribbon-do-santos-e-do-wesley)). |
 
-*Source:* script file 934 (script 28 → L5526, `TrainerBattle 916`, item 439, flag 328; script 27, `ScrCmd_522` hour test, items 53/93, flag 327 cleared on non-calm visits by L1782; script 6, item 241, ribbon 61; all hidden by flags 508/510 unless script 1 passes both checks: L126 0x40B2 ≥ 5 (set by the Petrel scene, file 935 L551) and L1749 0x4037 = 0xF229 (calm-day mark, written on entry only if Rocket HQ flag 202 is set and it's Wednesday; see ch13); L1782 clears 327 on non-calm visits). Script 27 belongs to an item-ball object, not a person. Positions: Carson ≈523,77; item ≈539,73; Wesley ≈495,48; shore sign 528,82. Ribbon freeze: decision D-1331.
+*Fonte:* arquivo de script 934 (script 28 → L5526, `TrainerBattle 916`, item 439, flag 328; script 27, teste de hora `ScrCmd_522`, itens 53/93, flag 327 limpa em visitas não calmas por L1782; script 6, item 241, fita 61; todos ocultos pelas flags 508/510 a menos que o script 1 passe em ambas as verificações: L126 0x40B2 ≥ 5 (marcada pela cena de Petrel, arquivo 935 L551) e L1749 0x4037 = 0xF229 (marca de dia calmo, gravada na entrada apenas se a flag 202 do QG Rocket estiver marcada e for quarta-feira; veja cap. 13); L1782 limpa 327 em visitas não calmas). O script 27 pertence a um objeto de Poké Ball de item, não a uma pessoa. Posições: Carson ≈523,77; item ≈539,73; Wesley ≈495,48; placa da margem 528,82. Travamento da fita: decisão D-1331.
 
-## Reversal Cave: chase Giovanni through the Distortion World (story; warp-pad maze)
+## Reversal Cave: persiga Giovanni pelo Distortion World (história; labirinto de plataformas de teleporte)
 <!-- quest: kind=main; id=q-0354 -->
 
-**Where:** Reversal Cave, entered from the west side of Route 47. The first room has an ancient statue at the back (north end); the Distortion World behind it is a maze of warp pads.
+**Onde:** Reversal Cave, acessada pelo lado oeste da Rota 47. A primeira sala tem uma estátua antiga ao fundo (ponta norte); o Distortion World atrás dela é um labirinto de plataformas de teleporte.
 
-**Who gets it / when:** final chapter, after Charon takes the Griseous Orb from the Dark Cave shrine (the shrine is described in [Dark Cave: the Griseous Orb returns](08-cherrygrove-to-azalea.md#dark-cave-the-griseous-orb-returns-after-the-final-hall-of-fame-entry)). Giovanni, Charon and three Grunts wait by the statue.
+**Quem recebe / quando:** capítulo final, depois que Charon pega a Griseous Orb no santuário de Dark Cave (o santuário é descrito em [Dark Cave: a Griseous Orb retorna](08-cherrygrove-to-azalea.md#dark-cave-o-retorno-do-griseous-orb-após-o-hall-da-fama-final)). Giovanni, Charon e três Recrutas esperam junto à estátua.
 
-**How it works:**
-1. Walk up toward the statue. Charon hands Giovanni the Griseous Orb, and they use it to go into "the other world". You follow and land at the south end of the Distortion World, right below another ancient statue (the exit statue).
-2. **The warp pads.** Stepping on a pad sends you to its partner. Most pads work both ways; two only work one way. The maze has few landmarks, so the table counts steps from the **exit statue** where you landed (N = north, S = south, E = east, W = west).
+**Como funciona:**
+1. Caminhe em direção à estátua. Charon entrega a Griseous Orb a Giovanni, e eles a usam para entrar no "outro mundo". Você os segue e cai na extremidade sul do Distortion World, logo abaixo de outra estátua antiga (a estátua de saída).
+2. **As plataformas de teleporte.** Pisar em uma plataforma manda você para a parceira dela. A maioria funciona nos dois sentidos; duas só funcionam em um sentido. O labirinto tem poucos pontos de referência, então a tabela conta os passos a partir da **estátua de saída** onde você caiu (N = norte, S = sul, L = leste, O = oeste).
 
-| Pad | Partner | Works |
+| Plataforma | Parceira | Funcionamento |
 |---|---|---|
-| 18 N, 1 W | 32 N, 2 W | two-way |
-| 1 S, 8 E (right next to where you land) | 43 N, 14 E | two-way |
-| 3 S, 17 W | 43 N, 27 W | two-way |
-| 38 N, 10 W | 43 N, 1 W | two-way |
-| 20 N, 13 W | 5 N, 29 W | two-way |
-| 15 N, 23 W | 31 N, 14 E | two-way |
-| **12 N, 9 E** | **59 N, 11 E (the end of the maze)** | **two-way; this is the pad you want** |
-| 11 N, 11 W | 43 N, 1 W | one-way |
-| 13 N, 17 E | 18 N, 1 W | one-way |
+| 18 N, 1 O | 32 N, 2 O | mão dupla |
+| 1 S, 8 L (bem ao lado de onde você cai) | 43 N, 14 L | mão dupla |
+| 3 S, 17 O | 43 N, 27 O | mão dupla |
+| 38 N, 10 O | 43 N, 1 O | mão dupla |
+| 20 N, 13 O | 5 N, 29 O | mão dupla |
+| 15 N, 23 O | 31 N, 14 L | mão dupla |
+| **12 N, 9 L** | **59 N, 11 L (o fim do labirinto)** | **mão dupla; esta é a plataforma que você quer** |
+| 11 N, 11 O | 43 N, 1 O | mão única |
+| 13 N, 17 L | 18 N, 1 O | mão única |
 
-   This guide doesn't map which pads you can walk between, so the table gives only where each pad sends you. Your target is the pad **12 steps north and 9 east of the exit statue**.
-3. Where it drops you, step north. Giovanni gets ready to summon Giratina and leaves Charon to hold you off: **Executive Charon** (Muk 87, Drapion 88, Gengar 87, Dragalge 88, Rotom 87, Banette 88). If you lose, you white out and have to come back.
-4. Win and Giovanni still summons **Giratina** with the Griseous Orb, catches it in a Special Ball and leaves with the orb. Escape Ropes don't work in this world.
-5. Before he leaves, Giovanni says he's heading for **the deepest part of the Ice Path**. That's your next stop.
-**Notes:**
-- To get back out, use the exit statue at the south end of the maze. It returns you to the first room.
-- Until you beat Charon, the first-room statue ("giving off a mysterious power") sends you straight back into the maze.
-- The Grunts in the maze only talk. They disappear after the Charon scene.
+   Este guia não mapeia entre quais plataformas é possível caminhar, então a tabela dá apenas para onde cada plataforma envia você. Seu alvo é a plataforma **12 passos ao norte e 9 a leste da estátua de saída**.
+3. Onde ela deixa você, dê um passo para o norte. Giovanni se prepara para invocar Giratina e deixa Charon para segurar você: **Executivo Charon** (Muk 87, Drapion 88, Gengar 87, Dragalge 88, Rotom 87, Banette 88). Se perder, você desmaia e precisa voltar.
+4. Vença e Giovanni ainda invoca **Giratina** com a Griseous Orb, o captura em uma Special Ball e vai embora com a esfera. Escape Ropes não funcionam neste mundo.
+5. Antes de partir, Giovanni diz que está indo para **a parte mais profunda da Ice Path**. Essa é sua próxima parada.
+**Observações:**
+- Para sair de volta, use a estátua de saída na ponta sul do labirinto. Ela devolve você à primeira sala.
+- Até você derrotar Charon, a estátua da primeira sala ("emanando um poder misterioso") manda você direto de volta ao labirinto.
+- Os Recrutas no labirinto só conversam. Eles somem depois da cena de Charon.
 
-*Source:* script file 135 (map 526; script 7 coord 28,18 sets var 0x40af = 7; scripts 8–23 warp pads; script 24 coord 49,123: trainer 553, L2214 sets flag 2339, L2218 clears 1143, var 0x40af = 8; script 5 statue; script 6 exit statue), file 108 L1176 (Dark Cave clears flag 1142 to show Giovanni's group), file 260 (Route 47 warp at 87,389). Positions: first-room statue ≈32,9; trigger ≈28,18; landing ≈38,184 below the exit statue ≈38,183. Pads (exit statue = 38,183): 37,165↔36,151; 46,184↔52,140; 21,186↔11,140; 28,145↔37,140; 25,163↔9,178; 15,168↔52,152; 47,171↔49,124; 27,172→37,140; 55,170→37,165. Charon trigger 49,123; Giratina's spot (sign object) 49,117.
+*Fonte:* arquivo de script 135 (mapa 526; script 7 coord 28,18 define var 0x40af = 7; scripts 8–23 plataformas de teleporte; script 24 coord 49,123: treinador 553, L2214 marca flag 2339, L2218 limpa 1143, var 0x40af = 8; script 5 estátua; script 6 estátua de saída), arquivo 108 L1176 (Dark Cave limpa flag 1142 para exibir o grupo de Giovanni), arquivo 260 (warp da Rota 47 em 87,389). Posições: estátua da primeira sala ≈32,9; gatilho ≈28,18; chegada ≈38,184 abaixo da estátua de saída ≈38,183. Plataformas (estátua de saída = 38,183): 37,165↔36,151; 46,184↔52,140; 21,186↔11,140; 28,145↔37,140; 25,163↔9,178; 15,168↔52,152; 47,171↔49,124; 27,172→37,140; 55,170→37,165. Gatilho de Charon 49,123; ponto de Giratina (objeto de placa) 49,117.
 
-## Ice Path B2F: the cursed tunnel, Swinub and the Anti-Age Spray (needed in the final chapter)
+## Ice Path B2F: o túnel amaldiçoado, Swinub e o Anti-Age Spray (necessário no capítulo final)
 <!-- quest: kind=main; id=q-0355 -->
 
-**Where:** Ice Path B2F. The **Swinub Trainer** and a **kid who guards the tunnel** are in the east section, reached from B3F: about a dozen steps east of the stairs up from B3F. The tunnel starts just north of the kid and runs north to an ancient statue at its far end. The **old man** who knows about the curse is in the west part of the floor, about 20 steps east of the way back up to 1F.
+**Onde:** Ice Path B2F. O **Treinador do Swinub** e um **garoto que vigia o túnel** ficam na seção leste, acessada pelo B3F: cerca de uma dúzia de passos a leste da escada que sobe do B3F. O túnel começa logo ao norte do garoto e segue para o norte até uma estátua antiga na ponta distante. O **senhor de idade** que sabe sobre a maldição fica na parte oeste do andar, cerca de 20 passos a leste do caminho de volta ao 1F.
 
-**Who gets it / when:** any time after the Team Rocket HQ chapter. You **need** the spray in the final chapter: Giovanni and Cyrus go through this tunnel, and the kid turns you back at the entrance unless you carry an Anti-Age Spray.
+**Quem recebe / quando:** a qualquer momento após o capítulo do Team Rocket HQ. Você **precisa** do spray no capítulo final: Giovanni e Cyrus passam por esse túnel, e o garoto barra você na entrada a menos que carregue um Anti-Age Spray.
 
-**How it works:**
-1. **Swinub Trainer.** His Swinub ran into the tunnel and came out old and frail. He's waiting for Durin Berries from Mahogany ([Mahogany Pokémon Center: Durin Berries for the Ice Path](11-cianwood-mahogany.md#mahogany-pokémon-center-durin-berries-for-the-ice-path--15-durin-berries)). Talk to him with **at least 10 Durin Berries**: he takes 10 and gives you a **Sacred Ash**. With fewer than 10 he turns you away.
-2. **Old man (west).** Before step 1 he only warns you about the curse. After it, choose **"How do I get through?"**. He explains the spray and gives the recipe.
-3. Bring him **10 Durin Berries, 5 Rare Candies, 1 Sacred Ash, 1 Fresh Water and $10,000**, then choose **"Make me an Anti-Age Spray"**. He takes it all and gives you the **Anti-Age Spray**. Missing anything: "You don't have enough ingredients" (or not enough money); nothing is taken.
-4. **At the tunnel.** The kid stops you ("Hey! Wait up!"). If you carry the spray, you use it and may go in. Without it you're turned back.
-**Reward:** access to the tunnel and the statue at its end (see below). The Swinub Trainer's Sacred Ash.
+**Como funciona:**
+1. **Treinador do Swinub.** O Swinub dele correu para dentro do túnel e saiu velho e fraco. Ele espera por Durin Berries de Mahogany ([Centro Pokémon de Mahogany: Durin Berries para a Ice Path](11-cianwood-mahogany.md#centro-pokémon-de-mahogany-durin-berries-para-a-ice-path--15-durin-berries)). Fale com ele tendo **pelo menos 10 Durin Berries**: ele pega 10 e dá a você uma **Sacred Ash**. Com menos de 10 ele dispensa você.
+2. **Senhor de idade (oeste).** Antes da etapa 1 ele só avisa sobre a maldição. Depois dela, escolha **"How do I get through?"**. Ele explica o spray e passa a receita.
+3. Leve a ele **10 Durin Berries, 5 Rare Candies, 1 Sacred Ash, 1 Fresh Water e $10.000**, depois escolha **"Make me an Anti-Age Spray"**. Ele pega tudo e dá a você o **Anti-Age Spray**. Faltando qualquer item: "Você não tem ingredientes suficientes" (ou dinheiro insuficiente); nada é levado.
+4. **No túnel.** O garoto para você ("Hey! Wait up!"). Se carregar o spray, você o usa e pode entrar. Sem ele você é mandado de volta.
+**Recompensa:** acesso ao túnel e à estátua no fim dele (veja abaixo). A Sacred Ash do Treinador do Swinub.
 
-**Notes:**
-- **You need 20 Durin Berries in total** (10 for Swinub, 10 for the spray). The Mahogany nurse gives 15 and Fuchsia City gives 1, so you'll have to grow more in Berry Pots or soft soil (not confirmed in game; see [the known issue](known-issues.md#durin-berries-for-the-anti-age-spray)). Sacred Ash also comes from item balls and a Vermilion trade, so you can use the Swinub one or another.
-- The old man says each bottle covers one trip and that he'll make more. In fact the spray is **never used up**: keep it in the Bag and it works every time. He refuses to make a second while you hold one.
-- Until you win the battle in Dialga's space (final chapter), the tunnel re-locks every time you re-enter the floor, so keep the spray. After that battle it stays open. Your final Hall of Fame entry locks it once more; one more use of the spray then opens it for good.
-- The kid calls the tunnel cursed when he stops you. Only when you talk to him while it's already open does he say he "can't feel the curse anymore".
-- **The final-chapter scene** (east section, a few steps north of the B3F stairs, after the Reversal Cave chapter): Giovanni has Giratina break the curse; the boy who had turned into an old man (a few steps east of the stairs) is young again, and Giovanni and Cyrus walk through the tunnel.
-- **The statue at the end:** in the final chapter, after that scene, it "is giving off a mysterious power" and sends you to **Dialga's space**. After your final Hall of Fame it works only if you carry the **Adamant Orb** ("The statue is resonating with the Adamant Orb you carry!"). Any other time it's just "An ancient Pokémon statue."
+**Observações:**
+- **Você precisa de 20 Durin Berries no total** (10 para o Swinub, 10 para o spray). A enfermeira de Mahogany dá 15 e Fuchsia City dá 1, então você precisará cultivar mais nos Berry Pots ou em terra fofa (não confirmado no jogo; veja [o problema conhecido](known-issues.md#durin-berries-para-o-anti-age-spray)). Sacred Ash também vem de Poké Balls de item e de uma troca em Vermilion, então dá para usar a do Swinub ou outra.
+- O senhor diz que cada frasco serve para uma ida e que fará mais. Na verdade o spray **nunca é gasto**: mantenha-o na Mochila e ele funciona todas as vezes. Ele se recusa a fazer um segundo enquanto você já tiver um.
+- Até você vencer a batalha no espaço de Dialga (capítulo final), o túnel volta a trancar toda vez que você entra de novo no andar, então guarde o spray. Depois daquela batalha ele fica aberto. Sua entrada final no Hall da Fama o tranca mais uma vez; mais um uso do spray o abre para sempre.
+- O garoto chama o túnel de amaldiçoado quando barra você. Só quando você fala com ele enquanto já está aberto é que ele diz que "não sente mais a maldição".
+- **A cena do capítulo final** (seção leste, alguns passos ao norte das escadas do B3F, após o capítulo de Reversal Cave): Giovanni faz Giratina quebrar a maldição; o garoto que tinha virado um velho (alguns passos a leste das escadas) volta a ser jovem, e Giovanni e Cyrus atravessam o túnel.
+- **A estátua no fim:** no capítulo final, após aquela cena, ela "está emanando um poder misterioso" e manda você para o **espaço de Dialga**. Após seu Hall da Fama final ela só funciona se você carregar a **Adamant Orb** ("A estátua está ressoando com a Adamant Orb que você carrega!"). Em qualquer outro momento é apenas "An ancient Pokémon statue."
 
-*Source:* script file 101 (scripts 2, 7–13; L4745–L7019; flags 2249, 2250, 2341, 1145, 1143; vars 0x4092, 0x40af; coord triggers 94–96,45 on 0x4092 = 0 and 85–86,50 on 0x40af = 8; statue warps L4177 and L5956 to map 521). Item 429 (Anti-Age Spray) is given at L6210 and never taken anywhere in the game. File 822 L2582 resets 0x4092 at the final Hall of Fame. On entering the floor, script 2 resets 0x4092 to 0 only while flag 2261 is clear and 0x40af < 10 (L4745–L4758); the kid's "can't feel the curse" line (L5455) needs 0x4092 ≥ 1 (L4870). Positions: Swinub Trainer ≈98,49; kid ≈95,48; tunnel entrance ≈95,45 (trigger 94–96,45); statue ≈95,15; old man ≈27,38; scene ≈85,50; aged boy ≈91,49; B3F stairs 84,53.
+*Fonte:* arquivo de script 101 (scripts 2, 7–13; L4745–L7019; flags 2249, 2250, 2341, 1145, 1143; vars 0x4092, 0x40af; coord triggers 94–96,45 em 0x4092 = 0 e 85–86,50 em 0x40af = 8; warps da estátua L4177 e L5956 para mapa 521). O item 429 (Anti-Age Spray) é dado em L6210 e nunca é retirado em lugar nenhum do jogo. Arquivo 822 L2582 reinicia 0x4092 no Hall da Fama final. Ao entrar no andar, o script 2 reinicia 0x4092 para 0 apenas enquanto a flag 2261 estiver limpa e 0x40af < 10 (L4745–L4758); a fala do garoto de "não sentir a maldição" (L5455) exige 0x4092 ≥ 1 (L4870). Posições: Treinador do Swinub ≈98,49; garoto ≈95,48; entrada do túnel ≈95,45 (gatilho 94–96,45); estátua ≈95,15; senhor ≈27,38; cena ≈85,50; garoto envelhecido ≈91,49; escadas do B3F 84,53.
 
-## Dialga's and Palkia's spaces: Team Rocket catches Dialga and Palkia (story)
+## Espaços de Dialga e Palkia: a Equipe Rocket captura Dialga e Palkia (história)
 <!-- quest: kind=main; id=q-0356 -->
 
-**Where:** two sealed spaces on one map. **Dialga's** (east) is reached from the deepest part of the Ice Path; you arrive by an ancient statue at its south end, which takes you back to Ice Path B2F. **Palkia's** (west) is reached from the ancient statue on Mt. Mortar B1F ([Mt. Mortar: the five-member expedition](11-cianwood-mahogany.md#mt-mortar-the-five-member-expedition-the-way-to-the-altar-needed-in-the-final-chapter)); you arrive by the statue at its south end, which takes you back to Mt. Mortar B1F. Palkia's space is the old Sinjoh Ruins.
+**Onde:** dois espaços selados em um único mapa. O de **Dialga** (leste) é acessado pela parte mais profunda da Ice Path; você chega junto a uma estátua antiga na ponta sul, que leva de volta à Ice Path B2F. O de **Palkia** (oeste) é acessado pela estátua antiga em Mt. Mortar B1F ([Mt. Mortar: a expedição de cinco membros](11-cianwood-mahogany.md#mt-mortar-a-expedição-de-cinco-membros-o-caminho-até-o-altar-necessária-no-capítulo-final)); você chega junto à estátua na ponta sul, que leva de volta a Mt. Mortar B1F. O espaço de Palkia são as antigas Sinjoh Ruins.
 
-**Who gets it / when:** final chapter, straight after the Distortion World (previous entry).
+**Quem recebe / quando:** capítulo final, logo após o Distortion World (tópico anterior).
 
-**How it works:**
-1. **Dialga's space.** Walk north from the statue, about 20 steps. Giovanni is forcing Dialga into a Special Ball and tells Cyrus to hold you off: **Executive Cyrus** (Crobat 89, Weavile 90, Gyarados 90, Honchkrow 90, Luxray 89, Gastrodon 89). After you win, Giovanni lets slip that the Lustrous Orb opens the way to Palkia "in the deepest part of Mt. Mortar". He escapes with the Adamant Orb, and Dialga is gone with him.
-2. **Mt. Mortar.** Go to the ancient statue on B1F, beat Ariana there ([Mt. Mortar: the five-member expedition](11-cianwood-mahogany.md#mt-mortar-the-five-member-expedition-the-way-to-the-altar-needed-in-the-final-chapter), Notes) and the statue sends you to the south end of Palkia's space.
-3. **Palkia's space.** Walk north, about six steps. A cutscene shows Giovanni's Nidoking and Rhydon wearing Palkia down while Ariana, Cyrus and Charon plan to stall you. Keep going north, about a dozen more steps: Cyrus and Charon team up for a **Double Battle** against you alone (the same two teams as above, 12 Pokémon in total).
-4. Win and Giovanni's Beedrill finishes Palkia off. He catches it and leaves with the Lustrous Orb, holding all three "keys to the ultimate power". **Next:** report to the Pokémon League ([League HQ: the Trainer Affairs Department's investigations](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)).
-**Notes:**
-- Losing either battle whites you out. Walk back in and the scene replays.
+**Como funciona:**
+1. **Espaço de Dialga.** Ande para o norte a partir da estátua, cerca de 20 passos. Giovanni está forçando Dialga para dentro de uma Special Ball e manda Cyrus segurar você: **Executivo Cyrus** (Crobat 89, Weavile 90, Gyarados 90, Honchkrow 90, Luxray 89, Gastrodon 89). Depois que você vence, Giovanni deixa escapar que a Lustrous Orb abre o caminho para Palkia "na parte mais profunda de Mt. Mortar". Ele foge com a Adamant Orb, e Dialga vai junto com ele.
+2. **Mt. Mortar.** Vá até a estátua antiga no B1F, derrote Ariana lá ([Mt. Mortar: a expedição de cinco membros](11-cianwood-mahogany.md#mt-mortar-a-expedição-de-cinco-membros-o-caminho-até-o-altar-necessária-no-capítulo-final), Observações) e a estátua manda você para a ponta sul do espaço de Palkia.
+3. **Espaço de Palkia.** Ande para o norte, cerca de seis passos. Uma cena mostra o Nidoking e o Rhydon de Giovanni enfraquecendo Palkia enquanto Ariana, Cyrus e Charon planejam atrasar você. Continue andando para o norte, cerca de uma dúzia de passos a mais: Cyrus e Charon se juntam para uma **Batalha em Dupla** contra você sozinho (as mesmas duas equipes acima, 12 Pokémon no total).
+4. Vença e o Beedrill de Giovanni finaliza Palkia. Ele o captura e vai embora com a Lustrous Orb, segurando todas as três "chaves para o poder supremo". **Próximo passo:** relate à Liga Pokémon ([Quartel-General da Liga: as investigações do Departamento de Assuntos de Treinadores](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)).
+**Observações:**
+- Perder qualquer uma das batalhas faz você desmaiar. Entre lá de novo e a cena toca novamente.
 
-*Source:* script file 130 (map 521; script 7 coord 88,42: trainer 817, L1947–L1965 flags 1328, 2342, var 0x40af = 10; script 8 coord 24,57: var 0x40af = 12; script 9 coord 24,45: trainers 817 + 553, L2688–L2696 flags 2344, 2342, var 0x40af = 13; scripts 5, 6 statues), file 132 (cabin, script 3, warp to map 60), file 101 (Ice Path B2F warps in), file 98 L179 (Mt. Mortar statue warp). Positions: Dialga statue ≈93,63, trigger ≈88,42; Palkia statue ≈21,63 (arrival ≈21,64), triggers ≈24,57 and ≈24–26,45. The cabin in Palkia's space (door ≈20,25; file 132 script 3, an Abra man who warps you to New Bark Town, map 60) can't be reached: its door is dead (guide_errata), so it's left out.
+*Fonte:* arquivo de script 130 (mapa 521; script 7 coord 88,42: treinador 817, L1947–L1965 flags 1328, 2342, var 0x40af = 10; script 8 coord 24,57: var 0x40af = 12; script 9 coord 24,45: treinadores 817 + 553, L2688–L2696 flags 2344, 2342, var 0x40af = 13; scripts 5, 6 estátuas), arquivo 132 (cabana, script 3, warp para mapa 60), arquivo 101 (warps da Ice Path B2F), arquivo 98 L179 (warp da estátua de Mt. Mortar). Posições: estátua de Dialga ≈93,63, gatilho ≈88,42; estátua de Palkia ≈21,63 (chegada ≈21,64), gatilhos ≈24,57 e ≈24–26,45. A cabana no espaço de Palkia (porta ≈20,25; arquivo 132 script 3, um homem do Abra que teleporta você para New Bark Town, mapa 60) não pode ser alcançada: a porta está inativa (guide_errata), então foi deixada de fora.
 
-## Dialga, Palkia and Giratina: catch them (after Lance's visit)
+## Dialga, Palkia e Giratina: capture-os (após a visita de Lance)
 <!-- quest: kind=side; id=q-0357 -->
 
-**Where:** the north end of Dialga's space (from the Ice Path), the north end of Palkia's space (from Mt. Mortar) and the end of the Distortion World (the spot where Giratina appeared).
+**Onde:** a ponta norte do espaço de Dialga (pela Ice Path), a ponta norte do espaço de Palkia (por Mt. Mortar) e o fim do Distortion World (o ponto onde Giratina apareceu).
 
-**Who gets it / when:** after your final Hall of Fame entry and [Lance's visit to your house](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame), the scene where he hands you the Team Rocket items. That scene makes Dialga and Palkia reappear and resets Giratina.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama e a [visita de Lance à sua casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final), a cena em que ele devolve os itens da Equipe Rocket. Essa cena faz Dialga e Palkia reaparecerem e reinicia Giratina.
 
-**How it works:**
+**Como funciona:**
 
-| Pokémon | How to reach it | What to do |
+| Pokémon | Como chegar até ele | O que fazer |
 |---|---|---|
-| **Dialga, Lv. 95** | Ice Path B2F ancient statue, with the **Adamant Orb** (from Lance) in your Bag: "resonating with the Adamant Orb" → Dialga's space | Talk to Dialga: "Dialga is watching you. Try to catch it?" → Yes |
-| **Palkia, Lv. 95** | Mt. Mortar B1F ancient statue → Palkia's space (it mentions the Lustrous Orb but doesn't actually check for it; see [the expedition entry](11-cianwood-mahogany.md#mt-mortar-the-five-member-expedition-the-way-to-the-altar-needed-in-the-final-chapter)) | Talk to Palkia: "Palkia is watching you. Try to catch it?" → Yes |
-| **Giratina, Lv. 95** | Route 47 → Reversal Cave. With the **Griseous Orb** in your Bag, the first-room statue "resonates" and sends you into the maze. Take the pad 12 steps north and 9 east of the exit statue (previous entries). | Examine the spot where Giratina appeared, 7 steps north of where that pad drops you: "Use the Griseous Orb to summon Giratina?" → Yes |
+| **Dialga, Nv. 95** | estátua antiga da Ice Path B2F, com a **Adamant Orb** (de Lance) na Mochila: "ressoando com a Adamant Orb" → espaço de Dialga | Fale com Dialga: "Dialga está observando você. Tentar capturá-lo?" → Sim |
+| **Palkia, Nv. 95** | estátua antiga de Mt. Mortar B1F → espaço de Palkia (ela cita a Lustrous Orb, mas não chega a verificá-la; veja [o tópico da expedição](11-cianwood-mahogany.md#mt-mortar-a-expedição-de-cinco-membros-o-caminho-até-o-altar-necessária-no-capítulo-final)) | Fale com Palkia: "Palkia está observando você. Tentar capturá-lo?" → Sim |
+| **Giratina, Nv. 95** | Rota 47 → Reversal Cave. Com a **Griseous Orb** na Mochila, a estátua da primeira sala "ressoa" e manda você para o labirinto. Pegue a plataforma 12 passos ao norte e 9 a leste da estátua de saída (tópicos anteriores). | Examine o ponto onde Giratina apareceu, 7 passos ao norte de onde aquela plataforma deixa você: "Usar a Griseous Orb para invocar Giratina?" → Sim |
 
-**Notes:**
-- **Warning: one chance each. Save first.** Catching it, knocking it out or running away all remove it for good. Only losing lets you try again: you white out, and it stays ([Dialga and Palkia](known-issues.md#dialga-and-palkia-one-chance), [Giratina](known-issues.md#giratina-after-lances-visit)).
-- You need the Griseous Orb for Giratina. After the final Hall of Fame it's back in the Dark Cave shrine ([Dark Cave: the Griseous Orb returns](08-cherrygrove-to-azalea.md#dark-cave-the-griseous-orb-returns-after-the-final-hall-of-fame-entry)). Lance doesn't give it to you.
-- Arceus needs all three in your party, but in a normal game Arceus can't be summoned (next entry), so you don't need to keep them for it.
+**Observações:**
+- **Aviso: chance única cada. Salve antes.** Capturar, nocautear ou fugir remove o Pokémon para sempre. Apenas perder permite tentar de novo: você desmaia, e ele permanece lá ([Dialga e Palkia](known-issues.md#dialga-e-palkia-uma-chance), [Giratina](known-issues.md#giratina-após-a-visita-de-lance)).
+- Você precisa da Griseous Orb para Giratina. Após o Hall da Fama final ela volta ao santuário de Dark Cave ([Dark Cave: a Griseous Orb retorna](08-cherrygrove-to-azalea.md#dark-cave-o-retorno-do-griseous-orb-após-o-hall-da-fama-final)). Lance não entrega ela a você.
+- Arceus exige todos os três na sua equipe, mas em um jogo normal Arceus não pode ser invocado (próximo tópico), então não é preciso guardá-los por causa dele.
 
-*Source:* script file 130 (script 10 L2706 Dialga, WildBattle 483 Lv. 95, flag 2342; script 11 L2748 Palkia, WildBattle 484 Lv. 95, flag 2343), file 135 (script 5 L264–L325 statue needs flag 2261 + item 112; script 28 L2400–L2528 Giratina, WildBattle 487 Lv. 95, flag 2340; all three set their flag on any result except a loss or draw: `CheckBattleWon` is false only for outcomes 2/3, arm9 0x0205172C, so fleeing counts), file 842 L1868–L1976 (Lance gives Silver Wing, Rainbow Wing, Red, Blue, Jade, Adamant and Lustrous Orbs) and L2193–L2201 (clears 2342, 2343, 2340), file 101 L4101–L4177 (Ice Path statue: flag 2261 + item 135). Positions: Dialga ≈89,30; Palkia ≈25,30; Giratina spot ≈49,117; pad ≈47,171 → ≈49,124. The story scene removes Palkia for good: `HidePerson 6` (L2381) sets Palkia's hide flag 2343 (the same mechanism as every `HidePerson`; tested in an emulator, guide review pass 2, CN and EN: Palkia present before, absent after the hide and a reload, `pass2-A/palkia_hide_*`). Lance's L2197 clears 2343 again.
+*Fonte:* arquivo de script 130 (script 10 L2706 Dialga, WildBattle 483 Nv. 95, flag 2342; script 11 L2748 Palkia, WildBattle 484 Nv. 95, flag 2343), arquivo 135 (script 5 L264–L325 estátua exige flag 2261 + item 112; script 28 L2400–L2528 Giratina, WildBattle 487 Nv. 95, flag 2340; todos os três marcam sua flag em qualquer resultado exceto derrota ou empate: `CheckBattleWon` só é falso para os resultados 2/3, arm9 0x0205172C, então fugir conta), arquivo 842 L1868–L1976 (Lance dá Silver Wing, Rainbow Wing, Red, Blue, Jade, Adamant e Lustrous Orbs) e L2193–L2201 (limpa 2342, 2343, 2340), arquivo 101 L4101–L4177 (estátua da Ice Path: flag 2261 + item 135). Posições: Dialga ≈89,30; Palkia ≈25,30; ponto de Giratina ≈49,117; plataforma ≈47,171 → ≈49,124. A cena da história remove Palkia para sempre: `HidePerson 6` (L2381) marca a flag de ocultação 2343 de Palkia (o mesmo mecanismo de todo `HidePerson`; testado em emulador, revisão do guia fase 2, CN e EN: Palkia presente antes, ausente após ocultar e recarregar, `pass2-A/palkia_hide_*`). L2197 de Lance limpa 2343 novamente.
 
-## Route 47: Raikou (after the final Hall of Fame)
+## Rota 47: Raikou (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0358; missable=yes -->
 
-**Where:** Route 47, at the spot where Will's device stood, in the north-west of the route.
+**Onde:** Rota 47, no ponto onde ficava o aparelho de Will, no noroeste da rota.
 
-**Who gets it / when:** after your final Hall of Fame entry and the Burned Tower scene where Prof. Hale and Molly free the three beasts ([Burned Tower: Prof. Hale, Molly and the three beasts](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-and-the-three-beasts-post-game-frees-entei-suicune-raikou)). **Warning:** that scene can be lost if you rematch the Mt. Mortar expedition leader first ([known issue](known-issues.md#burned-tower-beasts-scene-and-the-expedition-leader)).
+**Quem recebe / quando:** após sua entrada final no Hall da Fama e a cena da Burned Tower onde Prof. Hale e Molly libertam as três feras ([Burned Tower: Prof. Hale, Molly e as três feras](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-e-as-três-feras-pós-jogo-liberta-entei-suicune-e-raikou)). **Aviso:** essa cena pode ser perdida se você enfrentar novamente o líder da expedição de Mt. Mortar antes ([problema conhecido](known-issues.md#cena-das-feras-na-burned-tower-e-o-líder-da-expedição)).
 
-**How it works:** talk to Raikou. "Raikou is staring at you, wanting to challenge you. Battle Raikou?" → **Yes**: a wild **Lv. 90 Raikou**.
+**Como funciona:** fale com Raikou. "Raikou está encarando você, querendo desafiá-lo. Batalhar contra Raikou?" → **Sim**: um **Raikou Nv. 90** selvagem.
 
-**Reward:** Raikou, if you catch it.
+**Recompensa:** Raikou, se você capturá-lo.
 
-**Notes:** **save first.** Catching it, knocking it out **or running away** removes it for good ([known issue](known-issues.md#raikou-one-chance)). Only losing lets you try again: you white out, and Raikou stays.
+**Observações:** **salve antes.** Capturar, nocautear **ou fugir** o remove para sempre ([problema conhecido](known-issues.md#raikou-uma-chance)). Apenas perder permite tentar de novo: você desmaia, e Raikou permanece lá.
 
-*Source:* script file 260 (script 17, L5082–L5116; `CheckBattleWon` @5089 is false only on a loss or draw, so a catch, knockout or flee sets flag 2320, which hides object 33), file 23 L6949 (Burned Tower clears 2320). Raikou ≈83,355.
+*Fonte:* arquivo de script 260 (script 17, L5082–L5116; `CheckBattleWon` @5089 só é falso em derrota ou empate, então captura, nocaute ou fuga marca a flag 2320, que oculta o objeto 33), arquivo 23 L6949 (Burned Tower limpa 2320). Raikou ≈83,355.
 
-## Sinjoh Ruins (temple of Arceus): Regigigas and Arceus (after the final Hall of Fame)
+## Sinjoh Ruins (templo de Arceus): Regigigas e Arceus (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0359 -->
 
-**Warning: in a normal game you can't do this.** Both Pokémon need the **Azure Flute** after the story, and the Seven Island shrine keeper never gives it back: he only tells you to keep it safe ([Ritual Shrine: borrowing the Azure Flute](06-sevii-islands-indigo.md#ritual-shrine-borrowing-the-azure-flute-post-game-probably-unobtainable); [known issue](known-issues.md#arceus-and-regigigas-out-of-reach)). The flute is the only known way back into the temple after the story ([Ruins of Alph: small extras](08-cherrygrove-to-azalea.md#ruins-of-alph-small-extras)), and the only thing that makes the centre circle react. The steps below describe what the game data says would happen; they can't be confirmed in game.
+**Aviso: em um jogo normal não dá para fazer isso.** Ambos os Pokémon exigem a **Azure Flute** depois da história, e o guardião do santuário de Seven Island nunca a devolve: ele só diz para você mantê-la em segurança ([Ritual Shrine: pegando a Azure Flute emprestada](06-sevii-islands-indigo.md#ritual-shrine-pegando-a-azure-flute-emprestada-pós-jogo-provavelmente-inatingível); [problema conhecido](known-issues.md#arceus-e-regigigas-fora-de-alcance)). A flauta é a única maneira conhecida de voltar ao templo após a história ([Ruins of Alph: pequenos extras](08-cherrygrove-to-azalea.md#ruins-of-alph-pequenos-extras)), e a única coisa que faz o círculo central reagir. Os passos abaixo descrevem o que os dados do jogo dizem que aconteceria; eles não podem ser confirmados jogando.
 
-**Where:** the Mystri Stage, the temple of Arceus. Regigigas stands on the path to the steps, and the stage's centre circle is just above it, at the top of the steps.
+**Onde:** o Mystri Stage, o templo de Arceus. Regigigas fica no caminho para a escada, e o círculo central do palco fica logo acima, no topo da escada.
 
-**Who gets it / when:** after your final Hall of Fame entry, if you could get back in.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama, se você pudesse voltar lá para dentro.
 
-**How it would work:**
-1. **Regigigas.** "Regigigas guards the temple. You must defeat it to climb the steps. Challenge Regigigas?" → Yes: wild **Regigigas, Lv. 95**. One chance: catching it, knocking it out or running away removes it, and the steps are open. Only a loss lets you retry (you white out).
-2. **Arceus.** Step into the centre circle carrying the **Azure Flute** from the shrine keeper's post-game gift (a flute from anywhere else won't do), with **Dialga, Palkia and Giratina all in your party** ([previous entry](#dialga-palkia-and-giratina-catch-them-after-lances-visit)). "Use them to summon Arceus?" → Yes. The three appear and Arceus comes down. Talk to it: "Try to catch Arceus?" → Yes: wild **Arceus, Lv. 95**. One chance: catching it, knocking it out or running away removes it; only a loss lets you retry.
+**Como funcionaria:**
+1. **Regigigas.** "Regigigas guarda o templo. Você precisa derrotá-lo para subir os degraus. Desafiar Regigigas?" → Sim: **Regigigas, Nv. 95** selvagem. Chance única: capturar, nocautear ou fugir o remove, e a escada fica aberta. Só uma derrota permite tentar de novo (você desmaia).
+2. **Arceus.** Pise no círculo central carregando a **Azure Flute** do presente pós-jogo do guardião do santuário (uma flauta vinda de qualquer outro lugar não serve), com **Dialga, Palkia e Giratina todos na sua equipe** ([tópico anterior](#dialga-palkia-e-giratina-capture-os-após-a-visita-de-lance)). "Use them to summon Arceus?" → Sim. Os três aparecem e Arceus desce. Fale com ele: "Try to catch Arceus?" → Sim: **Arceus, Nv. 95** selvagem. Chance única: capturar, nocautear ou fugir o remove; só uma derrota permite tentar de novo.
 
-**Notes:**
-- Palkia's space (the old Sinjoh Ruins) has a doorway at its north end that leads to the Mystri Stage, but you can't reach it, so it's no way in.
-- The three circles around the stage belong to the original game's Arceus event ("Will you choose Dialga?"). In normal play they never react: they only work after a scene from that event, which needs a special event Arceus.
+**Observações:**
+- O espaço de Palkia (as antigas Sinjoh Ruins) tem uma porta na extremidade norte que leva ao Mystri Stage, mas não dá para alcançá-la, então não serve de entrada.
+- Os três círculos ao redor do palco pertencem ao evento original de Arceus do jogo ("Você vai escolher Dialga?"). Em jogo normal eles nunca reagem: só funcionam depois de uma cena daquele evento, que exige um Arceus de evento especial.
 
-*Source:* script file 131 (map 522; script 9 L993–L1036 Regigigas, WildBattle 486 Lv. 95, flag 2305; script 10 coord 16,14 L579–L1296: flag 2261, item 536, species 483/484/487; script 11 L1298–L1367 Arceus, WildBattle 493 Lv. 95, flag 2306; both set their flag on any result except a loss or draw, `CheckBattleWon` @1015/@1342, so running away counts too), file 822 L2498 (the final Hall of Fame clears 2305), files 49 and 942 (Azure Flute; file 942 L104 gives the keep-it-safe line once var 0x40B7 ≥ 4, which League HQ sets before the Hall of Fame). The centre-circle trigger (coord at 16,14) needs var 0x40B7 = 5, which only file 942 L539 sets (the shrine keeper's gift); the outer circles (scripts 4–6, coords at 12,15 and 16,8) need var 0x4104 = 1, set only in file 131 L1400 (Cynthia's event scene). Regigigas ≈16,19. The doorway at ≈13,7 in Palkia's space is unreachable (guide_errata).
+*Fonte:* arquivo de script 131 (mapa 522; script 9 L993–L1036 Regigigas, WildBattle 486 Nv. 95, flag 2305; script 10 coord 16,14 L579–L1296: flag 2261, item 536, espécies 483/484/487; script 11 L1298–L1367 Arceus, WildBattle 493 Nv. 95, flag 2306; ambos marcam sua flag em qualquer resultado exceto derrota ou empate, `CheckBattleWon` @1015/@1342, então fugir também conta), arquivo 822 L2498 (o Hall da Fama final limpa 2305), arquivos 49 e 942 (Azure Flute; arquivo 942 L104 dá a fala de manter em segurança quando var 0x40B7 ≥ 4, que o QG da Liga define antes do Hall da Fama). O gatilho do círculo central (coord em 16,14) exige var 0x40B7 = 5, que apenas o arquivo 942 L539 define (o presente do guardião do santuário); os círculos externos (scripts 4–6, coords em 12,15 e 16,8) exigem var 0x4104 = 1, definida apenas no arquivo 131 L1400 (cena de evento da Cynthia). Regigigas ≈16,19. A porta em ≈13,7 no espaço de Palkia é inalcançável (guide_errata).
 
-## Lake of Rage → Route 44: small extras
+## Lake of Rage → Rota 44: pequenos extras
 <!-- quest: kind=side; id=q-0360 -->
 
-- **Route 43 gatehouse, the fossil man** (the north-south gatehouse in the middle of the route; he stands in the middle of the room with his Omanyte): after you've dealt with the Lake of Rage "researcher" (the transmitter entry), he says the fake researchers trampled his fossil and paid him with a TM. He gives it to you: **TM25 Thunder** (once).
-- **Fishing guru's house** (the house on the south shore): after the Rocket HQ chapter, show him your biggest **Magikarp** (party). A new size record earns an **Ether**.
-- **Lake of Rage, Veteran Dee** (on the south-east shore): a repeatable Single or Double Battle (Lv. 81–82).
-- **Route 43, Guitarist Sammy** (with a Magnezone on the west side of the route, north-west of the Pidgeot and Noctowl flock): a repeatable Single or Double Battle (Lv. 81–82).
-- **Route 44, the "Pikachu" on the island in the lake** (you need Surf): it's **Poké Kid Mia** in disguise, a one-time battle (Lv. 62–65). The girl on the shore north-east of the island tips you off.
-- **Route 44, Fisherman Mathis** (by the water, east of the island): talking to him makes the Poliwag he was after get away, and he battles you once (Lv. 62–65).
-- **Route 44, Aspear Berry** on the ground at the east end, a few steps west of where the Heracross kid's brother stands.
+- **Portão da Rota 43, o homem do fóssil** (o portão norte-sul no meio da rota; ele fica no meio da sala com seu Omanyte): depois de lidar com o "pesquisador" do Lake of Rage (o tópico do transmissor), ele diz que os falsos pesquisadores pisaram no fóssil dele e pagaram com uma TM. Ele entrega a você: **TM25 Thunder** (uma vez).
+- **Casa do Fishing Guru** (a casa na margem sul): após o capítulo do Team Rocket HQ, mostre a ele seu maior **Magikarp** (na equipe). Um novo recorde de tamanho rende um **Ether**.
+- **Lake of Rage, Veteran Dee** (na margem sudeste): uma Batalha Simples ou em Dupla repetível (Nv. 81–82).
+- **Rota 43, Guitarist Sammy** (com um Magnezone no lado oeste da rota, a noroeste do bando de Pidgeot e Noctowl): uma Batalha Simples ou em Dupla repetível (Nv. 81–82).
+- **Rota 44, o "Pikachu" na ilha do lago** (você precisa de Surf): é **Poké Kid Mia** disfarçada, uma batalha única (Nv. 62–65). A garota na margem a nordeste da ilha dá a dica.
+- **Rota 44, Fisherman Mathis** (junto à água, a leste da ilha): falar com ele faz o Poliwag que ele queria fugir, e ele enfrenta você uma vez (Nv. 62–65).
+- **Rota 44, Aspear Berry** no chão na ponta leste, alguns passos a oeste de onde fica o irmão do garoto do Heracross.
 
-*Source:* fossil man: script file 256 script 4, flag 206 (≈7,6 in the gatehouse). Fishing guru: file 936, flag 313 (door ≈536,89). Dee: file 934 script 13 (≈544,76). Sammy: file 254 script 11 (≈520,112). Mia: file 257 scripts 12–13, flag 2240 (≈589,174; shore girl ≈595,164). Mathis: file 257 script 14, flag 2241 (≈606,166). Aspear Berry: file 257 script 11 (≈613,171; brother ≈619,174).
+*Fonte:* homem do fóssil: arquivo de script 256 script 4, flag 206 (≈7,6 no portão). Fishing Guru: arquivo 936, flag 313 (porta ≈536,89). Dee: arquivo 934 script 13 (≈544,76). Sammy: arquivo 254 script 11 (≈520,112). Mia: arquivo 257 scripts 12–13, flag 2240 (≈589,174; garota da margem ≈595,164). Mathis: arquivo 257 script 14, flag 2241 (≈606,166). Aspear Berry: arquivo 257 script 11 (≈613,171; irmão ≈619,174).
 
-## Ice Path / Blackthorn City: small extras
+## Ice Path / Blackthorn City: pequenos extras
 <!-- quest: kind=side; id=q-0361 -->
 
-- **Icicle Spear tutor (Ice Path 1F, with a Cloyster, just north of the stairs down to B2F):** beat **Ruin Maniac Dave** (Cloyster, Corsola, Dewgong, Mamoswine, Lv. 62–65) once, and he teaches **Icicle Spear** free, as often as you like. Losing whites you out.
-- **Black Belt Boyd (Ice Path B2F, north part of the floor, east of the stairs from B1F):** an optional battle (Gallade, Nidoking, Primeape, Aggron, Lv. 63–65). Win once for a **Claw Fossil**.
-- **Mawile Trainer (Blackthorn, on the east side of town, south of the Ice Path exit):** a practice battle with **Veteran Maureen** (Ninjask, Mawile, Granbull, Azumarill, Lv. 62–65) gives a **Blue Flute**. One-time.
-- **EV trainers (Blackthorn):** pay one Berry for a battle against six Lv. 30 Pokémon of one kind, repeatable. **Aspear Berry** → Sp. Def (Mr. Mime; the man with a Wormadam in the middle of town); **Pecha Berry** → Defense (Graveler; the man with a Graveler two steps west of the Poké Mart door). In the move tutor house's east room (its own door on the east side of town, next to the man with a Slowking): **Chesto Berry** → Sp. Atk (Flaaffy); **Rawst Berry** → Attack (Dragonair).
-- **Santos, the Saturday sibling (Blackthorn, Saturdays only, in the middle of town, a few steps north-east of the man with the Wormadam):** gives a **Soft Sand**. If you've met all seven siblings he gives your lead Pokémon a ribbon instead. The gift ends normally from rc8 (on rc7 and earlier its message stayed on screen until you walked away or pressed X; see [the known issue](known-issues.md#santoss-and-wesleys-ribbon-message)).
-- **Play Rough tutor (Blackthorn move tutor house, the runaway Trainer's father):** the end of [Route 36 gatehouse → Blackthorn City: the runaway Dragonair Trainer](10-ecruteak-olivine.md#route-36-gatehouse--blackthorn-city-the-runaway-dragonair-trainer--play-rough-tutor). He teaches Play Rough from rc8; on rc7 and earlier it was **Flail** (a hack bug; see [the known issue](known-issues.md#play-rough-tutor-teaches-flail)).
-- **Photographers:** Ice Path 1F (Fridays and Saturdays) and Blackthorn City (Sundays and Tuesdays).
+- **Tutor de Icicle Spear (Ice Path 1F, com um Cloyster, logo ao norte das escadas que descem ao B2F):** derrote **Ruin Maniac Dave** (Cloyster, Corsola, Dewgong, Mamoswine, Nv. 62–65) uma vez, e ele ensina **Icicle Spear** de graça, quantas vezes quiser. Perder faz você desmaiar.
+- **Black Belt Boyd (Ice Path B2F, parte norte do andar, a leste das escadas que vêm do B1F):** uma batalha opcional (Gallade, Nidoking, Primeape, Aggron, Nv. 63–65). Vença uma vez por um **Claw Fossil**.
+- **Treinadora do Mawile (Blackthorn, no lado leste da cidade, ao sul da saída da Ice Path):** uma batalha de treino com **Veteran Maureen** (Ninjask, Mawile, Granbull, Azumarill, Nv. 62–65) dá uma **Blue Flute**. Uma única vez.
+- **Treinadores de EV (Blackthorn):** pague uma Berry por uma batalha contra seis Pokémon Nv. 30 de um só tipo, repetível. **Aspear Berry** → Sp. Def (Mr. Mime; o homem com um Wormadam no meio da cidade); **Pecha Berry** → Defense (Graveler; o homem com um Graveler dois passos a oeste da porta da Loja Pokémon). Na sala leste da casa do tutor de movimentos (porta própria no lado leste da cidade, ao lado do homem com um Slowking): **Chesto Berry** → Sp. Atk (Flaaffy); **Rawst Berry** → Attack (Dragonair).
+- **Santos, o irmão do sábado (Blackthorn, apenas aos sábados, no meio da cidade, alguns passos a nordeste do homem com o Wormadam):** dá uma **Soft Sand**. Se você tiver encontrado todos os sete irmãos ele dá uma fita ao seu Pokémon líder no lugar. O presente termina normalmente a partir da rc8 (na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; veja [o problema conhecido](known-issues.md#mensagem-da-ribbon-do-santos-e-do-wesley)).
+- **Tutor de Play Rough (casa do tutor de movimentos de Blackthorn, o pai do Treinador fujão):** a conclusão de [Portão da Rota 36 → Blackthorn City: o Treinador fujão de Dragonair](10-ecruteak-olivine.md#portão-da-rota-36--blackthorn-city-o-treinador-fujão-de-dragonair--tutor-de-play-rough). Ele ensina Play Rough a partir da rc8; na rc7 e anteriores era **Flail** (um bug da hack; veja [o problema conhecido](known-issues.md#tutor-de-play-rough-ensina-flail)).
+- **Fotógrafos:** Ice Path 1F (sextas e sábados) e Blackthorn City (domingos e terças).
 
-*Source:* Icicle Spear: script file 99 script 14, flag 2246 (≈52,16). Boyd: file 101 script 5, flag 2247 (≈54,17). Maureen: file 937 script 15, flag 2253 (≈693,156). EV trainers: file 937 scripts 19, 21 (≈674,163 and ≈665,176); file 944 scripts 4, 5 (≈37,37 and ≈40,38; the east room's door is Blackthorn ≈684,168, warp anchor 2); trainers 939/940/942/943 have six Lv. 30 Pokémon each. Santos: file 937 script 7 (≈677,161); ribbon freeze: decision D-1331. Play Rough tutor: file 944 script 8 teaches Flail, decision D-1305; the tutor is the father (626#54, see [Radio Tower, Ecruteak City and Olivine City](10-ecruteak-olivine.md)). Photographers: file 99 L1320, file 937 L1544.
+*Fonte:* Icicle Spear: arquivo de script 99 script 14, flag 2246 (≈52,16). Boyd: arquivo 101 script 5, flag 2247 (≈54,17). Maureen: arquivo 937 script 15, flag 2253 (≈693,156). Treinadores de EV: arquivo 937 scripts 19, 21 (≈674,163 e ≈665,176); arquivo 944 scripts 4, 5 (≈37,37 e ≈40,38; a porta da sala leste é Blackthorn ≈684,168, âncora de warp 2); treinadores 939/940/942/943 têm seis Pokémon Nv. 30 cada. Santos: arquivo 937 script 7 (≈677,161); travamento da fita: decisão D-1331. Tutor de Play Rough: arquivo 944 script 8 ensina Flail, decisão D-1305; o tutor é o pai (626#54, veja [Torre de Rádio, Ecruteak City e Olivine City](10-ecruteak-olivine.md)). Fotógrafos: arquivo 99 L1320, arquivo 937 L1544.
 
-## Route 45 to Route 48 and Dragon's Den: small extras
+## Rota 45 a Rota 48 e Dragon's Den: pequenos extras
 <!-- quest: kind=side; id=q-0362 -->
 
-- **Dragon's Den EV partners** (west side, north of the Whirlpool man, standing with a Nidorina and a Golbat): give a **Sitrus Berry** for a battle against six Lv. 30 Nidorina (HP EVs), or a **Cheri Berry** for six Lv. 30 Golbat (Speed EVs). They're repeatable, one Berry per battle.
-- **Dragon's Den cleaner** (just north of the shrine door, beside a sign): sells a **Dragon Scale** for $2,500 on Tuesdays, Thursdays, Saturdays and Sundays, and only while you don't already have one.
-- **Clair photo:** after your final Hall of Fame entry, Clair trains in Dragon's Den between 6:00 and 9:59 (near the entrance, a few steps south-west of the gatekeeper's spot) and offers a photo.
-- **Chuck photo:** after your final Hall of Fame entry, Chuck trains on Route 47 (in the north-west of the route, near Raikou's spot) on **Sundays** (you need the Storm Badge) and offers a photo.
-- **Photographer:** on Route 45 on Wednesdays and Saturdays, on Route 48 on Fridays and Sundays, and in the Dragon Shrine on Mondays and Thursdays after the Rising Badge.
-- **Route 45 evolution-item seller** (in the middle of the route): Magmarizer, Electirizer or Never-Melt Ice, $5,000 each, any time.
-- **Repeatable battles:** Hiker Miles on Route 45 (with a Bastiodon, south of the evolution-item seller; Singles or Doubles, Lv. 81–82); Veteran Dexter on Route 47 (in the south of the route, west of the Cliff Cave entrances; Singles or Doubles, Lv. 81–82); a couple on Route 47 practising for the Resort Zone's Couples Double Battle (north of the archaeologist, in the middle of the route; Lv. 62–65).
-- **Paid tutors:** **Earth Power** on Route 46 (in the middle of the route, about 20 steps north of the Route 46 shop man; costs a Cherish Ball) and **Power Gem** in Cliff Cave (go in by the southernmost of the three Cliff Cave entrances on Route 47; he's three steps inside; costs a Moon Ball).
+- **Parceiros de EV da Dragon's Den** (lado oeste, ao norte do homem do Whirlpool, parados com um Nidorina e um Golbat): dê uma **Sitrus Berry** para uma batalha contra seis Nidorina Nv. 30 (EVs de HP), ou uma **Cheri Berry** para seis Golbat Nv. 30 (EVs de Speed). São repetíveis, uma Berry por batalha.
+- **Limpador da Dragon's Den** (logo ao norte da porta do santuário, ao lado de uma placa): vende uma **Dragon Scale** por $2.500 às terças, quintas, sábados e domingos, e apenas enquanto você ainda não tiver uma.
+- **Foto da Clair:** após sua entrada final no Hall da Fama, Clair treina na Dragon's Den entre 6h00 e 9h59 (perto da entrada, alguns passos a sudoeste do ponto do guardião) e oferece uma foto.
+- **Foto do Chuck:** após sua entrada final no Hall da Fama, Chuck treina na Rota 47 (no noroeste da rota, perto do ponto de Raikou) aos **domingos** (você precisa da Insígnia da Tempestade) e oferece uma foto.
+- **Fotógrafo:** na Rota 45 às quartas e sábados, na Rota 48 às sextas e domingos, e no Santuário do Dragão às segundas e quintas após a Insígnia da Ascensão.
+- **Vendedor de itens de evolução da Rota 45** (no meio da rota): Magmarizer, Electirizer ou Never-Melt Ice, $5.000 cada, a qualquer hora.
+- **Batalhas repetíveis:** Hiker Miles na Rota 45 (com um Bastiodon, ao sul do vendedor de itens de evolução; Simples ou em Dupla, Nv. 81–82); Veteran Dexter na Rota 47 (no sul da rota, a oeste das entradas de Cliff Cave; Simples ou em Dupla, Nv. 81–82); um casal na Rota 47 treinando para a Batalha em Dupla de Casais da Resort Zone (ao norte da arqueóloga, no meio da rota; Nv. 62–65).
+- **Tutores pagos:** **Earth Power** na Rota 46 (no meio da rota, cerca de 20 passos ao norte do homem da loja da Rota 46; custa uma Cherish Ball) e **Power Gem** em Cliff Cave (entre pela entrada mais ao sul das três entradas de Cliff Cave na Rota 47; ele fica três passos lá dentro; custa uma Moon Ball).
 
-*Source:* script files 111 (scripts 3, 4, 7, 8, 14), 112 (script 5), 258 (scripts 2, 3, 9, 20), 259 (script 7), 260 (scripts 5, 8, 13; L5118), 261 (scripts 1, 2), 880 (script 2). Positions: Dragon's Den EV partners ≈12,17 and ≈9,22, cleaner ≈26,41, Clair ≈24,14; Chuck ≈76,362; seller ≈658,261; Miles ≈665,278; Dexter ≈117,396; couple ≈100,365; Earth Power tutor ≈614,344; Power Gem tutor ≈25,10 (Cliff Cave door 26,13 ↔ Route 47 door 131,391). Tutor details: work/docs/trades_tutors.md.
+*Fonte:* arquivos de script 111 (scripts 3, 4, 7, 8, 14), 112 (script 5), 258 (scripts 2, 3, 9, 20), 259 (script 7), 260 (scripts 5, 8, 13; L5118), 261 (scripts 1, 2), 880 (script 2). Posições: parceiros de EV da Dragon's Den ≈12,17 e ≈9,22, limpador ≈26,41, Clair ≈24,14; Chuck ≈76,362; vendedor ≈658,261; Miles ≈665,278; Dexter ≈117,396; casal ≈100,365; tutor de Earth Power ≈614,344; tutor de Power Gem ≈25,10 (porta de Cliff Cave 26,13 ↔ porta da Rota 47 131,391). Detalhes dos tutores: work/docs/trades_tutors.md.
 
-See [Known issues](known-issues.md#lake-of-rage-blackthorn-city-and-beyond) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#lake-of-rage-blackthorn-city-e-além) para suspeitas de bugs da hack nesta área.

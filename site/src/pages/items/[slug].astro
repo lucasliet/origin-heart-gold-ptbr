@@ -15,7 +15,7 @@ import { formChanges } from '../../lib/verified-mechanics';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { itemSeo } from '../../lib/page-seo';
 import { trainerTeamUrl } from '../../lib/trainer-profiles';
-import { items, tmByItemId, tmCompatibility, moveById, moveUrl, areaUrl, areaBySlug, speciesById, pokemonUrl, trainerById, tutorCost, url, type Item } from '../../lib/data';
+import { items, tmByItemId, tmCompatibility, moveById, moveUrl, areaUrl, areaBySlug, speciesById, pokemonUrl, trainerById, tutorCost, pocketLabel, url, type Item } from '../../lib/data';
 
 export function getStaticPaths() {
 	return items.map((i) => ({ params: { slug: i.slug }, props: { i } }));
@@ -32,38 +32,38 @@ for (const s of i.sources) {
 	groups.get(s.kind)!.push(s);
 }
 const label: Record<string, string> = {
-	'item ball': 'Item balls on the ground', hidden: 'Hidden items', gift: 'Gifts from people',
-	prize: 'Prizes and menu choices (you get one of several)', 'bought/exchanged': 'Bought or exchanged', shop: 'Shops', automatic: 'Automatic equipment', 'savings reward': 'Savings purchases',
-	'minigame prize': 'Minigame prizes', 'held by wild Pokémon': 'Held by wild Pokémon', Pickup: 'Found with Pickup', tree: 'Trees', stolen: 'Stolen in battle',
+	'item ball': 'Poké Bolas no chão', hidden: 'Itens ocultos', gift: 'Presentes de NPCs',
+	prize: 'Prêmios e escolhas de menu (você recebe um dentre vários)', 'bought/exchanged': 'Comprados ou trocados', shop: 'Lojas', automatic: 'Equipamento automático', 'savings reward': 'Compras da poupança',
+	'minigame prize': 'Prêmios de minijogos', 'held by wild Pokémon': 'Segurado por Pokémon selvagens', Pickup: 'Encontrado com Pickup', tree: 'Árvores', stolen: 'Roubado em batalha',
 };
-const money = (n: number) => `$${n.toLocaleString('en-US')}`;
+const money = (n: number) => `$${n.toLocaleString('pt-BR')}`;
 const holderName = (id: number) => speciesById.get(id)?.name ?? `Pokémon ${id}`;
 const sourceId = (kind: string) => `source-${kind.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 const headings = [
-	{ depth: 2, slug: 'effect', text: 'Effect' },
+	{ depth: 2, slug: 'effect', text: 'Efeito' },
 	...(tm && move ? [{ depth: 2, slug: 'tm-move', text: `${tm.label}: ${move.name}` }] : []),
 	...[...groups.keys()].map((kind) => ({ depth: 2, slug: sourceId(kind), text: label[kind] ?? kind })),
 	...(wildHeld.length ? [
-		{ depth: 2, slug: 'wild-held', text: 'Wild Pokémon holding this item' },
+		{ depth: 2, slug: 'wild-held', text: 'Pokémon selvagens segurando este item' },
 		...wildHeld.map((holder) => ({ depth: 3, slug: `wild-holder-${holder.species}`, text: holderName(holder.species) })),
 	] : []),
-	...(forms.length ? [{ depth: 2, slug: 'forms', text: 'Held-item transformation' }] : []),
-	...(i.neededBy.length ? [{ depth: 2, slug: 'needed-by', text: 'Used or asked for in' }] : []),
-	...((i.evolutionUses.length || i.tutorUses.length || i.trainerUses.length) ? [{ depth: 2, slug: 'related-uses', text: 'Other uses' }] : []),
-	...(tm ? [{ depth: 2, slug: 'compatible-pokemon', text: 'Compatible Pokémon' }] : []),
+	...(forms.length ? [{ depth: 2, slug: 'forms', text: 'Transformação por item segurado' }] : []),
+	...(i.neededBy.length ? [{ depth: 2, slug: 'needed-by', text: 'Usado ou pedido em' }] : []),
+	...((i.evolutionUses.length || i.tutorUses.length || i.trainerUses.length) ? [{ depth: 2, slug: 'related-uses', text: 'Outros usos' }] : []),
+	...(tm ? [{ depth: 2, slug: 'compatible-pokemon', text: 'Pokémon compatíveis' }] : []),
 ];
 // The item's price only means something to players as a buy price when a shop sells it; it always sells for half.
 const sold = i.sources.some((s) => s.kind === 'shop');
-const priceLine = i.price ? (sold ? ` · buy for ${money(i.price)}, sells for ${money(Math.floor(i.price / 2))}` : ` · sells for ${money(Math.floor(i.price / 2))}`) : '';
+const priceLine = i.price ? (sold ? ` · compra por ${money(i.price)}, venda por ${money(Math.floor(i.price / 2))}` : ` · venda por ${money(Math.floor(i.price / 2))}`) : '';
 ---
 <StarlightPage frontmatter={{ title: i.name, description: itemSeo(i).description, seo: { title: itemSeo(i).title } }} headings={headings}>
-	<p class="small muted">{i.pocket} pocket{priceLine}{i.game ? ` · in-game spelling: ${i.game}` : ''}</p>
+	<p class="small muted">Bolso {pocketLabel(i.pocket)}{priceLine}{i.game ? ` · grafia no jogo: ${i.game}` : ''}</p>
 	<Availability reason={i.unavailableReason} detail />
-	<h2 id="effect">Effect</h2><p>{playerItemDescription(i)}</p>
-	<p class="small">Follow the linked quests for story requirements. A listed source does not always mean you can get the item more than once.</p>
-  {tm && move && <><h2 id="tm-move">{tm.label}: <a href={moveUrl(move)}>{move.name}</a></h2>{tm.newInV4 && <p><span class="tag">New TM in v4</span></p>}<MoveStats m={move} /><p><a href={moveUrl(move)}>Full move details and how to learn it →</a></p></>}
+	<h2 id="effect">Efeito</h2><p>{playerItemDescription(i)}</p>
+	<p class="small">Siga as missões vinculadas para ver os requisitos de história. Uma fonte listada nem sempre significa que você pode obter o item mais de uma vez.</p>
+  {tm && move && <><h2 id="tm-move">{tm.label}: <a href={moveUrl(move)}>{move.name}</a></h2>{tm.newInV4 && <p><span class="tag">Nova TM na v4</span></p>}<MoveStats m={move} /><p><a href={moveUrl(move)}>Detalhes completos do golpe e como aprender →</a></p></>}
 
-	{!i.unavailableReason && i.sources.length === 0 && wildHeld.length === 0 && <p><strong>No confirmed way to get it.</strong> {playerNote(i.note) || 'No location or reward is known.'}</p>}
+	{!i.unavailableReason && i.sources.length === 0 && wildHeld.length === 0 && <p><strong>Nenhuma forma confirmada de obter.</strong> {playerNote(i.note) || 'Nenhum local ou recompensa conhecida.'}</p>}
 	{[...groups].map(([kind, list]) => <>
 		<h2 id={sourceId(kind)}>{label[kind] ?? kind}</h2>
 		{kind === 'Pickup' ? <PickupSource item={i.id} /> : <ul>
@@ -72,35 +72,35 @@ const priceLine = i.price ? (sold ? ` · buy for ${money(i.price)}, sells for ${
 					{s.area ? <a href={areaUrl(s.area)}>{s.place}</a> : s.place}
 					{s.qty && s.qty > 1 ? ` ×${s.qty}` : ''}
 					{s.near ? ` (${s.near})` : ''}
-					{s.note && <> — {s.note.replace(/ Tested in an emulator\./g, '')}</>}
-					{s.pay ? (kind === 'bought/exchanged' ? ` (costs ${s.pay})` : ` (${s.pay})`) : ''}
+					{s.note && <> — {s.note.replace(/ Testado em emulador\.?| Tested in an emulator\.?/g, '')}</>}
+					{s.pay ? (kind === 'bought/exchanged' ? ` (custa ${s.pay})` : ` (${s.pay})`) : ''}
 					{kind === 'shop' && s.price ? ` · ${money(s.price)}` : ''}
-					{(s.quests ?? []).map((q, n) => <>{n === 0 ? ' · see ' : ', '}<a href={url(q.href)}>{q.title}</a></>)}
+					{(s.quests ?? []).map((q, n) => <>{n === 0 ? ' · veja ' : ', '}<a href={url(q.href)}>{q.title}</a></>)}
 				</li>
 			))}
 		</ul>}
 	</>)}
 	{wildHeld.length > 0 && <>
-		<h2 id="wild-held">Wild Pokémon holding this item</h2>
-		<p>These wild Pokémon can carry {i.name}. The hold chance is the base chance that the Pokémon has the item when encountered, before Ability effects such as Compound Eyes. The encounter chance shows how often that Pokémon appears for the listed method and time.</p>
-		<p class="small muted">Locations are in rough story order for each Pokémon. Radio, swarm and other special encounters require the conditions shown; see the location page for details. <a href={url('/calendar/')}>Calendar encounters</a> can replace ordinary encounter slots. Safari Zone entries depend on the selected area and, where noted, its objects and their development. “Not fixed” means no fixed encounter chance is listed. Contest weights are shown as weights, not percentages.</p>
+		<h2 id="wild-held">Pokémon selvagens segurando este item</h2>
+		<p>Estes Pokémon selvagens podem carregar {i.name}. A chance de segurar é a chance base de o Pokémon estar com o item ao ser encontrado, antes de efeitos de habilidades como Compound Eyes. A chance de encontro mostra com que frequência esse Pokémon aparece para o método e horário listados.</p>
+		<p class="small muted">Os locais estão aproximadamente na ordem da história para cada Pokémon. Rádio, enxame e outros encontros especiais exigem as condições mostradas; veja a página do local para detalhes. <a href={url('/calendar/')}>Encontros de calendário</a> podem substituir espaços comuns. Entradas da Safari Zone dependem da área escolhida e, quando indicado, dos objetos posicionados e do seu progresso. “Não fixada” significa que nenhuma porcentagem fixa de encontro foi listada. Pesos do concurso são mostrados como pesos, não porcentagens.</p>
 		<table class="compact">
-			<caption class="sr-only">Wild Pokémon holding {i.name}</caption>
-			<thead><tr><th>Pokémon</th><th>Hold chance</th><th>Locations</th></tr></thead>
+			<caption class="sr-only">Pokémon selvagens segurando {i.name}</caption>
+			<thead><tr><th>Pokémon</th><th>Chance de segurar</th><th>Locais</th></tr></thead>
 			<tbody>{wildHeld.map((holder) => <tr>
 				<td><a href={pokemonUrl(holder.species)}>{holderName(holder.species)}</a></td>
 				<td>{holder.chance}%</td>
-				<td><a href={`#wild-holder-${holder.species}`}>View locations ({new Set(holder.locations.map((location) => location.area)).size})</a></td>
+				<td><a href={`#wild-holder-${holder.species}`}>Ver locais ({new Set(holder.locations.map((location) => location.area)).size})</a></td>
 			</tr>)}</tbody>
 		</table>
 		{wildHeld.map((holder) => <>
-			<h3 id={`wild-holder-${holder.species}`}><a href={pokemonUrl(holder.species)}>{holderName(holder.species)}</a> · {holder.chance}% hold chance</h3>
+			<h3 id={`wild-holder-${holder.species}`}><a href={pokemonUrl(holder.species)}>{holderName(holder.species)}</a> · {holder.chance}% de chance</h3>
 			{holder.locations.length > 10 && <div class="table-filter" data-table={`wild-locations-${holder.species}`}>
-				<input type="search" placeholder="Filter locations or encounter methods…" aria-label={`Filter ${holderName(holder.species)} locations or encounter methods`} />
+				<input type="search" placeholder="Filtrar locais ou métodos de encontro…" aria-label={`Filtrar locais ou métodos de encontro de ${holderName(holder.species)}`} />
 				<span class="filter-count" aria-live="polite"></span>
 			</div>}
-			<table id={`wild-locations-${holder.species}`} class="compact"><caption class="sr-only">Where to find {holderName(holder.species)} holding {i.name}</caption>
-				<thead><tr><th>Location</th><th>Method / time / condition</th><th>Level</th><th>Encounter chance</th></tr></thead>
+			<table id={`wild-locations-${holder.species}`} class="compact"><caption class="sr-only">Onde encontrar {holderName(holder.species)} segurando {i.name}</caption>
+				<thead><tr><th>Local</th><th>Método / horário / condição</th><th>Nível</th><th>Chance de encontro</th></tr></thead>
 				<tbody>{holder.locations.map((location) => <tr>
 					<td><a href={areaUrl(location.area)}>{areaBySlug.get(location.area)?.name ?? location.place}</a>{location.place !== areaBySlug.get(location.area)?.name && <span class="small muted"> · {location.place}</span>}</td>
 					<td><EncounterHints text={location.method} /></td><td>{location.level}</td><td>{encounterChance(location)}</td>
@@ -109,20 +109,20 @@ const priceLine = i.price ? (sold ? ` · buy for ${money(i.price)}, sells for ${
 		</>)}
 	</>}
 	{forms.length > 0 && <>
-		<h2 id="forms">Held-item transformation</h2>
+		<h2 id="forms">Transformação por item segurado</h2>
 		<FormChanges entries={forms} />
 	</>}
 	{i.neededBy.length > 0 && <>
-		<h2 id="needed-by">Used or asked for in</h2>
-		<p>Someone in these places asks for this item or takes it: {i.neededBy.map((n, k) => <>{k > 0 && ', '}{n.area ? <a href={areaUrl(n.area)}>{n.place}</a> : n.place}</>)}.</p>
+		<h2 id="needed-by">Usado ou pedido em</h2>
+		<p>Alguém nestes locais pede este item ou o recolhe: {i.neededBy.map((n, k) => <>{k > 0 && ', '}{n.area ? <a href={areaUrl(n.area)}>{n.place}</a> : n.place}</>)}.</p>
 	</>}
 	<ItemReferenceNotes item={i} />
-	{(i.evolutionUses.length > 0 || i.tutorUses.length > 0 || i.trainerUses.length > 0) && <><h2 id="related-uses">Other uses</h2>
-	{i.evolutionUses.length > 0 && <><h3>Evolution requirements</h3><ul>{i.evolutionUses.map(e => <li><a href={pokemonUrl(e.speciesId)}>{speciesById.get(e.speciesId)?.name}</a> → <a href={pokemonUrl(e.resultId)}>{speciesById.get(e.resultId)?.name}</a>: {e.how}{e.never && <> · <strong>Unavailable:</strong> {e.blocked ?? 'This evolution method is not supported in the game.'}</>}</li>)}</ul></>}
-	{i.tutorUses.length > 0 && <><h3>Move tutor payments</h3><ul>{i.tutorUses.map(t => <li><a href={moveUrl(moveById.get(t.moveId))}>{moveById.get(t.moveId)?.name}</a> · {tutorCost(t.cost)} · {t.places.map((p,k) => <>{k>0 && ', '}{p.area ? <a href={areaUrl(p.area)}>{p.place}</a> : p.place}</>)}</li>)}</ul></>}
-	{i.trainerUses.length > 0 && <details><summary>Held by trainers’ Pokémon ({i.trainerUses.length} teams)</summary><p class="small">A trainer's held item is not necessarily obtainable. Check the battle location and story conditions on their team page.</p><ul>{i.trainerUses.map(id => {const t=trainerById.get(id);return <li><a href={trainerTeamUrl(id)}>{t ? `${t.cls} ${t.name}` : `Trainer ${id}`}</a></li>;})}</ul></details>}
+	{(i.evolutionUses.length > 0 || i.tutorUses.length > 0 || i.trainerUses.length > 0) && <><h2 id="related-uses">Outros usos</h2>
+	{i.evolutionUses.length > 0 && <><h3>Requisitos de evolução</h3><ul>{i.evolutionUses.map(e => <li><a href={pokemonUrl(e.speciesId)}>{speciesById.get(e.speciesId)?.name}</a> → <a href={pokemonUrl(e.resultId)}>{speciesById.get(e.resultId)?.name}</a>: {e.how}{e.never && <> · <strong>Indisponível:</strong> {e.blocked ?? 'Este método de evolução não é suportado neste jogo.'}</>}</li>)}</ul></>}
+	{i.tutorUses.length > 0 && <><h3>Pagamentos de tutores de golpes</h3><ul>{i.tutorUses.map(t => <li><a href={moveUrl(moveById.get(t.moveId))}>{moveById.get(t.moveId)?.name}</a> · {tutorCost(t.cost)} · {t.places.map((p,k) => <>{k>0 && ', '}{p.area ? <a href={areaUrl(p.area)}>{p.place}</a> : p.place}</>)}</li>)}</ul></>}
+	{i.trainerUses.length > 0 && <details><summary>Segurado por Pokémon de treinadores ({i.trainerUses.length} equipes)</summary><p class="small">Um item segurado por um treinador não é necessariamente obtível. Verifique o local da batalha e as condições de história na página da equipe.</p><ul>{i.trainerUses.map(id => {const t=trainerById.get(id);return <li><a href={trainerTeamUrl(id)}>{t ? `${t.cls} ${t.name}` : `Treinador ${id}`}</a></li>;})}</ul></details>}
 	</>}
-  {tm && <><h2 id="compatible-pokemon">Compatible Pokémon ({compatible.length})</h2><p>Check each Pokémon’s availability before planning your team. Forms are listed separately; Mew can learn every TM and HM.</p><div class="table-filter" data-table="compatible-table"><input type="search" placeholder="Search compatible Pokémon…" aria-label="Search compatible Pokémon" /><select data-key="availability" aria-label="Compatible Pokémon availability"><option value="">All availability</option><option value="documented">Where to get it</option><option value="battle">Battle only</option><option value="unavailable">NOT AVAILABLE IN GAME</option><option value="unknown">No known way to get it</option></select><span class="filter-count" aria-live="polite"></span></div><PokemonReferenceTable id="compatible-table" rows={compatible} label="Compatibility" caption={`Pokémon compatible with ${i.name}`} /><p><a href={url('/tms/')}>← All TMs and HMs</a></p></>}
+  {tm && <><h2 id="compatible-pokemon">Pokémon compatíveis ({compatible.length})</h2><p>Verifique a disponibilidade de cada Pokémon antes de montar seu time. Formas são listadas separadamente; Mew pode aprender todas as TMs e HMs.</p><div class="table-filter" data-table="compatible-table"><input type="search" placeholder="Buscar Pokémon compatíveis…" aria-label="Buscar Pokémon compatíveis" /><select data-key="availability" aria-label="Disponibilidade dos Pokémon compatíveis"><option value="">Todas as disponibilidades</option><option value="documented">Onde capturar</option><option value="battle">Apenas em batalha</option><option value="unavailable">INDISPONÍVEL NO JOGO</option><option value="unknown">Sem forma conhecida de obter</option></select><span class="filter-count" aria-live="polite"></span></div><PokemonReferenceTable id="compatible-table" rows={compatible} label="Compatibilidade" caption={`Pokémon compatíveis com ${i.name}`} /><p><a href={url('/tms/')}>← Todas as TMs e HMs</a></p></>}
 
-	<p><a href={url('/items/')}>← All items</a></p>
+	<p><a href={url('/items/')}>← Todos os itens</a></p>
 </StarlightPage>

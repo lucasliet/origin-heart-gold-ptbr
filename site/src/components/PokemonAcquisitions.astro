@@ -1,19 +1,19 @@
 ---
 import { areaUrl, speciesById, url, type PokemonAcquisition } from '../lib/data';
 const { sources } = Astro.props as { sources: PokemonAcquisition[] };
-const labels = { gift: 'Gift', egg: 'Gift Egg', trade: 'Trade', loan: 'Loan', 'loan-return': 'Loan return', starter: 'Starter choice', prize: 'Prize', static: 'Scripted encounter' };
+const labels = { gift: 'Presente', egg: 'Ovo de presente', trade: 'Troca', loan: 'Empréstimo', 'loan-return': 'Devolução de empréstimo', starter: 'Escolha de inicial', prize: 'Prêmio', static: 'Encontro fixo' };
 ---
 <ul class="pokemon-acquisitions">
 	{sources.map(source => {
 		const offer = source.offer == null ? null : speciesById.get(source.offer);
-		const starterRequirement = source.conditions.match(/^(.+? starter only\.)\s*(.*)$/);
+		const starterRequirement = source.conditions.match(/^(.+? starter only\.|Apenas inicial .+?\.)\s*(.*)$/);
 		const details = starterRequirement ? starterRequirement[2] : source.conditions;
 		return <li>
-			<strong>{labels[source.kind]}</strong>{source.level != null && ` (Lv. ${source.level})`}: <a href={areaUrl(source.area)}>{source.place}</a>.
-			{offer && <> Give <a href={url(`/pokemon/${offer.slug}/`)}>{offer.name}</a> in exchange.</>}
-			{starterRequirement && <p><strong>Requires: {starterRequirement[1]}</strong></p>}
+			<strong>{labels[source.kind]}</strong>{source.level != null && ` (Nv. ${source.level})`}: <a href={areaUrl(source.area)}>{source.place}</a>.
+			{offer && <> Entregue <a href={url(`/pokemon/${offer.slug}/`)}>{offer.name}</a> em troca.</>}
+			{starterRequirement && <p><strong>Exige: {starterRequirement[1]}</strong></p>}
 			<p>{details}
-			{source.quests.map(quest => <> <a href={url(quest.href)} aria-label={`Guide: ${quest.title}`}>Quest guide</a>.</>)}
+			{source.quests.map(quest => <> <a href={url(quest.href)} aria-label={`Guia: ${quest.title}`}>Guia da missão</a>.</>)}
 			</p>
 		</li>;
 	})}

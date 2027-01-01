@@ -1,75 +1,75 @@
 id = "ch29-hq-rounds-2-and-3"
 order = 29
-title = "Chapter 29: League HQ Rounds 2 and 3"
-summary = "Seafoam Islands and Kyogre, then Violet City's stolen Jade Orb, the Forest of Time, the legendary tracks in Johto and the sick Miltank at MooMoo Farm."
+title = "Capítulo 29: 2ª e 3ª Rodadas do Quartel-General da Liga"
+summary = "Seafoam Islands e Kyogre, depois a Jade Orb roubada de Violet City, a Floresta do Tempo, os rastros lendários em Johto e as Miltank doentes em MooMoo Farm."
 kind = "story"
-hidden_items = ["Pewter City", "Cerulean City", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Violet City", "New Bark Town", "Cherrygrove City", "Ilex Forest", "Route 39"]
+hidden_items = ["Pewter City", "Cerulean City", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Violet City", "New Bark Town", "Cherrygrove City", "Ilex Forest", "Rota 39"]
 intro = """
-Report round 1 to the Trainer Affairs desk and it hands out **round 2**, then **round 3**. Round 2 stays in Kanto: a museum exhibition in Pewter City and the water ballet at the Cerulean Gym, which leads to the Seafoam Islands. Round 3 sends you all over Johto: the Jade Orb in Violet City, legendary tracks near New Bark Town and Cherrygrove City, people in black in Ilex Forest and ghostly rumours at MooMoo Farm.
+Relate a 1ª rodada à mesa de Assuntos de Treinadores e ela passa a **2ª rodada**, depois a **3ª rodada**. A 2ª rodada continua em Kanto: uma exposição de museu em Pewter City e o balé aquático no Ginásio de Cerulean, que leva às Seafoam Islands. A 3ª rodada manda você por toda Johto: a Jade Orb em Violet City, rastros lendários perto de New Bark Town e Cherrygrove City, pessoas de preto em Ilex Forest e boatos fantasmagóricos em MooMoo Farm.
 
-**Main quest in this chapter:** finish every lead of round 2, report, then finish every lead of round 3 and report again.
+**Missão principal neste capítulo:** concluir todas as pistas da 2ª rodada, reportar, depois concluir todas as pistas da 3ª rodada e reportar novamente.
 
-**Temporary effects to know about:** taking the round-3 order makes the MooMoo Farm Miltank fall sick (the Sunflora old lady stops talking until you cure them), and while the golden trophy is missing in Violet City the runner will not do his Rapidash request. **If you want the romance route, do the Goldenrod love reading before the Dream World** (Chapter 20).
+**Efeitos temporários importantes:** aceitar a ordem da 3ª rodada faz as Miltank da MooMoo Farm adoecerem (a senhora dos Sunflora para de conversar até você curá-las), e enquanto o troféu dourado estiver sumido em Violet City o corredor não atende ao pedido do Rapidash dele. **Se quiser a rota do romance, faça a leitura amorosa em Goldenrod antes do Dream World** (Capítulo 20).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Round 2: Pewter Museum and the Cerulean Gym.** The desk sends you to suspicious people at the **Pewter Museum** exhibition and to strangers at the **Cerulean Gym** water ballet. At the Gym, Archie steals Misty's **Blue Orb** and sends it to the Seafoam Islands. In the deep chamber at the Seafoam Islands, Misty joins you for a **Multi Battle** against two Grunts (Lv. 63-65). Then Lawrence has Moltres melt the ice and **Articuno is taken**: a second Multi Battle against Executive Lawrence (Lv. 87-90) and a Grunt. Archie summons **Kyogre** with the Blue Orb and escapes with it. **This closes for good:** the Articuno battle and its TM14 Blizzard (Chapter 10); Articuno itself returns after Lance's visit (Chapter 33). The melted ice walls come back, so melt them yourself to reach the Blue Orb pedestal at the north end.
+**2ª rodada: Museu de Pewter e o Ginásio de Cerulean.** A mesa manda você atrás de pessoas suspeitas na exposição do **Museu de Pewter** e de estranhos no balé aquático do **Ginásio de Cerulean**. No Ginásio, Archie rouba a **Blue Orb** de Misty e a envia para as Seafoam Islands. Na câmara profunda das Seafoam Islands, Misty se junta a você para uma **Batalha Múltipla** contra dois Recrutas (Nv. 63-65). Então Lawrence faz Moltres derreter o gelo e **Articuno é levado**: uma segunda Batalha Múltipla contra o Executivo Lawrence (Nv. 87-90) e um Recruta. Archie invoca **Kyogre** com a Blue Orb e foge com ela. **Isso encerra para sempre:** a batalha de Articuno e sua TM14 Blizzard (Capítulo 10); o próprio Articuno retorna após a visita de Lance (Capítulo 33). As paredes de gelo derretidas voltam, então derreta você mesmo para alcançar o pedestal da Blue Orb na ponta norte.
 """
 unlocks = ["q-0129"]
 closes = ["q-0128"]
-evidence = "guide/05 q-0129 (script file 195: script 12 step trigger while var 0x408c = 14; the Cerulean Gym scene sets 14, file 758 @6356-@6372; @957 hides Articuno before the second Multi Battle; script 14 L2410-L2889, flag 2288; the scene ends with 0x408c = 15), guide/05 q-0128 (Articuno hidden for good at this scene, handoff from agent 2). The Pewter Museum exhibition has no quest of its own (guide/07 q-0192 round table; questions file)."
+evidence = "guide/05 q-0129 (arquivo de script 195: gatilho de passo script 12 enquanto var 0x408c = 14; a cena do Ginásio de Cerulean define 14, arquivo 758 @6356-@6372; @957 oculta Articuno antes da segunda Batalha Múltipla; script 14 L2410-L2889, flag 2288; a cena termina com 0x408c = 15), guide/05 q-0128 (Articuno ocultado para sempre nesta cena, handoff do agente 2). A exposição do Museu de Pewter não tem missão própria (tabela de rodadas de guide/07 q-0192; arquivo de perguntas)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Round 3: the Violet Gym and the Jade Orb.** Talk to Falkner in the Violet Gym: a guard reports that the marathon runner's golden trophy was stolen. The runner's house is at the south end of town; a scene plays there and word arrives that former Leader Verdell has taken something from the Gym. Back in the Gym, Falkner tells you the **Jade Orb** is gone. That counts as the Violet lead.
+**3ª rodada: o Ginásio de Violet e a Jade Orb.** Fale com Falkner no Ginásio de Violet: um guarda relata que o troféu dourado do maratonista foi roubado. A casa do corredor fica na ponta sul da cidade; uma cena acontece lá e chega a notícia de que o antigo Líder Verdell levou algo do Ginásio. De volta ao Ginásio, Falkner diz que a **Jade Orb** sumiu. Isso conta como a pista de Violet.
 """
 unlocks = ["q-0215"]
-evidence = "guide/08 q-0215 (round 3; Violet Gym, the runner's house, Falkner), script of the Violet Gym; guide/07 q-0192 (round 3 order, file 31 script 29 @4654 SetVar 0x40a2 = 17)."
+evidence = "guide/08 q-0215 (3ª rodada; Ginásio de Violet, casa do corredor, Falkner), script do Ginásio de Violet; guide/07 q-0192 (ordem da 3ª rodada, arquivo 31 script 29 @4654 SetVar 0x40a2 = 17)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Round 3: legendary tracks at New Bark Town and Cherrygrove City.** Ask Gold and Crystal. In New Bark Town you and Gold fight Cassidy and Butch in a Multi Battle before **Raikou** picks Gold as its Trainer; in Cherrygrove, **Suicune** picks Crystal after her duel with Eusine. These scenes have no quest of their own.
+**3ª rodada: rastros lendários em New Bark Town e Cherrygrove City.** Pergunte a Gold e Crystal. Em New Bark Town você e Gold enfrentam Cassidy e Butch em uma Batalha Múltipla antes de **Raikou** escolher Gold como Treinador; em Cherrygrove, **Suicune** escolhe Crystal depois do duelo dela com Eusine. Essas cenas não têm missão própria.
 """
-evidence = "guide/07 q-0192 Notes (New Bark scene: Multi Battle against Cassidy and Butch, Raikou picks Gold, file 839, flag 2292; Cherrygrove: Suicune picks Crystal, file 847, flag 2294)."
+evidence = "Observações de guide/07 q-0192 (cena de New Bark: Batalha Múltipla contra Cassidy e Butch, Raikou escolhe Gold, arquivo 839, flag 2292; Cherrygrove: Suicune escolhe Crystal, arquivo 847, flag 2294)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Round 3: Ilex Forest and the Forest of Time.** The old ranger by the path into the Forest of Time now plays the scene: a boy, **Sammy**, falls out of the past and the injured **Celebi** needs 10 Fresh Water, 10 Sitrus Berries and a lead Pokémon that can make light (Staryu, Starmie, Chinchou, Lanturn, Ampharos, Volbeat or Clamperl). Heal Celebi, hold off two Grunts and follow the five-exit route through the forest (top-middle, top-middle, top-right, top-left, top-middle). At the end Executive Marauder (Lv. 89-90) attacks twice. The reward is a Leaf Stone, a Max Elixir and a PP Max. Afterwards the shrine at the north end of the forest lets you receive **Shaymin** (Gracidea and a Leafeon lead, between 8:00 and 19:59) and then **Celebi** (Shaymin lead, between 20:00 and 7:59).
+**3ª rodada: Ilex Forest e a Floresta do Tempo.** A velha guarda perto do caminho para a Floresta do Tempo agora toca a cena: um garoto, **Sammy**, cai do passado e o **Celebi** ferido precisa de 10 Fresh Water, 10 Sitrus Berries e um Pokémon na liderança capaz de fazer luz (Staryu, Starmie, Chinchou, Lanturn, Ampharos, Volbeat ou Clamperl). Cure Celebi, segure dois Recrutas e siga a rota de cinco saídas pela floresta (centro superior, centro superior, direita superior, esquerda superior, centro superior). No final o Executivo Marauder (Nv. 89-90) ataca duas vezes. A recompensa é uma Leaf Stone, um Max Elixir e um PP Max. Depois disso o santuário na ponta norte da floresta permite receber **Shaymin** (Gracidea e um Leafeon na liderança, entre 8h00 e 19h59) e depois **Celebi** (Shaymin na liderança, entre 20h00 e 7h59).
 """
 unlocks = ["q-0245", "q-0365", "q-0246"]
-evidence = "guide/09 q-0245 (round 3; 'before it she only tells the Celebi legend'), q-0365 (the five-exit route; the last exit loops back while you fetch the medicine and from Bugsy's Honey until the Sammy chapter starts), q-0246 (after the Sammy chapter; Gracidea from the Cinnabar lab; one Shaymin and one Celebi per game)."
+evidence = "guide/09 q-0245 (3ª rodada; 'antes disso ela só conta a lenda de Celebi'), q-0365 (a rota de cinco saídas; a última saída volta em ciclo enquanto você busca o remédio e desde o Honey de Bugsy até o capítulo de Sammy começar), q-0246 (após o capítulo de Sammy; Gracidea do laboratório de Cinnabar; um Shaymin e um Celebi por jogo)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Round 3: MooMoo Farm.** The round-3 order made the Miltank sick: the farmer now asks for help. Say Yes, go into the west stable room and walk to the back wall. Will and Karen open a rift and you are pulled into the **Dream World** (partner choice, a Double Battle against Will and Karen, then the way back). Talk to the farmer again afterwards: he gives you one Moomoo Milk, and the farm is back to normal for good. Report round 3 to the desk when all four leads are done.
+**3ª rodada: MooMoo Farm.** A ordem da 3ª rodada deixou as Miltank doentes: o fazendeiro agora pede ajuda. Diga Sim, entre na sala oeste do estábulo e caminhe até a parede do fundo. Will e Karen abrem uma fenda e você é puxado para o **Dream World** (escolha do par, uma Batalha em Dupla contra Will e Karen e o caminho de volta). Fale com o fazendeiro de novo depois: ele dá uma Moomoo Milk, e a fazenda volta ao normal para sempre. Relate a 3ª rodada à mesa quando todas as quatro pistas estiverem concluídas.
 """
 unlocks = ["q-0298"]
 closes = ["q-0266"]
-evidence = "guide/10 q-0298 (round 3; the order makes the Miltank sick: file 31 @4654-@4666 ClearFlag 744 (Miltank healthy), set again by the Dream World cure, file 898 @2329; emulator, CN and EN: Miltank healthy and the farmer only greets until the order). The Dream World and the romance partner choice: guide/09 romance route entry. Closes q-0266: the love reading (and the romance route) must be done before this step; the fortune-teller stops offering it once you have fought Will and Karen in the Dream World (guide/09 q-0266 step 1)."
+evidence = "guide/10 q-0298 (3ª rodada; a ordem deixa as Miltank doentes: arquivo 31 @4654-@4666 ClearFlag 744 (Miltank saudáveis), marcada de novo pela cura do Dream World, arquivo 898 @2329; emulador, CN e EN: Miltank saudáveis e o fazendeiro só cumprimenta até a ordem). O Dream World e a escolha de par de romance: guia da rota do romance em guide/09. Fecha q-0266: a leitura amorosa (e a rota do romance) precisa ser feita antes desta etapa; a cartomante para de oferecê-la quando você já enfrentou Will e Karen no Dream World (guide/09 q-0266 etapa 1)."
 
 [[quests]]
 id = "q-0129"
-available_note = "The Kyogre catch itself comes after the final Hall of Fame (postgame). Melt the ice walls yourself (Magcargo or Moltres in the lead) to reach the pedestal."
-level_note = "Executive Lawrence's team is Lv. 87-90."
+available_note = "A captura de Kyogre em si acontece após o Hall da Fama final (pós-jogo). Derreta as paredes de gelo você mesmo (Magcargo ou Moltres na liderança) para alcançar o pedestal."
+level_note = "A equipe do Executivo Lawrence é Nv. 87-90."
 
 [[quests]]
 id = "q-0215"
 
 [[quests]]
 id = "q-0245"
-available_note = "Needs 10 Fresh Water and a lead Pokémon that can make light. The Sitrus Berries are never checked."
-level_note = "Executive Marauder's team is Lv. 89-90."
+available_note = "Exige 10 Fresh Water e um Pokémon na liderança capaz de fazer luz. As Sitrus Berries nunca são verificadas."
+level_note = "A equipe do Executivo Marauder é Nv. 89-90."
 
 [[quests]]
 id = "q-0365"
@@ -77,9 +77,9 @@ id = "q-0365"
 [[quests]]
 id = "q-0246"
 needs = ["q-0245"]
-available_note = "One Shaymin and one Celebi per game. Needs the Gracidea (an item ball in the Cinnabar lab) and a Leafeon, then a Shaymin lead for Celebi."
-level_note = "Shaymin and Celebi are Lv. 90 gifts."
+available_note = "Um Shaymin e um Celebi por jogo. Exige a Gracidea (uma Poké Ball de item no laboratório de Cinnabar) e um Leafeon, depois Shaymin na liderança para Celebi."
+level_note = "Shaymin e Celebi são presentes Nv. 90."
 
 [[quests]]
 id = "q-0298"
-available_note = "Only after the round-3 order. Do the Goldenrod love reading first if you want the romance route."
+available_note = "Apenas após a ordem da 3ª rodada. Faça a leitura amorosa de Goldenrod primeiro se quiser a rota do romance."

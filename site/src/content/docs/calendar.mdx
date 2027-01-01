@@ -1,25 +1,25 @@
 ---
-title: Calendar encounters
-description: Where and when to catch the annual calendar Pokémon in Origin HeartGold v4.0.3.
+title: Encontros de calendário
+description: Onde e quando capturar os Pokémon sazonais de calendário anual em Origin HeartGold v4.0.3.
 ---
 
 import CalendarEncounters from '../../components/CalendarEncounters.astro';
 import { calendarEncounters } from '../../lib/verified-mechanics';
 
-These Pokémon appear in land encounters on the same **annual dates** each year. Look in the exact location listed below; they do not replace Surf or fishing encounters.
+Estes Pokémon aparecem em encontros na grama/terra nas mesmas **datas anuais** todos os anos. Procure exatamente no local listado abaixo; eles não substituem encontros de Surf nem de pesca.
 
-Their chance is normally **1% of land encounters**, not 1% per step. They can also appear as visible Pokémon nearby.
+A chance normal é de **1% por encontro em terra**, não 1% por passo. Eles também podem surgir como Pokémon visíveis no mapa por perto.
 
-**Leave and re-enter the area after the date changes.** The game reads the date when you enter, so staying there across midnight keeps the old day’s encounters.
+**Saia e entre novamente na área após a mudança de data.** O jogo lê a data no momento em que você entra no mapa; permanecer no local durante a virada da meia-noite mantém os encontros do dia anterior.
 
-**Morning:** 04:00–09:59. **Day:** 10:00–19:59. **Night:** 20:00–03:59. The month and day must still match: July 18’s night window does not extend into July 19.
+**Manhã:** 04:00 a 09:59. **Dia:** 10:00 a 19:59. **Noite:** 20:00 a 03:59. O mês e o dia ainda precisam coincidir: a janela da noite de 18 de julho não se estende para a madrugada de 19 de julho.
 
 <CalendarEncounters entries={calendarEncounters} />
 
-## Entries that need care
+## Entradas que exigem atenção
 
-**Diancie:** appears as normal Diancie, not Mega Diancie.
+**Diancie:** aparece como Diancie normal, não Mega Diancie.
 
-**Volcanion:** cannot be found in this version. Its calendar entry points to Lake of Rage, which has no land encounters.
+**Volcanion:** não pode ser encontrado nesta versão. O registro de calendário dele aponta para Lake of Rage, que não tem encontros terrestres.
 
-These entries are separate from the [Wednesday Lake of Rage events](../guide/ch30-hq-round-4/#lake-of-rage-when-the-calm-day-happens-continues-lake-of-rage-blackthorn-city-and-beyonds-lake-trio-and-calm-day-visitors) and from [visible encounters and shiny retention](../mechanics/#visible-encounters-and-shinies).
+Esses encontros são separados dos [eventos de quarta-feira em Lake of Rage](../guide/ch30-hq-round-4/#lake-of-rage-quando-o-dia-calmo-acontece) e das regras de [encontros visíveis e retenção de shinies](../mechanics/#encontros-visíveis-e-shinies).

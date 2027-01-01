@@ -59,6 +59,11 @@ class ChapterFiles(unittest.TestCase):
         errs = chapters.validate(tiny(), {'q-0001', 'q-0002'}, missable_ids={'q-0002'})
         self.assertEqual(len([e for e in errs if 'missable' in e]), 2)
 
+    def test_short_label_supports_portuguese_and_english_chapters(self):
+        self.assertEqual(chapters.short_label({'kind': 'story', 'title': 'Capítulo 1: A Primeira Insígnia'}), '1. A Primeira Insígnia')
+        self.assertEqual(chapters.short_label({'kind': 'story', 'title': 'Chapter 1: A'}), '1. A')
+        self.assertEqual(chapters.short_label({'kind': 'postgame', 'title': 'Capítulo 33: Pós-jogo'}), 'Capítulo 33: Pós-jogo')
+
 
 class Relink(unittest.TestCase):
     legacy = {'old-page': {'default': 'ch01-a', 'anchors': {'quest-one': 'ch02-b'}}}

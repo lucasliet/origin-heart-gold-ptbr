@@ -1,502 +1,502 @@
-# Battle Frontier, Cianwood City and Mahogany Town
+# Battle Frontier, Cianwood City e Mahogany Town
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Route 40: the Rhydon that can Surf (→ 2 Heavy Balls)](#route-40-the-rhydon-that-can-surf--2-heavy-balls)
-- [Cianwood Pharmacy: getting the Secret Potion (continues Radio Tower, Ecruteak City and Olivine City's "Olivine Lighthouse: medicine for Amphy")](#cianwood-pharmacy-getting-the-secret-potion-continues-radio-tower-ecruteak-city-and-olivine-citys-olivine-lighthouse-medicine-for-amphy)
-- [Route 41 → Cianwood City: the Whirl Islands Challenge (quiz and battle on four islands)](#route-41--cianwood-city-the-whirl-islands-challenge-quiz-and-battle-on-four-islands)
-- [Cianwood City: Eusine, Suicune and Goh (optional; before the Route 42 story)](#cianwood-city-eusine-suicune-and-goh-optional-before-the-route-42-story)
-- [Cianwood City: Ace Trainer Hans unlocks Close Combat](#cianwood-city-ace-trainer-hans-unlocks-close-combat)
-- [Cianwood City: a Lure Ball for the Corsola girl (→ Max Elixir)](#cianwood-city-a-lure-ball-for-the-corsola-girl--max-elixir)
-- [Cianwood Gym is closed: find Chuck in Cianwood Cave (story)](#cianwood-gym-is-closed-find-chuck-in-cianwood-cave-story)
-- [Cianwood Gym: the winch and Chuck's Fighting-type Double Battle (the Storm Badge)](#cianwood-gym-the-winch-and-chucks-fighting-type-double-battle-the-storm-badge)
-- [Cianwood City houses: Happiny, Gligar, and the Eevee brothers](#cianwood-city-houses-happiny-gligar-and-the-eevee-brothers)
-- [Cianwood City: small extras](#cianwood-city-small-extras)
-- [Route 40 / Route 41: small extras](#route-40--route-41-small-extras)
-- [Battle Tower partner room: teaming up with Yellow or Misty (continuation of Ilex Forest and Goldenrod City's romance entry; in practice unavailable)](#battle-tower-partner-room-teaming-up-with-yellow-or-misty-continuation-of-ilex-forest-and-goldenrod-citys-romance-entry-in-practice-unavailable)
-- [Battle Frontier: small extras](#battle-frontier-small-extras)
-- [Route 42: small extras](#route-42-small-extras)
-- [Mt. Mortar: the runaway Hitmontop and the Hiker's map (→ HM08 Rock Climb)](#mt-mortar-the-runaway-hitmontop-and-the-hikers-map--hm08-rock-climb)
-- [Mt. Mortar: the five-member expedition (the way to the altar; needed in the final chapter)](#mt-mortar-the-five-member-expedition-the-way-to-the-altar-needed-in-the-final-chapter)
-- [Boot Camp Ruins: the Team Rocket PC password (story; Mahogany Rocket base chapter)](#boot-camp-ruins-the-team-rocket-pc-password-story-mahogany-rocket-base-chapter)
-- [Mahogany Town → Team Rocket HQ: the radio-wave investigation (story; where to go next)](#mahogany-town--team-rocket-hq-the-radio-wave-investigation-story-where-to-go-next)
-- [Mahogany Gym: Pryce's no-weather Double Battle (the Glacier Badge)](#mahogany-gym-pryces-no-weather-double-battle-the-glacier-badge)
-- [Mahogany Town: the Girafarig meditator (→ Shell Bell)](#mahogany-town-the-girafarig-meditator--shell-bell)
-- [Mahogany Pokémon Center: Durin Berries for the Ice Path (→ 15 Durin Berries)](#mahogany-pokémon-center-durin-berries-for-the-ice-path--15-durin-berries)
-- [Mahogany Town: small extras](#mahogany-town-small-extras)
-- [Whirl Islands: catch Lugia (after the final Hall of Fame)](#whirl-islands-catch-lugia-after-the-final-hall-of-fame)
-- [Frontier Access: the damaged stone and Jirachi (after the final Hall of Fame)](#frontier-access-the-damaged-stone-and-jirachi-after-the-final-hall-of-fame)
-- [Frontier Access Pokémon Center: the psychic's memory battles (after the final Hall of Fame)](#frontier-access-pokémon-center-the-psychics-memory-battles-after-the-final-hall-of-fame)
+- [Rota 40: o Rhydon que sabe Surf (→ 2 Heavy Balls)](#rota-40-o-rhydon-que-sabe-surf--2-heavy-balls)
+- [Farmácia de Cianwood: conseguindo a Secret Potion (continua "Farol de Olivine: remédio para Amphy" de Torre de Rádio, Ecruteak City e Olivine City)](#farmácia-de-cianwood-conseguindo-a-secret-potion-continua-farol-de-olivine-remédio-para-amphy-de-torre-de-rádio-ecruteak-city-e-olivine-city)
+- [Rota 41 → Cianwood City: o Desafio das Whirl Islands (quiz e batalha em quatro ilhas)](#rota-41--cianwood-city-o-desafio-das-whirl-islands-quiz-e-batalha-em-quatro-ilhas)
+- [Cianwood City: Eusine, Suicune e Goh (opcional; antes da história da Rota 42)](#cianwood-city-eusine-suicune-e-goh-opcional-antes-da-história-da-rota-42)
+- [Cianwood City: Ace Trainer Hans libera Close Combat](#cianwood-city-ace-trainer-hans-libera-close-combat)
+- [Cianwood City: uma Lure Ball para a garota do Corsola (→ Max Elixir)](#cianwood-city-uma-lure-ball-para-a-garota-do-corsola--max-elixir)
+- [Ginásio de Cianwood fechado: encontre Chuck na Cianwood Cave (história)](#ginásio-de-cianwood-fechado-encontre-chuck-na-cianwood-cave-história)
+- [Ginásio de Cianwood: o guincho e a Batalha em Dupla tipo Lutador de Chuck (a Insígnia da Tempestade)](#ginásio-de-cianwood-o-guincho-e-a-batalha-em-dupla-tipo-lutador-de-chuck-a-insígnia-da-tempestade)
+- [Casas de Cianwood: Happiny, Gligar e os irmãos Eevee](#casas-de-cianwood-happiny-gligar-e-os-irmãos-eevee)
+- [Cianwood City: pequenos extras](#cianwood-city-pequenos-extras)
+- [Rota 40 / Rota 41: pequenos extras](#rota-40--rota-41-pequenos-extras)
+- [Sala de parceiros da Battle Tower: fazendo dupla com Yellow ou Misty (continuação do guia de romance de Ilex Forest e Goldenrod City; na prática indisponível)](#sala-de-parceiros-da-battle-tower-fazendo-dupla-com-yellow-ou-misty-continuação-do-guia-de-romance-de-ilex-forest-e-goldenrod-city-na-prática-indisponível)
+- [Battle Frontier: pequenos extras](#battle-frontier-pequenos-extras)
+- [Rota 42: pequenos extras](#rota-42-pequenos-extras)
+- [Mt. Mortar: o Hitmontop fujão e o mapa do Hiker (→ HM08 Rock Climb)](#mt-mortar-o-hitmontop-fujão-e-o-mapa-do-hiker--hm08-rock-climb)
+- [Mt. Mortar: a expedição de cinco membros (o caminho até o altar; necessária no capítulo final)](#mt-mortar-a-expedição-de-cinco-membros-o-caminho-até-o-altar-necessária-no-capítulo-final)
+- [Boot Camp Ruins: a senha do PC da Equipe Rocket (história; capítulo da base Rocket de Mahogany)](#boot-camp-ruins-a-senha-do-pc-da-equipe-rocket-história-capítulo-da-base-rocket-de-mahogany)
+- [Mahogany Town → Team Rocket HQ: a investigação das ondas de rádio (história; para onde ir depois)](#mahogany-town--team-rocket-hq-a-investigação-das-ondas-de-rádio-história-para-onde-ir-depois)
+- [Ginásio de Mahogany: a Batalha em Dupla sem clima de Pryce (a Insígnia da Geleira)](#ginásio-de-mahogany-a-batalha-em-dupla-sem-clima-de-pryce-a-insígnia-da-geleira)
+- [Mahogany Town: o meditador do Girafarig (→ Shell Bell)](#mahogany-town-o-meditador-do-girafarig--shell-bell)
+- [Centro Pokémon de Mahogany: Durin Berries para a Ice Path (→ 15 Durin Berries)](#centro-pokémon-de-mahogany-durin-berries-para-a-ice-path--15-durin-berries)
+- [Mahogany Town: pequenos extras](#mahogany-town-pequenos-extras)
+- [Whirl Islands: capture Lugia (após o Hall da Fama final)](#whirl-islands-capture-lugia-após-o-hall-da-fama-final)
+- [Frontier Access: a pedra danificada e Jirachi (após o Hall da Fama final)](#frontier-access-a-pedra-danificada-e-jirachi-após-o-hall-da-fama-final)
+- [Centro Pokémon de Frontier Access: as batalhas de memória do médium (após o Hall da Fama final)](#centro-pokémon-de-frontier-access-as-batalhas-de-memória-do-médium-após-o-hall-da-fama-final)
 
-## Route 40: the Rhydon that can Surf (→ 2 Heavy Balls)
+## Rota 40: o Rhydon que sabe Surf (→ 2 Heavy Balls)
 <!-- quest: kind=side; id=q-0307 -->
 
-**Where:** a girl a few steps south-east of the Battle Frontier gatehouse door, at the north end of Route 40. The Rhydon and the lifeguard are out on the water side by side, about 25 steps further south. You need **Surf**.
+**Onde:** uma garota alguns passos a sudeste da porta do portão da Battle Frontier, na extremidade norte da Rota 40. O Rhydon e o salva-vidas estão na água lado a lado, cerca de 25 passos mais ao sul. Você precisa de **Surf**.
 
-**How it works:**
-1. Talk to the girl: she wants a Rhydon that can Surf. Pick **"OK, I'll catch it for you"** ("Figure it out yourself" does nothing; ask again).
-2. Surf to the Rhydon and answer **Yes** to "Try to catch it?". You battle it like a Trainer's Pokémon: **Rhydon Lv. 45** (Surf, Stone Edge, Earthquake, Megahorn; Lightning Rod, Eviolite). Losing whites you out; you can't actually catch it.
-3. After the win, the lifeguard stops you. Rhydon is his partner: its Trainer drowned while it was too scared of water to help, so it learned to Surf and now rescues swimmers with him. You promise to talk the girl out of it.
-4. Back with the girl, pick **"Forget about that Rhydon"** and explain. ("Just wait a bit longer" puts it off.)
+**Como funciona:**
+1. Fale com a garota: ela quer um Rhydon que saiba usar Surf. Escolha **"Tudo bem, eu capturo para você"** ("Figure it out yourself" não faz nada; pergunte de novo).
+2. Use Surf até o Rhydon e responda **Sim** para "Try to catch it?". Você o enfrenta como o Pokémon de um Treinador: **Rhydon Nv. 45** (Surf, Stone Edge, Earthquake, Megahorn; Lightning Rod, Eviolite). Perder faz você desmaiar; não é possível capturá-lo de verdade.
+3. Após a vitória, o salva-vidas para você. Rhydon é o parceiro dele: o Treinador anterior se afogou quando o Pokémon tinha medo demais da água para ajudar, então ele aprendeu Surf e agora resgata nadadores com ele. Você promete convencer a garota a desistir.
+4. De volta à garota, escolha **"Forget about that Rhydon"** e explique. ("Just wait a bit longer" apenas adia.)
 
-**Reward:** **2 Heavy Balls**.
+**Recompensa:** **2 Heavy Balls**.
 
-**Notes:** before you accept, the Rhydon only cries at you. One-time.
+**Observações:** antes de você aceitar, o Rhydon só ruge para você. Uma única vez.
 
-*Source:* script file 958 (scripts 9, 4, 8; flags 2067, 2068; trainer 452). Positions: girl ≈242,274; lifeguard ≈247,300; Rhydon ≈252,300; gatehouse door ≈237,266.
+*Fonte:* arquivo de script 958 (scripts 9, 4, 8; flags 2067, 2068; treinador 452). Posições: garota ≈242,274; salva-vidas ≈247,300; Rhydon ≈252,300; porta do portão ≈237,266.
 
-## Cianwood Pharmacy: getting the Secret Potion (continues Radio Tower, Ecruteak City and Olivine City's "Olivine Lighthouse: medicine for Amphy")
+## Farmácia de Cianwood: conseguindo a Secret Potion (continua "Farol de Olivine: remédio para Amphy" de Torre de Rádio, Ecruteak City e Olivine City)
 <!-- quest: kind=main; id=q-0308 -->
 
-**Continues [Olivine Lighthouse: medicine for Amphy](10-ecruteak-olivine.md#olivine-lighthouse-medicine-for-amphy--tm91-flash-cannon).**
+**Continua [Farol de Olivine: remédio para Amphy](10-ecruteak-olivine.md#farol-de-olivine-remédio-para-amphy--tm91-flash-cannon).**
 
-**Where:** Cianwood Pharmacy, the door just west of the Pokémon Center.
+**Onde:** Farmácia de Cianwood, a porta logo a oeste do Centro Pokémon.
 
-**Who gets it / when:** during the Amphy crisis (after the Mineral Badge Lighthouse battle). Gold and Crystal are already inside, arguing with the pharmacist.
+**Quem recebe / quando:** durante a crise de Amphy (após a batalha do Farol depois da Insígnia do Mineral). Gold e Crystal já estão lá dentro, discutindo com o farmacêutico.
 
-**How it works:** talk to **Gold or Crystal**, not the pharmacist behind the counter (he only sighs). The old man refuses them, then gives the medicine once you show your Trainer Card as League Champion. You get the **Secret Potion**; fly back to Jasmine at the top of the Lighthouse.
+**Como funciona:** fale com **Gold ou Crystal**, não com o farmacêutico atrás do balcão (ele só suspira). O senhor os recusa, mas entrega o remédio assim que você mostra seu Trainer Card de Campeão da Liga. Você recebe a **Secret Potion**; voe de volta para Jasmine no topo do Farol.
 
-**Notes:** the pharmacist also has a herbal-medicine counter (Energy Powder $600, Energy Root $3,500, Heal Powder $500, Revival Herb $8,000). It's closed while Gold and Crystal are in the shop, from the Lighthouse battle until you cure Amphy. Before and after that it's open. Tested in an emulator: once Amphy is cured, Gold and Crystal are gone and the counter sells again.
+**Observações:** o farmacêutico também tem um balcão de remédios fitoterápicos (Energy Powder $600, Energy Root $3.500, Heal Powder $500, Revival Herb $8.000). Ele fica fechado enquanto Gold e Crystal estão na loja, da batalha do Farol até você curar Amphy. Antes e depois disso fica aberto. Testado em emulador: depois que Amphy é curada, Gold e Crystal vão embora e o balcão volta a vender.
 
-*Source:* script file 878 (scripts 2–3, L854–L1290); file 66 (Lighthouse) takes the potion. The counter (878 script 1) opens only while flag 471 is set, and Gold, Crystal and their Pokémon are hidden by 471. It's cleared at the end of the Lighthouse battle (file 66 L2507) and set again by the cure: file 66 script 16 L3718 `HidePerson 0` hides Jasmine, whose hide flag is 471 (emulator CN and EN: 471 set after the cure, pharmacy shows only the pharmacist, counter messages 569#27/#34).
+*Fonte:* arquivo de script 878 (scripts 2–3, L854–L1290); arquivo 66 (Farol) recebe a poção. O balcão (878 script 1) só abre enquanto a flag 471 está marcada, e Gold, Crystal e os Pokémon deles ficam ocultos pela 471. Ela é limpa ao final da batalha do Farol (arquivo 66 L2507) e marcada novamente pela cura: arquivo 66 script 16 L3718 `HidePerson 0` oculta Jasmine, cuja flag de ocultação é 471 (emulador CN e EN: 471 marcada após a cura, farmácia mostra apenas o farmacêutico, mensagens do balcão 569#27/#34).
 
-## Route 41 → Cianwood City: the Whirl Islands Challenge (quiz and battle on four islands)
+## Rota 41 → Cianwood City: o Desafio das Whirl Islands (quiz e batalha em quatro ilhas)
 <!-- quest: kind=side; id=q-0309 -->
 
-**Where:** the host stands on Cianwood City's east side, about a dozen steps north of the Pokémon Center door. One challenger waits near each of the four Whirl Islands on Route 41: **northwest** (with a Starmie), **northeast** (Lanturn), **southwest** (Kabutops) and **southeast** (Feraligatr). You need **Surf**.
+**Onde:** o anfitrião fica no lado leste de Cianwood City, cerca de uma dúzia de passos ao norte da porta do Centro Pokémon. Um desafiante espera perto de cada uma das quatro Whirl Islands na Rota 41: **noroeste** (com um Starmie), **nordeste** (Lanturn), **sudoeste** (Kabutops) e **sudeste** (Feraligatr). Você precisa de **Surf**.
 
-**Who gets it / when:** any time you can reach Cianwood. The islanders only chat until you've signed up with the host.
+**Quem recebe / quando:** sempre que conseguir chegar a Cianwood. Os desafiantes das ilhas só conversam até você se inscrever com o anfitrião.
 
-**How it works:**
-1. Talk to the host and accept. He explains: on each island, a quiz about Lugia and then a battle; report back after all four.
-2. On each island, choose **"Here for the challenge"**. Four questions, then a Single Battle. The answers aren't revealed; if you get one wrong, the rest of that island's questions no longer count.
+**Como funciona:**
+1. Fale com o anfitrião e aceite. Ele explica: em cada ilha, um quiz sobre Lugia e depois uma batalha; volte e dê o relatório após as quatro.
+2. Em cada ilha, escolha **"Vim pelo desafio"**. Quatro perguntas e depois uma Batalha Simples. As respostas não são reveladas; se errar uma, o restante das perguntas daquela ilha deixa de contar.
 
-| Island | Q1 | Q2 | Q3 | Q4 |
+| Ilha | P1 | P2 | P3 | P4 |
 |---|---|---|---|---|
-| Northwest | **Flying/Psychic** | **Defense** | **Brave Bird** (the move Lugia can't use) | **40 days** |
-| Northeast | **Pressure/Multiscale** | **1** | **Tidal Bell** | **Azalea Town** |
-| Southwest | **10** | **5** | **Purugly** | **So its power harms no one** |
-| Southeast | **Red** | **Diving Pokémon** | **A storm** | **Protects the sea** |
+| Noroeste | **Flying/Psychic** | **Defense** | **Brave Bird** (o movimento que Lugia não pode usar) | **40 days** |
+| Nordeste | **Pressure/Multiscale** | **1** | **Tidal Bell** | **Azalea Town** |
+| Sudoeste | **10** | **5** | **Purugly** | **So its power harms no one** |
+| Sudeste | **Red** | **Diving Pokémon** | **A storm** | **Protects the sea** |
 
-   Battles (all Lv. 70, four Pokémon each; losing does **not** white you out, it just counts against you): NW Parasol Lady Celeste (Starmie, Miltank, Altaria, Ambipom), NE Sailor Solo (Lanturn, Cacturne, Lapras, Jolteon), SW Hiker Finn (Relicanth, Golem, Scyther, Crobat), SE Fisherman Farley (Feraligatr, Gyarados, Huntail, Walrein).
-3. Go back to the host.
+   Batalhas (todas Nv. 70, quatro Pokémon cada; perder **não** faz você desmaiar, apenas conta contra você): NO Parasol Lady Celeste (Starmie, Miltank, Altaria, Ambipom), NE Sailor Solo (Lanturn, Cacturne, Lapras, Jolteon), SO Hiker Finn (Relicanth, Golem, Scyther, Crobat), SE Fisherman Farley (Feraligatr, Gyarados, Huntail, Walrein).
+3. Volte até o anfitrião.
 
-**Reward:** decided by how many "marks" you picked up. Each island's quiz with any wrong answer is one mark, and each lost battle is one mark:
+**Recompensa:** decidida por quantas "marcas" você acumulou. Cada quiz de ilha com qualquer resposta errada vale uma marca, e cada batalha perdida vale uma marca:
 
-| Marks | Prize |
+| Marcas | Prêmio |
 |---|---|
-| 0 | first prize, **Power-Up Set**: 3 Rare Candies, 3 PP Max, 2 Heart Scales |
-| 1 | second prize, **Catching Set**: 3 Net Balls, 3 Dive Balls, 2 Luxury Balls, 1 Cherish Ball |
-| 2 or more | third prize, **Recovery Set**: 3 Moomoo Milk, 2 Full Heals |
+| 0 | primeiro prêmio, **Power-Up Set**: 3 Rare Candies, 3 PP Max, 2 Heart Scales |
+| 1 | segundo prêmio, **Catching Set**: 3 Net Balls, 3 Dive Balls, 2 Luxury Balls, 1 Cherish Ball |
+| 2 ou mais | terceiro prêmio, **Recovery Set**: 3 Moomoo Milk, 2 Full Heals |
 
-**Notes:**
-- Each island can only be done once, so there's no retrying a quiz or a lost battle. Marks are never cleared.
-- The host actually only checks the **northwest** island before paying out, so he hands over a prize after that island alone (suspected hack bug; see [the known issue](known-issues.md#whirl-islands-challenge-payout)).
+**Observações:**
+- Cada ilha só pode ser feita uma vez, então não há segunda tentativa em um quiz ou batalha perdida. As marcas nunca são limpas.
+- Na verdade, o anfitrião só verifica a ilha **noroeste** antes de entregar o prêmio, então ele entrega a recompensa apenas após essa ilha (suspeita de bug da hack; veja [o problema conhecido](known-issues.md#recompensa-do-desafio-das-whirl-islands)).
 
-*Source:* script file 960 (scripts 3–6; flags 2094–2100; trainers 824–827), file 872 (script 3, L2417–L3220, L3958). Positions: host ≈186,357 in Cianwood; challengers ≈203,335 (NW), ≈244,336 (NE), ≈217,372 (SW), ≈237,362 (SE) on Route 41.
+*Fonte:* arquivo de script 960 (scripts 3–6; flags 2094–2100; treinadores 824–827), arquivo 872 (script 3, L2417–L3220, L3958). Posições: anfitrião ≈186,357 em Cianwood; desafiantes ≈203,335 (NO), ≈244,336 (NE), ≈217,372 (SO), ≈237,362 (SE) na Rota 41.
 
-## Cianwood City: Eusine, Suicune and Goh (optional; before the Route 42 story)
+## Cianwood City: Eusine, Suicune e Goh (opcional; antes da história da Rota 42)
 <!-- quest: kind=side; id=q-0310; missable=yes -->
 
-**Where:** the north end of Cianwood City, beach north of the houses (Eusine stands next to Suicune; Crystal and her Meganium nearby).
+**Onde:** extremidade norte de Cianwood City, praia ao norte das casas (Eusine fica ao lado de Suicune; Crystal e seu Meganium por perto).
 
-**Who gets it / when:** appears after you cure Amphy. It disappears for good once the Route 42 story scene with Silver plays, so do it on your first return to Cianwood.
+**Quem recebe / quando:** aparece depois que você cura Amphy. Desaparece para sempre assim que a cena da história com Silver na Rota 42 acontecer, então faça na sua primeira volta a Cianwood.
 
-**How it works:**
-1. Talk to **Eusine**. He battles Suicune with Gengar, Electrode and Alakazam and loses. Goh then turns up and tries to catch it.
-2. Menu **"Stop Goh?"**
-   - **Yes:** you battle **One-Ball Man Goh**: Lv. 85 Pidgeot, Starmie, Wigglytuff, Garchomp, Metagross and Pikachu. Lose and you black out, and the scene replays next time (tested in an emulator: after the loss Eusine, Suicune, Crystal and Goh are all back).
-   - **No:** Crystal steps in instead. No battle.
-3. Either way Suicune escapes, and Goh and Eusine leave. Crystal stays.
+**Como funciona:**
+1. Fale com **Eusine**. Ele enfrenta Suicune com Gengar, Electrode e Alakazam e perde. Goh então aparece e tenta capturá-lo.
+2. Menu **"Impedir o Goh?"**
+   - **Sim:** você enfrenta **One-Ball Man Goh**: Pidgeot, Starmie, Wigglytuff, Garchomp, Metagross e Pikachu Nv. 85. Perca e você desmaia, e a cena toca de novo na próxima vez (testado em emulador: após a derrota, Eusine, Suicune, Crystal e Goh estão todos lá de volta).
+   - **Não:** Crystal intervém no seu lugar. Sem batalha.
+3. De qualquer forma Suicune foge, e Goh e Eusine vão embora. Crystal fica.
 
-**Reward:** none (story flavour only; the choice only decides whether you fight Goh).
+**Recompensa:** nenhuma (apenas sabor da história; a escolha só decide se você enfrenta Goh).
 
-*Source:* script file 872 (script 28, L2921, L3504; flags 481/482 set at L3067, after the win; before the battle only flag 1366 is set); file 252 (Route 42) sets 481 as well. Goh is trainer 832.
+*Fonte:* arquivo de script 872 (script 28, L2921, L3504; flags 481/482 marcadas em L3067, após a vitória; antes da batalha apenas a flag 1366 é marcada); arquivo 252 (Rota 42) também marca 481. Goh é o treinador 832.
 
-## Cianwood City: Ace Trainer Hans unlocks Close Combat
+## Cianwood City: Ace Trainer Hans libera Close Combat
 <!-- quest: kind=side; id=q-0311 -->
 
-**Where:** outside the gate to Cianwood Cave, at the west end of town (just east of the cave entrance).
+**Onde:** do lado de fora do portão para Cianwood Cave, na ponta oeste da cidade (logo a leste da entrada da caverna).
 
-**How it works:** he asks for a battle (Yes/No). Beat **Ace Trainer Hans**: Lopunny Lv. 66, Magcargo Lv. 67, Zangoose Lv. 68, Fearow Lv. 68. Losing blacks you out; you can try again.
+**Como funciona:** ele pede uma batalha (Sim/Não). Derrote **Ace Trainer Hans**: Lopunny Nv. 66, Magcargo Nv. 67, Zangoose Nv. 68, Fearow Nv. 68. Perder faz você desmaiar; você pode tentar de novo.
 
-**Reward:** from then on he teaches **[Close Combat](/moves/close-combat/)**. You need **3 Rare Candies** in your Bag, but they're only taken if the Pokémon has a free move slot. If it has to forget a move, the lesson is free, although his line still says he'll take them (suspected hack bug; see [the known issue](known-issues.md#close-combat-tutors-fee)).
+**Recompensa:** dali em diante ele ensina **[Close Combat](/moves/close-combat/)**. Você precisa de **3 Rare Candies** na Mochila, mas eles só são cobrados se o Pokémon tiver um espaço livre de movimento. Se precisar esquecer um movimento, a aula sai de graça, embora a fala dele ainda diga que vai pegá-los (suspeita de bug da hack; veja [o problema conhecido](known-issues.md#taxa-do-tutor-de-close-combat)).
 
-*Source:* script file 872 (script 17, L2800, flag 343; tutor L3410–L5393).
+*Fonte:* arquivo de script 872 (script 17, L2800, flag 343; tutor L3410–L5393).
 
-## Cianwood City: a Lure Ball for the Corsola girl (→ Max Elixir)
+## Cianwood City: uma Lure Ball para a garota do Corsola (→ Max Elixir)
 <!-- quest: kind=side; id=q-0312 -->
 
-**Where:** the girl fishing on the east shore, north-east of the Gym.
+**Onde:** a garota pescando na costa leste, a nordeste do Ginásio.
 
-**How it works:** she wants to catch a Corsola but has no Lure Ball. Have a **Lure Ball** in your Bag, talk to her and answer **Yes** to "Give her a Lure Ball?".
+**Como funciona:** ela quer capturar um Corsola, mas não tem Lure Ball. Tenha uma **Lure Ball** na Mochila, fale com ela e responda **Sim** para "Dar a ela uma Lure Ball?".
 
-**Reward:** **Max Elixir**. Her new Corsola appears next to her.
+**Recompensa:** **Max Elixir**. O novo Corsola dela aparece ao lado dela.
 
-**Notes:** one time only. The Lure Ball is not actually taken from your Bag (suspected hack bug; see [the known issue](known-issues.md#lure-ball-kept)).
+**Observações:** uma única vez. Na verdade, a Lure Ball não é retirada da sua Mochila (suspeita de bug da hack; veja [o problema conhecido](known-issues.md#lure-ball-mantida)).
 
-*Source:* script file 872 (script 13, L3369; flag 718).
+*Fonte:* arquivo de script 872 (script 13, L3369; flag 718).
 
-## Cianwood Gym is closed: find Chuck in Cianwood Cave (story)
+## Ginásio de Cianwood fechado: encontre Chuck na Cianwood Cave (história)
 <!-- quest: kind=main; id=q-0313 -->
 
-**Where:** Cianwood Gym → Cianwood Cave (the gate at the west end of town; it leads to Route 47 and the Resort Zone).
+**Onde:** Ginásio de Cianwood → Cianwood Cave (o portão na ponta oeste da cidade; ele leva à Rota 47 e à Resort Zone).
 
-**Who gets it / when:** after Amphy is cured. Until then, Chuck's wife stands right in front of the Gym door, so you can't go in, and says Chuck is about to take his students away for training. Once Amphy is cured she's gone. Inside the Gym, his wife tells you where: "the cave west of Cianwood City". Tested in an emulator: before the cure the wife blocks the door; after it you walk straight in.
+**Quem recebe / quando:** depois que Amphy é curada. Até lá, a esposa de Chuck fica bem na frente da porta do Ginásio, impedindo você de entrar, e diz que Chuck está prestes a levar seus alunos para treinar. Depois que Amphy é curada ela vai embora. Dentro do Ginásio, a esposa diz onde ele está: "a caverna a oeste de Cianwood City". Testado em emulador: antes da cura a esposa bloqueia a porta; depois você entra direto.
 
-**How it works:**
-1. Go through the Cianwood Cave gate and follow the cave path. Two of Chuck's students block the way as Trainers.
-2. Walk into the training area and Chuck's footwork lesson plays. He makes you push palms with his Hariyama, then battles you: **Chuck**, six Pokémon: Hariyama 89, Breloom 88, Hitmonchan 89, Medicham 88, Poliwrath 89 and Annihilape 88. Losing blacks you out.
-3. Win and Chuck goes back to the Gym, which reopens. The Resort Zone (Route 48) also opens.
+**Como funciona:**
+1. Passe pelo portão de Cianwood Cave e siga o caminho da caverna. Dois alunos de Chuck bloqueiam a passagem como Treinadores.
+2. Entre na área de treino e a lição de postura de Chuck acontece. Ele faz você treinar palmas com o Hariyama dele e depois batalha com você: **Chuck**, seis Pokémon: Hariyama 89, Breloom 88, Hitmonchan 89, Medicham 88, Poliwrath 89 e Annihilape 88. Perder faz você desmaiar.
+3. Vença e Chuck volta ao Ginásio, que reabre. A Resort Zone (Rota 48) também abre.
 
-*Source:* script file 121 (script 5 coord trigger, L675–L1557: sets flag 2112, clears 2111/747, var 0x4098 = 14; trainer 718); file 874 (script 14, L1021). Wife's lines: 564#23 at the door, 566#63 inside. The door wife is three copies of one person on the tile below the door (file 872 objects 1–3, hide flags 173, 477, 471); 471, the last, is set by the cure (file 66 L3718 `HidePerson 0`). Emulator: with 471 clear she blocks the door (EN); after the cure the player enters the Gym (CN and EN).
+*Fonte:* arquivo de script 121 (script 5 coord trigger, L675–L1557: marca flag 2112, limpa 2111/747, var 0x4098 = 14; treinador 718); arquivo 874 (script 14, L1021). Falas da esposa: 564#23 na porta, 566#63 lá dentro. A esposa da porta são três cópias da mesma pessoa no quadrado abaixo da porta (arquivo 872 objetos 1–3, flags de ocultação 173, 477, 471); 471, a última, é marcada pela cura (arquivo 66 L3718 `HidePerson 0`). Emulador: com 471 limpa ela bloqueia a porta (EN); após a cura o jogador entra no Ginásio (CN e EN).
 
-## Cianwood Gym: the winch and Chuck's Fighting-type Double Battle (the Storm Badge)
+## Ginásio de Cianwood: o guincho e a Batalha em Dupla tipo Lutador de Chuck (a Insígnia da Tempestade)
 <!-- quest: kind=main; id=q-0314 -->
 
-**Where:** Cianwood Gym.
+**Onde:** Ginásio de Cianwood.
 
-**Who gets it / when:** after you beat Chuck in Cianwood Cave.
+**Quem recebe / quando:** depois que você derrota Chuck em Cianwood Cave.
 
-**How it works:**
-1. Chuck trains under the waterfall and ignores you ("He's so into his training, he doesn't seem to notice you."). Turn the **large winch** on the back (north) wall to stop the waterfall, then talk to him. You have to do this on every visit.
-2. Choose **"I'm here for the Badge"**. His rules:
-   - a **Double Battle**, 4-on-4: Chuck sends out his four Pokémon two at a time (tested in an emulator);
-   - **2 to 4 Pokémon** in your party ("at most 4"; with 1 Pokémon, or 5 or 6, he refuses);
-   - he asks for **Fighting types only**, but the game actually checks your party against a fixed list of banned species. Every Pokémon that is Fighting-type in this hack passes, except **Staraptor** (Fighting/Flying here, but refused). This hack changes some types, so Ledian, Slaking, Zangoose, Lopunny and Electivire count as Fighting. A few non-Fighting Pokémon also slip through ([known issue](known-issues.md#chucks-fighting-rule)).
-3. Beat **Chuck** (Lv. 80 Toxicroak, Medicham, Hitmonchan, Hitmonlee). Losing blacks you out; you can retry.
+**Como funciona:**
+1. Chuck treina debaixo da cachoeira e ignora você ("Ele está tão concentrado no treino que nem parece notar você."). Gire o **guincho grande** na parede do fundo (norte) para parar a cachoeira e depois fale com ele. Você precisa fazer isso em toda visita.
+2. Escolha **"Vim pela Insígnia"**. As regras dele:
+   - uma **Batalha em Dupla**, 4 contra 4: Chuck manda seus quatro Pokémon de dois em dois (testado em emulador);
+   - **2 a 4 Pokémon** na sua equipe ("no máximo 4"; com 1 Pokémon, ou 5 ou 6, ele recusa);
+   - ele pede **apenas tipos Lutador**, mas na verdade o jogo verifica sua equipe contra uma lista fixa de espécies banidas. Todo Pokémon que é tipo Lutador nesta hack passa, exceto **Staraptor** (Lutador/Voador aqui, mas recusado). Esta hack muda alguns tipos, então Ledian, Slaking, Zangoose, Lopunny e Electivire contam como Lutador. Alguns Pokémon não-Lutador também passam ([problema conhecido](known-issues.md#regra-de-lutador-do-chuck)).
+3. Derrote **Chuck** (Toxicroak, Medicham, Hitmonchan, Hitmonlee Nv. 80). Perder faz você desmaiar; é possível tentar de novo.
 
-**Reward:** **Storm Badge**, **Macho Brace** and Chuck's phone number.
+**Recompensa:** **Insígnia da Tempestade**, **Macho Brace** e o telefone de Chuck.
 
-**Notes:**
-- "Sure, let's spar" is a repeatable training battle against his Lv. 88–89 cave team, as a Single or Double Battle (Double needs 2+ Pokémon). No reward.
-- After the badge, his wife (by the entrance) teaches **Heal Bell** for free.
-- Two students offer optional battles (Lv. 62–65): Karate King Seamus (asks you for pointers) and Black Belt Sandy (brags about his attacks). One win each, no item.
+**Observações:**
+- "Claro, vamos treinar juntos" é uma batalha de treino repetível contra a equipe da caverna dele Nv. 88–89, em Batalha Simples ou em Dupla (em Dupla exige 2+ Pokémon). Sem recompensa.
+- Depois da insígnia, a esposa dele (junto à entrada) ensina **Heal Bell** de graça.
+- Dois alunos oferecem batalhas opcionais (Nv. 62–65): Karate King Seamus (pede dicas) e Black Belt Sandy (se gaba dos ataques dele). Uma vitória cada, sem item.
 
-*Source:* script file 874 (script 1; winch script 3 → L15041; badge path L781–L15287; party checks L1170–L14962, the ban list includes Staraptor; badge battle is TrainerBattle 34 34 (same id twice = a Double Battle against one trainer; both of his battlers draw from one copy of the team); Chuck's 4-on-4 line is 566#27; Heal Bell script 14). Quote: 566#9.
+*Fonte:* arquivo de script 874 (script 1; script 3 do guincho → L15041; caminho da insígnia L781–L15287; verificações de equipe L1170–L14962, a lista de banidos inclui Staraptor; a batalha da insígnia é TrainerBattle 34 34 (mesmo id duas vezes = Batalha em Dupla contra um único treinador; ambos os lutadores dele puxam da mesma equipe); fala de Chuck 4 contra 4 é 566#27; Heal Bell script 14). Citação: 566#9.
 
-## Cianwood City houses: Happiny, Gligar, and the Eevee brothers
+## Casas de Cianwood: Happiny, Gligar e os irmãos Eevee
 <!-- quest: kind=side; id=q-0315 -->
 
-The four houses share one interior map. Door positions in town: **A** is west of the Pharmacy, **B** directly north of the Pharmacy, **C** north-east of the Gym, **D** in the far north-west.
+As quatro casas compartilham um único mapa interior. Posições das portas na cidade: **A** fica a oeste da Farmácia, **B** diretamente ao norte da Farmácia, **C** a nordeste do Ginásio, **D** no extremo noroeste.
 
-**Happiny's owner (house A): → Lucky Egg**
-- A girl worries that she's holding her Happiny back. Answer **"Evolving isn't everything"** or **"Then give Happiny to me"**: both give a **Lucky Egg** (Happiny refuses to leave her). "Not my problem" ends the talk, and you can ask again. One time only.
+**Dona da Happiny (casa A): → Lucky Egg**
+- Uma garota se preocupa por estar segurando a evolução de sua Happiny. Responda **"Evolving isn't everything"** ou **"Então me dê a Happiny"**: ambas dão um **Lucky Egg** (Happiny se recusa a deixá-la). "Not my problem" encerra a conversa, e você pode perguntar de novo. Uma única vez.
 
-**The Toxic Orb squabble (house B): → Wide Lens**
-- A woman's Breloom and a friend's Gligar fight over one Toxic Orb. Have a **Toxic Orb** in your Bag and give it to her. Gligar loses interest once there are two, so she **gives your Toxic Orb back** and adds a **Wide Lens**. One time only.
+**A briga pela Toxic Orb (casa B): → Wide Lens**
+- O Breloom de uma mulher e o Gligar de uma amiga brigam por uma única Toxic Orb. Tenha uma **Toxic Orb** na Mochila e dê a ela. Gligar perde o interesse quando passam a ser duas, então ela **devolve sua Toxic Orb** e acrescenta uma **Wide Lens**. Uma única vez.
 
-**The Eevee brothers (house D)**
-- **Glaceon brother:** battle him (Super Nerd Jiro: Abomasnow Lv. 62, Glaceon Lv. 65, Cloyster Lv. 64, Corsola Lv. 63). Win → **Never-Melt Ice**. In this hack it evolves [Eevee](/pokemon/eevee/) into Glaceon when Eevee levels up holding it **during the day** (4:00–19:59). Do it before Eevee's friendship gets high, and don't teach it a Fairy-type move first: the game checks Sylveon and Espeon before Glaceon (see [Eevee](/pokemon/eevee/#evolution)). Losing blacks you out; retry allowed.
-- **Quiz brother (Sylveon):** five Eevee questions. Get all five right for an **Eviolite**. If you miss any, he tells you only at the end, and you can retry at once.
+**Os irmãos Eevee (casa D)**
+- **Irmão do Glaceon:** enfrente-o (Super Nerd Jiro: Abomasnow Nv. 62, Glaceon Nv. 65, Cloyster Nv. 64, Corsola Nv. 63). Vença → **Never-Melt Ice**. Nesta hack ela evolui [Eevee](/pokemon/eevee/) para Glaceon quando Eevee sobe de nível segurando-a **durante o dia** (4h00–19h59). Faça isso antes que a amizade de Eevee fique alta, e não ensine um movimento tipo Fada antes: o jogo verifica Sylveon e Espeon antes de Glaceon (veja [Eevee](/pokemon/eevee/#evolution)). Perder faz você desmaiar; nova tentativa permitida.
+- **Irmão do quiz (Sylveon):** cinco perguntas sobre Eevee. Acerte todas as cinco para ganhar um **Eviolite**. Se errar alguma, ele só avisa no fim, e você pode tentar de novo na hora.
 
-| Question | Answer |
+| Pergunta | Resposta |
 |---|---|
-| How many evolved forms does Eevee have? | **8** |
-| Which stone has no effect on Eevee's evolution? | **Moon Stone** |
-| Which evolution has the highest base Defense? | **Leafeon** |
-| Base stat total of every Eevee evolution? | **525** |
-| Which has no Ability that boosts Speed in special weather? | **Jolteon** |
+| Quantas formas evoluídas Eevee tem? | **8** |
+| Qual pedra não tem efeito na evolução de Eevee? | **Moon Stone** |
+| Qual evolução tem a maior Defense base? | **Leafeon** |
+| Total de atributos base de toda evolução de Eevee? | **525** |
+| Qual não tem uma Habilidade que aumenta Speed em clima especial? | **Jolteon** |
 
-**The photo guide (house C, after the Mineral Badge)**
-- Tells you when each Gym Leader wanders outside their Gym for photos. **Several of his tips are wrong.** The table compares what he says with what the game actually does. Except for Pryce, nobody is there until after your **final Hall of Fame entry**, which he doesn't mention. Times are by the DS clock.
+**O guia de fotos (casa C, após a Insígnia do Mineral)**
+- Conta quando cada Líder de Ginásio passeia fora do próprio Ginásio para fotos. **Várias dicas dele estão erradas.** A tabela compara o que ele diz com o que o jogo realmente faz. Exceto por Pryce, ninguém aparece até depois da sua **entrada final no Hall da Fama**, o que ele não menciona. Os horários seguem o relógio do DS.
 
-| Leader | He says | Where and when you really find them (after the final Hall of Fame) |
+| Líder | Ele diz | Onde e quando você realmente encontra (após o Hall da Fama final) |
 |---|---|---|
-| Blue | Cinnabar Island, Fridays | **never**: no such appearance exists in the game |
-| Brock | Diglett's Cave, daily 17:00–20:00 | **never** ([known issue](known-issues.md#brock-in-digletts-cave)) |
-| Misty | Cerulean Cape, daily 14:00–16:00 | only on Misty's romance route, at the date stage, and then at any hour; otherwise **never** ([known issue](known-issues.md#mistys-cerulean-cape-photo)) |
-| Lt. Surge | MooMoo Farm, Fridays and Saturdays | as he says: Route 39, just south of the Miltank pasture |
-| Erika | Celadon City, Mondays | as he says: the street between the Department Store and the Gym |
-| Koga | near Victory Road, daily 18:00–20:00 | inside the Pokémon League Reception Gate, near the Route 22 door, 18:00–20:59 |
-| Blaine | Cinnabar Island (outdoors), Thursdays | as he says: beside the Pokémon Center |
-| Sabrina | boat to Olivine Harbor, Mondays | **Fridays**, on the Olivine port pier |
-| Falkner | Celadon Department Store, Wednesdays | as he says: on 4F |
-| Bugsy | National Park, Mon/Wed/Fri | as he says: near the Route 36 gate |
-| Whitney | Goldenrod Dept. Store, daily 18:00–20:00 | 6F, 18:00–19:59 only |
-| Morty | Bellchime Trail, Fridays | as he says: near the Bell Tower door |
-| Jasmine | Olivine Café, daily 12:00–13:00 | one hour a day: 13:00–13:59 if her number isn't in your Pokégear, 12:00–12:59 if it is; not while she's waiting for a rematch |
-| Chuck | Route 47, Sundays | as he says, once you have the Storm Badge ([Route 45 to Route 48 and Dragon's Den: small extras](12-lake-of-rage-to-sinjoh.md#route-45-to-route-48-and-dragons-den-small-extras)) |
-| Pryce | hardly ever goes out; you'll find him in the Mahogany Gym | right: choose "Let's take a photo" with him after the Glacier Badge, any time |
-| Clair | Dragon's Den, Fridays | **every day, 6:00–9:59**, near the Den entrance ([Route 45 to Route 48 and Dragon's Den: small extras](12-lake-of-rage-to-sinjoh.md#route-45-to-route-48-and-dragons-den-small-extras)) |
+| Blue | Cinnabar Island, sextas | **nunca**: não existe tal aparição no jogo |
+| Brock | Diglett's Cave, todo dia 17h00–20h00 | **nunca** ([problema conhecido](known-issues.md#brock-em-digletts-cave)) |
+| Misty | Cabo de Cerulean, todo dia 14h00–16h00 | apenas na rota de romance de Misty, na fase de encontro, e aí a qualquer hora; caso contrário **nunca** ([problema conhecido](known-issues.md#foto-da-misty-em-cerulean-cape)) |
+| Lt. Surge | MooMoo Farm, sextas e sábados | como ele diz: Rota 39, logo ao sul do pasto das Miltank |
+| Erika | Celadon City, segundas | como ele diz: a rua entre a Loja de Departamentos e o Ginásio |
+| Koga | perto da Victory Road, todo dia 18h00–20h00 | dentro da Recepção da Liga Pokémon, perto da porta da Rota 22, 18h00–20h59 |
+| Blaine | Cinnabar Island (ao ar livre), quintas | como ele diz: ao lado do Centro Pokémon |
+| Sabrina | barco para o Porto de Olivine, segundas | **sextas**, no píer do porto de Olivine |
+| Falkner | Loja de Departamentos de Celadon, quartas | como ele diz: no 4F |
+| Bugsy | National Park, seg/qua/sex | como ele diz: perto do portão da Rota 36 |
+| Whitney | Loja de Departamentos de Goldenrod, todo dia 18h00–20h00 | 6F, apenas 18h00–19h59 |
+| Morty | Bellchime Trail, sextas | como ele diz: perto da porta da Bell Tower |
+| Jasmine | Café de Olivine, todo dia 12h00–13h00 | uma hora por dia: 13h00–13h59 se o número dela não estiver no Pokégear, 12h00–12h59 se estiver; não aparece enquanto espera revanche |
+| Chuck | Rota 47, domingos | como ele diz, depois de conquistar a Insígnia da Tempestade ([Rota 45 a Rota 48 e Dragon's Den: pequenos extras](12-lake-of-rage-to-sinjoh.md#rota-45-a-rota-48-e-dragons-den-pequenos-extras)) |
+| Pryce | quase nunca sai; você o encontra no Ginásio de Mahogany | certo: escolha "Vamos tirar uma foto" com ele após a Insígnia da Geleira, a qualquer hora |
+| Clair | Dragon's Den, sextas | **todo dia, 6h00–9h59**, perto da entrada da Toca ([Rota 45 a Rota 48 e Dragon's Den: pequenos extras](12-lake-of-rage-to-sinjoh.md#rota-45-a-rota-48-e-dragons-den-pequenos-extras)) |
 
-*Source:* script file 877 (scripts 1, 3, 6, 7, 8; flags 2118, 191, 193, 2122); Pryce line 568#69. Photo checks (all need flag 2261 except Pryce): Brock file 5 @608–652 (D-1394); Misty 216 @3164–3221/@8294 (D-1441); Surge 249 @5047–5088; Erika 783 @621/@5815; Koga 213 @523–585 (hours 18–20); Blaine 812 @2920; Sabrina 153 @643 (weekday 5); Falkner 790 @378; Bugsy 25 @5005; Whitney 901 @1993–2034 (hours 18–19); Morty 22 @2481; Jasmine 915 @1158–1270 (hour 13, or 12 with her number); Chuck 260 @5118–5165 (Storm Badge, Sunday, flag 2116); Pryce 928 L999; Clair 111 @795, @1678–1734 (hours 6–9, no weekday). No Blue photo or Cinnabar weekday appearance exists in any script. House doors from Cianwood City warp anchors (map 75 → 232 anchors 0–3): A ≈170,367, B ≈181,362, C ≈181,354, D ≈167,335.
+*Fonte:* arquivo de script 877 (scripts 1, 3, 6, 7, 8; flags 2118, 191, 193, 2122); fala de Pryce 568#69. Verificações de foto (todas exigem flag 2261 exceto Pryce): Brock arquivo 5 @608–652 (D-1394); Misty 216 @3164–3221/@8294 (D-1441); Surge 249 @5047–5088; Erika 783 @621/@5815; Koga 213 @523–585 (horas 18–20); Blaine 812 @2920; Sabrina 153 @643 (dia da semana 5); Falkner 790 @378; Bugsy 25 @5005; Whitney 901 @1993–2034 (horas 18–19); Morty 22 @2481; Jasmine 915 @1158–1270 (hora 13, ou 12 com o telefone dela); Chuck 260 @5118–5165 (Insígnia da Tempestade, domingo, flag 2116); Pryce 928 L999; Clair 111 @795, @1678–1734 (horas 6–9, sem dia da semana). Não existe foto de Blue ou aparição de dia da semana em Cinnabar em nenhum script. Portas das casas pelas âncoras de warp de Cianwood City (mapa 75 → 232 âncoras 0–3): A ≈170,367, B ≈181,362, C ≈181,354, D ≈167,335.
 
-## Cianwood City: small extras
+## Cianwood City: pequenos extras
 <!-- quest: kind=side; id=q-0316 -->
 
-- **Leaf Stone:** the Leafeon owner at the north end of town gives a **Leaf Stone** (no condition). In this hack a Leaf Stone evolves Eevee into Leafeon.
-- **Tentacool gift (Pokémon Center):** the woman in the lower right gives a Lv. 15 **Tentacool**, but only if you have **exactly one Pokémon in your party and an empty PC**. Otherwise she just talks. This is a safety net for the Whirlpool quest in Olivine City ([Olivine City: … HM05 Whirlpool](10-ecruteak-olivine.md#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-with-a-tentacool)).
+- **Leaf Stone:** o dono do Leafeon na extremidade norte da cidade dá uma **Leaf Stone** (sem condição). Nesta hack uma Leaf Stone evolui Eevee para Leafeon.
+- **Presente de Tentacool (Centro Pokémon):** a mulher no canto inferior direito dá um **Tentacool** Nv. 15, mas apenas se você tiver **exatamente um Pokémon na equipe e um PC vazio**. Caso contrário ela só conversa. Isso é uma rede de segurança para a missão de Whirlpool em Olivine City ([Olivine City: … HM05 Whirlpool](10-ecruteak-olivine.md#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-com-um-tentacool)).
 
-*Source:* script file 872 (script 16); file 875 (script 3).
+*Fonte:* arquivo de script 872 (script 16); arquivo 875 (script 3).
 
-## Route 40 / Route 41: small extras
+## Rota 40 / Rota 41: pequenos extras
 <!-- quest: kind=side; id=q-0317 -->
 
-- **The Lapras owner** (Route 40, about 14 steps straight south of the Battle Frontier gatehouse door, next to her Lapras) wants to release her Lapras. **"Don't release it"** gets you a **Full Heal**. **"Release it"**: Lapras swims away, no reward. One-time.
-- **Swimmer♂ Lex** (Route 41, on the water on the east side, between the north-east and south-east islands): repeatable battles against a Lv. 81–82 rain team (Swampert, Pelipper, Vaporeon, Kabutops, Forretress, Electivire). He offers Singles or Doubles, but both choices run the same **Single Battle**; "Doubles" only adds a party-count check (suspected hack bug; [known issue](known-issues.md#lexs-doubles)). Losing whites you out.
-- **Swimmer♀ Marina** (Route 41, in the south-west corner, south of the south-west island): beating her also counts as a win on the Cycling Road for the Route 18 Dragonair delivery ([Route 16 → Cycling Road → Route 18: the Secret Potion](04-celadon-fuchsia-saffron.md#route-16--cycling-road--route-18-the-secret-potion-for-the-wardens-dragonair); [known issue](known-issues.md#swimmer-marina-and-the-dragonair-delivery)). **If Marina is already beaten when you hand over the Secret Potion, the Dragonair dies**, whatever your biker count. Leave her until after the delivery.
+- **A dona do Lapras** (Rota 40, cerca de 14 passos direto ao sul da porta do portão da Battle Frontier, ao lado do Lapras dela) quer soltar o Lapras. **"Don't release it"** dá a você um **Full Heal**. **"Release it"**: Lapras sai nadando, sem recompensa. Uma única vez.
+- **Swimmer♂ Lex** (Rota 41, na água no lado leste, entre as ilhas nordeste e sudeste): batalhas repetíveis contra uma equipe de chuva Nv. 81–82 (Swampert, Pelipper, Vaporeon, Kabutops, Forretress, Electivire). Ele oferece Simples ou em Dupla, mas ambas as escolhas rodam a mesma **Batalha Simples**; "Doubles" só acrescenta uma verificação de quantidade na equipe (suspeita de bug da hack; [problema conhecido](known-issues.md#doubles-de-lex)). Perder faz você desmaiar.
+- **Swimmer♀ Marina** (Rota 41, no canto sudoeste, ao sul da ilha sudoeste): derrotá-la também conta como vitória na Rota de Ciclismo para a entrega do Dragonair na Rota 18 ([Rota 16 → Rota de Ciclismo → Rota 18: a Secret Potion](04-celadon-fuchsia-saffron.md#rota-16--rota-de-ciclismo--rota-18-a-secret-potion-para-o-dragonair-do-guarda); [problema conhecido](known-issues.md#swimmer-marina-e-a-entrega-para-o-dragonair)). **Se Marina já tiver sido derrotada quando você entregar a Secret Potion, o Dragonair morre**, qualquer que seja sua contagem de motoqueiros. Deixe-a para depois da entrega.
 
-*Source:* script file 958 (script 11; flags 1266, 2093), file 960 (script 2; trainer 823), trainer #329 (flag 1689, checked by file 211 L530). Positions: Lapras owner ≈237,280 (Route 40); Lex ≈248,352 and Marina ≈206,377 (Route 41).
+*Fonte:* arquivo de script 958 (script 11; flags 1266, 2093), arquivo 960 (script 2; treinador 823), treinador #329 (flag 1689, verificada pelo arquivo 211 L530). Posições: dona do Lapras ≈237,280 (Rota 40); Lex ≈248,352 e Marina ≈206,377 (Rota 41).
 
-## Battle Tower partner room: teaming up with Yellow or Misty (continuation of Ilex Forest and Goldenrod City's romance entry; in practice unavailable)
+## Sala de parceiros da Battle Tower: fazendo dupla com Yellow ou Misty (continuação do guia de romance de Ilex Forest e Goldenrod City; na prática indisponível)
 <!-- quest: kind=side; id=q-0318 -->
 
-**Where:** the Battle Tower's partner room (take the Multi Battle Room challenge at the left counter).
+**Onde:** a sala de parceiros da Battle Tower (entre no desafio da Sala de Batalhas Múltiplas no balcão esquerdo).
 
-**How it would work:** the room has spots for Blue, Yellow, Riley, Marley and Misty. Say Yes to Yellow ("I'm ready. Let's battle together!") or Misty ("Shall we start the challenge now?") and they become your Multi Battle partner. Doing so **clears that partner's romance lock** (Yellow: the Dream World lock; Misty: the Route 3 "No" or Indigo Conference lock), then hides her from the room for good.
+**Como funcionaria:** a sala tem pontos para Blue, Yellow, Riley, Marley e Misty. Diga Sim para Yellow ("Estou pronto. Vamos batalhar juntos!") ou Misty ("Vamos começar o desafio agora?") e ela se torna sua parceira de Batalha Múltipla. Fazer isso **limpa o bloqueio de romance daquela parceira** (Yellow: o bloqueio do Dream World; Misty: o "Não" da Rota 3 ou o bloqueio da Conferência de Indigo), e depois a oculta da sala para sempre.
 
-**But:** Yellow and Misty are hidden as soon as you pass the scene with Gold and Crystal on Route 39, on your way into Olivine City. That scene is the only way to reach Olivine City, and so the Battle Frontier. Nothing ever makes them visible again, so in a normal game **neither ever appears in the partner room**, and this way back into a romance doesn't work. Your first visit to the Trainer House basement in Frontier Access also hides Yellow. Riley and Marley are normally hidden as well, so in practice Blue is the only partner you'll find there. Tested in an emulator with the Route 39 scene's changes applied: the room shows Blue but not Yellow, Misty, Riley or Marley.
+**Mas:** Yellow e Misty ficam ocultas assim que você passa pela cena com Gold e Crystal na Rota 39, a caminho de Olivine City. Essa cena é a única forma de chegar a Olivine City, e portanto à Battle Frontier. Nada nunca as torna visíveis de novo, então em um jogo normal **nenhuma das duas jamais aparece na sala de parceiros**, e esse caminho de volta para um romance não funciona. Sua primeira visita ao subsolo da Trainer House em Frontier Access também oculta Yellow. Riley e Marley normalmente ficam ocultos também, então na prática Blue é o único parceiro que você encontrará lá. Testado em emulador com as alterações da cena da Rota 39 aplicadas: a sala mostra Blue, mas não Yellow, Misty, Riley ou Marley.
 
-**Notes:** for Yellow and Misty, the way to undo a romance lock is the Island Forest wish before the Dream World ([Island Forest (Six Island)](05-saffron-cinnabar.md#island-forest-six-island-before-the-lucky-meowth-god); see [the romance route's central entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry) for every partner's options). See also [the known issue](known-issues.md#yellow-and-misty-in-the-battle-tower-partner-room).
+**Observações:** para Yellow e Misty, a maneira de desfazer um bloqueio de romance é o desejo na Island Forest antes do Dream World ([Island Forest (Six Island)](05-saffron-cinnabar.md#island-forest-six-island-antes-do-deus-meowth-da-sorte); veja [o guia central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central) para as opções de cada par). Veja também [o problema conhecido](known-issues.md#yellow-e-misty-na-sala-de-parceiros-da-battle-tower).
 
-*Source:* script file 75 (script 3 → L1517–L1521 `SetFlag 603`, `ClearFlag 2143`; script 6 → L1654–L1658 `SetFlag 336`, `ClearFlag 2142`; objects 2 (flag 603) and 5 (flag 336)), file 249 L4250–L4254 (Route 39 scene sets 603 and 336), file 746 L80 (Trainer House sets 603). No script clears 603 or 336. Positions in the room: Yellow ≈4,6, Misty ≈7,9.
+*Fonte:* arquivo de script 75 (script 3 → L1517–L1521 `SetFlag 603`, `ClearFlag 2143`; script 6 → L1654–L1658 `SetFlag 336`, `ClearFlag 2142`; objetos 2 (flag 603) e 5 (flag 336)), arquivo 249 L4250–L4254 (cena da Rota 39 marca 603 e 336), arquivo 746 L80 (Trainer House marca 603). Nenhum script limpa 603 ou 336. Posições na sala: Yellow ≈4,6, Misty ≈7,9.
 
-## Battle Frontier: small extras
+## Battle Frontier: pequenos extras
 <!-- quest: kind=side; id=q-0319 -->
 
-- **Free Vs. Recorder:** in the Battle Frontier gatehouse, the man at the upper left gives you a **Vs. Recorder** if you don't have one. The receptionist upgrades it on your first visit.
-- **Frontier Brains welcome:** your first trip into Frontier Access triggers a greeting from Palmer, Argenta, Dahlia, Darach, Caitlin and Thorton. It's story only.
-- The Frontier has the Battle Tower, Factory, Hall, Castle and Arcade challenges, the BP Exchange Service Corner and the Trainer House. Their rules, teams and prizes aren't covered by this guide.
+- **Vs. Recorder grátis:** no portão da Battle Frontier, o homem no canto superior esquerdo dá a você um **Vs. Recorder** se você não tiver um. A recepcionista o atualiza na sua primeira visita.
+- **Boas-vindas dos Frontier Brains:** sua primeira ida a Frontier Access dispara um cumprimento de Palmer, Argenta, Dahlia, Darach, Caitlin e Thorton. É apenas história.
+- A Frontier tem os desafios da Battle Tower, Factory, Hall, Castle e Arcade, o BP Exchange Service Corner e a Trainer House. As regras, equipes e prêmios deles não são cobertos por este guia.
 
-*Source:* script files 80 (script 8, L889 `Vs. Recorder`), 81 (script 2). Vs. Recorder man ≈3,4 in the gatehouse.
+*Fonte:* arquivos de script 80 (script 8, L889 `Vs. Recorder`), 81 (script 2). Homem do Vs. Recorder ≈3,4 no portão.
 
-## Route 42: small extras
+## Rota 42: pequenos extras
 <!-- quest: kind=side; id=q-0320 -->
 
-- **The Smeargle's Sketch** (west end, a few steps east of the gatehouse from Ecruteak, next to a boulder): he's training his Smeargle's Strength. Pick **"That's not how it works"** and talk him through Sketch. If you have a **Heart Scale**, give it: **Meadow Plate**. One-time; without a Heart Scale, come back later.
-- **Blissey's Egg** (the photographer in the middle of the route, just south-west of the middle Mt. Mortar entrance): a Seviper goes for the Blissey's Egg. **"I'll save it"** → wild **Seviper Lv. 30**. Win, the Happiny hatches, and you get a **Stardust**. Catching the Seviper or running away also counts as a win. Losing whites you out and the scene plays again. **"Let nature be"**: the Blissey drives it off herself, no reward, and that choice is final.
-- **Fisherman Manzo** (on the water east of the photographer, with a Corsola): beat him once (Wailord, Seaking, Walrein, Gyarados, Lv. 62–65) for **3 Lure Balls**.
-- **Hiker Dolan:** until the Entei scene he stands at the west end, near the Ecruteak gatehouse, and only talks about a red-haired boy. After the scene he moves to the east end, near the Mahogany side, and offers repeatable Single or Double battles (Lv. 62–64 team plus a Lv. 1 Aron).
-- The **Entei scene** at the east end (Silver, Ariana and a brainwashed Entei; three Multi Battles with Silver, then Ariana's Entei) is story.
+- **O Sketch de Smeargle** (ponta oeste, alguns passos a leste do portão de Ecruteak, perto de uma pedra): ele está treinando o Strength do Smeargle dele. Escolha **"That's not how it works"** e explique Sketch para ele. Se tiver uma **Heart Scale**, entregue-a: **Meadow Plate**. Uma vez; sem Heart Scale, volte depois.
+- **O Ovo de Blissey** (a fotógrafa no meio da rota, logo a sudoeste da entrada central de Mt. Mortar): um Seviper avança para o Ovo de Blissey. **"I'll save it"** → **Seviper Nv. 30** selvagem. Vença, o Happiny nasce e você ganha uma **Stardust**. Capturar o Seviper ou fugir também conta como vitória. Perder faz você desmaiar e a cena toca de novo. **"Deixar a natureza seguir seu curso"**: a própria Blissey o afugenta, sem recompensa, e essa escolha é definitiva.
+- **Fisherman Manzo** (na água a leste da fotógrafa, com um Corsola): derrote-o uma vez (Wailord, Seaking, Walrein, Gyarados, Nv. 62–65) por **3 Lure Balls**.
+- **Hiker Dolan:** até a cena de Entei ele fica na ponta oeste, perto do portão de Ecruteak, e só fala de um garoto ruivo. Depois da cena ele se muda para a ponta leste, perto do lado de Mahogany, e oferece batalhas repetíveis Simples ou em Dupla (equipe Nv. 62–64 mais um Aron Nv. 1).
+- A **cena de Entei** na ponta leste (Silver, Ariana e um Entei com lavagem cerebral; três Batalhas Múltiplas com Silver, depois o Entei de Ariana) faz parte da história.
 
-*Source:* script file 252 (scripts 10, 13, 8, 14, 2; flags 2215, 671, 2213, 2212). The Blissey scene needs flag 671 (set at new game); "Let nature be" clears it. Dolan is object 14: while flag 2212 is clear (before the Entei scene sets it), script 1 moves him to ≈431,175 (L1575) and he says 392#91. Positions: Smeargle man ≈428,179; photographer ≈460,182; Manzo ≈483,177; Dolan ≈500,177.
+*Fonte:* arquivo de script 252 (scripts 10, 13, 8, 14, 2; flags 2215, 671, 2213, 2212). A cena de Blissey exige flag 671 (marcada em novo jogo); "Deixar a natureza seguir seu curso" a limpa. Dolan é o objeto 14: enquanto a flag 2212 está limpa (antes de a cena de Entei marcá-la), o script 1 o move para ≈431,175 (L1575) e ele diz 392#91. Posições: homem do Smeargle ≈428,179; fotógrafa ≈460,182; Manzo ≈483,177; Dolan ≈500,177.
 
-## Mt. Mortar: the runaway Hitmontop and the Hiker's map (→ HM08 Rock Climb)
+## Mt. Mortar: o Hitmontop fujão e o mapa do Hiker (→ HM08 Rock Climb)
 <!-- quest: kind=side; id=q-0321 -->
 
-**Where:** Mt. Mortar 1F. The Hiker is in the north part of the front cave (the part you enter from Route 42), with a Hitmontop next to him. Karate King Kiyo trains in the middle of the back cave, with his Hitmonlee and Hitmonchan.
+**Onde:** Mt. Mortar 1F. O Hiker fica na parte norte da caverna da frente (a parte onde você entra pela Rota 42), com um Hitmontop ao lado. Karate King Kiyo treina no meio da caverna dos fundos, com seu Hitmonlee e Hitmonchan.
 
-**How it works:**
-1. Talk to the Hiker. A Hitmontop snatches his map and runs.
-2. Talk to the Hitmontop: it bolts deeper into the cave. You find it again in the south part of the back cave, about eight steps north of the expedition leader and his Diglett. Talk to it there and it runs off again, this time to Kiyo.
-3. Go to **Kiyo**. The Hitmontop now stands next to him, clutching the map. Talk to Kiyo, pick **"Is that Hitmontop yours?"** and explain. He makes it hand over the **Map**.
-4. Bring the Map to the Hiker and say **Yes**.
+**Como funciona:**
+1. Fale com o Hiker. Um Hitmontop rouba o mapa dele e foge.
+2. Fale com o Hitmontop: ele dispara mais para dentro da caverna. Você o encontra de novo na parte sul da caverna dos fundos, cerca de oito passos ao norte do líder da expedição e seu Diglett. Fale com ele lá e ele foge novamente, desta vez até Kiyo.
+3. Vá até **Kiyo**. O Hitmontop agora fica ao lado dele, segurando o mapa. Fale com Kiyo, escolha **"Is that Hitmontop yours?"** e explique. Ele faz o Pokémon devolver o **Map**.
+4. Leve o Map ao Hiker e diga **Sim**.
 
-**Reward:** **HM08 Rock Climb** from the Hiker. Kiyo also asks you to battle him to humble his Hitmontop. He offers this as soon as he hands you the Map; you don't need to fetch the HM first (**Karate King Kiyo**: Hitmontop, Hitmonlee, Hitmonchan, Gallade, Lucario, Medicham, Lv. 81–82; losing whites you out). Win for a **Shoal Shell**. After that he offers repeatable Single or Double battles.
+**Recompensa:** **HM08 Rock Climb** do Hiker. Kiyo também pede para você enfrentá-lo para dar uma lição de humildade ao Hitmontop. Ele oferece isso assim que entrega o Map; você não precisa pegar a HM primeiro (**Karate King Kiyo**: Hitmontop, Hitmonlee, Hitmonchan, Gallade, Lucario, Medicham, Nv. 81–82; perder faz você desmaiar). Vença por uma **Shoal Shell**. Depois disso ele oferece batalhas Simples ou em Dupla repetíveis.
 
-**Notes:**
-- **Warning:** once you carry HM08, Mr. Pokémon (Route 30) no longer offers his Exp. Share quiz. Do his quiz first if you want it ([known issue](known-issues.md#hm08-and-mr-pokémons-quiz)).
-- If you already own HM08 from elsewhere, the Hiker only explains Rock Climb and won't take the Map back.
+**Observações:**
+- **Aviso:** depois que você carrega a HM08, Mr. Pokémon (Rota 30) não oferece mais seu quiz de Exp. Share. Faça o quiz dele primeiro se quiser ([problema conhecido](known-issues.md#hm08-e-o-quiz-do-mr-pokémon)).
+- Se você já tiver a HM08 de outro lugar, o Hiker só explica Rock Climb e não pega o Map de volta.
 
-*Source:* script file 961 (scripts 7, 5; var 0x40a1; L1422), file 962 (scripts 12, 15; L3156–L3219 moves the Hitmontop to Kiyo, var 0x40a1 3 → 4; Kiyo's menu at 4, battle offer at 5; L4133–L4473; trainer 899). Positions: Hiker ≈33,20 (front cave); Hitmontop ≈54,73, then ≈52,49; Kiyo ≈54,49 (back cave).
+*Fonte:* arquivo de script 961 (scripts 7, 5; var 0x40a1; L1422), arquivo 962 (scripts 12, 15; L3156–L3219 move o Hitmontop até Kiyo, var 0x40a1 3 → 4; menu de Kiyo em 4, oferta de batalha em 5; L4133–L4473; treinador 899). Posições: Hiker ≈33,20 (caverna da frente); Hitmontop ≈54,73, depois ≈52,49; Kiyo ≈54,49 (caverna dos fundos).
 
-## Mt. Mortar: the five-member expedition (the way to the altar; needed in the final chapter)
+## Mt. Mortar: a expedição de cinco membros (o caminho até o altar; necessária no capítulo final)
 <!-- quest: kind=main; id=q-0322 -->
 
-**Where:** Mt. Mortar 1F (both halves) and B1F.
+**Onde:** Mt. Mortar 1F (ambas as metades) e B1F.
 
-**Who gets it / when:** the members are there from the start, and you can finish the expedition any time. In the **final chapter** it's how you reach Ariana and the statue that leads on to Giovanni and Palkia.
+**Quem recebe / quando:** os membros estão lá desde o início, e você pode concluir a expedição a qualquer momento. No **capítulo final** é assim que você chega até Ariana e a estátua que leva até Giovanni e Palkia.
 
-**How it works:**
-1. **Leader** (Psychic with a Diglett, just inside the back cave at its south edge, a few steps west of the middle passage from the front cave): "Are you a really strong Trainer?" → **Yes**, beat **Psychic Hewitt** (Lv. 22–25), and agree to join. He wants **three more members**.
-2. Recruit them, in any order:
-   - **Battle Girl** with a Machop (west side of the back cave): beat **Battle Girl Milly** (Lv. 20–21), then choose **"Join our expedition"** ("Nothing fun here" just loops).
-   - **Kid with a Squirtle** (north-east of the back cave, below a ledge): choose **"Then join our team"**. He wants a **Focus Sash**, and it's taken from your Bag. Without one he waits.
-   - **Man with a Magnemite** (front cave, east of centre): **"Join an expedition?"** and pass his **five-question outdoors quiz**. You need all five right. A wrong answer doesn't stop the quiz: you answer all five, he turns you down at the end, and you can try again at once.
+**Como funciona:**
+1. **Líder** (Psychic com um Diglett, logo na entrada da caverna dos fundos na borda sul, alguns passos a oeste da passagem central que vem da caverna da frente): "Você é mesmo um Treinador forte?" → **Sim**, derrote **Psychic Hewitt** (Nv. 22–25) e concorde em entrar para o grupo. Ele quer **mais três membros**.
+2. Recrute-os, em qualquer ordem:
+   - **Battle Girl** com um Machop (lado oeste da caverna dos fundos): derrote **Battle Girl Milly** (Nv. 20–21), depois escolha **"Join our expedition"** ("Nothing fun here" só repete).
+   - **Garoto com um Squirtle** (nordeste da caverna dos fundos, abaixo de um degrau): escolha **"Then join our team"**. Ele quer um **Focus Sash**, que é retirado da sua Mochila. Sem um, ele espera.
+   - **Homem com um Magnemite** (caverna da frente, a leste do centro): **"Join an expedition?"** e passe no **quiz de cinco perguntas ao ar livre** dele. É preciso acertar todas as cinco. Uma resposta errada não interrompe o quiz: você responde às cinco, ele recusa no final e você pode tentar de novo na hora.
 
-| Question | Answer |
+| Pergunta | Resposta |
 |---|---|
-| Badge needed for Strength in Johto | **Goldenrod Gym** |
-| Which can't use Flash | **Chimchar** |
-| Item that cuts cave encounters | **Cleanse Tag** |
-| A poisoned Pokémon left untreated while travelling | **It toughs it out** |
-| A teammate runs into trouble | **Step in and help** |
+| Insígnia necessária para Strength em Johto | **Goldenrod Gym** |
+| Qual não pode usar Flash | **Chimchar** |
+| Item que reduz encontros em cavernas | **Cleanse Tag** |
+| Um Pokémon envenenado sem tratamento durante a viagem | **It toughs it out** |
+| Um colega de equipe entra em apuros | **Step in and help** |
 
-3. Report to the leader: the team sets off. Along the way the members use their Pokémon: the Diglett carries everyone down a rock wall (**"Take me down"**, or "I can manage" and use your own Rock Climb), the Machop moves a boulder, the Squirtle ferries everyone over the B1F pool (**"Take me across"**, or Surf yourself), and the Magnemite repairs the warped space in the rock maze.
-4. The team settles at the altar on B1F.
+3. Relate ao líder: a equipe parte. Pelo caminho os membros usam seus Pokémon: o Diglett leva todo mundo paredão abaixo (**"Take me down"**, ou "I can manage" e use seu próprio Rock Climb), o Machop empurra uma pedra, o Squirtle atravessa todo mundo pela lagoa do B1F (**"Take me across"**, ou use Surf você mesmo) e o Magnemite conserta o espaço distorcido no labirinto de pedras.
+4. A equipe se instala no altar no B1F.
 
-**Reward:** no item. It opens the way through the rock maze to the ancient statue.
+**Recompensa:** nenhum item. Isso abre o caminho pelo labirinto de pedras até a estátua antiga.
 
-**Notes:**
-- In the final chapter, Executive **Ariana** is at the statue. Beat her (Tyranitar, Hippowdon, Rhyperior, Scizor, Nidoqueen, Aggron, all Lv. 90; losing whites you out) and the statue sends you on after Giovanni. After your **final** Hall of Fame entry the statue sends you through again ("resonated with the Lustrous Orb"; you don't actually need to carry the orb).
-- A Hiker on the west side of B1F, about 20 steps south of the altar, will Escape Rope you out whenever you like.
-- **Warning:** after [Lance visits your house](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame) (after your final Hall of Fame entry), see the [Burned Tower release scene](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-and-the-three-beasts-post-game-frees-entei-suicune-raikou) **before** you rematch the expedition leader. Beating him in that window resets the expedition's progress, even if you finished it before, and the scene that frees Entei, Raikou and Suicune never plays. To avoid the battle, answer No to "Are you a really strong Trainer?" (suspected hack bug; [known issue](known-issues.md#burned-tower-beasts-scene-and-the-expedition-leader)). No effect of a rematch after that scene was found.
+**Observações:**
+- No capítulo final, a Executiva **Ariana** está na estátua. Derrote-a (Tyranitar, Hippowdon, Rhyperior, Scizor, Nidoqueen, Aggron, todos Nv. 90; perder faz você desmaiar) e a estátua manda você adiante atrás de Giovanni. Após sua entrada **final** no Hall da Fama, a estátua manda você de volta ("ressonou com a Lustrous Orb"; na verdade não é preciso carregar a esfera).
+- Um Hiker no lado oeste do B1F, cerca de 20 passos ao sul do altar, tira você com Escape Rope sempre que você quiser.
+- **Aviso:** depois que [Lance visitar sua casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final) (após sua entrada final no Hall da Fama), veja a [cena de libertação da Burned Tower](10-ecruteak-olivine.md#burned-tower-prof-hale-molly-e-as-três-feras-pós-jogo-liberta-entei-suicune-e-raikou) **antes** de enfrentar o líder da expedição novamente. Vencê-lo nessa janela reinicia o progresso da expedição, mesmo se você já a tiver concluído antes, e a cena que liberta Entei, Raikou e Suicune nunca acontece. Para evitar a batalha, responda Não para "Você é mesmo um Treinador forte?" (suspeita de bug da hack; [problema conhecido](known-issues.md#cena-das-feras-na-burned-tower-e-o-líder-da-expedição)). Não foi encontrado nenhum efeito de uma revanche após essa cena.
 
-*Source:* script file 962 (scripts 2, 4, 6, 10, 11; L3424–L3483, L5052, L5709; flags 2214, 2217, 2218; var 0x409f 3→5→6→7), file 961 (script 2, L721–L3199), file 98 (scripts 5, 6, 16, 3; var 0x409f 8→10; trainers 893, 897, 898; statue after flag 2261 = final Hall of Fame), file 246 L287 (flag 461, the members' hide flag: no script sets it before the team sets off, when file 962 script 11 hides them (L1783–L1811 `HidePerson`); quiz failure = msg 38). Positions: leader ≈51,81, Battle Girl ≈35,51, kid ≈70,28 (back cave); Magnemite man ≈61,39 (front cave); B1F Hiker ≈25,36.
+*Fonte:* arquivo de script 962 (scripts 2, 4, 6, 10, 11; L3424–L3483, L5052, L5709; flags 2214, 2217, 2218; var 0x409f 3→5→6→7), arquivo 961 (script 2, L721–L3199), arquivo 98 (scripts 5, 6, 16, 3; var 0x409f 8→10; treinadores 893, 897, 898; estátua após flag 2261 = Hall da Fama final), arquivo 246 L287 (flag 461, a flag de ocultação dos membros: nenhum script a marca antes de a equipe partir, quando arquivo 962 script 11 os oculta (L1783–L1811 `HidePerson`); falha do quiz = msg 38). Posições: líder ≈51,81, Battle Girl ≈35,51, garoto ≈70,28 (caverna dos fundos); homem do Magnemite ≈61,39 (caverna da frente); Hiker do B1F ≈25,36.
 
-## Boot Camp Ruins: the Team Rocket PC password (story; Mahogany Rocket base chapter)
+## Boot Camp Ruins: a senha do PC da Equipe Rocket (história; capítulo da base Rocket de Mahogany)
 <!-- quest: kind=main; id=q-0323 -->
 
-**Where:** Boot Camp Ruins, the old Team Rocket training camp reached from Mt. Mortar B1F. Your friend (Green for male players, Red for female players) and Silver are waiting inside.
+**Onde:** Boot Camp Ruins, o antigo campo de treinamento da Equipe Rocket acessado a partir de Mt. Mortar B1F. Seu amigo (Green para jogadores meninos, Red para jogadoras meninas) e Silver esperam lá dentro.
 
-**Who gets it / when:** during the Mahogany Town Rocket-base chapter, once Pryce in the Mahogany souvenir shop tells you to search outside ([next entry](#mahogany-town--team-rocket-hq-the-radio-wave-investigation-story-where-to-go-next), step 1). The ruins' door is at the far east end of **Mt. Mortar B1F**.
+**Quem recebe / quando:** durante o capítulo da base Rocket de Mahogany Town, assim que Pryce na loja de lembranças de Mahogany manda você procurar do lado de fora ([próximo tópico](#mahogany-town--team-rocket-hq-a-investigação-das-ondas-de-rádio-história-para-onde-ir-depois), etapa 1). A porta das ruínas fica bem na extremidade leste de **Mt. Mortar B1F**.
 
-**How it works:**
-1. Enter; Green/Red and Silver explain the boot camp. Green/Red suspects a secret passage to the Mahogany base.
-2. Check the **PC in the office** (north-east room): it needs a password. Talk to Green/Red and choose **"A PC still works"**; the three of you gather at the PC. Talk to Green/Red again there.
-3. Silver finds a crumpled note in the trash can: **325003225300469**. The first try fails at the 5th digit, so the password has 5 digits.
-4. Read **Archer's notebook**, lying next to a Persian statue in the big hall on the south side of the ruins. It has four pages (answer "Keep reading?" to turn them); pages 1, 2 and 4 end with the hints *"Three digits"*, *"Index number"* and *"What it stands on"*. Split the number into three-digit Pokédex numbers: 325 Spoink, 003 Venusaur, 225 Delibird, 300 Skitty, 469 Yanmega. Count the legs each one stands on.
-5. Talk to Green/Red → **"Let me guess"** and enter **1 4 2 4 6**. A wrong digit gives "Beep! Error!"; you can retry as often as you like.
-6. The passage opens with a noise in the room to the south. Go there: the Persian statue next to Archer's notebook has slid aside and uncovered a staircase (Silver comments as you walk up to it). Go down, and at the next Persian statue Silver's face opens it. The statue closes behind you, so the only way out is through the Rocket base (exit via the Mahogany Town shop).
+**Como funciona:**
+1. Entre; Green/Red e Silver explicam o campo de treinamento. Green/Red suspeita de uma passagem secreta para a base de Mahogany.
+2. Examine o **PC no escritório** (sala nordeste): ele pede senha. Fale com Green/Red e escolha **"A PC still works"**; vocês três se reúnem no PC. Fale com Green/Red lá novamente.
+3. Silver encontra um bilhete amassado na lixeira: **325003225300469**. A primeira tentativa falha no 5º dígito, então a senha tem 5 dígitos.
+4. Leia o **caderno de Archer**, caído ao lado de uma estátua de Persian no grande salão do lado sul das ruínas. Ele tem quatro páginas (responda "Keep reading?" para virá-las); as páginas 1, 2 e 4 terminam com as dicas *"Three digits"*, *"Index number"* e *"No que ela se apoia"*. Separe o número em números da Pokédex de três dígitos: 325 Spoink, 003 Venusaur, 225 Delibird, 300 Skitty, 469 Yanmega. Conte em quantas patas cada um se apoia.
+5. Fale com Green/Red → **"Deixe-me adivinhar"** e digite **1 4 2 4 6**. Um dígito errado dá "Beep! Error!"; você pode tentar quantas vezes quiser.
+6. A passagem abre com um barulho na sala ao sul. Vá até lá: a estátua de Persian ao lado do caderno de Archer deslizou e revelou uma escada (Silver comenta quando você se aproxima). Desça e, na estátua de Persian seguinte, o rosto de Silver a abre. A estátua fecha atrás de você, então a única saída é pela base Rocket (saia pela loja de Mahogany Town).
 
-*Source:* script file 881 (scripts 1–5, 8, 13; password check L2424–L3662; var 0x4098 21→26; notebook = script 7, pages 572#92–95). Positions: ruins door ≈87,79 on Mt. Mortar B1F; PC ≈32,7; notebook ≈37,25; statue ≈36,22; Silver's staircase line on ≈32,22. Female players get Silver's line 572#91 in the wrong spot, and 572#90 reads out digits that match neither the note nor the answer (known issue: boot-camp-ruins-password-lines).
+*Fonte:* arquivo de script 881 (scripts 1–5, 8, 13; verificação de senha L2424–L3662; var 0x4098 21→26; caderno = script 7, páginas 572#92–95). Posições: porta das ruínas ≈87,79 em Mt. Mortar B1F; PC ≈32,7; caderno ≈37,25; estátua ≈36,22; fala de Silver na escada em ≈32,22. Jogadoras meninas recebem a fala de Silver 572#91 no ponto errado, e 572#90 lê dígitos que não batem nem com o bilhete nem com a resposta (problema conhecido: boot-camp-ruins-password-lines).
 
-## Mahogany Town → Team Rocket HQ: the radio-wave investigation (story; where to go next)
+## Mahogany Town → Team Rocket HQ: a investigação das ondas de rádio (história; para onde ir depois)
 <!-- quest: kind=main; id=q-0324 -->
 
-**Where:** the Mahogany Town souvenir shop (the west door of the shop building in the middle of town), the Team Rocket HQ below it (B1F, B2F, B3F) and Archer's room.
+**Onde:** a loja de lembranças de Mahogany Town (a porta oeste do prédio da loja no meio da cidade), o Team Rocket HQ abaixo dela (B1F, B2F, B3F) e a sala de Archer.
 
-**Who gets it / when:** straight after the Lake of Rage red Gyarados chapter ([Lake of Rage: the red Gyarados and the radio transmitters](12-lake-of-rage-to-sinjoh.md#lake-of-rage-the-red-gyarados-and-the-radio-transmitters-story-how-to-move-on)). Walk up to the souvenir shop door and Gold, Crystal, Lance and Pryce go in with you.
+**Quem recebe / quando:** logo após o capítulo do Gyarados vermelho em Lake of Rage ([Lake of Rage: o Gyarados vermelho e os transmissores de rádio](12-lake-of-rage-to-sinjoh.md#lake-of-rage-o-gyarados-vermelho-e-os-transmissores-de-rádio-história-como-avançar)). Aproxime-se da porta da loja de lembranças e Gold, Crystal, Lance e Pryce entram com você.
 
-**How it works:**
-1. **The shop search.** The clerk denies everything and nothing turns up. Talk to **Pryce** in the shop: he tells you to search *outside*, around the shop, for other places Team Rocket could hide. The answer is the Team Rocket base in Mt. Mortar and its hidden passage (the Boot Camp Ruins at the east end of Mt. Mortar B1F; see [the previous entry](#boot-camp-ruins-the-team-rocket-pc-password-story-mahogany-rocket-base-chapter) for the password). You enter B1F from that passage, with Green (Red for female players) and Silver.
-2. **B1F.** As you arrive, a Grunt battles you (Spiritomb 62, Charizard 63, Octillery 64, Roselia 65; losing whites you out). The Persian statues are cameras. Walking in front of one (three spots) calls two Grunts into a Double Battle. Some floor tiles are traps that start wild battles with a Koffing (Lv. 21), Voltorb (Lv. 23) or Geodude (Lv. 21). In the control room at the south end of the floor, Green/Red and Silver make the operator unlock every passage. The shop's hidden stairs open too, and Lance, Pryce, Gold and Crystal join you. There's a **Sun Stone** item ball on this floor.
+**Como funciona:**
+1. **A busca na loja.** O atendente nega tudo e nada aparece. Fale com **Pryce** na loja: ele manda você procurar *do lado de fora*, ao redor da loja, outros lugares onde a Equipe Rocket possa estar escondida. A resposta é a base da Equipe Rocket em Mt. Mortar e sua passagem escondida (as Boot Camp Ruins na ponta leste de Mt. Mortar B1F; veja [o tópico anterior](#boot-camp-ruins-a-senha-do-pc-da-equipe-rocket-história-capítulo-da-base-rocket-de-mahogany) para a senha). Você entra no B1F por essa passagem, com Green (Red para jogadoras meninas) e Silver.
+2. **B1F.** Assim que você chega, um Recruta enfrenta você (Spiritomb 62, Charizard 63, Octillery 64, Roselia 65; perder faz você desmaiar). As estátuas de Persian são câmeras. Passar na frente de uma (três pontos) chama dois Recrutas para uma Batalha em Dupla. Alguns quadrados do piso são armadilhas que iniciam batalhas selvagens com Koffing (Nv. 21), Voltorb (Nv. 23) ou Geodude (Nv. 21). Na sala de controle na ponta sul do andar, Green/Red e Silver obrigam o operador a destrancar todas as passagens. A escada escondida da loja também abre, e Lance, Pryce, Gold e Crystal se juntam a você. Há uma Poké Ball de item com uma **Sun Stone** nesse andar.
 3. **B2F.**
-   - Butch and Cassidy block the east side with a 2-on-1 Double Battle.
-   - **Scientist Fujimoto** stands in a corner on the east side, about halfway down the floor ("What are you doing in this corner?!"). Beat him and pick up the **Secret Key** item ball beside him (you need it on B3F).
-   - Silver is losing to Karen. "Help Silver?" **Yes** starts a battle with Karen (Lv. 90). No does nothing, and you can come back to it. Karen isn't missable: Silver leaves once Archer's room is done, but Karen stays on B2F until you beat her, and talking to her still starts the battle (tested in an emulator after the chapter).
-   - The sealed door in the middle wants the spoken password "Team Rocket will rule the world!" in Petrel's voice. Saying it yourself always fails ("Voiceprint mismatch").
-4. **B3F** (full walkthrough: [Team Rocket HQ B3F: the two passwords and the Secret Key door](12-lake-of-rage-to-sinjoh.md#team-rocket-hq-b3f-the-two-passwords-and-the-secret-key-door-continues-battle-frontier-cianwood-city-and-mahogany-towns-mahogany-town--team-rocket-hq)).
-   - Charon and Cyrus take you on in a **Double Battle**. Afterwards Gold tells you the first password: **"Slowpoke Tail"**.
-   - Ariana and Lawrence challenge you to a **Multi Battle**, with Crystal as your partner.
-   - **Scientist Watanabe** guards a PC. Beat him and he gives you the second password: **"Raticate Tail"**.
-   - The door to the Executives' room needs the **Secret Key** and both passwords. Behind it, "Giovanni" turns out to be **Petrel** in disguise; beat him. Then go on to Archer's room.
-5. **Archer's room.** Proton and the Marauder take you on in a Double Battle, and **Archer attacks straight after with no healing in between**, so go in healed and carry restoring items. If you lose either battle you black out. Pryce saves Prof. Hale, and Petrel's **Chatot** is left behind repeating Petrel's line. Everyone goes back to the B2F door and the Chatot opens it.
-6. **The radio room.** Electrode are wired into the machine in two rows. Yours is the one at the south end of the west row, the one that asks "Stop it?". Answer **Yes** and fight a wild **Electrode (Lv. 50)**. Beating it, catching it or running away all count. Your friends deal with the rest. Pryce's radio then works again, and the chapter ends.
+   - Butch e Cassidy bloqueiam o lado leste com uma Batalha em Dupla 2 contra 1.
+   - **Scientist Fujimoto** fica em um canto no lado leste, mais ou menos na metade do andar ("O que você está fazendo neste canto?!"). Derrote-o e pegue a Poké Ball de item com a **Secret Key** ao lado dele (você precisa dela no B3F).
+   - Silver está perdendo para Karen. "Ajudar Silver?" **Sim** inicia uma batalha contra Karen (Nv. 90). Não não faz nada, e você pode voltar depois. Karen não é perdível: Silver vai embora quando a sala de Archer termina, mas Karen continua no B2F até você vencê-la, e falar com ela ainda inicia a batalha (testado em emulador após o capítulo).
+   - A porta selada no meio pede a senha falada "A Equipe Rocket dominará o mundo!" na voz de Petrel. Falar você mesmo sempre falha ("Impressão de voz incompatível").
+4. **B3F** (detonado completo: [Team Rocket HQ B3F: as duas senhas e a porta da Secret Key](12-lake-of-rage-to-sinjoh.md#team-rocket-hq-b3f-as-duas-senhas-e-a-porta-da-secret-key-continua-mahogany-town--team-rocket-hq-de-battle-frontier-cianwood-city-e-mahogany-town)).
+   - Charon e Cyrus enfrentam você em uma **Batalha em Dupla**. Depois Gold conta a primeira senha: **"Slowpoke Tail"**.
+   - Ariana e Lawrence desafiam você para uma **Batalha Múltipla**, com Crystal como parceira.
+   - **Scientist Watanabe** guarda um PC. Derrote-o e ele dá a segunda senha: **"Raticate Tail"**.
+   - A porta da sala dos Executivos exige a **Secret Key** e as duas senhas. Atrás dela, "Giovanni" revela ser **Petrel** disfarçado; derrote-o. Depois siga para a sala de Archer.
+5. **Sala de Archer.** Proton e o Marauder enfrentam você em uma Batalha em Dupla, e **Archer ataca logo em seguida sem cura no meio**, então entre curado e leve itens de cura. Se perder qualquer uma das batalhas, você desmaia. Pryce salva Prof. Hale, e o **Chatot** de Petrel fica para trás repetindo a fala de Petrel. Todos voltam à porta do B2F e o Chatot a abre.
+6. **A sala do rádio.** Há Electrode ligados à máquina em duas fileiras. O seu é o da ponta sul da fileira oeste, o que pergunta "Parar isso?". Responda **Sim** e enfrente um **Electrode (Nv. 50)** selvagem. Derrotá-lo, capturá-lo ou fugir contam igualmente. Seus amigos cuidam do resto. O rádio de Pryce então volta a funcionar, e o capítulo termina.
 
-**Reward:** the Mahogany Gym reopens, because Pryce cancels his retirement (next entry). The souvenir shop reopens with local snacks: Lava Cookie $800, Old Gateau $800, Moomoo Milk $2,000.
+**Recompensa:** o Ginásio de Mahogany reabre, porque Pryce cancela a aposentadoria (próximo tópico). A loja de lembranças reabre com lanches locais: Lava Cookie $800, Old Gateau $800, Moomoo Milk $2.000.
 
-**Notes:**
-- **Don't miss the Rainbow Wing.** It's an item ball in Archer's room. Morty needs it in Ecruteak before you can climb the Bell Tower ([Bell Tower: Ho-Oh is stolen](10-ecruteak-olivine.md#bell-tower-ho-oh-is-stolen-league-hq-round-4-continues-pokémon-league-mt-silver-and-new-bark-towns-league-hq-entry)). The shop guard lets you back into the base afterwards ("you're the League Champion"), so you can fetch it later.
-- Archer's notebook in the same room tells how Team Rocket used Prof. Hale. Reading it is optional.
-- **Petrel's Chatot (one chance):** when the radio-room scene ends, everyone leaves except Petrel's Chatot, about six steps south and two east of where you're standing. Talk to it **before you leave B2F**: "Petrel's Chatot. Nobody wants it anymore. Catch it?" → **Yes** starts a wild battle with a **Chatot (Lv. 10)** you can catch. After that battle the Chatot is gone, however it ends (caught, knocked out, run from, or a loss that whites you out), and if you leave the floor without talking to it, it's gone for good. Tested in an emulator: the Chatot is still there after the scene and offers the battle.
+**Observações:**
+- **Não perca a Rainbow Wing.** É uma Poké Ball de item na sala de Archer. Morty precisa dela em Ecruteak para você poder subir a Bell Tower ([Bell Tower: Ho-Oh é roubado](10-ecruteak-olivine.md#bell-tower-ho-oh-é-roubado-4ª-rodada-do-quartel-general-da-liga-continua-a-entrada-do-quartel-general-da-liga-de-liga-pokémon-mt-silver-e-new-bark-town)). O guarda da loja deixa você voltar para a base depois ("você é o Campeão da Liga"), então dá para buscá-la mais tarde.
+- O caderno de Archer na mesma sala conta como a Equipe Rocket usou Prof. Hale. Lê-lo é opcional.
+- **O Chatot de Petrel (chance única):** quando a cena da sala do rádio termina, todo mundo vai embora exceto o Chatot de Petrel, cerca de seis passos ao sul e dois a leste de onde você está parado. Fale com ele **antes de sair do B2F**: "Petrel's Chatot. Nobody wants it anymore. Catch it?" → **Sim** inicia uma batalha selvagem com um **Chatot (Nv. 10)** que você pode capturar. Depois dessa batalha o Chatot some, termine como terminar (capturado, nocauteado, fuga ou derrota que faz você desmaiar), e se você sair do andar sem falar com ele, ele desaparece para sempre. Testado em emulador: o Chatot continua lá após a cena e oferece a batalha.
 
-*Source:* script files 926 (Mahogany Town, script 1), 88 (souvenir shop, scripts 7, 10, 6), 89 (B1F; arrival battle TrainerBattle 902 at L183; camera Double Battles 903+904, 905+906, 907+908), 90 (B2F; Butch/Cassidy 810+812; Fujimoto 910 at ≈47,16 with the Secret Key ball ≈46,16; Karen 909 = object 26, hide flag 486, set only after her battle (L3621), so Archer's room (flag 498) doesn't hide her; Petrel's Chatot = object 31, script 6, hide flag 500: the radio-room ending (script 5, L2582–L2813) hides the others in its group, which sets 500, the Chatot then offers "Catch it?" (L2874, `WildBattle 441`, Lv. 10) and is hidden after any result but a loss (`CheckBattleWon` L3657; a loss → `WhiteOut` L3629, which takes you off the floor) (L3674); once you leave, flag 500 keeps it hidden; emulator CN and EN: Chatot at ≈33,24 after the scene, messages 111#84/#99, then the battle), 91 (B3F; Charon + Cyrus 553+817; Multi Battle: partner Crystal 911 vs Ariana 893 + Lawrence 549; Watanabe 912; Secret Key check, both passwords; Petrel 816), 933 (Archer's room, map 133; Rainbow Wing = script 6, flag 2334), 881 (Mt. Mortar passage, vars 0x4098 = 21–26, not covered here). Shop door ≈528,174. Radio room Electrode: "Stop it?" one ≈21,16.
+*Fonte:* arquivos de script 926 (Mahogany Town, script 1), 88 (loja de lembranças, scripts 7, 10, 6), 89 (B1F; batalha de chegada TrainerBattle 902 em L183; Batalhas em Dupla das câmeras 903+904, 905+906, 907+908), 90 (B2F; Butch/Cassidy 810+812; Fujimoto 910 em ≈47,16 com a Poké Ball da Secret Key ≈46,16; Karen 909 = objeto 26, flag de ocultação 486, marcada apenas após a batalha dela (L3621), então a sala de Archer (flag 498) não a oculta; Chatot de Petrel = objeto 31, script 6, flag de ocultação 500: o fim da sala do rádio (script 5, L2582–L2813) oculta os outros do grupo, o que marca 500, o Chatot então oferece "Catch it?" (L2874, `WildBattle 441`, Nv. 10) e fica oculto após qualquer resultado exceto derrota (`CheckBattleWon` L3657; derrota → `WhiteOut` L3629, que tira você do andar) (L3674); quando você sai, a flag 500 o mantém oculto; emulador CN e EN: Chatot em ≈33,24 após a cena, mensagens 111#84/#99, depois a batalha), 91 (B3F; Charon + Cyrus 553+817; Batalha Múltipla: parceira Crystal 911 vs Ariana 893 + Lawrence 549; Watanabe 912; verificação da Secret Key, ambas as senhas; Petrel 816), 933 (sala de Archer, mapa 133; Rainbow Wing = script 6, flag 2334), 881 (passagem de Mt. Mortar, vars 0x4098 = 21–26, não coberta aqui). Porta da loja ≈528,174. Electrode da sala do rádio: o de "Parar isso?" ≈21,16.
 
-## Mahogany Gym: Pryce's no-weather Double Battle (the Glacier Badge)
+## Ginásio de Mahogany: a Batalha em Dupla sem clima de Pryce (a Insígnia da Geleira)
 <!-- quest: kind=main; id=q-0325 -->
 
-**Where:** Mahogany Gym (south-west building).
+**Onde:** Ginásio de Mahogany (prédio sudoeste).
 
-**Who gets it / when:** only after the Team Rocket HQ chapter. Until then a guard at the back of the entrance hall says the Gym is closed because Pryce is retiring.
+**Quem recebe / quando:** apenas após o capítulo do Team Rocket HQ. Até lá um guarda no fundo do hall de entrada diz que o Ginásio está fechado porque Pryce está se aposentando.
 
-**How it works:**
-1. Talk to Pryce and say **Yes** to his challenge.
-2. His rule is a **Double Battle** (you need at least 2 Pokémon), with **no Pokémon whose Ability changes the weather**. The check is by species, not by actual Ability. If any of these is in your party he sends you away ([known issue](known-issues.md#pryces-weather-rule)): Charizard, Vulpix, Ninetales, Dewgong, Articuno, Politoed, Slugma, Magcargo, Kingdra, Entei, Tyranitar, Pelipper, Wailord, Torkoal, Relicanth, Kyogre, Groudon, Rayquaza, Hippopotas, Hippowdon, Snover, Abomasnow, Probopass, Froslass, Gigalith, Amaura, Aurorus, Frosmoth. Put them in the PC first.
-3. Win the Double Battle against **Pryce**: Lv. 85 Abomasnow, Froslass, Mamoswine, Walrein, Delibird and Dewgong. He sends out his six two at a time.
+**Como funciona:**
+1. Fale com Pryce e diga **Sim** ao desafio dele.
+2. A regra dele é uma **Batalha em Dupla** (você precisa de pelo menos 2 Pokémon), **sem nenhum Pokémon cuja Habilidade altere o clima**. A verificação é por espécie, não pela Habilidade real. Se qualquer um destes estiver na sua equipe ele manda você embora ([problema conhecido](known-issues.md#regra-de-clima-do-pryce)): Charizard, Vulpix, Ninetales, Dewgong, Articuno, Politoed, Slugma, Magcargo, Kingdra, Entei, Tyranitar, Pelipper, Wailord, Torkoal, Relicanth, Kyogre, Groudon, Rayquaza, Hippopotas, Hippowdon, Snover, Abomasnow, Probopass, Froslass, Gigalith, Amaura, Aurorus, Frosmoth. Guarde-os no PC primeiro.
+3. Vença a Batalha em Dupla contra **Pryce**: Abomasnow, Froslass, Mamoswine, Walrein, Delibird e Dewgong Nv. 85. Ele manda os seis de dois em dois.
 
-**Reward:** **Glacier Badge**, and Pryce's number in the Pokégear.
+**Recompensa:** **Insígnia da Geleira**, e o número de Pryce no Pokégear.
 
-**Notes:**
-- After the Badge, Pryce offers "Let's train" (a rematch without restrictions against a Lv. 89–90 team, Singles or Doubles, repeatable) and "Let's take a photo".
-- His student, just inside the door of Pryce's room next to a Froslass, then teaches **Haze** for free.
-- Losing blacks you out, and you can retry.
+**Observações:**
+- Depois da Insígnia, Pryce oferece "Vamos treinar" (uma revanche sem restrições contra uma equipe Nv. 89–90, Simples ou em Dupla, repetível) e "Vamos tirar uma foto".
+- O aluno dele, logo dentro da porta da sala de Pryce ao lado de um Froslass, passa a ensinar **Haze** de graça.
+- Perder faz você desmaiar, e você pode tentar de novo.
 
-*Source:* script file 928 (Gym leader room, script 1, L252 species check, TrainerBattle 32 32 at L801, GiveBadge 14; rematch trainer 716), 930 (Gym entrance guard, hidden by flag 485 which is set at the end of file 90). Positions: guard ≈3,3 in the entrance hall; Haze student ≈3,17 in Pryce's room.
+*Fonte:* arquivo de script 928 (sala do líder do Ginásio, script 1, L252 verificação de espécies, TrainerBattle 32 32 em L801, GiveBadge 14; treinador da revanche 716), 930 (guarda da entrada do Ginásio, oculto pela flag 485 marcada no final do arquivo 90). Posições: guarda ≈3,3 no hall de entrada; aluno de Haze ≈3,17 na sala de Pryce.
 
-## Mahogany Town: the Girafarig meditator (→ Shell Bell)
+## Mahogany Town: o meditador do Girafarig (→ Shell Bell)
 <!-- quest: kind=side; id=q-0326 -->
 
-**Where:** Mahogany Town, north side of town, a few steps east of the Route 43 gate: **Magician Colum**, the man training beside his Girafarig.
+**Onde:** Mahogany Town, lado norte da cidade, alguns passos a leste do portão da Rota 43: **Magician Colum**, o homem treinando ao lado do Girafarig dele.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:** he asks whether you understand becoming one with your Pokémon. Answer **Yes** and he tests you in a battle. It's a tough full team at Lv. 81–82: Girafarig, Wigglytuff, Gardevoir, Gallade, Pikachu and Togekiss. Treat it as a post-game fight.
+**Como funciona:** ele pergunta se você entende o que é se tornar um com seu Pokémon. Responda **Sim** e ele testa você em uma batalha. É uma equipe completa difícil no Nv. 81–82: Girafarig, Wigglytuff, Gardevoir, Gallade, Pikachu e Togekiss. Trate como uma luta de pós-jogo.
 
-**Reward:** **Shell Bell** (one time).
+**Recompensa:** **Shell Bell** (uma única vez).
 
-**Notes:** if you lose you black out. Answer No and he just leaves you to think about it. You can come back later.
+**Observações:** se perder você desmaia. Responda Não e ele apenas deixa você pensar a respeito. Você pode voltar depois.
 
-*Source:* script file 926 (script 16, trainer 913, flag 505). Position ≈533,168.
+*Fonte:* arquivo de script 926 (script 16, treinador 913, flag 505). Posição ≈533,168.
 
-## Mahogany Pokémon Center: Durin Berries for the Ice Path (→ 15 Durin Berries)
+## Centro Pokémon de Mahogany: Durin Berries para a Ice Path (→ 15 Durin Berries)
 <!-- quest: kind=side; id=q-0327 -->
 
-**Where:** Mahogany Pokémon Center, the nurse-assistant on the right.
+**Onde:** Centro Pokémon de Mahogany, a assistente de enfermeira à direita.
 
-**Who gets it / when:** after the Team Rocket HQ chapter.
+**Quem recebe / quando:** após o capítulo do Team Rocket HQ.
 
-**How it works:** she asks you to take Durin Berries to a Trainer in the **Ice Path** whose Pokémon is sick. Say **Yes** and she gives you **15 Durin Berries**: 10 for him and 5 for you. Take at least 10 to the Swinub Trainer in the Ice Path ([Ice Path B2F: the cursed tunnel, Swinub and the Anti-Age Spray](12-lake-of-rage-to-sinjoh.md#ice-path-b2f-the-cursed-tunnel-swinub-and-the-anti-age-spray-needed-in-the-final-chapter)). You need 20 Durin Berries in all for the spray ([known issue](known-issues.md#durin-berries-for-the-anti-age-spray)). He counts them and turns you away if you have fewer than 10.
+**Como funciona:** ela pede para você levar Durin Berries a um Treinador na **Ice Path** cujo Pokémon está doente. Diga **Sim** e ela dá a você **15 Durin Berries**: 10 para ele e 5 para você. Leve pelo menos 10 para o Treinador do Swinub na Ice Path ([Ice Path B2F: o túnel amaldiçoado, Swinub e o Anti-Age Spray](12-lake-of-rage-to-sinjoh.md#ice-path-b2f-o-túnel-amaldiçoado-swinub-e-o-anti-age-spray-necessário-no-capítulo-final)). Você precisa de 20 Durin Berries no total para o spray ([problema conhecido](known-issues.md#durin-berries-para-o-anti-age-spray)). Ele conta as frutas e dispensa você se tiver menos de 10.
 
-**Reward:** the 5 spare Durin Berries. The Ice Path Trainer takes **10 Durin Berries** and gives you a **Sacred Ash**.
+**Recompensa:** as 5 Durin Berries extras. O Treinador da Ice Path pega **10 Durin Berries** e dá a você uma **Sacred Ash**.
 
-**Notes:** say No and she asks someone else, but you can talk to her again. Durin Berries are also used in the Ice Path's anti-curse spray recipe (10 Durin Berries, 5 Rare Candies, Sacred Ash, Fresh Water, $10,000), so don't sell them.
+**Observações:** diga Não e ela pede a outra pessoa, mas você pode falar com ela de novo. Durin Berries também são usadas na receita do spray antimaldição da Ice Path (10 Durin Berries, 5 Rare Candies, Sacred Ash, Fresh Water, $10.000), então não as venda.
 
-*Source:* script file 931 (script 12, flag 2238); Ice Path text bank 0121#116–145 (files 101/109).
+*Fonte:* arquivo de script 931 (script 12, flag 2238); banco de texto da Ice Path 0121#116–145 (arquivos 101/109).
 
-## Mahogany Town: small extras
+## Mahogany Town: pequenos extras
 <!-- quest: kind=side; id=q-0328 -->
 
-- **Souvenir shop annex (east door): the Jigglypuff girl's question.** She wants a Pokémon that won't fall asleep to her Jigglypuff's song. Answer "Insomnia Pokémon", then "Hoothoot". She then offers her Pineco for a Hoothoot (in-game trade, one time). Other answers just end the talk, and you can retry.
-- **Red Scale boy (by the Pokémon Center door).** Give him the Red Scale from the Lake of Rage and he teaches **Water Spout** for free, to Squirtle, Wartortle, Blastoise, Golduck, Remoraid, Octillery, Wailmer, Wailord, Kyogre, Frillish and Jellicent. Giving the scale away is permanent.
-- **Pryce's student in the Gym** teaches **Haze** once you have the Glacier Badge.
-- **Doll vendor (after the Team Rocket HQ chapter).** The man just east of the souvenir shop's east door sells a **Poké Doll** and a **Fluffy Tail**, $1,000 each.
+- **Anexo da loja de lembranças (porta leste): a pergunta da garota do Jigglypuff.** Ela quer um Pokémon que não caia no sono com a cantiga do Jigglypuff dela. Responda "Insomnia Pokémon", depois "Hoothoot". Ela então oferece o Pineco dela por um Hoothoot (troca dentro do jogo, uma vez). Outras respostas só encerram a conversa, e você pode tentar de novo.
+- **Garoto da Red Scale (junto à porta do Centro Pokémon).** Entregue a Red Scale de Lake of Rage e ele ensina **Water Spout** de graça para Squirtle, Wartortle, Blastoise, Golduck, Remoraid, Octillery, Wailmer, Wailord, Kyogre, Frillish e Jellicent. Entregar a escama é permanente.
+- **O aluno de Pryce no Ginásio** ensina **Haze** depois que você tem a Insígnia da Geleira.
+- **Vendedor de bonecos (após o capítulo do Team Rocket HQ).** O homem logo a leste da porta leste da loja de lembranças vende uma **Poké Doll** e uma **Fluffy Tail**, $1.000 cada.
 
-*Source:* Jigglypuff girl: file 88, script 2. Red Scale boy: file 926, script 18, flag 2237. Haze tutor: file 928, script 3. Doll vendor: file 926, script 20 (shown by flag 487), ≈540,175.
+*Fonte:* garota do Jigglypuff: arquivo 88, script 2. Garoto da Red Scale: arquivo 926, script 18, flag 2237. Tutor de Haze: arquivo 928, script 3. Vendedor de bonecos: arquivo 926, script 20 (exibido pela flag 487), ≈540,175.
 
-## Whirl Islands: catch Lugia (after the final Hall of Fame)
+## Whirl Islands: capture Lugia (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0329 -->
 
-**Where:** Lugia's cave at the bottom of the Whirl Islands (B3F, reached from B2F).
+**Onde:** a caverna de Lugia no fundo das Whirl Islands (B3F, acessível pelo B2F).
 
-**Who gets it / when:** Lugia is first stolen during the League HQ's round-4 story ([League HQ: the Trainer Affairs Department's investigations](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)): Executive Lawrence uses the legendary birds to wake Lugia. You battle a Rocket pair, Lawrence and then Lugia itself, but he catches it anyway. That part is story. Lugia comes back for you **after your final Hall of Fame entry**.
+**Quem recebe / quando:** Lugia é roubado primeiro durante a história da 4ª rodada do Quartel-General da Liga ([Quartel-General da Liga: as investigações do Departamento de Assuntos de Treinadores](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)): o Executivo Lawrence usa os pássaros lendários para despertar Lugia. Você enfrenta uma dupla Rocket, Lawrence e depois o próprio Lugia, mas ele o captura mesmo assim. Essa parte faz parte da história. Lugia volta para você **após sua entrada final no Hall da Fama**.
 
-**How it works:**
-1. In the Ecruteak Dance Theater, tell Satsuki **"I want to see Lugia"** (see [Dance Theater → Bell Tower: catch Ho-Oh](10-ecruteak-olivine.md#dance-theater--bell-tower-catch-ho-oh-after-the-final-hall-of-fame)). The five Kimono Girls go to the Whirl Islands.
-2. In Lugia's cave, talk to Satsuki and say **Yes** to starting the ritual. The Tidal Bell cutscene plays and Lugia appears.
-3. Talk to Lugia → **Yes**: a normal wild battle with **Lugia, Lv. 95**. You can throw balls.
+**Como funciona:**
+1. No Teatro de Dança de Ecruteak, diga a Satsuki **"I want to see Lugia"** (veja [Teatro de Dança → Bell Tower: capture Ho-Oh](10-ecruteak-olivine.md#teatro-de-dança--bell-tower-capture-ho-oh-após-o-hall-da-fama-final)). As cinco Garotas Kimono vão para as Whirl Islands.
+2. Na caverna de Lugia, fale com Satsuki e diga **Sim** para iniciar o ritual. A cena do Tidal Bell toca e Lugia aparece.
+3. Fale com Lugia → **Sim**: uma batalha selvagem normal com **Lugia, Nv. 95**. Você pode jogar Poké Balls.
 
-**Reward:** **Lugia, Lv. 95.**
+**Recompensa:** **Lugia, Nv. 95.**
 
-**Notes:**
-- **Warning: one chance. Save first.** Catching it, knocking it out or running away all remove Lugia for good ([known issue](known-issues.md#lugia-one-chance)). Only a loss lets you retry: you white out and Lugia stays. You don't need to carry the Tidal Bell.
-- **If you've already caught Ho-Oh but not Lugia,** Satsuki's first menu only offers "I want to see Lugia" and "Never mind". Choosing Lugia there wrongly takes the Ho-Oh path ("the Clear Bell is still in Morty's hands"). Talk to her again and choose Lugia from the full menu. *(Suspected hack bug; it also re-arms the Ho-Oh chain, see [the known issue](known-issues.md#satsukis-lugia-option).)*
+**Observações:**
+- **Aviso: chance única. Salve antes.** Capturá-lo, nocauteá-lo ou fugir remove Lugia para sempre ([problema conhecido](known-issues.md#lugia-uma-chance)). Só uma derrota permite tentar de novo: você desmaia e Lugia continua lá. Não é preciso carregar o Tidal Bell.
+- **Se você já tiver capturado Ho-Oh mas ainda não Lugia,** o primeiro menu de Satsuki só oferece "I want to see Lugia" e "Never mind". Escolher Lugia ali erroneamente leva para a rota de Ho-Oh ("o Clear Bell ainda está nas mãos de Morty"). Fale com ela de novo e escolha Lugia no menu completo. *(Suspeita de bug da hack; isso também reativa a sequência de Ho-Oh, veja [o problema conhecido](known-issues.md#opção-de-lugia-da-satsuki).)*
 
-*Source:* script file 104 (scripts 2, 6, 9; L1819–L4170; flags 579, 581, 265), file 103 (the B2F monk), file 924 L4998 (Satsuki's menu; the two-item menu at L4915 leads to L4968, message 609#87, var 0x40A9 → 7). Final Hall of Fame = flag 2261.
+*Fonte:* arquivo de script 104 (scripts 2, 6, 9; L1819–L4170; flags 579, 581, 265), arquivo 103 (o monge do B2F), arquivo 924 L4998 (menu de Satsuki; o menu de dois itens em L4915 leva a L4968, mensagem 609#87, var 0x40A9 → 7). Hall da Fama final = flag 2261.
 
-## Frontier Access: the damaged stone and Jirachi (after the final Hall of Fame)
+## Frontier Access: a pedra danificada e Jirachi (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0330 -->
 
-**Where:** Frontier Access (the plaza between the Route 40 gatehouse and the Battle Frontier gate). The stone stands on the east side, a few steps south-east of the Poké Mart, with a man next to it.
+**Onde:** Frontier Access (a praça entre o portão da Rota 40 e o portão da Battle Frontier). A pedra fica no lado leste, alguns passos a sudeste da Loja Pokémon, com um homem ao lado dela.
 
-**Who gets it / when:** after your final Hall of Fame entry. Before that, examining the stone only shows "A hard stone. It has some obvious damage." The man explains that it was dug up while the Frontier was being built and nothing could break it.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama. Antes disso, examinar a pedra só mostra "A hard stone. It has some obvious damage." O homem explica que ela foi desenterrada durante a construção da Frontier e nada conseguia quebrá-la.
 
-**How it works:**
-1. Examine the stone: "It looks like a Star Piece would fill in the broken part perfectly. Use a Star Piece to repair the stone?" → **Yes**. Each repair takes a Star Piece if you have one, but still counts if you have none ([known issue](known-issues.md#jirachi-stone-without-star-pieces)).
-2. Keep choosing Yes. If you've finished the legendary investigation story (it ends in Cherrygrove City, when Crystal takes Suicune back to the orphanage), the stone wakes after **7 repairs** (tested in an emulator). **Warning:** if that story isn't finished, it needs more repairs, and waking Jirachi stops that story's remaining scenes from playing. Finish it first ([known issue](known-issues.md#jirachi-stone-and-the-story-counter)).
-3. The stone turns into **Jirachi**. Two Team Rocket stragglers run in and try to make it grant their wish (a world ruled by Team Rocket). Nothing happens, and you fight them in a **Double Battle**: Grunts with Honchkrow 65, Weavile 64, Butterfree 63 and Gyarados 65, Rampardos 63, Gallade 64.
-4. Win, and they give up Team Rocket. The man asks you to give Jirachi a safe home. Talk to Jirachi → "Take it with you on your journey?" → **Yes**.
+**Como funciona:**
+1. Examine a pedra: "Parece que uma Star Piece preencheria a parte quebrada perfeitamente. Usar uma Star Piece para consertar a pedra?" → **Sim**. Cada reparo consome uma Star Piece se você tiver uma, mas ainda conta se não tiver nenhuma ([problema conhecido](known-issues.md#pedra-do-jirachi-sem-star-pieces)).
+2. Continue escolhendo Sim. Se você já concluiu a história da investigação dos lendários (ela termina em Cherrygrove City, quando Crystal leva Suicune de volta ao orfanato), a pedra desperta após **7 reparos** (testado em emulador). **Aviso:** se essa história não estiver concluída, ela exige mais reparos, e despertar Jirachi impede que as cenas restantes daquela história aconteçam. Termine-a primeiro ([problema conhecido](known-issues.md#pedra-do-jirachi-e-o-contador-da-história)).
+3. A pedra se transforma em **Jirachi**. Dois retardatários da Equipe Rocket chegam correndo e tentam fazê-lo realizar o desejo deles (um mundo governado pela Equipe Rocket). Nada acontece, e você os enfrenta em uma **Batalha em Dupla**: Recrutas com Honchkrow 65, Weavile 64, Butterfree 63 e Gyarados 65, Rampardos 63, Gallade 64.
+4. Vença, e eles desistem da Equipe Rocket. O homem pede para você dar um lar seguro a Jirachi. Fale com Jirachi → "Levê-lo com você na sua jornada?" → **Sim**.
 
-**Reward:** **Jirachi, Lv. 5** (gift; you may nickname it).
+**Recompensa:** **Jirachi, Nv. 5** (presente; você pode dar um apelido).
 
-**Notes:**
-- If you lose the Double Battle you white out. The stone comes back, and the next repair wakes Jirachi and replays the scene.
-- With a full party Jirachi won't join ("Your party is full"). Make room and talk to it again.
+**Observações:**
+- Se perder a Batalha em Dupla você desmaia. A pedra volta, e o próximo reparo desperta Jirachi e repete a cena.
+- Com a equipe cheia Jirachi não entra ("Sua equipe está cheia"). Abra espaço e fale com ele novamente.
 
-*Source:* script file 81 (script 10 L1134–L1160, L1588, L1801–L1870 `TakeItem 91`, `AddVar 0x408c +1`, `>= 24`; var 0x408c reaches 17 at file 847 L5336, its highest story value; the scene sets it to 23 before the battle and 25 after; L1985–L2886 scene, `TrainerBattle 629, 630`; script 11 L1176–L1290 `GiveMon 385 Lv 5`; script 1 man; flags 2261, 2350, 1384). Positions: stone ≈24,20; man ≈23,20.
+*Fonte:* arquivo de script 81 (script 10 L1134–L1160, L1588, L1801–L1870 `TakeItem 91`, `AddVar 0x408c +1`, `>= 24`; var 0x408c chega a 17 no arquivo 847 L5336, seu maior valor na história; a cena a define para 23 antes da batalha e 25 depois; L1985–L2886 cena, `TrainerBattle 629, 630`; script 11 L1176–L1290 `GiveMon 385 Nv 5`; script 1 homem; flags 2261, 2350, 1384). Posições: pedra ≈24,20; homem ≈23,20.
 
-## Frontier Access Pokémon Center: the psychic's memory battles (after the final Hall of Fame)
+## Centro Pokémon de Frontier Access: as batalhas de memória do médium (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0331 -->
 
-**Where:** the Frontier Access Pokémon Center, the psychic on the right, up from the entrance.
+**Onde:** o Centro Pokémon de Frontier Access, o médium à direita, acima da entrada.
 
-**Who gets it / when:** after your final Hall of Fame entry. Before that he just says he is still developing the power.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama. Antes disso ele só diz que ainda está desenvolvendo esse poder.
 
-**How it works:** answer Yes, then choose **Singles** or **Doubles** (Doubles needs at least two Pokémon), then an opponent. There are three pages of opponents. Doubles is a Double Battle against the same team.
+**Como funciona:** responda Sim, escolha **Singles** ou **Doubles** (em Dupla exige pelo menos dois Pokémon) e depois um oponente. Há três páginas de oponentes. Em Dupla é uma Batalha em Dupla contra a mesma equipe.
 
-| Page | Opponents |
+| Página | Oponentes |
 |---|---|
-| 1 | Goh (Arceus, Dialga, Palkia, Giratina, Ho-Oh, Lugia, all Lv. 100), Joy (Lv. 90–95), Will, Karen, Proton, Petrel |
+| 1 | Goh (Arceus, Dialga, Palkia, Giratina, Ho-Oh, Lugia, todos Nv. 100), Joy (Nv. 90–95), Will, Karen, Proton, Petrel |
 | 2 | Archie, Maxie, Lawrence, Marauder, Charon |
-| 3 | Cyrus, Ariana, Archer, Giovanni (Viridian), Giovanni (Cerulean), Giovanni (Indigo), all Giovannis Lv. 100 |
+| 3 | Cyrus, Ariana, Archer, Giovanni (Viridian), Giovanni (Cerulean), Giovanni (Indigo), todos os Giovannis Nv. 100 |
 
-**Reward:** none. It's a rematch service for the story's villains and rivals. It's unlimited and has no daily limit.
+**Recompensa:** nenhuma. É um serviço de revanche para os vilões e rivais da história. É ilimitado e não tem limite diário.
 
-**Notes:** losing whites you out.
+**Observações:** perder faz você desmaiar.
 
-*Source:* script file 78 (script 6 L103–L1973; flag 2261; flag 311 = Singles; trainers 734, 733, 866, 867, 498, 487, 863, 864, 544, 865, 557, 558, 479, 503, 700, 288, 287). Psychic ≈12,12.
+*Fonte:* arquivo de script 78 (script 6 L103–L1973; flag 2261; flag 311 = Singles; treinadores 734, 733, 866, 867, 498, 487, 863, 864, 544, 865, 557, 558, 479, 503, 700, 288, 287). Médium ≈12,12.
 
-See [Known issues](known-issues.md#battle-frontier-cianwood-city-and-mahogany-town) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#battle-frontier-cianwood-city-e-mahogany-town) para suspeitas de bugs da hack nesta área.

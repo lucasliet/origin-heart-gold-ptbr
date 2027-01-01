@@ -1,88 +1,88 @@
 id = "ch03-cerulean-cascade"
 order = 3
-title = "Chapter 3: Cerulean City and the Cascade Badge"
-summary = "Cerulean City, the Cape Battle Festival, Bill's cottage and Misty's Cascade Badge."
+title = "Capítulo 3: Cerulean City e a Insígnia da Cascata"
+summary = "Cerulean City, o Festival de Batalha do Cabo, a cabana de Bill e a Insígnia da Cascata da Misty."
 kind = "story"
-hidden_items = ["Cerulean City", "Route 25"]
+hidden_items = ["Cerulean City", "Rota 25"]
 intro = """
-Cerulean City is where the story slows down. Misty's sister Daisy hands out the Cascade Badge for free, Misty takes it back and sends you to the **Cerulean Cape Battle Festival** first, and only after the festival (and a computer-virus emergency at Bill's cottage) does she give it to you properly.
+Cerulean City é onde a história desacelera. A irmã da Misty, Daisy, entrega a Insígnia da Cascata de graça, Misty a toma de volta e manda você para o **Festival de Batalha do Cabo de Cerulean** primeiro, e só depois do festival (e de uma emergência de vírus de computador na cabana de Bill) é que ela entrega a insígnia de verdade.
 
-**Main quest in this chapter:** reach Cerulean City, take part in the Battle Festival on Route 25, help Bill and Misty at the Sea Cottage (Bill thanks you with the **S.S. Ticket**), and win the **Cascade Badge** from Misty.
+**Missão principal neste capítulo:** chegue a Cerulean City, participe do Festival de Batalha na Rota 25, ajude Bill e Misty na Cabana do Mar (Bill agradece com o **S.S. Ticket**) e conquiste a **Insígnia da Cascata** com Misty.
 
-The Cascade Badge scene is a big door closing. It removes the "tasty treat" man on Route 25, makes the old painter on Route 3 pass away and takes the roadside Charmander and the Pewter Trainer who talks about it, so do those first.
+A cena da Insígnia da Cascata fecha bastante coisa. Ela remove o homem do "petisco delicioso" na Rota 25, faz o velho pintor na Rota 3 falecer e remove o Charmander da estrada e o Treinador de Pewter que fala sobre ele, então faça tudo isso antes.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Cerulean City.** Blue meets you on the north side of town and wants a battle ("the festival is taking forever to start"). Pay attention to the robbed house north-east of the Pokémon Center: the police officer there starts a burglary case, and it has a deadline (see the quest).
+**Cerulean City.** Blue encontra você no lado norte da cidade e quer batalhar ("o festival está demorando uma eternidade para começar"). Preste atenção na casa roubada a nordeste do Centro Pokémon: o policial ali inicia um caso de roubo, e ele tem um prazo (veja a missão).
 """
 unlocks = ["q-0035"]
-evidence = "script file 756 (coord script 15 at 1325,106 var 0x4097 = 0: Blue L1987; burglary case scripts 5, 16-19, 23). Deadline: Sabrina's laugh in Pokémon Tower (file 17 @12111/@12115 sets 'case closed' flag 1024)."
+evidence = "script file 756 (coord script 15 em 1325,106 var 0x4097 = 0: Blue L1987; caso do roubo scripts 5, 16-19, 23). Prazo: a risada da Sabrina na Torre Pokémon (file 17 @12111/@12115 ativa flag 'caso encerrado' 1024)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**The Gym, first visit.** If you already walked into the Viridian Gym after the forest (Chapter 1), the Cerulean Gym is full of spectators for the final round of Misty's Gym Leader assessment. Talk to Brock: Misty beats the challenger Curtis in a Water-type-only match and Brock appoints her Leader. The Gym then opens normally. Otherwise you start straight at the next part.
+**O Ginásio, primeira visita.** Se você já entrou no Ginásio de Viridian depois da floresta (Capítulo 1), o Ginásio de Cerulean está lotado de espectadores para a rodada final da avaliação de Líder de Ginásio da Misty. Fale com Brock: Misty vence o desafiante Curtis em uma partida só de tipo Água e Brock a nomeia Líder. O Ginásio então abre normalmente. Caso contrário, você começa direto na parte seguinte.
 """
-evidence = "script file 758 (script 17 = Brock, shown while hide flag 1381 is clear; the assessment ends @2651-@2731 with ClearFlag 1003/1008/1307); 741 @2175-@2191 (the Viridian Gym scene sets 1307/1003 and clears 1381). UNVERIFIED: whether the assessment scene can also play after the festival; the order is read from the flags only."
+evidence = "script file 758 (script 17 = Brock, exibido enquanto flag de ocultação 1381 está limpa; a avaliação termina @2651-@2731 com ClearFlag 1003/1008/1307); 741 @2175-@2191 (a cena do Ginásio de Viridian ativa 1307/1003 e limpa 1381). NÃO VERIFICADO: se a cena da avaliação também pode tocar depois do festival; a ordem é lida apenas das flags."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Daisy's free badge.** Daisy is the Gym Leader on duty and hands you the Cascade Badge for nothing. Misty comes in, is furious, and takes it back: she is going to the Cerulean Cape (north of town) to enter the Battle Festival, and you should show what you can do there first.
+**A insígnia gratuita da Daisy.** Daisy está atuando como Líder de Ginásio e entrega a Insígnia da Cascata de graça. Misty entra, fica furiosa e a toma de volta: ela vai para o Cabo de Cerulean (norte da cidade) participar do Festival de Batalha, e você deve mostrar do que é capaz lá primeiro.
 """
-evidence = "script file 758 (script 4: Daisy gives the badge L433, Misty 'give it back' L876-L916, 'show everyone what you can do at the Battle Festival first'; ends @4153 ClearFlag 597 for the Route 25 festival gate)"
+evidence = "script file 758 (script 4: Daisy dá a insígnia L433, Misty 'devolva' L876-L916, 'mostre a todos o que sabe fazer no Festival de Batalha primeiro'; termina @4153 ClearFlag 597 para o portão do festival da Rota 25)"
 
 [[steps]]
 id = "s04"
 main = false
 text = """
-**Nugget Bridge (Route 24) and Route 25.** Beat the Trainers on the bridge. On Route 25, a man on the path north of the bridge offers you a "tasty treat": **say No.** Yes gets you robbed; No gets you a one-time battle. He disappears when you win the Cascade Badge.
+**Nugget Bridge (Rota 24) e Rota 25.** Derrote os Treinadores na ponte. Na Rota 25, um homem no caminho ao norte da ponte oferece um "petisco delicioso": **diga Não.** Sim faz você ser roubado; Não dá uma batalha única. Ele desaparece quando você conquista a Insígnia da Cascata.
 """
 unlocks = ["q-0038"]
 closes = []
-evidence = "script file 216 (script 12: hide flag 1021 set before the battle, L1434; Cascade Badge scene 758 @3875 sets 1021); 756/215 (burglary grunt)"
+evidence = "script file 216 (script 12: flag de ocultação 1021 ativada antes da batalha, L1434; cena da Insígnia da Cascata 758 @3875 ativa 1021); 756/215 (recruta do roubo)"
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**The Cape Battle Festival (Route 25).** Walk on east along Route 25 and join the festival. Beat the Trainers in order, answer the quiz at the checkpoint (all five right heals you; otherwise you battle the examiner), and the awards ceremony places you 1st to 3rd depending on how the two festival battles went. You get Rare Candies for your placing.
+**O Festival de Batalha do Cabo (Rota 25).** Siga para leste pela Rota 25 e entre no festival. Derrote os Treinadores em ordem, responda ao quiz no posto (acertar todas as cinco cura você; caso contrário você enfrenta a examinadora), e a cerimônia de premiação coloca você de 1º a 3º lugar conforme o resultado das duas batalhas do festival. Você ganha Rare Candies pela sua colocação.
 """
 unlocks = ["q-0039"]
-evidence = "script file 216 (scripts 1-8 along Route 25 x1351-1389; ceremony L11645-L11732; the road is closed ('we're getting ready') until Misty has left the Gym, 758 @4153)"
+evidence = "script file 216 (scripts 1-8 ao longo da Rota 25 x1351-1389; cerimônia L11645-L11732; a estrada fica fechada ('estamos nos preparando') até Misty sair do Ginásio, 758 @4153)"
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**The Sea Cottage.** After the awards a shout comes from the house on the Cape. Bill's computer has a virus: go into cyberspace with Misty to clear it out. Bill thanks you with tickets for the S.S. Anne (you get the **S.S. Ticket**) and registers his number. Afterwards Bill's grandfather will trade items for Pokémon you show him.
+**A Cabana do Mar.** Após a premiação vem um grito da casa no Cabo. O computador de Bill pegou um vírus: entre no ciberespaço com Misty para limpar tudo. Bill agradece com passagens para o S.S. Anne (você ganha o **S.S. Ticket**) e registra o número dele. Depois disso o avô de Bill troca itens pelos Pokémon que você mostrar a ele.
 """
 unlocks = ["q-0040"]
-evidence = "script file 216 @11930 (Misty: 'someone's shouting in the house on the Cape'), 217 (script 1: virus story L270-L1207, S.S. Ticket item 478 given @1249); S.S. Ticket is needed at the Vermilion Harbor (154 L946 HasItem 478), see chapter 6."
+evidence = "script file 216 @11930 (Misty: 'tem alguém gritando na casa do Cabo'), 217 (script 1: história do vírus L270-L1207, S.S. Ticket item 478 entregue @1249); S.S. Ticket é exigido no Porto de Vermilion (154 L946 HasItem 478), veja capítulo 6."
 
 [[steps]]
 id = "s07"
 main = true
 text = """
-**Back to the Gym: the Cascade Badge.** Misty battles you as the acting Gym Leader and this time hands over the **Cascade Badge** and TM03. You can now use Cut. **This closes:** the Route 25 "tasty treat" man, the Pewter Trainer who brags about his Charmander (and the roadside Charmander), and the old painter's Ralts on Route 3 (he passes away; his Ralts waits at his house with a letter).
+**De volta ao Ginásio: a Insígnia da Cascata.** Misty batalha com você como Líder de Ginásio interina e desta vez entrega a **Insígnia da Cascata** e a TM03. Agora você pode usar Cut. **Isso encerra:** o homem do "petisco delicioso" da Rota 25, o Treinador de Pewter que se gaba do Charmander (e o Charmander da estrada), e o Ralts do velho pintor na Rota 3 (ele falece; o Ralts dele espera na casa dele com uma carta).
 """
 closes = ["q-0038", "q-0010", "q-0026"]
-evidence = "script file 758 (script 1: GiveBadge 1 @293; scene @3875-@3903 sets hide flags 1021 (tasty-treat man), 1026 (Steven in the Cerulean Bike Shop), 1390 (painter dies), 1367 (roadside Charmander and the Pewter Pokémon Center Trainer) and var 0x4085 = 1). Field moves: guide/13 (Cut = Cascade Badge)."
+evidence = "script file 758 (script 1: GiveBadge 1 @293; cena @3875-@3903 ativa flags de ocultação 1021 (homem do petisco), 1026 (Steven na Loja de Bicicletas de Cerulean), 1390 (pintor morre), 1367 (Charmander da estrada e Treinador do Centro Pokémon de Pewter) e var 0x4085 = 1). Movimentos de campo: guide/13 (Cut = Insígnia da Cascata)."
 
 [[quests]]
 id = "q-0035"
 missable = true
-available_note = "Finish the case (beat the Route 24 grunt) before Sabrina laughs in Pokémon Tower, later in the story, or the TM Case and TM28 are lost for good."
+available_note = "Conclua o caso (derrote o recruta da Rota 24) antes de Sabrina rir na Torre Pokémon, mais tarde na história, ou o TM Case e a TM28 se perdem para sempre."
 
 [[quests]]
 id = "q-0038"
 missable = true
-available_note = "Only before you win the Cascade Badge."
+available_note = "Apenas antes de conquistar a Insígnia da Cascata."
 
 [[quests]]
 id = "q-0039"
@@ -90,4 +90,4 @@ id = "q-0039"
 [[quests]]
 id = "q-0040"
 needs = ["q-0039"]
-available_note = "Only after the computer-virus story at Bill's cottage."
+available_note = "Apenas após a história do vírus de computador na cabana de Bill."

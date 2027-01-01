@@ -34,10 +34,10 @@ export const PRESETS = [
 
 // What each preset looks like, and the maps that use it.
 export const PRESET_NAMES = [
-	'normal outdoor camera', 'Violet Gym', 'lower angle (Goldenrod Gym)', 'very low (Lighthouse)',
-	'flat interior camera', 'Azalea Gym', 'slightly lower', 'Pokéathlon Dome', 'Battle Frontier',
-	'top-down (Vermilion Gym)', 'wide lens (Whirl Islands)', 'unused', 'Lugia’s cave', 'Bell Tower roof',
-	'most top-down (Fuchsia Gym)', 'flat (Dance Theater)', 'Battle Tower',
+	'câmera externa normal', 'Ginásio de Violet', 'ângulo mais baixo (Ginásio de Goldenrod)', 'bem baixo (Farol)',
+	'câmera plana de interior', 'Ginásio de Azalea', 'levemente mais baixo', 'Pokéathlon Dome', 'Battle Frontier',
+	'vista de cima (Ginásio de Vermilion)', 'lente grande-angular (Whirl Islands)', 'não usado', 'caverna de Lugia', 'topo da Bell Tower',
+	'bem de cima (Ginásio de Fuchsia)', 'plana (Dance Theater)', 'Battle Tower',
 ];
 
 export function hex(n) {

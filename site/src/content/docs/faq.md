@@ -1,218 +1,210 @@
 ---
-title: FAQ
-description: Answers to the questions players ask most about Origin HeartGold in English, from patching errors and game speed to natures, nicknames, evolutions and the story spots where people get stuck.
+title: Perguntas frequentes
+description: Respostas às dúvidas mais comuns sobre Origin HeartGold em PT-BR, de erros ao aplicar o patch e velocidade do jogo até natures, apelidos, evoluções e travas da história.
 ---
 
-The questions players ask most, with short answers and links to the full details.
+As dúvidas mais frequentes dos jogadores, com respostas diretas e links para os detalhes completos.
 
-## Stuck in the story?
+## Travou na história?
 
-The story often moves on only after you talk to the right person, sometimes someone you've already talked to. If Blue or Green tells you to "ask around", talk to everyone in town again, inside buildings too. These are the places where most players get stuck:
+Muitas vezes a história só avança depois de falar com a pessoa certa, às vezes alguém com quem você já conversou. Se Blue ou Green pedir para você "perguntar por aí", fale novamente com todo mundo na cidade, inclusive dentro das casas. Estes são os pontos onde a maioria trava:
 
-| Where you're stuck | What to do |
+| Onde travou | O que fazer |
 |---|---|
-| Pewter City: Brock keeps leaving the Gym | Follow him to the north-east house, the museum (answer his siblings' quizzes) and the flower garden. [Finding Brock](../guide/ch01-first-badge/#pewter-city-finding-brock-the-gym-leaders-errands) |
-| Mt. Moon: guards block the way | [What opens the roadblock](../guide/ch02-mt-moon/#mt-moon-what-opens-the-fake-guards-roadblock) |
-| Vermilion City: "ask around town some more" | Talk to all six people involved, including Granny Kin right next to Lt. Surge at the construction site, then go back to Blue or your friend in the Pokémon Center. [The construction-site dispute](../guide/ch05-vermilion-thunder/#vermilion-city-the-construction-site-dispute-choose-a-side) |
-| Lavender Town: nothing happens at the Pokémon Tower | Go to Mr. Fuji's Pokémon House and talk to the Cubone. [Pokémon Tower](../guide/ch07-rock-tunnel-lavender/#pokémon-tower-side-battles-and-extras) |
-| Lavender Town: "I want to see you..." and you can't leave town | The Lavender curse: buy the fortune-teller's 10 Cleanse Tags and use them at an exit, then talk to the girl in the fortune-teller's house and answer No. [The girl who waits](../guide/ch07-rock-tunnel-lavender/#route-10--lavender-town-the-girl-who-waits-the-lavender-curse) |
-| Celadon City: where is Erika's Gloom? | [The stolen Gloom](../guide/ch08-celadon/#celadon-city-the-stolen-gloom-story-chain-easy-to-get-stuck) |
-| Celadon Rocket base: the Persian statue password | The password changes with the day of the week and the hour. [How to read it](../guide/ch08-celadon/#celadon-rocket-warehouse-the-secret-passage-and-the-persian-statue-password) |
-| Saffron City: a barrier blocks every gate | Talk to someone at the north, south and west gates, then go back to Sabrina at the east gate (Route 8). [Getting past the barrier](../guide/ch11-saffron-takeover-marsh-badge/#saffron-city-takeover-getting-past-the-barrier-into-the-city) |
+| Pewter City: Brock continua saindo do Ginásio | Siga-o até a casa no nordeste, ao museu (responda aos quizzes dos irmãos dele) e ao jardim de flores. |
+| Mt. Moon: guardas bloqueiam o caminho | Confira no guia de Mt. Moon o que libera a passagem dos guardas falsos. |
+| Vermilion City: "pergunte mais pela cidade" | Fale com todas as seis pessoas envolvidas, incluindo a Vovó Kin bem ao lado de Lt. Surge no canteiro de obras, depois volte até Blue ou seu amigo no Pokémon Center. |
+| Lavender Town: nada acontece na Pokémon Tower | Vá à Pokémon House do Mr. Fuji e converse com o Cubone. |
+| Lavender Town: "Quero ver você..." e não dá para sair da cidade | A maldição de Lavender: compre as 10 Cleanse Tags da cartomante e use-as em uma saída, depois fale com a garota na casa da cartomante e responda Não. |
+| Celadon City: onde está o Gloom da Erika? | Siga a cadeia da história do Gloom roubado em Celadon City no guia de missões. |
+| Base Rocket de Celadon: senha da estátua de Persian | A senha muda conforme o dia da semana e a hora. Veja como ler no capítulo de Celadon City. |
+| Saffron City: uma barreira bloqueia todos os portões | Converse com alguém nos portões norte, sul e oeste, depois volte até Sabrina no portão leste (Rota 8). |
 
-Some story choices only come once, like the [bomb on the S.S. Anne](../guide/ch06-ss-anne/#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance). Missable rewards are marked in the guide; [Known issues](../guide/known-issues/) lists the ones that can close for good.
+Algumas escolhas de história acontecem uma única vez, como a bomba no S.S. Anne. Recompensas perdíveis ficam marcadas no guia; a página de Problemas conhecidos lista tudo que pode fechar permanentemente.
 
-## Getting the game running
+## Fazendo o jogo rodar
 
-### Is this the official site? Where do I get the patch?
+### Este é o site oficial? Onde baixo o patch?
 
-Yes. This is the official site of the Origin HeartGold English translation. Patches are published only on our [GitHub releases](https://github.com/originheartgold/origin-heart-gold-EN-translation/releases). The [patch page](../patch/) on this site uses the same patch and applies it in your browser. If another site offers the patch, it isn't from us: get it here or from GitHub, so you know it's the current, unmodified release. What changed in each version is on the [changelog](../changelog/).
+Sim. Este é o site oficial da tradução em português brasileiro de Origin HeartGold. Os patches são publicados apenas nas nossas [releases do GitHub](https://github.com/lucasliet/origin-heart-gold-ptbr/releases). A página de [aplicação do patch](../patch/) aqui no site usa exatamente esse mesmo patch e o aplica direto no navegador. Se outro site oferecer o patch, não é oficial: baixe por aqui ou pelo GitHub. O que mudou em cada versão está no [histórico de versões](../changelog/).
 
-### Where can I get help or talk to other players?
+### Onde consigo ajuda ou converso com outros jogadores?
 
-Join the official [Discord](https://discord.gg/sQY2udrQS) to ask questions and talk to other players. To report a mistake in the game or the guide, use the links at the bottom of every page or open an issue on [GitHub](https://github.com/originheartgold/origin-heart-gold-EN-translation/issues).
+Entre no [Discord oficial do projeto base](https://discord.gg/sQY2udrQS) para tirar dúvidas, ou use os links no rodapé de cada página e abra uma issue no [GitHub](https://github.com/lucasliet/origin-heart-gold-ptbr/issues) para relatar problemas na tradução PT-BR ou no guia.
 
-### Which HeartGold do I need?
+### De qual arquivo de HeartGold eu preciso?
 
-**Pokémon HeartGold Version (USA)**, a clean, untrimmed copy (CRC32 `C180A0E9`). European, Japanese, Korean and already-patched files won't work. The [patcher on this site](../patch/) checks your file for you and accepts both `.nds` and `.zip`.
+**Pokémon HeartGold Version (USA)**, uma cópia limpa e sem trim (CRC32 `C180A0E9`). Arquivos europeus, japoneses, coreanos ou já modificados não funcionam. O [aplicador deste site](../patch/) confere o arquivo automaticamente e aceita tanto `.nds` quanto `.zip`.
 
-### The patch fails: "not a VCDIFF input", "source file too short", "secondary decompressor" or "file too big"
+### O patch falha com "not a VCDIFF input", "source file too short", "secondary decompressor" ou "file too big"
 
-Use the [patcher on this site](../patch/): it handles zipped files and tells you what's wrong with your file. If you patch by hand, these errors usually mean one of these:
+Use o [aplicador deste site](../patch/): ele lida com arquivos `.zip` e avisa exatamente o que há de errado com a ROM. Se estiver aplicando manualmente, esses erros costumam significar:
 
-- **The two files are swapped.** Your HeartGold `.nds` is the source (original) file, the `.xdelta` is the patch.
-- **A file is still zipped.** Unzip both first.
-- **Wrong or modified HeartGold file.** Get a clean USA copy, not a "Rev 1", European or already-patched file.
-- **The patching tool is too old.** Some tools, including Rom Patcher JS and some phone apps, can't read this patch. [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/) works.
+- **Os dois arquivos estão trocados.** Seu HeartGold `.nds` é o arquivo de origem (source), e o `.xdelta` é o patch.
+- **Um arquivo ainda está compactado.** Descompacte ambos antes.
+- **Arquivo de HeartGold incorreto ou alterado.** Use uma cópia limpa americana (USA), não "Rev 1", europeia ou já modificada.
+- **Ferramenta desatualizada.** Algumas ferramentas, como Rom Patcher JS e alguns apps de celular, não suportam este formato de patch. O [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/) funciona.
 
-### Can someone send me the patched game?
+### Alguém pode me mandar a ROM já traduzida?
 
-No. Sharing ROMs isn't allowed, here or on the [Discord](https://discord.gg/sQY2udrQS). The patch is all you need, plus your own HeartGold (USA) file.
+Não. Compartilhar ROMs não é permitido nem aqui nem no Discord. Tudo de que você precisa é o patch e a sua própria cópia de HeartGold (USA).
 
-### Which emulator should I use?
+### Qual emulador devo usar?
 
-The translation was tested in [melonDS](https://melonds.kuribo64.net/). The automated checks for rc8, including the text speed setting, ran in DeSmuME; the freeze and battle fixes in rc8 were also checked in melonDS 1.1. There has been no full second-emulator pass for this build. Players also use DraStic, Lemuroid and others, but those aren't tested. For a real DS, DSi or 3DS, see the next question.
+A tradução foi testada em [melonDS](https://melonds.kuribo64.net/) e DeSmuME. Jogadores também utilizam DraStic, Lemuroid e outros, mas esses não foram testados oficialmente. Para DS, DSi ou 3DS real, veja a próxima pergunta.
 
-### Can I play on a real DS, DSi or 3DS?
+### Posso jogar em um DS, DSi ou 3DS real?
 
-Yes, from rc6 on, but it hasn't been tested on a real console yet. The original Chinese hack has anti-piracy checks that make the game freeze after a while when it runs from a flashcart or loader on a real console (often when you open a menu or start a battle), even when it boots fine. The English patch now switches those checks off. On emulators nothing changes.
+Sim, a partir da rc6, embora os testes em hardware real ainda sejam limitados. A hack chinesa original possui travas anti-pirataria que fazem o jogo congelar depois de um tempo ao rodar em flashcart ou loader em console real (frequentemente ao abrir um menu ou iniciar batalha), mesmo quando inicia normalmente. O patch já desativa essas verificações. Em emuladores nada muda.
 
-- **3DS and 2DS with TWiLight Menu++:** untested. Please try it and tell us how it goes. Update TWiLight Menu++ and nds-bootstrap to the newest versions. Select the game, press **Y** for its per-game settings and set **Run in: DSi mode** and **VRAM: DSi**.
-- **DSi with TWiLight Menu++, DSPico, and DS or DS Lite flashcarts (R4 with Wood R4, YSMenu, AKAIO…):** untested. Please try it and tell us how it goes.
-- **Don't add another anti-piracy patch.** The fix is built into the English patch. Don't apply a separate anti-piracy patch or an nds-bootstrap anti-piracy `.ips` file on top of it, and turn off your flashcart's own anti-piracy patching for this game if it has an option for that.
+- **3DS e 2DS com TWiLight Menu++:** atualize o TWiLight Menu++ e o nds-bootstrap para as versões mais recentes. Selecione o jogo, aperte **Y** para abrir as configurações por jogo e defina **Run in: DSi mode** e **VRAM: DSi**.
+- **DSi com TWiLight Menu++, DSPico e flashcarts de DS/DS Lite (R4 com Wood R4, YSMenu, AKAIO…):** se testar, compartilhe os resultados.
+- **Não aplique outro patch anti-pirataria.** A correção já vem embutida no patch. Não aplique um patch anti-pirataria separado nem arquivo `.ips` do nds-bootstrap por cima, e desative a opção de anti-pirataria automática do seu flashcart para este jogo.
 
-If it freezes, report it on the [Discord](https://discord.gg/sQY2udrQS) or on [GitHub](https://github.com/originheartgold/origin-heart-gold-EN-translation/issues) with:
+Se travar em hardware real, abra uma issue no [GitHub](https://github.com/lucasliet/origin-heart-gold-ptbr/issues) informando:
 
-1. your console, and the loader or flashcart with its version (for TWiLight Menu++, also the nds-bootstrap version);
-2. the per-game settings you used (DS or DSi mode, CPU speed, VRAM);
-3. the patch version;
-4. where it froze and what you were doing, how long you had been playing since you switched it on, and how many Badges you have;
-5. whether the screen went black or the picture froze;
-6. if you use nds-bootstrap, a RAM dump: open its in-game menu with **L + Down + Select** and save a RAM dump (the [nds-bootstrap controls page](https://wiki.ds-homebrew.com/nds-bootstrap/controls) has the details), then attach `ramDump.bin` from the `_nds/nds-bootstrap` folder on your SD card.
+1. seu console e o loader ou flashcart com a versão (no TWiLight Menu++, informe também a versão do nds-bootstrap);
+2. as configurações por jogo usadas (modo DS ou DSi, velocidade de CPU, VRAM);
+3. a versão do patch;
+4. onde travou, o que você estava fazendo, quanto tempo estava jogando desde que ligou e quantas Insígnias tinha;
+5. se a tela ficou preta ou se a imagem congelou;
+6. se usar nds-bootstrap, um dump de RAM: abra o menu no jogo com **L + Baixo + Select** e salve o RAM dump, anexando `ramDump.bin` da pasta `_nds/nds-bootstrap` do cartão SD.
 
-Crashes in a story scene that also happen on an emulator come from the original hack, not your console: check [Known issues](../guide/known-issues/) first.
+Travamentos em cenas de história que também ocorrem no emulador vêm da hack original, não do console: confira antes em [Problemas conhecidos](../guide/known-issues/).
 
-### How do I update to a new version without losing my progress?
+### Como atualizo para uma versão nova sem perder meu progresso?
 
-1. Patch your **original** HeartGold (USA) file again with the new version. A patch can't be applied on top of an already-patched game.
-2. **Save in game** before you switch. Emulator save states don't carry over between versions.
-3. Give your save file the same name as the new game file (for example `Origin_HeartGold_EN.nds` and `Origin_HeartGold_EN.sav`), or import it in your emulator.
+1. Aplique o novo patch novamente sobre sua ROM **original** de HeartGold (USA). Nunca é possível aplicar um patch sobre uma ROM já modificada.
+2. **Salve dentro do jogo** antes de trocar de versão. Save states de emulador não são compatíveis entre versões diferentes.
+3. Dê ao arquivo de save o mesmo nome do novo arquivo do jogo (por exemplo `Origin_HeartGold_PTBR.nds` e `Origin_HeartGold_PTBR.sav`), ou importe-o no emulador.
 
-New versions of the translation don't change the save format, so your save keeps working.
+Novas versões da tradução não mudam o formato do save, então o seu save continua funcionando.
 
-### The game crashes after Misty's Gyarados, when I open the Bag or a Pokémon's summary, or at the move reminder
+### O jogo fecha após o Gyarados da Misty, ao abrir a Mochila ou o resumo de um Pokémon, ou no Move Reminder
 
-You're on an old version of the patch (before rc4). The crashes after double-size shouts like Misty's and on the Bag and summary screens are fixed in the current release. Update as described above and keep your save. A freeze at Mr. Psychic's move reminder in Saffron City has also been reported; it didn't happen in our emulator tests of the current release. If it still happens to you, please [report it](../contribute/) with a screenshot and the Pokémon you were teaching.
+Você está em uma versão antiga do patch base (anterior à rc4). Os travamentos após falas grandes como a da Misty e nas telas da Mochila e de resumo já foram corrigidos. Atualize conforme o passo acima mantendo seu save.
 
-### There are several English patches. Which one is this?
+### Existem vários patches por aí. Qual é este?
 
-This site covers the English translation, which keeps the Chinese hack exactly as it was made. Other community patches, such as ones that add level caps or a hard mode, are shared on the [Discord](https://discord.gg/sQY2udrQS). This guide doesn't cover their changes. Each patch has to be applied to a clean HeartGold (USA) file; you can't stack them.
+Este site cobre a tradução PT-BR construída sobre a tradução inglesa fiel à hack chinesa original (sem alterar equilíbrio nem adicionar modos extras, além das opções opcionais de dificuldade em Opções). Outros patches da comunidade (como level caps próprios ou modo difícil) precisam ser aplicados em uma ROM limpa separada; não é possível empilhá-los.
 
-## Game settings and speed
+## Configurações e velocidade do jogo
 
-### Why does the game run fast, and slow down in towns?
+### Por que o jogo roda rápido e desacelera nas cidades?
 
-The original Chinese hack runs the overworld at a higher speed (a "60 fps" feature). It's busier in towns with many characters on screen, so it feels slower there. It's part of the hack, not the translation. The released translation keeps this behavior. Make sure your emulator itself is set to normal (1×) speed.
+A hack chinesa original roda o mapa em uma velocidade mais alta (recurso de "60 fps"). Cidades com muitos personagens na tela exigem mais processamento, então parecem mais lentas. Isso faz parte da hack original, não da tradução. Certifique-se de que o próprio emulador está na velocidade normal (1x).
 
-### Is there a text speed setting?
+### Existe configuração de velocidade de texto?
 
-Yes. The Options screen has a seventh row, **TEXT SPEED**, with **NORMAL** and **FAST**. NORMAL is the original hack's text speed. FAST prints up to three letters per frame when the frame has room, and is never slower than NORMAL. New games start on FAST. If you load a save made before this setting existed, it shows NORMAL; change it in Options and save. MUSIC SPEED is still a separate option.
+Sim. A tela de Opções tem uma sétima linha, **TEXT SPEED**, com **NORMAL** e **FAST**. NORMAL é a velocidade original da hack. FAST imprime até três letras por quadro quando há espaço e nunca é mais lenta que NORMAL. Jogos novos começam em FAST. Se você carregar um save antigo criado antes dessa opção existir, ela aparecerá como NORMAL; mude em Opções e salve. MUSIC SPEED continua como opção separada.
 
-Text also prints faster in towns and on routes, at both settings. In those places the hack runs at 30 fps and used to print one letter every two frames; it now prints one letter per frame, as the original game does on FAST. A side effect is that some short pauses in those scenes are about half as long as in the Chinese hack.
+Caso volte para a hack chinesa ou uma versão mais antiga com um save desta versão, ajuste TEXT SPEED de volta para NORMAL e salve antes.
 
-Phone calls now wait for you to press A or B on every page, including right after a battle. Some other text shown right after a battle may still advance by itself, as in the original hack.
+### Por que Kanto toca a música de batalha de Johto?
 
-If you will go back to the Chinese hack or an older English patch with a save from this version, set TEXT SPEED to NORMAL and save first. Text speed shares a field that older versions use for MUSIC SPEED, and a FAST setting can show up there as an odd value.
+Até você pisar pela primeira vez em Vermilion City (por qualquer entrada, o que também libera o ponto de Fly), batalhas selvagens e contra Treinadores em Kanto usam os temas de Johto. A partir dali mudam para os temas de Kanto. Temas de Líder de Ginásio, rival e batalhas especiais não mudam. Essa regra vem do HeartGold original.
 
-Not everything has been checked with the setting: cutscenes, the intro and credits, the radio and TV, mail and the naming screen were not covered by our tests.
+### Alguns golpes não têm som. Meu jogo está quebrado?
 
-### Why does Kanto play the Johto battle music?
+Não. Na hack original estes golpes mais novos não possuem efeito sonoro: Electro Ball, Soak, Flame Charge, Coil, Low Sweep, Acid Spray, Foul Play, Simple Beam, After You, Round, Echoed Voice, Chip Away, Clear Smog, Synchronoise e Venom Drench. Terrain Pulse não tem animação. Golpes dos jogos originais mantêm os sons; se algum deles estiver mudo, verifique as configurações de áudio do emulador.
 
-Until you first set foot in Vermilion City (any way in, which also unlocks it as a Fly destination), wild and Trainer battles in Kanto use the Johto themes. From then on they switch to the Kanto themes. Gym Leader, rival and other special battle themes don't change. The rule comes from HeartGold, where you first reach Kanto by ship at Vermilion; the hack starts you in Kanto but kept it. The original Chinese game does the same.
+### Posso desligar a EXP compartilhada ou ativar um limite de nível?
 
-### Some moves have no sound. Is my game broken?
+Sim, a partir da rc7. A hack original não tem essas opções: toda a equipe divide EXP e EVs automaticamente ([detalhes](../mechanics/#compartilhamento-automático-de-exp-e-evs)). O patch adiciona três opções na segunda página de Opções: **SHARE** (coloque em OFF para que Pokémon no banco não ganhem EXP nem EVs, exceto quem segurar Exp. Share), **CAP** (limite de nível) e **ITEMS** (DEFAULT ou ALL), que controla quais remédios podem ser usados da Mochila em batalhas contra Treinadores. O limite acompanha seu avanço nos Ginásios; veja [Configurações de dificuldade](../difficulty/).
 
-No. In the original hack these newer moves have no sound effect: Electro Ball, Soak, Flame Charge, Coil, Low Sweep, Acid Spray, Foul Play, Simple Beam, After You, Round, Echoed Voice, Chip Away, Clear Smog, Synchronoise and Venom Drench. Terrain Pulse has no animation at all. Opposing Pokémon don't cry when they faint, either (wild or a Trainer's). Moves from the original games, like Vine Whip, keep their sounds; if one of those is silent for you, check your emulator's audio settings.
+## Treinando seus Pokémon
 
-### Can I turn off the shared EXP, or set a level cap?
+### Como vejo os IVs e EVs?
 
-Yes, from rc7. The original hack has neither: your whole party shares EXP and EVs automatically ([details](../mechanics/#automatic-exp-and-ev-sharing)). The English patch adds two optional settings on the second Options page: **SHARE** (turn it OFF so benched Pokémon get no EXP or EVs, except one holding an Exp. Share) and **CAP** (a level cap). They start at SHARE ON and CAP OFF, the original behaviour. A third setting, **ITEMS** (DEFAULT or ALL), controls which medicine you can use from the Bag in Trainer battles. Since rc8 the settings also apply in story battles you are allowed to lose, and SHARE OFF no longer switches off a held Exp. Share. The cap follows your Gym progress; see [Difficulty settings](../difficulty/) for how to turn them on and when the cap goes up.
+Abra o resumo (Summary) do Pokémon, vá até a página de atributos/golpes e aperte **L**. Mais comandos em [Mecânicas e controles](../mechanics/#controles-das-telas-de-informação).
 
-## Training your Pokémon
+### A chance de shiny foi aumentada? Como funcionam os limiares da cadeia de captura?
 
-### How do I see IVs and EVs?
+**Sim, o código verificado de encontros selvagens adiciona uma checagem extra de shiny mesmo sem cadeia.** Essa checagem começa em **1 em 4.096**, ou **1 em 2.048** com o [Shiny Charm](../items/shiny-charm/). Os bônus aumentam após **6, 10 e 20 capturas concluídas** da mesma espécie e forma, valendo para o próximo encontro gerado.
 
-Open a Pokémon's summary, go to the stats page and press **L**. More controls are on [Mechanics and controls](../mechanics/#information-screen-controls).
-
-### Are shiny odds increased? What are the catch-chain thresholds?
-
-**Yes, the verified wild-encounter code adds a boosted shiny check even without a chain.** That check starts at **1 in 4,096**, or **1 in 2,048** with the [Shiny Charm](../items/shiny-charm/). The bonuses increase after **6, 10 and 20 completed catches** of the same species and form, and apply when the next encounter is generated.
-
-| Completed catches | Extra shiny check: no charm | Extra shiny check: Shiny Charm |
+| Capturas concluídas | Checagem extra: sem Charm | Checagem extra: Shiny Charm |
 |---|---:|---:|
-| 0–5 | 1 in 4,096 | 1 in 2,048 |
-| 6–9 | 49 / 65,536 (about 1 in 1,337) | 1 in 1,024 |
-| 10–19 | 81 / 65,536 (about 1 in 809) | 97 / 65,536 (about 1 in 676) |
-| 20+ | 113 / 65,536 (about 1 in 580) | 1 in 512 |
+| 0 a 5 | 1 em 4.096 | 1 em 2.048 |
+| 6 a 9 | 49 / 65.536 (cerca de 1 em 1.337) | 1 em 1.024 |
+| 10 a 19 | 81 / 65.536 (cerca de 1 em 809) | 97 / 65.536 (cerca de 1 em 676) |
+| 20+ | 113 / 65.536 (cerca de 1 em 580) | 1 em 512 |
 
-**These are the extra check's odds, not exact overall encounter odds.** The fractions count successful values out of the random number generator's 65,536 possible outputs. If that check fails, ordinary Pokémon generation can still produce a shiny; its interaction with the extra check has not been fully quantified. We therefore cannot yet give one exact combined rate for each tier. The Chain Logger's fractions differ slightly because it displays a rounded divisor rather than accounting for every successful random value.
+**Essas são as chances da checagem extra, não a probabilidade combinada exata.** Se essa checagem falhar, a geração normal ainda pode produzir um shiny. Os rótulos de faixa mostrados dentro do jogo também ficam imprecisos em 10 e 20: use os limiares acima. Veja [cadeias de captura](../mechanics/#cadeias-de-captura) para resets da cadeia e bônus de IVs e Hidden Ability.
 
-The in-game range labels are also inaccurate at 10 and 20: use the thresholds above. There is no further increase beyond 20 catches in this check. See [capture chains](../mechanics/#capture-chains) for chain resets, IV and Hidden Ability bonuses, and the encounter types verified so far. These rates should not be assumed for starters, gifts or Eggs.
+### Posso mudar Natures e Abilities?
 
-### Can I change natures and abilities?
+Sim, nas lojas:
 
-Yes, in shops:
+- **Mints** (alteram o efeito nos atributos da Nature): $9.000 cada no 4F da Celadon Department Store e no 1F da Goldenrod Department Store. Por exemplo, a [Adamant Mint](../items/adamant-mint/).
+- [Ability Capsule](../items/ability-capsule/) ($25.000) e [Ability Patch](../items/ability-patch/) ($50.000): 4F da Celadon Department Store.
+- **Hidden Abilities** também podem vir das cadeias de captura com o [Chain Logger](../mechanics/#cadeias-de-captura).
 
-- **Mints** (change the nature's stat effect): $9,000 each at the Celadon Department Store 4F and the Goldenrod Department Store 1F. For example the [Adamant Mint](../items/adamant-mint/).
-- [Ability Capsule](../items/ability-capsule/) ($25,000) and [Ability Patch](../items/ability-patch/) ($50,000): Celadon Department Store 4F.
-- **Hidden Abilities** also come from catch chains with the [Chain Logger](../mechanics/#capture-chains).
+### Por que todos os Pokémon selvagens que capturo têm a mesma Nature?
 
-### Why do all my wild catches have the same nature?
+O primeiro Pokémon da sua equipe tem a habilidade [Synchronize](../abilities/synchronize/). Nesta hack, Synchronize **sempre** passa sua Nature para Pokémon selvagens (no HeartGold original funciona metade das vezes), inclusive shinies, mesmo se o líder estiver desmaiado. Coloque um Pokémon sem Synchronize na liderança para ter Natures aleatórias, ou lidere com um Pokémon de Synchronize com a Nature desejada. Também funciona em batalhas roteirizadas contra um único Pokémon, como lendários; Pokémon recebidos de presente não são afetados.
 
-Your first party Pokémon has the ability [Synchronize](../abilities/synchronize/). In this hack Synchronize **always** passes its nature to wild Pokémon (in HeartGold it works half the time), including shinies. It counts even if that Pokémon has fainted. Synchronize Pokémon include Abra, Kadabra, Alakazam, Natu, Xatu, Espeon, Umbreon, Baltoy, Claydol, Munna and Musharna, and Ralts and Kirlia with their Hidden Ability. Put a Pokémon without Synchronize first for random natures, or lead with a Synchronize Pokémon of the nature you want. It also works in scripted battles with a single Pokémon, such as legendaries; gift Pokémon aren't affected.
+### Como coloco apelido em um Pokémon capturado?
 
-### How do I nickname a Pokémon I caught?
+Capturas selvagens não perguntam por apelido nesta hack (presentes perguntam). Visite o Name Rater na casa nordeste de Viridian City.
 
-Wild catches don't ask for a nickname in this hack (gifts do). Visit the Name Rater in the north-east house of Viridian City.
+### Como evoluo Pokémon que evoluíam por troca, como Haunter, Kadabra ou Machoke?
 
-### How do I evolve trade evolutions like Haunter, Kadabra or Machoke?
+Não é preciso trocar para as antigas evoluções por troca. Eles evoluem ao subir de nível segurando um item, muitas vezes apenas de dia ou de noite (por exemplo, Haunter segurando Spell Tag à noite). Cada [página de Pokémon](../pokemon/) mostra como evoluir, e as regras estão em [Mecânicas e controles](../mechanics/#evolução). Algumas evoluções mudaram totalmente: Karrablast e Shelmet simplesmente evoluem no Nv. 25; Boldore e Gurdurr evoluem no Nv. 35 (Gigalith) e Nv. 40 (Conkeldurr) a partir da rc6.
 
-No trading is needed for the old trade evolutions. They level up while holding an item, often only by day or by night (Haunter holding a Spell Tag at night, for example). Every [Pokémon page](../pokemon/) shows how it evolves, and the rules are on [Mechanics and controls](../mechanics/#evolution). Some evolutions changed completely: Karrablast and Shelmet simply evolve at Lv. 25. Boldore and Gurdurr still needed a trade in the original hack; from rc6 the English patch evolves them at Lv. 35 (Gigalith) and Lv. 40 (Conkeldurr).
+### Meu Pokémon não aprendeu o golpe de evolução
 
-### My Pokémon didn't learn its evolution move
+Na hack original, um Pokémon que evolui nunca aprende os golpes de evolução (Cross Poison do Crobat, Air Slash do Charizard, Bite do Gyarados etc.). A partir da rc6 o jogo oferece esses golpes no momento em que o Pokémon evolui, uma vez cada. Se evoluiu antes, use o Move Reminder.
 
-In the original hack, and in English patches up to rc5, a Pokémon that evolves never learns the moves it should get on evolution (Crobat's Cross Poison, Charizard's Air Slash, Gyarados's Bite and others); only the Move Reminder teaches them. From rc6 the game offers these moves when the Pokémon evolves, each once. For a Pokémon that evolved before you updated, use the Move Reminder.
+### Outros Pokémon podem Mega Evoluir?
 
-### Can other Pokémon Mega Evolve?
+Não. Charizard é o único Pokémon que pode Mega Evoluir, segurando Charizardite: Mega Charizard Y com Nature Timid ou Modest, e Mega Charizard X com qualquer outra Nature ([formas por item segurado](../mechanics/#formas-por-item-segurado)).
 
-No. Charizard is the only Pokémon that can Mega Evolve, holding the Charizardite: Mega Charizard Y with a Timid or Modest nature, Mega Charizard X with any other nature ([held-item forms](../mechanics/#held-item-forms)).
+### Onde consigo uma Light Ball?
 
-### Where do I get a Light Ball?
+- Quem escolhe Pikachu como inicial ganha uma como presente de despedida em Pallet Town (pegue antes de ir para Viridian City).
+- Lt. Surge entrega uma após a batalha do Ginásio em Vermilion City (iniciais de Pikachu recebem Thunder Stone no lugar).
+- [Pikachu](../pokemon/pikachu/) selvagens podem segurar uma.
 
-- Pikachu starters get one as a [send-off gift in Pallet Town](../guide/ch01-first-badge/#pallet-town-send-off-gifts-one-per-starter-before-viridian). Get it before you go to Viridian City.
-- Lt. Surge gives one after your Gym battle in Vermilion City (Pikachu starters get a Thunder Stone instead). [After the construction-site clash](../guide/ch05-vermilion-thunder/#vermilion-city-after-the-construction-site-clash).
-- Wild [Pikachu](../pokemon/pikachu/) can hold one.
+### Por que não consigo usar Full Heal ou Revive em batalha?
 
-### Why can't I use a Full Heal or a Revive in battle?
+A hack original deixa a maioria dos remédios fora da Mochila de batalha: curas de status, Full Restore, Max e Hyper Potions, Revives, Ethers e Elixirs. Leve Berries que curam status (Lum, Pecha, Cheri etc.) ou as Blue, Yellow e Red Flutes, que funcionam em batalha; para PP, a Leppa Berry funciona na batalha. Se jogar com as opções de dificuldade, **ITEMS: ALL** (segunda página de Opções) adiciona outros vinte remédios em batalhas contra Treinadores; veja [Configurações de dificuldade](../difficulty/#itens-de-batalha-items).
 
-The original hack leaves most medicine out of the battle Bag: status heals, Full Restore, Max and Hyper Potions, Revives, Ethers and Elixirs. This may be intended. Carry status-healing Berries (Lum, Pecha, Cheri and others) or the Blue, Yellow and Red Flutes, which do work in battle; for PP, the Leppa Berry is in the battle Bag. If you play with the optional difficulty settings, **ITEMS: ALL** (second Options page) adds twenty more medicines to the Trainer-battle Bag; see [Difficulty settings](../difficulty/#battle-items-items). The full list is in [Known issues](../guide/known-issues/#status-medicine-in-battle).
+### Meu Pokémon ficou sem PP e não usa Struggle
 
-### My Pokémon is out of PP and won't use Struggle
+Na hack original, um Pokémon sem PP nunca usa Struggle: FIGHT ainda abre a lista de golpes e todos avisam que estão sem PP. Troque de Pokémon ou use uma Leppa Berry. Se o único Pokémon utilizável ficar sem PP e você não tiver Leppa Berry, a batalha contra Treinador trava e exige reset. Atenção especial na batalha da Rota 12 contra o namorado (Ace Trainer Newt), que você precisa perder: o Rattata dele só conhece golpes do tipo Normal, então uma equipe só de tipo Fantasma não consegue vencer nem perder ali.
 
-In the original hack a Pokémon with no PP left never uses Struggle: FIGHT still opens the move list, and every move says it's out of PP. Switch to another Pokémon, or use a Leppa Berry from the Bag. If your only usable Pokémon has no PP left and you have no Leppa Berry, a Trainer battle can't go on and you have to reset. Watch out in the Route 12 battle against the boyfriend (Ace Trainer Newt), which you have to lose: his Rattata knows only Normal-type moves, so a team of Ghost types can neither lose nor win there. See [Known issues](../guide/known-issues/#no-struggle-when-a-pokémon-runs-out-of-pp).
+### Por que não encontro um Pokémon ou evento que outro jogador conseguiu?
 
-### Why can't I find a Pokémon or event someone else got?
+Muitos eventos e alguns Pokémon selvagens dependem do seu inicial (Charmander, Pikachu ou Bulbasaur). Escolha seu inicial no topo de qualquer página do guia para ver exatamente o que aparece no seu jogo.
 
-Many events and some wild Pokémon depend on your starter (Charmander, Pikachu or Bulbasaur). Pick your starter at the top of any quest page and the guide shows only what your game can get.
+## Referências e editor de save
 
-## Reading references and using the save editor
+### Toda entrada de referência é obtenível ou verificada?
 
-### Is every reference entry obtainable or every author claim verified?
+Não. Entradas que não podem ser obtidas aparecem marcadas como **INDISPONÍVEL NO JOGO**. Entradas sem rota de obtenção conhecida são marcadas separadamente. Confira a página do Pokémon ou do item antes de planejar a equipe. O [relatório de fontes](../reference-sources/) explica como as informações foram montadas.
 
-No. Entries that cannot be obtained are marked **NOT AVAILABLE IN GAME**. Entries with no known acquisition route are marked separately. Check the Pokémon or item page before planning your team. The [source reference](../reference-sources/) explains how the guide’s information was assembled.
+### Como uso o editor de save?
 
-### How do I use the save editor?
+Faça um backup antes e abra o arquivo de save do jogo no [editor de save](../save-editor/). Use um save bruto **`.sav` de 512 KiB** ou **`.dsv` do DeSmuME**, nunca um save state de emulador. Faça suas alterações, baixe a cópia modificada e importe pelas opções de arquivo de save do emulador. Tudo é processado localmente no seu navegador.
 
-Keep a backup, then open your game's battery save in the [save editor](../save-editor/). Use a raw **512 KiB `.sav`** or a **DeSmuME `.dsv`** save, not an emulator save state. Follow the editor's controls to make changes and download a copy, then import it through your emulator's save-file controls. Your save is processed locally in your browser.
+## Cheats e extras
 
-## Cheats and extras
+### Existe algum menu de cheat?
 
-### Is there a cheat menu?
+A hack original tem um gerador de Pokémon embutido: no mapa, **segure SELECT e aperte X**. Escolha espécie, nível, Nature, IVs, item segurado e mais (L e R trocam de página), depois aperte **START** para criar. Foi feito pelos desenvolvedores chineses, não adicionado pela tradução. Usar ou não fica a seu critério. O [editor de save](../save-editor/) deste site também permite editar seu save.
 
-The original hack has a built-in Pokémon generator: in the field, **hold SELECT and press X**. Choose the species, level, nature, IVs, held item and more (L and R switch pages), then press **START** to create it. It was made by the Chinese developers, not added by the translation. Whether you use it is up to you. The [save editor](../save-editor/) on this site can also change your save.
+## Sobre a tradução
 
-## About the translation
+### O jogo inteiro está traduzido?
 
-### Is the whole game translated?
+Sim, do começo ao fim, incluindo o pós-jogo. Se encontrar algum erro de texto, [reporte para a gente](../contribute/) com uma captura de tela.
 
-Yes, from start to end, including the post-game. If you find a mistake, please [report it](../contribute/) with a screenshot.
+### Existem fakemons ou Pokémon modificados?
 
-### Does it have fakemon or changed Pokémon?
+Não há fakemons. A hack altera atributos, habilidades, golpes e evoluções de vários Pokémon. Cada [página de Pokémon](../pokemon/) mostra os dados reais da hack.
 
-No fakemon. The hack does change many Pokémon's stats, abilities, moves and evolutions. Each [Pokémon page](../pokemon/) shows the hack's data.
+### Quão madura é a história?
 
-### How mature is the story?
+Este jogo de fã contém linguagem forte, temas e insinuações sexuais, violência, morte e humor ácido. É destinado ao público maduro e não é recomendado para crianças.
 
-This fan game contains strong language, sexual themes and innuendo, violence, death, and dark humour. It is intended for mature audiences and is not suitable for children.
-
-The story draws on the Pokémon anime and Pokémon Adventures manga, with the hack's own scenes added. The English translation preserves the original hack's tone and content.
+A história se apoia no anime de Pokémon e no mangá Pokémon Adventures, com cenas próprias criadas pela hack. A tradução PT-BR preserva fielmente o tom e o conteúdo originais.

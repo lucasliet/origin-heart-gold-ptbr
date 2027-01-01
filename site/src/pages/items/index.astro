@@ -1,10 +1,17 @@
 ---
 import Availability from '../../components/Availability.astro';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { items, url } from '../../lib/data';
+import { items, pocketLabel, url } from '../../lib/data';
 const pockets = [...new Set(items.map((i) => i.pocket))];
+const kindPt: Record<string, string> = {
+	'item ball': 'poké bola no chão', hidden: 'item oculto', gift: 'presente',
+	prize: 'prêmio', 'bought/exchanged': 'comprado/trocado', shop: 'loja',
+	automatic: 'automático', 'savings reward': 'recompensa de poupança',
+	'minigame prize': 'prêmio de minijogo', 'held by wild Pokémon': 'segurado por Pokémon selvagem',
+	Pickup: 'Pickup', tree: 'árvore', stolen: 'roubado em batalha',
+};
 const kinds = (i: typeof items[number]) => [...new Set([
-	...i.sources.map((s) => s.kind), ...((i.wildHeld?.length ?? 0) ? ['held by wild Pokémon'] : []),
+	...i.sources.map((s) => kindPt[s.kind] ?? s.kind), ...((i.wildHeld?.length ?? 0) ? ['segurado por Pokémon selvagem'] : []),
 ])].join(', ');
 const hasSource = (i: typeof items[number]) => !!(i.sources.length || i.wildHeld?.length);
 const places = (i: typeof items[number]) => new Set([
@@ -12,33 +19,33 @@ const places = (i: typeof items[number]) => new Set([
 	...(i.wildHeld ?? []).flatMap((holder) => holder.locations.map((location) => location.area)),
 ]).size;
 ---
-<StarlightPage frontmatter={{ title: 'Items', description: 'Every item in Origin HeartGold and where to get it: wild Pokémon, item balls, hidden items, gifts and shops.', tableOfContents: false }}>
-	<p>Find where to buy, find or earn an item. Open one for its uses, quest requirements and acquisition routes. All {items.length} named items are listed, including those unavailable through normal play. Shop prices appear only for items sold in shops.</p>
+<StarlightPage frontmatter={{ title: 'Itens', description: 'Todos os itens de Origin HeartGold e onde obtê-los: Pokémon selvagens, poké bolas no chão, itens ocultos, presentes e lojas.', tableOfContents: false }}>
+	<p>Veja onde comprar, encontrar ou conquistar um item. Abra um item para ver usos, requisitos de missão e rotas de obtenção. Todos os {items.length} itens nomeados estão listados, inclusive os indisponíveis no jogo normal. Os preços de loja aparecem apenas para itens vendidos em lojas.</p>
 	<div class="table-filter" data-table="item-table">
-		<input type="search" placeholder="Search items…" aria-label="Search items" />
-		<select data-key="pocket" aria-label="Pocket">
-			<option value="">All pockets</option>
-			{pockets.map((p) => <option value={p}>{p}</option>)}
+		<input type="search" placeholder="Buscar itens…" aria-label="Buscar itens" />
+		<select data-key="pocket" aria-label="Bolso">
+			<option value="">Todos os bolsos</option>
+			{pockets.map((p) => <option value={p}>{pocketLabel(p)}</option>)}
 		</select>
-		<select data-key="availability" aria-label="Availability">
-			<option value="">All availability</option>
-			<option value="documented">Where to get it</option>
-			<option value="unavailable">NOT AVAILABLE IN GAME</option>
-			<option value="unknown">No confirmed source</option>
+		<select data-key="availability" aria-label="Disponibilidade">
+			<option value="">Todas as disponibilidades</option>
+			<option value="documented">Onde obter</option>
+			<option value="unavailable">INDISPONÍVEL NO JOGO</option>
+			<option value="unknown">Sem fonte confirmada</option>
 		</select>
 		<span class="filter-count" aria-live="polite"></span>
 	</div>
-	<table id="item-table" class="sortable compact"><caption class="sr-only">Items</caption>
-		<thead><tr><th>Item</th><th>Pocket</th><th>Shop price</th><th>How to get it</th><th>Places</th><th>Availability</th></tr></thead>
+	<table id="item-table" class="sortable compact"><caption class="sr-only">Itens</caption>
+		<thead><tr><th>Item</th><th>Bolso</th><th>Preço de loja</th><th>Como obter</th><th>Locais</th><th>Disponibilidade</th></tr></thead>
 		<tbody>
 			{items.map((i) => (
 				<tr data-pocket={i.pocket} data-availability={i.unavailableReason ? 'unavailable' : hasSource(i) ? 'documented' : 'unknown'}>
 					<td><img class="ohg-m-sprite ohg-m-sprite-item" src={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${i.slug}.png`} alt="" width="30" height="30" loading="lazy" decoding="async" /><a href={url(`/items/${i.slug}/`)}>{i.name}</a>{i.game && <span class="sr-only"> {i.game}</span>}</td>
-					<td>{i.pocket}</td>
-					<td>{i.price && i.sources.some((s) => s.kind === 'shop') ? `$${i.price.toLocaleString('en-US')}` : '—'}</td>
+					<td>{pocketLabel(i.pocket)}</td>
+					<td>{i.price && i.sources.some((s) => s.kind === 'shop') ? `$${i.price.toLocaleString('pt-BR')}` : '—'}</td>
 					<td>{kinds(i) || '—'}</td>
 					<td>{places(i) || ''}</td>
-					<td>{i.unavailableReason ? <Availability reason={i.unavailableReason} /> : hasSource(i) ? 'Where to get it' : 'No confirmed source'}</td>
+					<td>{i.unavailableReason ? <Availability reason={i.unavailableReason} /> : hasSource(i) ? 'Onde obter' : 'Sem fonte confirmada'}</td>
 				</tr>
 			))}
 		</tbody>

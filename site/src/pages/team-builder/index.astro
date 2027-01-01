@@ -1,6 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { species, availabilityToken, url } from '../../lib/data';
+import { species, availabilityToken, typeLabel, url } from '../../lib/data';
 import '../../styles/team-builder.css';
 const catalog = species.map(mon => {
   const { id, name, slug, baseSpeciesId, formId, types, region, stats, abilities, hidden, game } = mon;
@@ -8,57 +8,58 @@ const catalog = species.map(mon => {
 });
 const types = [...new Set(species.flatMap(mon => mon.types))].sort();
 const regions = [...new Set(species.map(mon => mon.region))];
+const regionPt: Record<string, string> = { 'Official forms': 'Formas oficiais', 'Custom forms': 'Formas exclusivas' };
 ---
-<StarlightPage frontmatter={{ title: 'Team Builder', description: 'Plan your Origin HeartGold team of six, with catch locations, encounter times and evolution requirements for every stage.', tableOfContents: false }}>
+<StarlightPage frontmatter={{ title: 'Construtor de Equipes', description: 'Planeje sua equipe de seis Pokémon para Origin HeartGold, com locais de captura, horários de encontro e requisitos de evolução para cada estágio.', tableOfContents: false }}>
   <div id="team-builder" data-base={url('/')}>
     <div class="tb-intro">
       <span class="tb-version">ORIGIN HEARTGOLD · v4.0.3</span>
-      <p>A little planning. A great adventure.</p>
+      <p>Um pouco de planejamento. Uma grande aventura.</p>
     </div>
-    <noscript><p>Enable JavaScript to build and save a team. You can still <a href={url('/pokemon/')}>browse every Pokémon</a> for locations, catch rates and evolution conditions.</p></noscript>
+    <noscript><p>Ative o JavaScript para montar e salvar uma equipe. Você ainda pode <a href={url('/pokemon/')}>explorar cada Pokémon</a> para ver locais, taxas de captura e condições de evolução.</p></noscript>
     <div class="tb-app" hidden>
       <section aria-labelledby="tb-team-heading" class="tb-team-panel">
         <div class="tb-section-heading">
-          <h2 id="tb-team-heading">Your team <span id="tb-team-count">0 / 6</span></h2>
-          <div class="tb-actions"><button type="button" id="tb-share">Copy team link</button><button type="button" id="tb-clear" disabled>Clear team</button></div>
+          <h2 id="tb-team-heading">Seu time <span id="tb-team-count">0 / 6</span></h2>
+          <div class="tb-actions"><button type="button" id="tb-share">Copiar link do time</button><button type="button" id="tb-clear" disabled>Limpar time</button></div>
         </div>
-        <div id="tb-slots" class="tb-slots" role="group" aria-label="Your six team slots"></div>
-        <div class="tb-team-footer"><div id="tb-summary" class="tb-summary"></div><p class="tb-help" id="tb-save-status">Saved in this browser</p></div>
+        <div id="tb-slots" class="tb-slots" role="group" aria-label="Seus seis espaços de time"></div>
+        <div class="tb-team-footer"><div id="tb-summary" class="tb-summary"></div><p class="tb-help" id="tb-save-status">Salvo neste navegador</p></div>
         <p id="tb-status" class="sr-only" role="status" aria-live="polite"></p>
-        <div id="tb-share-fallback" hidden><label for="tb-share-url">Copy this team link</label><input id="tb-share-url" readonly /></div>
+        <div id="tb-share-fallback" hidden><label for="tb-share-url">Copie este link do time</label><input id="tb-share-url" readonly /></div>
       </section>
-      <nav class="tb-mobile-nav" aria-label="Planner view"><button type="button" data-view="browse" aria-pressed="true">Find Pokémon</button><button type="button" data-view="guide" aria-pressed="false">Field guide</button><button type="button" data-view="battle" aria-pressed="false">Damage calc</button></nav>
+      <nav class="tb-mobile-nav" aria-label="Visualização do planejador"><button type="button" data-view="browse" aria-pressed="true">Buscar Pokémon</button><button type="button" data-view="guide" aria-pressed="false">Guia de campo</button><button type="button" data-view="battle" aria-pressed="false">Calc. de dano</button></nav>
       <div class="tb-workspace">
       <section aria-labelledby="tb-browse-heading" class="tb-browse">
-        <div class="tb-section-heading"><h2 id="tb-browse-heading">Find your next teammate</h2><span id="tb-result-count" role="status"></span></div>
-        <p class="tb-catalog-note">Only Pokémon with a documented way to obtain them in Origin HeartGold.</p>
-        <div class="tb-search-row"><label class="tb-search"><span class="sr-only">Search Pokémon</span><input type="search" id="tb-search" placeholder="Find a Pokémon…" autocomplete="off" /></label></div>
-        <details class="tb-filter-disclosure"><summary>Filters <span>Type &amp; region</span></summary><div class="tb-filters">
-          <label>Type<select id="tb-type"><option value="">All types</option>{types.map(type => <option>{type}</option>)}</select></label>
-          <label>Pokédex<select id="tb-region"><option value="">All regions &amp; forms</option>{regions.map(region => <option>{region}</option>)}</select></label>
-          <button type="button" id="tb-reset">Reset filters</button>
+        <div class="tb-section-heading"><h2 id="tb-browse-heading">Encontre seu próximo parceiro</h2><span id="tb-result-count" role="status"></span></div>
+        <p class="tb-catalog-note">Apenas Pokémon com forma documentada de obtenção em Origin HeartGold.</p>
+        <div class="tb-search-row"><label class="tb-search"><span class="sr-only">Buscar Pokémon</span><input type="search" id="tb-search" placeholder="Encontre um Pokémon…" autocomplete="off" /></label></div>
+        <details class="tb-filter-disclosure"><summary>Filtros <span>Tipo e região</span></summary><div class="tb-filters">
+          <label>Tipo<select id="tb-type"><option value="">Todos os tipos</option>{types.map(type => <option value={type}>{typeLabel(type)}</option>)}</select></label>
+          <label>Pokédex<select id="tb-region"><option value="">Todas as regiões e formas</option>{regions.map(region => <option value={region}>{regionPt[region] ?? region}</option>)}</select></label>
+          <button type="button" id="tb-reset">Redefinir filtros</button>
         </div></details>
         <div id="tb-catalog" class="tb-catalog"></div>
-        <div class="tb-pagination"><button type="button" id="tb-previous">Previous</button><span id="tb-page"></span><button type="button" id="tb-next">Next</button></div>
+        <div class="tb-pagination"><button type="button" id="tb-previous">Anterior</button><span id="tb-page"></span><button type="button" id="tb-next">Próximo</button></div>
       </section>
 
       <section aria-labelledby="tb-guide-heading" class="tb-guide">
-        <div class="tb-section-heading"><h2 id="tb-guide-heading">Field guide</h2><button type="button" class="tb-battle-entry" data-view="battle" aria-pressed="false">Damage calculator <span aria-hidden="true">→</span></button></div>
-        <div id="tb-details" aria-live="polite" aria-busy="false"><div class="tb-empty"><span class="tb-empty-mark" aria-hidden="true">✦</span><strong>Meet your next teammate.</strong><span>Pick a Pokémon to explore its evolution<br />and find your first encounter.</span></div></div>
-        <details class="tb-time-help"><summary>A quick guide to times &amp; catching</summary>
-          <p>Encounter chance is the chance of meeting that Pokémon under the listed conditions. More filled bars mean a harder catch. Tap the difficulty label for the Pokémon’s base catch value and what it means. Your chance per throw depends on remaining HP, status conditions and the ball you use.</p>
-          <p>Morning: 04:00–09:59 · Day: 10:00–19:59 · Night: 20:00–03:59, using the game’s clock. Evolution time windows are shown separately for each method.</p>
-          <p>Radio, swarm and night-fishing rates cover replacement slots. Headbutt rates apply to the listed tree type; common and rare trees depend on your Trainer ID. Safari candidates depend on the area, objects and their development. Contest weights are not percentages. <a href={url('/calendar/')}>Calendar events</a> can replace a land encounter slot.</p>
+        <div class="tb-section-heading"><h2 id="tb-guide-heading">Guia de campo</h2><button type="button" class="tb-battle-entry" data-view="battle" aria-pressed="false">Calculadora de dano <span aria-hidden="true">→</span></button></div>
+        <div id="tb-details" aria-live="polite" aria-busy="false"><div class="tb-empty"><span class="tb-empty-mark" aria-hidden="true">✦</span><strong>Conheça seu próximo parceiro.</strong><span>Escolha um Pokémon para ver sua evolução<br />e encontrar seu primeiro ponto de captura.</span></div></div>
+        <details class="tb-time-help"><summary>Guia rápido de horários e captura</summary>
+          <p>A chance de encontro é a probabilidade de encontrar aquele Pokémon nas condições listadas. Mais barras preenchidas significam captura mais difícil. Toque no rótulo de dificuldade para ver o valor base de captura do Pokémon e o que ele significa. Sua chance por Poké Bola depende do PS restante, condições de status e da bola usada.</p>
+          <p>Manhã: 04:00–09:59 · Dia: 10:00–19:59 · Noite: 20:00–03:59, pelo relógio do jogo. Janelas de horário para evolução são mostradas separadamente para cada método.</p>
+          <p>As taxas de rádio, enxame e pesca noturna cobrem espaços substituídos. Taxas de Headbutt valem para o tipo de árvore listado; árvores comuns e raras dependem do seu ID de Treinador. Candidatos do Safari dependem da área, dos objetos e do seu desenvolvimento. Pesos do concurso não são porcentagens. <a href={url('/calendar/')}>Eventos de calendário</a> podem substituir um espaço de encontro terrestre.</p>
         </details>
       </section>
 
       <section aria-labelledby="tb-battle-heading" class="tb-battle">
-        <div class="tb-section-heading"><h2 id="tb-battle-heading">Damage calculator</h2><div class="tb-actions"><a class="tb-calc-link" id="tb-open-calc" href={url('/damage-calc/')}>Open full calculator <span aria-hidden="true">→</span></a><button type="button" class="tb-battle-back" data-battle-back><span aria-hidden="true">←</span> Field guide</button></div></div>
+        <div class="tb-section-heading"><h2 id="tb-battle-heading">Calculadora de dano</h2><div class="tb-actions"><a class="tb-calc-link" id="tb-open-calc" href={url('/damage-calc/')}>Abrir calculadora completa <span aria-hidden="true">→</span></a><button type="button" class="tb-battle-back" data-battle-back><span aria-hidden="true">←</span> Guia de campo</button></div></div>
         <div id="tb-battle-body" aria-busy="false"></div>
       </section>
       </div>
     </div>
-    <p class="tb-credit">Inspired by <a href="https://github.com/richi3f/pokemon-team-planner">richi3f’s Pokémon Team Planner</a>. Uses this guide’s Origin HeartGold data. Artwork: <a href="https://github.com/PokeAPI/sprites">PokéAPI</a>; alternate forms use labeled standard-form artwork. The damage calculator is adapted from the <a href="https://github.com/smogon/damage-calc">Smogon damage calculator</a> (<a href={url('/licenses/smogon-damage-calc.txt')}>MIT licence</a>) and inspired by the <a href="https://calc.radicalred.net/">Radical Red calculator</a>.</p>
+    <p class="tb-credit">Inspirado no <a href="https://github.com/richi3f/pokemon-team-planner">Pokémon Team Planner de richi3f</a>. Usa os dados de Origin HeartGold deste guia. Artes: <a href="https://github.com/PokeAPI/sprites">PokéAPI</a>; formas alternativas usam arte da forma padrão devidamente rotulada. A calculadora de dano é adaptada da <a href="https://github.com/smogon/damage-calc">calculadora de dano da Smogon</a> (<a href={url('/licenses/smogon-damage-calc.txt')}>licença MIT</a>) e inspirada na <a href="https://calc.radicalred.net/">calculadora de Radical Red</a>.</p>
   </div>
   <script type="application/json" id="tb-data" set:html={JSON.stringify(catalog).replace(/</g, '\\u003c')} />
 </StarlightPage>

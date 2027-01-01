@@ -58,11 +58,11 @@
 		const panel = document.createElement('div');
 		panel.className = 'game-setup not-content';
 		panel.innerHTML = `
-			<strong>Your game</strong>
-			<label>Starter <select name="starter"><option value="">Any</option><option>Charmander</option><option>Pikachu</option><option>Bulbasaur</option></select></label>
-			<label>Playing as <select name="gender"><option value="">Either</option><option value="male">Boy</option><option value="female">Girl</option></select></label>
-			<label>Quest type <select name="kind"><option value="">All quests</option><option value="main">Main quest</option><option value="side">Side quest</option></select></label>
-			<label><input type="checkbox" name="hidedone"> Hide finished</label>
+			<strong>Seu jogo</strong>
+			<label>Inicial <select name="starter"><option value="">Qualquer</option><option>Charmander</option><option>Pikachu</option><option>Bulbasaur</option></select></label>
+			<label>Jogando como <select name="gender"><option value="">Ambos</option><option value="male">Menino</option><option value="female">Menina</option></select></label>
+			<label>Tipo de missão <select name="kind"><option value="">Todas as missões</option><option value="main">Missão principal</option><option value="side">Missão secundária</option></select></label>
+			<label><input type="checkbox" name="hidedone"> Ocultar concluídas</label>
 			<span class="hidden-count" role="status" aria-live="polite"></span>`;
 		const content = document.querySelector('.sl-markdown-content');
 		content?.prepend(panel);
@@ -80,7 +80,7 @@
 			const tools = document.createElement('p');
 			tools.className = 'quest-tools not-content';
 			const issue = repo ? `${repo}/issues/new?template=guide-problem.yml&page=${encodeURIComponent(location.pathname + '#' + id)}&title=${encodeURIComponent('[' + h.textContent.trim() + '] ')}` : '';
-			tools.innerHTML = `<label><input type="checkbox"> Done</label>${issue ? `<a href="${issue}" rel="noopener">Report a problem with this quest</a>` : ''}`;
+			tools.innerHTML = `<label><input type="checkbox"> Concluída</label>${issue ? `<a href="${issue}" rel="noopener">Reportar um problema nesta missão</a>` : ''}`;
 			const box = tools.querySelector('input');
 			box.checked = done.has(key);
 			q.classList.toggle('is-done', box.checked);
@@ -134,7 +134,7 @@
 				if (hide) hidden++;
 			}
 			applyChapterLinks(s);
-			panel.querySelector('.hidden-count').textContent = `${quests.length - hidden} of ${quests.length} quests shown.${hidden === quests.length ? ' No matching quests in this chapter. Change your filters to see more.' : ''}${target ? ' The linked quest stays visible.' : ''}`;
+			panel.querySelector('.hidden-count').textContent = `${quests.length - hidden} de ${quests.length} missões exibidas.${hidden === quests.length ? ' Nenhuma missão correspondente neste capítulo. Altere os filtros para ver mais.' : ''}${target ? ' A missão do link permanece visível.' : ''}`;
 			// keep the page's table of contents in step
 			document.querySelectorAll('starlight-toc a, mobile-starlight-toc a').forEach((a) => {
 				let t = null;
@@ -191,7 +191,7 @@
 			if (!h || !real) return;
 			const tags = [...q.querySelectorAll('.quest-meta .tag-missable, .quest-meta .tag-starter, .quest-meta .tag-gender, .quest-meta .tag-postgame')]
 				.map((t) => t.textContent.trim()).join(' · ');
-			const row = el('div', 'ohg-m-row', `<label class="ohg-m-tick"><input type="checkbox" aria-label="Done: ${esc(questTitle(q))}"></label>` +
+			const row = el('div', 'ohg-m-row', `<label class="ohg-m-tick"><input type="checkbox" aria-label="Concluída: ${esc(questTitle(q))}"></label>` +
 				`<button type="button" class="ohg-m-toggle"><span class="ohg-m-title">${esc(questTitle(q))}</span>${tags ? `<span class="ohg-m-meta">${esc(tags)}</span>` : ''}${chevron}</button>`);
 			const box = row.querySelector('input');
 			const sync = () => { box.checked = real.checked; q.classList.toggle('ohg-m-done', real.checked); };
@@ -227,7 +227,7 @@
 		}
 		areas.forEach((area) => {
 			const spots = parseInt(area.dataset.spots || '0', 10);
-			const toggle = el('button', 'ohg-m-toggle', `<span class="ohg-m-title">Hidden items: ${esc(area.dataset.area)}</span><span class="ohg-m-meta">${spots === 1 ? '1 spot' : spots + ' spots'} · pictures show where to press A</span>${chevron}`);
+			const toggle = el('button', 'ohg-m-toggle', `<span class="ohg-m-title">Itens ocultos: ${esc(area.dataset.area)}</span><span class="ohg-m-meta">${spots === 1 ? '1 ponto' : spots + ' pontos'} · imagens mostram onde apertar A</span>${chevron}`);
 			toggle.type = 'button';
 			toggle.addEventListener('click', () => setOpen(area, !area.hasAttribute('data-open')));
 			const row = el('div', 'ohg-m-row');
@@ -243,16 +243,16 @@
 		const places = new Map(); // moved node -> the comment that holds its place
 		const park = (node) => { if (!places.has(node)) { const c = document.createComment('moved'); node.before(c); places.set(node, c); } };
 		steps.forEach((step, i) => {
-			const title = step.dataset.title || step.querySelector('p strong')?.textContent.replace(/[.:]\s*$/, '') || `Step ${i + 1}`;
+			const title = step.dataset.title || step.querySelector('p strong')?.textContent.replace(/[.:]\s*$/, '') || `Passo ${i + 1}`;
 			const unlocks = step.querySelector('.chapter-unlocks');
 			const mine = [...(unlocks?.querySelectorAll('li.chapter-quest') || [])].map((li) => questById.get(li.dataset.questId)).filter(Boolean);
 			const hidden = areasOf.get(step) || [];
 			const spots = hidden.reduce((n, a) => n + parseInt(a.dataset.spots || '0', 10), 0);
 			const meta = [];
-			if (step.classList.contains('chapter-optional')) meta.push('Optional');
-			if (mine.length) meta.push(mine.length === 1 ? '1 quest' : `${mine.length} quests`);
-			if (spots) meta.push(spots === 1 ? '1 hidden item' : `${spots} hidden items`);
-			if (step.querySelector('.chapter-warning')) meta.push('<span class="ohg-m-warn">Closes a missable</span>');
+			if (step.classList.contains('chapter-optional')) meta.push('Opcional');
+			if (mine.length) meta.push(mine.length === 1 ? '1 missão' : `${mine.length} missões`);
+			if (spots) meta.push(spots === 1 ? '1 item oculto' : `${spots} itens ocultos`);
+			if (step.querySelector('.chapter-warning')) meta.push('<span class="ohg-m-warn">Fecha conteúdo perdível</span>');
 			const toggle = el('button', 'ohg-m-toggle', `<span class="ohg-m-title">${esc(title)}</span>${meta.length ? `<span class="ohg-m-meta">${meta.join(' · ')}</span>` : ''}${chevron}`);
 			toggle.type = 'button';
 			toggle.addEventListener('click', () => setOpen(step, !step.hasAttribute('data-open')));
@@ -275,7 +275,7 @@
 		let spareStep = null;
 		if (spare.length && steps.length) {
 			spareStep = el('div', 'chapter-step chapter-optional ohg-m-fold ohg-m-step ohg-m-extra');
-			const toggle = el('button', 'ohg-m-toggle', `<span class="ohg-m-title">Hidden items nearby</span><span class="ohg-m-meta">${spare.length === 1 ? '1 place' : spare.length + ' places'} this chapter passes</span>${chevron}`);
+			const toggle = el('button', 'ohg-m-toggle', `<span class="ohg-m-title">Itens ocultos por perto</span><span class="ohg-m-meta">${spare.length === 1 ? '1 local' : spare.length + ' locais'} por onde este capítulo passa</span>${chevron}`);
 			toggle.type = 'button';
 			toggle.addEventListener('click', () => setOpen(spareStep, !spareStep.hasAttribute('data-open')));
 			const row = el('div', 'ohg-m-row');
@@ -286,7 +286,8 @@
 		}
 		const placed = new Set(steps.flatMap((s) => s.ohgQuests?.mine || []));
 		const loose = quests.filter((q) => !placed.has(q)); // quests no step opens: they stay where they are
-		const questsHeading = document.getElementById('quests-in-this-chapter')?.closest('.sl-heading-wrapper') || document.getElementById('quests-in-this-chapter');
+		const qEl = document.getElementById('missões-neste-capítulo') || document.getElementById('missoes-neste-capitulo') || document.getElementById('quests-in-this-chapter');
+		const questsHeading = qEl?.closest('.sl-heading-wrapper') || qEl;
 		const questsIntro = questsHeading?.nextElementSibling?.matches('p') ? questsHeading.nextElementSibling : null;
 		const moveIn = () => {
 			for (const step of steps) {
@@ -339,9 +340,9 @@
 			for (let n = content.firstElementChild; n && !n.matches('.sl-heading-wrapper'); n = n.nextElementSibling) intro.push(n);
 			const lead = intro.find((n) => n.matches('p'));
 			const rest = intro.filter((n) => n !== lead && !n.matches('.game-setup'));
-			if (lead && rest.length) foldRow(isIndex ? 'About this guide' : isHidden ? 'About these pictures' : 'About this list', '', rest, rest[0]);
+			if (lead && rest.length) foldRow(isIndex ? 'Sobre este guia' : isHidden ? 'Sobre estas imagens' : 'Sobre esta lista', '', rest, rest[0]);
 			// the front page's chapter list: rows with number, title, summary and quest count
-			const chaptersList = isIndex && (document.getElementById('chapters')?.closest('.sl-heading-wrapper')?.nextElementSibling?.matches('ul') ? document.getElementById('chapters').closest('.sl-heading-wrapper').nextElementSibling
+			const chaptersList = isIndex && ((document.getElementById('capítulos') || document.getElementById('chapters'))?.closest('.sl-heading-wrapper')?.nextElementSibling?.matches('ul') ? (document.getElementById('capítulos') || document.getElementById('chapters')).closest('.sl-heading-wrapper').nextElementSibling
 				: [...content.querySelectorAll(':scope > ul')].find((ul) => ul.querySelector('a[href*="ch01"]')));
 			if (chaptersList) {
 				chaptersList.classList.add('ohg-m-chapters');
@@ -354,7 +355,7 @@
 					const after = li.textContent.replace(a.textContent, '').trim().replace(/^:\s*/, '');
 					const count = after.match(/\((\d+)\)\s*$/)?.[1];
 					const summary = after.replace(/\s*\(\d+\)\s*$/, '');
-					const notes = [count ? plural(+count, 'quest') : '', name.post ? 'Postgame' : ''].filter(Boolean).join(' · ');
+					const notes = [count ? plural(+count, 'missão', 'missões') : '', name.post ? 'Pós-jogo' : ''].filter(Boolean).join(' · ');
 					const row = el('a', 'ohg-m-chapter-row', `<span class="ohg-m-chapter-num${name.num ? '' : ' ohg-m-chapter-dot'}">${esc(name.num)}</span><span class="ohg-m-chapter-body"><span class="ohg-m-chapter-title">${esc(name.title)}</span>${summary ? `<span class="ohg-m-chapter-sum">${esc(summary)}</span>` : ''}${notes ? `<span class="ohg-m-chapter-count">${esc(notes)}</span>` : ''}</span>${chevron.replace('ohg-m-chevron', 'ohg-m-chevron ohg-m-chevron-go')}`);
 					row.href = a.getAttribute('href');
 					li.append(row);
@@ -365,19 +366,19 @@
 				const h = w.querySelector('h3');
 				const nodes = sectionsOf(w, '.sl-heading-wrapper');
 				if (!h || !nodes.length) continue;
-				const fixed = nodes.map((n) => n.textContent).join(' ').match(/Fixed in (rc\d+)/i);
+				const fixed = nodes.map((n) => n.textContent).join(' ').match(/(?:Fixed in|Corrigido na) (rc\d+)/i);
 				w.classList.add('ohg-m-index-heading');
-				foldRow(h.textContent.trim(), fixed ? `<span class="ohg-m-fixed">Fixed in ${esc(fixed[1])}</span>` : '', nodes, w.nextElementSibling, 3);
+				foldRow(h.textContent.trim(), fixed ? `<span class="ohg-m-fixed">Corrigido na ${esc(fixed[1])}</span>` : '', nodes, w.nextElementSibling, 3);
 			}
 			for (const w of content.querySelectorAll(':scope > .sl-heading-wrapper.level-h2')) {
 				const h = w.querySelector('h2');
-				if (!h || h.id === 'chapters') continue;
+				if (!h || h.id === 'chapters' || h.id === 'capítulos') continue;
 				const nodes = sectionsOf(w, '.sl-heading-wrapper.level-h2');
 				if (!nodes.length) continue;
 				let meta = '';
-				if (isIndex) { const k = nodes.reduce((n, x) => n + x.querySelectorAll('a[href]').length, 0); meta = k ? plural(k, 'entry', 'entries') : ''; }
-				else if (isHidden) { const k = nodes.reduce((n, x) => n + x.querySelectorAll('img').length + (/Missing screenshot/.test(x.textContent) ? 1 : 0), 0); meta = k ? plural(k, 'spot') : ''; }
-				else if (isIssues) { const k = nodes.filter((x) => x.matches('.sl-heading-wrapper.level-h3')).length; meta = k ? plural(k, 'issue') : ''; }
+				if (isIndex) { const k = nodes.reduce((n, x) => n + x.querySelectorAll('a[href]').length, 0); meta = k ? plural(k, 'entrada', 'entradas') : ''; }
+				else if (isHidden) { const k = nodes.reduce((n, x) => n + x.querySelectorAll('img').length + (/(?:Missing screenshot|Captura ausente)/.test(x.textContent) ? 1 : 0), 0); meta = k ? plural(k, 'ponto') : ''; }
+				else if (isIssues) { const k = nodes.filter((x) => x.matches('.sl-heading-wrapper.level-h3')).length; meta = k ? plural(k, 'problema') : ''; }
 				w.classList.add('ohg-m-index-heading');
 				foldRow(h.textContent.trim(), meta, nodes, w.nextElementSibling, 2);
 			}
@@ -388,11 +389,11 @@
 		for (const strong of content.querySelectorAll('section.quest p > strong:first-child, .sl-markdown-content > p > strong:first-child, .chapter-hidden-area p > strong:first-child')) {
 			if (!/:\s*$/.test(strong.textContent) || strong.textContent.length >= 48) continue;
 			strong.classList.add('ohg-m-label');
-			if (/^(warning|watch out|missable|deadline|one chance)/i.test(strong.textContent)) strong.classList.add('ohg-m-label-warn');
+			if (/^(warning|watch out|missable|deadline|one chance|aviso|atenção|cuidado|perdível|prazo|chance única)/i.test(strong.textContent)) strong.classList.add('ohg-m-label-warn');
 		}
 		for (const strong of content.querySelectorAll('section.quest strong, .chapter-step > p strong')) {
-			const m = strong.textContent.trim().match(/^(?:answer\s+)?(yes|no)\b/i);
-			if (m) strong.classList.add(m[1].toLowerCase() === 'yes' ? 'ohg-m-yes' : 'ohg-m-no');
+			const m = strong.textContent.trim().match(/^(?:(?:answer|resposta)\s+)?(yes|no|sim|não)\b/i);
+			if (m) strong.classList.add(/^(?:yes|sim)$/i.test(m[1]) ? 'ohg-m-yes' : 'ohg-m-no');
 		}
 		for (const table of content.querySelectorAll('section.quest table')) {
 			const heads = [...table.querySelectorAll('thead th')].map((th) => th.textContent.trim());
@@ -407,7 +408,7 @@
 		const sheet = (id, title) => {
 			const d = el('dialog', 'ohg-m-sheet not-content');
 			d.setAttribute('aria-labelledby', id + '-title');
-			d.innerHTML = `<div class="ohg-m-sheet-head"><h2 id="${id}-title">${title}</h2><button type="button" class="ohg-m-close" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div><div class="ohg-m-sheet-body"></div>`;
+			d.innerHTML = `<div class="ohg-m-sheet-head"><h2 id="${id}-title">${title}</h2><button type="button" class="ohg-m-close" aria-label="Fechar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div><div class="ohg-m-sheet-body"></div>`;
 			d.querySelector('.ohg-m-close').addEventListener('click', () => d.close());
 			d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
 			// following a link inside closes the sheet first, so the page can scroll to it
@@ -416,7 +417,7 @@
 			return d;
 		};
 		const dock = el('nav', 'ohg-m-dock not-content');
-		dock.setAttribute('aria-label', 'Page tools');
+		dock.setAttribute('aria-label', 'Ferramentas da página');
 		const dockButton = (label, icon, cls) => {
 			const b = el('button', cls, `${icon}<span>${label}</span>`);
 			b.type = 'button';
@@ -429,7 +430,7 @@
 			const a = el(link ? 'a' : 'span', `ohg-m-dock-turn ohg-m-dock-${rel}`, icon);
 			if (link) {
 				a.href = link.href;
-				a.setAttribute('aria-label', `${rel === 'prev' ? 'Previous' : 'Next'}: ${link.querySelector('.link-title')?.textContent.trim() || ''}`);
+				a.setAttribute('aria-label', `${rel === 'prev' ? 'Anterior' : 'Próximo'}: ${link.querySelector('.link-title')?.textContent.trim() || ''}`);
 			} else a.setAttribute('aria-hidden', 'true');
 			dock.append(a);
 			return a;
@@ -438,13 +439,13 @@
 
 		// Walkthrough: every chapter (from the sidebar), with this page's own steps and headings nested under the
 		// chapter the reader is on; the find box searches both
-		const sections = sheet('ohg-m-sections', 'Sections');
+		const sections = sheet('ohg-m-sections', 'Seções');
 		const sectionsBody = sections.querySelector('.ohg-m-sheet-body');
-		sectionsBody.innerHTML = '<input type="search" class="ohg-m-find" placeholder="Find a chapter, step or section" aria-label="Find a chapter, step or section"><ul class="ohg-m-toc"></ul>';
+		sectionsBody.innerHTML = '<input type="search" class="ohg-m-find" placeholder="Buscar capítulo, passo ou seção" aria-label="Buscar capítulo, passo ou seção"><ul class="ohg-m-toc"></ul>';
 		const find = sectionsBody.querySelector('.ohg-m-find');
 		const tocList = sectionsBody.querySelector('.ohg-m-toc');
 		const chapterLinks = (() => {
-			const group = [...document.querySelectorAll('#starlight__sidebar details')].find((d) => /quest guide/i.test(d.querySelector('summary')?.textContent || ''));
+			const group = [...document.querySelectorAll('#starlight__sidebar details')].find((d) => /guia de missões|quest guide/i.test(d.querySelector('summary')?.textContent || ''));
 			return group ? [...group.querySelectorAll('a[href]')] : [];
 		})();
 		const pageEntries = () => {
@@ -457,15 +458,15 @@
 				const t = byHash(href);
 				const q = t?.closest('section.quest');
 				if (q && placed.has(q)) continue; // quests under their steps are in the Quests sheet
-				if (href === '#quests-in-this-chapter' && !loose.length) continue;
+				if ((href === '#quests-in-this-chapter' || href === '#missões-neste-capítulo' || href === '#missoes-neste-capitulo') && !loose.length) continue;
 				const sub = q || parseInt(a.style?.getPropertyValue('--depth') || '0', 10) > 0;
 				// a chapter's two sections get short labels instead of their headings
-				if (href === '#walkthrough' && steps.length) {
-					out.push([null, 'Steps', 'ohg-m-toc-label']);
+				if ((href === '#walkthrough' || href === '#detonado') && steps.length) {
+					out.push([null, 'Passos', 'ohg-m-toc-label']);
 					steps.forEach((s) => s.id && out.push(['#' + s.id, s.dataset.title || s.id, 'ohg-m-stepline' + (s.classList.contains('chapter-optional') ? ' ohg-m-optional' : '')]));
 					continue;
 				}
-				if (href === '#quests-in-this-chapter') { out.push([null, 'Quests', 'ohg-m-toc-label']); continue; }
+				if (href === '#quests-in-this-chapter' || href === '#missões-neste-capítulo' || href === '#missoes-neste-capitulo') { out.push([null, 'Missões', 'ohg-m-toc-label']); continue; }
 				out.push([href, a.textContent.trim(), sub ? 'ohg-m-sub' : '']);
 			}
 			return out;
@@ -489,13 +490,13 @@
 				const name = chapterName(a.textContent);
 				if (!current || !pageList.children.length) {
 					const li = item(a.getAttribute('href'), name.label, 'ohg-m-chapter');
-					if (name.post) li.firstChild.insertAdjacentHTML('beforeend', '<span class="ohg-m-meta ohg-m-meta-inline">Postgame</span>');
+					if (name.post) li.firstChild.insertAdjacentHTML('beforeend', '<span class="ohg-m-meta ohg-m-meta-inline">Pós-jogo</span>');
 					tocList.append(li);
 					continue;
 				}
 				// the chapter the reader is on: a fold holding this page's entries, open to start with
 				const li = el('li', 'ohg-m-chapter ohg-m-chapter-current');
-				const fold = el('details', 'ohg-m-toc-fold', `<summary><span>${esc(name.label)}${name.post ? '<span class="ohg-m-meta ohg-m-meta-inline">Postgame</span>' : ''}</span>${chevron}</summary>`);
+				const fold = el('details', 'ohg-m-toc-fold', `<summary><span>${esc(name.label)}${name.post ? '<span class="ohg-m-meta ohg-m-meta-inline">Pós-jogo</span>' : ''}</span>${chevron}</summary>`);
 				fold.open = true;
 				fold.append(pageList);
 				li.append(fold);
@@ -516,7 +517,7 @@
 			}
 		};
 		find.addEventListener('input', filterSections);
-		const sectionsButton = dockButton('Sections', '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>', 'ohg-m-dock-sections');
+		const sectionsButton = dockButton('Seções', '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>', 'ohg-m-dock-sections');
 		sectionsButton.addEventListener('click', () => {
 			renderSections();
 			find.value = '';
@@ -530,7 +531,7 @@
 		let questsSheet = null;
 		const panel = content.querySelector('.game-setup');
 		if (quests.length) {
-			questsSheet = sheet('ohg-m-quests', 'Quests');
+			questsSheet = sheet('ohg-m-quests', 'Missões');
 			const body = questsSheet.querySelector('.ohg-m-sheet-body');
 			const list = el('ul', 'ohg-m-quest-list');
 			body.append(list);
@@ -546,19 +547,19 @@
 					const li = el('li', 'ohg-m-quest');
 					li.dataset.key = h.id;
 					li.classList.toggle('is-done', real.checked);
-					li.innerHTML = `<label class="ohg-m-tick"><input type="checkbox" aria-label="Done: ${esc(questTitle(q))}"></label>` +
+					li.innerHTML = `<label class="ohg-m-tick"><input type="checkbox" aria-label="Concluída: ${esc(questTitle(q))}"></label>` +
 						`<a class="ohg-m-jump" href="#${esc(h.id)}"><span class="ohg-m-title">${esc(questTitle(q))}</span>${flags.length ? `<span class="ohg-m-meta">${esc(flags.join(' · '))}</span>` : ''}</a>`;
 					const box = li.querySelector('input');
 					box.checked = real.checked;
 					box.addEventListener('change', () => { real.checked = box.checked; real.dispatchEvent(new Event('change', { bubbles: true })); });
 					list.append(li);
 				}
-				if (!list.children.length) list.innerHTML = '<li class="ohg-m-empty">No quests match your filters.</li>';
+				if (!list.children.length) list.innerHTML = '<li class="ohg-m-empty">Nenhuma missão corresponde aos filtros.</li>';
 				if (focused) list.querySelector(`[data-key="${CSS.escape(focused)}"] input`)?.focus();
 			};
 			document.addEventListener('ohg:quests', render);
 			render();
-			const questsButton = dockButton('Quests', '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>', 'ohg-m-dock-quests');
+			const questsButton = dockButton('Missões', '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>', 'ohg-m-dock-quests');
 			questsButton.addEventListener('click', () => { render(); questsSheet.showModal(); });
 		}
 		turn('next', '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
@@ -594,10 +595,10 @@
 	// Chapter titles come in two spellings ("26. Mahogany Town…", "Chapter 33: Postgame, Lance's Visit…"); on a phone
 	// they all read "33. Lance's Visit…" with Postgame as a note beside them. Other pages keep their names.
 	const chapterName = (text) => {
-		const m = text.trim().match(/^(?:Chapter\s+(\d+)\s*:|(\d+)\.)\s*(.+)$/i);
+		const m = text.trim().match(/^(?:(?:Capítulo|Chapter)\s+(\d+)\s*:|(\d+)\.)\s*(.+)$/i);
 		if (!m) return { label: text.trim(), num: '', title: text.trim(), post: false };
-		const post = /^post-?game\b[,:]?\s*/i.test(m[3]);
-		const title = m[3].replace(/^post-?game\b[,:]?\s*/i, '').replace(/^(the\s)/, (x) => x[0].toUpperCase() + x.slice(1));
+		const post = /^(?:post-?game|pós-jogo)\b[,:]?\s*/i.test(m[3]);
+		const title = m[3].replace(/^(?:post-?game|pós-jogo)\b[,:]?\s*/i, '').replace(/^((?:the|a|o|as|os)\s)/i, (x) => x[0].toUpperCase() + x.slice(1));
 		const num = m[1] || m[2];
 		return { label: `${num}. ${title}`, num, title, post };
 	};
@@ -616,13 +617,13 @@
 	};
 	const icon = (name) => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${ICONS[name]}</svg>`;
 	const PLACES = [
-		['Walkthrough', 'guide/', 'map'], ['Pokédex', 'pokemon/', 'ball'], ['Items', 'items/', 'bag'], ['Moves', 'moves/', 'bolt'],
-		['Locations', 'locations/', 'pin'], ['Trainers', 'trainers/', 'person'], ['Team builder', 'team-builder/', 'grid'],
-		['Damage calc', 'damage-calc/', 'calc'], ['Save editor', 'save-editor/', 'save'],
+		['Detonado', 'guide/', 'map'], ['Pokédex', 'pokemon/', 'ball'], ['Itens', 'items/', 'bag'], ['Golpes', 'moves/', 'bolt'],
+		['Locais', 'locations/', 'pin'], ['Treinadores', 'trainers/', 'person'], ['Montador de Equipe', 'team-builder/', 'grid'],
+		['Calc. de dano', 'damage-calc/', 'calc'], ['Editor de save', 'save-editor/', 'save'],
 	];
 	const HELP = [
-		['FAQ', 'faq/'], ['How to use this guide', 'about/'], ['Mechanics and controls', 'mechanics/'], ['Difficulty settings', 'difficulty/'],
-		['Camera and widescreen codes', 'camera-codes/'], ['Changelog and contributors', 'changelog/'],
+		['FAQ', 'faq/'], ['Como usar este guia', 'about/'], ['Mecânicas e controles', 'mechanics/'], ['Configurações de dificuldade', 'difficulty/'],
+		['Códigos de câmera e widescreen', 'camera-codes/'], ['Histórico e colaboradores', 'changelog/'],
 	];
 
 	function setupMobileMenu() {
@@ -643,19 +644,19 @@
 				return `<a href="${h}" class="${cls}"${cur ? ` aria-current="${cur}"` : ''}>${label}</a>`;
 			};
 			let chapters = '';
-			const group = [...document.querySelectorAll('#starlight__sidebar details')].find((d) => /quest guide/i.test(d.querySelector('summary')?.textContent || ''));
+			const group = [...document.querySelectorAll('#starlight__sidebar details')].find((d) => /guia de missões|quest guide/i.test(d.querySelector('summary')?.textContent || ''));
 			const links = group ? [...group.querySelectorAll('a[href]')] : [];
 			if (links.length) {
-				chapters = `<details class="ohg-m-menu-fold"><summary>Chapters<span class="ohg-m-meta">${links.length} pages</span></summary><ul>` +
-					links.map((a) => { const n = chapterName(a.textContent); return `<li><a href="${esc(a.getAttribute('href'))}"${a.getAttribute('aria-current') ? ' aria-current="page"' : ''}>${esc(n.label)}${n.post ? '<span class="ohg-m-meta ohg-m-meta-inline">Postgame</span>' : ''}</a></li>`; }).join('') + '</ul></details>';
+				chapters = `<details class="ohg-m-menu-fold"><summary>Capítulos<span class="ohg-m-meta">${links.length} páginas</span></summary><ul>` +
+					links.map((a) => { const n = chapterName(a.textContent); return `<li><a href="${esc(a.getAttribute('href'))}"${a.getAttribute('aria-current') ? ' aria-current="page"' : ''}>${esc(n.label)}${n.post ? '<span class="ohg-m-meta ohg-m-meta-inline">Pós-jogo</span>' : ''}</a></li>`; }).join('') + '</ul></details>';
 			}
-			sheet.innerHTML = `<div class="ohg-m-sheet-head"><h2>Origin <span>HeartGold</span></h2><button type="button" class="ohg-m-close" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>` +
+			sheet.innerHTML = `<div class="ohg-m-sheet-head"><h2>Origin <span>HeartGold</span></h2><button type="button" class="ohg-m-close" aria-label="Fechar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>` +
 				`<div class="ohg-m-sheet-body">` +
-				link(`${icon('download')}<span>Get the patch</span>`, 'patch/', 'ohg-m-menu-cta') +
-				`<nav class="ohg-m-menu-grid" aria-label="Main">${PLACES.map(([label, href, ic]) => link(`${icon(ic)}<span>${label}</span>`, href)).join('')}</nav>` +
+				link(`${icon('download')}<span>Baixar o patch</span>`, 'patch/', 'ohg-m-menu-cta') +
+				`<nav class="ohg-m-menu-grid" aria-label="Principal">${PLACES.map(([label, href, ic]) => link(`${icon(ic)}<span>${label}</span>`, href)).join('')}</nav>` +
 				chapters +
-				`<details class="ohg-m-menu-fold"><summary>${icon('help')}Help</summary><ul>${HELP.map(([label, href]) => `<li>${link(label, href)}</li>`).join('')}</ul></details>` +
-				`<div class="ohg-m-menu-theme" role="group" aria-label="Theme"><button type="button" data-theme="light">Light</button><button type="button" data-theme="dark">Dark</button><button type="button" data-theme="auto">Auto</button></div>` +
+				`<details class="ohg-m-menu-fold"><summary>${icon('help')}Ajuda</summary><ul>${HELP.map(([label, href]) => `<li>${link(label, href)}</li>`).join('')}</ul></details>` +
+				`<div class="ohg-m-menu-theme" role="group" aria-label="Tema"><button type="button" data-theme="light">Claro</button><button type="button" data-theme="dark">Escuro</button><button type="button" data-theme="auto">Auto</button></div>` +
 				`</div>`;
 			sheet.querySelector('.ohg-m-close').addEventListener('click', () => sheet.close());
 			sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
@@ -724,7 +725,7 @@
 					n.replaceWith(...span.childNodes);
 				}
 			};
-			const levelled = new RegExp(monRx.source + '(,?\\s+\\(?Lv\\.\\s?\\d+\\)?)', 'g'); // groups: name, plural s, level
+			const levelled = new RegExp(monRx.source + '(,?\\s+\\(?(?:Lv|Nv)\\.?\\s?\\d+\\)?)', 'g'); // groups: name, plural s, level
 			const mon = (name, level = '', text = name) => `<span class="ohg-m-mon${level ? '' : ' ohg-m-mon-plain'}">${monImg(names.p[name])}<span class="ohg-m-mon-name">${text}</span>${level ? `<span class="ohg-m-mon-level">${level.replace(/[,()]/g, '').trim()}</span>` : ''}</span>`;
 			// a trainer's team in brackets: "(Beldum Lv. 12, Baltoy Lv. 11)" becomes a row of chips
 			const team = new RegExp('\\((' + levelled.source + '(?:,\\s*)?)+\\)', 'g');
@@ -760,12 +761,12 @@
 			if (count) { count.setAttribute('role', 'status'); count.setAttribute('aria-atomic', 'true'); }
 			const empty = document.createElement('p');
 			empty.className = 'filter-empty'; empty.hidden = true;
-			empty.textContent = 'No matching results. Change your search or filters, or reset to show everything.';
+			empty.textContent = 'Nenhum resultado correspondente. Altere a busca ou os filtros, ou limpe para mostrar tudo.';
 			if (f) target.after(empty);
 			const reset = document.createElement('button');
-			reset.type = 'button'; reset.className = 'filter-reset'; reset.textContent = 'Reset';
+			reset.type = 'button'; reset.className = 'filter-reset'; reset.textContent = 'Limpar';
 			const resetName = target.tagName === 'TABLE' ? tableName(target) : '';
-			reset.setAttribute('aria-label', `Reset search, filters and sorting${resetName ? ` for ${resetName}` : ''}`);
+			reset.setAttribute('aria-label', `Limpar busca, filtros e ordenação${resetName ? ` de ${resetName}` : ''}`);
 			if (f) f.append(reset);
 			// `sorted`: whether the rows are out of page order. Re-appending every row is costly on long tables, so it only
 			// happens while sorting or when going back to page order (W-051).
@@ -796,7 +797,7 @@
 					}
 					body.append(...ordered);
 				}
-				if (count) count.textContent = `${n} of ${rows.length} shown${sort ? `; sorted by ${labels[sort.col]}, ${sort.dir}` : ''}`;
+				if (count) count.textContent = `${n} de ${rows.length} exibidos${sort ? `; ordenado por ${labels[sort.col]}, ${sort.dir === 'ascending' ? 'crescente' : 'decrescente'}` : ''}`;
 				empty.hidden = n !== 0;
 			}
 			function restore() {
@@ -854,7 +855,7 @@
 			panel.className = 'table-scroll';
 			const hint = document.createElement('p');
 			hint.className = 'table-scroll-hint';
-			hint.textContent = 'Scroll sideways to see all columns →';
+			hint.textContent = 'Role para o lado para ver todas as colunas →';
 			hint.hidden = true;
 			table.before(panel); panel.append(table); panel.after(hint);
 			const update = () => {
@@ -862,7 +863,7 @@
 				hint.hidden = !overflow;
 				if (overflow) {
 					panel.tabIndex = 0; panel.setAttribute('role', 'region');
-					panel.setAttribute('aria-label', `${name || 'Table'} (scrolls sideways)`);
+					panel.setAttribute('aria-label', `${name || 'Tabela'} (rolagem horizontal)`);
 				} else { panel.removeAttribute('tabindex'); panel.removeAttribute('role'); panel.removeAttribute('aria-label'); }
 			};
 			updates.push(update);
@@ -901,7 +902,7 @@
 			for (const tr of table.querySelectorAll('tbody tr')) [...tr.cells].forEach((td, i) => { if (heads[i]) td.dataset.label = heads[i]; });
 			return heads;
 		};
-		const SHORT = { Accuracy: 'Acc', Power: 'Pow', Level: 'Lv', 'TM / HM': 'TM', 'Learning method': 'How', 'Hold chance': 'Hold', 'Encounter chance': 'Chance', 'Method / time / condition': 'Method' };
+		const SHORT = { Accuracy: 'Acc', Power: 'Pow', Level: 'Lv', 'TM / HM': 'TM', 'Learning method': 'How', 'Hold chance': 'Hold', 'Encounter chance': 'Chance', 'Method / time / condition': 'Method', 'Precisão': 'Prec', Poder: 'Pod', 'Nível': 'Nv', 'Como aprende': 'Modo', 'Chance de segurar': 'Seg.', 'Chance de encontro': 'Chance', 'Método / horário / condição': 'Método' };
 		const shorten = (table) => table.querySelectorAll('thead th').forEach((th) => {
 			const full = th.textContent.trim();
 			if (SHORT[full]) th.innerHTML = `<span class="ohg-m-full">${th.innerHTML}</span><span class="ohg-m-short" aria-hidden="true">${SHORT[full]}</span>`;
@@ -910,12 +911,12 @@
 			const heads = label(table);
 			if (!heads) continue;
 			// an item's wild holders: the summary and each holder's locations stay tables, fitted to the width
-			if (/^wild-locations/.test(table.id) || /^Wild Pokémon holding/.test(table.querySelector('caption')?.textContent || '')) {
+			if (/^wild-locations/.test(table.id) || /^(?:Wild Pokémon holding|Pokémon selvagens segurando)/.test(table.querySelector('caption')?.textContent || '')) {
 				table.classList.add('ohg-m-fit');
 				shorten(table);
 				continue;
 			}
-			if (heads.includes('Move') && heads.includes('Type') && heads.includes('Power')) {
+			if ((heads.includes('Golpe') || heads.includes('Move')) && (heads.includes('Tipo') || heads.includes('Type')) && (heads.includes('Poder') || heads.includes('Power'))) {
 				table.classList.add('ohg-m-moves');
 				table.querySelectorAll('thead th').forEach((th) => {
 					const full = th.textContent.trim();
@@ -944,8 +945,8 @@
 			evolution: '<path d="M4 17h5l3-10 3 10h5M4 7h3M17 7h3"/>',
 			moves: '<path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/>',
 		};
-		const TABS = [['overview', 'Overview'], ['where', 'Where'], ['evolution', 'Evolution'], ['moves', 'Moves']];
-		const tabOf = { where: 'where', forms: 'where', calendar: 'where', evolution: 'evolution', moves: 'moves', tm: 'moves', tutors: 'moves', egg: 'moves' };
+		const TABS = [['overview', 'Visão geral'], ['where', 'Onde'], ['evolution', 'Evolução'], ['moves', 'Golpes']];
+		const tabOf = { where: 'where', onde: 'where', forms: 'where', formas: 'where', calendar: 'where', 'calendário': 'where', evolution: 'evolution', 'evolução': 'evolution', moves: 'moves', golpes: 'moves', tm: 'moves', tutors: 'moves', tutores: 'moves', egg: 'moves', ovo: 'moves' };
 		let cur = 'overview';
 		const present = new Set(['overview']);
 		for (const n of content.children) {
@@ -969,7 +970,7 @@
 			lead.className = 'ohg-m-acq-lead';
 			let n = kind.nextSibling;
 			while (n && !(n.nodeType === 1 && n.matches('p'))) { const next = n.nextSibling; lead.append(n); n = next; }
-			lead.innerHTML = lead.innerHTML.replace(/^\s*\(Lv\.?\s*([^)]+)\)\s*:\s*/, '<span class="ohg-m-acq-level">Lv. $1</span> ').replace(/\.\s*$/, '');
+			lead.innerHTML = lead.innerHTML.replace(/^\s*\((?:Lv|Nv)\.?\s*([^)]+)\)\s*:\s*/, '<span class="ohg-m-acq-level">Nv. $1</span> ').replace(/\.\s*$/, '');
 			head.append(lead);
 			li.classList.add('ohg-m-acq');
 			kind.classList.add('ohg-m-acq-strong');
@@ -980,7 +981,7 @@
 			const band = document.createElement('div');
 			band.className = 'ohg-m-band not-content';
 			band.dataset.ohgTab = 'where';
-			band.textContent = 'Wild encounters';
+			band.textContent = 'Encontros selvagens';
 			wild.before(band);
 		}
 		// Evolution: the sentences become a chain of sprites (the names come from /sprites.json, see decorateSprites)
@@ -996,13 +997,13 @@
 				if (!a) return;
 				const clone = node.cloneNode(true);
 				clone.querySelector('a[href*="/pokemon/"]')?.remove();
-				const how = clone.textContent.replace(/^\s*Evolves (into|from)\b/i, '').replace(/^[\s:.,]+|[\s.]+$/g, '').replace(/\s+/g, ' ').trim();
+				const how = clone.textContent.replace(/^\s*(?:Evolves (?:into|from)|Evolui (?:para|de))\b/i, '').replace(/^[\s:.,]+|[\s.]+$/g, '').replace(/\s+/g, ' ').trim();
 				entries.push({ dir, name: a.textContent.trim(), href: a.href, how });
 			};
 			let dir = 'into';
 			for (const n of evo) {
 				if (n.matches('p')) {
-					dir = /from/i.test(n.textContent.split(/<a|:/)[0].slice(0, 40)) && /^\s*Evolves from/i.test(n.textContent) ? 'from' : 'into';
+					dir = /(?:from|de)/i.test(n.textContent.split(/<a|:/)[0].slice(0, 40)) && /^\s*(?:Evolves from|Evolui de)/i.test(n.textContent) ? 'from' : 'into';
 					if (n.querySelector('a[href*="/pokemon/"]')) entry(dir, n);
 				} else if (n.matches('ul, ol')) {
 					for (const li of n.children) entry(dir, li);
@@ -1015,7 +1016,7 @@
 					const id = (n) => names?.p?.[n] || names?.p?.[n.replace(/\s*\(.*\)$/, '')] || '';
 					const from = entries.filter((e) => e.dir === 'from');
 					const into = entries.filter((e) => e.dir === 'into');
-					const step = (e) => `<div class="ohg-m-evo-step"><span class="ohg-m-evo-arrow" aria-hidden="true"></span><span class="ohg-m-evo-how">${e.how || 'evolves'}</span></div>`;
+					const step = (e) => `<div class="ohg-m-evo-step"><span class="ohg-m-evo-arrow" aria-hidden="true"></span><span class="ohg-m-evo-how">${e.how || 'evolui'}</span></div>`;
 					chain.innerHTML = from.map((e) => node(e.name, e.href, id(e.name)) + step(e)).join('') +
 						node(myName, '', me?.dataset.art?.replace(/\D/g, '') || id(myName)) +
 						(into.length ? `<div class="ohg-m-evo-branches${into.length > 2 ? ' ohg-m-evo-grid' : ''}">${into.map((e) => `<div class="ohg-m-evo-branch">${step(e)}${node(e.name, e.href, id(e.name))}</div>`).join('')}</div>` : '');
@@ -1029,8 +1030,8 @@
 			}
 		}
 		// Moves: three tabs at the top (level-up, TMs and HMs with the tutors, egg moves), each its own fitted table
-		const kinds = { moves: 'level', tm: 'tm', tutors: 'tm', egg: 'egg' };
-		const names = { level: 'Level-up', tm: 'TMs / HMs', egg: 'Egg moves' };
+		const kinds = { moves: 'level', golpes: 'level', tm: 'tm', tutors: 'tm', tutores: 'tm', egg: 'egg', ovo: 'egg' };
+		const names = { level: 'Por nível', tm: 'TMs / HMs', egg: 'Egg Moves' };
 		let kind = '';
 		const seen = new Set();
 		for (const n of content.querySelectorAll(':scope > [data-ohg-tab="moves"]')) {
@@ -1056,7 +1057,7 @@
 		}
 		const bar = document.createElement('nav');
 		bar.className = 'ohg-m-tabs not-content';
-		bar.setAttribute('aria-label', 'Page sections');
+		bar.setAttribute('aria-label', 'Seções da página');
 		bar.innerHTML = tabs.map(([id, label]) => `<button type="button" data-tab="${id}" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${ICON[id]}</svg><span>${label}</span></button>`).join('');
 		document.body.append(bar);
 		document.documentElement.setAttribute('data-ohg-tabbed', '');
@@ -1089,7 +1090,7 @@
 		const meta = content.querySelector(':scope > p.small.muted');
 		const hero = document.createElement('div');
 		hero.className = 'ohg-m-item-hero not-content';
-		const facts = (meta?.textContent || '').split(/\s*·\s*|,\s+(?=sells)/).map((t) => t.trim()).filter(Boolean);
+		const facts = (meta?.textContent || '').split(/\s*·\s*|,\s+(?=vende|sells)/).map((t) => t.trim()).filter(Boolean);
 		hero.innerHTML = `<img class="ohg-m-sprite ohg-m-item-art" src="${SPRITES}/items/${m[1]}.png" width="30" height="30" alt="" loading="eager" decoding="async">` +
 			`<div class="ohg-m-item-facts">${facts.map((f) => `<span>${f.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])}</span>`).join('')}</div>`;
 		content.prepend(hero);

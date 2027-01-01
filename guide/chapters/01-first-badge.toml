@@ -1,126 +1,126 @@
 id = "ch01-first-badge"
 order = 1
-title = "Chapter 1: The First Badge"
-summary = "Pallet Town to Pewter City and Brock's Boulder Badge."
+title = "Capítulo 1: A Primeira Insígnia"
+summary = "De Pallet Town a Pewter City e a Insígnia da Rocha de Brock."
 kind = "story"
 hidden_items = ["Pewter City"]
 intro = """
-You start in Pallet Town. Professor Oak has asked you and Blue to try for the Viridian Gym Leader job, and the road to it runs through Viridian Forest to Pewter City and your first Badge.
+Você começa em Pallet Town. O Professor Oak pediu a você e ao Blue para tentarem a vaga de Líder do Ginásio de Viridian, e o caminho até lá passa pela Viridian Forest até Pewter City e sua primeira Insígnia.
 
-**Main quest in this chapter:** choose your starter, reach Viridian City, take Oak's Parcel back to Pallet Town, beat Blue on Route 22, cross Viridian Forest, then win the **Boulder Badge** from Brock in Pewter City.
+**Missão principal neste capítulo:** escolha seu inicial, chegue a Viridian City, leve o Oak's Parcel de volta a Pallet Town, derrote Blue na Rota 22, atravesse a Viridian Forest e depois conquiste a **Insígnia da Rocha** com Brock em Pewter City.
 
-Three things in this chapter can be lost for good, so do them before you move on: the Pallet Town send-off gifts (before you walk into Viridian), the Viridian Academy exchange students (before you leave Viridian northward; the challenge cannot actually be started in a normal game, see the quest) and the Pewter Pokémon Center's Elite Four Bruno (before Mt. Moon).
+Três coisas neste capítulo podem ser perdidas para sempre, então faça-as antes de seguir em frente: os presentes de despedida de Pallet Town (antes de entrar em Viridian), os alunos de intercâmbio da Academia de Viridian (antes de sair de Viridian para o norte; o desafio na verdade não pode ser iniciado em um jogo normal, veja a missão) e Bruno da Elite dos Quatro no Centro Pokémon de Pewter (antes de Mt. Moon).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Pallet Town.** Pick your starter in Professor Oak's lab. Then talk to Mom at home (she gives you the Running Shoes) and get the Town Map from Daisy before you leave town. Each starter has a send-off gift waiting in town: Pikachu from the man with the Eevee, Charmander from the man by the south fence, Bulbasaur from the Poliwag in your own kitchen.
+**Pallet Town.** Escolha seu inicial no laboratório do Professor Oak. Depois fale com a Mãe em casa (ela dá os Running Shoes) e pegue o Town Map com a Daisy antes de sair da cidade. Cada inicial tem um presente de despedida esperando na cidade: Pikachu com o homem do Eevee, Charmander com o homem junto à cerca sul, Bulbasaur com o Poliwag na sua própria cozinha.
 """
 unlocks = ["q-0001"]
-evidence = "guide/01-pallet-to-pewter.md#pallet-town-send-off-gifts-one-per-starter-before-viridian; script files 733, 736, 738, 842 (starter, Running Shoes, Town Map, gift NPC scripts)"
+evidence = "guide/01-pallet-to-pewter.md#pallet-town-presentes-de-despedida-um-por-inicial-antes-de-viridian; script files 733, 736, 738, 842 (inicial, Running Shoes, Town Map, scripts dos NPCs de presente)"
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Route 1.** Head north. Green (Red if you are a girl) shows you how to catch a Pokémon. When the scene is over, the three Viridian thief quests are armed, one per starter.
+**Rota 1.** Siga para o norte. Green (Red se você for menina) mostra como capturar um Pokémon. Quando a cena termina, as três missões dos ladrões de Viridian ficam liberadas, uma por inicial.
 """
-evidence = "script file 168 (Route 1 tutorial scene sets the thief quest flags, @586-@626); guide quests q-0003..q-0005. Tester said these open after the parcel: REFUTED, nothing in the Viridian thief scripts checks the parcel."
+evidence = "script file 168 (cena de tutorial da Rota 1 ativa as flags das missões de ladrão, @586-@626); missões do guia q-0003..q-0005. Testador disse que abrem após a encomenda: REFUTADO, nada nos scripts dos ladrões de Viridian verifica a encomenda."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Viridian City.** Walking in from Route 1 plays Blue's scene beside the Pokémon Center: he gives you his number and heads for the Indigo Plateau. **This closes the Pallet Town send-off gifts for good.** From here on the town is yours. Your starter's thief quest, the would-be professor's quiz (Exp. Share) and the Pokémon Academy are open now (but its exchange-student challenge cannot be started, see the quest).
+**Viridian City.** Entrar vindo da Rota 1 toca a cena do Blue ao lado do Centro Pokémon: ele entrega o número dele e parte para o Indigo Plateau. **Isso encerra os presentes de despedida de Pallet Town para sempre.** A partir daqui a cidade é sua. A missão do ladrão do seu inicial, o quiz do futuro professor (Exp. Share) e a Academia Pokémon estão abertos agora (mas o desafio dos alunos de intercâmbio não pode ser iniciado, veja a missão).
 """
 closes = ["q-0001"]
 unlocks = ["q-0002", "q-0003", "q-0004", "q-0005", "q-0008"]
-evidence = "script file 739 (coord script 14 on the only way into town; Blue's scene L3274-L3335 sets 0x4075=1 and hides the gift NPCs); guide q-0001 source notes (collision check: no way round the trigger). Quests: 744 (quiz), 739 (thieves), 859 (Academy)."
+evidence = "script file 739 (coord script 14 no único caminho para a cidade; cena do Blue L3274-L3335 define 0x4075=1 e oculta os NPCs de presente); notas de fonte de guide q-0001 (verificação de colisão: sem desvio pelo gatilho). Missões: 744 (quiz), 739 (ladrões), 859 (Academia)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**The parcel.** The clerk in the Viridian Poké Mart asks you to carry a parcel from Johto to Professor Oak. Take it back to Pallet Town; Oak thanks you with an Apricorn Box. You need that box to leave Viridian northward.
+**A encomenda.** O atendente na Loja Pokémon de Viridian pede para você levar uma encomenda vinda de Johto para o Professor Oak. Leve-a de volta a Pallet Town; Oak agradece com uma Apricorn Box. Você precisa dessa caixa para sair de Viridian para o norte.
 """
-evidence = "script file 740 (clerk gives item 484 Oak's Parcel, L134-L182), 738 L1536-L1677 (Oak takes the parcel, gives item 468 Apricorn Box); 739 coord script 16 (north exit of Viridian: no Apricorn Box -> turned back, L3453/L4965). Tester said a Mew scene plays on the trip: NOT FOUND. The only Mew scenes on Route 1 (168 scripts 6 and 16) belong to the late Mew hunt (var 0x409C = 11) and are not part of this trip."
+evidence = "script file 740 (atendente entrega item 484 Oak's Parcel, L134-L182), 738 L1536-L1677 (Oak pega a encomenda, entrega item 468 Apricorn Box); 739 coord script 16 (saída norte de Viridian: sem Apricorn Box -> barrado, L3453/L4965). Testador disse que uma cena do Mew toca na viagem: NÃO ENCONTRADO. As únicas cenas de Mew na Rota 1 (168 scripts 6 e 16) pertencem à caçada tardia do Mew (var 0x409C = 11) e não fazem parte desta viagem."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Route 22.** Walk west from Viridian to the end of Route 22. Blue is stuck at the League guard (you need eight Badges to enter) and challenges you; beat him. You can't go north out of Viridian until you have done this.
+**Rota 22.** Caminhe para oeste a partir de Viridian até o fim da Rota 22. Blue está parado no guarda da Liga (você precisa de oito Insígnias para entrar) e desafia você; derrote-o. Não dá para ir para o norte saindo de Viridian até fazer isso.
 """
-evidence = "script file 212 (script 6: Blue L478-L529, sets 0x4076=1); 739 coord script 16 sends you back while 0x4076 = 0 (L3409, 'Blue says he's going to challenge the Pokémon League')"
+evidence = "script file 212 (script 6: Blue L478-L529, define 0x4076=1); 739 coord script 16 manda você voltar enquanto 0x4076 = 0 (L3409, 'Blue disse que vai desafiar a Liga Pokémon')"
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**Leaving Viridian northward.** With the parcel delivered and Blue beaten, the road north opens. **This closes the Academy's exchange students** (Steven and Cynthia leave the classroom). Head north onto Route 2: fake police block the road to Pewter, so go through the gatehouse into Viridian Forest.
+**Saindo de Viridian para o norte.** Com a encomenda entregue e Blue derrotado, a estrada para o norte se abre. **Isso encerra os alunos de intercâmbio da Academia** (Steven e Cynthia deixam a sala de aula). Siga para o norte até a Rota 2: falsos policiais bloqueiam a estrada para Pewter, então entre pela guarita para a Viridian Forest.
 """
 closes = ["q-0008"]
-evidence = "script file 212 L1880-L1947 (Blue event, with the Apricorn Box in the bag) and 738 L1651-L1655 (parcel, if Blue is done) both set flags 1057 and 1244 (students gone), whichever comes second; 739 coord script 16 requires var 0x4076 = 1 and item 468 to pass. Route 2 police: zone 10 objects at 1050-1051,193 (hide flag 1873, see chapter 5)."
+evidence = "script file 212 L1880-L1947 (evento do Blue, com Apricorn Box na mochila) e 738 L1651-L1655 (encomenda, se Blue já foi feito) ambos ativam flags 1057 e 1244 (alunos foram embora), o que vier por último; 739 coord script 16 exige var 0x4076 = 1 e item 468 para passar. Polícia da Rota 2: objetos da zona 10 em 1050-1051,193 (flag de ocultação 1873, veja capítulo 5)."
 
 [[steps]]
 id = "s07"
 main = false
 text = """
-**Viridian Forest, south end.** The man in the south gatehouse offers $20,000 to bring back his runaway Snubbull; the Snubbull is playing with a Pidgey in the middle of the forest. The flower-garden woman on the east side gives you 2 Honey for scaring off the Spearow flock, and the Honey tree in the south-west spreads it for a weekday Bug Pokémon.
+**Viridian Forest, ponta sul.** O homem na guarita sul oferece $20.000 para trazer de volta seu Snubbull fujão; o Snubbull está brincando com um Pidgey no meio da floresta. A mulher do jardim de flores no lado leste dá 2 Honey por espantar o bando de Spearow, e a árvore de Honey no sudoeste permite espalhá-lo para atrair um Pokémon Inseto conforme o dia da semana.
 """
 unlocks = ["q-0013", "q-0014", "q-0016"]
-evidence = "guide/01-pallet-to-pewter.md q-0013, q-0014, q-0016 sources (script file 173 gatehouse, 115 forest scripts 11-16). q-0014 closes at the Volcano Badge (Cinnabar, a later chapter)."
+evidence = "guide/01-pallet-to-pewter.md fontes q-0013, q-0014, q-0016 (script file 173 guarita, 115 scripts da floresta 11-16). q-0014 fecha na Insígnia do Vulcão (Cinnabar, um capítulo posterior)."
 
 [[steps]]
 id = "s08"
 main = true
 text = """
-**The Team Rocket scene.** In the middle of the forest a Team Rocket grunt corners an Eevee. When the scene ends, you say you must hurry to the Viridian Gym for your assessment. Nurse Joy heals the Eevee, and it waits for you in the far north-east corner of the forest.
+**A cena da Equipe Rocket.** No meio da floresta um recruta da Equipe Rocket encurrala um Eevee. Quando a cena termina, você diz que precisa correr para o Ginásio de Viridian para sua avaliação. A Enfermeira Joy cura o Eevee, e ele fica esperando você no extremo nordeste da floresta.
 """
 unlocks = ["q-0017"]
-evidence = "script file 115 (script 21 at 46,43 is the Rocket scene; ends @3559-@3604 with the line about the Viridian Gym assessment, sets 0x40AF = 1); q-0017 script 10 (flag 411). UNVERIFIED: the exact moment the Eevee appears is taken from the guide quest text ('after the Team Rocket Eevee story'), not re-read from the script."
+evidence = "script file 115 (script 21 em 46,43 é a cena Rocket; termina @3559-@3604 com a fala sobre a avaliação do Ginásio de Viridian, define 0x40AF = 1); q-0017 script 10 (flag 411). NÃO VERIFICADO: o momento exato em que o Eevee aparece foi retirado do texto da missão no guia ('após a história do Eevee da Equipe Rocket'), não relido do script."
 
 [[steps]]
 id = "s09"
 main = false
 text = """
-**Viridian Gym (optional now, story whenever you enter).** The first time you walk into the Gym after the forest scene, Brock tells you the Gym Leader assessment deadline has passed, Blue becomes the Viridian Gym Leader and Brock leaves to run Misty's assessment in Cerulean. The Gym itself stays shut until much later (Giovanni is away).
+**Ginásio de Viridian (opcional agora, história sempre que entrar).** Na primeira vez que você entrar no Ginásio após a cena da floresta, Brock avisa que o prazo da avaliação de Líder de Ginásio já passou, Blue se torna o Líder do Ginásio de Viridian e Brock sai para conduzir a avaliação da Misty em Cerulean. O Ginásio em si continua fechado até bem mais tarde (Giovanni está fora).
 """
-evidence = "script file 741 (coord script 8 at 5,7 needs var 0x40AF = 1; scene L1777-L2197 sets 0x40AF = 3 and hide flag 1003). UNVERIFIED: whether anything forces this before Pewter; nothing in Pewter, Route 2 or the forest north gatehouse checks 0x40AF."
+evidence = "script file 741 (coord script 8 em 5,7 exige var 0x40AF = 1; cena L1777-L2197 define 0x40AF = 3 e flag de ocultação 1003). NÃO VERIFICADO: se algo força isso antes de Pewter; nada em Pewter, Rota 2 ou na guarita norte da floresta verifica 0x40AF."
 
 [[steps]]
 id = "s10"
 main = true
 text = """
-**North exit of the forest.** Past the gatehouse, Route 2 continues north towards Pewter. A weak Charmander (Pikachu starters) or an abandoned Nidoran♀ with a man who wants it (other starters) wait just outside the exit. Both need something from Pewter City first: Pikachu starters must hear a Trainer in the Pewter Pokémon Center brag about his "garbage" Charmander; the others need a Friend Ball, which the warm-up Trainer in Pewter gives you after you beat him.
+**Saída norte da floresta.** Depois da guarita, a Rota 2 continua para o norte rumo a Pewter. Um Charmander fraco (iniciais de Pikachu) ou uma Nidoran♀ abandonada com um homem que a quer (outros iniciais) esperam logo do lado de fora da saída. Ambos exigem algo de Pewter City primeiro: iniciais de Pikachu precisam ouvir um Treinador no Centro Pokémon de Pewter se gabando de seu Charmander "lixo"; os outros precisam de uma Friend Ball, que o Treinador de aquecimento em Pewter dá após você derrotá-lo.
 """
 unlocks = ["q-0010", "q-0011"]
-evidence = "script file 170 (scripts 3-5; Charmander needs the Pewter Pokémon Center Trainer, 751 L430; Nidoran♀ man needs item 497 Friend Ball), 748 L1582-L1641 (warm-up Trainer 124 gives Friend Ball x2). Position check: map name is just 'Route 2'; these NPCs stand at the north-west corner of the zone the guide calls Route 2 East (1026-1032,133-136), outside the Viridian Forest north gatehouse door at 1028,138. The heading was corrected from 'Route 2 East'."
+evidence = "script file 170 (scripts 3-5; Charmander precisa do Treinador do Centro Pokémon de Pewter, 751 L430; homem da Nidoran♀ precisa do item 497 Friend Ball), 748 L1582-L1641 (Treinador de aquecimento 124 dá Friend Ball x2). Verificação de posição: o nome do mapa é apenas 'Route 2'; esses NPCs ficam no canto noroeste da zona que o guia chama de Rota 2 Leste (1026-1032,133-136), fora da porta da guarita norte de Viridian Forest em 1028,138. O título foi corrigido de 'Route 2 East'."
 
 [[steps]]
 id = "s11"
 main = true
 text = """
-**Pewter City.** Look around before the Gym: Anemone's flower garden on the hill (Sitrus Berries for the hiker's Hard Stone and the Sudowoodo man's TM69), the small house in the south-west for Apricorn Balls, and the Pokémon Center, where the Elite Four's Bruno will fight you once. **Blue ambushes you on the path between the Pokémon Center and the Gym**; beat him (a later Mt. Moon scene needs him). The Museum of Science has Steven, another companion you will want in Mt. Moon.
+**Pewter City.** Dê uma olhada antes do Ginásio: o jardim de flores da Anemone na colina (Sitrus Berries para a Hard Stone do montanhista e a TM69 do homem do Sudowoodo), a casinha no sudoeste para Apricorn Balls e o Centro Pokémon, onde Bruno da Elite dos Quatro luta com você uma vez. **Blue embosca você no caminho entre o Centro Pokémon e o Ginásio**; derrote-o (uma cena posterior em Mt. Moon precisa dele). O Museu de Ciência tem Steven, outro companheiro que você vai precisar em Mt. Moon.
 """
 unlocks = ["q-0023", "q-0018", "q-0024", "q-0025"]
-evidence = "script files 748 (Anemone, hiker, Sudowoodo man, Blue's step trigger 1045,96-98 -> var 0x407B), 754 (Apricorn Ball maker), 751 (Bruno, script 8 L612); Steven: 753/133 per q-0029 notes."
+evidence = "script files 748 (Anemone, montanhista, homem do Sudowoodo, gatilho por passo do Blue 1045,96-98 -> var 0x407B), 754 (artesão de Apricorn Balls), 751 (Bruno, script 8 L612); Steven: 753/133 conforme notas de q-0029."
 
 [[steps]]
 id = "s12"
 main = true
 text = """
-**The Pewter Gym.** Brock keeps leaving. Follow him from the Gym to the north-east house, then the museum (answer the siblings' quizzes), then Anemone's garden, and he finally battles you back at the Gym. Win the **Boulder Badge**, 5 TM39 Rock Tomb and Brock's number. With the badge you can use Rock Smash.
+**O Ginásio de Pewter.** Brock vive saindo. Siga-o do Ginásio até a casa nordeste, depois ao museu (responda aos quizzes dos irmãos), depois ao jardim da Anemone, e ele finalmente batalha com você de volta no Ginásio. Ganhe a **Insígnia da Rocha**, 5 TM39 Rock Tomb e o número de Brock. Com a insígnia você pode usar Rock Smash.
 """
 unlocks = ["q-0367"]
-evidence = "guide/01..02 q-0023; script files 750, 753, 754, 748. Field moves: guide/13 'Field moves: which Badge each one needs' (Rock Smash = Boulder Badge)."
+evidence = "guide/01..02 q-0023; script files 750, 753, 754, 748. Movimentos de campo: guide/13 'Movimentos de campo: de qual Insígnia cada um precisa' (Rock Smash = Insígnia da Rocha)."
 
 [[quests]]
 id = "q-0001"
 missable = true
-available_note = "Closes for good the moment you walk into Viridian City."
+available_note = "Fecha para sempre no momento em que você entra em Viridian City."
 
 [[quests]]
 id = "q-0002"
@@ -137,7 +137,7 @@ id = "q-0005"
 [[quests]]
 id = "q-0008"
 missable = true
-available_note = "Cannot be started in a normal new game (suspected hack bug): the teacher only offers the challenge in a game state that Professor Oak's lab introduction switches off for good, so he only says goodbye to Steven and Cynthia. Checked in the game's code and in the emulator."
+available_note = "Não pode ser iniciada em um jogo novo normal (suspeita de bug da hack): o professor só oferece o desafio em um estado de jogo que a introdução no laboratório do Professor Oak desliga para sempre, então ele apenas se despede de Steven e Cynthia. Verificado no código do jogo e no emulador."
 
 [[quests]]
 id = "q-0013"
@@ -145,7 +145,7 @@ id = "q-0013"
 [[quests]]
 id = "q-0014"
 missable = true
-available_note = "Closes for good once you have the Volcano Badge (Cinnabar, much later)."
+available_note = "Fecha para sempre assim que você conquistar a Insígnia do Vulcão (Cinnabar, bem mais tarde)."
 
 [[quests]]
 id = "q-0016"
@@ -156,7 +156,7 @@ id = "q-0017"
 [[quests]]
 id = "q-0010"
 missable = true
-available_note = "Closes when you win the Cascade Badge in Cerulean City."
+available_note = "Fecha quando você conquista a Insígnia da Cascata em Cerulean City."
 
 [[quests]]
 id = "q-0011"
@@ -170,13 +170,13 @@ id = "q-0018"
 [[quests]]
 id = "q-0024"
 missable = true
-available_note = "Pikachu starters meet the Apricorn Ball maker here from the start. With other starters he only moves here after you save Nidoran♀ on Route 2."
+available_note = "Iniciais de Pikachu encontram o artesão de Apricorn Balls aqui desde o início. Com outros iniciais ele só se muda para cá depois que você salva Nidoran♀ na Rota 2."
 
 [[quests]]
 id = "q-0025"
 missable = true
-available_note = "One try only, and he leaves once the Mt. Moon roadblock story ends (Chapter 2)."
+available_note = "Uma tentativa apenas, e ele vai embora assim que a história do bloqueio de Mt. Moon termina (Capítulo 2)."
 
 [[quests]]
 id = "q-0367"
-available_note = "A reference for the whole game: which Badge each field move (Rock Smash, Cut, Strength, Surf, Fly, Whirlpool, Waterfall, Rock Climb) needs. In this hack you do not need a Pokémon that knows the move."
+available_note = "Uma referência para o jogo inteiro: de qual Insígnia cada movimento de campo (Rock Smash, Cut, Strength, Surf, Fly, Whirlpool, Waterfall, Rock Climb) precisa. Nesta hack você não precisa de um Pokémon que conheça o golpe."

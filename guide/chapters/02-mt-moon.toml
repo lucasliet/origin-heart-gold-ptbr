@@ -1,75 +1,75 @@
 id = "ch02-mt-moon"
 order = 2
-title = "Chapter 2: Mt. Moon"
-summary = "Route 3 and Mt. Moon: gather your four companions and get past the fake construction guards."
+title = "Capítulo 2: Mt. Moon"
+summary = "Rota 3 e Mt. Moon: reúna seus quatro companheiros e passe pelos falsos guardas da obra."
 kind = "story"
-hidden_items = ["Route 3", "Mt. Moon", "Mt. Moon Square", "Route 4"]
+hidden_items = ["Rota 3", "Mt. Moon", "Mt. Moon Square", "Rota 4"]
 intro = """
-You have the Boulder Badge and Rock Smash. The next stop is Mt. Moon, but a roadblock of "construction" guards sits at the north end of the first cave, and it only opens once **Blue, Misty, Steven and Cynthia are all waiting there** and you hold the Boulder Badge.
+Você tem a Insígnia da Rocha e o Rock Smash. A próxima parada é Mt. Moon, mas um bloqueio de guardas "da obra" fica na ponta norte da primeira caverna e só abre quando **Blue, Misty, Steven e Cynthia estiverem todos esperando lá** e você tiver a Insígnia da Rocha.
 
-**Main quest in this chapter:** meet Misty on Route 3, bring Steven and Cynthia into the cave, then talk to the guard. The fight that follows (four Multi Battles) leads to Mt. Moon Square and the way on to Cerulean City.
+**Missão principal neste capítulo:** encontre Misty na Rota 3, leve Steven e Cynthia para dentro da caverna e depois fale com o guarda. A luta que vem em seguida (quatro Batalhas Múltiplas) leva a Mt. Moon Square e ao caminho para Cerulean City.
 
-Closes in this chapter: Bruno at the Pewter Pokémon Center.
+Fecha neste capítulo: Bruno no Centro Pokémon de Pewter.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Pewter City, before you leave.** The Gym's sparring partner now takes a Pecha Berry to train your Defense. If you haven't yet, beat **Steven** at the Museum of Science (he must be in your pocket for the roadblock) and Blue on the path to the Gym.
+**Pewter City, antes de partir.** O parceiro de treino do Ginásio agora aceita uma Pecha Berry para treinar sua Defesa. Se ainda não tiver feito, derrote **Steven** no Museu de Ciência (ele precisa estar garantido para o bloqueio) e Blue no caminho para o Ginásio.
 """
 unlocks = ["q-0043"]
-evidence = "guide/02-pewter-to-vermilion.md q-0043 (script 750 L907, needs Boulder Badge), q-0029 table (companion flags 1310 Blue, 1372 Misty, 1358 Steven, 1371 Cynthia; Steven at the Pewter Museum, file 753 script 21 L4045)"
+evidence = "guide/02-pewter-to-vermilion.md q-0043 (script 750 L907, exige Insígnia da Rocha), q-0029 tabela (flags de companheiros 1310 Blue, 1372 Misty, 1358 Steven, 1371 Cynthia; Steven no Museu de Pewter, file 753 script 21 L4045)"
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**Route 3.** Walking east you pass a Bug Catcher (a Scyther chase for Charmander starters, a battle for everyone else) and an old painter who is ill and wants Fresh Water for a Big Root and his late wife's Ralts. You can't buy Fresh Water yet; it goes on sale in Mt. Moon Square once the roadblock story is over.
+**Rota 3.** Caminhando para leste você passa por um Caça-Insetos (uma caçada ao Scyther para iniciais de Charmander, uma batalha para todos os outros) e um velho pintor que está doente e quer Fresh Water em troca de uma Big Root e do Ralts de sua falecida esposa. Você ainda não consegue comprar Fresh Water; ela começa a ser vendida em Mt. Moon Square assim que a história do bloqueio terminar.
 """
 unlocks = ["q-0027", "q-0026"]
-evidence = "script file 175 (scripts 30, 31 Bug Catcher; script 9 painter); file 6 (shop needs flag 1994, see q-0031); order along the road from the NPC coordinates (Kenji 1117,104; painter 1130,124; Misty trigger 1149,119-123; Pokémon Center door 1167,106)"
+evidence = "script file 175 (scripts 30, 31 Caça-Insetos; script 9 pintor); file 6 (loja exige flag 1994, veja q-0031); ordem pela estrada segundo as coordenadas dos NPCs (Kenji 1117,104; pintor 1130,124; gatilho Misty 1149,119-123; porta do Centro Pokémon 1167,106)"
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Misty's Gyarados.** Walk past the Trainer further east and Misty's runaway Gyarados charges you. Win or lose, the story goes on. Misty apologises and asks "Comfort Misty?": **answer Yes**. Answering No closes her romance route. Either answer puts her in Mt. Moon as your second companion.
+**O Gyarados da Misty.** Passe pelo Treinador mais a leste e o Gyarados descontrolado da Misty investe contra você. Vencendo ou perdendo, a história continua. Misty pede desculpas e pergunta "Consolar Misty?": **responda Sim**. Responder Não fecha a rota de romance dela. Qualquer resposta a coloca em Mt. Moon como sua segunda companheira.
 """
 unlocks = ["q-0028"]
-evidence = "script file 175 (script 17 coord trigger at x1149 z119-123 var 0x4086 = 0, L3346-L4102; 'No' sets flag 2142; both clear Misty's hide flag 1372)"
+evidence = "script file 175 (script 17 gatilho por coordenada em x1149 z119-123 var 0x4086 = 0, L3346-L4102; 'Não' ativa flag 2142; ambos limpam a flag de ocultação da Misty 1372)"
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Mt. Moon, first cave.** Talk to Cynthia at the first fork (any answer to her left-or-right question works). Take the east passage down to the inner cave for Steven (talk to him again after beating him at the Museum) and for the Super Nerd who sells fossils. Nurse Joy heals you inside the cave.
+**Mt. Moon, primeira caverna.** Fale com Cynthia na primeira bifurcação (qualquer resposta para a pergunta dela de esquerda ou direita funciona). Pegue a passagem leste descendo para a caverna interna para encontrar Steven (fale com ele novamente após derrotá-lo no Museu) e o Super Nerd que vende fósseis. A Enfermeira Joy cura você dentro da caverna.
 """
 unlocks = ["q-0030"]
-evidence = "script files 7 (Cynthia script L4234 clears 1371), 133 (Steven L1554 clears 1358; fossil seller scripts 7-8), q-0029 table"
+evidence = "script files 7 (script da Cynthia L4234 limpa 1371), 133 (Steven L1554 limpa 1358; vendedor de fósseis scripts 7-8), tabela q-0029"
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**The roadblock.** With Blue, Misty, Steven and Cynthia all standing by the guards and the Boulder Badge in your case, talk to the guard. Green (Red for a girl) exposes them as Team Rocket and you fight four Multi Battles, one beside each companion. This leads to the Mt. Moon Square scene (Mew), and **Bruno leaves the Pewter Pokémon Center**. The Underground Path doorways on Route 5, 6, 7 and 8 also open now.
+**O bloqueio.** Com Blue, Misty, Steven e Cynthia todos parados junto aos guardas e a Insígnia da Rocha no seu estojo, fale com o guarda. Green (Red para meninas) os desmascara como Equipe Rocket e você trava quatro Batalhas Múltiplas, uma ao lado de cada companheiro. Isso leva à cena de Mt. Moon Square (Mew), e **Bruno deixa o Centro Pokémon de Pewter**. As portas do Caminho Subterrâneo nas Rotas 5, 6, 7 e 8 também se abrem agora.
 """
 unlocks = ["q-0029"]
 closes = ["q-0025"]
-evidence = "script file 7 (script 15 L1815/L2575: guard checks flags 1310, 1372, 1358, 1371 and the Boulder Badge), file 9 (script 20 @5498 sets Bruno's hide flag 1311; @5598 sets 1226, which hides the Underground Path doorway blockers; see guide q-0034). Bruno: file 751 script 8."
+evidence = "script file 7 (script 15 L1815/L2575: guarda verifica flags 1310, 1372, 1358, 1371 e a Insígnia da Rocha), file 9 (script 20 @5498 ativa flag de ocultação do Bruno 1311; @5598 ativa 1226, que oculta os bloqueadores de porta do Caminho Subterrâneo; veja guide q-0034). Bruno: file 751 script 8."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**Out of Mt. Moon.** A small cave entrance between Mt. Moon and Mt. Moon Square leads, on Monday nights (20:00 to 23:59) and early Tuesday mornings (00:00 to 03:59) by the DS clock, to a copy of the Square where six Clefairy dance around a rock and leave a **Moon Stone**. Route 4 leads to Cerulean City. The Fresh Water shop in Mt. Moon Square is open now, so the painter on Route 3 can be helped if you want his Ralts.
+**Saindo de Mt. Moon.** Uma pequena entrada de caverna entre Mt. Moon e Mt. Moon Square leva, nas noites de segunda-feira (20:00 às 23:59) e madrugadas de terça-feira (00:00 às 03:59) pelo relógio do DS, a uma cópia da praça onde seis Clefairy dançam em volta de uma pedra e deixam uma **Moon Stone**. A Rota 4 leva a Cerulean City. A loja de Fresh Water em Mt. Moon Square já está aberta, então o pintor na Rota 3 pode ser ajudado se você quiser o Ralts dele.
 """
 unlocks = ["q-0363"]
-evidence = "guide/02 q-0026 ('Getting Fresh Water'), q-0031 (shop sells Fresh Water from the roadblock until Asher's gang moves in after the Cascade Badge)"
+evidence = "guide/02 q-0026 ('Conseguindo Fresh Water'), q-0031 (loja vende Fresh Water do bloqueio até a gangue do Asher se instalar após a Insígnia da Cascata)"
 
 [[quests]]
 id = "q-0043"
-available_note = "Pewter's sparring partner opens now. Cerulean's opens with the Cascade Badge and Vermilion's with the Thunder Badge."
+available_note = "O parceiro de treino de Pewter abre agora. O de Cerulean abre com a Insígnia da Cascata e o de Vermilion com a Insígnia do Trovão."
 
 [[quests]]
 id = "q-0027"
@@ -77,7 +77,7 @@ id = "q-0027"
 [[quests]]
 id = "q-0026"
 missable = true
-available_note = "Needs Fresh Water, sold in Mt. Moon Square after the roadblock story. The painter dies when you win the Cascade Badge."
+available_note = "Precisa de Fresh Water, vendida em Mt. Moon Square após a história do bloqueio. O pintor morre quando você conquista a Insígnia da Cascata."
 
 [[quests]]
 id = "q-0028"
@@ -90,4 +90,4 @@ id = "q-0029"
 
 [[quests]]
 id = "q-0363"
-available_note = "Mondays 20:00-23:59 or Tuesdays 00:00-03:59 by the DS clock. Pick up the Moon Stone before you leave the Square."
+available_note = "Segundas 20:00-23:59 ou terças 00:00-03:59 pelo relógio do DS. Pegue a Moon Stone antes de sair da Praça."

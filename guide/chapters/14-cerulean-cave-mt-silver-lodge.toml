@@ -1,72 +1,72 @@
 id = "ch14-cerulean-cave-mt-silver-lodge"
 order = 14
-title = "Chapter 14: Cerulean Cave and the Mt. Silver Lodge"
-summary = "After your first Hall of Fame entry: Giovanni's duel in Cerulean Cave, your rehabilitation at the Mt. Silver lodge and Prof. Oak's errand that opens Johto."
+title = "Capítulo 14: Cerulean Cave e o Chalé de Mt. Silver"
+summary = "Após sua primeira entrada no Hall da Fama: o duelo contra Giovanni na Cerulean Cave, sua reabilitação no chalé de Mt. Silver e o recado do Prof. Oak que abre Johto."
 kind = "story"
-hidden_items = ["Cerulean Cave", "Cerulean Cave 2F", "Cerulean Cave B1F", "Route 28", "Mt. Silver, hot-spring mountainside", "Mt. Silver"]
+hidden_items = ["Cerulean Cave", "Cerulean Cave 2F", "Cerulean Cave B1F", "Rota 28", "Mt. Silver, encosta das águas termais", "Mt. Silver"]
 intro = """
-Your first Hall of Fame entry ends the Kanto story. The way on is a chain of three scenes: a duel with Giovanni in Cerulean Cave, a long rest at the hot-spring lodge on Mt. Silver, and a visit to Prof. Oak, who sends you to New Bark Town with three Pokédexes. Only after that does the guard on Route 26 let you into Johto.
+Sua primeira entrada no Hall da Fama encerra a história de Kanto. A continuação é uma sequência de três cenas: um duelo contra Giovanni na Cerulean Cave, um longo descanso no chalé das águas termais em Mt. Silver e uma visita ao Prof. Oak, que envia você a New Bark Town com três Pokédexes. Só depois disso o guarda da Rota 26 deixa você entrar em Johto.
 
-**Main quest in this chapter:** win the duel against Giovanni and Mewtwo in Cerulean Cave, go through the rehabilitation at the Mt. Silver lodge (talk to Sabrina, battle, soak in the hot spring, repeat), then go home to Pallet Town and thank Prof. Oak.
+**Missão principal neste capítulo:** vença o duelo contra Giovanni e Mewtwo na Cerulean Cave, passe pela reabilitação no chalé de Mt. Silver (falar com Sabrina, batalhar, tomar banho na fonte termal, repetir), depois volte para casa em Pallet Town e agradeça ao Prof. Oak.
 
-**Do not confuse the conferences.** The Indigo Conference ended with your Hall of Fame entry. The **Silver Conference** that people mention from now on is a separate event on top of Mt. Silver. It starts much later, after you have the Johto Badges, and it is what starts the League HQ investigations. You cannot take part in it yet.
+**Não confunda as conferências.** A Conferência de Indigo terminou com a sua entrada no Hall da Fama. A **Conferência de Silver** que as pessoas mencionam a partir de agora é um evento separado no topo de Mt. Silver. Ela começa muito mais tarde, depois que você tiver as Insígnias de Johto, e é o que inicia as investigações do QG da Liga. Você ainda não pode participar dela.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**What the first Hall of Fame entry opens.** The game counts as cleared. The Elite Four now offer repeatable Singles or Doubles practice battles, and in the Champion's room the attendant can call Blue to battle (Yellow and Gold join the list later). The extras the guide calls "after your first Hall of Fame" open too, for example Sabrina's and Blaine's rematches. These are **not** post-game: post-game only starts with the final Hall of Fame entry at the very end of the story.
+**O que a primeira entrada no Hall da Fama libera.** O jogo conta como concluído. A Elite dos Quatro agora oferece batalhas de treino repetíveis em Simples ou Duplas, e na sala do Campeão o atendente pode chamar Blue para batalhar (Yellow e Gold entram na lista depois). Os extras que o guia chama de "após seu primeiro Hall da Fama" também abrem, por exemplo as revanches contra Sabrina e Blaine. Isso **não** é pós-jogo: o pós-jogo só começa com a entrada final no Hall da Fama bem no fim da história.
 """
 unlocks = ["q-0197"]
-evidence = "guide/07 q-0197 (script file 822 first entry L20-L316, the game-clear flag 2404; practice menus in files 817-820 behind CheckFlag 2404; Champion's room list file 821 L1331, L1860). The final entry (flag 2261) is the post-game boundary."
+evidence = "guide/07 q-0197 (arquivo de script 822 primeira entrada L20-L316, a flag de jogo concluído 2404; menus de treino nos arquivos 817-820 atrás de CheckFlag 2404; lista da sala do Campeão arquivo 821 L1331, L1860). A entrada final (flag 2261) é o limite do pós-jogo."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Cerulean Cave: Giovanni's duel.** Cerulean Cave lies behind the fence on the west side of Cerulean City. Misty and Brock are invited too: a mysterious letter from Nurse Joy asks you to the hidden arena at the bottom of the cave. Cross the cave (its Pokémon are very strong) and talk to Nurse Joy, who leads the guests to Giovanni.
+**Cerulean Cave: o duelo contra Giovanni.** A Cerulean Cave fica atrás da cerca no lado oeste de Cerulean City. Misty e Brock também são convidados: uma carta misteriosa da Enfermeira Joy chama vocês para a arena escondida no fundo da caverna. Atravesse a caverna (os Pokémon lá dentro são bem fortes) e fale com a Enfermeira Joy, que leva os convidados até Giovanni.
 
-Giovanni fights with his full **Lv. 100** team. Losing does not white you out, and if you **win**, Mewtwo uses Recover and the same battle starts again: the duel only moves on when you lose. You wake up "at the bottom of the lake" and challenge Giovanni again in a **Double Battle** (**a loss here does white you out**, and you replay the whole scene). If you chose Charmander and still carry Mr. Fuji's Mystery Stone, the stone turns into a Charizardite. After the win you free Mewtwo, Giovanni escapes and you wake up at home.
+Giovanni luta com o time completo dele no **Nv. 100**. Perder não faz você desmaiar, e se você **vencer**, Mewtwo usa Recover e a mesma batalha recomeça: o duelo só avança quando você perde. Você acorda "no fundo do lago" e desafia Giovanni novamente em uma **Batalha em Duplas** (**aqui uma derrota faz você desmaiar**, e você repete toda a cena). Se você escolheu Charmander e ainda carregar a Mystery Stone do Sr. Fuji, a pedra vira uma Charizardite. Após a vitória você liberta Mewtwo, Giovanni foge e você acorda em casa.
 """
 unlocks = ["q-0178", "q-0368"]
-evidence = "guide/07 q-0178 (script file 912: TrainerBattle 402 no-loss at L4818/L4922, win loops at L4855, double battle 402+402 at L2559 with WhiteOut L4849, Charizardite L5414-L5517; flag 1805 set at L3807 after the cave story). Invitation: Dragonite letter to Bill at the Cape picnic (file 216 @10948, sets flag 783 which removes the fence notice at the cave door, 216 @11134). Giovanni's lines in 912 (@4231 'congratulations on becoming League Champion', @4265 'back at the Viridian Gym') place the duel after the Earth Badge and the Indigo Conference. UNVERIFIED: whether the duel can start earlier; the arena objects are visible from the start and no script in 912, 139 or 11 tests flag 2404 (see questions file). Agent 4 recheck (2026-10-13): files 912, 139, 11 and 216 never test flag 2404. The Cape picnic gate flags 1494, 1495 and 1504 are cleared by the Saffron Marsh Badge scene (file 826 @912-@920), and the picnic then runs the letter scene (file 216 @10948-@11134), so the invitation may become available right after the Marsh Badge, before the first Hall of Fame. The letter and Giovanni's lines assume the Champion title. Still UNVERIFIED by play; the chapter keeps the guide's order."
+evidence = "guide/07 q-0178 (arquivo de script 912: TrainerBattle 402 sem derrota em L4818/L4922, vitória entra em loop em L4855, batalha em duplas 402+402 em L2559 com WhiteOut L4849, Charizardite L5414-L5517; flag 1805 definida em L3807 após a história da caverna). Convite: carta de Dragonite para Bill no piquenique do Cabo (arquivo 216 @10948, define flag 783 que remove o aviso da cerca na porta da caverna, 216 @11134). As falas de Giovanni em 912 (@4231 'parabéns por se tornar Campeão da Liga', @4265 'lá no Ginásio de Viridian') situam o duelo após a Insígnia da Terra e a Conferência de Indigo. NÃO VERIFICADO: se o duelo pode começar antes; os objetos da arena ficam visíveis desde o início e nenhum script em 912, 139 ou 11 testa flag 2404 (veja arquivo de perguntas). Rechecagem do agente 4 (2026-10-13): arquivos 912, 139, 11 e 216 nunca testam flag 2404. As flags do portão do piquenique do Cabo 1494, 1495 e 1504 são limpas pela cena da Insígnia do Pântano em Saffron (arquivo 826 @912-@920), e o piquenique então roda a cena da carta (arquivo 216 @10948-@11134), então o convite pode ficar disponível logo após a Insígnia do Pântano, antes do primeiro Hall da Fama. A carta e as falas de Giovanni pressupõem o título de Campeão. Ainda NÃO VERIFICADO jogando; o capítulo mantém a ordem do guia."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**Mt. Silver: the rehabilitation.** Back home, Prof. Oak says the Pokémon League will let you onto Mt. Silver to recover. At the reception gate on Route 26 (the building between Route 22 and the Indigo Plateau) the guard now sends you west to Route 28, through Mt. Silver Cave and out of its north-west corner, where the hot-spring lodge stands. Sabrina runs the treatment: **talk to Sabrina, battle, soak in the hot spring, talk to Sabrina again.** The opponents are Brock, then Misty, then Blue, then Sabrina herself, and in the same visit Yellow walks in and finishes the cure. Every battle that you lose whites you out; talk to Sabrina to retry the round. After Yellow, soak once more; Sabrina joins you in the spring, and you go home to Pallet Town.
+**Mt. Silver: a reabilitação.** De volta a casa, o Prof. Oak diz que a Liga Pokémon deixará você subir até Mt. Silver para se recuperar. No portão de recepção da Rota 26 (o prédio entre a Rota 22 e o Indigo Plateau) o guarda agora manda você para oeste rumo à Rota 28, atravessando a Mt. Silver Cave e saindo pelo canto noroeste, onde fica o chalé das águas termais. Sabrina conduz o tratamento: **fale com Sabrina, batalhe, tome banho na fonte termal, fale com Sabrina de novo.** Os oponentes são Brock, depois Misty, depois Blue, depois a própria Sabrina, e na mesma visita Yellow entra e conclui o tratamento. Toda batalha que você perder faz você desmaiar; fale com Sabrina para repetir a rodada. Após Yellow, tome banho mais uma vez; Sabrina se junta a você na fonte, e você volta para casa em Pallet Town.
 
-Mt. Silver itself stays closed beyond the lodge: the mountain path is shut by order of President Goodshow until you hold the Rising Badge.
+Mt. Silver em si continua fechado além do chalé: a trilha da montanha fica fechada por ordem do Presidente Goodshow até você ter a Insígnia Ascendente.
 """
 unlocks = ["q-0179", "q-0198"]
-evidence = "guide/07 q-0179 (script files 846 lodge, 844 hot spring; var 0x4110 1 to 6, flag 609 go soak; end @3126-@3242 warps to Pallet Town and sets flag 1501). Gate: file 213 coord script 3 (var 0x4110 = 0): with flag 1805 set the guard says 'You're here to recover from your injuries... the cabin at the foot of the mountain' and sets 0x4110 = 1 (@750-@868); without it 'No one may pass without the Pokemon League's permission' (@905). File 105 (cave entrance guard): flag 1501 clear = welcome to the lodge, flag 1501 set and no Rising Badge (CheckBadge 15) = 'closed by order of President Goodshow'. The Silver Conference proper starts only at var 0x40A2 = 8 (file 31 script 10 @2845, after Blackthorn), so the Giovanni scene on the mountain (file 844 coord at 23,139 on var 0x40A2 = 8) does not play now."
+evidence = "guide/07 q-0179 (arquivos de script 846 chalé, 844 fonte termal; var 0x4110 1 para 6, flag 609 vá tomar banho; fim @3126-@3242 leva a Pallet Town e define flag 1501). Portão: arquivo 213 script de coord 3 (var 0x4110 = 0): com flag 1805 definida o guarda diz 'Você veio se recuperar dos ferimentos... o chalé ao pé da montanha' e define 0x4110 = 1 (@750-@868); sem ela 'Ninguém pode passar sem permissão da Liga Pokémon' (@905). Arquivo 105 (guarda da entrada da caverna): flag 1501 limpa = bem-vindo ao chalé, flag 1501 definida e sem Insígnia Ascendente (CheckBadge 15) = 'fechado por ordem do Presidente Goodshow'. A Conferência de Silver em si só começa em var 0x40A2 = 8 (arquivo 31 script 10 @2845, após Blackthorn), então a cena do Giovanni na montanha (arquivo 844 coord em 23,139 em var 0x40A2 = 8) não toca agora."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Home and Prof. Oak.** You wake up in your house in Pallet Town. Your mother tells you to thank Prof. Oak before you go. In Oak's lab President Goodshow is waiting: while you were fighting Giovanni, Team Rocket in Johto attacked several cities, and the League wants you to follow them there. Oak gives you **three Pokédexes for Prof. Elm** in New Bark Town. Walk to the Indigo Plateau gate and follow Route 26 south: the Johto border guard now lets you pass.
+**Em casa e com o Prof. Oak.** Você acorda em sua casa em Pallet Town. Sua mãe pede que você agradeça ao Prof. Oak antes de partir. No laboratório de Oak o Presidente Goodshow está esperando: enquanto você enfrentava Giovanni, a Equipe Rocket em Johto atacou várias cidades, e a Liga quer que você vá atrás deles lá. Oak entrega **três Pokédexes para o Prof. Elm** em New Bark Town. Caminhe até o portão do Indigo Plateau e siga a Rota 26 para o sul: o guarda da fronteira de Johto agora deixa você passar.
 """
-evidence = "script file 842 (end of the rehab, Mom's lines @5951-@6049, sets flag 596 clear and var 0x4119 = 0 which arms Oak's lab scene), file 738 script 13 (flag 1501 branch L2258 to L3149-L3617: Goodshow, Team Rocket moved to Johto, three Pokedexes, SetVar 0x408b = 2 @3591). Route 26 guard: file 218 coord script 5 (var 0x408b = 1: 'Up ahead is the Johto region... not where you need to be going right now')."
+evidence = "arquivo de script 842 (fim da reabilitação, falas da mãe @5951-@6049, define flag 596 limpa e var 0x4119 = 0 que arma a cena do laboratório de Oak), arquivo 738 script 13 (ramo flag 1501 L2258 até L3149-L3617: Goodshow, Equipe Rocket foi para Johto, três Pokédexes, SetVar 0x408b = 2 @3591). Guarda da Rota 26: arquivo 218 script de coord 5 (var 0x408b = 1: 'Adiante fica a região de Johto... não é para lá que você deve ir agora')."
 
 [[quests]]
 id = "q-0197"
 
 [[quests]]
 id = "q-0178"
-level_note = "Giovanni's team is Lv. 100."
+level_note = "O time de Giovanni está no Nv. 100."
 
 [[quests]]
 id = "q-0179"
 needs = ["q-0178"]
-available_note = "You need to have won the Cerulean Cave duel: the guard at the Route 26 gate only offers the lodge after it."
+available_note = "Você precisa ter vencido o duelo da Cerulean Cave: o guarda no portão da Rota 26 só libera o chalé depois disso."
 
 [[quests]]
 id = "q-0198"
-available_note = "A mixed entry. The Mt. Silver photographers can be visited from the lodge trip on; Tuscany on Route 29 (Tuesdays) and Crystal's Poké Ball sale in Cherrygrove belong to the next chapters; Koga's photo in the League reception gate only exists after the final Hall of Fame entry."
+available_note = "Uma entrada mista. Os fotógrafos de Mt. Silver podem ser visitados a partir da ida ao chalé; Tuscany na Rota 29 (terças) e a venda de Poké Balls da Crystal em Cherrygrove pertencem aos próximos capítulos; a foto do Koga no portão de recepção da Liga só existe após a entrada final no Hall da Fama."
 
 [[quests]]
 id = "q-0368"
-available_note = "A mixed entry. The Splash Plate item ball on Cerulean Cave B1F is available with the duel; the Tohjo Falls Dawn Stone is Chapter 15, and the Olivine Lighthouse photographer and the Ice Path holes belong to Chapters 23 and 27."
+available_note = "Uma entrada mista. A bola de item Splash Plate em Cerulean Cave B1F fica disponível com o duelo; a Dawn Stone de Tohjo Falls é Capítulo 15, e o fotógrafo do Farol de Olivine e os buracos do Ice Path pertencem aos Capítulos 23 e 27."

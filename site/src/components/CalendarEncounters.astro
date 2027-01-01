@@ -5,25 +5,25 @@ import { areaUrl } from '../lib/data';
 import type { CalendarEncounter } from '../lib/verified-mechanics';
 const { entries } = Astro.props as { entries: CalendarEncounter[] };
 const playerNotes: Record<string, string> = {
-  keldeo: "Only in Koga's forest preserve, not every part of Fuchsia City.",
-  meloetta: 'Appears among ordinary land encounters.',
-  hoopa: '04:00–09:59. Neither Hoopa form appears by day (10:00–19:59).',
-  'hoopa-unbound': '20:00–03:59 on July 18: the early hours and evening of the 18th, not the early hours of the 19th. Keeps its Unbound form after capture.',
-  diancie: 'Appears as normal Diancie, not Mega Diancie.',
-  genesect: 'Only outside the ruins, not in the puzzle chambers.',
-  'floette-eternal-flower': 'Appears in the normal park encounters and keeps its Eternal Flower form after capture. Availability during the Bug-Catching Contest is not confirmed.',
+  keldeo: 'Apenas na reserva florestal de Koga, não em toda Fuchsia City.',
+  meloetta: 'Aparece entre os encontros terrestres normais.',
+  hoopa: '04:00–09:59. Nenhuma forma de Hoopa aparece durante o dia (10:00–19:59).',
+  'hoopa-unbound': '20:00–03:59 em 18 de julho: madrugada e noite do dia 18, não a madrugada do dia 19. Mantém a forma Unbound após a captura.',
+  diancie: 'Aparece como Diancie normal, não Mega Diancie.',
+  genesect: 'Apenas do lado de fora das ruínas, não nas câmaras de quebra-cabeça.',
+  'floette-eternal-flower': 'Aparece nos encontros normais do parque e mantém a forma Eternal Flower após a captura. A disponibilidade durante o Bug-Catching Contest não foi confirmada.',
 };
 ---
-<div class="calendar-table" tabindex="0" role="region" aria-label="Calendar encounters">
+<div class="calendar-table" tabindex="0" role="region" aria-label="Encontros de calendário">
 	<table>
-		<caption class="sr-only">Calendar encounters</caption>
-		<thead><tr><th>Date</th><th>Pokémon</th><th>Place</th><th>Time / level</th><th>Conditions</th></tr></thead>
+		<caption class="sr-only">Encontros de calendário</caption>
+		<thead><tr><th>Data</th><th>Pokémon</th><th>Local</th><th>Horário / nível</th><th>Condições</th></tr></thead>
 		<tbody>{entries.map((e) => <tr>
 			<td>{e.date}</td>
 			<td><Mon id={e.pokemon} name={e.name} /></td>
 			<td><a href={areaUrl(e.area)}>{e.place}</a></td>
-			<td><TimeHints text={e.period} />{e.level !== null && <> · Lv. {e.level}</>}</td>
-			<td><strong>{({ configured: 'Available on this date.', unresolved: 'Availability not confirmed.', unavailable: 'Not an acquisition route.' })[e.status]}</strong> {playerNotes[e.key] ?? e.note}</td>
+			<td><TimeHints text={e.period} />{e.level !== null && <> · Nv. {e.level}</>}</td>
+			<td><strong>{({ configured: 'Disponível nesta data.', unresolved: 'Disponibilidade não confirmada.', unavailable: 'Não é uma rota de obtenção.' })[e.status]}</strong> {playerNotes[e.key] ?? e.note}</td>
 		</tr>)}</tbody>
 	</table>
 </div>

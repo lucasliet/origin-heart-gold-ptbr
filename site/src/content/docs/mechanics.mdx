@@ -1,131 +1,131 @@
 ---
-title: Mechanics and controls
-description: EXP sharing, capture chains, EV training, evolution rules, held-item forms and the controls added in Origin HeartGold v4.0.3.
+title: Mecânicas e controles
+description: Compartilhamento de EXP, cadeias de captura, treino de EVs, regras de evolução, formas por item segurado e os controles adicionados em Origin HeartGold v4.0.3.
 ---
 
 import FormChanges from '../../components/FormChanges.astro';
 import PickupChart from '../../components/PickupChart.astro';
 import { formChanges } from '../../lib/verified-mechanics';
 
-Origin HeartGold adds automatic party training, capture-chain bonuses and new information screens. Here is how to use them in **v4.0.3**.
+Origin HeartGold adiciona treinamento automático em grupo, bônus de cadeia de captura e novas telas de informação. Veja como usar tudo na **v4.0.3**.
 
-## Information-screen controls
+## Controles das telas de informação
 
-These are **Nintendo DS buttons**, not particular keyboard keys. Use the corresponding buttons in your emulator or on your controller.
+Estes são **botões do Nintendo DS**, não teclas específicas do teclado. Use os botões equivalentes no seu emulador ou controle.
 
-| Where | Button | Action |
+| Onde | Botão | Ação |
 |---|---|---|
-| Pokémon summary, stats/moves page | **L** | Show IVs and EVs together |
-| IV/EV panel | **L or B** | Close the panel |
-| Battle command menu | **Y**, or tap the information button at the top right of the touch screen | Open battle information |
-| Battle-information panel | **B** | Close the panel |
+| Resumo do Pokémon, página de atributos/golpes | **L** | Mostra IVs e EVs juntos |
+| Painel de IV/EV | **L ou B** | Fecha o painel |
+| Menu de comandos em batalha | **Y**, ou toque no botão de informação no canto superior direito da tela de toque | Abre as informações de batalha |
+| Painel de informações de batalha | **B** | Fecha o painel |
 
-If the first Y press only highlights a battle command, press Y again. The panel shows information such as stat stages and your Pokémon's ability; it is not a promise that an opponent's unrevealed ability will be visible.
+Se o primeiro toque em Y apenas destacar um comando de batalha, aperte Y novamente. O painel mostra dados como estágios de atributos e a habilidade do seu Pokémon; não garante que uma habilidade ainda não revelada do oponente fique visível.
 
-Use **L** for the IV/EV panel with normal button settings; the game’s L/R hint is misleading.
+Use **L** para o painel de IV/EV nas configurações normais de botões; a dica L/R exibida pelo próprio jogo é enganosa.
 
-## Automatic EXP and EV sharing
+## Compartilhamento automático de EXP e EVs
 
-Your party shares battle **experience points (EXP)** and **effort values (EVs)** automatically. EVs are training points that affect a Pokémon's stats; IVs are its individual stat values.
+Sua equipe divide **pontos de experiência (EXP)** e **effort values (EVs)** automaticamente em batalha. EVs são pontos de treinamento que aumentam os atributos; IVs são os valores individuais de cada Pokémon.
 
-Participating Pokémon receive full EXP; benched Pokémon receive half. Both receive EVs.
+Os Pokémon que participaram recebem EXP integral; os que ficaram no banco recebem metade. Ambos recebem EVs.
 
-The original v4.0.3 hack has **no on/off setting for this sharing**. You do not need the held Exp. Share to enable it. Keep party-wide EV gains in mind when training. From rc7 the English patch adds an optional switch for it, and an optional level cap: see [Difficulty settings](../difficulty/). In rc8 a held Exp. Share keeps working with the switch off.
+A hack v4.0.3 original **não tem opção de desligar esse compartilhamento**. Não é preciso segurar o item Exp. Share para ativá-lo. Tenha esse ganho de EVs em mente ao treinar. A partir da rc7 o patch adiciona uma chave opcional para isso e um limite de nível opcional: veja [Configurações de dificuldade](../difficulty/). Na rc8, um Exp. Share segurado continua funcionando mesmo com a chave desligada.
 
-## Capture chains
+## Cadeias de captura
 
-The [Chain Logger](../items/chain-logger/) is added to your Bag during new-game setup. Use it to inspect your chain and the area's encounters.
+O [Chain Logger](../items/chain-logger/) é adicionado à sua Mochila durante a configuração de novo jogo. Use-o para acompanhar sua cadeia e os encontros da área.
 
-Catching the same **species and form** builds a chain. The bonuses use the number already caught before the next encounter is generated:
+Capturar a mesma **espécie e forma** forma uma cadeia. Os bônus usam o número já capturado antes de o próximo encontro ser gerado:
 
-| Completed catches | Hidden Ability selection chance from the chain | Distinct IVs forced to 31 |
+| Capturas concluídas | Chance de Hidden Ability pela cadeia | IVs distintos fixados em 31 |
 |---|---:|---:|
-| 0–5 | No chain bonus | 0 |
-| 6–9 | 10% | 1 |
-| 10–19 | 50% | 2 |
+| 0 a 5 | Sem bônus de cadeia | 0 |
+| 6 a 9 | 10% | 1 |
+| 10 a 19 | 50% | 2 |
 | 20+ | 70% | 4 |
 
-A Pokémon may naturally have more perfect IVs. Hidden Ability selection still depends on that species' ability data.
+Um Pokémon ainda pode nascer naturalmente com mais IVs perfeitos. A escolha de Hidden Ability continua dependendo dos dados de habilidade da espécie.
 
-**The game's displayed ranges are inaccurate around 10 and 20.** The bonus thresholds are 6, 10 and 20 catches. Shiny chances also improve, but the displayed fractions do not establish the exact combined probability; they should not be used as precise odds.
+**As faixas exibidas no jogo são imprecisas perto de 10 e 20.** Os limiares reais de bônus são 6, 10 e 20 capturas. A chance de shiny também aumenta, mas as frações exibidas no aparelho não representam a probabilidade exata combinada.
 
-- Catching a different species **or form** starts a new chain at **1**.
-- Catching a shiny of the **same species and form** clears the chain.
-- A shiny of a **different species or form** follows the new-chain rule and starts at **1**.
-- Defeating or fleeing does not advance the chain; they do not reset the chain.
+- Capturar uma espécie **ou forma** diferente inicia uma nova cadeia em **1**.
+- Capturar um shiny da **mesma espécie e forma** zera a cadeia.
+- Um shiny de **espécie ou forma diferente** segue a regra de nova cadeia e começa em **1**.
+- Derrotar ou fugir não avança nem reinicia a cadeia.
 
-Chain bonuses can apply to a different species from the one you chained, including scripted wild encounters. The chain counter stops increasing at 255.
+Bônus de cadeia podem se aplicar a uma espécie diferente daquela que você encadeou, inclusive em encontros selvagens roteirizados. O contador da cadeia para de subir em 255.
 
 ## EV Allocator
 
-The [EV Allocator](../items/ev-allocator/) is added after battle if you do not already have one.
+O [EV Allocator](../items/ev-allocator/) é adicionado após batalha caso você ainda não o possua.
 
-It **redistributes EVs you already earned**. It does not create new training points. Before exiting, you must restore each party member's total to the amount it had when you opened the tool.
+Ele **redistribui os EVs que você já ganhou**. Não cria pontos novos de treinamento. Antes de sair, você precisa restaurar o total de cada membro da equipe ao mesmo valor que ele tinha ao abrir a ferramenta.
 
-| Button | Action |
+| Botão | Ação |
 |---|---|
-| Left / Right | Decrease / increase the selected EV by 4 |
-| L / R | Decrease / increase it by 64 |
-| X / Y | Previous / next party member |
-| SELECT | Open the clear-EVs confirmation |
-| START | Open the restore-entry-EVs confirmation |
+| Esquerda / Direita | Diminui / aumenta o EV selecionado em 4 |
+| L / R | Diminui / aumenta em 64 |
+| X / Y | Membro anterior / próximo da equipe |
+| SELECT | Abre confirmação para zerar EVs |
+| START | Abre confirmação para restaurar EVs iniciais |
 
-These buttons use the normal button settings.
+Esses botões usam a configuração padrão de controles.
 
-## Mom's charms
+## Amuletos da Mãe (Charms)
 
-Mom's savings purchases include these three charms. Each purchase is queued for delivery and deducts money from your savings; reaching a threshold does not mean immediate receipt.
+As compras feitas pela Mãe com suas economias incluem estes três amuletos. Cada compra entra na fila de entrega e desconta dinheiro das economias; atingir o valor mínimo não significa recebimento instantâneo.
 
-| Charm | Savings threshold | Cost from savings |
+| Amuleto | Limiar nas economias | Custo das economias |
 |---|---:|---:|
-| [Catching Charm](../items/catching-charm/) | $30,000 | $3,000 |
-| [Exp. Charm](../items/exp-charm/) | $40,000 | $3,000 |
-| [Shiny Charm](../items/shiny-charm/) | $50,000 | $3,000 |
+| [Catching Charm](../items/catching-charm/) | $30.000 | $3.000 |
+| [Exp. Charm](../items/exp-charm/) | $40.000 | $3.000 |
+| [Shiny Charm](../items/shiny-charm/) | $50.000 | $3.000 |
 
-**There is no Oval Charm** in this game: it is unavailable.
+**Não existe Oval Charm** neste jogo: ele está indisponível.
 
-## Visible encounters and shinies
+## Encontros visíveis e shinies
 
-The game supports up to **six visible wild Pokémon** nearby. Repel prevents new visible spawns. Visible Pokémon can also reduce ordinary encounters nearby.
+O jogo suporta até **seis Pokémon selvagens visíveis** por perto. Repel impede novos spawns visíveis. Pokémon visíveis também podem reduzir encontros aleatórios comuns próximos.
 
-A visible shiny has a sparkle and sound cue. The game keeps **one visible shiny** and can use it when you re-enter the same map, searching for a position near you. Terrain can still prevent an accessible placement, and another shiny can replace the single record.
+Um shiny visível emite brilho e sinal sonoro. O jogo guarda **um shiny visível** e pode recolocá-lo ao reentrar no mesmo mapa, procurando uma posição próxima. O terreno ainda pode impedir o posicionamento acessível, e outro shiny pode substituir esse registro único.
 
-**Catch a visible shiny before restarting.** Restarting clears it. Do not rely on an ordinary save to preserve it for later.
+**Capture um shiny visível antes de reiniciar o jogo.** Reiniciar apaga esse registro. Não conte com um save normal para preservá-lo depois.
 
-Special [calendar encounters](../calendar/) modify particular land encounters on annual dates. They are listed separately from the ordinary location tables.
+Os [encontros de calendário](../calendar/) especiais alteram certos encontros terrestres em datas anuais específicas. Eles ficam listados à parte das tabelas comuns de localização.
 
-## Evolution
+## Evolução
 
-The hack rewrites many evolutions. Each [Pokémon](../pokemon/) page lists its evolution requirements. The main rules:
+A hack reescreve muitas evoluções. Cada [página de Pokémon](../pokemon/) lista os requisitos exatos. As regras principais são:
 
-- **No trading needed for the old trade evolutions.** Kadabra, Machoke, Graveler, Haunter and the rest now evolve when they level up holding an item, often only by day or by night (for example Haunter → Gengar holding a Spell Tag at night, Machoke → Machamp holding a Black Belt by day). Onix and Porygon simply level up. Boldore and Gurdurr still need a trade in the original hack; the English patch from rc6 evolves them at Lv. 35 and Lv. 40 instead.
-- **Evolution moves:** from rc6 the English patch offers a Pokémon its evolution moves when it evolves (Crobat's Cross Poison, for example), each once. In the original hack only the Move Reminder teaches them.
-- **Day and night:** night is 20:00–3:59, "day" is 4:00–19:59. A few evolutions need 10:00–16:59 and say so.
-- **Friendship:** "high friendship" means 220 or more; Sylveon needs 158 or more plus a Fairy-type move.
-- **The first match wins:** Meowth, Slowpoke and Cubone must take their held-item evolution before the level of their normal one, and Eevee checks Sylveon and Espeon before Glaceon.
-- **Some evolutions can't happen:** a few evolution methods do not work. Most belong to Pokémon that can't be met anyway; the ones that matter are Moss Rock Leafeon and magnetic-field Probopass, which still evolve with a Leaf Stone or Thunder Stone. See [Known issues](../guide/known-issues/#evolutions-that-cannot-happen).
+- **Não precisa trocar para as antigas evoluções por troca.** Kadabra, Machoke, Graveler, Haunter e os demais evoluem ao subir de nível segurando um item, muitas vezes só de dia ou à noite (por exemplo, Haunter → Gengar segurando Spell Tag à noite, Machoke → Machamp segurando Black Belt de dia). Onix e Porygon evoluem apenas por nível. Boldore e Gurdurr evoluem no Nv. 35 e Nv. 40 no patch a partir da rc6.
+- **Golpes de evolução:** a partir da rc6 o patch oferece ao Pokémon os golpes de evolução quando ele evolui (como Cross Poison no Crobat), uma vez cada. Na hack original apenas o Move Reminder os ensina.
+- **Dia e noite:** noite é de 20:00 a 03:59, "dia" é de 04:00 a 19:59. Poucas evoluções exigem 10:00 a 16:59 e indicam isso.
+- **Amizade:** "alta amizade" significa 220 ou mais; Sylveon exige 158 ou mais além de um golpe do tipo Fada.
+- **A primeira regra válida vence:** Meowth, Slowpoke e Cubone precisam fazer a evolução por item segurado antes do nível da evolução normal, e Eevee testa Sylveon e Espeon antes de Glaceon.
+- **Algumas evoluções não funcionam:** alguns métodos de evolução não ativam. A maioria pertence a Pokémon que nem podem ser encontrados; os casos relevantes são Leafeon por Moss Rock e Probopass por campo magnético, que evoluem normalmente usando Leaf Stone e Thunder Stone. Veja [Problemas conhecidos](../guide/known-issues/#evolutions-that-cannot-happen).
 
-## Held-item forms
+## Formas por item segurado
 
 <FormChanges entries={formChanges} />
 
-Use the [move reference](../moves/) for stats, effects and learning methods, and the [ability reference](../abilities/) to find abilities for your team. The [TM/HM list](../tms/) shows where to get each machine and which Pokémon can use it.
+Use a [referência de golpes](../moves/) para atributos, efeitos e aprendizado, e a [referência de habilidades](../abilities/) para escolher habilidades para sua equipe. A [lista de TMs/HMs](../tms/) mostra onde pegar cada máquina e quais Pokémon aprendem.
 
 ## Pickup
 
-A Pokémon with [Pickup](../abilities/pickup/) can find items after battle. Items go straight into the Bag; the Pokémon does not need an empty held-item slot. Eggs do not activate Pickup.
+Um Pokémon com [Pickup](../abilities/pickup/) pode encontrar itens após a batalha. Os itens vão direto para a Mochila; o Pokémon não precisa estar com o espaço de item segurado vazio. Ovos não ativam Pickup.
 
-**Pickup first has a 10% chance to activate per eligible check.** The chart then gives each item's chance **after activation**. For example, a **30%** entry means approximately **3% per eligible check**; a **1%** entry means approximately **0.1%**. These are nominal chances, not guaranteed rewards after a fixed number of battles.
+**Pickup tem primeiro 10% de chance de ativar em cada checagem elegível.** A tabela mostra a chance de cada item **depois da ativação**. Por exemplo, **30%** significa cerca de **3% por checagem elegível**; **1%** significa cerca de **0,1%**. São chances nominais, não recompensas garantidas após um número fixo de batalhas.
 
 <PickupChart />
 
-## Other training and battle changes
+## Outras mudanças de treino e batalha
 
-- **Held items after battle:** the game restores many items, but has exceptions, including special berry handling. Do not assume every consumed, stolen or knocked-off item comes back.
-- **Hatching:** Flame Body and Magma Armor speed up hatching. Their effects do not stack with multiple holders. See [Overworld abilities](../overworld-abilities/) for every ability that works outside battle, and [Apricorn trees](../apricorn-trees/) for where to pick each colour.
-- **Destiny Knot:** either parent holding it raises inherited IV slots to five. This does not guarantee five perfect IVs.
-- **Everstone:** give it to one parent to pass on its nature. Using two holders or parents from different language games can affect inheritance.
+- **Itens segurados após a batalha:** o jogo restaura muitos itens, mas há exceções, incluindo tratamento especial para berries. Não presuma que todo item consumido, roubado ou derrubado com Knock Off volte sempre.
+- **Chocagem de ovos:** Flame Body e Magma Armor aceleram a chocagem. O efeito não acumula com vários portadores. Veja [Habilidades no mapa](../overworld-abilities/) para todas as habilidades com efeito fora de batalha, e [Árvores de Apricorn](../apricorn-trees/) para saber onde colher cada cor.
+- **Destiny Knot:** qualquer um dos pais segurando o item aumenta para cinco os IVs herdados. Isso não garante cinco IVs perfeitos.
+- **Everstone:** dê a um dos pais para passar a Nature dele. Usar em ambos os pais ou pais de idiomas diferentes pode afetar a herança.
 
-## Field moves
+## Golpes de campo (HMs)
 
-The hack intentionally lets you use scripted obstacle moves without teaching them to a Pokémon. Badge requirements still apply, and party-menu moves have separate restrictions. See the [field-move table](../guide/ch01-first-badge/#field-moves-which-badge-each-one-needs) for the precise distinctions.
+A hack permite intencionalmente usar golpes roteirizados em obstáculos sem ensiná-los a um Pokémon. Os requisitos de Insígnias continuam valendo, e os golpes acionados pelo menu de equipe têm restrições próprias.

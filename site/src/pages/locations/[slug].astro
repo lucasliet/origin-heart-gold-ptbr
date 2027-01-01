@@ -36,14 +36,14 @@ for (const e of guide) {
 const localTutors = tutors.filter(t => t.places.some(p => p.area === a.slug));
 const trainers = a.trainers.map((id) => trainerById.get(id)).filter((t) => t !== undefined);
 const headings = [
-	quests.length && { depth: 2, slug: 'quests', text: 'Quests and events' },
-	(a.encounters.length || a.headbutt.length || a.safari.length || a.encNotes.length || a.contest) && { depth: 2, slug: 'wild', text: 'Wild Pokémon' },
-	a.calendar.length && { depth: 2, slug: 'calendar', text: 'Calendar encounters' },
-	(a.statics.length || a.trades.length) && { depth: 2, slug: 'special', text: 'Gifts, trades and scripted encounters' },
-	trainers.length && { depth: 2, slug: 'trainers', text: 'Trainers' },
-	(a.items.length || a.gifts.length) && { depth: 2, slug: 'items', text: 'Items' },
-	localTutors.length && { depth: 2, slug: 'tutors', text: 'Move tutors' },
-	a.shops.length && { depth: 2, slug: 'shops', text: 'Shops' },
+	quests.length && { depth: 2, slug: 'quests', text: 'Missões e eventos' },
+	(a.encounters.length || a.headbutt.length || a.safari.length || a.encNotes.length || a.contest) && { depth: 2, slug: 'wild', text: 'Pokémon selvagens' },
+	a.calendar.length && { depth: 2, slug: 'calendar', text: 'Encontros de calendário' },
+	(a.statics.length || a.trades.length) && { depth: 2, slug: 'special', text: 'Presentes, trocas e encontros fixos' },
+	trainers.length && { depth: 2, slug: 'trainers', text: 'Treinadores' },
+	(a.items.length || a.gifts.length) && { depth: 2, slug: 'items', text: 'Itens' },
+	localTutors.length && { depth: 2, slug: 'tutors', text: 'Tutores de golpes' },
+	a.shops.length && { depth: 2, slug: 'shops', text: 'Lojas' },
 ].filter(Boolean) as { depth: number; slug: string; text: string }[];
 const gifts = a.gifts.filter((g) => g.kind === 'gift');
 const prizes = a.gifts.filter((g) => g.kind === 'prize');
@@ -57,33 +57,33 @@ const iu = (id: number) => itemUrl(itemById.get(id));
 	<p class="small muted">{regionLabel(a.region)}</p>
 
 	{quests.length > 0 && <>
-		<h2 id="quests">Quests and events</h2>
+		<h2 id="quests">Missões e eventos</h2>
 		<ul>{quests.map((q) => <li><a href={q.href}>{q.title}</a></li>)}</ul>
 	</>}
 
 	{(a.encounters.length > 0 || a.headbutt.length > 0 || a.safari.length > 0 || a.encNotes.length > 0 || a.contest) && <>
-		<h2 id="wild">Wild Pokémon</h2>
-		<details class="enc-help"><summary>How to read these tables</summary><p class="small">{(meta as { encExplainer: string }).encExplainer}</p><p>These are the ordinary encounter tables. <a href={url('/calendar/')}>Calendar encounters</a> can replace specific land slots. <a href={url('/mechanics/#visible-encounters-and-shinies')}>Visible spawns and capture-chain bonuses</a> use additional rules; table weights are not shiny odds.</p></details>
+		<h2 id="wild">Pokémon selvagens</h2>
+		<details class="enc-help"><summary>Como ler estas tabelas</summary><p class="small">{(meta as { encExplainer: string }).encExplainer}</p><p>Estas são as tabelas de encontros comuns. <a href={url('/calendar/')}>Encontros de calendário</a> podem substituir espaços terrestres específicos. <a href={url('/mechanics/#encontros-visíveis-e-shinies')}>Aparições visíveis e bônus de cadeias de captura</a> usam regras adicionais; os pesos da tabela não são chances de shiny.</p></details>
 		{a.encNotes.map((n) => <p class="small">{n}</p>)}
 		{a.encounters.map((e) => <>
 			<h3>{e.label}</h3>
-			<p class="small muted">Encounter rate: {rates(e.rates)}</p>
+			<p class="small muted">Taxa de encontro: {rates(e.rates)}</p>
 			<EncTable sections={e.sections} />
 		</>)}
 		{a.safari.length > 0 && <>
-			<h3><EncounterHints text="Safari Zone" /> areas</h3>
-			<p>These are the candidate Pokémon for each selected area, method and time. Additional species require placed objects and their development. A dash means the scan does not establish a fixed encounter percentage.</p>
+			<h3>Áreas da <EncounterHints text="Safari Zone" /></h3>
+			<p>Estes são os Pokémon candidatos para cada área, método e horário selecionados. Espécies adicionais exigem objetos colocados e o tempo de desenvolvimento deles. Um traço significa que a leitura não estabelece uma porcentagem fixa de encontro.</p>
 			{a.safari.map((section) => <details><summary>{section.title}</summary><EncTable sections={[section]} /></details>)}
 		</>}
 		{a.contest && <>
 			<h3><EncounterHints text="Bug-Catching Contest" /></h3>
-			<p class="small">{a.contest.note} Rate is the slot weight; score is the base points for the catch.</p>
+			<p class="small">{a.contest.note} Taxa é o peso do espaço; pontuação são os pontos base da captura.</p>
 			<div class="enc-grid">
 				{a.contest.sets.map((st) => (
 					<div class="enc-block">
 						<h4>{st.title}</h4>
 						<table class="compact"><caption class="sr-only">{st.title}</caption>
-							<thead><tr><th>Pokémon</th><th>Level</th><th>Rate</th><th>Score</th></tr></thead>
+							<thead><tr><th>Pokémon</th><th>Nível</th><th>Taxa</th><th>Pontos</th></tr></thead>
 							<tbody>{st.rows.map((r) => <tr><td><Mon id={r.id} name={r.name} /></td><td>{r.level}</td><td>{r.rate}</td><td>{r.score}</td></tr>)}</tbody>
 						</table>
 					</div>
@@ -91,73 +91,73 @@ const iu = (id: number) => itemUrl(itemById.get(id));
 			</div>
 		</>}
 		{a.headbutt.map((h) => <>
-			<h3><EncounterHints text="Headbutt" /> trees: {h.label}</h3>
-			<p class="small">{h.trees} normal trees{h.special ? `, ${h.special} special trees` : ''}. Whether a tree is "common" or "rare" depends on your Trainer ID.</p>
+			<h3>Árvores de <EncounterHints text="Headbutt" />: {h.label}</h3>
+			<p class="small">{h.trees} árvores normais{h.special ? `, ${h.special} árvores especiais` : ''}. Se uma árvore é "comum" ou "rara" depende do seu ID de Treinador.</p>
 			<EncTable sections={h.sections} />
 		</>)}
 	</>}
 
 
-	{localTutors.length > 0 && <><h2 id="tutors">Move tutors</h2>{localTutors.map(t => <><h3><a href={moveUrl(moveById.get(t.move))}>{t.moveName}</a></h3><TutorDetails entries={[t]} /></>)}<p><a href={url('/tutors/')}>All tutors and eligibility lists →</a></p></>}
+	{localTutors.length > 0 && <><h2 id="tutors">Tutores de golpes</h2>{localTutors.map(t => <><h3><a href={moveUrl(moveById.get(t.move))}>{t.moveName}</a></h3><TutorDetails entries={[t]} /></>)}<p><a href={url('/tutors/')}>Todos os tutores e listas de compatibilidade →</a></p></>}
 	{a.calendar.length > 0 && <>
-		<h2 id="calendar">Calendar encounters</h2>
-		<p>These Pokémon appear on specific dates, only in the named part of this location. <a href={url('/calendar/')}>Full calendar and caveats</a>.</p>
+		<h2 id="calendar">Encontros de calendário</h2>
+		<p>Estes Pokémon aparecem em datas específicas, apenas na parte indicada deste local. <a href={url('/calendar/')}>Calendário completo e ressalvas</a>.</p>
 		<CalendarEncounters entries={a.calendar} />
 	</>}
 
 	{(a.statics.length > 0 || a.trades.length > 0) && <>
-		<h2 id="special">Gifts, trades and scripted encounters</h2>
+		<h2 id="special">Presentes, trocas e encontros fixos</h2>
 		<ul>
-			{a.statics.map((s) => <li>{({ gift: 'Gift', egg: 'Gift Egg', static: 'Scripted wild battle' } as Record<string, string>)[s.kind] ?? s.kind}: <Mon id={s.id} name={s.name} />{s.level ? ` (Lv. ${s.level})` : ''} — {s.place}{s.conditions.length > 0 && <p>{s.conditions.join(' ')}</p>}{questLinks(s.quests).map((q, i) => <>{i === 0 ? 'See ' : ', '}<a href={q.href}>{q.title}</a></>)}</li>)}
-			{a.trades.map((t) => <li>{t.label || (t.loan ? 'Temporary loan' : 'Trade')}: {!t.loan && <><Mon id={t.give} name={t.giveName} /> for </>}<Mon id={t.get} name={t.getName} />{t.level ? ` (Lv. ${t.level})` : ''}{t.nickname ? ` ("${t.nickname}")` : ''}{t.conditions.length > 0 && <p>{t.conditions.join(' ')}</p>}</li>)}
+			{a.statics.map((s) => <li>{({ gift: 'Presente', egg: 'Ovo de presente', static: 'Batalha selvagem fixa' } as Record<string, string>)[s.kind] ?? s.kind}: <Mon id={s.id} name={s.name} />{s.level ? ` (Nv. ${s.level})` : ''} — {s.place}{s.conditions.length > 0 && <p>{s.conditions.join(' ')}</p>}{questLinks(s.quests).map((q, i) => <>{i === 0 ? 'Veja ' : ', '}<a href={q.href}>{q.title}</a></>)}</li>)}
+			{a.trades.map((t) => <li>{t.label || (t.loan ? 'Empréstimo temporário' : 'Troca')}: {!t.loan && <><Mon id={t.give} name={t.giveName} /> por </>}<Mon id={t.get} name={t.getName} />{t.level ? ` (Nv. ${t.level})` : ''}{t.nickname ? ` ("${t.nickname}")` : ''}{t.conditions.length > 0 && <p>{t.conditions.join(' ')}</p>}</li>)}
 		</ul>
-		<p class="small muted">Some of these depend on your starter, story progress or a choice.{quests.length > 0 && ' See the quests above.'}</p>
+		<p class="small muted">Alguns destes dependem do seu inicial, do progresso da história ou de uma escolha.{quests.length > 0 && ' Veja as missões acima.'}</p>
 	</>}
 
 	{trainers.length > 0 && <>
-		<h2 id="trainers">Trainers</h2>
-		<p class="small">Click a trainer to see their team. Some battles only happen in certain story branches; check the conditions below.</p>
+		<h2 id="trainers">Treinadores</h2>
+		<p class="small">Clique em um treinador para ver a equipe. Algumas batalhas só acontecem em certos caminhos da história; confira as condições abaixo.</p>
 		{trainers.map((t) => <TrainerCard t={t} area={a.slug} />)}
 	</>}
 
 	{(a.items.length > 0 || a.gifts.length > 0) && <>
-		<h2 id="items">Items</h2>
+		<h2 id="items">Itens</h2>
 		{a.items.length > 0 && (
-			<table class="compact"><caption class="sr-only">Items found here</caption>
-				<thead><tr><th>Item</th><th>Qty</th><th>Kind</th><th>Where</th></tr></thead>
+			<table class="compact"><caption class="sr-only">Itens encontrados aqui</caption>
+				<thead><tr><th>Item</th><th>Qtd</th><th>Tipo</th><th>Onde</th></tr></thead>
 				<tbody>{a.items.map((i) => <tr><td><a href={iu(i.id)}>{i.name}</a></td><td>{i.qty}</td><td>{i.kind}</td><td>{i.map}{i.near ? <span class="small muted"> · {i.near}</span> : ''}</td></tr>)}</tbody>
 			</table>
 		)}
 		{gifts.length > 0 && <>
-			<h3>Gifts from people</h3>
-			<ul>{gifts.map((g) => <li><a href={iu(g.id)}>{g.name}</a>{g.qty > 1 ? ` ×${g.qty}` : ''}{questLinks(g.quests).map((q, i) => <>{i === 0 ? ' · see ' : ', '}<a href={q.href}>{q.title}</a></>)}</li>)}</ul>
-			<p class="small muted">Some gifts depend on a quest, a choice or the day of the week; a linked quest explains when.</p>
+			<h3>Presentes de NPCs</h3>
+			<ul>{gifts.map((g) => <li><a href={iu(g.id)}>{g.name}</a>{g.qty > 1 ? ` ×${g.qty}` : ''}{questLinks(g.quests).map((q, i) => <>{i === 0 ? ' · veja ' : ', '}<a href={q.href}>{q.title}</a></>)}</li>)}</ul>
+			<p class="small muted">Alguns presentes dependem de uma missão, uma escolha ou do dia da semana; uma missão vinculada explica quando.</p>
 		</>}
 		{prizes.length > 0 && <>
-			<h3>Prizes and menu choices</h3>
-			<p class="small muted">You get one of these at a time: from a prize draw, a menu, a vending machine or an exchange counter.</p>
-			<table class="compact"><caption class="sr-only">Prizes and menu choices</caption>
-				<thead><tr><th>Item</th><th>Qty</th><th>How</th></tr></thead>
+			<h3>Prêmios e escolhas de menu</h3>
+			<p class="small muted">Você recebe um destes por vez: em um sorteio, menu, máquina de venda automática ou balcão de trocas.</p>
+			<table class="compact"><caption class="sr-only">Prêmios e escolhas de menu</caption>
+				<thead><tr><th>Item</th><th>Qtd</th><th>Como</th></tr></thead>
 				<tbody>{prizes.map((g) => <tr><td><a href={iu(g.id)}>{g.name}</a></td><td>{g.qty}</td><td>{g.pay}</td></tr>)}</tbody>
 			</table>
 		</>}
 		{paid.length > 0 && <>
-			<h3>Bought or exchanged</h3>
-			<table class="compact"><caption class="sr-only">Bought or exchanged</caption>
-				<thead><tr><th>Item</th><th>Qty</th><th>Price</th></tr></thead>
+			<h3>Comprados ou trocados</h3>
+			<table class="compact"><caption class="sr-only">Comprados ou trocados</caption>
+				<thead><tr><th>Item</th><th>Qtd</th><th>Preço</th></tr></thead>
 				<tbody>{paid.map((g) => <tr><td><a href={iu(g.id)}>{g.name}</a></td><td>{g.qty}</td><td>{g.pay}</td></tr>)}</tbody>
 			</table>
 		</>}
 	</>}
 
 	{a.shops.length > 0 && <>
-		<h2 id="shops">Shops</h2>
+		<h2 id="shops">Lojas</h2>
 		{a.shops.map((s) => (
 			<details class="shop">
-				<summary>{s.room || 'Shop counter'} ({s.stock.length} items)</summary>
-				<table class="compact"><caption class="sr-only">{s.room || 'Shop counter'}</caption>
-					<thead><tr><th>Item</th><th>Price</th></tr></thead>
-					<tbody>{s.stock.map((i) => <tr><td><a href={iu(i.id)}>{i.name}</a></td><td>${i.price.toLocaleString('en-US')}</td></tr>)}</tbody>
+				<summary>{s.room || 'Balcão da loja'} ({s.stock.length} itens)</summary>
+				<table class="compact"><caption class="sr-only">{s.room || 'Balcão da loja'}</caption>
+					<thead><tr><th>Item</th><th>Preço</th></tr></thead>
+					<tbody>{s.stock.map((i) => <tr><td><a href={iu(i.id)}>{i.name}</a></td><td>${i.price.toLocaleString('pt-BR')}</td></tr>)}</tbody>
 				</table>
 			</details>
 		))}

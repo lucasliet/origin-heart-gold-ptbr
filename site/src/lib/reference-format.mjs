@@ -1,7 +1,26 @@
+const STAT_PT = {
+  Attack: 'Ataque',
+  Defense: 'Defesa',
+  Speed: 'Velocidade',
+  'Sp. Atk': 'Atq. Esp.',
+  'Sp. Def': 'Def. Esp.',
+  Accuracy: 'Precisão',
+  Evasion: 'Evasão',
+};
+
+const FIELD_PT = {
+  Type: 'Tipo',
+  Category: 'Categoria',
+  Power: 'Poder',
+  Accuracy: 'Precisão',
+  PP: 'PP',
+  Priority: 'Prioridade',
+};
+
 /** Explicitly empty configured payment lists are free; absent data remains unknown. */
 export function formatTutorCost(cost) {
-  if (Array.isArray(cost)) return cost.length ? cost.join(', ') : 'Free';
-  return cost == null ? 'Cost unknown' : String(cost);
+  if (Array.isArray(cost)) return cost.length ? cost.join(', ') : 'Grátis';
+  return cost == null ? 'Custo desconhecido' : String(cost);
 }
 
 /** Keep undecoded HP costs and disputed effects in source details, not as gameplay advice. */
@@ -10,42 +29,45 @@ export function playerMoveEffects(move) {
   return move.effectSummary.flatMap(({text}) => {
     if (text.includes('HP loss/cost field')) return [];
     return [text.replace(/^Configured /, '')
-      .replace(/^hits: (.+)\.$/, 'Hits $1 times.')
-      .replace(/^critical-hit stage: \+(.+)\.$/, (_, stage) => `Critical-hit rate: +${stage} ${Number(stage) === 1 ? 'stage' : 'stages'}.`)
-      .replace(/^healing: /, 'HP restored: ')
-      .replace(/^drain: /, 'HP drained: ')
-      .replace(/^recoil: /, 'Recoil: ')
-      .replace(/^(.+) change: ([+-]\d+) stage\(s\)(?:, (\d+)% chance)?\.$/, (_, stat, stages, chance) => `${stat} ${stages} ${Math.abs(Number(stages)) === 1 ? 'stage' : 'stages'}${chance ? `; ${chance}% chance` : ''}.`)];
+      .replace(/^hits: (.+)\.$/, 'Acerta $1 vezes.')
+      .replace(/^critical-hit stage: \+(.+)\.$/, (_, stage) => `Taxa de acerto crítico: +${stage} ${Number(stage) === 1 ? 'estágio' : 'estágios'}.`)
+      .replace(/^healing: /, 'PS restaurados: ')
+      .replace(/^drain: /, 'PS drenados: ')
+      .replace(/^recoil: /, 'Recuo: ')
+      .replace(/^(.+) change: ([+-]\d+) stage\(s\)(?:, (\d+)% chance)?\.$/, (_, stat, stages, chance) => {
+        const s = STAT_PT[stat] ?? stat;
+        return `${s} ${stages} ${Math.abs(Number(stages)) === 1 ? 'estágio' : 'estágios'}${chance ? `; ${chance}% de chance` : ''}.`;
+      })];
   });
 }
 
 /** Player wording of existing acquisition audits; originals remain in source panels. */
 export function playerItemCaveat(id, text) {
   const specific = {
-    15: 'Buy it in Saffron City or get the Route 16 gift. Regular Poké Marts do not sell it.',
-    32: 'Use the vending machines listed above; Azalea shops do not sell Lemonade.',
-    86: 'Look for hidden items or the Route 9 gift. The Azalea shop does not sell it.',
-    155: 'Costs $100 at New Bark Town, $80 at Goldenrod City or $20 at Viridian City.',
-    169: 'Get it from the Fuchsia shard exchange.', 170: 'Get it from the Fuchsia shard exchange.',
-    171: 'Win it from Battle Frontier Scratch-Off Cards.', 172: 'Get it from the Fuchsia shard exchange.',
-    173: 'Get it from the Fuchsia shard exchange.', 174: 'Win it from Battle Frontier Scratch-Off Cards.',
-    201: 'Buy it from the S.S. Anne vendor for $800.', 202: 'Buy it from the S.S. Anne vendor for $800.',
-    203: 'Steal it from the Team Rocket Grunt’s Pinsir on the S.S. Anne with Thief or Covet. Your Pokémon keeps holding the berry after battle.',
-    204: 'Steal it from Swimmer♂ Ned’s Empoleon on Route 21 with Thief or Covet. Your Pokémon keeps holding the berry after battle.',
-    205: 'No way to get it is known in v4.', 206: 'No way to get it is known in v4.',
-    209: 'Buy it from the Route 9 vendor for $1,500.', 210: 'Buy it from the Route 9 vendor for $1,500.',
-    242: 'Buy it in Goldenrod City or get it as a gift in the places listed above.',
-    286: 'No way to get it is known in v4.',
-    370: 'Get the gift in the Route 26 house.',
-    373: 'No way to get TM46 is known. Do not rely on the Six Island Meowth quest for it.',
-    429: 'The Ice Path recipe requires 10 Durin Berries, 5 Rare Candies, Sacred Ash, Fresh Water and $10,000.',
-    481: 'Get it through the Olivine City event.',
+    15: 'Compre em Saffron City ou obtenha como presente na Rota 16. Poké Marts comuns não vendem.',
+    32: 'Use as máquinas de venda listadas acima; as lojas de Azalea Town não vendem Lemonade.',
+    86: 'Procure em itens ocultos ou no presente da Rota 9. A loja de Azalea Town não vende.',
+    155: 'Custa $100 em New Bark Town, $80 em Goldenrod City ou $20 em Viridian City.',
+    169: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.', 170: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.',
+    171: 'Ganhe nos cartões Scratch-Off da Battle Frontier.', 172: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.',
+    173: 'Obtido na troca de fragmentos (Shards) em Fuchsia City.', 174: 'Ganhe nos cartões Scratch-Off da Battle Frontier.',
+    201: 'Compre com o vendedor do S.S. Anne por $800.', 202: 'Compre com o vendedor do S.S. Anne por $800.',
+    203: 'Roube do Pinsir do Recruta da Equipe Rocket no S.S. Anne usando Thief ou Covet. Seu Pokémon continua segurando a berry após a batalha.',
+    204: 'Roube do Empoleon do Nadador♂ Ned na Rota 21 usando Thief ou Covet. Seu Pokémon continua segurando a berry após a batalha.',
+    205: 'Nenhuma forma conhecida de obter na v4.', 206: 'Nenhuma forma conhecida de obter na v4.',
+    209: 'Compre com o vendedor da Rota 9 por $1.500.', 210: 'Compre com o vendedor da Rota 9 por $1.500.',
+    242: 'Compre em Goldenrod City ou obtenha como presente nos locais listados acima.',
+    286: 'Nenhuma forma conhecida de obter na v4.',
+    370: 'Receba como presente na casa da Rota 26.',
+    373: 'Nenhuma forma conhecida de obter o TM46. Não conte com a missão do Meowth na Six Island para isso.',
+    429: 'A receita do Ice Path exige 10 Durin Berries, 5 Rare Candies, Sacred Ash, Fresh Water e $10.000.',
+    481: 'Obtido através do evento de Olivine City.',
   };
   if (specific[id]) return specific[id];
-  if (text.startsWith('The author’s S rarity')) return 'Older availability notes overlook the shops or other sources listed above.';
-  return text.replace(/Configured sources/g, 'Sources').replace(/configured /g, '')
-    .replace(/The audited v4 sources/g, 'The v4 sources').replace(/the audited vendors/g, 'the vendors')
-    .replace(/the audited quest/g, 'the quest').replace(/ in the reachable scripts/g, '')
+  if (text.startsWith('The author’s S rarity')) return 'Notas antigas de disponibilidade ignoram as lojas ou outras fontes listadas acima.';
+  return text.replace(/Configured sources/g, 'Fontes').replace(/configured /g, '')
+    .replace(/The audited v4 sources/g, 'As fontes da v4').replace(/the audited vendors/g, 'os vendedores')
+    .replace(/the audited quest/g, 'a missão').replace(/ in the reachable scripts/g, '')
     .replace(/reachable v4/g, 'v4').replace(/reachable TM46/g, 'TM46').replace(/reachable /g, '')
     .replace(/, recorded separately under Sources/g, '').replace(/ \(D-\d+\)/g, '');
 }
@@ -53,19 +75,18 @@ export function playerItemCaveat(id, text) {
 /** Presentation only: original descriptions, test limits and provenance stay in normalized data. */
 export function playerMoveDescription(move) {
   const practical = {
-    55: 'Blasts the target with water. Does not burn the target.',
-    295: 'Attacks with a burst of light. Has a 30% chance to lower the target’s Sp. Def by one stage.',
-    307: 'Unleashes a blast of flame with a 10% chance to burn the target. Attack again on the next turn—no recharge needed.',
-    337: 'Slashes the target with huge, sharp claws.',
-    340: 'Attacks on the same turn, with a 30% chance to paralyze the target.',
-    344: 'Charges the target with electricity, with a 10% chance to paralyze it. No recoil when knocking out a wild Pokémon.',
-    461: 'Raises the user’s Sp. Atk and Speed by one stage. The user stays in battle without fainting.',
+    55: 'Dispara um jato de água no alvo. Não causa queimadura.',
+    295: 'Ataca com um clarão de luz. Tem 30% de chance de reduzir a Def. Esp. do alvo em um estágio.',
+    307: 'Lança uma explosão de chamas com 10% de chance de queimar o alvo. Ataca novamente no próximo turno sem precisar recarregar.',
+    337: 'Corta o alvo com garras enormes e afiadas.',
+    340: 'Ataca no mesmo turno, com 30% de chance de paralisar o alvo.',
+    344: 'Avança contra o alvo carregado de eletricidade, com 10% de chance de paralisia. Sem dano de recuo ao nocautear um Pokémon selvagem.',
+    461: 'Aumenta o Atq. Esp. e a Velocidade do usuário em um estágio. O usuário permanece em batalha sem desmaiar.',
   };
   return practical[move.id] ?? move.authorNotes.find(n => n.effectNote)?.effectNote ?? move.description?.text ?? '';
 }
 
 export function playerAbilityDescription(ability) {
-  // Water Veil's genuine disagreement is kept as a specific limitation, not resolved here.
   if (ability.id === 41) return ability.description?.text ?? '';
   return ability.authorNotes.find(n => n.effectNote)?.effectNote ?? ability.description?.text ?? '';
 }
@@ -76,9 +97,12 @@ export function playerMoveChanges(move) {
   if (!comparison) return [];
   const value = (field, text) => field === 'Accuracy' && text !== '—' ? `${text}%` : text;
   return [
-    ...comparison.fields.map(({field, before, after}) => before == null
-      ? `${field} changed to ${value(field, after)}.`
-      : `${field}: ${value(field, before)} → ${value(field, after)}.`),
+    ...comparison.fields.map(({field, before, after}) => {
+      const label = FIELD_PT[field] ?? field;
+      return before == null
+        ? `${label} alterado para ${value(field, after)}.`
+        : `${label}: ${value(field, before)} → ${value(field, after)}.`;
+    }),
     ...comparison.effects.map(({text}) => text),
   ];
 }
@@ -89,21 +113,20 @@ export function playerTutorAccess(tutor) {
 }
 
 export function playerItemDescription(item) {
-  return item.referenceNotes.find(n => n.effectNote)?.effectNote ?? item.effectText?.text ?? 'No effect description is available.';
+  return item.referenceNotes.find(n => n.effectNote)?.effectNote ?? item.effectText?.text ?? 'Nenhuma descrição de efeito disponível.';
 }
 
 export function playerNote(text) {
   if (!text) return '';
-  if (text.startsWith('Every wild Unown')) return 'Wild Unown always appear as the A form, so the other letters cannot be caught normally.';
-  if (text.startsWith("Lycanroc's form depends")) return 'Lycanroc’s form depends on when Rockruff evolves: Dusk Form at 17:00–19:59, Midnight Form at 20:00–03:59, otherwise Midday Form.';
+  if (text.startsWith('Every wild Unown') || text.startsWith('Unown selvagens sempre')) return 'Unown selvagens sempre aparecem na forma A, então as outras letras não podem ser capturadas normalmente.';
+  if (text.startsWith("Lycanroc's form depends") || text.startsWith('A forma de Lycanroc')) return 'A forma de Lycanroc depende do horário em que Rockruff evolui: Forma Dusk das 17:00 às 19:59, Forma Midnight das 20:00 às 03:59, e Forma Midday nos demais horários.';
   return text.replace(/ \(tested in an emulator[^)]*\)/gi, '')
     .replace(/; read from the game code; not tested in game/gi, '')
     .replace(/ Read from the game code; not tested in game\./gi, '')
     .replace(/ Tested in an emulator[^.]*\./gi, '');
 }
 
-/** The first sentence of a game text, for search descriptions. "Sp. Atk", "vs.", "S.S. Anne", "Lv." and the like don't end a
- * sentence. */
+/** The first sentence of a game text, for search descriptions. Abbreviations don't end a sentence. */
 export function firstSentence(text) {
-  return (text.match(/^.*?(?<!\b(?:Sp|Lv|Mt|Prof|Dr|Mr|Mrs|Ms|Lt|St|vs|approx|e\.g|i\.e|S\.S))[.!?](?=\s|$)/)?.[0] ?? text).trim();
+  return (text.match(/^.*?(?<!\b(?:Sp|Lv|Nv|Mt|Prof|Dr|Mr|Mrs|Ms|Lt|St|vs|approx|aprox|e\.g|i\.e|S\.S|Atq|Def|Vel|PS))[.!?](?=\s|$)/)?.[0] ?? text).trim();
 }

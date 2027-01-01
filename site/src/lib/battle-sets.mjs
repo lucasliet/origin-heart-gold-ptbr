@@ -257,7 +257,7 @@ function parseSpread(text, max, errors, label) {
   for (const part of text.split('/')) {
     const m = /^\s*(\d+)\s+(.+?)\s*$/.exec(part);
     const stat = m && STAT_BY_LABEL[normalizeName(m[2])];
-    if (!m || !stat || Number(m[1]) > max) { errors.push(`${label}: couldn’t read “${part.trim()}”.`); continue; }
+    if (!m || !stat || Number(m[1]) > max) { errors.push(`${label}: não foi possível ler “${part.trim()}”.`); continue; }
     out[stat] = Number(m[1]);
   }
   return out;
@@ -272,7 +272,7 @@ function parseSpread(text, max, errors, label) {
 export function importShowdown(dex, text, { canUse = () => true } = {}) {
   const errors = [], warnings = [], sets = [];
   const blocks = String(text ?? '').replace(/\r/g, '').split(/\n\s*\n/).map(block => block.trim()).filter(Boolean);
-  if (!blocks.length) errors.push('Paste a set in Showdown format first.');
+  if (!blocks.length) errors.push('Cole primeiro um set no formato Showdown.');
   for (const block of blocks) {
     const lines = block.split('\n').map(line => line.trim()).filter(Boolean);
     let head = lines[0];
@@ -284,12 +284,12 @@ export function importShowdown(dex, text, { canUse = () => true } = {}) {
     const speciesName = nick ? nick[2] : head;
     const ids = dex.speciesByName.get(normalizeName(speciesName)) ?? [];
     const speciesId = ids.find(canUse) ?? ids[0];
-    if (!speciesId) { errors.push(`Unknown Pokémon “${speciesName}”. Use the name shown in this guide’s Pokédex.`); continue; }
+    if (!speciesId) { errors.push(`Pokémon desconhecido: “${speciesName}”. Use o nome mostrado na Pokédex deste guia.`); continue; }
     const name = dex.species.get(speciesId).name;
     const set = {};
     if (itemName) {
       const item = dex.itemByName.get(normalizeName(itemName));
-      if (item) set.item = item; else errors.push(`${name}: unknown item “${itemName}”.`);
+      if (item) set.item = item; else errors.push(`${name}: item desconhecido “${itemName}”.`);
     }
     const moves = [];
     for (const line of lines.slice(1)) {
@@ -297,35 +297,35 @@ export function importShowdown(dex, text, { canUse = () => true } = {}) {
       if ((m = /^Ability:\s*(.+)$/i.exec(line))) {
         const ability = dex.abilityByName.get(normalizeName(m[1]));
         const mon = dex.species.get(speciesId);
-        if (!ability) errors.push(`${name}: unknown Ability “${m[1]}”.`);
-        else if (![...mon.abilityIds, mon.hiddenAbilityId].includes(ability)) errors.push(`${name} can’t have the Ability ${dex.abilities.get(ability).name} in this game.`);
+        if (!ability) errors.push(`${name}: habilidade desconhecida “${m[1]}”.`);
+        else if (![...mon.abilityIds, mon.hiddenAbilityId].includes(ability)) errors.push(`${name} não pode ter a habilidade ${dex.abilities.get(ability).name} neste jogo.`);
         else set.ability = ability;
       } else if ((m = /^Level:\s*(\d+)$/i.exec(line))) {
         const level = Number(m[1]);
-        if (level >= 1 && level <= 100) set.level = level; else errors.push(`${name}: level must be 1–100.`);
+        if (level >= 1 && level <= 100) set.level = level; else errors.push(`${name}: o nível deve estar entre 1 e 100.`);
       } else if ((m = /^EVs:\s*(.+)$/i.exec(line))) {
-        set.evs = parseSpread(m[1], 255, errors, `${name} EVs`);
+        set.evs = parseSpread(m[1], 255, errors, `EVs de ${name}`);
         const total = Object.values(set.evs).reduce((sum, v) => sum + v, 0);
-        if (total > EV_TOTAL) errors.push(`${name}: EVs add up to ${total}; the most a Pokémon can have is ${EV_TOTAL}.`);
+        if (total > EV_TOTAL) errors.push(`${name}: os EVs somam ${total}; o máximo permitido por Pokémon é ${EV_TOTAL}.`);
       }
-      else if ((m = /^IVs:\s*(.+)$/i.exec(line))) set.ivs = parseSpread(m[1], 31, errors, `${name} IVs`);
+      else if ((m = /^IVs:\s*(.+)$/i.exec(line))) set.ivs = parseSpread(m[1], 31, errors, `IVs de ${name}`);
       else if ((m = /^(\w+)\s+Nature$/i.exec(line))) {
         const nature = NATURE_NAMES.find(n => n.toLowerCase() === m[1].toLowerCase());
-        if (nature) set.nature = nature; else errors.push(`${name}: unknown nature “${m[1]}”.`);
+        if (nature) set.nature = nature; else errors.push(`${name}: Nature desconhecida “${m[1]}”.`);
       } else if ((m = /^[-~]\s*(.+)$/.exec(line))) {
         const moveName = m[1].replace(/\s*\[.*\]\s*$/, '').replace(/^Hidden Power\s+\w+$/i, 'Hidden Power');
         const move = dex.moveByName.get(normalizeName(moveName));
         if (move && moveName === 'Hidden Power' && moveName !== m[1].trim()) {
-          warnings.push(`${name}: Hidden Power’s type comes from the IVs, so “${m[1].trim()}” is read as plain Hidden Power. Set the IVs to choose its type.`);
+          warnings.push(`${name}: o tipo de Hidden Power vem dos IVs, então “${m[1].trim()}” foi lido como Hidden Power comum. Ajuste os IVs para escolher o tipo.`);
         }
-        if (!move) { errors.push(`${name}: unknown move “${m[1]}”.`); continue; }
-        if (moves.length === 4) { errors.push(`${name}: more than four moves.`); continue; }
+        if (!move) { errors.push(`${name}: golpe desconhecido “${m[1]}”.`); continue; }
+        if (moves.length === 4) { errors.push(`${name}: mais de quatro golpes.`); continue; }
         if (!moves.includes(move)) moves.push(move);
         const learnable = learnableMoves(dex, speciesId);
-        if (learnable.length && !learnable.includes(move)) warnings.push(`${name} can’t learn ${dex.moves.get(move).name} in this game; kept for the calculation.`);
+        if (learnable.length && !learnable.includes(move)) warnings.push(`${name} não aprende ${dex.moves.get(move).name} neste jogo; mantido apenas para o cálculo.`);
       } else if (/^(Shiny|Happiness|Tera Type|Gigantamax|Dynamax Level|Hidden Power|Pokeball|Gender):/i.test(line)) {
-        warnings.push(`${name}: “${line}” is not used here.`);
-      } else errors.push(`${name}: couldn’t read “${line}”.`);
+        warnings.push(`${name}: “${line}” não é usado aqui.`);
+      } else errors.push(`${name}: não foi possível ler “${line}”.`);
     }
     if (moves.length) set.moves = moves;
     sets.push({ speciesId, name, set: compactSet(dex, speciesId, set) ?? {} });

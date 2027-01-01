@@ -1,70 +1,70 @@
 ---
-title: Overworld abilities
-description: Which abilities do something outside battle in Origin HeartGold v4.0.3 (encounter rates, levels, natures, genders, held items, egg hatching, Pickup and more), read from the game's own code.
+title: Habilidades no mapa
+description: Quais habilidades têm efeito fora de batalha em Origin HeartGold v4.0.3 (taxas de encontro, níveis, natures, gêneros, itens segurados, chocagem de ovos, Pickup e mais), lido direto do código do jogo.
 ---
 
-Some abilities matter before a battle starts: they change which wild Pokémon you meet, how often you meet them, how fast Eggs hatch and what you find afterwards. This page lists every one found in the game's code, with the numbers the **Origin HeartGold v4.0.3** hack really uses. Several differ from the original HeartGold, so older guides will be wrong.
+Algumas habilidades fazem efeito antes de a batalha começar: mudam quais Pokémon selvagens você encontra, com que frequência aparecem, quão rápido Ovos chocam e o que você encontra depois. Esta página lista todas as encontradas no código do jogo, com os números que **Origin HeartGold v4.0.3** realmente usa. Vários diferem do HeartGold original, então guias antigos podem estar errados.
 
-## How the rules work
+## Como as regras funcionam
 
-- **Lead means the first Pokémon in your party.** Only that slot counts, even if it has fainted. If the first slot holds an Egg, no lead ability works at all. Hidden Abilities count like any other.
-- **Whole-party abilities** are the exception: Flame Body, Magma Armor and Pickup look at everyone in your party.
-- Lead abilities also apply to scripted wild battles, not only to grass, caves and water.
-- Percentages are the game's own rolls. They are chances per encounter, not guarantees.
+- **Líder significa o primeiro Pokémon da sua equipe.** Apenas esse espaço conta, mesmo se estiver desmaiado. Se o primeiro espaço tiver um Ovo, nenhuma habilidade de líder funciona. Hidden Abilities contam como qualquer outra.
+- **Habilidades de equipe inteira** são exceção: Flame Body, Magma Armor e Pickup olham para todos da sua equipe.
+- Habilidades de líder também valem para encontros selvagens roteirizados, não só grama, cavernas e água.
+- As porcentagens são rolagens internas do jogo: chances por encontro, não garantias.
 
-## Which wild Pokémon you meet
+## Quais Pokémon selvagens você encontra
 
-| Ability | Needs | Effect |
+| Habilidade | Exige | Efeito |
 |---|---|---|
-| [Synchronize](../abilities/synchronize/) | Lead | The wild Pokémon **always** has the lead's Nature. In the original game this was only 50%. |
-| [Cute Charm](../abilities/cute-charm/) | Lead | 2 in 3 chance the wild Pokémon is the opposite gender of the lead. Species that are always one gender or genderless are not affected. |
-| [Static](../abilities/static/) | Lead | 1 in 3 chance the encounter is picked only from the **Electric**-type Pokémon of that area, if there are any. |
-| [Magnet Pull](../abilities/magnet-pull/) | Lead | The same, for **Steel** types. |
-| [Flash Fire](../abilities/flash-fire/) | Lead | The same, for **Fire** types. New in this hack. |
-| [Storm Drain](../abilities/storm-drain/) | Lead | The same, for **Water** types. New in this hack. |
-| [Harvest](../abilities/harvest/) | Lead | The same, for **Grass** types. New in this hack. |
-| [Lightning Rod](../abilities/lightning-rod/) | Lead | Forces an Electric type, but only when the game is choosing which of the visible overworld Pokémon to spawn. |
-| [Compound Eyes](../abilities/compound-eyes/) | Lead | Wild Pokémon hold items more often: no item 20% (instead of 45%), common item 60% (50%), rare item 20% (5%). |
+| [Synchronize](../abilities/synchronize/) | Líder | O Pokémon selvagem **sempre** terá a Nature do líder. No jogo original era apenas 50%. |
+| [Cute Charm](../abilities/cute-charm/) | Líder | Chance de 2 em 3 de o Pokémon selvagem ser do sexo oposto ao do líder. Espécies de sexo fixo ou sem gênero não são afetadas. |
+| [Static](../abilities/static/) | Líder | Chance de 1 em 3 de o encontro ser sorteado apenas entre os Pokémon do tipo **Elétrico** daquela área, se houver algum. |
+| [Magnet Pull](../abilities/magnet-pull/) | Líder | O mesmo, para o tipo **Aço**. |
+| [Flash Fire](../abilities/flash-fire/) | Líder | O mesmo, para o tipo **Fogo**. Novidade desta hack. |
+| [Storm Drain](../abilities/storm-drain/) | Líder | O mesmo, para o tipo **Água**. Novidade desta hack. |
+| [Harvest](../abilities/harvest/) | Líder | O mesmo, para o tipo **Planta**. Novidade desta hack. |
+| [Lightning Rod](../abilities/lightning-rod/) | Líder | Força o tipo Elétrico, mas apenas quando o jogo escolhe qual Pokémon visível no mapa irá surgir. |
+| [Compound Eyes](../abilities/compound-eyes/) | Líder | Pokémon selvagens seguram itens com mais frequência: sem item 20% (em vez de 45%), item comum 60% (50%), item raro 20% (5%). |
 
-In testing, a Static lead in grass with Electric Pokémon among the slots (about 1 in 10 normally) gave an Electric encounter roughly 4 times in 10.
+Nos testes, liderar com Static na grama em área com Pokémon Elétricos (cerca de 1 em 10 normalmente) trouxe um encontro Elétrico aproximadamente 4 vezes em 10.
 
-### Wild levels
+### Níveis selvagens
 
-| Ability | Needs | Effect |
+| Habilidade | Exige | Efeito |
 |---|---|---|
-| [Hustle](../abilities/hustle/), [Pressure](../abilities/pressure/), [Vital Spirit](../abilities/vital-spirit/) | Lead | 1 in 2 chance the wild Pokémon is at the **highest level its slot allows**. In grass there is also a 1 in 2 chance of choosing the highest-level slot of the same species. |
-| [Intimidate](../abilities/intimidate/), [Keen Eye](../abilities/keen-eye/) | Lead | 1 in 2 chance a wild encounter is cancelled when the wild Pokémon would be **5 or more levels below** your lead. Needs a lead above Lv. 5. |
+| [Hustle](../abilities/hustle/), [Pressure](../abilities/pressure/), [Vital Spirit](../abilities/vital-spirit/) | Líder | Chance de 1 em 2 de o Pokémon selvagem vir no **nível mais alto permitido pelo slot**. Na grama há também 1 em 2 de escolher o slot de nível mais alto da mesma espécie. |
+| [Intimidate](../abilities/intimidate/), [Keen Eye](../abilities/keen-eye/) | Líder | Chance de 1 em 2 de cancelar o encontro selvagem quando o Pokémon seria **5 ou mais níveis abaixo** do seu líder. Exige líder acima do Nv. 5. |
 
-## How often you meet them
+## Com que frequência aparecem
 
-| Ability | Needs | Effect |
+| Habilidade | Exige | Efeito |
 |---|---|---|
-| [Illuminate](../abilities/illuminate/), [No Guard](../abilities/no-guard/), [Arena Trap](../abilities/arena-trap/) | Lead | Encounter rate **doubled**. |
-| [Stench](../abilities/stench/), [White Smoke](../abilities/white-smoke/), [Quick Feet](../abilities/quick-feet/) | Lead | Encounter rate **halved**. |
-| [Snow Cloak](../abilities/snow-cloak/) | Lead | Encounter rate halved in snow. The only places with snow are the Mt. Silver summit and one snowfield, and neither has wild Pokémon, so this does nothing in practice. |
+| [Illuminate](../abilities/illuminate/), [No Guard](../abilities/no-guard/), [Arena Trap](../abilities/arena-trap/) | Líder | Taxa de encontros **dobrada**. |
+| [Stench](../abilities/stench/), [White Smoke](../abilities/white-smoke/), [Quick Feet](../abilities/quick-feet/) | Líder | Taxa de encontros **reduzida à metade**. |
+| [Snow Cloak](../abilities/snow-cloak/) | Líder | Taxa de encontros pela metade na neve. Os únicos lugares com neve são o cume de Mt. Silver e um campo nevado, e nenhum tem encontros selvagens, então na prática não faz nada. |
 
-## Eggs and items
+## Ovos e itens
 
-| Ability | Needs | Effect |
+| Habilidade | Exige | Efeito |
 |---|---|---|
-| [Flame Body](../abilities/flame-body/), [Magma Armor](../abilities/magma-armor/) | Anyone in the party | Each Egg step check removes **8** hatch cycles instead of 1: Eggs hatch about eight times faster. Several of these Pokémon do not stack. In the original game the effect was only 2×. |
-| [Pickup](../abilities/pickup/) | Anyone in the party | After a battle, 10% chance per Pokémon to find an item, sent straight to the Bag. See the [Pickup chart](../mechanics/#pickup). Eggs do nothing. |
-| [Honey Gather](../abilities/honey-gather/) | — | **Does nothing** in the original hack: it never gives Honey. A repair exists but is not part of the standard patch. |
+| [Flame Body](../abilities/flame-body/), [Magma Armor](../abilities/magma-armor/) | Qualquer membro da equipe | Cada checagem de passos de Ovo remove **8** ciclos de chocagem em vez de 1: Ovos chocam cerca de oito vezes mais rápido. Múltiplos Pokémon não acumulam. No jogo original era apenas 2x. |
+| [Pickup](../abilities/pickup/) | Qualquer membro da equipe | Após batalha, 10% de chance por Pokémon de encontrar um item, enviado direto para a Mochila. Veja a [tabela de Pickup](../mechanics/#pickup). Ovos não ativam. |
+| [Honey Gather](../abilities/honey-gather/) | - | **Não faz nada** na hack original: nunca gera Honey. Existe correção técnica, mas não faz parte do patch padrão. |
 
-## Fishing and Rock Smash
+## Pesca e Rock Smash
 
-| Ability | Needs | Effect |
+| Habilidade | Exige | Efeito |
 |---|---|---|
-| [Sticky Hold](../abilities/sticky-hold/), [Suction Cups](../abilities/suction-cups/) | Lead | The bite chance when fishing is **doubled** (read from the game's code; not tested in game). |
-| [Suction Cups](../abilities/suction-cups/), [Magnet Pull](../abilities/magnet-pull/), [Keen Eye](../abilities/keen-eye/) | Lead | +5 percentage points to the chance that smashing a rock turns up an item (only on the maps where rocks can hold items). |
-| [Serene Grace](../abilities/serene-grace/), [Super Luck](../abilities/super-luck/) | Lead | Rock Smash items shift towards the rarer ones. |
+| [Sticky Hold](../abilities/sticky-hold/), [Suction Cups](../abilities/suction-cups/) | Líder | A chance de fisgar na pesca é **dobrada** (lido do código do jogo; não testado jogando). |
+| [Suction Cups](../abilities/suction-cups/), [Magnet Pull](../abilities/magnet-pull/), [Keen Eye](../abilities/keen-eye/) | Líder | +5 pontos percentuais na chance de quebrar uma pedra revelar um item (apenas nos mapas onde pedras dão itens). |
+| [Serene Grace](../abilities/serene-grace/), [Super Luck](../abilities/super-luck/) | Líder | Itens de Rock Smash tendem mais aos mais raros. |
 
-## Abilities with no overworld effect found
+## Habilidades sem efeito encontrado fora de batalha
 
-Run Away and Sand Veil do nothing outside battle in this hack. This is the result of searching the game's code for every place an ability is read, not a proof, so a rare exception could be missing.
+Run Away e Sand Veil não fazem nada fora de batalha nesta hack, segundo busca completa pelas referências a habilidades no código do jogo.
 
-## Known problem: surfing with a Harvest lead
+## Problema conhecido: usar Surf liderando com Harvest
 
-In testing on the original Chinese hack, surfing with a **Harvest** lead sometimes started a battle against a broken Pokémon: a wrong species at Lv. 1, or one with no name. This happened in about a third of surf encounters in the test setup. The game scans 12 slots while a water table only fills 5, so leftover data can be picked. Nothing froze in the short tests. Until this is fixed, avoid Harvest as the lead on water. In the same test Static, Magnet Pull and Flash Fire did nothing odd. Storm Drain produced no broken Pokémon, but by the same slot logic it probably makes the rare water Pokémon of that spot much more common (not tested on an all-water spot).
+Em testes na hack chinesa original, usar Surf com **Harvest** na liderança às vezes iniciou uma batalha contra um Pokémon quebrado: espécie errada no Nv. 1 ou sem nome. Isso aconteceu em cerca de um terço dos encontros de Surf no teste. O jogo varre 12 slots enquanto tabelas de água preenchem apenas 5, podendo ler dados residuais. Até haver correção padrão, evite Harvest como líder na água. No mesmo teste, Static, Magnet Pull e Flash Fire não causaram anomalias. Storm Drain não gerou Pokémon quebrados, mas pela mesma lógica de slots provavelmente torna o Pokémon raro da água muito mais frequente.
 
-<small>Everything above except the notes marked "not tested" was confirmed in the emulator against the untouched Chinese hack. This page was last checked against v4.0.3.</small>
+<small>Tudo acima, exceto notas marcadas como "não testado", foi confirmado em emulador contra a hack chinesa intacta. Página conferida por último contra a v4.0.3.</small>

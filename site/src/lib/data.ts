@@ -210,11 +210,43 @@ export const moveUrl = (m: Move | undefined) => (m ? url(`/moves/${m.slug}/`) : 
 export const itemUrl = (i: Item | undefined) => (i ? url(`/items/${i.slug}/`) : undefined);
 export const areaUrl = (slug: string | null) => (slug && areaBySlug.has(slug) ? url(`/locations/${slug}/`) : undefined);
 
-export const STAT_NAMES = ['HP', 'Attack', 'Defense', 'Sp. Atk', 'Sp. Def', 'Speed'];
+export const STAT_NAMES = ['PS', 'Ataque', 'Defesa', 'Atq. Esp.', 'Def. Esp.', 'Velocidade'];
 export const REGIONS = ['kanto', 'johto', 'sevii', 'other'];
 
+export const TYPE_PT: Record<string, string> = {
+	Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra',
+	Rock: 'Pedra', Bug: 'Inseto', Ghost: 'Fantasma', Steel: 'Aço', Fire: 'Fogo',
+	Water: 'Água', Grass: 'Planta', Electric: 'Elétrico', Psychic: 'Psíquico', Ice: 'Gelo',
+	Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada',
+};
+export const CAT_PT: Record<string, string> = {
+	Physical: 'Físico', Special: 'Especial', Status: 'Status',
+};
+export const POCKET_PT: Record<string, string> = {
+	Items: 'Itens', Medicine: 'Remédios', 'Poké Balls': 'Pokébolas',
+	'TMs & HMs': 'TMs e HMs', Berries: 'Berries', Mail: 'Cartas',
+	'Battle Items': 'Itens de Batalha', 'Key Items': 'Itens-Chave',
+	items: 'Itens', medicine: 'Remédios', balls: 'Pokébolas',
+	tmHm: 'TMs e HMs', berries: 'Berries', mail: 'Cartas',
+	battle: 'Itens de Batalha', keyItems: 'Itens-Chave',
+};
+export const NATURE_PT: Record<string, string> = {
+	Hardy: 'Robusta', Lonely: 'Solitária', Brave: 'Brava', Adamant: 'Firme', Naughty: 'Travessa',
+	Bold: 'Ousada', Docile: 'Dócil', Relaxed: 'Tranquila', Impish: 'Arteira', Lax: 'Desleixada',
+	Timid: 'Tímida', Hasty: 'Apressada', Serious: 'Séria', Jolly: 'Alegre', Naive: 'Ingênua',
+	Modest: 'Modesta', Mild: 'Branda', Quiet: 'Quieta', Bashful: 'Acanhada', Rash: 'Imprudente',
+	Calm: 'Calma', Gentle: 'Gentil', Sassy: 'Atrevida', Careful: 'Cuidadosa', Quirky: 'Excêntrica',
+};
+export const typeLabel = (t: string) => TYPE_PT[t] ?? t;
+export const catLabel = (c: string) => CAT_PT[c] ?? c;
+export const pocketLabel = (p: string) => POCKET_PT[p] ?? p;
+export const natureLabel = (n: string) => NATURE_PT[n] ?? n;
+export function areaLabel(name: string) {
+	return name.replace(/^Route (\d+)\b/, 'Rota $1');
+}
+
 export function regionLabel(r: string) {
-	return ({ kanto: 'Kanto', johto: 'Johto', sevii: 'Sevii Islands and Alto Mare' } as Record<string, string>)[r] || 'Other places';
+	return ({ kanto: 'Kanto', johto: 'Johto', sevii: 'Ilhas Sevii e Alto Mare' } as Record<string, string>)[r] || 'Outros locais';
 }
 
 /** Trainers worth a heading of their own (Gym Leaders, rivals, Elite Four...). */
@@ -233,7 +265,7 @@ export function availabilityToken(s: Species) {
   return s.unavailableReason ? 'unavailable' : hasDocumentedSource(s) ? 'documented' : s.battleOnly ? 'battle' : 'unknown';
 }
 export function availabilityLabel(s: Species) {
-  return ({ unavailable: 'NOT AVAILABLE IN GAME', documented: 'Where to get it', battle: 'Battle only', unknown: 'No known way to get it' })[availabilityToken(s)];
+  return ({ unavailable: 'INDISPONÍVEL NO JOGO', documented: 'Onde capturar', battle: 'Apenas em batalha', unknown: 'Sem forma conhecida de obter' })[availabilityToken(s)];
 }
 export function abilityAlias(a: Ability) {
   return a.unnamed ? a.authorNotes.find(n => n.sourceAlias)?.sourceAlias : undefined;

@@ -1,32 +1,29 @@
 ---
-title: Report a problem or contribute
-description: How to report a mistake, send a screenshot or suggest a fix for the guide.
+title: Reportar problema ou contribuir
+description: Como relatar um erro de tradução, enviar uma captura de tela ou sugerir correções para o guia.
 ---
 
-This guide is maintained in the open on [GitHub](https://github.com/originheartgold/origin-heart-gold-EN-translation), and players meet on the official [Discord](https://discord.gg/sQY2udrQS). You don't need to know any code to help.
+Esta tradução PT-BR é mantida abertamente no [GitHub](https://github.com/lucasliet/origin-heart-gold-ptbr), e os jogadores do projeto base também se reúnem no [Discord oficial](https://discord.gg/sQY2udrQS). Você não precisa saber programar para ajudar.
 
-## Found a mistake?
+## Encontrou algum erro?
 
-Guide and reference pages have these links at the bottom:
+As páginas do guia e de referência trazem estes links no rodapé:
 
-- **Report a problem with this page** opens a short form. Say what you expected and what happened in game.
-- **Send a screenshot** opens a form where you can drag and drop screenshots, for example of a place the guide describes badly.
-- **Suggest an edit** (quest guide pages only) opens the page's text on GitHub. Change it and submit your change for review.
+- **Reportar um problema nesta página** abre um formulário curto no GitHub. Descreva o que esperava e o que aconteceu no jogo.
+- **Enviar captura de tela** abre um formulário onde você pode anexar prints, por exemplo de um texto cortado na caixa de diálogo ou um local descrito de forma confusa.
+- **Sugerir edição** (apenas nas páginas do guia de missões) abre o arquivo de texto no GitHub. Edite e envie sua sugestão para revisão.
 
-Each quest on the quest guide pages also has its own **Report a problem with this quest** link, next to its **Done** tick box.
+Cada missão nas páginas do guia também possui seu próprio link **Reportar problema nesta missão**, ao lado da caixa **Concluída**.
 
-All of these go through GitHub, so you need a free GitHub account. No account? Tell us on the official [Discord](https://discord.gg/sQY2udrQS) instead. If you suggest guide text, you agree that we may
-publish it under the guide's [licence](../about/#licence).
+Todos esses links usam o GitHub, então é preciso ter uma conta gratuita lá.
 
-## What helps most
+## O que mais ajuda
 
-- **Confirming steps marked "not confirmed in game".** Most entries were read from the game's data and never played through.
-  If you did it, tell us whether it worked.
-- **Clearer directions.** "Three steps right of the Pokémon Center" beats any coordinate. If you got lost following a quest, tell us where.
-- **Source conflicts.** Include the page and what you expected to happen. [Reference sources](../reference-sources/) explains the comparison limits.
-- **Screenshots** of hard-to-find spots, puzzles and menus.
+- **Confirmar passos marcados como "não confirmado no jogo".** Muitas entradas foram lidas diretamente dos dados do jogo e ainda não foram jogadas na prática. Se você testou, conte se funcionou.
+- **Direções mais claras.** "Três passos à direita do Pokémon Center" ajuda muito mais do que coordenadas. Se se perdeu seguindo uma missão, diga onde.
+- **Conflitos entre fontes.** Informe a página e o que esperava acontecer. [Fontes de referência](../reference-sources/) explica os limites da comparação.
+- **Capturas de tela** de erros de texto em português, locais escondidos, quebra-cabeças e menus.
 
-## How the site is made
+## Como o site é feito
 
-The quest guide is written by hand. The Pokédex, locations, items, moves, abilities, TMs/HMs, trainers and move tutor pages are produced automatically
-from configured game data, translated text and attributed source notes, so they can't be edited directly. Report the problem on the page and we'll fix it at the source.
+O guia de missões é editado manualmente. As páginas de Pokédex, locais, itens, golpes, habilidades, TMs/HMs, treinadores e tutores são geradas automaticamente a partir dos dados configurados do jogo, dos textos traduzidos e das notas de fontes atribuídas. Reporte qualquer problema pela página para corrigirmos na fonte.

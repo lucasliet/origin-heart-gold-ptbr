@@ -55,7 +55,7 @@ A tradução foi testada em [melonDS](https://melonds.kuribo64.net/) e DeSmuME. 
 
 ### Posso jogar em um DS, DSi ou 3DS real?
 
-Sim, a partir da rc6, embora os testes em hardware real ainda sejam limitados. A hack chinesa original possui travas anti-pirataria que fazem o jogo congelar depois de um tempo ao rodar em flashcart ou loader em console real (frequentemente ao abrir um menu ou iniciar batalha), mesmo quando inicia normalmente. O patch já desativa essas verificações. Em emuladores nada muda.
+Sim, embora os testes em hardware real ainda sejam limitados. A hack chinesa original possui travas anti-pirataria que fazem o jogo congelar depois de um tempo ao rodar em flashcart ou loader em console real (frequentemente ao abrir um menu ou iniciar batalha), mesmo quando inicia normalmente. O patch já desativa essas verificações. Em emuladores nada muda.
 
 - **3DS e 2DS com TWiLight Menu++:** atualize o TWiLight Menu++ e o nds-bootstrap para as versões mais recentes. Selecione o jogo, aperte **Y** para abrir as configurações por jogo e defina **Run in: DSi mode** e **VRAM: DSi**.
 - **DSi com TWiLight Menu++, DSPico e flashcarts de DS/DS Lite (R4 com Wood R4, YSMenu, AKAIO…):** se testar, compartilhe os resultados.
@@ -82,7 +82,7 @@ Novas versões da tradução não mudam o formato do save, então o seu save con
 
 ### O jogo fecha após o Gyarados da Misty, ao abrir a Mochila ou o resumo de um Pokémon, ou no Move Reminder
 
-Você está em uma versão antiga do patch base (anterior à rc4). Os travamentos após falas grandes como a da Misty e nas telas da Mochila e de resumo já foram corrigidos. Atualize conforme o passo acima mantendo seu save.
+Você provavelmente está em um patch antigo, em inglês. Os travamentos após falas grandes como a da Misty e nas telas da Mochila e de resumo não acontecem no patch PT-BR. Atualize conforme o passo acima mantendo seu save.
 
 ### Existem vários patches por aí. Qual é este?
 
@@ -110,7 +110,7 @@ Não. Na hack original estes golpes mais novos não possuem efeito sonoro: Elect
 
 ### Posso desligar a EXP compartilhada ou ativar um limite de nível?
 
-Sim, a partir da rc7. A hack original não tem essas opções: toda a equipe divide EXP e EVs automaticamente ([detalhes](../mechanics/#compartilhamento-automático-de-exp-e-evs)). O patch adiciona três opções na segunda página de Opções: **SHARE** (coloque em OFF para que Pokémon no banco não ganhem EXP nem EVs, exceto quem segurar Exp. Share), **CAP** (limite de nível) e **ITEMS** (DEFAULT ou ALL), que controla quais remédios podem ser usados da Mochila em batalhas contra Treinadores. O limite acompanha seu avanço nos Ginásios; veja [Configurações de dificuldade](../difficulty/).
+Sim. A hack original não tem essas opções: toda a equipe divide EXP e EVs automaticamente ([detalhes](../mechanics/#compartilhamento-automático-de-exp-e-evs)). O patch adiciona três opções na segunda página de Opções: **SHARE** (coloque em OFF para que Pokémon no banco não ganhem EXP nem EVs, exceto quem segurar Exp. Share), **CAP** (limite de nível) e **ITEMS** (DEFAULT ou ALL), que controla quais remédios podem ser usados da Mochila em batalhas contra Treinadores. O limite acompanha seu avanço nos Ginásios; veja [Configurações de dificuldade](../difficulty/).
 
 ## Treinando seus Pokémon
 
@@ -149,11 +149,11 @@ Capturas selvagens não perguntam por apelido nesta hack (presentes perguntam). 
 
 ### Como evoluo Pokémon que evoluíam por troca, como Haunter, Kadabra ou Machoke?
 
-Não é preciso trocar para as antigas evoluções por troca. Eles evoluem ao subir de nível segurando um item, muitas vezes apenas de dia ou de noite (por exemplo, Haunter segurando Spell Tag à noite). Cada [página de Pokémon](../pokemon/) mostra como evoluir, e as regras estão em [Mecânicas e controles](../mechanics/#evolução). Algumas evoluções mudaram totalmente: Karrablast e Shelmet simplesmente evoluem no Nv. 25; Boldore e Gurdurr evoluem no Nv. 35 (Gigalith) e Nv. 40 (Conkeldurr) a partir da rc6.
+Não é preciso trocar para as antigas evoluções por troca. Eles evoluem ao subir de nível segurando um item, muitas vezes apenas de dia ou de noite (por exemplo, Haunter segurando Spell Tag à noite). Cada [página de Pokémon](../pokemon/) mostra como evoluir, e as regras estão em [Mecânicas e controles](../mechanics/#evolução). Algumas evoluções mudaram totalmente: Karrablast e Shelmet simplesmente evoluem no Nv. 25; Boldore e Gurdurr evoluem no Nv. 35 (Gigalith) e Nv. 40 (Conkeldurr).
 
 ### Meu Pokémon não aprendeu o golpe de evolução
 
-Na hack original, um Pokémon que evolui nunca aprende os golpes de evolução (Cross Poison do Crobat, Air Slash do Charizard, Bite do Gyarados etc.). A partir da rc6 o jogo oferece esses golpes no momento em que o Pokémon evolui, uma vez cada. Se evoluiu antes, use o Move Reminder.
+Na hack original, um Pokémon que evolui nunca aprende os golpes de evolução (Cross Poison do Crobat, Air Slash do Charizard, Bite do Gyarados etc.). O patch oferece esses golpes no momento em que o Pokémon evolui, uma vez cada. Se evoluiu antes, use o Move Reminder.
 
 ### Outros Pokémon podem Mega Evoluir?
 

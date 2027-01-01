@@ -2,7 +2,7 @@
 // Changelog & contributors: one section per public release, newest first, from src/data/releases.json
 // (player-facing summaries written from CHANGELOG.md) and src/data/contributors.json (who helped with each release).
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { releases, contributors, releaseUrl, formatDate, OFFICIAL_LINE, DISCORD_URL, RELEASES_URL } from '../../lib/site-meta';
+import { ownReleases, baseReleases, contributors, releaseUrl, formatDate, OFFICIAL_LINE, DISCORD_URL, RELEASES_URL } from '../../lib/site-meta';
 import { url } from '../../lib/data';
 import { splitCjk } from '../../lib/rehype-a11y.mjs';
 import Cjk from '../../components/Cjk.astro';
@@ -11,25 +11,34 @@ const escape = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').rep
 const inline = (s: string) => splitCjk(escape(s)).map((p) => typeof p === 'string' ? p : `<span lang="${p.lang}">${p.text}</span>`).join('')
 	.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const id = (version: string) => `v${version.replace(/\./g, '-')}`;
+const heading = (r: { version: string }) => ({ depth: 3, slug: id(r.version), text: `v${r.version}` });
+const sections = [
+	{ slug: 'releases', title: 'Lançamentos', list: ownReleases },
+	{ slug: 'base', title: 'Base em inglês', list: baseReleases },
+];
 const headings = [
 	{ depth: 2, slug: 'releases', text: 'Lançamentos' },
-	...releases.map((r) => ({ depth: 3, slug: id(r.version), text: `v${r.version}` })),
+	...ownReleases.map(heading),
+	{ depth: 2, slug: 'base', text: 'Base em inglês' },
+	...baseReleases.map(heading),
 	{ depth: 2, slug: 'credits', text: 'Créditos' },
 ];
 ---
 <StarlightPage frontmatter={{
 	title: 'Histórico de versões e colaboradores',
-	description: `O que mudou em cada lançamento do patch PT-BR de Origin HeartGold, da v${releases.at(-1)!.version} à v${releases[0].version}, e quem ajudou em cada versão.`,
+	description: 'O que mudou em cada lançamento do patch PT-BR de Origin HeartGold e da base em inglês, e quem ajudou em cada versão.',
 }} headings={headings}>
 <p><strong>{OFFICIAL_LINE}</strong> A versão mais recente está sempre na <a href={url('/patch/')}>página do patch</a> e nos <a href={RELEASES_URL}>lançamentos no GitHub</a>.</p>
 <p>Cada lançamento é um patch para a sua própria cópia de Pokémon HeartGold Version (USA). Aplique o patch novamente no seu arquivo original a cada nova versão e mantenha seu save do jogo: novas versões não alteram o formato de save.</p>
 
-<h2 id="releases">Lançamentos</h2>
-{releases.map((r, i) => {
+{sections.map(({ slug, title, list }) => <>
+<h2 id={slug}>{title}</h2>
+{slug === 'base' && <p>O patch PT-BR parte da v1.0.0-rc8 em inglês e traz todas as correções abaixo. Essas versões foram lançadas pelo projeto em inglês e não são distribuídas aqui.</p>}
+{list.map((r, i) => {
 	const link = releaseUrl(r);
 	const thanks = contributors[r.version] ?? [];
 	return <section class="release" aria-labelledby={id(r.version)}>
-		<h3 id={id(r.version)}>v{r.version}{i === 0 && <span class="release-latest">Mais recente</span>}</h3>
+		<h3 id={id(r.version)}>v{r.version}{i === 0 && !r.base && <span class="release-latest">Mais recente</span>}</h3>
 		<p class="release-meta">Lançado em <time datetime={r.date}>{formatDate(r.date)}</time>{link && <> · <a href={link}>Lançamento e download no GitHub</a></>}</p>
 		<p><Cjk text={r.summary} /></p>
 		{r.note && <p class="release-note">{r.note}</p>}
@@ -37,6 +46,7 @@ const headings = [
 		{thanks.length > 0 && <p class="release-thanks"><strong>Agradecimentos a</strong> <Cjk text={thanks.join(', ')} /></p>}
 	</section>;
 })}
+</>)}
 
 <h2 id="credits">Créditos</h2>
 <p>Origin HeartGold (<span lang="zh-Hans">起源心金</span>) é uma ROM hack feita por <strong><span lang="zh-Hans">雁南飞</span>TB (Yannanfei TB)</strong>, com a v4 feita por <strong>Alex</strong>. Os patches chineses foram empacotados por u/riap0526, a tradução parcial v3 em inglês de u/Shake69 foi reutilizada na base em inglês, e a tradução em português brasileiro é mantida neste repositório. Alguns gráficos no jogo vêm do hg-engine e de seus colaboradores. A lista completa, com as ferramentas e imagens que este site usa, está na seção de <a href={url('/about/#créditos')}>créditos</a> da página Sobre.</p>

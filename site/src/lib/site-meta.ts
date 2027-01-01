@@ -16,11 +16,13 @@ export const SOCIAL_IMAGE = { path: 'og/default.png', width: 1200, height: 630, 
 /** Titles longer than this drop the site suffix (or use the short one), so search results show the page part. */
 export const TITLE_MAX = 60;
 
-/** One public release. `github: false`: shared as a patch file before GitHub releases (no tag); `includes`: earlier, never
- * released versions folded into this one. */
-export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; note?: string; includes?: string[] }
+/** One public release. `github: false`: not a GitHub release of this project; `base`: a release of the English patch this
+ * translation is built on; `includes`: earlier, never released versions folded into this one. */
+export interface Release { version: string; tag: string; date: string; summary: string; changes: string[]; github: boolean; base?: boolean; note?: string; includes?: string[] }
 export const releases = (releasesJson as { releases: Release[] }).releases;
-export const latestRelease = releases[0];
+export const ownReleases = releases.filter((r) => !r.base);
+export const baseReleases = releases.filter((r) => r.base);
+export const latestRelease = ownReleases[0];
 export const contributors = contributorsJson as Record<string, string[]>;
 export const releaseUrl = (r: Release) => r.github ? `${REPO_URL}/releases/tag/${r.tag}` : undefined;
 export function formatDate(iso: string) {

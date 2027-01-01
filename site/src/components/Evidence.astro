@@ -1,6 +1,6 @@
 ---
 import type { Evidence } from '../lib/data';
 const { evidence } = Astro.props as { evidence: Evidence };
-const labels = { 'rom-data': 'Game data', 'game-text': 'Game description', 'author-note': 'Author note', tested: 'Tested in game' };
+const labels = { 'rom-data': 'Dados do jogo', 'game-text': 'Descrição no jogo', 'author-note': 'Nota do autor', tested: 'Testado no jogo' };
 ---
 <span class={`tag evidence evidence-${evidence.kind}`}>{labels[evidence.kind]}</span>

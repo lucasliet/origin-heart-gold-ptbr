@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 387,
+  "source_bank_sha256": "3b6b6245bcb0c8c6a85cadc1153ccef6486a3e4d15713252ad9e3d460b410cf4",
+  "strings": [
+    {
+      "ref": "a027/0387#0",
+      "source_sha256": "52d4951c6b94ec93c8e7886a3869cbf40ad0a017746a5a2f3b194bac7a16d0e4",
+      "text": "A reforma do porto da Cidade de Olivine,{NEWLINE}a oeste daqui, termina em breve.{SCROLL}Quando ficar pronta, vai dar para pegar{NEWLINE}um navio de lá para as Ilhas de Alto{CLEAR}Mare ou para a Cidade de Vermilion.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#1",
+      "source_sha256": "db65dbff9ada99c381ecf2fc6875a8488984a5300e1b3013d795febadfbcb16e",
+      "text": "Já foi às Ilhas de Alto Mare? A{NEWLINE}temporada de maré alta já passou.{SCROLL}Indo agora, dá para aproveitar a bela{NEWLINE}paisagem das sete ilhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#2",
+      "source_sha256": "0d2c488930a37f49b0ee9150fa33d9567743dfe50d2bb36b98b0a8657583e34c",
+      "text": "Aquele Murkrow roubou a minha moeda!{NEWLINE}Tentei pegar de volta, mas ele me bicou.{SCROLL}Fiquei com tanto medo que me escondi{NEWLINE}atrás da cerca.{SCROLL}Moço, você deve ser um Treinador{NEWLINE}muito forte. Pode pegar a minha moeda{CLEAR}de volta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#3",
+      "source_sha256": "7c35124685ad50d8ebbb53efc7d01baba087fbba7d8b709afb16aa6ef85fef1a",
+      "text": "Certo, eu recupero para você",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#4",
+      "source_sha256": "138780d2473150c3dc16eeba1c64df4fb0e4eac9995f6faab66d44d367202453",
+      "text": "Dê o seu jeito",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#5",
+      "source_sha256": "db891bc8e385271b3910d8b7a6910d91fd204fd0945fd7fd1d4f5287a2ecbe4f",
+      "text": "Obrigado por ajudar, moço. Aquele{NEWLINE}Murkrow é muito esperto, então{CLEAR}tome cuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#6",
+      "source_sha256": "1301afa2546d81902733470a601ebf542130916e823ea1fb12eca78338fbee10",
+      "text": "Obrigado por ajudar, moça. Aquele{NEWLINE}Murkrow é muito esperto, então{CLEAR}tome cuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#7",
+      "source_sha256": "5420049f7c6b054d8982a99cd61ed6b3bd8e4fc59597ff2c0c6e27679a6e40d5",
+      "text": "Aquele Murkrow roubou a minha moeda!{NEWLINE}Tentei pegar de volta, mas ele me bicou.{SCROLL}Fiquei com tanto medo que me escondi{NEWLINE}atrás da cerca.{SCROLL}Moça, você deve ser uma Treinadora{NEWLINE}muito forte. Pode pegar a minha moeda{CLEAR}de volta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#8",
+      "source_sha256": "a02409fc566d5dd33157d611378cbf774546306223c42be1ff45d14f52df753b",
+      "text": "Já pegou a minha moeda de volta, moço?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#9",
+      "source_sha256": "21841b6f4b2447d3ef751d76f1b73f1f9bbaf698d6208eb95396d8ed703b6fa4",
+      "text": "Já pegou a minha moeda de volta, moça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#10",
+      "source_sha256": "e1961ad2e8b2fac7955c8b2ce88f3c94f8236c2890b258302da72470d3eb9fcb",
+      "text": "Na verdade, essa moeda foi um presente{NEWLINE}de aniversário do meu amigo.{SCROLL}Ele se mudou para bem longe, e não sei{NEWLINE}se vou vê-lo de novo.{SCROLL}Por isso a moeda que ele me deu é tão{NEWLINE}importante para mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#11",
+      "source_sha256": "b386115bcdf2f93c07c8f6d907dcdbcca426ef5f39d62db3758fe5a14f3a4eb1",
+      "text": "Uau! É a minha moeda mesmo!{SCROLL}Obrigado por pegar de volta, moço. Este{NEWLINE}é o lanche que eu mais gosto de comer.{CLEAR}Pegue um pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#12",
+      "source_sha256": "028ff489d781b22080f3403205336a1b9487a6b67e032a25cc748b41e58b1b18",
+      "text": "Vi o Murkrow ir embora e achei que você{NEWLINE}já tinha pegado a moeda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#13",
+      "source_sha256": "6f65565bf9d7792f2c181d16442f2cc911f0bfc7930313219e54fda9b0bebb47",
+      "text": "Mas a moeda não está com você, moço...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#14",
+      "source_sha256": "f0f897a6816106447be62c68f039bcbbe1e23cbcc6055a2da372969d9e0ce398",
+      "text": "Mas a moeda não está com você, moça...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#15",
+      "source_sha256": "6becc009c6d92af0e3164d9c469770bed7474982bfd064f56c830c62c1af629c",
+      "text": "Rota 38{SCROLL}Ao sul: Cidade de Olivine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#16",
+      "source_sha256": "a834ae8a7a8abd00f01da4d71e13ff7f2fed9a13ef11a4689508e4fca43418e7",
+      "text": "Dicas para Treinadores{SCROLL}Quando um Pokémon estiver{NEWLINE}prestes a evoluir, aperte o Botão{CLEAR}B para interromper.{SCROLL}Isso se chama cancelar a evolução.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#17",
+      "source_sha256": "19e031448d0fffdf989a4d495dd8329c70ad0c984ef6c1ccdd734e83088e104e",
+      "text": "Uau! É a minha moeda mesmo!{SCROLL}Obrigado por pegar de volta, moça. Este{NEWLINE}é o lanche que eu mais gosto de comer.{CLEAR}Pegue um pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#18",
+      "source_sha256": "5c3a570e3dba9dad21b658a88faa57c8d9e505b933505ac915334c682aed86f0",
+      "text": "Murkrow: Muuu-ro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#19",
+      "source_sha256": "9168b3cfb54fabf15d040489b0add9fa3cc7125436af10aaea45a079cbfa5bfa",
+      "text": "Pedir a moeda ao Murkrow?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#20",
+      "source_sha256": "9bc6f45bcc5fd166d7ce1b78e365f9e6ce6f448e14a1dbfb7d10ccd564dd7e9e",
+      "text": "O Murkrow olha para você{NEWLINE}com desconfiança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#21",
+      "source_sha256": "03e996b7630d1944d3b4c0e80d9fdb0c443261fa71115af5fece07cc6a3c6890",
+      "text": "O Murkrow fugiu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#22",
+      "source_sha256": "33d878c49cf9e731cb8dbb66197321654136b10b499a83091726806759c2a0ec",
+      "text": "O Murkrow parece interessado na Pepita{NEWLINE}que está na sua Mochila.{SCROLL}Trocar a Pepita pela moeda de ouro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#23",
+      "source_sha256": "20e516393deb35c44bd81aeea99a9e958cc32c47a8aa7212fb9771fe3a0b6a39",
+      "text": "O Murkrow aceitou a Pepita todo feliz.{NEWLINE}E então...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#24",
+      "source_sha256": "8f5662eb32d6dc25bf3c3891cf8bbd62cb00605ba3207421b46999e37521d3a3",
+      "text": "Dar uma surra no Murkrow e tomar a{NEWLINE}moeda à força?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#25",
+      "source_sha256": "989e9f1add49561b73384af232adf71b9c1eec0ac6a259e526685ea3d1a9c896",
+      "text": "A moeda que o Murkrow segurava no bico{NEWLINE}caiu no chão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#26",
+      "source_sha256": "c67a9277c73eea9dde3abfa560bb31b0188aac0138173ec93e3e37ca83ddc145",
+      "text": "Os Treinadores que vêm colher Bolotas{NEWLINE}costumam ser gente forte, que viaja por{CLEAR}todo lado.{SCROLL}Quero ver do que você é capaz. Quer{NEWLINE}batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#27",
+      "source_sha256": "f9fb498136f1b983d180e4872d9cfbc774dd4a6eb434f8668879eb01e6c2dc0f",
+      "text": "Prefere batalha individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#28",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#29",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#30",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#31",
+      "source_sha256": "6aad3f83fbd45e003b34e57566590a3b72e91bb703b6a00fe0e88109a6657f48",
+      "text": "Deem tudo de vocês, meus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#32",
+      "source_sha256": "bca72c0308f8dfa347052177625ee4d75870ac4266dc914afe6d4a5c20595c41",
+      "text": "Afinal, quem é você? Como pode ser{NEWLINE}tão forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#33",
+      "source_sha256": "b6291cfb662f7c0d61c20584e64efc07000a0cb8fa28ecbd22bd6f4dc0289a50",
+      "text": "A nossa batalha é em dupla. Você não{NEWLINE}pode trazer só um Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#34",
+      "source_sha256": "5de34e04ad4038ce4331ed4d8e6ba5f5d31f6a47dbbc0298fccc104c15a83949",
+      "text": "Oba! Vou mostrar do que o meu Pokémon{NEWLINE}novo é capaz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#35",
+      "source_sha256": "113c79d9f206d7d1bcb18fae46f6f57c0af1d22f9abb312df3de96eef8fc8d60",
+      "text": "Você parece forte demais... Melhor{NEWLINE}não batalhar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#36",
+      "source_sha256": "f92ad21d87c0c53c4048247c904bb7f41288ad2ec5dc34e320bebaf2ec21192e",
+      "text": "Girafarig: Giii-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#37",
+      "source_sha256": "e3626ccc95482ae507faaa5e2a0a80b3eadba3b29cca8ef0a30cbe80e1e15549",
+      "text": "Olhando bem, o Girafarig tem um rosto na{NEWLINE}cabeça e outro na cauda.{SCROLL}Então será que aquela cabeça de girafa{NEWLINE}não é a cauda, e a cauda que parece um{CLEAR}carvão é que é a cabeça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#38",
+      "source_sha256": "80f29dbb3c4a63a3214a66dacd7529c85caadd49c5156a5cb2601dddcc653c56",
+      "text": "Treinador em viagem não pode economizar{NEWLINE}em itens.{SCROLL}Tenho muita coisa boa que você não acha{NEWLINE}em outro lugar. Veja se precisa de algo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#39",
+      "source_sha256": "d602246727d2a30b7a48b8584ba2586682279645bbadb060e514e5b14caab359",
+      "text": "Se precisar de mais alguma coisa, é{NEWLINE}só voltar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#40",
+      "source_sha256": "546b9705888dd53f7c7dcd1ceda4b76468b03c40343f5b99f00ee31fb2600b55",
+      "text": "Cura Queimadura{NEWLINE}$250",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#41",
+      "source_sha256": "6c43c4b81c4df8d224249c61ffe1dec767c80091e51d89dd5a34fdd4c42e4b4e",
+      "text": "Cura Gelo{NEWLINE}$250",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#42",
+      "source_sha256": "32c1ced1bd6860c44762bd28ba0af4480bfa2c975577deec9555e6c8f527d1d0",
+      "text": "Carta Gramado{NEWLINE}$500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#43",
+      "source_sha256": "dbda59a3263fa4b9d457c10a31429d659a136a78ef9fc6b60034a01fdc4eaa8b",
+      "text": "MT78 Cativar{NEWLINE}$3000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#44",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#45",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#46",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#47",
+      "source_sha256": "c0d71e880bd347c1260c0d9af2db078e68b01afdd5b1579adccec9188d9f634a",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#48",
+      "source_sha256": "356245fe989318a849d71e7b655590e1dd2b3980af8500690fa459f3a982a022",
+      "text": "Aqui está a sua compra. Pode pegar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#49",
+      "source_sha256": "c79b1636576c57a15e894683e7d34c4f9721b747e24e25c7c7901bdc38420eaf",
+      "text": "Seu dinheiro não dá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0387#50",
+      "source_sha256": "0c95fc58784ab75087af891f95c67ecb9e87ea7ebed7e08e33c3e53d75731456",
+      "text": "Precisa de mais alguma coisa?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

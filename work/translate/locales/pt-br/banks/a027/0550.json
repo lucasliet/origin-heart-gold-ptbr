@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 550,
+  "source_bank_sha256": "1be8538522d45b40b685c752a941795a954531e4e5bc3fca43f46cff77a01f32",
+  "strings": [
+    {
+      "ref": "a027/0550#0",
+      "source_sha256": "4b5a6fe2fb57a0d662e44a248a678994eb1085e79ffa84ba1565455d25c22866",
+      "text": "Falkner: Boas-vindas, {VAR:0103:0}. Sei{NEWLINE}muito bem que, no topo da Liga, você{CLEAR}tem uma força que não posso igualar.{CLEAR}Uma batalha de Ginásio pelas regras de{CLEAR}sempre seria fácil demais. Para{CLEAR}mostrar mesmo a sua força, gostaria{CLEAR}que me vencesse na minha{CLEAR}especialidade: o tipo Voador.{SCROLL}Falkner: Então, se quiser a Insígnia do{NEWLINE}Zéfiro, traga no máximo 4 Pokémon do{CLEAR}tipo Voador e me enfrente numa Batalha{CLEAR}Individual de 4 contra 4. Se vencer,{CLEAR}entregarei a insígnia com prazer.{SCROLL}Desafiar o Falkner?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#1",
+      "source_sha256": "fcd609a780dc64fb8a0aa9767af2913438f28bba826fd06ad09828012d558f9f",
+      "text": "Falkner: Você é realmente notável.{NEWLINE}Venceu-me por completo na minha{CLEAR}especialidade, o tipo Voador. Como{CLEAR}prova de que conquistou este Ginásio, a{CLEAR}Insígnia do Zéfiro agora é sua!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#2",
+      "source_sha256": "1e2fe9c3ab99296cf556dcf9fa73c214fa1cd6b867f4b28c1301b67f7625043f",
+      "text": "{VAR:0103:0} recebeu a Insígnia do Zéfiro{NEWLINE}de Falkner!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#3",
+      "source_sha256": "7c77dd1c514c06c1dd828bbffeba0cb32a05ba141e56df045e202473f95dcce7",
+      "text": "Falkner: Para agradecer por abrir os{NEWLINE}meus olhos, aceite esta MT, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#4",
+      "source_sha256": "e712483028e27a2f6fc56d10942cd883d29f6ee7287041e2bfb20a569b6858d1",
+      "text": "Falkner: A MT51 contém Pouso. Ela{NEWLINE}recupera até metade dos PS máximos{CLEAR}do Pokémon!{SCROLL}Falkner: E, aproveitando, anote o meu{NEWLINE}número de telefone. Assim poderei lhe{CLEAR}pedir conselhos no futuro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#5",
+      "source_sha256": "234eac6d4a8f8c17991b63959cefd50b1f7cbf8c9645b9334031e339044e8224",
+      "text": "Falkner: Há muitos outros Ginásios{NEWLINE}Pokémon pela frente. Vá testar a sua{CLEAR}força neles.{SCROLL}Quanto ao próximo... Sim, a Cidade{NEWLINE}de Azalea pode ser um bom lugar{CLEAR}para visitar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#6",
+      "source_sha256": "272364ef24b9bdcca69fe90a8081a868d3a64f34ab70a022dea216b70920b9b1",
+      "text": "Oh! O número um da Liga, aqui em{NEWLINE}pessoa! Que honra!{SCROLL}Está procurando o Falkner? Ele foi à{NEWLINE}Torre Sprout, ao norte de Violet,{CLEAR}visitar uns “velhos amigos”. Você o{CLEAR}encontra lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#7",
+      "source_sha256": "2de0741f507d5149a55343ab395837bc8d0798751cd7bba22a5dc4ee0d685492",
+      "text": "O Falkner é especialista no tipo Voador.{NEWLINE}Se você o desafiar, com certeza ele vai{CLEAR}criar umas regras estranhas para{CLEAR}limitar a sua força.{SCROLL}Se ainda não puder cumprir as condições{NEWLINE}dele, viaje para outro lugar primeiro.{CLEAR}Quando quiser desafiar o Ginásio de{CLEAR}Violet, volte a qualquer hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#8",
+      "source_sha256": "fc56a81bca22a0784b9e7938c15fb55cc445ed3a4cfb7ba7dd08f34e1e250803",
+      "text": "Título de Campeão é isso aí! Você{NEWLINE}venceu o Falkner, especialista no tipo{CLEAR}Voador, usando só o tipo Voador.{CLEAR}Você é o ídolo de todos os{CLEAR}Treinadores da região!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#9",
+      "source_sha256": "92168612c4479b555b4af37d7123529d48a9ccdf396089f92dbeafab508e5b0c",
+      "text": "Ginásio Pokémon da Cidade de Violet",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#10",
+      "source_sha256": "42975dd3063e6593295e2c8210c22607beb026797ada5acdc1586723a6e58107",
+      "text": "Ginásio Pokémon da Cidade de Violet{SCROLL}Aqui, o Líder Falkner travou uma{NEWLINE}batalha feroz com {VAR:0103:0}, número um{CLEAR}da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#11",
+      "source_sha256": "a30b6af06e072e9f13a35f812d51de768624bb97cbe4e677aaa68d9a0e7bc7bb",
+      "text": "Você venceu o Mestre Falkner só com o{NEWLINE}tipo Voador. Isso mostra o quanto{CLEAR}entende dele, então com certeza usaria{CLEAR}Ataque do Céu com facilidade.{SCROLL}Se algum dos seus Pokémon quiser{NEWLINE}aprender Ataque do Céu, venha me ver{CLEAR}quando quiser.{SCROLL}Quer aprender Ataque do Céu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#12",
+      "source_sha256": "ee75939725c93294760896fb9a7960c7d589c2c4b0e1edfbbc11f714a348526f",
+      "text": "Se quiser aprender, venha me ver{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#13",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#14",
+      "source_sha256": "25aa38fa764e32a1ed5e79fb9c093ca455b6e4cf7d53f5ac59df82c0ba6b6ade",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Ataque do Céu.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#15",
+      "source_sha256": "62d9f9843bf1db51ff27bc16dcb370eff05190ee54fe4e8f3489049253c7a1d0",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#16",
+      "source_sha256": "4f0afae8ad01d51219f2136ce0f03e3f0f95294cd8a87ba6644a694c6bad6fe5",
+      "text": "{VAR:0100:0} já sabe Ataque do Céu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#17",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#18",
+      "source_sha256": "f90365aa9c93dd0502dff7e56483d90af241d419f164439bc43a5f731e1f4366",
+      "text": "{VAR:0101:0} aprendeu Ataque do Céu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#19",
+      "source_sha256": "db850286fdca5743f516ea4dbc4c7c1ad90334ed399eeecd7462bdb2e51a3a0f",
+      "text": "Pronto, {VAR:0100:0} aprendeu Ataque{NEWLINE}do Céu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#20",
+      "source_sha256": "8fb0c24d1404b9f55b663a16f22442e9ffe660616ee3f9ccb916f6a3c84b9dc0",
+      "text": "{VAR:0101:0} quer aprender Ataque{NEWLINE}do Céu...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Ataque do Céu? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#21",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#22",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#23",
+      "source_sha256": "ee55bf4ab87e6a5d2f9ed5e374048dcc92167d97e2f30bdd08183a8a2f5cc703",
+      "text": "Desistir de ensinar Ataque do Céu? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#24",
+      "source_sha256": "76fd7719efb50c328a18b63ccc210e79250686969326a58106387c13efa90793",
+      "text": "Depois de anos de estudo, o Falkner{NEWLINE}aprimorou o Ataque do Céu. Antes ele{CLEAR}precisava de um turno para carregar,{CLEAR}mas agora acerta num único turno.{SCROLL}Só que o golpe aprimorado é bem difícil{NEWLINE}de dominar. Quem não estudou o tipo{CLEAR}Voador não deve dar conta.{SCROLL}Se você conseguir a insígnia do Falkner,{NEWLINE}posso lhe ensinar Ataque do Céu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#25",
+      "source_sha256": "220bfc1352c92f84009000419423af71135c8be6088d36093f0e481bc74dd351",
+      "text": "Falkner: Você está com mais de 4{NEWLINE}Pokémon. Reduza o número e me desafie{CLEAR}de novo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#26",
+      "source_sha256": "16667722ba25f7508752248de82b965cfebf00e4eb53d8024022cff01342bd0e",
+      "text": "Falkner: Você só pode me enfrentar com{NEWLINE}Pokémon do tipo Voador. Qualquer outro{CLEAR}não mostraria a sua verdadeira força.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#27",
+      "source_sha256": "cabf091370aae8a4fe8f5ca6b7b2717dee057d432b44a52b9d3661b650bd4efe",
+      "text": "Falkner: Obrigado por aceitar as minhas{NEWLINE}condições tão duras. Vou retribuir a{CLEAR}sua boa vontade com tudo o que tenho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#28",
+      "source_sha256": "837d0f2510e00c919675bbde1dc0819f9eb30e0df419d8847dc6ba138ff06236",
+      "text": "{VAR:0103:0} registrou o número de Falkner{NEWLINE}no Pokégear.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#29",
+      "source_sha256": "54feab6ae7b1ef8916d8643d9a1350f339e99ad5d4cf7bdcce508801a9dd083a",
+      "text": "Falkner: Nossa equipe de polícia de{NEWLINE}Violet vai continuar seguindo o seu{CLEAR}exemplo e lutar contra o crime até{CLEAR}o fim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#30",
+      "source_sha256": "8893dcc2a26fbb6eae3a467b9335a147a0c2dc9cff4bda4868b7a2d5a391ab9a",
+      "text": "Falkner: Boas-vindas, {VAR:0103:0}. Sei{NEWLINE}muito bem que, no topo da Liga, você{CLEAR}tem uma força que não posso igualar.{CLEAR}Uma batalha de Ginásio pelas regras de{CLEAR}sempre seria fácil demais. Para{CLEAR}mostrar mesmo a sua força, gostaria{CLEAR}que me vencesse na minha{CLEAR}especialidade: o tipo Voador.{SCROLL}Falkner: Então, se quiser a Insígnia do{NEWLINE}Zéfiro, traga no máximo 3 Pokémon do{CLEAR}tipo Voador e me enfrente numa Batalha{CLEAR}Individual de 3 contra 3. Se vencer,{CLEAR}entregarei a insígnia com prazer.{SCROLL}Desafiar o Falkner?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#31",
+      "source_sha256": "c809dc7d05fe419ab13f680c837529ca26836030c8d4b8c91807252214d95043",
+      "text": "Falkner: Boas-vindas! Veio inspecionar{NEWLINE}o nosso Ginásio? A nossa última batalha{CLEAR}me deixou com gosto de quero mais.{CLEAR}Teria tempo para outro treino, desta{CLEAR}vez sem restrições?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#32",
+      "source_sha256": "13e7b89e7ed992a7b09718776f5ee830613a0b64e6ac95f8fe59f5a75445d8b6",
+      "text": "Falkner: Individual ou em dupla{NEWLINE}desta vez?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#33",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#34",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#35",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#36",
+      "source_sha256": "638e653a084be3af4601ee7149166fc5ca1b50d63c33fd2967999e500a6f32e1",
+      "text": "Falkner: Venha nos orientar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#37",
+      "source_sha256": "5634beb1dc494707ee02a81ad7ed16775c1efc3264225e3ff049711464033c39",
+      "text": "Falkner: Contemple a minha magnífica{NEWLINE}dança aérea!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#38",
+      "source_sha256": "010dff4d7a4d029be999efb82d0e84127cc9a7de176d7da149f98ca6bd952575",
+      "text": "Falkner: Quanto mais batalho com você,{NEWLINE}mais vejo as minhas falhas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#39",
+      "source_sha256": "aeb4920ad245a8b682118d878b23869015d28723e00003cc4926ccfd3fa85ec8",
+      "text": "Falkner: Esta é uma Batalha em{NEWLINE}Dupla. Traga pelo menos dois{CLEAR}Pokémon, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#40",
+      "source_sha256": "18d5f97921d6fbc0c7773b95bd7eca6a79ad445ab73dbe54080f44288f256bf3",
+      "text": "Todos os Pokémon Voadores da nossa{NEWLINE}equipe de polícia de Violet foram{CLEAR}chocados, criados e evoluídos pelos{CLEAR}próprios policiais, desde o Ovo. São{CLEAR}como filhos para nós.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#41",
+      "source_sha256": "77fc98a5902d47dc165f960f5cda8c54d783014fd09c6b2b0b2563497cf4c671",
+      "text": "Pela aparência, todo mundo acha que o{NEWLINE}meu Gligar é do tipo Inseto. Mas, na{CLEAR}verdade, ele é da família Voadora, igual{CLEAR}aos Pokémon do Falkner!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#42",
+      "source_sha256": "f164a09b44e5972127f07d8be69ef69b34865203001d82f1e889e0fd28490ad0",
+      "text": "No trabalho da polícia, o tipo{NEWLINE}Voador é ótimo em patrulha,{CLEAR}rastreamento, resgate e batalha.{CLEAR}São os parceiros perfeitos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#43",
+      "source_sha256": "f4994021918352a76dec11048be7a64e200487f2e7348b689f5717d0d9ccaaae",
+      "text": "Gligar: Gliii-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#44",
+      "source_sha256": "5659e15f2c9f708a87c4afdf7b64c42e411d61f73134040c211fc37ed93ebec9",
+      "text": "Pidgeot: Piii-dgeo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#45",
+      "source_sha256": "7a3602e00450cbae4b90c6ddff7a3d45ee93988add7de892166db04db0112f3d",
+      "text": "Falkner: Oh! {VAR:0103:0}, é uma alegria{NEWLINE}ver você. Veio treinar no Ginásio de{CLEAR}Violet hoje?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#46",
+      "source_sha256": "1797ab37fc57b527ab2ba32493efb4f7f78554788039fea39f46ca6126932e88",
+      "text": "Falkner: Oh! {VAR:0103:0}, é uma alegria{NEWLINE}ver você. Veio treinar no Ginásio de{CLEAR}Violet hoje?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#47",
+      "source_sha256": "47bccfa59b1abfd60af817d156e8e7a1a31c4cf34af68488a744d2d663750f71",
+      "text": "{VAR:0103:0}: Na verdade, a Sede da{NEWLINE}Liga me mandou ao Ginásio de Violet{CLEAR}para garantir que o Orbe de Jade{CLEAR}está seguro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#48",
+      "source_sha256": "6e8f702a5d71e59f4c79bc6254c07213ed98fd336e223f8525e0efba2e0c8d6e",
+      "text": "Falkner: Quanto a isso, não há com que{NEWLINE}se preocupar. A Equipe Rocket foi vista{CLEAR}agindo em segredo por toda parte, mas{CLEAR}ainda não há sinal dela aqui em Violet.{SCROLL}Falkner: Além disso, o Orbe de Jade fica{NEWLINE}num compartimento oculto na parede{CLEAR}atrás de mim. Só os Líderes do Ginásio{CLEAR}de Violet sabem abri-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#49",
+      "source_sha256": "05959ef5cff48be150e5f5cba1191ae48a32cc6bd4b945d3ad44f5f302dc1316",
+      "text": "{VAR:0103:0}: Os guardiões dos Orbes{NEWLINE}Vermelho e Azul também juraram que{CLEAR}nada aconteceria, e a Equipe Rocket{CLEAR}enganou todos eles. Então é melhor{CLEAR}ter cuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#50",
+      "source_sha256": "382765745223be2760e383fae4c8dd96328495ae3e9c538f667f3fa74f299172",
+      "text": "Falkner: Agradeço o aviso. Vou{NEWLINE}redobrar a atenção.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#51",
+      "source_sha256": "7a538c26bb7159294b2f750726a7722ee77c2a120793f3fdfc7c6bf8de8a1a0a",
+      "text": "Falkner, senhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#52",
+      "source_sha256": "47e396e82b969112426c15c397889a5b12ac28294678e5f480a2be14492c0892",
+      "text": "Falkner: Entendido. Eu mesmo cuido{NEWLINE}deste caso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#53",
+      "source_sha256": "7705ad7a2648811b812bcdf3b64a7d74f9054bb93b1c8979d1397f115e3d8443",
+      "text": "Falkner: {VAR:0103:0}, faz muito tempo que{NEWLINE}não há um roubo em Violet. Algo assim,{CLEAR}tão de repente, pode ter a ver com os{CLEAR}últimos passos da Equipe Rocket.{SCROLL}Acho que devo ir dar uma olhada. Venha{NEWLINE}também, se tiver tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#54",
+      "source_sha256": "235f1e072244a10e0d2ba5e53a03e1c109509bce368c55e306f8b2e9f1618d4d",
+      "text": "Houve um roubo no sul da cidade. O{NEWLINE}troféu de ouro foi levado da casa do{CLEAR}maratonista. Quer ir ver o local?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#55",
+      "source_sha256": "620bf18f73645a164bffe4c5d1ad70c394712d4a152a3dda7ff8f91c0f409b00",
+      "text": "Falkner: {VAR:0103:0}... O Orbe de Jade...{NEWLINE}Ele foi levado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#56",
+      "source_sha256": "ace9ad1dd8bcceaa2ff44808023cd7c926c09ee6037f467d1532eaea99655f60",
+      "text": "Falkner: {VAR:0103:0}... O Orbe de Jade...{NEWLINE}Ele foi levado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#57",
+      "source_sha256": "960858a243b59496e78b2aa35d204549d27353baa57dca63702cc2ebcde3fdb3",
+      "text": "{VAR:0103:0}: O guarda que avisou disse que{NEWLINE}o ex-Líder, Verdell, levou o Orbe. O que{CLEAR}está acontecendo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#58",
+      "source_sha256": "f8de08aa0bc514d6ac79753779ed2559fded0fc73569b588cfb7d8f5d8e7636a",
+      "text": "Falkner: Talvez você não saiba, mas o{NEWLINE}posto de Líder do Ginásio de Violet{CLEAR}passava de geração em geração na{CLEAR}família do Verdell, que sempre guardou o{CLEAR}Orbe de Jade.{SCROLL}Mas, quando o Presidente Goodshow{NEWLINE}fundou a Liga Pokémon, decidiu que o{CLEAR}Verdell não tinha nem caráter nem{CLEAR}capacidade para ser Líder. Então fez{CLEAR}uma seleção aberta e me nomeou para{CLEAR}o cargo.{SCROLL}Falkner: Lembro que o Verdell até veio{NEWLINE}me parabenizar quando assumi. Nunca{CLEAR}imaginei que ele guardasse rancor esse{CLEAR}tempo todo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#59",
+      "source_sha256": "ea56f56519fff59dee6e001c8481f0a4a20541d1c269169b81a4fc9c1469b841",
+      "text": "{VAR:0103:0}: Você acha que o Verdell levou{NEWLINE}o Orbe de Jade por rancor pessoal? Ou é{CLEAR}um plano armado com a Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#60",
+      "source_sha256": "b9a168fc48719ac5cb561e1047d4762a9e38125da80f04e45f620818ae634970",
+      "text": "Falkner: Um roubo para nos distrair, em{NEWLINE}Violet, logo num momento destes...{CLEAR}Acredito que a Equipe Rocket e o Verdell{CLEAR}planejaram isso juntos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#61",
+      "source_sha256": "898e1bca04ea5f265ec4d16f444cf58f6594b42af4b85640b94b67201346040e",
+      "text": "{VAR:0103:0}: Certo. Vou relatar à Sede da{NEWLINE}Liga o que aconteceu aqui. Falkner,{CLEAR}continue no rastro do Verdell e do Orbe{CLEAR}de Jade também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#62",
+      "source_sha256": "bfba62e09357d2f60192f4e17faf70fe95ef291cf9047c3fc2623b473f448d40",
+      "text": "Falkner: Sim. O Orbe de Jade se perdeu{NEWLINE}sob a minha guarda. Vou recuperá-lo nem{CLEAR}que isso me mate!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0550#63",
+      "source_sha256": "ce36fc4773c780d097daa1be0cdb47b9f5a0e67a82e1d2ddaecb3ddef0d3d9a9",
+      "text": "Falkner: O Orbe de Jade se perdeu sob a{NEWLINE}minha guarda. Vou recuperá-lo nem que{CLEAR}isso me mate!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

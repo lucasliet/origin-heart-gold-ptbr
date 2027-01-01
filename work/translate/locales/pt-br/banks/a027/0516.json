@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 516,
+  "source_bank_sha256": "8d0be26cc570ab9d61a65e45537e7bddd6c91d473199fd4dd868db028868a2d9",
+  "strings": [
+    {
+      "ref": "a027/0516#0",
+      "source_sha256": "e08099a36e84546c18d932dc430cf6ad2cb62ee76c6035f44a019506d08ca756",
+      "text": "Agatha: Faz bem a esta velha ver{NEWLINE}vocês, jovens, chegarem aqui com{CLEAR}tanta energia!{SCROLL}Mas batalha é para valer, e não vou{NEWLINE}pegar leve.{SCROLL}Agatha: Escolha as regras.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#1",
+      "source_sha256": "442fdfa4180ce58be4acdfe3c02e87490f712c2148b1ed288dedf0dd39198369",
+      "text": "Agatha: Ora, ora, veio fazer companhia{NEWLINE}a esta velha de novo hoje?{SCROLL}Agatha: Treino Individual ou em Dupla{NEWLINE}desta vez?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#2",
+      "source_sha256": "daef4549dcdf38da146b9eb6b6bef7beaa1906d28dc3d1e33e31feb27aaa578a",
+      "text": "Agatha: Estou ficando velha, velha...{NEWLINE}Já é hora de dar lugar a vocês, jovens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#3",
+      "source_sha256": "d024ca7aca6bfac40b55dd30c479cefb63fa95be529de689aae0ac9666126c4e",
+      "text": "A região inteira vai ver os seus{NEWLINE}melhores momentos pela minha câmera!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#4",
+      "source_sha256": "1e74c7a24c3c2c694d1ac7c9bb43651dc75d9077bc1501e067264c9ec6d60d6d",
+      "text": "Quer que eu cure os seus Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#5",
+      "source_sha256": "33627685d187bb89f1bbc762f60aa7d621328d1f3076cc94b3426daefc33d378",
+      "text": "Seus Pokémon estão{NEWLINE}totalmente recuperados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#6",
+      "source_sha256": "be7e2c25acc885f5ac0ddf86edacba17e8ffb7715dbb5271fd24a1ab8a636de8",
+      "text": "Olá, {VAR:0103:0}.{SCROLL}Quer que eu cure os seus Pokémon ou vai{NEWLINE}seguir para a próxima sala?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#7",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#8",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#9",
+      "source_sha256": "696bc31a241be592f0f000f84dfd0335fd1eeaaebea31c1cd92c9455cffe8cf4",
+      "text": "Agatha: He-he-he, venha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#10",
+      "source_sha256": "ee7194a55a0c5231f8f3481f97437e8061379817fb785f016dd9ef63f43d6cc7",
+      "text": "Curar os Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#11",
+      "source_sha256": "9b51de0d120d430513841b481db9a93ef00b1c060981e0445f6079b232b6e705",
+      "text": "Ir à próxima sala",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#12",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#13",
+      "source_sha256": "7a86fa350fc62b7f59f977e1cb4d20e3327357f05e096c982e4b5de2d2ea9c76",
+      "text": "Certo. Vou curá-los agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#14",
+      "source_sha256": "8e212d1cce89339d56f8785f4502c0c10e39df04fcb1769f3dba29b610733b37",
+      "text": "Certo. Vou abrir a porta agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#15",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#16",
+      "source_sha256": "915fbaf0fbfa786c4809320ed2887d889a0c073dd606310214e309d61f9fb0a6",
+      "text": "A porta está aberta. Pode passar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#17",
+      "source_sha256": "b1a15b1c332b3a3347c99bc67733d6879a261e7c56843fc7d29ca911fc795a53",
+      "text": "Você não tem Pokémon suficientes para{NEWLINE}uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#18",
+      "source_sha256": "d54ed7b690c6e79c86ac8270750593699d095ff8d02c37ee3c8f0515ede3fec0",
+      "text": "{VAR:0103:0}: Cyrus, Maxie!{SCROLL}Parem de resistir. É inútil. Confessem e{NEWLINE}se rendam. É a única saída!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#19",
+      "source_sha256": "ef1753f817c916d8aec7bd13abdb68f418c31dda6f1c1bd6b3cff5f0589b029d",
+      "text": "Cyrus: Você parece acreditar mesmo que{NEWLINE}pode nos vencer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#20",
+      "source_sha256": "1788e8a00586fcfd02a9889d4a0e8c11e745367906b1957ae48938fcd31ff118",
+      "text": "Maxie: Não me compare com o Archie.{SCROLL}O meu domínio do poder do Groudon sobre{NEWLINE}a terra vai muito além do que aquele{CLEAR}tolo conseguiria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#21",
+      "source_sha256": "f6a8ee8dd5641d14c1f3f53173b17d94f6a1066eeb33e186a3025a3efefba6bb",
+      "text": "Cyrus: Ninguém na Equipe Rocket maneja{NEWLINE}o poder espacial do Palkia como eu.{SCROLL}Com a gente aqui hoje, você não dá mais{NEWLINE}um passo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#22",
+      "source_sha256": "0edd710df33223b235951486ec2c08a70619380e6036ec021235e506d359a09d",
+      "text": "O seu poder não é grande coisa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#23",
+      "source_sha256": "4300821f47048666448b70d0a1063b1d234edf69641187ca9bd57fa2b1d4f2c0",
+      "text": "Só papo. Venham os dois juntos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#24",
+      "source_sha256": "25ed1c06eb3a45a1d759d3a756a0a825f75e7e4102f706e8a1aa6de3a1206b9f",
+      "text": "{VAR:0103:0}: Esse poder espacial de que{NEWLINE}você tanto se orgulha...{SCROLL}A gente o rompeu inúmeras vezes, no{NEWLINE}Monte Mortar, na entrada da Estrada da{CLEAR}Vitória e no campo de treinamento do{CLEAR}Planalto Índigo.{SCROLL}Mesmo que você controle o Palkia, não{NEWLINE}vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#25",
+      "source_sha256": "515baac23d180e886c485585637e5210ce74fd93f0a0b97526ef31515d1ded38",
+      "text": "Cyrus: Que pirralhice arrogante. Vou{NEWLINE}fazer você pagar com sangue!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#26",
+      "source_sha256": "f9e47bd9ee3fe09e5dbf8d73d591d92069d18979071b62321e3567b0f8b154d5",
+      "text": "Palkia: Paaa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#27",
+      "source_sha256": "dfa9640e94a3cb13797b8c5e9312de790004b7dd1e676c9035e4288aaaf4a003",
+      "text": "Cyrus: Palkia, o seu poder não{NEWLINE}era infinito?{SCROLL}Como isso foi acontecer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#28",
+      "source_sha256": "76c5dd96b46f6f05f00b0feddada72c65eb3fc0d41882c3dfa808b1e7fa1a121",
+      "text": "Maxie: Sem pânico, Cyrus.{SCROLL}O Groudon e eu vamos mostrar a essa{NEWLINE}lenda da Liga que nenhum mortal detém o{CLEAR}poder do deus da terra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#29",
+      "source_sha256": "53d1b17296a2a0ea5d716671e50e132b6f0b1a63cee18299c7298543a013fa45",
+      "text": "Groudon: Grooo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#30",
+      "source_sha256": "2c519bbab590dade69773fa5f58c5a8e0aabfb228e914415de4959ab9c800489",
+      "text": "Maxie: Groudon, até você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#31",
+      "source_sha256": "199b8c37ee77c21a2d7e46d81fff18d2ce9f61b1761ea9a7545a2db0f9319c8c",
+      "text": "{VAR:0103:0}: Vocês escravizaram{NEWLINE}Pokémon Lendários com Poké Bolas de{CLEAR}lavagem cerebral.{SCROLL}Como é que eles iam ter vontade de{NEWLINE}lutar por vocês até o fim?{SCROLL}Por isso, a derrota era inevitável.{SCROLL}Passem o resto da vida pensando nos{NEWLINE}seus crimes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#32",
+      "source_sha256": "4476e842a4d8ac2eb21a103a0e36c58d6ebbed9e13be938f5b2de58ca1edc5a9",
+      "text": "{VAR:0103:0}! Você nos salvou! A Equipe{NEWLINE}Rocket foi derrotada! Oba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#33",
+      "source_sha256": "7d353da56239a656d4707eac0cc7fac36ba41089b899f6684eca2b3e5884f8f9",
+      "text": "{VAR:0103:0}: Espaço ou terra, tanto faz.{SCROLL}Vocês só forçam os Pokémon a obedecer{NEWLINE}com lavagem cerebral.{SCROLL}Um poder usado assim desaba com{NEWLINE}um toque, mesmo com os dois ao{CLEAR}mesmo tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#34",
+      "source_sha256": "00358f0ab133cf1bc0a51cced4abca74f6fb252e3d4c368a98ac1c716fd976fc",
+      "text": "Cyrus: Quem, como você, trata{NEWLINE}sentimentos e laços com Pokémon como{CLEAR}dever de casa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#35",
+      "source_sha256": "338f55181e41aa7b5d91210e4868897523950d4f90c5bfe9ff460bca58bccde1",
+      "text": "Maxie: ...nunca vai entender a força e a{NEWLINE}emoção da conquista pela violência.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#36",
+      "source_sha256": "f3a0a84e79893bd3ce6ecbeb85d534c00a4318326a4fec433e16119190234662",
+      "text": "Cyrus: Hoje você vai pagar com a vida...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#37",
+      "source_sha256": "2104c6abbadd705ff737d565faa6e51025b85f441900ca5b69fa45f0bdb41ce8",
+      "text": "Maxie: ...por essa estupidez ingênua!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#38",
+      "source_sha256": "4076822ee680070c7770d98b512b820d797fa3af9912296b84ccfffceffd425d",
+      "text": "Cyrus: Você só me venceu por sorte.{SCROLL}Se eu comandasse sozinho os poderes do{NEWLINE}tempo, do espaço e da reversão, você{CLEAR}não seria páreo para mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#39",
+      "source_sha256": "a16a514977a576de3f278bbf9370cb4f4b9622dbfa75202ded63f2e99f223ab8",
+      "text": "Maxie: Talvez você tenha razão.{SCROLL}Nunca dominei o verdadeiro poder do{NEWLINE}Groudon, e por isso perdi de forma{CLEAR}tão completa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#40",
+      "source_sha256": "dae6569c2e6c372b90f8a2167fc0745e1a2f0d2979fe21cb0db98a9c6aa5e1ff",
+      "text": "A Equipe Rocket é um pesadelo em vida.{SCROLL}Por favor, acabe logo com isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#41",
+      "source_sha256": "498f394164845460c2c3b10d57a5b8a3306fd08c1d5579a7807bbbe658487bcc",
+      "text": "Quando a Equipe Rocket nos arrastou{NEWLINE}para cá, levamos socos e chutes o{CLEAR}caminho todo.{SCROLL}São uns monstros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#42",
+      "source_sha256": "7b8c2cb977a77b5df009fe331cdb033bf3f67dee21d813a034eb26d518a00be1",
+      "text": "Sejam quais forem os motivos, o que a{NEWLINE}Equipe Rocket fez é imperdoável.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0516#43",
+      "source_sha256": "606f8a29e19885b48ee53b208646f852219b5a8a48d17010ba67089c22a37cc9",
+      "text": "Eu estava aqui rezando em silêncio para{NEWLINE}alguém vir me salvar, e aí você{CLEAR}apareceu mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

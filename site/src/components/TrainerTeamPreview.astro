@@ -6,11 +6,11 @@ const { team, compact = false } = Astro.props as { team: Trainer['team']; compac
 const List = compact ? 'span' : 'ul';
 const Entry = compact ? 'span' : 'li';
 ---
-<List class:list={['team-preview', { 'team-preview-compact': compact }]} aria-label={compact ? undefined : 'Team Pokémon'} aria-hidden={compact ? 'true' : undefined}>
-  {team.map(mon => <Entry class="preview-mon" title={`${mon.name} · Lv. ${mon.level}`}>
+<List class:list={['team-preview', { 'team-preview-compact': compact }]} aria-label={compact ? undefined : 'Pokémon da equipe'} aria-hidden={compact ? 'true' : undefined}>
+  {team.map(mon => <Entry class="preview-mon" title={`${mon.name} · Nv. ${mon.level}`}>
     {speciesById.has(mon.id!) ? <PokemonImage s={speciesById.get(mon.id!)!} inline={compact} /> : <span class="unknown-mon" aria-hidden="true">?</span>}
     {!compact && <span class="preview-name">{mon.name}</span>}
-    {!compact && <span class="preview-level">Lv. {mon.level}</span>}
+    {!compact && <span class="preview-level">Nv. {mon.level}</span>}
   </Entry>)}
 </List>
 <style is:global>

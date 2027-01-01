@@ -6,32 +6,32 @@ import Type from '../../components/Type.astro';
 import { tutors, moveById, moveUrl, speciesById, areaUrl, url, tutorCost } from '../../lib/data';
 const rows = [...tutors].sort((a, b) => a.moveName.localeCompare(b.moveName));
 ---
-<StarlightPage frontmatter={{ title: 'Move tutors', description: 'Every move tutor in Origin HeartGold: move, place, cost and which Pokémon can learn it.', tableOfContents: false }}>
-	<p>Find a tutor by move, location or eligible Pokémon. Check the cost and linked quest before visiting: even a free tutor may require story progress. For tutors with no complete compatible Pokémon list, follow the quest or location for requirements.</p>
+<StarlightPage frontmatter={{ title: 'Tutores de golpes', description: 'Todos os tutores de golpes de Origin HeartGold: golpe, local, custo e quais Pokémon podem aprender.', tableOfContents: false }}>
+	<p>Encontre um tutor por golpe, local ou Pokémon elegível. Verifique o custo e a missão vinculada antes de ir: mesmo um tutor gratuito pode exigir progresso na história. Para tutores sem lista completa de Pokémon compatíveis, siga a missão ou o local para ver os requisitos.</p>
 	<div class="table-filter" data-table="tutor-table">
-		<input type="search" placeholder="Search moves, places or Pokémon…" aria-label="Search tutors" />
+		<input type="search" placeholder="Buscar golpes, locais ou Pokémon…" aria-label="Buscar tutores" />
 		<span class="filter-count" aria-live="polite"></span>
 	</div>
-	<table id="tutor-table" class="compact"><caption class="sr-only">Move tutors</caption>
-		<thead><tr><th>Move</th><th>Type</th><th>Where</th><th>Cost</th><th>Who can learn it</th></tr></thead>
+	<table id="tutor-table" class="compact"><caption class="sr-only">Tutores de golpes</caption>
+		<thead><tr><th>Golpe</th><th>Tipo</th><th>Onde</th><th>Custo</th><th>Quem pode aprender</th></tr></thead>
 		<tbody>
 			{rows.map((t) => { const m = moveById.get(t.move); const first = t.quests[0]; return (
 				<tr id={`tutor-${t.move}`}>
 					<td>
 						<a href={moveUrl(m)}>{t.moveName}</a>{t.game && <span class="sr-only"> {t.game}</span>}
 
-						{t.note && <><br /><span class="small">({t.note.text}; <a href={url(t.note.href)}>see known issues</a>)</span><span class="sr-only"> {t.note.alias}</span></>}
+						{t.note && <><br /><span class="small">({t.note.text}; <a href={url(t.note.href)}>ver problemas conhecidos</a>)</span><span class="sr-only"> {t.note.alias}</span></>}
 					</td>
 					<td>{m && <Type type={m.type} />}</td>
 					<td>
 						{t.places.map((p, i) => <>{i > 0 && ', '}{p.area ? <a href={areaUrl(p.area)}>{p.place}</a> : p.place}</>)}
 						{playerTutorAccess(t).map(text => <span class="ability-summary small">{text}</span>)}
-						{t.quests.length > 0 && <span class="small"> · see {t.quests.map((q, i) => <>{i > 0 && ', '}<a href={url(q.href)}>{q.title}</a></>)}</span>}
+						{t.quests.length > 0 && <span class="small"> · veja {t.quests.map((q, i) => <>{i > 0 && ', '}<a href={url(q.href)}>{q.title}</a></>)}</span>}
 					</td>
 					<td>{tutorCost(t.cost)}</td>
-					<td>{t.species === 'all' ? 'any Pokémon' : t.species === 'restricted' ? (
-						first ? <>only some Pokémon (<a href={url(first.href)}>see the quest</a>)</>
-							: t.places[0]?.area ? <>only some Pokémon (<a href={areaUrl(t.places[0].area)}>see the location</a>)</> : 'only some Pokémon'
+					<td>{t.species === 'all' ? 'qualquer Pokémon' : t.species === 'restricted' ? (
+						first ? <>apenas alguns Pokémon (<a href={url(first.href)}>ver missão</a>)</>
+							: t.places[0]?.area ? <>apenas alguns Pokémon (<a href={areaUrl(t.places[0].area)}>ver local</a>)</> : 'apenas alguns Pokémon'
 					) : (
 						<details><summary>{t.species.length} Pokémon</summary>
 							{t.species.map((id, i) => { const s = speciesById.get(id); return <>{i > 0 && ', '}{s ? <a href={url(`/pokemon/${s.slug}/`)}>{s.name}</a> : `#${id}`}</>; })}

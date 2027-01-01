@@ -1,65 +1,65 @@
 id = "ch26-mahogany-rocket-hq-glacier-badge"
 order = 26
-title = "Chapter 26: Mahogany Town, the Team Rocket HQ and the Glacier Badge"
-summary = "The souvenir shop that hides a Rocket base, the Boot Camp Ruins, the HQ's three floors and Pryce's no-weather Gym."
+title = "Capítulo 26: Mahogany Town, o Team Rocket HQ e a Insígnia da Geleira"
+summary = "A loja de lembranças que esconde uma base Rocket, as Boot Camp Ruins, os três andares do QG e o Ginásio sem clima de Pryce."
 kind = "story"
 hidden_items = ["Team Rocket HQ", "Team Rocket HQ B2F"]
 intro = """
-The jamming radio waves at the Lake of Rage come from a **Team Rocket base under the Mahogany Town souvenir shop**. **Lance, Pryce, Gold and Crystal** go in with you, but the shop clerk denies everything: Pryce sends you to search outside. The old Rocket training camp, the **Boot Camp Ruins** at the east end of Mt. Mortar B1F, hides the secret passage into the base. When the base falls, Pryce cancels his retirement and the Gym reopens.
+As ondas de rádio que causam interferência em Lake of Rage vêm de uma **base da Equipe Rocket sob a loja de lembranças de Mahogany Town**. **Lance, Pryce, Gold e Crystal** entram com você, mas o atendente da loja nega tudo: Pryce manda você procurar do lado de fora. O antigo campo de treinamento da Equipe Rocket, as **Boot Camp Ruins** na ponta leste de Mt. Mortar B1F, esconde a passagem secreta para dentro da base. Quando a base cai, Pryce cancela a aposentadoria e o Ginásio reabre.
 
-**Main quest in this chapter:** search the shop with Pryce, crack the password in the Boot Camp Ruins, fight through the HQ's B1F, B2F and B3F to Archer's room and the radio room, then win the **Glacier Badge**.
+**Missão principal neste capítulo:** revistar a loja com Pryce, decifrar a senha nas Boot Camp Ruins, abrir caminho pelo B1F, B2F e B3F do QG até a sala de Archer e a sala do rádio, e conquistar a **Insígnia da Geleira**.
 
-**Before the Glacier Badge:** the Game Corner magnet cheater in Goldenrod. **Don't miss the Rainbow Wing:** it is an item ball in Archer's room and you need it for the Bell Tower in Chapter 30 (the shop guard lets you back into the base afterwards).
+**Antes da Insígnia da Geleira:** o trapaceiro do ímã no Cassino de Goldenrod. **Não perca a Rainbow Wing:** é uma Poké Ball de item na sala de Archer e você precisa dela para a Bell Tower no Capítulo 30 (o guarda da loja deixa você voltar para a base depois).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**The souvenir shop and the Boot Camp Ruins.** Walk up to the shop door: Gold, Crystal, Lance and Pryce go in with you. Talk to **Pryce** inside; he sends you to search outside. Go to the Boot Camp Ruins (the door is at the far east end of Mt. Mortar B1F, Chapter 25). Your friend (Green for male players, Red for female players) and Silver wait there. Check the **PC in the office** (it needs a five-digit password), read **Archer's notebook** in the big hall and work out the digits from the Pokédex numbers on the crumpled note: the code is **1 4 2 4 6**. The passage into the base opens in the room to the south.
+**A loja de lembranças e as Boot Camp Ruins.** Aproxime-se da porta da loja: Gold, Crystal, Lance e Pryce entram com você. Fale com **Pryce** lá dentro; ele manda você procurar do lado de fora. Vá às Boot Camp Ruins (a porta fica bem na extremidade leste de Mt. Mortar B1F, Capítulo 25). Seu amigo (Green para jogadores meninos, Red para jogadoras meninas) e Silver esperam lá. Examine o **PC no escritório** (pede uma senha de cinco dígitos), leia o **caderno de Archer** no grande salão e descubra os dígitos pelos números da Pokédex no bilhete amassado: o código é **1 4 2 4 6**. A passagem para a base abre na sala ao sul.
 """
 unlocks = ["q-0323"]
-evidence = "guide/11 q-0323 (script file 881: vars 0x4098 = 21 to 26 along the ruins; file 88 and 926 for the shop, @498 SetVar 0x4098 = 18, @422 = 19, @736 = 20), guide/11 q-0324 step 1 (Pryce tells you to search outside)."
+evidence = "guide/11 q-0323 (arquivo de script 881: vars 0x4098 = 21 a 26 pelas ruínas; arquivos 88 e 926 para a loja, @498 SetVar 0x4098 = 18, @422 = 19, @736 = 20), guide/11 q-0324 etapa 1 (Pryce manda procurar do lado de fora)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**The Team Rocket HQ.** The base has three floors and Archer's room. B1F: Persian statues are cameras that call Grunts; the control room opens every passage and a **Sun Stone** lies on this floor. B2F: Butch and Cassidy, Scientist Fujimoto (beat him for the **Secret Key**) and Karen, who is beating Silver. B3F: the Executives' room door needs the Secret Key and two passwords ("Slowpoke Tail" and "Raticate Tail"); behind it "Giovanni" is Petrel in disguise. Archer's room is a Double Battle followed straight by Archer himself, **with no healing in between**. The last fight is the radio room, where you stop the Electrode. **Talk to Petrel's Chatot on B2F before you leave** (one chance). **This closes for good:** the girl with the listless Sentret on Route 43 no longer asks for the berry once the HQ is cleared.
+**O Team Rocket HQ.** A base tem três andares e a sala de Archer. B1F: estátuas de Persian são câmeras que chamam Recrutas; a sala de controle abre todas as passagens e uma **Sun Stone** fica nesse andar. B2F: Butch e Cassidy, Scientist Fujimoto (derrote-o pela **Secret Key**) e Karen, que está derrotando Silver. B3F: a porta da sala dos Executivos exige a Secret Key e duas senhas ("Slowpoke Tail" e "Raticate Tail"); atrás dela, "Giovanni" é Petrel disfarçado. A sala de Archer tem uma Batalha em Dupla seguida direto pelo próprio Archer, **sem cura no meio**. A última luta é na sala do rádio, onde você para os Electrode. **Fale com o Chatot de Petrel no B2F antes de sair** (chance única). **Isso encerra para sempre:** a garota com o Sentret abatido na Rota 43 não pede mais a fruta depois que o QG é limpo.
 """
 unlocks = ["q-0324", "q-0335"]
 closes = ["q-0333"]
-evidence = "guide/11 q-0324 (script files 89 and 90: @716 SetVar 0x4098 = 27, @2331 / @3047 = 28, file 90 @811 = 29, @3001 = 30; file 933 @3313 = 31; the Chatot is gone once you leave B2F), guide/12 q-0335 (Secret Key and the two passwords), guide/12 q-0333 ('once the HQ is cleared, she no longer asks for the berry')."
+evidence = "guide/11 q-0324 (arquivos de script 89 e 90: @716 SetVar 0x4098 = 27, @2331 / @3047 = 28, arquivo 90 @811 = 29, @3001 = 30; arquivo 933 @3313 = 31; o Chatot some quando você sai do B2F), guide/12 q-0335 (Secret Key e as duas senhas), guide/12 q-0333 ('depois que o QG é limpo, ela não pede mais a fruta')."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**The Mahogany Gym.** The Gym reopens because Pryce cancels his retirement. It is a **Double Battle** (you need at least 2 Pokémon) and Pryce refuses anyone carrying a Pokémon whose Ability changes the weather (the check is by species). Win for the **Glacier Badge**. **This closes for good:** the Game Corner magnet cheater in Goldenrod. After the HQ the nurse-assistant in the Mahogany Pokémon Center gives you Durin Berries for the Ice Path, and a flock of Pidgeot and Noctowl squabbles on Route 43.
+**O Ginásio de Mahogany.** O Ginásio reabre porque Pryce cancela a aposentadoria. É uma **Batalha em Dupla** (você precisa de pelo menos 2 Pokémon) e Pryce recusa qualquer pessoa levando um Pokémon cuja Habilidade altere o clima (a verificação é por espécie). Vença para ganhar a **Insígnia da Geleira**. **Isso encerra para sempre:** o trapaceiro do ímã no Cassino de Goldenrod. Após o QG, a assistente de enfermeira no Centro Pokémon de Mahogany dá Durin Berries para a Ice Path, e um bando de Pidgeot e Noctowl briga na Rota 43.
 """
 unlocks = ["q-0325", "q-0327", "q-0336"]
 closes = ["q-0264"]
-evidence = "guide/11 q-0325 (Gym only after the HQ chapter, Pryce's no-weather list, known issue pryces-weather-rule), q-0327 (after the HQ chapter), guide/12 q-0336 (flock appears after the HQ). guide/09 q-0264 ('before the Glacier Badge')."
+evidence = "guide/11 q-0325 (Ginásio só após o capítulo do QG, lista sem clima de Pryce, problema conhecido pryces-weather-rule), q-0327 (após o capítulo do QG), guide/12 q-0336 (bando aparece após o QG). guide/09 q-0264 ('antes da Insígnia da Geleira')."
 
 [[quests]]
 id = "q-0323"
-available_note = "The door to the ruins is at the east end of Mt. Mortar B1F."
+available_note = "A porta para as ruínas fica na ponta leste de Mt. Mortar B1F."
 
 [[quests]]
 id = "q-0324"
-level_note = "Karen is Lv. 90; Archer's room is a Double Battle followed by Archer."
+level_note = "Karen é Nv. 90; a sala de Archer é uma Batalha em Dupla seguida de Archer."
 
 [[quests]]
 id = "q-0335"
 needs = ["q-0324"]
-available_note = "Needs the Secret Key from B2F."
-level_note = "Charon, Cyrus, Ariana and Lawrence are Lv. 87-90; Petrel is Lv. 86-87."
+available_note = "Exige a Secret Key do B2F."
+level_note = "Charon, Cyrus, Ariana e Lawrence são Nv. 87-90; Petrel é Nv. 86-87."
 
 [[quests]]
 id = "q-0325"
 needs = ["q-0324"]
-available_note = "Needs at least 2 Pokémon and none on Pryce's weather list."
-level_note = "Pryce's team is Lv. 85."
+available_note = "Exige pelo menos 2 Pokémon e nenhum na lista de clima de Pryce."
+level_note = "A equipe de Pryce é Nv. 85."
 
 [[quests]]
 id = "q-0327"

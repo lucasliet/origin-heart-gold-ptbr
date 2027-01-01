@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 259,
+  "source_bank_sha256": "76458f0d5aa57b1e6c800635994e4e5cbd3e60221c7d42e7baab028e72d5e711",
+  "strings": [
+    {
+      "ref": "a027/0259#0",
+      "source_sha256": "aae2f47bab17c66392f69d8bcef3ac1291a117f6b0c50b34b9c4965159bd3b6e",
+      "text": "{VAR:0103:0} e {VAR:0103:1} estão{NEWLINE}viajando juntos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#1",
+      "source_sha256": "afccb93351c1d0932c6d7d42b2844bc99682ea7b268fea97e8cbf1de0e624557",
+      "text": "{VAR:0103:0}: Se eu achar um Pokémon, vou{NEWLINE}dar um jeito de capturá-lo e virar{CLEAR}Treinador Pokémon!{SCROLL}Sabe o que é um Treinador Pokémon,{NEWLINE}não sabe? É quem põe os Pokémon{CLEAR}para batalhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#2",
+      "source_sha256": "fe55be4f05b623d17effd78d30f7fbff743157a8e3f573d7f177338e45800898",
+      "text": "{VAR:0103:0}: Os Pokémon sabem golpes de{NEWLINE}todo tipo!{SCROLL}Na batalha, o Treinador Pokémon diz{NEWLINE}aos Pokémon quais golpes usar. Não{CLEAR}é demais?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#3",
+      "source_sha256": "5afbd6cfdbddd59c6591c26314664566b2572f9a9e9a942e8361b00feafb9d47",
+      "text": "{VAR:0103:0}: Também quero muito ter logo o{NEWLINE}meu próprio Pokémon.{SCROLL}Aí eu poderia viajar pelo mundo com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#4",
+      "source_sha256": "e4039989886305cbea58df66aa36ddb10eeeeea16001e63424fe08be13f2dc08",
+      "text": "{VAR:0103:0}: Com certeza tem um Pokémon{NEWLINE}mítico naquele lago.{SCROLL}Todo mundo diz que não tem nada lá, mas{NEWLINE}eu acredito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#5",
+      "source_sha256": "258b17958a40660f68f9c771955204f0af2040743a130d405004940c323476a3",
+      "text": "{VAR:0103:0}: Eu vou ser Treinador Pokémon,{NEWLINE}com certeza!{SCROLL}E não um Treinador qualquer: o mais{NEWLINE}forte de todos! Porque é o meu sonho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#6",
+      "source_sha256": "12b3c0dab1c2b5fa876090fd7cfed5f279269af0195a39e338436ac438c8d2b3",
+      "text": "{VAR:0103:0}: Não fique só me ouvindo falar.{NEWLINE}Vamos ao lago!{SCROLL}A empolgação é tanta que não consigo{NEWLINE}ficar parado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#7",
+      "source_sha256": "dadbe564c28536fbe07b5073928fbf4782728bcecf13f1c7ee2bcabf6e06c275",
+      "text": "{VAR:0103:0}: Certo! Vamos logo!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#8",
+      "source_sha256": "8b42f034d80798db507c8f30d04a56030e084968d5c32329989f9d081ce8fc76",
+      "text": "{VAR:0103:0}: Agora há pouco, eu também só{NEWLINE}usei o Pokémon de outra pessoa porque{CLEAR}não tive escolha.{SCROLL}Mas ele é de outra pessoa... Depois vou{NEWLINE}ter que devolver.{SCROLL}Mesmo sendo o primeiro Pokémon com{NEWLINE}quem batalhei...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#9",
+      "source_sha256": "728a5714e3fc2dcba81ecbc2471fa9161f0127884ce1df191b2e78ffde1c3560",
+      "text": "{VAR:0103:0}: Quero ficar mais forte junto{NEWLINE}com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#10",
+      "source_sha256": "cb72670549f9a835a6268282f93c2d45c0010dbb63034234d1874de2806e545a",
+      "text": "{VAR:0103:0}: Chega de conversa.{NEWLINE}Vamos logo...{SCROLL}Ei, você não acha que estamos andando{NEWLINE}mais devagar do que antes?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#11",
+      "source_sha256": "00d0c053ab1444e15d53eb7201d9440d781310ca0fb697db16d89a446e65e06d",
+      "text": "Blue: Espere aí, {VAR:0103:0}! Vai usar uma{NEWLINE}Corda de Fuga aqui? Vai mesmo cair fora{CLEAR}e me largar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#12",
+      "source_sha256": "98e04b44325fb0650fb1736da5f229c5da52b113b05792cd8eab98432595aa54",
+      "text": "Blue: Espere aí! {VAR:0103:0}! Vai usar{NEWLINE}Teletransporte aqui? Vai mesmo cair{CLEAR}fora e me largar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#13",
+      "source_sha256": "dbb3c17068f6d13c6b44d24195bee02c8ef76ee44e1722ad45dc92b6de7cdbbe",
+      "text": "Blue: Dizem que tem uma casa{NEWLINE}mal-assombrada por aqui. Não que eu{CLEAR}esteja com medo, mas vamos andando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#14",
+      "source_sha256": "bd5b279433acbc69b9fde0a6f278d3a03afd4f2cb6276747b5eca19324e95130",
+      "text": "Blue: Dois Pokémon selvagens saltaram{NEWLINE}ao mesmo tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#15",
+      "source_sha256": "d1c500a5889dd6d73307ff9c15d80380046ddf27aae2e445b72e038debdc5d03",
+      "text": "Blue: Os meus Pokémon são bem{NEWLINE}equilibrados. Não me prendo a um{CLEAR}tipo só.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#16",
+      "source_sha256": "3d3eef8c6f3b61540ef073a8dcb52de426316dc5e999f0e6202e05e7fea88a0f",
+      "text": "Blue: Batalhar ao lado de {VAR:0103:0}...{NEWLINE}Que nostalgia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#17",
+      "source_sha256": "475e86c4e2f57d68985ab9236d04c4cded67301e930191f69910304edfc980b3",
+      "text": "Blue: Que bobagem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#18",
+      "source_sha256": "9fa33f6669789a8c640414befc2b3719b80b6957e88f9d04a0b6985010c6a6b8",
+      "text": "Yellow: Vai usar isso? Yellow vai ficar{NEWLINE}sem ninguém...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#19",
+      "source_sha256": "9fa33f6669789a8c640414befc2b3719b80b6957e88f9d04a0b6985010c6a6b8",
+      "text": "Yellow: Vai usar isso? Yellow vai ficar{NEWLINE}sem ninguém...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#20",
+      "source_sha256": "ad4b9216d61145abd3ed8a9a21443d08a25ab431d67b443413be184036436e8f",
+      "text": "Yellow: Por aí não. A gente vai se{NEWLINE}perder lá embaixo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#21",
+      "source_sha256": "b23e12912c006b516b60a7a34666a33f4e6db19dc8f322f3dfce7e2e66fd0f21",
+      "text": "Yellow: Adoro golpes como Grunhido e{NEWLINE}Minimizar... golpes que podem salvar a{CLEAR}vida de um Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#22",
+      "source_sha256": "343658473cd727730b3d78d951404b3700cda273f4fdc0a104cb46e24f69ba63",
+      "text": "Yellow: Nesta caverna... não dá para{NEWLINE}saber por onde se está andando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#23",
+      "source_sha256": "84f8af0ee15b1242b0c6564aaf6d0affecec64238fb7e6e0a6242ec61aff7ae9",
+      "text": "Yellow: {VAR:0103:0}, você ficou tão{NEWLINE}forte porque está com os Pokémon há{CLEAR}muito tempo?{SCROLL}Aposto que é isso! Yellow também vai{NEWLINE}se esforçar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#24",
+      "source_sha256": "c35db5024d7f9967715cd7acc7dec7c353082a5c1e8c63f5f476944baf5e3047",
+      "text": "Riley: Se você usar isso, vamos ter que{NEWLINE}nos despedir aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#25",
+      "source_sha256": "e589fe3cb34f65600d940ce4e4499cb78a308bd797e974b13cfa3d693b246985",
+      "text": "Riley: Se você usar esse golpe, vamos{NEWLINE}ter que nos despedir aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#26",
+      "source_sha256": "6ed92558231668cc8044d22c331f0d3e50ab315a4b8a6db05bfc8893ab2c5215",
+      "text": "Riley: Ha-ha, tem razão. Treinando aqui,{NEWLINE}acho que tenho mesmo tempo de sobra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#27",
+      "source_sha256": "4df1a2b093010855eceb9fa1682fc8afbab29d3dc356dfc0e5165a081b502781",
+      "text": "Riley: Isto aqui já foi uma{NEWLINE}mina próspera.{SCROLL}Agora o ferro acabou, e só restaram{NEWLINE}os Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#28",
+      "source_sha256": "72d0c3691fb52d5681492d60b6297873a96adcc75974f8b5d6586f898426f2ba",
+      "text": "Riley: Já conheceu o Byron? É o Líder de{NEWLINE}Ginásio da Cidade de Canalave.{SCROLL}Ele quer que eu também vire Líder de{NEWLINE}Ginásio, mas já existe o Roark, sabe...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#29",
+      "source_sha256": "76c957701b501897f04147ab24a124676370bed8e4bf52e5af8fb33e7766976f",
+      "text": "Riley: Quando um Treinador de{NEWLINE}Pokémon do tipo Aço enfrenta{CLEAR}Pokémon do tipo Aço,{SCROLL}é como batalhar contra si mesmo. Pois{NEWLINE}é... Vencer a si mesmo é mais difícil do{CLEAR}que vencer qualquer outro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#30",
+      "source_sha256": "56ee96ce8017c590b14d6c4d9117f4b2971fb7325cafe3b3460cb12d85ec081f",
+      "text": "Riley: Por que os Pokémon estão{NEWLINE}tão agitados?{SCROLL}Isso me preocupa... Vamos depressa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#31",
+      "source_sha256": "b63b3e25c4a0a81cdb12bd2cbf925b7c584a5fdfe39da87dea629f5d8804905f",
+      "text": "Riley: Obrigado por me salvar. Por{NEWLINE}favor, aceite este Pokémon... O nome{CLEAR}dele é Luca. Pode levá-lo com você?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#32",
+      "source_sha256": "51252e3d6321fdbe073a54e5aa0ee2582018680c96c131c2f485c005ec092a19",
+      "text": "Riley: Obrigado!{SCROLL}Espero que você mostre ao Luca o{NEWLINE}quanto o mundo é grande.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#33",
+      "source_sha256": "17ffe05f851b6afdaa6755d68f780d1d7c1c3e3ff35ec63d6b582f1a75cd81e3",
+      "text": "Riley: Obrigado...{SCROLL}Mas parece que você não pode levar{NEWLINE}mais Pokémon.{SCROLL}Tudo bem. Eu espero por você aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#34",
+      "source_sha256": "ddec8c7c1ea34fb4c8a2b29e31d3d953b8911d2214404f3727decf8607146c33",
+      "text": "Riley: Por favor, aceite. É a prova da{NEWLINE}nossa amizade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#35",
+      "source_sha256": "ff02316e929170a94f5fca67584fee2770749f1afbcfbe954ac5bbdb0e495561",
+      "text": "Riley: Foi muito divertido viajar{NEWLINE}com você.{SCROLL}Também quero testar a minha força em{NEWLINE}lugares de todo tipo.{SCROLL}Espero que a gente se reencontre.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#36",
+      "source_sha256": "9124c9e4eeb940d76ab88432c6dde8b3aa59fa5aad8ca147a8e8029f2e76a960",
+      "text": "Marley: ...Vai me deixar para trás?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#37",
+      "source_sha256": "9124c9e4eeb940d76ab88432c6dde8b3aa59fa5aad8ca147a8e8029f2e76a960",
+      "text": "Marley: ...Vai me deixar para trás?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#38",
+      "source_sha256": "f1965fc55431f01de6a08687b43c05f63a92c2a85949822ae9c33ae1799ff6ad",
+      "text": "Marley: ...Desculpe, não consigo{NEWLINE}subir aí.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#39",
+      "source_sha256": "4af0126312e10cddb95cec80f8178020c98dfa4f10f61f2752994ab38b4c1b05",
+      "text": "Marley: ...Por aí não.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#40",
+      "source_sha256": "fbaaa403c8b426bfc44ad48a5fb98f86f35b6358a49ae504c6512dc92cec3aaa",
+      "text": "Marley: ...Você gosta mesmo de falar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#41",
+      "source_sha256": "09eda191effe7242d9bf34a1dec5ec52f4bd596258357019d34e23f89f6f819b",
+      "text": "Marley: ...O Pokémon dos{NEWLINE}campos floridos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#42",
+      "source_sha256": "6157d604726ca5da8f3260f56743ee05a4ada8956a94d0eaf5796440bfeb1355",
+      "text": "Misty: Ei, {VAR:0103:0}! Se usar isso, os{NEWLINE}meus Pokémon e eu vamos ficar para{CLEAR}trás! Não!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#43",
+      "source_sha256": "b39a29046a7bd2c9f8c86b199f6d8f7865a6c35791704f9aa3393f4564ff048e",
+      "text": "Misty: Ei, {VAR:0103:0}! Se usar isso, os{NEWLINE}meus Pokémon e eu vamos ficar para{CLEAR}trás! Não faça isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#44",
+      "source_sha256": "7437d51c51e6e476b0c8a9fb9add55b8ff988c3cbe5963022420551ad03a727c",
+      "text": "Misty: Por que gosto tanto do tipo{NEWLINE}Água? Sinceramente, nem eu sei. Como{CLEAR}posso dizer... Hmm... É que eu já me{CLEAR}decidi, só isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#45",
+      "source_sha256": "f047e5a47e1248e4f08c8724d68cc210e5e56a08d6247914efb4c9072171d891",
+      "text": "Misty: Não é que eu faça questão de ser{NEWLINE}a mais forte. Mas, quando perco, sinto{CLEAR}que falhei com os meus Pokémon. Eles se{CLEAR}esforçam tanto por mim que, como{CLEAR}Treinadora, tenho que retribuir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#46",
+      "source_sha256": "1760d790b9fa33d2f93a20362afa2f6dd576ad808d672f1fa9f3be5b2c0caf52",
+      "text": "Misty: Talvez alguns tenham achado{NEWLINE}que só comando o Ginásio de Cerulean{CLEAR}por causa do meu pai. Mas eu passei{CLEAR}na prova de Líder de Ginásio por{CLEAR}mérito meu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#47",
+      "source_sha256": "f32f2e633e7a51ab251c01a2823b9483fdd2ec5e1427c26c776253f581c44967",
+      "text": "Misty: Quem vira Líder de Ginásio{NEWLINE}precisa pensar em tudo. É um trabalho{CLEAR}cansativo demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#48",
+      "source_sha256": "2e775444461ce6d04ec7ee1fe7550344acc8487bef525a98a60eb8d484b050bc",
+      "text": "O efeito do Repelente acabou.{NEWLINE}Usar outro?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0259#49",
+      "source_sha256": "0c5120bf04583184301d57402ee5d457c943fc056de1e73e8fc0b6a655918cd5",
+      "text": "{VAR:0103:0} usou outro Repelente.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

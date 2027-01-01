@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 22,
+  "source_bank_sha256": "510e7cfd91f933732d7520fe77a9997cf948d4ba12b002b72874ef12b1a00723",
+  "strings": [
+    {
+      "ref": "a027/0022#0",
+      "source_sha256": "5c18bd2d1e61ec110e06ae1db342e49ee965c6ec6f8526f31424b2a7505e9567",
+      "text": "É uma árvore de Bolotas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#1",
+      "source_sha256": "37c0a4d08a3b042ae6519d578fcf8e4c70e879aafb11c9b1153b998b76136732",
+      "text": "...É uma {VAR:0108:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#2",
+      "source_sha256": "1030c968390d03c70e9ed5b7489b9b0dc53d3a19649ee114f595cd82150f41aa",
+      "text": "Não tem nenhuma Bolota...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#3",
+      "source_sha256": "71cf4310e09e610c03b33f70fb25c765a2d694dc0c57d67567b1286779a6fe4f",
+      "text": "{VAR:0103:0} recebeu{NEWLINE}{VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#4",
+      "source_sha256": "75d68e517b89b587fd9afeb80501b37618275582d33461cb775a9fdd50520157",
+      "text": "{VAR:0103:0} guardou a {VAR:0108:1} na{NEWLINE}Caixa de Bolotas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#5",
+      "source_sha256": "c1bf880230764def20fb1d6e01fbe439216ab7f20cbb6bd46cadb43ffdaf03ad",
+      "text": "...Ou era o que ia fazer, se já tivesse{NEWLINE}uma Caixa de Bolotas!{SCROLL}{VAR:0103:0} desistiu{NEWLINE}da {VAR:0108:1}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#6",
+      "source_sha256": "1c62ef2f27684746b33f5c952e701c92fa8ce6ce01886ba4ea6fd4cd0f765ce8",
+      "text": "...Ou era o que ia fazer, mas a Caixa de{NEWLINE}Bolotas está cheia!{SCROLL}{VAR:0103:0} desistiu{NEWLINE}da {VAR:0108:1}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0022#7",
+      "source_sha256": "846a5073692fe8a3d64c9bd73f840c42fd214fe6f8e6364b4bc3acc7b897c6d2",
+      "text": "Não há onde guardar, então é{NEWLINE}melhor deixar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

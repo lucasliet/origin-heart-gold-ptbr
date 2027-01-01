@@ -2,12 +2,12 @@
 // (home, 404) and at the top of the mobile navigation drawer. One list, so every page offers the same choices.
 export interface NavItem { label: string; href: string; cta?: boolean }
 export const PRIMARY_NAV: NavItem[] = [
-	{ label: 'Walkthrough', href: '/guide/' },
+	{ label: 'Detonado', href: '/guide/' },
 	{ label: 'Pokédex', href: '/pokemon/' },
-	{ label: 'Trainers', href: '/trainers/' },
+	{ label: 'Treinadores', href: '/trainers/' },
 	{ label: 'FAQ', href: '/faq/' },
-	{ label: 'Save editor', href: '/save-editor/' },
-	{ label: 'Get the patch', href: '/patch/', cta: true },
+	{ label: 'Editor de save', href: '/save-editor/' },
+	{ label: 'Baixar patch', href: '/patch/', cta: true },
 ];
 
 /** 'page' on the item's own page, 'true' inside its section (a Pokémon page under Pokédex), else undefined. */

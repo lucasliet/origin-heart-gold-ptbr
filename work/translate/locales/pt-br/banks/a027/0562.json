@@ -1,0 +1,789 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 562,
+  "source_bank_sha256": "32df741c27ae6d27dbe4527a1001f8a8bf24f008f9d32a1d928467b419559890",
+  "strings": [
+    {
+      "ref": "a027/0562#0",
+      "source_sha256": "d1f5d4eebf75b7e7ddc7b454977641f9f3d9efb0496ee0224c7212b18578ca85",
+      "text": "Olá. Quer que eu leve você de volta{NEWLINE}à Ilha Um? A passagem custa $500{CLEAR}por pessoa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#1",
+      "source_sha256": "663268c4e1ca98da967a089002572468a9f8aa7e0cc7f97eebbdf2997e589cb9",
+      "text": "Estamos sempre às ordens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#2",
+      "source_sha256": "c950b9920c198da45d80ea6a589a5707dd7455b29bf83ce0d40a66963d284c96",
+      "text": "Muito bem. Venha comigo, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#3",
+      "source_sha256": "b482f0f13a689d35a5dff56a4e6af3425e17db5becb739797dfe8dd10bd20fd4",
+      "text": "Desculpe, o seu dinheiro não dá para{NEWLINE}a passagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#4",
+      "source_sha256": "e4b5ed408ad160900024430b9c76cefe486cabbfc6eaa716e9dc08d44e257d28",
+      "text": "Esta é a Ilha Sete. Lar do santuário{NEWLINE}onde a relíquia é venerada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#5",
+      "source_sha256": "70120a2b22f0a91ac4dc660a2264fb2ae77931d99545157a5f780e91f092475f",
+      "text": "As Ilhas de Alto Mare são tão calmas{NEWLINE}e silenciosas. Seria um bom lugar para{CLEAR}se aposentar. Mas uma casa em um{CLEAR}ponto turístico destes deve custar{CLEAR}uma fortuna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#6",
+      "source_sha256": "4bc903c7ef9b773280d5500ede8789d9172182cc55ffe0e0b2c9a6eb26c58652",
+      "text": "Desde jovem eu queria conhecer as{NEWLINE}Ilhas de Alto Mare. Mas só depois de{CLEAR}me aposentar tive a chance de viajar{CLEAR}para tão longe. A gente passa a vida{CLEAR}inteira correndo até ter, enfim, um{CLEAR}momento de paz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#7",
+      "source_sha256": "959367973b78d644c24e95ad77c16e0b1753be341f17cd87927d0bc4e9e4bc67",
+      "text": "O lugar mais famoso da Ilha Sete é o{NEWLINE}Santuário da Relíquia, ao norte. Mas os{CLEAR}turistas só podem visitar a câmara de{CLEAR}pedra mais externa.{SCROLL}Para entrar no fundo do santuário, é{NEWLINE}preciso passar nas provas da{CLEAR}Peregrinação das Ilhas, que acontece{CLEAR}uma vez por ano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#8",
+      "source_sha256": "af976e2c930075cc62139f954226f7e1dc6f22de8ab8abb446b11a82c8370393",
+      "text": "Você é... {VAR:0103:0}, número um da Liga,{NEWLINE}não é? Que honra receber você na Ilha{CLEAR}Sete! Daqui a pouco começa a{CLEAR}Peregrinação das Ilhas, aqui nas Ilhas{CLEAR}de Alto Mare. Espero que nos honre com{CLEAR}a sua participação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#9",
+      "source_sha256": "9cf66477a45d34771fc38360ff64adbf38b64050029a70d1398292a6193a9724",
+      "text": "Que honra receber o Campeão na Ilha{NEWLINE}Sete! O desafio da Peregrinação das{CLEAR}Ilhas já começou. Ficaríamos muito{CLEAR}honrados se alguém do seu talento{CLEAR}participasse este ano. O que me diz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#10",
+      "source_sha256": "df3da5cb65bcee9a824ce2de4bdb6c8192edb3036f8177a122909297adf07103",
+      "text": "Vou participar da Peregrinação",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#11",
+      "source_sha256": "4bc48d979f5b32d0600deb4f5d6a9ca317908237a1b9956aac526f21099d40ae",
+      "text": "Vou pensar um pouco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#12",
+      "source_sha256": "d280da72db96147d078b190e4dc43420549a308f4321ac6d543372aa813db154",
+      "text": "Muito bem. Aguardo boas notícias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#13",
+      "source_sha256": "1c81e8a7c033b57a82b0977a8c79429a9216ebdc123159f2ac1ea90dd7e41978",
+      "text": "Muito obrigado por participar. Vou{NEWLINE}explicar as regras da Peregrinação das{CLEAR}Ilhas. Primeiro, vá da Ilha Um à Ilha{CLEAR}Seis e enfrente a prova do chefe de{CLEAR}cada ilha.{SCROLL}O chefe da Ilha Um é o diretor da{NEWLINE}biblioteca. A chefe da Ilha Dois é a Vó{CLEAR}Mae, do salão de treino. O da Ilha{CLEAR}Três, por enquanto, é um engenheiro{CLEAR}enviado pela Liga. O da Ilha Quatro é{CLEAR}um grandalhão de chapéu de palha. O{CLEAR}da Ilha Cinco é o Ancião dos monges. O{CLEAR}da Ilha Seis é o Treinador mais velho{CLEAR}da ilha.{SCROLL}Quando passar nas provas das seis{NEWLINE}primeiras ilhas, volte aqui e eu lhe{CLEAR}darei a prova final. Ao cumprir as{CLEAR}provas das sete ilhas, você terá{CLEAR}completado a Peregrinação.{SCROLL}Se tiver alguma dúvida durante o{NEWLINE}desafio, pode me perguntar{CLEAR}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#14",
+      "source_sha256": "916994f29e900dc823f3479973f2f782dd531897ea80948c755f943c771e249f",
+      "text": "O chefe da Ilha Um é o diretor da{NEWLINE}biblioteca. A chefe da Ilha Dois é a Vó{CLEAR}Mae, do salão de treino. O da Ilha{CLEAR}Três, por enquanto, é um engenheiro{CLEAR}enviado pela Liga. O da Ilha Quatro é{CLEAR}um grandalhão de chapéu de palha. O{CLEAR}da Ilha Cinco é o Ancião dos monges. O{CLEAR}da Ilha Seis é o Treinador mais velho{CLEAR}da ilha.{SCROLL}Quando passar nas provas das seis{NEWLINE}primeiras ilhas, volte aqui e eu lhe{CLEAR}darei a prova final. Ao cumprir as{CLEAR}provas das sete ilhas, você terá{CLEAR}completado a Peregrinação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#15",
+      "source_sha256": "32e2830ce23d27524d5f661bf8121377ffd5538eb3f95aff0f63584e85939492",
+      "text": "Recebi notícias de todos os chefes.{NEWLINE}Você passou em todas as provas das{CLEAR}seis primeiras ilhas. Agora a prova da{CLEAR}Ilha Sete pode começar.{SCROLL}A prova daqui é bem simples: vença meu{NEWLINE}neto e eu em uma Batalha em Dupla, e a{CLEAR}Peregrinação das Ilhas estará{CLEAR}completa. Podemos começar agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#16",
+      "source_sha256": "17b864c67d39be1b82dd66fe82a2e666c1bf3d603bfed413007db22159efb4fc",
+      "text": "Quando quiser começar, venha{NEWLINE}falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#17",
+      "source_sha256": "d1b888c002a23e71992015a42692473e0726ae0001a802c6d17068caeda491aa",
+      "text": "Muito bem. Vou reunir o público agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#18",
+      "source_sha256": "5fd26fbb967a04b282193e392d38cc60d679b06472730ab9701cffb71159c6c6",
+      "text": "Na verdade, para passar na prova da{NEWLINE}Ilha Sete, basta vencer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#19",
+      "source_sha256": "216be3e0fbb7bdd5edbd1b71a08bec503bcd27d24e046b2776a0b98fb61a2100",
+      "text": "Turistas e moradores! Quem vai{NEWLINE}encarar desta vez o desafio da{CLEAR}Peregrinação da Ilha Sete é ninguém{CLEAR}menos que {VAR:0103:0}, número um da Liga!{CLEAR}Como sinal de respeito, convidei todos{CLEAR}vocês para assistir.{SCROLL}Agora, meu neto e eu vamos enfrentar{NEWLINE}juntos o Campeão da Liga. Com certeza{CLEAR}será uma batalha emocionante, então{CLEAR}fiquem de olho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#20",
+      "source_sha256": "ab1e44f412585040970237aa80bd8aa6c43126cbed8d51c44c4c26972a9e4cd7",
+      "text": "A prova da peregrinação pode começar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#21",
+      "source_sha256": "5556fe2f371f99c4fde0e9a114b04d896f11bcd2d929358b5b6083f5452f3a68",
+      "text": "Era o que eu esperava do Campeão da{NEWLINE}Liga. Nem eu e meu neto juntos somos{CLEAR}páreo para você. Parabéns por passar{CLEAR}na prova final. A Peregrinação das Ilhas{CLEAR}está completa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#22",
+      "source_sha256": "fb663b35cba1ba65124bc3001c3bcec327181f9b40a0754ce1890c58cd4ddd2e",
+      "text": "Com a Peregrinação das Ilhas completa,{NEWLINE}você ganhou o direito de entrar no{CLEAR}fundo do Santuário da Relíquia. É o{CLEAR}lugar mais antigo e sagrado das Ilhas{CLEAR}de Alto Mare. Se deseja capturar{CLEAR}Pokémon lendários, o que há no{CLEAR}santuário talvez ajude.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#23",
+      "source_sha256": "960f93669d1fea1945cc91f448387be4f56d2acea0b9715389e098c817ef7bb4",
+      "text": "Sou enfermeira e cuido de Pokémon. Se{NEWLINE}os seus precisarem de cuidados,{CLEAR}posso ajudar.{SCROLL}Quer que eu cure os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#24",
+      "source_sha256": "e299728d34e704e4b2a7e941ea05c9bda396f4012ddc980c6d62c360ad32ab6f",
+      "text": "Quando precisar, venha falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#25",
+      "source_sha256": "2dd3a5ba10d9b18bba89946c393684c2ceeadf4705b733c3967de613603f450a",
+      "text": "Muito bem. Espere um momento,{NEWLINE}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#26",
+      "source_sha256": "f1053b816c9567fde2060c9d3966373fef9b7bd3b252896f53b6e6d782085904",
+      "text": "Seus Pokémon estão novinhos em folha.{NEWLINE}Leve-os com você e aproveite a viagem a{CLEAR}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#27",
+      "source_sha256": "86ffe730550f3e6153b7e59535c437e454fe6dc07c08cfb28146b556cbc6c1a5",
+      "text": "Blissey: Bliii-sey!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#28",
+      "source_sha256": "fdeac0310884384084cba27da5c1d36381983157e61d0a588f93d9a5ce572023",
+      "text": "Mal toquei nos petiscos que trouxe, e{NEWLINE}mais da metade já sumiu! Alguém pode me{CLEAR}explicar o que está acontecendo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#29",
+      "source_sha256": "e8620ea920a0d632c1c1bef313b24c37de68b36301b2d6e4c26424c4defd1be4",
+      "text": "Quando vejo os telhados de palha das{NEWLINE}casas da Ilha Sete, só penso em cuspir{CLEAR}fogo e queimar tudo.{SCROLL}Aaargh! Não consigo mais conter esta{NEWLINE}paixão ardente dentro de mim! Lute{CLEAR}comigo em uma batalha Pokémon e me{CLEAR}ajude a extravasar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#30",
+      "source_sha256": "7f6dbbd562331031333240dc79256948f17fc33d1c8dc1f70bbd6d4dbb90b95a",
+      "text": "Ah... Perder me esfriou bastante a{NEWLINE}cabeça. Não devia me exaltar tanto nas{CLEAR}férias. Desculpe por ter puxado você{CLEAR}para uma batalha do nada. Fique com{CLEAR}isto para compensar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#31",
+      "source_sha256": "93e11ad5e94d8929f9a5685e57694d83b1d420920f7aca750ed1100e9b53085d",
+      "text": "Ah... Perder me esfriou bastante a{NEWLINE}cabeça. Não devia me exaltar tanto{CLEAR}nas férias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#32",
+      "source_sha256": "69557c0dd3b6c5fb0973c78f9d7f43be7c8f0c4cc1e5ae09dd12be3f7d28ef6a",
+      "text": "Magmortar: Maaaaa-mor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#33",
+      "source_sha256": "82b2e3ac86105719be3d1799a299d801e755b10c6dc4b23d85622b0ea8794d4b",
+      "text": "Parece que algo bloqueia o caminho. Não{NEWLINE}dá para seguir em frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#34",
+      "source_sha256": "e8f64cd1a3bb62d96bc844c0ed811e2226e372f86d897c04a0882acd1fdfddb3",
+      "text": "{VAR:0100:1}: Nooo-tow!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#35",
+      "source_sha256": "77c15b4148612e06c6349bf236b9ad63f062769452b824df0d84cfb8737c34cf",
+      "text": "{VAR:0103:0}: {VAR:0100:1}, o que foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#36",
+      "source_sha256": "e94b9363e669499a5de0868eb39d539d661e101ad37126567df0e3f1ded1271e",
+      "text": "Kecleon está comendo petiscos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#37",
+      "source_sha256": "a81d2652d62a6ff893faf78a66e0b10b0c5b7a803529447e0645920ac77e47c0",
+      "text": "Kecleon: Keee-leo!{SCROLL}Assustado, Kecleon avançou em você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#38",
+      "source_sha256": "29f6b75fcd316eb0e0b6899bbce0e8c5661ea27a40eb07d9b6a976dc72f0b97e",
+      "text": "Hã? Está dizendo que um Kecleon roubou{NEWLINE}meus petiscos? Levou tudo aquilo de uma{CLEAR}vez? Que comilão.{SCROLL}Mas tudo bem, se foi um Pokémon que{NEWLINE}comeu. Pelo menos não foi desperdício.{CLEAR}Obrigado por descobrir o que{CLEAR}aconteceu. Ainda sobraram alguns{CLEAR}petiscos. Tome, fique com um.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#39",
+      "source_sha256": "990923888acc20b2aa979250951477b441041a603153309e1138e48beb3e5400",
+      "text": "Os petiscos que estavam nas mãos do{NEWLINE}Kecleon caíram no chão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#40",
+      "source_sha256": "27521e85db4aecbe8000f6cae23b3fd7e8591ec40930efa8222a3ccf9bbdfe2d",
+      "text": "Talvez por viverem tanto tempo perto{NEWLINE}das pessoas, alguns Pokémon passam a{CLEAR}gostar de comida de gente. De vez em{CLEAR}quando, tudo bem. Mas, se você pegar{CLEAR}um que só come isso, criá-lo vai custar{CLEAR}uma fortuna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#41",
+      "source_sha256": "96610b64281c889b8eca5ea285dcb8e5f120942d0c4e82315cd3f65923290759",
+      "text": "Este é o Santuário da Relíquia. Aqui se{NEWLINE}guarda a lendária relíquia capaz de se{CLEAR}ligar aos céus.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#42",
+      "source_sha256": "9a3c92b4328ba15c0e219aa86ba8f9a8231dd9edefa1cb6420456ef41f3eb378",
+      "text": "Uma velhinha muito generosa mora na{NEWLINE}casa a leste. Sempre que os turistas da{CLEAR}Ilha Sete têm problemas, vão pedir{CLEAR}ajuda a ela.{SCROLL}Uma vez, um Kecleon da ilha roubou o{NEWLINE}meu pacote, e foi ela que me ajudou{CLEAR}a recuperá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#43",
+      "source_sha256": "8f208c7ffe53d0dcdf57b55294f4a20000e18f1f0e2067b944e968565fd39a90",
+      "text": "No ano passado, falhei no desafio da{NEWLINE}Peregrinação das Ilhas, então fiquei na{CLEAR}ilha treinando pesado. Sinto que{CLEAR}melhorei bastante. Quer lutar comigo e{CLEAR}me ajudar a ver o meu nível?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#44",
+      "source_sha256": "596fd3a0647ed7af9ec8d857709f0d0d8114176f5ecab0e7cda352128c95a4f6",
+      "text": "Prefere batalha individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#45",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#46",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#47",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#48",
+      "source_sha256": "384e7c91e31a6ba7224a6ce74d0837673324e6d4b5d4651eddcd79710b19d9c0",
+      "text": "Muito bem! De um jeito ou de outro, eu{NEWLINE}não vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#49",
+      "source_sha256": "54f1c1b5896ab56ada00c9ef364a90bfb894efe07064eb3c61792a43baeca67f",
+      "text": "Ai, ai, perdi. Pelo visto, preciso me{NEWLINE}preparar mais antes de participar da{CLEAR}Peregrinação das Ilhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#50",
+      "source_sha256": "73711dd6d1ba340af40baada207c78c571762b8b16564437037f56b34ff56ed2",
+      "text": "Não dá para fazer uma Batalha em Dupla{NEWLINE}com um Pokémon só.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#51",
+      "source_sha256": "d0e620e8999321d5c04d4286df510b3ae26cc2c4ea2bf1cbdbb6e3f9153ff41d",
+      "text": "Você vai participar de uma Batalha em{NEWLINE}Dupla. Traga pelo menos dois Pokémon,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#52",
+      "source_sha256": "03f1eeeef4a836cc02631a171d5c9ec21da22ddeae697f3a771f92cfc74274b5",
+      "text": "Também quero participar da{NEWLINE}Peregrinação das Ilhas, mas acho que{CLEAR}ainda não tenho nível para isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#53",
+      "source_sha256": "5c7362e1e6e291d5b5ec0dee9006e07ebc762e3b26639752b22375d6c8455975",
+      "text": "Ouvi dizer que uma das provas da{NEWLINE}Peregrinação das Ilhas é vencer a{CLEAR}Vó Mae, na Ilha Dois. Mas ela é{CLEAR}famosa como a Treinadora mais forte{CLEAR}de Alto Mare. Nem falo dos{CLEAR}Treinadores de fora: duvido que{CLEAR}alguém daqui consiga vencê-la.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#54",
+      "source_sha256": "68cc70f5266d799cfb07cdfec6897e5e5d200a9594caed7f6bb90312b9d9da62",
+      "text": "Clamperl: Claaa-per!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#55",
+      "source_sha256": "1bf3f98db9bbc73c70bf8991ed085f7241b03730f39d7f603ee56956d31f2da3",
+      "text": "Ha-ha, como é fácil enganar aquela{NEWLINE}velha! As pérolas do Clamperl são mesmo{CLEAR}para colher. Assim, fiquei com a pérola{CLEAR}do meu Clamperl E AINDA ganhei uma{CLEAR}Pérola Grande de graça. Que lucro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#56",
+      "source_sha256": "810232b810b14bea5a652676f9748d5383a7ec8b82c27b80b15be73e53f4cb02",
+      "text": "Mentirosa! Devolva a Pérola Grande",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#57",
+      "source_sha256": "9e19c4b018d2f9a009cd1ff2c46b2299ea5581c8068d9d7d2303f0879dddf1a0",
+      "text": "Sei. Não é da minha conta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#58",
+      "source_sha256": "ced197291061101dbe5a79ed90a4b2556e964e96a00894b0b1bdbe865226b900",
+      "text": "{VAR:0103:0}: Então você estava enganando{NEWLINE}aquela velhinha! O seu Clamperl nunca{CLEAR}teve nada. Que coisa feia. Devolva a{CLEAR}Pérola Grande agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#59",
+      "source_sha256": "db402bac522cea8201bbc7c8141f86826e35deda46f4bce2a3572f6cdb6eba2b",
+      "text": "Ela quis dar, e eu quis aceitar. Ninguém{NEWLINE}pediu para você se meter.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#60",
+      "source_sha256": "2769ae4ed81bab4f1d6304e4f202934c5b46ddb38040a37e0f297bbf1d6fe5d7",
+      "text": "{VAR:0103:0}: Ela só quis dar porque você a{NEWLINE}enganou. Você não tem direito nenhum a{CLEAR}essa Pérola Grande!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#61",
+      "source_sha256": "731aa9ca73fb675b42b1cb85c5ba656d11bdaefc7b6785bb5b0713e7055d8623",
+      "text": "Você é barulhento demais. Cale a boca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#62",
+      "source_sha256": "040ce5be3bf63f3537512bef2955544c61b2acf78e79ac933c4e0916ce7f3f25",
+      "text": "Bater em mulher? Você não é homem de{NEWLINE}verdade! Se gosta tanto da Pérola{CLEAR}Grande, então fique com ela! Pff!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#63",
+      "source_sha256": "5febae0763ec738aca1f5bb62b8b8536d3f1a1b34f11172b03b3be0864de0f56",
+      "text": "Tá bom, tá bom, pare de me bater! Se{NEWLINE}gosta tanto da Pérola Grande, então{CLEAR}fique com ela! Pff!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0562#64",
+      "source_sha256": "ae34b19356ad2ece09c7fdc71aa5a4a1b47a1f5b2431ca460836456324f6f96c",
+      "text": "Esta mocinha aqui nunca sai no{NEWLINE}prejuízo. Cruzar com alguém como você{CLEAR}foi puro azar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

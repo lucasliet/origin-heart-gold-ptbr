@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Unit tests for the graphics helpers in gfx.py that need no ROM (run with the other tests:
 python3 -m unittest discover -s work/tools -p 'test_*.py')."""
+import json
 import os
 import random
 import struct
 import sys
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gfx  # noqa: E402
@@ -196,9 +198,70 @@ class Png(unittest.TestCase):
         self.assertEqual([list(r) for r in rows], px)
 
     def test_manifest_src_outside_graphics(self):
-        from pathlib import Path
         self.assertEqual(gfx._manifest_src(gfx.GRAPHICS / "generated" / "a.bin"), "generated/a.bin")
         self.assertEqual(gfx._manifest_src("/tmp/elsewhere/a.bin"), str(Path("/tmp/elsewhere/a.bin").resolve()))
+
+
+class PtBrLabelBudgets(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.font_widths = json.loads((Path(gfx.TOOLS) / "font_widths.json").read_text(encoding="utf-8"))
+
+    def _font0_widths(self, font_set):
+        return self.font_widths["font_sets"][font_set]["fonts"]["0"]["widths"]
+
+    def _text_width(self, text, font_set, space_width=None):
+        widths = self._font0_widths(font_set)
+        total = 0
+        for ch in text:
+            if ch == " " and space_width is not None:
+                total += space_width
+                continue
+            w = widths.get(ch, 0)
+            self.assertGreater(w, 0, f"{font_set} font 0 missing width for {ch!r} in {text!r}")
+            total += w
+        return total
+
+    def test_bpanel_labels_fit_budget(self):
+        self.assertEqual({k: v[1] for k, v in gfx.BPANEL_LABELS.items()}, {0: "SAIR", 1: "MUD."})
+        for font_set in ("vanilla_us", "hack_v4"):
+            for cell, (_erase_x, text, _tx) in gfx.BPANEL_LABELS.items():
+                self.assertLessEqual(self._text_width(text, font_set), 24, (font_set, cell, text))
+
+    def test_linkcap_labels_fit_boxes(self):
+        self.assertEqual([row[2] for row in gfx.LINKCAP_LABELS], ["DET.", "INFO", "SAIR"])
+        for font_set in ("vanilla_us", "hack_v4"):
+            for (x0, _y0, x1, _y1), _bg, text, tx, _fg, _sh in gfx.LINKCAP_LABELS:
+                w = self._text_width(text, font_set)
+                self.assertGreaterEqual(tx, x0, (font_set, text))
+                self.assertLessEqual(tx + w, x1 + 2, (font_set, text))
+
+    def test_weather_banners_fit_budget(self):
+        expected = ["SOL", "CHUVA", "AREIA", "GRANIZO", "NÉVOA", "NEVE", "DILÚVIO", "SOL INT.", "VENTOS"]
+        self.assertEqual([label for _hge, label in gfx.WEATHER_BANNERS.values()], expected)
+        self.assertTrue(all(hge is None for hge, _ in gfx.WEATHER_BANNERS.values()))
+        for font_set in ("vanilla_us", "hack_v4"):
+            for mb, (_hge, label) in gfx.WEATHER_BANNERS.items():
+                self.assertLessEqual(self._text_width(label, font_set), 45, (font_set, mb, label))
+                self.assertLessEqual(12 + self._text_width(label, font_set, space_width=3), 64, (font_set, mb, label))
+
+    def test_dex_labels_fit_boxes(self):
+        self.assertEqual(gfx.DEX_LABELS["header"], ("JOHTO", "NACIONAL", "POKéDEX"))
+        self.assertEqual(gfx.DEX_LABELS["buttons"], ("ÁREA", "DADOS", "TAM.", "FORMA", "VOLTAR"))
+        self.assertEqual(gfx.DEX_BTN_WORDS, list(gfx.DEX_LABELS["buttons"]))
+        for font_set in ("vanilla_us", "hack_v4"):
+            for label in gfx.DEX_LABELS["header"]:
+                self.assertLessEqual(self._text_width(label, font_set), 48, (font_set, label))
+            for label in gfx.DEX_LABELS["buttons"]:
+                self.assertLessEqual(self._text_width(label, font_set), 36, (font_set, label))
+
+    def test_tcard_units_fit_boxes(self):
+        self.assertEqual([t for _, t in gfx.TCARD_UNITS[48] if t in ("V", "D")], ["V", "D"])
+        for font_set in ("vanilla_us", "hack_v4"):
+            for screen, boxes in gfx.TCARD_UNITS.items():
+                for (x0, _y0, x1, _y1), text in boxes:
+                    if text:
+                        self.assertLessEqual(self._text_width(text, font_set), x1 - x0 + 1, (font_set, screen, text))
 
 
 if __name__ == "__main__":

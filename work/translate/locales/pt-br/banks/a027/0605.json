@@ -1,0 +1,969 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 605,
+  "source_bank_sha256": "2901eb15f29b18bee1aa2824f3548991aa66ba817b4311e266d6a7f2fc39cded",
+  "strings": [
+    {
+      "ref": "a027/0605#0",
+      "source_sha256": "6292594ee4f8045276126e3f817164782c64c71ba5e725e9e880aa0504622b92",
+      "text": "Morty: Boas-vindas a{NEWLINE}Ecruteak, {VAR:0103:0}.{SCROLL}Desde tempos antigos, o povo daqui{NEWLINE}venera Ho-Oh como um deus. E dizem que,{CLEAR}quando as pessoas precisam de{CLEAR}proteção, o lendário Ho-Oh desce diante{CLEAR}de um Treinador de força verdadeira e{CLEAR}luta ao seu lado.{SCROLL}Sempre acreditei nesta bela lenda.{NEWLINE}Desde que me entendo por gente, treino{CLEAR}para ser o Treinador de Ho-Oh.{SCROLL}Morty: {VAR:0103:0}, você é considerado o{NEWLINE}Treinador mais forte e é o herói que{CLEAR}derrotou a Equipe Rocket. Por{CLEAR}direito, é quem mais merece ser o{CLEAR}Treinador de Ho-Oh.{SCROLL}Mas não posso abrir mão de todo o meu{NEWLINE}esforço e do meu sonho só porque você{CLEAR}existe. Então, por favor, permita que{CLEAR}eu o desafie.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#1",
+      "source_sha256": "7bc33292c2550328a147a21e129601b5e38e0b643ac61c69f1d50ee307b53c48",
+      "text": "Morty: Mesmo com Pokémon em vantagem{NEWLINE}de tipo, não consegui derrotar você...{CLEAR}Não há mesmo Treinador mais forte!{CLEAR}Aceito por completo a minha derrota.{SCROLL}Morty: Esta Insígnia é a prova da sua{NEWLINE}vitória sobre mim. Aceite, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#2",
+      "source_sha256": "dfb9931fbfa9b58321c2b05b7cbff141387125474634192fc7e150dc6a5b2816",
+      "text": "{VAR:0103:0} recebeu a Insígnia da Névoa{NEWLINE}de Morty!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#3",
+      "source_sha256": "88f12b6740feb0b86e52de8687b3916f0978dec655d9c481b26bb0d1da48f032",
+      "text": "Morty: Obrigado por aceitar batalhar{NEWLINE}comigo em condições tão duras. Aceite{CLEAR}esta MT como sinal da minha gratidão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#4",
+      "source_sha256": "4ea415902aa34e3c1a245362908e2d3ca5d8825acb492f4694d4e18a4b1719ed",
+      "text": "{VAR:0103:0} recebeu a MT30 de Morty!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#5",
+      "source_sha256": "cbde38ecb4d9a9650580374bd25664ae29180bbf0befa9880c6e6e79857642d7",
+      "text": "Morty: E anote também o número do meu{NEWLINE}telefone, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#6",
+      "source_sha256": "01642fbec6d6a3f1cf5a66e4d0d634bf9d70edd28143f92af48774fbbafb2f07",
+      "text": "Morty: Entendi...{SCROLL}Então é de você que as Garotas de{NEWLINE}Quimono falavam outro dia...{SCROLL}Ah! Não, não, não é nada. Não ligue{NEWLINE}para mim.{SCROLL}Com um poder como o seu, atravessar o{NEWLINE}mar vai ser moleza.{SCROLL}Siga para o oeste e depois para o{NEWLINE}sul, e você chega a Olivine. Que tal{CLEAR}ir até lá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#7",
+      "source_sha256": "18e46e7b339efbd78fd0b72a3ca8326686ed26b966cb5830840379bb934c1868",
+      "text": "Que honra a sua visita! Os Treinadores{NEWLINE}deste Ginásio usam Pokémon do tipo{CLEAR}Fantasma com maestria!{SCROLL}Um fantasma é um espírito que partiu, ou{NEWLINE}algo como uma ilusão...{SCROLL}Não dá para vencer só na força bruta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#8",
+      "source_sha256": "7bd7b3c2b7546b7f390d2fba4691c9eec320fdce02e3d134f838ef6b28f34d49",
+      "text": "Uau! {VAR:0103:0}, que vitória brilhante!{SCROLL}Se fosse eu, estaria escondido num{NEWLINE}canto, tremendo de medo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#9",
+      "source_sha256": "d0df1de4dc22627fc76937548db41679204a0dfe02671437c8c9ce7ad8a15d90",
+      "text": "O que foi? Quer falar com o Líder{NEWLINE}do Ginásio?{SCROLL}O Morty, o Líder, saiu para a{NEWLINE}torre queimada.{SCROLL}Desculpe, mas volte outra hora, por{NEWLINE}favor. Ha-ha-ha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#10",
+      "source_sha256": "e91bb9fbe83626331b03cb6b61bf458823c210745c6f960067997e1aee22dc73",
+      "text": "Ginásio Pokémon de Ecruteak",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#11",
+      "source_sha256": "d0d71fdfebe4415628cfa31989e5b9e64d6f70c68759e4882fd38b12012a06cc",
+      "text": "Ginásio Pokémon de Ecruteak{SCROLL}Líder: Morty{NEWLINE}Treinadores certificados:{CLEAR}{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#12",
+      "source_sha256": "b7c7767335a7a7da21620fa0a54aba6478ada767ff60b744fefff5366dce7bad",
+      "text": "O Líder Morty foi resolver um assunto{NEWLINE}na Torre dos Sinos hoje. Se quiser{CLEAR}desafiar o Ginásio, volte outro dia,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#13",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#14",
+      "source_sha256": "44a689ffb655396a63a49961be6cdcbbc1876da95a38175ed8fafe2b76ebf4d3",
+      "text": "Morty: Use pelo menos seis Pokémon{NEWLINE}fracos contra golpes do tipo Fantasma e{CLEAR}me enfrente numa Batalha em Dupla de 6{CLEAR}contra 6.{SCROLL}Se eu conseguir vencer, é sinal de que{NEWLINE}ainda tenho chance de ser o Treinador{CLEAR}de Ho-Oh.{SCROLL}Morty: Aceita o meu desafio agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#15",
+      "source_sha256": "cb9e64d032df0c6380e39061761200573d28ee5439a7f45af317e922e973cffe",
+      "text": "Morty: Estarei à sua espera{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#16",
+      "source_sha256": "1a3fd6e52774cfd8839557776f80df14ebefb75f81344cb7efc2683ef4b022dc",
+      "text": "Morty: Boas-vindas a{NEWLINE}Ecruteak, {VAR:0103:0}.{SCROLL}Desde tempos antigos, o povo daqui{NEWLINE}venera Ho-Oh como um deus. E dizem que,{CLEAR}quando as pessoas precisam de{CLEAR}proteção, o lendário Ho-Oh desce diante{CLEAR}de um Treinador de força verdadeira e{CLEAR}luta ao seu lado.{SCROLL}Sempre acreditei nesta bela lenda.{NEWLINE}Desde que me entendo por gente, treino{CLEAR}para ser o Treinador de Ho-Oh.{SCROLL}Morty: {VAR:0103:0}, você é considerada a{NEWLINE}Treinadora mais forte e é a heroína{CLEAR}que derrotou a Equipe Rocket. Por{CLEAR}direito, é quem mais merece ser a{CLEAR}Treinadora de Ho-Oh.{SCROLL}Mas não posso abrir mão de todo o meu{NEWLINE}esforço e do meu sonho só porque você{CLEAR}existe. Então, por favor, permita que{CLEAR}eu a desafie.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#17",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#18",
+      "source_sha256": "2e1a9bb0f60c544db90235766c3e4bf742ea9cb2cec982885e7a21b016e8750e",
+      "text": "Morty: Use pelo menos seis Pokémon{NEWLINE}fracos contra golpes do tipo Fantasma e{CLEAR}me enfrente numa Batalha em Dupla de 3{CLEAR}contra 3.{SCROLL}Você está com mais de três Pokémon{NEWLINE}agora. Organize a sua equipe e volte,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#19",
+      "source_sha256": "48b483a13517fe2dca428ff7f9b27d3578743cf156fdb58f8e5e91c2c6573839",
+      "text": "Morty: Use pelo menos seis Pokémon{NEWLINE}fracos contra golpes do tipo Fantasma e{CLEAR}me enfrente numa Batalha em Dupla de 6{CLEAR}contra 6.{SCROLL}Alguns dos seus Pokémon não atendem à{NEWLINE}condição. Organize a sua equipe e volte,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#20",
+      "source_sha256": "c7393f8c4a27cc7a723fce351dc72f85e5ea74bc4aeac3abff21c0afd7d8a502",
+      "text": "Morty: Use pelo menos seis Pokémon{NEWLINE}fracos contra golpes do tipo Fantasma e{CLEAR}me enfrente numa Batalha em Dupla de 6{CLEAR}contra 6.{SCROLL}Você está com menos de seis Pokémon{NEWLINE}agora. Volte quando tiver o suficiente,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#21",
+      "source_sha256": "bef2038653ee5f74d84740c9accf0abccb8e07c832bf970916216bbf4248d7f4",
+      "text": "{VAR:0103:0} registrou o número de Morty{NEWLINE}no Pokégear.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#22",
+      "source_sha256": "cae127d7ea5629dff28a30ffe8e7748274d23856ebb895acd1e812439d0ff574",
+      "text": "Morty: Batalhar com você me fez sentir{NEWLINE}a enorme distância entre nós. Mas a{CLEAR}minha determinação de ser o Treinador{CLEAR}de Ho-Oh não mudou nem um pouco.{SCROLL}Vou continuar treinando duro até o dia{NEWLINE}em que o meu sonho se realizar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#23",
+      "source_sha256": "7f26bd4a185db7d61a6a2261fa06762e5806d7c49fc4f37b88c1c8866b108839",
+      "text": "Morty: {VAR:0103:0}, estou no meio do meu{NEWLINE}treinamento. Tem tempo para uma{CLEAR}batalha de treino comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#24",
+      "source_sha256": "249249cc16277f2f2dc7c74cc935ba3ab824a160ccf67c53c7d453a2640d4c47",
+      "text": "Morty: {VAR:0103:0}, estou no meio do meu{NEWLINE}treinamento. Tem tempo para uma{CLEAR}batalha de treino comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#25",
+      "source_sha256": "e155af6fb1e9f3a1a50258a0d475c2bc24acf2a1fa7c1d112a0995aa2bd6d983",
+      "text": "Morty: Desta vez quer uma Batalha{NEWLINE}Individual ou em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#26",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#27",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#28",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#29",
+      "source_sha256": "6242a9f1cd7e720d0040866135eac98955705ecbbc41b8759282b236b3afc594",
+      "text": "Morty: Venha treinar comigo{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#30",
+      "source_sha256": "020bf30f16bbfb9660166474b9068391ee4a3283bb2e98cdbf5d8801309327f2",
+      "text": "Morty: Desta vez não há restrições.{NEWLINE}Mostre toda a sua força, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#31",
+      "source_sha256": "b817ebdb4f0fd4e79a0c19791960610941f4b820f450d503b20a29324b681248",
+      "text": "Morty: Você só tem um Pokémon. Não{NEWLINE}podemos fazer uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#32",
+      "source_sha256": "013ab3a8ca3f0fcb058c59547b0a64c0770d127855b7bd4b81d148d47ad8b0f8",
+      "text": "Morty: Muito bem. Vou mostrar os frutos{NEWLINE}de todo o meu treino!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#33",
+      "source_sha256": "b9a0eb4bc464f39d88c5a7994bfcfbd7dfb7000779d95ba78ee6306e1703d80d",
+      "text": "Sou um discípulo que treina com o Morty.{NEWLINE}Se ganhar dele a Insígnia da Névoa,{CLEAR}posso ensinar a você um misterioso{CLEAR}golpe do tipo Fantasma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#34",
+      "source_sha256": "bf3575d057bcf0b72e9e0faeeef51c49209754e8eb4348b5eb5c1fa187ff1286",
+      "text": "Pelo visto, você ganhou a Insígnia da{NEWLINE}Névoa do Morty. E então, quer que o seu{CLEAR}Pokémon aprenda Poltergeist, um golpe{CLEAR}do tipo Fantasma?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#35",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#36",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#37",
+      "source_sha256": "c63316bd05d7a9bee9192493ff94fbc3794f6954a6de998bdc76d46076867e27",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Poltergeist.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#38",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#39",
+      "source_sha256": "89619ea50bae2f62aaefe5e7a7d8b740338ad68f905c9aa94aa1afe1714a4de3",
+      "text": "{VAR:0100:0} já sabe Poltergeist!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#40",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#41",
+      "source_sha256": "9d485402e68767b42b2a2465b9fd1697216c906e9d12d6af5d233ffb9fc843cc",
+      "text": "{VAR:0101:0} aprendeu Poltergeist!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#42",
+      "source_sha256": "d09f01635a46f7690d33d93ed38ff1abce99703da4763a3aedc51c74750f512e",
+      "text": "Pronto, {VAR:0100:0}{NEWLINE}aprendeu Poltergeist!{SCROLL}Poltergeist funciona de um jeito bem{NEWLINE}diferente quando usado por um Pokémon{CLEAR}do tipo Fantasma. Aproveite bem em{CLEAR}batalhas de verdade, e com certeza vai{CLEAR}ajudar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#43",
+      "source_sha256": "b5ce212a95f0a6eb8056ac0fdc042f0012c76f7a419391125970cb47145fac2f",
+      "text": "{VAR:0101:0} quer{NEWLINE}aprender Poltergeist...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Poltergeist? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#44",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#45",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#46",
+      "source_sha256": "f40503303132a05712f2b30717adcc769d58a1fe08a0ad240efa0b31556b0539",
+      "text": "Desistir de ensinar Poltergeist? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#47",
+      "source_sha256": "264a44d0bac0930e08c980587242c9dc377d97d18c9b01653d9db1d009958cd1",
+      "text": "Esta velha já viu a sua força na{NEWLINE}Trilha Bellchime. Ouso dizer que{CLEAR}supera até o Morty.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#48",
+      "source_sha256": "64e04a892ea9c30ce04f9c7ec643bec2f7ece6815cb9ac73df62f799a93ddc47",
+      "text": "Esta velha sente que a sua força de{NEWLINE}vontade é quase inabalável. Você deve{CLEAR}ter passado por muitas provações.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#49",
+      "source_sha256": "f8a2435d5bd077a3d7031645385043a4503473ecc5cefe5d20f4ce27b9cbbf8b",
+      "text": "Quando perdi para você na Trilha{NEWLINE}Bellchime, esta velha se perguntou como{CLEAR}um arruaceiro podia ser tão forte.{SCROLL}Só depois, quando o Morty me contou,{NEWLINE}soube que você é o número um da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#50",
+      "source_sha256": "1b5bc6f7a90d1f048c2ed3e416725b9b9caf1b2eb2301f3d12333351e350de81",
+      "text": "Na juventude, esta velha também foi{NEWLINE}estrela do Teatro de Dança. Mas o{CLEAR}tempo não poupa ninguém...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#51",
+      "source_sha256": "19d6681bac3cf7c99d079230d3d643d5dd56479ab107a5982f713d87befb678a",
+      "text": "Morty: {VAR:0103:0}, já recebi o aviso da{NEWLINE}Liga Pokémon. Você veio especialmente{CLEAR}para proteger Ho-Oh, não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#52",
+      "source_sha256": "d43f63201639dcdde11b93cb94e20e495927a5dce66a462d99f9b478bccbf1cb",
+      "text": "Morty: {VAR:0103:0}, já recebi o aviso da{NEWLINE}Liga Pokémon. Você veio especialmente{CLEAR}para proteger Ho-Oh, não foi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#53",
+      "source_sha256": "faeabfab216d4653b698fb299b0a54ee36b6bbfdb3c79875e315885a54d1a3b3",
+      "text": "{VAR:0103:0}: Isso mesmo. Houve algum sinal{NEWLINE}de atividade da Equipe Rocket em{CLEAR}Ecruteak ultimamente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#54",
+      "source_sha256": "a0fa0213fd312000de5bdaf4bf6ea6152464c6d858da48b893ea4b52b82f7bca",
+      "text": "Morty: Por enquanto, tudo normal em{NEWLINE}Ecruteak. Não achamos nem rastro da{CLEAR}Equipe Rocket.{SCROLL}Mas, mesmo que viessem, acho que não{NEWLINE}conseguiriam invocar Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#55",
+      "source_sha256": "345cffa1f10c6a436e841156f1623eda822eadfc6ec31295cfcebe6f9364c2af",
+      "text": "{VAR:0103:0}: Por que diz isso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#56",
+      "source_sha256": "c35e696109bc6ed57d56bea1405eaa9056d82166a5cc6afd5917c4f644648ce6",
+      "text": "Morty: Geração após geração, os{NEWLINE}Líderes de Ginásio de Ecruteak guardam{CLEAR}o segredo de como invocar Ho-Oh,{CLEAR}passado só de boca em boca.{SCROLL}Nem a Liga Pokémon o conhece. Então,{NEWLINE}mesmo que a Equipe Rocket quisesse{CLEAR}capturar Ho-Oh, não conseguiria{CLEAR}fazê-lo aparecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#57",
+      "source_sha256": "8cbd169947cb07266b9c7c095a2efa38299065d46ba5603325e26c459020ab59",
+      "text": "{VAR:0103:0}: Mas a Equipe Rocket arrancou{NEWLINE}muita informação sobre Pokémon{CLEAR}lendários do Prof. Hale. Tenho medo de{CLEAR}que achem outro jeito de invocar Ho-Oh.{SCROLL}{VAR:0103:0}: A Equipe Rocket já capturou{NEWLINE}vários Pokémon lendários. Desta vez não{CLEAR}podemos baixar a guarda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#58",
+      "source_sha256": "6f9dafc1bae00e4b977007a0fbec42eff3775abfa16f0c2c78aa85a17ebb34dc",
+      "text": "Morty: Se queremos descartar de vez{NEWLINE}essa possibilidade, o melhor é invocar e{CLEAR}capturar Ho-Oh antes deles.{SCROLL}Morty: Mas, pelo método que nos foi{NEWLINE}passado, invocar Ho-Oh exige a Asa{CLEAR}Arco-íris, a mesma que a Equipe Rocket{CLEAR}mostrou na Torre Queimada.{SCROLL}Foi por nunca acharem uma Asa Arco-íris{NEWLINE}que os Líderes de Ecruteak antes de mim{CLEAR}nunca conseguiram invocar Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#59",
+      "source_sha256": "c0f106f7b83558c3890d525f86a8c656f964586360a9524369b9f910a4d0c507",
+      "text": "{VAR:0103:0}: Tenho uma Asa Arco-íris bem{NEWLINE}aqui. Achei na base da Equipe Rocket, na{CLEAR}Cidade de Mahogany.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#60",
+      "source_sha256": "fc0181949caf296072fd4e53f5c5eb67b2372582d8f74b3a5ab7437406224a87",
+      "text": "Morty: Você tem uma Asa Arco-íris?!{SCROLL}Morty: Céus! A Asa Arco-íris que{NEWLINE}procuramos por tanto tempo, bem diante{CLEAR}dos meus olhos!{SCROLL}Agora podemos invocar Ho-Oh pelo{NEWLINE}método passado no Ginásio de Ecruteak!{CLEAR}E talvez o meu desejo de ser o{CLEAR}Treinador de Ho-Oh enfim se realize!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#61",
+      "source_sha256": "47d9f0a3cc579558a06f5c7d614405ab7e84979ab9eb9a4e4364fb83c30b3967",
+      "text": "Morty: {VAR:0103:0}, vou agora mesmo avisar{NEWLINE}todos os envolvidos para prepararem a{CLEAR}invocação de Ho-Oh.{SCROLL}Por favor, leve a Asa Arco-íris ao topo{NEWLINE}da Torre dos Sinos e conclua comigo{CLEAR}esta invocação predestinada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#62",
+      "source_sha256": "74370abe8d0709eeec5ddc4a0ae9c01feeb4d0562bf85533082c64a00d31bc27",
+      "text": "Morty: {VAR:0103:0}, vou agora mesmo avisar{NEWLINE}todos os envolvidos para prepararem a{CLEAR}invocação de Ho-Oh.{SCROLL}Por favor, leve a Asa Arco-íris ao topo{NEWLINE}da Torre dos Sinos e conclua comigo{CLEAR}esta invocação predestinada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#63",
+      "source_sha256": "507c83953d293ebe1369819bc3720f113d1e2fc1f1ff222955b0b7a8abae1b74",
+      "text": "Morty: Se procurar nos lugares por{NEWLINE}onde a Equipe Rocket andou, talvez ache{CLEAR}uma pista da Asa Arco-íris.{SCROLL}Mas, como Líder de Ecruteak, não{NEWLINE}posso sair daqui num momento destes.{CLEAR}Deixo a busca pela Asa Arco-íris com{CLEAR}você, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#64",
+      "source_sha256": "507c83953d293ebe1369819bc3720f113d1e2fc1f1ff222955b0b7a8abae1b74",
+      "text": "Morty: Se procurar nos lugares por{NEWLINE}onde a Equipe Rocket andou, talvez ache{CLEAR}uma pista da Asa Arco-íris.{SCROLL}Mas, como Líder de Ecruteak, não{NEWLINE}posso sair daqui num momento destes.{CLEAR}Deixo a busca pela Asa Arco-íris com{CLEAR}você, {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#65",
+      "source_sha256": "825497b097bc9e7e24e867911f4dd7de70d8f255c783f46ca70acd9505a40f4b",
+      "text": "Morty: Sim, tem razão. Não podemos{NEWLINE}subestimar a Equipe Rocket enquanto ela{CLEAR}age nas sombras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#66",
+      "source_sha256": "8922a9d4722c3ade6a9bd13e12e9b89777d8b15a3fec3c2498acb4b521191746",
+      "text": "Morty: Temos que derrotar a Equipe{NEWLINE}Rocket e resgatar Ho-Oh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#67",
+      "source_sha256": "7cb6b274a93ad95c05aeae7700679a71a2bd9de904316c4dffce2e6f60e591c0",
+      "text": "Morty: A Asa Arco-íris...! {VAR:0103:0},{NEWLINE}você tem a Asa Arco-íris...{SCROLL}Morty: Isso quer dizer que você também{NEWLINE}quer ser o Treinador de Ho-Oh?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#68",
+      "source_sha256": "7cb6b274a93ad95c05aeae7700679a71a2bd9de904316c4dffce2e6f60e591c0",
+      "text": "Morty: A Asa Arco-íris...! {VAR:0103:0},{NEWLINE}você tem a Asa Arco-íris...{SCROLL}Morty: Isso quer dizer que você também{NEWLINE}quer ser a Treinadora de Ho-Oh?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#69",
+      "source_sha256": "cc19a89b9b88730af976c385f88687aa992a5bf2c7465b0831ed004c002e8c07",
+      "text": "{VAR:0103:0}: Quero. Para invocar Ho-Oh,{NEWLINE}gostaria de pegar emprestado o seu Sino{CLEAR}Cintilante, Morty.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#70",
+      "source_sha256": "0b313e86b289fa73f135ba2c579eb9342c47c2955cc41453e5d12c0c79e6b77b",
+      "text": "Morty: Você é o herói que salvou a{NEWLINE}região inteira da Equipe Rocket. Por{CLEAR}direito, Ho-Oh deveria ser seu.{SCROLL}Mas eu também passei a vida inteira{NEWLINE}num treino árduo para capturar{CLEAR}Ho-Oh. É o meu sonho, então quero{CLEAR}desafiar você, {VAR:0103:0}!{SCROLL}Morty: Vamos apostar o meu Sino{NEWLINE}Cintilante e a sua Asa Arco-íris. Quem{CLEAR}vencer leva os dois itens à Torre dos{CLEAR}Sinos para invocar Ho-Oh.{SCROLL}Aceita o meu desafio, {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#71",
+      "source_sha256": "cc6fbca4a38183c80c7bab6c2844caadc7cf0fc2763e8c7c3349b44d1442dd72",
+      "text": "Morty: Você é a heroína que salvou a{NEWLINE}região inteira da Equipe Rocket. Por{CLEAR}direito, Ho-Oh deveria ser seu.{SCROLL}Mas eu também passei a vida inteira{NEWLINE}num treino árduo para capturar{CLEAR}Ho-Oh. É o meu sonho, então quero{CLEAR}desafiar você, {VAR:0103:0}!{SCROLL}Morty: Vamos apostar o meu Sino{NEWLINE}Cintilante e a sua Asa Arco-íris. Quem{CLEAR}vencer leva os dois itens à Torre dos{CLEAR}Sinos para invocar Ho-Oh.{SCROLL}Aceita o meu desafio, {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#72",
+      "source_sha256": "446f529ea1f567bfe3e5a08b5487184aea6fdb1a18e3dba09d3e9ac2b2d3e6ba",
+      "text": "Morty: Quando quiser o Sino Cintilante,{NEWLINE}é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#73",
+      "source_sha256": "ebfaa856d97436354b9dd1419122d7077289ecf035807fe35fab9b0a843d0852",
+      "text": "{VAR:0103:0}: Tá, aceito o desafio. Quem{NEWLINE}vencer leva os dois itens e vai{CLEAR}capturar Ho-Oh.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#74",
+      "source_sha256": "32d168eef667e499369b3656787987d494ffe7bce4ae34280432e15bfdbfe5c3",
+      "text": "Morty: Obrigado por me dar esta{NEWLINE}chance. Sei que não sou páreo para{CLEAR}você, mas, pelo meu sonho, vou dar tudo{CLEAR}de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#75",
+      "source_sha256": "f6441ef41e53d9f4e385a78792589a69ba19488f220828f932fcae09a5473310",
+      "text": "Morty: Como eu esperava...{SCROLL}Morty: O título de Campeão da Liga é{NEWLINE}mesmo merecido. Aceito por completo a{CLEAR}minha derrota.{SCROLL}Admito que é quem mais merece capturar{NEWLINE}Ho-Oh. Este é o Sino Cintilante, passado{CLEAR}por gerações no Ginásio de Ecruteak. A{CLEAR}partir de hoje, é seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#76",
+      "source_sha256": "922a9ddbc2c46688cf95ee8547960af8509874287ac763309493cf8f02184ee1",
+      "text": "Morty: Ho-Oh é a divindade guardiã de{NEWLINE}Johto. Mal posso esperar para vê-lo{CLEAR}lutar ao seu lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#77",
+      "source_sha256": "4730e4e6600d745b17bd5a7d667a8811eae47af3accd35df9d2b7e8d70b3d8f8",
+      "text": "Morty: Boas-vindas a{NEWLINE}Ecruteak, {VAR:0103:0}.{SCROLL}Você é considerado o Treinador mais{NEWLINE}forte e é o herói que derrotou a Equipe{CLEAR}Rocket. Sempre quis aprender com você{CLEAR}em batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#78",
+      "source_sha256": "bf8a14248e48680d777b14d20e2bd8c4a1b30e392befee0c5152fe3aab673886",
+      "text": "Morty: Boas-vindas a{NEWLINE}Ecruteak, {VAR:0103:0}.{SCROLL}Você é considerada a Treinadora mais{NEWLINE}forte e é a heroína que derrotou a{CLEAR}Equipe Rocket. Sempre quis aprender{CLEAR}com você em batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0605#79",
+      "source_sha256": "54d9a94aa042107f4e7ced3d121c9cd5cdd4d90c0572406dae41f4cc013c027a",
+      "text": "Morty: Poderia usar três Pokémon{NEWLINE}fracos contra o tipo Fantasma e me{CLEAR}enfrentar numa Batalha em Dupla de 3{CLEAR}contra 3?{SCROLL}Quero ver como lida com uma{NEWLINE}desvantagem dessas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

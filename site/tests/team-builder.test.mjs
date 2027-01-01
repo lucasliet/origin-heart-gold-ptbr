@@ -38,19 +38,19 @@ test('Venusaur includes Bulbasaur catch value, encounter chance and missable gif
   assert.equal(bulbasaur.catchRate, 45);
   assert.ok(bulbasaur.wild.some(enc => enc.area === 'fuchsia-city' && enc.method === 'Grass/cave, day' && enc.encounterRate === 1));
   assert.ok(bulbasaur.acquisitions.some(source => source.conditions.includes('Pikachu starter only.') && source.conditions.includes('After the Cascade Badge') && source.conditions.includes('Refusing the rescue loses it')));
-  assert.deepEqual(detail.steps.map(step => step.text), ['Level up at Lv 16', 'Level up at Lv 32']);
+  assert.deepEqual(detail.steps.map(step => step.text), ['Evolui no Nv. 16', 'Evolui no Nv. 32']);
 });
 
 test('hack evolution requirements retain trigger, item, clock and priority notes', () => {
   const gengar = planner.detail(94).steps.find(step => step.to.id === 94);
-  assert.match(gengar.text, /Level up holding Spell Tag at night \(20:00–3:59\)/);
+  assert.match(gengar.text, /Subir de nível segurando Spell Tag à noite \(20:00 a 3:59\)/);
   assert.equal(gengar.links[0].href, '/items/spell-tag/');
   const espeon = planner.detail(196);
-  assert.match(espeon.steps.find(step => step.from.id === 133).text, /Level up.*220.*4:00–19:59/);
-  assert.ok(espeon.members.find(member => member.id === 133).evoNotes.some(note => note.includes('becomes Sylveon')));
+  assert.match(espeon.steps.find(step => step.from.id === 133).text, /Subir de nível.*220.*4:00 a 19:59/);
+  assert.ok(espeon.members.find(member => member.id === 133).evoNotes.some(note => note.includes('vira Sylveon')));
   const leafeon = planner.detail(470);
   assert.ok(leafeon.steps.some(step => step.blocked && step.text.includes('Moss Rock')));
-  assert.ok(leafeon.steps.some(step => !step.blocked && step.text === 'using Leaf Stone'));
+  assert.ok(leafeon.steps.some(step => !step.blocked && step.text === 'usando Leaf Stone'));
 });
 
 test('full projection preserves every wild rate, gift condition and species catch value', () => {
@@ -68,7 +68,7 @@ test('full projection preserves every wild rate, gift condition and species catc
 });
 
 test('calendar forms stay distinct; held-item forms include their actual base acquisition', () => {
-  const forms = [{ base: 150, result: 1440, item: 114, condition: 'No nature requirement.' }];
+  const forms = [{ base: 150, result: 1440, item: 114, condition: 'Sem exigência de Nature.' }];
   const data = createPlannerData({ species: species.map(mon => ({ ...mon, calendar: mon.id === 720 || mon.id === 1243 ? [
     { pokemon: 720, date: 'July 18', period: 'Morning only' }, { pokemon: 1243, date: 'July 18', period: 'Night only' },
   ] : [] })), areas, items, moves, formChanges: forms });
@@ -77,7 +77,7 @@ test('calendar forms stay distinct; held-item forms include their actual base ac
   assert.equal(data.detail(1243).members.at(-1).calendar[0].period, 'Night only');
   const armored = data.detail(1440);
   assert.deepEqual(armored.members.map(member => member.id), [150, 1440]);
-  assert.match(armored.steps[0].text, /Hold Steel Armor.*Removing the item/);
+  assert.match(armored.steps[0].text, /Segure Steel Armor.*Remover o item/);
   assert.ok(armored.members[0].acquisitions.some(source => source.area === 'indigo-plateau' || source.href === '/locations/indigo-plateau/'));
   assert.ok(armored.members[0].acquisitions.some(source => source.conditions.includes('before entering the Elite Four rooms') || source.conditions.includes('before entering the final Elite Four challenge')));
 });
@@ -98,7 +98,7 @@ test('ordinary keyboard spellings match names with apostrophes and accents', () 
 test('production planner and JSON routes are generated', { skip: process.env.GUIDE_TEST_DIST !== '1' }, () => {
   const html = readFileSync(new URL('../dist/team-builder/index.html', import.meta.url), 'utf8');
   assert.ok(html.includes('id="team-builder"'));
-  assert.ok(html.includes('More filled bars mean a harder catch'));
+  assert.ok(html.includes('Mais barras preenchidas significam captura mais difícil'));
   assert.ok(html.includes('richi3f'));
   const catalog = JSON.parse(html.match(/<script[^>]*id="tb-data"[^>]*>(.*?)<\/script>/s)[1]);
   const selectable = new Set(availableTeamPokemon(catalog).map(mon => mon.id));

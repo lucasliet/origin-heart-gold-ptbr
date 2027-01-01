@@ -623,5 +623,85 @@ class TestRegisterValidate(unittest.TestCase):
                                    ("D-0006", "error", "status"), ("D-0006", "error", "superseded_by")])
 
 
+class TestPtBrQA(unittest.TestCase):
+    def test_ptbr_prefix_split_and_ordinal_words(self):
+        for bad in (
+            "Fale com o Prof.{NEWLINE}Carvalho.",
+            "Visite o Sr.{NEWLINE}Silva.",
+            "Suba o Mt.{NEWLINE}Silver.",
+            "Embarque no S.S.{CLEAR}Aqua!",
+            "Chegou ao Nv.{SCROLL}30 agora.",
+            "Veja o Nº{NEWLINE}5.",
+            "Vá ao Centro{NEWLINE}Pokémon.",
+            "A Liga{NEWLINE}Pokémon espera.",
+        ):
+            iss = qa.check_bank(bank([("甲乙丙{NEWLINE}丁", bad)], "dialogue"), fset_name="vanilla_us", locale="pt-br")
+            self.assertIn("prefix_split", codes(iss, "error"), bad)
+        for ok in (
+            "Vá ao Centro Pokémon{NEWLINE}agora.",
+            "Fale com o Prof. Carvalho.{NEWLINE}Hoje.",
+        ):
+            iss = qa.check_bank(bank([("甲乙丙{NEWLINE}丁", ok)], "dialogue"), fset_name="vanilla_us", locale="pt-br")
+            self.assertNotIn("prefix_split", codes(iss), ok)
+        self.assertTrue(qa._is_word("1º"))
+        self.assertTrue(qa._is_word("2ª"))
+
+    def test_ptbr_natures_max_chars_10(self):
+        cfg = tm.load_config()
+        self.assertEqual(cfg["categories"]["natures"]["max_chars"], 10)
+        b = bank([("乐天", "Desleixada"), ("马虎", "Imprudente"), ("浮躁", "Excêntrica")], "natures")
+        iss = qa.check_bank(b, cfg, fset_name="vanilla_us", locale="pt-br")
+        self.assertEqual(codes(iss, "error"), [])
+        too_long = bank([("乐天", "Desleixadas")], "natures")
+        self.assertIn("name_too_long", codes(qa.check_bank(too_long, cfg, fset_name="vanilla_us", locale="pt-br"), "error"))
+
+    def test_ptbr_locale_bank_check_and_wrap(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            en_banks = root / "en_banks"
+            loc_root = root / "locales"
+            (en_banks / "a027").mkdir(parents=True)
+            pt_banks = loc_root / "pt-br/banks/a027"
+            pt_banks.mkdir(parents=True)
+            (loc_root / "pt-br/glossary.json").write_text(json.dumps({
+                "号道路": "Rota N",
+                "宝可梦": "Pokémon",
+            }, ensure_ascii=False), encoding="utf-8")
+            (loc_root / "pt-br/decisions.jsonl").write_text("", encoding="utf-8")
+            (en_banks / "a027/0999.json").write_text(json.dumps({
+                "narc": "a027", "bank": 999,
+                "strings": [
+                    {"id": 0, "zh": "欢迎来到1号道路！{NEWLINE}宝可梦正等着你！", "en": "Welcome!", "status": "reviewed"},
+                    {"id": 1, "zh": "你好，今天天气真不错。", "en": "Hello.", "status": "reviewed"},
+                ],
+            }, ensure_ascii=False), encoding="utf-8")
+            pt_file = pt_banks / "0999.json"
+            pt_file.write_text(json.dumps({
+                "schema_version": 1, "locale": "pt-br", "narc": "a027", "bank": 999,
+                "source_bank_sha256": "0" * 64,
+                "strings": [
+                    {"ref": "a027/0999#0", "source_sha256": "a" * 64,
+                     "text": "Para a Rota 1! Fala sobre Pokémon.", "status": "reviewed",
+                     "provenance": {"kind": "agent"}, "alignment": {"state": "direct_source_ref"}},
+                    {"ref": "a027/0999#1", "source_sha256": "b" * 64,
+                     "text": "Olá, o tempo está muito bom hoje e devemos seguir viagem logo.", "status": "reviewed",
+                     "provenance": {"kind": "agent"}, "alignment": {"state": "direct_source_ref"}},
+                ],
+            }, ensure_ascii=False), encoding="utf-8")
+            with patch.object(qa, "BANKS_DIR", en_banks), \
+                 patch.object(qa, "LOCALES_DIR", loc_root), \
+                 patch.object(qa, "EXTRACT_DIR", root / "missing_extract"):
+                qa.load_locale_glossary.cache_clear()
+                qa.locale_glossary_matcher.cache_clear()
+                qa.known_names.cache_clear()
+                res = qa.run_check(pt_file, fset_name="vanilla_us", locale="pt-br")
+                self.assertEqual(res["summary"]["errors"], 0)
+                self.assertNotIn("warning:glossary", res["summary"]["by_code"])
+                self.assertFalse(any(i["code"] == "glossary_name" for i in res["issues"]))
+                qa.main(["wrap", str(pt_file), "--locale", "pt-br", "--category", "dialogue", "--in-place"])
+                wrapped = json.loads(pt_file.read_text(encoding="utf-8"))
+                self.assertIn("{NEWLINE}", wrapped["strings"][1]["text"])
+
+
 if __name__ == "__main__":
     unittest.main()

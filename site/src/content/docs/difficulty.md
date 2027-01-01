@@ -1,38 +1,38 @@
 ---
-title: Difficulty settings
-description: The optional level cap, the EXP sharing switch and the battle-item limit added to the English patch in rc7 (updated in rc8), and exactly when the level cap goes up.
+title: Configurações de dificuldade
+description: O limite de nível opcional, a chave de compartilhamento de EXP e o limite de itens de batalha adicionados ao patch na rc7 (atualizados na rc8), e exatamente quando o limite sobe.
 ---
 
-From **rc7**, the English patch adds three optional difficulty settings: a **level cap** that follows your Gym progress, a switch that turns off **EXP sharing** for benched Pokémon, and a **battle-item limit** for Trainer battles. The original Chinese hack has none of them; they're extras of the English patch. With the level cap off and sharing on, EXP works exactly as in the original hack. The item setting starts on DEFAULT, which keeps the original hack's battle-item rules; ALL adds more medicine (see [Battle items](#battle-items-items)). In rc7 this setting was called LIMITED and was stricter than the original hack; rc8 renamed it and gave it the original rules.
+A partir da **rc7**, o patch adiciona três configurações opcionais de dificuldade: um **limite de nível** que acompanha seu progresso nos Ginásios, uma chave para desligar o **compartilhamento de EXP** para Pokémon no banco, e um **limite de itens de batalha** contra Treinadores. A hack chinesa original não possui nenhuma dessas opções; são extras do patch. Com o limite desligado e o compartilhamento ligado, a EXP funciona exatamente como na hack original. A opção de itens começa em DEFAULT, mantendo as regras da hack original; ALL libera mais remédios (veja [Itens de batalha](#itens-de-batalha-items)).
 
-## Turning the settings on
+## Como ativar as configurações
 
-1. Open the menu in the field (X) and choose **OPTIONS**.
-2. Press **L** or **R**, or tap the arrows at the bottom of the screen, to go to page **2/2**, headed **DIFFICULTY**. Holding **L** while you choose OPTIONS opens this page straight away.
-3. Choose a value for each row:
-   - **ITEMS:** DEFAULT or ALL (called LIMITED or ALL in rc7).
-   - **SHARE:** ON or OFF.
-   - **CAP:** OFF or ON.
-4. Choose **CONFIRM** to apply your changes (on both Options pages), or **QUIT** or press **B** to throw them away.
-5. **Save the game** to keep the settings. Confirming only changes them until you turn the game off; nothing is saved for you.
+1. Abra o menu no mapa (X) e escolha **OPTIONS**.
+2. Aperte **L** ou **R**, ou toque nas setas na parte inferior da tela, para ir à página **2/2**, intitulada **DIFFICULTY**. Segurar **L** ao escolher OPTIONS abre essa página direto.
+3. Escolha um valor para cada linha:
+   - **ITEMS:** DEFAULT ou ALL (chamado LIMITED ou ALL na rc7).
+   - **SHARE:** ON ou OFF.
+   - **CAP:** OFF ou ON.
+4. Escolha **CONFIRM** para aplicar as mudanças (em ambas as páginas de Opções), ou **QUIT** / aperte **B** para descartar.
+5. **Salve o jogo** para manter as configurações. Confirmar altera apenas enquanto o jogo estiver aberto; nada é salvo automaticamente.
 
-A new game, and a save from before rc7, starts with **ITEMS DEFAULT, SHARE ON, CAP OFF**. You can change any setting whenever you like outside battle. A battle that has already started keeps the settings and the cap it started with.
+Um jogo novo, ou um save anterior à rc7, começa com **ITEMS DEFAULT, SHARE ON, CAP OFF**. Você pode mudar qualquer opção quando quiser fora de batalha. Uma batalha já iniciada mantém as configurações e o limite com que começou.
 
-## The level cap (CAP)
+## Limite de nível (CAP)
 
-With **CAP ON**, your Pokémon stop gaining EXP from battles, wild and Trainer alike, once they reach the level of the current cap. The cap depends on which Gyms you've beaten and is shown in the table below.
+Com **CAP ON**, seus Pokémon param de ganhar EXP em batalhas (selvagens e contra Treinadores) assim que alcançam o nível do limite atual. O limite depende de quais Ginásios você já venceu, conforme a tabela abaixo.
 
-- **A Pokémon can reach the cap level, but not pass it.** At the cap it gets no more EXP from battles, and the game doesn't show an EXP message for it.
-- **EXP over the cap is lost.** It isn't saved for later, and it doesn't go to your other Pokémon. When the cap goes up, a Pokémon starts again from where it stopped.
-- **Nothing is taken away.** Pokémon already above the cap (for example one you caught, were given or raised before turning CAP ON) keep their level and EXP, and you can still use them in battle. They just don't gain any more EXP until the cap passes them.
-- **EVs are still awarded.** A Pokémon at the cap still gets its EVs from the battle.
-- **In battles with a partner,** the cap only applies to your own Pokémon.
+- **O Pokémon alcança o nível limite, mas não passa dele.** No limite ele não ganha mais EXP de batalha e o jogo não exibe mensagem de EXP para ele.
+- **EXP acima do limite é descartada.** Não fica acumulada para depois nem vai para outros Pokémon. Quando o limite sobe, o Pokémon continua de onde parou.
+- **Nada é removido.** Pokémon que já estejam acima do limite (capturados, recebidos ou treinados antes de ligar CAP ON) mantêm nível e EXP, e podem batalhar normalmente. Apenas não ganham mais EXP até o limite ultrapassá-los.
+- **EVs continuam sendo ganhos.** Um Pokémon no limite ainda recebe EVs das batalhas.
+- **Em batalhas com parceiro,** o limite vale apenas para os seus próprios Pokémon.
 
-### When the cap goes up
+### Quando o limite sobe
 
-The cap is set by the **first Gym in this list that you haven't beaten yet**. The list follows the order you meet the Gym Leaders in this hack, which starts in Kanto with Brock.
+O limite é definido pelo **primeiro Ginásio desta lista que você ainda não venceu**. A lista segue a ordem em que você enfrenta os Líderes nesta hack, começando por Kanto com Brock.
 
-| Next Gym you haven't beaten | Where | Level cap |
+| Próximo Ginásio não vencido | Onde | Limite de nível |
 |---|---|---:|
 | Brock (Boulder Badge) | Pewter City | **12** |
 | Misty (Cascade Badge) | Cerulean City | **20** |
@@ -42,49 +42,49 @@ The cap is set by the **first Gym in this list that you haven't beaten yet**. Th
 | Blaine (Volcano Badge) | Cinnabar Island | **65** |
 | Sabrina (Marsh Badge) | Saffron City | **80** |
 | Giovanni (Earth Badge) | Viridian City | **100** |
-| Every Johto Gym, and after all Gyms | Johto | **100** |
+| Todos os Ginásios de Johto e após todos | Johto | **100** |
 
-In practice, **the cap stops limiting you once you've beaten Sabrina** (with every Kanto Gym before her also beaten): from then on it is 100, the normal maximum, for the rest of the game, all through Johto included.
+Na prática, **o limite deixa de restringir você depois de vencer Sabrina** (com todos os Ginásios anteriores de Kanto também vencidos): dali em diante passa para 100, o máximo normal, pelo resto do jogo, incluindo toda Johto.
 
-- **The cap goes up after the Gym battle.** The battle against the Gym Leader still uses the old cap, so a Pokémon already at the cap gets no EXP from it. The new cap applies from your next battle.
-- **Erika counts as beaten as soon as you win the battle against her in the Celadon Gym.** In this hack she hands over the Rainbow Badge only later, at a ceremony after the [stolen Gloom story](../guide/ch08-celadon/#celadon-city-the-stolen-gloom-story-chain-easy-to-get-stuck), but the cap rises to 55 right after your win.
-- **The earliest Gym you haven't beaten decides.** Beating a later Gym first doesn't raise the cap past a Gym you skipped. For example, if you start the Saffron City takeover before you've beaten Koga, the cap stays at **55** until you go back and beat him, whatever else you beat in the meantime. Once you beat Koga, the cap jumps straight to the level for the next Gym you still haven't beaten.
-- **The cap never goes down.** Beating more Gyms can only keep it the same or raise it.
+- **O limite sobe depois da batalha do Ginásio.** A batalha contra o Líder ainda usa o limite antigo, então um Pokémon no limite não ganha EXP nela. O novo limite vale a partir da próxima batalha.
+- **Erika conta como vencida assim que você vence a batalha no Ginásio de Celadon.** Nesta hack ela só entrega a Rainbow Badge depois, na cerimônia após o evento do Gloom roubado, mas o limite já sobe para 55 logo após a vitória.
+- **Vale sempre o Ginásio mais cedo ainda pendente.** Vencer um Ginásio adiante antes não sobe o limite além de um Ginásio pulado. Por exemplo, se iniciar a invasão de Saffron City sem ter vencido Koga, o limite fica em **55** até você voltar e derrotá-lo.
+- **O limite nunca diminui.** Vencer mais Ginásios só mantém ou aumenta o limite.
 
-### What the cap doesn't limit
+### O que o limite não restringe
 
-- **Rare Candies** still raise a Pokémon's level as normal, even above the cap.
-- **The Day Care** still raises the level of the Pokémon you leave there as normal, even above the cap.
-- **Some battles aren't affected** by the cap or by the SHARE setting: the Safari Zone, the Bug-Catching Contest, the catching demonstration, battles in the Battle Frontier facilities, link battles with other players, and recorded battles you watch again. They keep the original rules.
+- **Rare Candies** continuam subindo o nível normalmente, mesmo acima do limite.
+- **O Day Care** continua subindo o nível dos Pokémon deixados lá, mesmo acima do limite.
+- **Algumas batalhas não são afetadas** pelo limite nem por SHARE: Safari Zone, Bug-Catching Contest, demonstração de captura, batalhas na Battle Frontier, batalhas link e gravações assistidas depois. Elas seguem as regras originais.
 
-## EXP sharing (SHARE)
+## Compartilhamento de EXP (SHARE)
 
-In the original hack your whole party shares the EXP from every battle: the Pokémon that took part get the full amount, and Pokémon that stayed on the bench get half (see [Mechanics and controls](../mechanics/#automatic-exp-and-ev-sharing)).
+Na hack original toda a equipe divide a EXP de cada batalha: quem participou ganha o valor integral e quem ficou no banco ganha metade (veja [Mecânicas e controles](../mechanics/#compartilhamento-automático-de-exp-e-evs)).
 
-- **SHARE ON** (the default) keeps that sharing.
-- **SHARE OFF** gives **benched Pokémon no EXP and no EVs**, except a Pokémon holding an Exp. Share (see below). Only the Pokémon that took part in the battle gain anything, and each one still gets the same amount as before: switching sharing off doesn't hand the bench's share to the Pokémon that fought.
-- A Pokémon **holding an Exp. Share** still shares with SHARE OFF: it gets the same EXP and EVs as it would with SHARE ON, whether or not it took part. The other benched Pokémon get nothing. (In rc7, SHARE OFF also switched the item off; this was fixed in rc8.)
-- With **CAP ON** too, the Pokémon that took part, and an Exp. Share holder, still stop at the cap.
+- **SHARE ON** (padrão) mantém esse compartilhamento.
+- **SHARE OFF** faz com que **Pokémon no banco não ganhem EXP nem EVs**, exceto um Pokémon segurando Exp. Share (veja abaixo). Apenas quem entrou em batalha recebe ganhos, na mesma quantidade de antes: desligar não transfere a parte do banco para quem lutou.
+- Um Pokémon **segurando Exp. Share** continua compartilhando mesmo com SHARE OFF: recebe a mesma EXP e EVs que receberia com SHARE ON, tendo participado ou não. Os demais no banco não ganham nada. (Na rc7, SHARE OFF desligava o item também; isso foi corrigido na rc8.)
+- Com **CAP ON** ativo, quem lutou e quem segura Exp. Share ainda param no limite.
 
-## Battle items (ITEMS)
+## Itens de batalha (ITEMS)
 
-- **DEFAULT** (the default): Trainer battles allow the same Bag items as the original Chinese hack: Berries, the Blue, Yellow and Red Flutes, and also Potion, Super Potion, the drinks, Heal Powder and Berry Juice. Other medicine is left out, as in the original.
-- **ALL**: Trainer battles let you use a wider choice of battle items from the Bag, twenty more medicines than DEFAULT, including medicine the original hack doesn't offer in battle (see [Status medicine in battle](../guide/known-issues/#status-medicine-in-battle)).
+- **DEFAULT** (padrão): batalhas contra Treinadores permitem os mesmos itens da Mochila da hack chinesa original: Berries, as Blue, Yellow e Red Flutes, além de Potion, Super Potion, as bebidas, Heal Powder e Berry Juice. Outros remédios ficam de fora, como no original.
+- **ALL**: batalhas contra Treinadores liberam uma variedade maior de itens na Mochila, vinte remédios a mais do que em DEFAULT, incluindo itens que a hack original não oferece em batalha.
 
-In rc7 the first choice was called **LIMITED** and allowed only Berries and Flutes. That was stricter than the original hack, so rc8 renamed it DEFAULT and restored the original rules. The rule applies to Trainer battles only; the Safari Zone, the Bug-Catching Contest and the other special battles listed above keep their own rules.
+Na rc7 a primeira opção se chamava **LIMITED** e liberava apenas Berries e Flutes. Como era mais restritiva que a hack original, a rc8 renomeou para DEFAULT e restaurou as regras originais. A regra vale apenas em batalhas contra Treinadores; Safari Zone, Bug-Catching Contest e as outras batalhas especiais acima seguem regras próprias.
 
-Either way, held items, items your opponent uses, wild battles and using items outside battle work as in the original hack.
+De qualquer forma, itens segurados, itens usados pelo oponente, batalhas selvagens e itens usados fora de batalha funcionam como na hack original.
 
-## Fixed in rc8
+## Corrigido na rc8
 
-Two problems in rc7 are gone in rc8:
+Dois problemas da rc7 foram resolvidos na rc8:
 
-- **Story battles you're allowed to lose** (the ones where losing continues the story instead of sending you back to a Pokémon Center) now follow all three settings. In rc7 they ignored CAP and SHARE OFF: every Pokémon got EXP as if CAP were OFF and SHARE were ON, so your Pokémon could pass the cap, and the ITEMS setting did not apply either. Examples: Blue in **Pewter City**, just before Brock's Gym (and his battles in Oak's Lab, Cerulean City and on the S.S. Anne); Misty on Route 3, Red and Green, Bruno in the Pewter City Pokémon Center; several Team Rocket Executive and Giovanni battles, the Celadon Restaurant challengers and the Slowpoke Well battle against Jessie and James. Losing them still continues the story as before.
-- **SHARE OFF no longer switches off a held Exp. Share.** The holder shares as with SHARE ON, and everyone else on the bench still gets nothing.
+- **Batalhas de história que permitem derrota** (onde perder dá sequência à história em vez de mandar você ao Pokémon Center) agora respeitam as três configurações. Na rc7 elas ignoravam CAP e SHARE OFF. Exemplos: Blue em **Pewter City** logo antes do Ginásio de Brock (e no Laboratório de Oak, Cerulean City e no S.S. Anne); Misty na Rota 3; Red e Green; Bruno no Pokémon Center de Pewter City; várias batalhas contra Executivos da Equipe Rocket e Giovanni; os desafiantes do Restaurante de Celadon e a batalha contra Jessie e James no Slowpoke Well. Perder ainda continua a história como antes.
+- **SHARE OFF não desliga mais um Exp. Share segurado.** Quem segura o item divide como em SHARE ON, enquanto o restante do banco não ganha nada.
 
 <details class="tech" data-pagefind-ignore="all">
-<summary>Technical source (implementation and research files)</summary>
+<summary>Fonte técnica (arquivos de implementação e pesquisa)</summary>
 
-work/research/difficulty-armips/: IMPLEMENTATION.md; native/caps.c (dg_cap_resolve: guide-order badge ids 0,1,2,3,5,6,4,7,8,9,10,11,13,12,14,15; gym maxima 12,20,25,38,55,65,80,100,80,80,88,80,80,80,85,85; running maximum through the first unfinished row, 100 after all 16; Erika = badge 3 or flag 1220, Clair = badge 15 or flag 209); native/runtime.c (dg_battle_begin resolves the cap and copies the settings once per battle; dg_runtime_ordinary accepts setup flags 0, 1, 3, 0x13, 0x4A, 0x4B, 0x100 and, after rc7, 0x801 (loss-allowed trainer battles) with control 0, and scripted wild flags 0 / control 8; Safari 0x20, contest 0x1000, 0x200, tutorial 0x400, link 4, facility 0x80, replay control 0x10/0x18 and special control 1 are excluded); native/growth.c and research/growth.md (late per-recipient clamp to the species EXP threshold of the cap level, no banking, EVs unchanged, SHARE OFF zeroes benched EXP and EVs, local party IDs only); native/options.c (page labels, defaults, help text); native/settings.c (Options bits 15/3/5); research/progression.md, research/gym_schedule.json (D-2312); research/options-two-pages.md; research/items.md. CHANGELOG.md rc7. Rare Candy and Day Care exceptions: D-2304/D-2307.
+work/research/difficulty-armips/: IMPLEMENTATION.md; native/caps.c (dg_cap_resolve); native/runtime.c (dg_battle_begin); native/growth.c; native/options.c; native/settings.c; research/progression.md; research/gym_schedule.json (D-2312); research/options-two-pages.md; research/items.md. CHANGELOG.md rc7. Exceções de Rare Candy e Day Care: D-2304/D-2307.
 
 </details>

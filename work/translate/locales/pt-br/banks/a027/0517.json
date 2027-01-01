@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 517,
+  "source_bank_sha256": "b548e0442c7c975928809cece6613f6424998d58ce5430a8f2f64d37afa99927",
+  "strings": [
+    {
+      "ref": "a027/0517#0",
+      "source_sha256": "f9664d608c8865c060b1356bdb76e2c01d2a420c85737a3a16663f9a51692390",
+      "text": "Bruno: Na verdade, desde que você{NEWLINE}ajudou a salvar a Cidade de Saffron, eu{CLEAR}queria medir forças com você.{SCROLL}Bruno: Prefere Individual ou em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#1",
+      "source_sha256": "e4bee9303fc74c7dcc4b342e7e6439533ce4fd2212062182d738553b91eff155",
+      "text": "Bruno: Batalhar com os fortes é a minha{NEWLINE}paixão. Vamos lutar para valer!{SCROLL}Bruno: Prefere Individual ou em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#2",
+      "source_sha256": "1cf74a0232e09e5dbee726841372e48b4c45eb30f5d6e1fb6ecdb06410e39770",
+      "text": "Bruno: Ganhar ou perder não{NEWLINE}importa. O que importa é uma boa{CLEAR}batalha, bem disputada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#3",
+      "source_sha256": "d024ca7aca6bfac40b55dd30c479cefb63fa95be529de689aae0ac9666126c4e",
+      "text": "A região inteira vai ver os seus{NEWLINE}melhores momentos pela minha câmera!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#4",
+      "source_sha256": "1e74c7a24c3c2c694d1ac7c9bb43651dc75d9077bc1501e067264c9ec6d60d6d",
+      "text": "Quer que eu cure os seus Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#5",
+      "source_sha256": "33627685d187bb89f1bbc762f60aa7d621328d1f3076cc94b3426daefc33d378",
+      "text": "Seus Pokémon estão{NEWLINE}totalmente recuperados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#6",
+      "source_sha256": "be7e2c25acc885f5ac0ddf86edacba17e8ffb7715dbb5271fd24a1ab8a636de8",
+      "text": "Olá, {VAR:0103:0}.{SCROLL}Quer que eu cure os seus Pokémon ou vai{NEWLINE}seguir para a próxima sala?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#7",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#8",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#9",
+      "source_sha256": "ef195d451dcf4af022782a1d63882c4c62b337354d784c8f4991415971ca0ed3",
+      "text": "Bruno: Sem problema. Venha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#10",
+      "source_sha256": "ee7194a55a0c5231f8f3481f97437e8061379817fb785f016dd9ef63f43d6cc7",
+      "text": "Curar os Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#11",
+      "source_sha256": "9b51de0d120d430513841b481db9a93ef00b1c060981e0445f6079b232b6e705",
+      "text": "Ir à próxima sala",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#12",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#13",
+      "source_sha256": "7a86fa350fc62b7f59f977e1cb4d20e3327357f05e096c982e4b5de2d2ea9c76",
+      "text": "Certo. Vou curá-los agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#14",
+      "source_sha256": "8e212d1cce89339d56f8785f4502c0c10e39df04fcb1769f3dba29b610733b37",
+      "text": "Certo. Vou abrir a porta agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#15",
+      "source_sha256": "7f0bdbd0f9a2be7be1a8711bb309fa853d74590226e45cab52b2c082ca3c29ac",
+      "text": "Hoje não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#16",
+      "source_sha256": "915fbaf0fbfa786c4809320ed2887d889a0c073dd606310214e309d61f9fb0a6",
+      "text": "A porta está aberta. Pode passar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#17",
+      "source_sha256": "b1a15b1c332b3a3347c99bc67733d6879a261e7c56843fc7d29ca911fc795a53",
+      "text": "Você não tem Pokémon suficientes para{NEWLINE}uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#18",
+      "source_sha256": "0931ee34cff50262da1895366208091306e088927ebf2f5305367bb69ad17b8c",
+      "text": "{VAR:0103:0}: Proton, Petrel!{SCROLL}Já vencemos toda a Equipe Rocket lá{NEWLINE}fora. Agora é a vez de vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#19",
+      "source_sha256": "2e287040fd167c91916666886f360fa2f7edfc3869a5d7e3d21b7d504e2c4cb7",
+      "text": "Proton: Ouviu essa, Petrel? Tem gente{NEWLINE}aqui querendo vencer nós dois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#20",
+      "source_sha256": "1fba26c42437eaf9aa463f324c37f5ae6d7d7687a86256e9ee14274b31b4585b",
+      "text": "Petrel: Que verme insolente! Acha que a{NEWLINE}gente é fraco como antes?{SCROLL}Agora tenho o Zapdos e usei o Arceus do{NEWLINE}Chefe para potencializar os Pokémon que{CLEAR}eu já tinha.{SCROLL}Um título de quinta como o seu não{NEWLINE}basta mais para nos vencer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#21",
+      "source_sha256": "95c9c6a7ecfe48f496dfb1cad3b3f0a6969562eaadc3b23a76e521df80d8830a",
+      "text": "Proton: Para mostrar a generosidade da{NEWLINE}Equipe Rocket, hoje você pode escolher{CLEAR}como vai morrer.{SCROLL}Quer que a gente acabe com você um de{NEWLINE}cada vez ou os dois juntos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#22",
+      "source_sha256": "a09edf09aec1e9276bc1d5a9940f2b899cf9ac3cf54be778c2bdad514dcf7da9",
+      "text": "Um de cada vez, então",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#23",
+      "source_sha256": "8a453b795abd0f06cecebd7110e879d7e95a7525a327042f7f0d193bd6ad82bf",
+      "text": "Venham os dois juntos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#24",
+      "source_sha256": "4fb68471f64da93457d242a6e0d663db2974c417e49363e9e7458b32875ffe55",
+      "text": "{VAR:0103:0}: A força de um Treinador vem{NEWLINE}de dentro.{SCROLL}Vocês só se apoiam em Pokémon{NEWLINE}Lendários. É tudo fachada.{SCROLL}Mesmo que se revezem contra mim, não{NEWLINE}vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#25",
+      "source_sha256": "9b1055d8bfa3f93294d1005043c1994a390afaea0bd071cc237263b28b01613a",
+      "text": "Petrel: Maldição! Então vou baixar essa{NEWLINE}sua crista!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#26",
+      "source_sha256": "aa315b539ffb90223390895082be94bc0dc29ddcd883537126fe76763e0a8497",
+      "text": "Petrel: Droga! Mas que diabos?!{NEWLINE}Zapdos, Zapdos!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#27",
+      "source_sha256": "119e2aba3a8178bf03c8f62eb3ab368cf720920277034850f9357e5a06df70a4",
+      "text": "Proton: Calma, Petrel. Veja como eu{NEWLINE}cuido dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#28",
+      "source_sha256": "27509684152fc57333b4b1f6f234140110c4e95fefd796b48646b39115ec6887",
+      "text": "Proton: Calma, Petrel. Veja como eu{NEWLINE}cuido dela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#29",
+      "source_sha256": "63d96b7c0a3ad5fcce3841ff888928c6dc7b42a87612de85326bde05bd3d14a5",
+      "text": "Proton: Não...{SCROLL}Até o meu Moltres... e todos{NEWLINE}aqueles Pokémon potencializados...{CLEAR}todos derrotados...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#30",
+      "source_sha256": "2751c534494da945bac56e816ffc4540a6e6eb5f7b590e0c7fc7a5732f2c314a",
+      "text": "{VAR:0103:0}: Vocês perderam por completo.{SCROLL}Vão para a cadeia e pensem bem nos{NEWLINE}seus crimes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#31",
+      "source_sha256": "74c3b8c68552a45bb69d27d9fa4409e0af1e913ffa4da39f3a0df6ba72e8f5bf",
+      "text": "{VAR:0103:0}: Treinadores fracos, que só{NEWLINE}contam com poder emprestado, não me{CLEAR}assustam nem juntos.{SCROLL}Podem vir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#32",
+      "source_sha256": "153da875071e7d82fc134db2f9909c13ade1602039b39023076f654345dc7ee0",
+      "text": "Proton: Quanta arrogância.{SCROLL}Hoje vamos baixar essa sua crista,{NEWLINE}com certeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#33",
+      "source_sha256": "20e024792c1f07da65ac324f84fb9248222d921207dbf8ce3cc23cbba3cd8576",
+      "text": "A vitória é nossa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#34",
+      "source_sha256": "7abac2b1db2f3125d504f5a2d20d47e1d50deb6aa7b89749672c6783aacfbec5",
+      "text": "Ainda bem, vieram nos salvar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#35",
+      "source_sha256": "50466766afb1cfd31e11ec1c99c3a41c88c6df425942f16e9be8735194de2e84",
+      "text": "Buááá, eu adoro você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#36",
+      "source_sha256": "644b75094ead4dc4bf26ffa4e36633561df9edea0e9a29e0c3764c5578b419bf",
+      "text": "Isso, isso! Agora a Liga Pokémon{NEWLINE}está salva.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#37",
+      "source_sha256": "dd1cc3e339a0891dbf3f321c987c26f7132971b6c0be3dba0925462ca0706e06",
+      "text": "Petrel: Maldição, o Chefe Giovanni vai{NEWLINE}nos vingar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#38",
+      "source_sha256": "a74a59f2f750c91e163deab313d612da2757908d8f34059cb6f8f9723407e943",
+      "text": "Proton: Mesmo que tenha nos vencido, a{NEWLINE}Equipe Rocket ainda tem oito Executivos{CLEAR}e o Chefe Giovanni!{SCROLL}Não há como você vencer todos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#39",
+      "source_sha256": "2c4d225c3a8d4d406cb719963f6e6fac97b1e8d73c21831911afc73f307a557e",
+      "text": "Muito obrigado por nos salvar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#40",
+      "source_sha256": "f940d59ee9994239279e758f7d4059d77e68c25b795ba2a53a97abdcb20ec581",
+      "text": "A Equipe Rocket é tão assustadora...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#41",
+      "source_sha256": "094a0701aff16b303d158e87ffbfc5b31f1b5823031f39f0cf3d7dc2bb2d08a6",
+      "text": "Estou com tanto medo... Buááá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0517#42",
+      "source_sha256": "b0177f5b824316a2db53709c8c12c1f0cf6900c56f6e7d45c446fb516e8731d6",
+      "text": "Jovem, agora é com você. Boa sorte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

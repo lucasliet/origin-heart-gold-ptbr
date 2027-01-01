@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 501,
+  "source_bank_sha256": "395506b76daf6aa5e8bec95b003c1f866fa2feddb4d00605c5e625e6460446b4",
+  "strings": [
+    {
+      "ref": "a027/0501#0",
+      "source_sha256": "5c1d76dd3ee7989db9d11d1c0642861b02e18f5320768bbcb409f6ba5c80e8ab",
+      "text": "Olá! Este é o Cassino!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#1",
+      "source_sha256": "e674b4d01d84f22e6a38a97e872cf647b468955a855c266965f2aa42111f8aa3",
+      "text": "Quer comprar fichas?{SCROLL}Hã? Você não tem um Porta-Fichas{NEWLINE}para guardá-las!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#2",
+      "source_sha256": "1f334f47575cd0f6727c9df25cb59ad862749bfbc9a56ca34fb150df5886300b",
+      "text": "Precisa de fichas?{SCROLL}São $20 por ficha! Quer comprar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#3",
+      "source_sha256": "40090c26bbe17f16bc7c931c7b2c3742738d77917206e58e6e1645dc6768c053",
+      "text": "Certo! Obrigada! Aqui estão as{NEWLINE}suas fichas!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#4",
+      "source_sha256": "4198ae73143604460a6b357807d0347a1b909929fdf6d162d911e107cc2ba6c6",
+      "text": "O seu dinheiro não é suficiente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#5",
+      "source_sha256": "048dca8509879cda9b9707be11d283a69c540ba94e34ea2b99ffa9454df27f52",
+      "text": "Opa...! O seu Porta-Fichas está cheio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#6",
+      "source_sha256": "1fd30edc34cc475b612c3f3fd8c0ac2e5e458ca661dd82fe755e99dda71f9ed7",
+      "text": "...Não quer nenhuma? Então{NEWLINE}volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#7",
+      "source_sha256": "6dc4b38718b1421fa50744b461a0b7e712ca8e4d5fea8cae29189fe1b7f24a32",
+      "text": "Olá!{SCROLL}Você pode trocar as fichas que ganhar{NEWLINE}por prêmios no balcão ao lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#8",
+      "source_sha256": "18a9961aa0964aa5348183a04aa6c6375a7b9c37a4991fd0a313d310630c39ef",
+      "text": "E aí?{SCROLL}Incrível, né? As máquinas daqui são{NEWLINE}todas do último modelo!{SCROLL}Aposto que em Johto não há um Cassino{NEWLINE}tão moderno!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#9",
+      "source_sha256": "d9e8c3853d6152617f10d38c436bcd58a686daf2c7e4c8cbcd8d2214232fe0e9",
+      "text": "É esta! É esta a máquina!{SCROLL}Ontem ela não pagou nem uma vez, mas{NEWLINE}hoje eu faço ela pagar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#10",
+      "source_sha256": "4a3fb3cc37fc40e4965403aae053b28c9b0ed73d785792c0ca70baba2845c923",
+      "text": "Esta máquina... Acho que vai pagar.{SCROLL}Aqui há máquinas que pagam toda hora e{NEWLINE}outras que nunca pagam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#11",
+      "source_sha256": "538192d01971b12865cee8c93dfdf36568ded1239e44a79e9c88c505c61c237c",
+      "text": "Gá-ha-ha! As fichas não param de cair!{NEWLINE}Não consigo parar de rir!{SCROLL}...Oh? Quer jogar?{SCROLL}Muito bem, vou dividir um pouco da minha{NEWLINE}sorte com você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#12",
+      "source_sha256": "a2c06b25479a53d95b5920338b855082cd9d7d549d3265785b4585fa03966610",
+      "text": "{VAR:0103:0} recebeu 18 fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#13",
+      "source_sha256": "3a1e2bf986314aeebadc79de139f0aede8966458bb0ec7e45daee5de5284c63c",
+      "text": "Gá-ha-ha! Ser gentil com os outros me{NEWLINE}deixa de ótimo humor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#14",
+      "source_sha256": "9129493158a12bbf3ff88487b935c7c1821cc1c4dcf35a9d65f432b53e83343a",
+      "text": "Opa! Você não tem um Porta-Fichas.{NEWLINE}Então não posso lhe dar fichas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#15",
+      "source_sha256": "ac6bbc45948535ddbfd1e991b773c4ac35a976800c58744867d4a7f41b7efeb6",
+      "text": "O que é isso?! O seu Porta-Fichas{NEWLINE}está cheio! Pelo jeito, a sorte está{CLEAR}do seu lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#16",
+      "source_sha256": "8a438b1f6fcf9d499d3198d1476a169d97c36e9b7172083fa5fb26d5fb8c058c",
+      "text": "Oh, ei! Futura lenda! Quer jogar{NEWLINE}nas máquinas?{SCROLL}Também estou de olho em um Pokémon do{NEWLINE}prêmio. Mas não consigo juntar fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#17",
+      "source_sha256": "32b6376ff720b1e3bab37abab77ee0aad12db888b62019e6afa3b4943798f512",
+      "text": "Hummm... Pela probabilidade, uma fila de{NEWLINE}Pikachu seria o melhor... Ai, não sei que{CLEAR}fila escolher...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#18",
+      "source_sha256": "00814d4e2154a76d96102a89e10741622aae6c28fcda25f7de2596300a8aabfa",
+      "text": "Há um pôster de um jogo nostálgico{NEWLINE}na parede...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#19",
+      "source_sha256": "9961368900c55dece597f365b7cecd84cad93824f4072d6872d070d650f7e4f3",
+      "text": "Jogar nas máquinas com um DS na mão...{SCROLL}Ou joga nas máquinas, ou joga no{NEWLINE}DS. Concentre-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#20",
+      "source_sha256": "ab520441da02662a5094ec88963f1f77f6280e0757821a0ae7b561985a630861",
+      "text": "Há uma lata de suco. Será que alguém{NEWLINE}jogou com isto...? Hã? Está vazia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#21",
+      "source_sha256": "988659e21fbf5f5a36a71e569f72a95b160ee9f52076c4df929f59f25e86e620",
+      "text": "Não dá para jogar sem um Porta-Fichas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#22",
+      "source_sha256": "19ecfab583c13093cb04f310e524b3443b1ba81583d1701eed8c7fbcde4119c8",
+      "text": "Você não tem fichas suficientes{NEWLINE}para jogar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#23",
+      "source_sha256": "21992316abcf29822b91353c03515827255cd7719ab4ef895aed2dede81fc6bf",
+      "text": "Lawrence: Boas-vindas ao meu Cassino.{NEWLINE}Se você sonha em enriquecer, este é o{CLEAR}lugar para realizar o sonho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#24",
+      "source_sha256": "081ebae7531460a106611e2d6a547f69219b09688fc466d485f493efd832966e",
+      "text": "Lawrence: O quê?{SCROLL}Para onde foi o Gloom? Quer dizer que o{NEWLINE}Gloom da Líder Erika sumiu?{SCROLL}Isso é muito grave. Vou mandar os{NEWLINE}meus homens ajudarem a Líder Erika{CLEAR}a procurá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#25",
+      "source_sha256": "021a26333ec95d569fa13ff011b88999f7fe6145904fdf6cb1d370fe80d8a289",
+      "text": "Lawrence: Oh? Se eu sou o{NEWLINE}Colecionador? Ha-ha-ha-ha! Assim você{CLEAR}me deixa sem jeito.{SCROLL}Sou só um viciado em compras.{SCROLL}Compro tanta coisa que começaram a me{NEWLINE}chamar de Colecionador. É um apelido{CLEAR}que mal mereço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#26",
+      "source_sha256": "eb18642b90597029e84f2663da0850acfbe9d086ea447c3d33a5eaa56021fc9d",
+      "text": "Você é o Colecionador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#27",
+      "source_sha256": "741101e3705ff0651eadaf175009493e67af47117d61dc36f25e6b44b28576df",
+      "text": "Comprou o Gloom no leilão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#28",
+      "source_sha256": "e54e5c8db870f6b74153afc033c52ddfd97ba3e0de28256073cadc26800eb651",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#29",
+      "source_sha256": "c499b1e0c536dd10ef82114e0f569e489939f519ec811eec5c7061e0c913e85a",
+      "text": "Lawrence: Leilão? Que leilão? Nem tenho{NEWLINE}saído da Cidade de Celadon ultimamente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#30",
+      "source_sha256": "2aa2c747006926d452c9ea97f4ec3474bd14e02c24f721cedfce1916821c3c85",
+      "text": "Erika: Sr. Lawrence, pelo que soubemos{NEWLINE}dos moradores, o senhor comprou em um{CLEAR}leilão ilegal o Gloom roubado do Ginásio{CLEAR}de Celadon.{SCROLL}Erika: Eu, pessoalmente, acredito que{NEWLINE}um empresário de sucesso como o{CLEAR}senhor jamais compraria ou venderia{CLEAR}Pokémon ilegalmente.{SCROLL}Mas há alguns mal-entendidos do povo a{NEWLINE}seu respeito. Então espero que nos{CLEAR}ajude a encontrar uma explicação para{CLEAR}dar a eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#31",
+      "source_sha256": "a0b3fdadb0210749dedecdcbb3ce849ba39726d17776ce8f25574f234f135e08",
+      "text": "Lawrence: Ha-ha-ha-ha-ha! Obrigado{NEWLINE}pela confiança, senhorita Erika.{SCROLL}Vou mandar os meus homens ajudarem a{NEWLINE}procurar o Gloom agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#32",
+      "source_sha256": "8ec8145605b6d4aab21bf377505de03be1412949bb0882bea76ae30f45743e13",
+      "text": "Lawrence! Pare de fingir e entregue{NEWLINE}logo o Gloom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#33",
+      "source_sha256": "644b2d6354dd18bf222887ed0482ae045b9eff4308462df147f8ff7567b77d57",
+      "text": "Lawrence: Parece que a senhorita Yuri{NEWLINE}também me entendeu muito mal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#34",
+      "source_sha256": "58908f4f8e06eceb403c19db0b1f8f6b850410de870331cb764c754f8e0383df",
+      "text": "Erika: Sr. Lawrence, os meus amigos do{NEWLINE}Ginásio e eu procuramos em quase toda{CLEAR}a Cidade de Celadon e não achamos sinal{CLEAR}do Gloom.{SCROLL}Erika: O Cassino é um dos poucos{NEWLINE}lugares que ainda não vasculhamos. Por{CLEAR}isso a Yuri está tão desconfiada e fala{CLEAR}sem pensar. Espero que não leve a mal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#35",
+      "source_sha256": "1632ca4a5a2af963c455a341537683036f2b70048634d48eb8ddea8fe01e7016",
+      "text": "Lawrence: Não há problema algum. Desde{NEWLINE}que a senhorita acredite em mim, Líder{CLEAR}Erika, está tudo bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#36",
+      "source_sha256": "13b988e8c3ec58f5204ace1aadd714b877826ab61d27adceb252da0da36a7f62",
+      "text": "Senhorita Erika! Não confie{NEWLINE}neste falso!{SCROLL}Há algo muito suspeito neste Cassino.{NEWLINE}Temos que revistá-lo direito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#37",
+      "source_sha256": "2231994a1c61ebaa36da868ee48b41940e979a71d792200d15c17ab72d5fa164",
+      "text": "Erika: Sr. Lawrence, não tenho dúvida{NEWLINE}da sua inocência. Mas os meus amigos{CLEAR}parecem um pouco sensíveis demais.{SCROLL}Para desfazer o mal-entendido entre{NEWLINE}vocês, e para que eu possa dar uma{CLEAR}resposta a eles, espero que nos mostre{CLEAR}o depósito do Cassino.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#38",
+      "source_sha256": "0c3f7b1c65f279a5001c427ee628e8bb360561f48025f780b0f5f2fdd73f8ed6",
+      "text": "Lawrence: ...{SCROLL}Lawrence: Acho que não há outro{NEWLINE}jeito. Mas o meu depósito está tão{CLEAR}cheio que não há onde pisar se entrar{CLEAR}muita gente.{SCROLL}Então peço que venha comigo sozinha,{NEWLINE}senhorita Erika.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#39",
+      "source_sha256": "5e9067f7d5a3e0dbff04915282e474fa7913f7c509fbf1c12a0b7a1df4093b35",
+      "text": "Quer que a própria senhorita Erika{NEWLINE}fique revirando caixas naquele seu{CLEAR}depósito empoeirado?{SCROLL}Pois eu lhe digo: nem pensar! Eu vou com{NEWLINE}a senhorita Erika.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#40",
+      "source_sha256": "ffdc39a0e52fad1493c41ba4cf01174b5c32f7a5dabe6609f124eac812cf7cfd",
+      "text": "Lawrence: He-he. Muito bem. Senhorita{NEWLINE}Erika, pode trazer uma acompanhante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#41",
+      "source_sha256": "a32c3ae69593d5b28e13e21741d36d16bb021d1f4f7e1f09f33c806050591fe2",
+      "text": "Erika: Pessoal, a Yuri e eu vamos{NEWLINE}revistar o depósito do Cassino agora.{CLEAR}Se acharmos algo errado, avisaremos na{CLEAR}mesma hora.{SCROLL}Por favor, esperem aqui com paciência e{NEWLINE}não façam nada precipitado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#42",
+      "source_sha256": "73cead9067a835aba41425c3d24e3d04e37e41f7db5d84761b88a65a947131c0",
+      "text": "Erika: Venha, Yuri.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#43",
+      "source_sha256": "85add4939e37b17f7433848aed37c632b5c3a52fc1de6b5e6a474e235ba076df",
+      "text": "Sim, senhorita Erika.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#44",
+      "source_sha256": "9a0407212ff461371cabeb411c1cf6d3360831d4169fbc3ba625876d2f90350d",
+      "text": "Misty: {VAR:0103:0}, tenho a sensação de{NEWLINE}que esse Lawrence não é o que parece.{CLEAR}A Erika é forte, claro, mas acho{CLEAR}arriscado as duas entrarem sozinhas.{SCROLL}Misty: Por que não vamos atrás delas{NEWLINE}para dar uma olhada? O que me diz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#45",
+      "source_sha256": "74e9823567eb42506f98df34b0a6eb70a3225ca6dbbace9899af4ba89cd8d27e",
+      "text": "Calma, a Erika vai ficar bem",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#46",
+      "source_sha256": "652de51cbc921eb3f97f21fc7095a5184cc347d73678072b5c18bd25e4290c63",
+      "text": "É, vamos atrás delas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#47",
+      "source_sha256": "a692ea71014c1f4eaf32e50076c6e6ea2a7721a69a3a8ef60fb948eb7014bfcb",
+      "text": "Misty: Você acha...? Será que esta{NEWLINE}inquietação é só coisa da minha cabeça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#48",
+      "source_sha256": "a8d2408f89e669bc1018670b9b7083504962b3c9b6a56c2e9e3019e44f2c395f",
+      "text": "Misty: Obrigada, {VAR:0103:0}! Vamos atrás{NEWLINE}delas agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#49",
+      "source_sha256": "9e1d17f0c11cf7df237f66f6bde02ea89b2b35417bd1cfdefd8f364d791f1946",
+      "text": "Agora que a Liga Pokémon assumiu o{NEWLINE}Cassino, o preço das fichas também{CLEAR}mudou. São $5 por ficha. Quer comprar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#50",
+      "source_sha256": "b494ed1f6132f1e336972d482a63550ac1da2c8638e063ed135d18552947242b",
+      "text": "50 fichas, $250",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#51",
+      "source_sha256": "6bdefe30419a90f15272faa6efd4f0f684d9d1ef4e419d404ae9e2c3607c9a2c",
+      "text": "500 fichas, $2500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#52",
+      "source_sha256": "b1466f54a0ac22ac5191d736402644fb188614dbfe015d98c9a3ea00d7f3fd66",
+      "text": "Desde que a Liga Pokémon assumiu{NEWLINE}o Cassino, ele trabalha com{CLEAR}lucro pequeno.{SCROLL}Antes cada ficha custava $20, e agora{NEWLINE}são só $5!{SCROLL}Isso mostra quanto dinheiro{NEWLINE}aquele sanguessuga do Lawrence{CLEAR}tirou da gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#53",
+      "source_sha256": "3cf11836e79e966d034e59c18393f2dc55f50f695ed3ed7747533df953d27a44",
+      "text": "Minha nossa, vai acontecer{NEWLINE}alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#54",
+      "source_sha256": "0797ca54b741d0ad0d2842a04ec73cb02d7e6426b1d2a0a6347a07e635d91cca",
+      "text": "Tanta gente reunida aqui, com a{NEWLINE}senhorita Erika à frente... Estou com{CLEAR}um mau pressentimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#55",
+      "source_sha256": "25684fb4fe000d8459e812e5c292406a4b1b2daf19c18552771d8952a132292f",
+      "text": "Francamente!{SCROLL}Se essa gente tem assuntos a{NEWLINE}resolver, que resolva. Por que nos{CLEAR}expulsar das máquinas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#56",
+      "source_sha256": "24328c2dde07993d443e6abc467d2be77056cb467a6d457ebbbd7aa48797f334",
+      "text": "Em todos os meus anos, este velho aqui{NEWLINE}nunca viu a senhorita Erika tão feroz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#57",
+      "source_sha256": "f1c06a616dbda697e30f4773f97ddd8dadb6e9795cdd44044628bc7d905905e6",
+      "text": "Sempre falei que este Cassino era{NEWLINE}desonesto, com máquinas fraudadas para{CLEAR}enganar quem joga. Viu? A senhorita{CLEAR}Erika trouxe gente para investigar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#58",
+      "source_sha256": "acf970998c7c8a2945674c4344f9a178fe0632af93155a9b6a49576905db581e",
+      "text": "Ninguém na Cidade de Celadon se atreve{NEWLINE}a mexer com o lugar do Lawrence. A{CLEAR}senhorita Erika o cercou... Será que{CLEAR}ela provou que ele está aprontando?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#59",
+      "source_sha256": "985598ac663c69f46ec5c05091e46fe8a429982b5d06cc80bf329b41e6fcc0fb",
+      "text": "Vir ao Cassino é ótimo.{SCROLL}Dá para jogar e ainda ver{NEWLINE}um espetáculo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#60",
+      "source_sha256": "54c86f208b8dbf5549f4590f5518e39eb3db4918fb884ba0525ba79707882a06",
+      "text": "Ali adiante fica o depósito do Cassino.{NEWLINE}Entrada proibida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#61",
+      "source_sha256": "c6190133d66ccc98d2b6ed4274bd517d35432f7cbe32013af57fd0e7c490df2a",
+      "text": "Aquela cobra sorridente do Lawrence{NEWLINE}sabe mesmo fingir. Quando a{CLEAR}senhorita Erika achar o Gloom aqui,{CLEAR}aposto que ele vai dar uma desculpa,{CLEAR}do tipo “não tenho nada a ver com{CLEAR}isso, eu não sabia”.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#62",
+      "source_sha256": "44e2bd4bd09724c9301dfaaa1055e895df055fed37a720bb8fa6307705ac42b7",
+      "text": "Estou morrendo de curiosidade para ver{NEWLINE}o depósito do Lawrence. Com um codinome{CLEAR}como Colecionador, deve haver muita{CLEAR}raridade lá dentro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#63",
+      "source_sha256": "9230a82c2b57ccfa8c031c1510125ffc96ba18db80d50a8bafdefea8c0732a00",
+      "text": "Este Cassino me dá uma sensação{NEWLINE}péssima, como se fosse engolir as{CLEAR}pessoas. Tomara que a senhorita{CLEAR}Erika... ache mesmo o Gloom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#64",
+      "source_sha256": "a635fab34320b64387ea58d7364f7df3ee9217e58d5b086cd60f07d1493a2aae",
+      "text": "Starmie: Sta-mi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#65",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#66",
+      "source_sha256": "38bf7fcc693187bb7483812f0e032da744447d188be815713b3c7e763deebb5a",
+      "text": "Metang: Me-tang!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#67",
+      "source_sha256": "0b57616026b6ef52ed31f5749bcb89268dccce06359306a28ef44d91c41c2c9d",
+      "text": "Green: {VAR:0103:0}, este Cassino do{NEWLINE}Lawrence está cheio de máquinas{CLEAR}fraudadas para arrancar dinheiro das{CLEAR}pessoas. Um dono assim não pode ser{CLEAR}boa gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#68",
+      "source_sha256": "2423bc2bd69aa1d371337e8d0f1fc683c3af8a7105bd0c28011d527cb4840ad9",
+      "text": "Red: {VAR:0103:0}, esse Lawrence é frio e{NEWLINE}controlado demais. Não vai ser fácil{CLEAR}lidar com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#69",
+      "source_sha256": "57549c62e202dbbc4cbf4e81b7d0ba3e84a14a01b4f4a762ffd8c8750e4f175f",
+      "text": "Green: A Equipe Rocket no depósito?! Eu{NEWLINE}sabia que havia algo errado. {VAR:0103:0},{CLEAR}vá procurar a Erika e a Yuri primeiro.{CLEAR}Vou me preparar e já vou ajudar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#70",
+      "source_sha256": "4af230aecdb86d64802dce1063f78ddd96bafc59c2f5a3a547d55581dc34b57f",
+      "text": "Red: A Equipe Rocket no depósito?! Eu{NEWLINE}sabia que havia algo errado. {VAR:0103:0},{CLEAR}vá procurar a Erika e a Yuri primeiro.{CLEAR}Vou me preparar e já vou ajudar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#71",
+      "source_sha256": "5af027b6150c0a015c5d8fda08b90e7ec8b970aa4dd69e854e84c3138a3726b3",
+      "text": "Você não achou a senhorita Erika e a{NEWLINE}Yuri no depósito? E ainda descobriu que{CLEAR}lá é uma base da Equipe Rocket? Aquele{CLEAR}canalha do Lawrence!{SCROLL}Vou preparar os meus Pokémon agora{NEWLINE}mesmo. Por favor, vá procurar a{CLEAR}senhorita Erika primeiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#72",
+      "source_sha256": "07521fd1ff1cdd7000309c1a56e4f6a216ddcba20be2da77007b1f4a47f7a8b7",
+      "text": "Ah, não, a senhorita Erika e a Yuri{NEWLINE}estão presas em uma base da{CLEAR}Equipe Rocket?!{SCROLL}...{SCROLL}Tenho que me recompor. Vou preparar os{NEWLINE}meus Pokémon de batalha agora mesmo.{CLEAR}Por favor, vá procurar a senhorita{CLEAR}Erika primeiro!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#73",
+      "source_sha256": "11d366bd78b6a0dc61578b47255ea9246bc98320ff5e3e9a5090db14e07c6b3d",
+      "text": "Nunca pensei que este lugar tivesse{NEWLINE}ligação com a Equipe Rocket. Preciso{CLEAR}preparar logo os meus Pokémon para dar{CLEAR}apoio à senhorita Erika.{SCROLL}Se ainda tiver forças, vá procurar a{NEWLINE}senhorita Erika primeiro, por favor.{CLEAR}Eu imploro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#74",
+      "source_sha256": "538be7289456c60503db449658b83618651ce5a568c21da7fcad324ae8d80451",
+      "text": "Blue: {VAR:0103:0}, a sua informação é mesmo{NEWLINE}confiável? Se não for, a Erika e todos{CLEAR}nós vamos fazer papel de bobos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#75",
+      "source_sha256": "9d0a6072f8e18921cfa3b407d7f06616081cde0fede143826a12fbc7f3e2e210",
+      "text": "Blue: Tomara que a Erika consiga achar{NEWLINE}o Gloom aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#76",
+      "source_sha256": "566a54f0b441848438cc193a1111c9f54998ccddc58de02301aea33f1c815957",
+      "text": "Blue: Esta é a base da Equipe{NEWLINE}Rocket?! Eles podem ter sequestrado{CLEAR}a Erika?! Humpf, esses caras não{CLEAR}param de nos assombrar.{SCROLL}Blue: {VAR:0103:0}, vá procurar a Erika e a{NEWLINE}Yuri primeiro. Já vou também, assim que{CLEAR}arrumar os meus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#77",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#78",
+      "source_sha256": "500cbe8b8d594899d4a004d039db786b7a79fccd3fac094fce9cacf10715c67c",
+      "text": "Steven: Soube que o dono do Cassino é{NEWLINE}suspeito de sequestrar o Pokémon de{CLEAR}uma Líder de Ginásio. Alguém tão rico{CLEAR}precisa mesmo de um Gloom?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#79",
+      "source_sha256": "efe3ba4aaea69d6e750dffd5b6eacd18aa07c10325371117df069fca0705ecee",
+      "text": "Steven: A Equipe Rocket está por trás{NEWLINE}de tudo?! Eu sabia que não era tão{CLEAR}simples... Vou me preparar e lutar ao{CLEAR}lado de todos agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#80",
+      "source_sha256": "9ab1de4d0a99ad32f763b01b49edc2f8cb3cc6f2c1d65556cd8bc18952c58a2e",
+      "text": "Cynthia: {VAR:0103:0}, eu só vim me divertir{NEWLINE}um pouco no Cassino. Mas o clima aqui{CLEAR}parece meio estranho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#81",
+      "source_sha256": "061e32fbec3c2d2626141b12cb9a5944ebd16c1f379d56ba62c28286183728e7",
+      "text": "Cynthia: A Líder de Ginásio pode ter{NEWLINE}sido sequestrada pela Equipe Rocket?{SCROLL}Que loucura!{SCROLL}Foi aquela turma do Monte Moon? Vou me{NEWLINE}preparar e já vou lutar com vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#82",
+      "source_sha256": "ce90c9fb3af50d02e23cae0fe8ceee39042ed550858d80271d076a48cc590de6",
+      "text": "Gabite: Ga-Bite!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#83",
+      "source_sha256": "0906e5e29cda8b256bff8b8035c6c0543390491453c242fad1fa94caded40f88",
+      "text": "O Sr. Lawrence não parece ser quem{NEWLINE}levou o Gloom... Será que a mana Erika{CLEAR}não se enganou...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#84",
+      "source_sha256": "e394d2ebf17f745c733916c3d73026b64edafbb7412c2b5b4916062f52de0f17",
+      "text": "Fui completamente enganada!{SCROLL}Nunca pensei que o Sr. Lawrence fosse{NEWLINE}da Equipe Rocket.{SCROLL}A mana Erika e a mana Yuri estão bem?{SCROLL}Irmãozão, por favor, vá procurar a{NEWLINE}mana Erika e a mana Yuri!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#85",
+      "source_sha256": "37391c56c99d77f3857dab441b710199dc1d6224879a0188c5b4fd1e452b4e1e",
+      "text": "Fui completamente enganada!{SCROLL}Nunca pensei que o Sr. Lawrence fosse{NEWLINE}da Equipe Rocket.{SCROLL}A mana Erika e a mana Yuri estão bem?{SCROLL}Irmãzona, por favor, vá procurar a{NEWLINE}mana Erika e a mana Yuri!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#86",
+      "source_sha256": "b7eadd885e84b5d5c9c78260abd03418f41a922c93c0cd7df0ae7b1ad9b5fd61",
+      "text": "Olá, este é o Cassino de Celadon.{NEWLINE}Boas-vindas e divirta-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0501#87",
+      "source_sha256": "acceb51d3994c78776022bcdab1df70f4eb97dcb41fd5388424e2cbf2cf369ba",
+      "text": "Deixa, não vou comprar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

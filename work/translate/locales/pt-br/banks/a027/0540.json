@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 540,
+  "source_bank_sha256": "0a5277a1b29aeb0bc912b4b441c21209f67d8c69489237a0718bc523f84e1bd8",
+  "strings": [
+    {
+      "ref": "a027/0540#0",
+      "source_sha256": "25890243fdd2f1dfcf942d856cd5110aebebd9c6fa466b4c6a5379b854ff5cd8",
+      "text": "Boas-vindas a bordo do S.S. Anne!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#1",
+      "source_sha256": "6bf79f20dfd4de1a038dc0ba1b0fc95e7f8a6bb5f9395d2940534611347c8227",
+      "text": "Posso ajudar? Hoje não tem viagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#2",
+      "source_sha256": "a09305114b8f44e0ebfca34fc8bc3578913c2e73e73e57f5275c69ddedabe6c2",
+      "text": "Olá, boas-vindas ao novo S.S. Anne.{NEWLINE}Aonde deseja ir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#3",
+      "source_sha256": "b65c4eb9f1d9b2a295e4216fcce5f8f05c3e6fcfb094cef4bf10b0cb1e13ab19",
+      "text": "Cidade de Olivine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#4",
+      "source_sha256": "3db151bc581cb5c55565018cfdea13b6eea7e6ae3f462b9047d48b7e400e10b2",
+      "text": "Cidade de Vermilion",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#5",
+      "source_sha256": "ef35bd3855d4e1cbb13e3e214503f1cee962c242166ebb315c7cefda12e607f3",
+      "text": "Volto mais tarde",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#6",
+      "source_sha256": "7f6cf42163ef1b1cf121563602e8c3b633767209abe23a7793768f9da633c8ea",
+      "text": "Sinto muito.{SCROLL}A linha para Johto ainda não voltou a{NEWLINE}operar, então, por enquanto, não{CLEAR}podemos ir à Cidade de Olivine.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#7",
+      "source_sha256": "c0b868e89cd67b494ec0ba376bece2143a80247c1a1ef9b9bf5391ffb9640c5f",
+      "text": "Certo. Destino: Cidade de Vermilion.{NEWLINE}Pode embarcar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#8",
+      "source_sha256": "9818f4a3960ee0c52de5e00fb5ffe09642b021bc3c9f657936afff14b87c4ff0",
+      "text": "Certo. Destino: Cidade de Olivine.{NEWLINE}Pode embarcar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#9",
+      "source_sha256": "2658f78233a6cdb82f2dbd9d6663171a7da84b3c1a9092159c86c8b6bafc46cc",
+      "text": "Porém, estamos na temporada de maré{NEWLINE}alta nas ilhas.{SCROLL}Para a segurança dos passageiros, só{NEWLINE}as Ilhas Um, Dois e Três estão abertas{CLEAR}aos visitantes por enquanto.{SCROLL}Se quiser conhecer as outras{NEWLINE}quatro ilhas, volte em outra{CLEAR}ocasião, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#10",
+      "source_sha256": "7cbc56583f14c7b03d4b6e2d281a67b6c3d3fed1703d186140f11eff6da15a64",
+      "text": "He-he, de volta às Ilhas de Alto Mare.{SCROLL}Primeiro, uma boa refeição no{NEWLINE}Restaurante do Homem do Mar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#11",
+      "source_sha256": "272f66fe4c2b3d87aafeda3035f1bbde6597f4371197f55cd9b00f0a1fa9e806",
+      "text": "Esta é a Ilha Um, nas Ilhas de{NEWLINE}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#12",
+      "source_sha256": "78092d10b3cb98d935e31264078f197458f4c7d215c5b0b0cf8c179ddaaf2f8e",
+      "text": "O poder de Nó de Grama depende do peso{NEWLINE}do alvo.{SCROLL}Contra um oponente de 200 kg ou mais, o{NEWLINE}poder chega a incríveis 120!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#13",
+      "source_sha256": "dfe4bb603b5354632b30507df2e37a4e3abc207773630e65ef139108835659b6",
+      "text": "A minha Roserade não é muito forte,{NEWLINE}mas, em batalha, é ótima em virar o peso{CLEAR}do oponente contra ele mesmo.{SCROLL}Quer aprender esse tipo de técnica?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#14",
+      "source_sha256": "c4e7461f15c2201bacc1e917e41189b4508cbc6cd6e485b5b9dbcf90a90a72be",
+      "text": "Não quer aprender...? É um jeito tão{NEWLINE}inteligente de lutar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#15",
+      "source_sha256": "ee0513c07d47b5393a3ac4e7d783784f564a240e10fc31571c49153880f9fd1c",
+      "text": "Oh? Quer trocar uma semente pela{NEWLINE}minha técnica?{SCROLL}Sem problema. Fico com a sua semente, e{NEWLINE}então... isto é para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#16",
+      "source_sha256": "658ce854ffdf65ed0f30d996e9fb81760b28cc03e6b98d3749d81ef8131064d7",
+      "text": "Aqui está a técnica da Roserade{NEWLINE}para virar o peso do oponente{CLEAR}contra ele mesmo.{SCROLL}Faça bom uso dela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#17",
+      "source_sha256": "2b16844a8be5ed367a09505a711c1d34799d35d96c0edd4b35d26e0a85683af1",
+      "text": "Ouvi falar de uma semente incrível que{NEWLINE}fortalece golpes do tipo Planta.{SCROLL}Se quiser a técnica da Roserade,{NEWLINE}me traga uma dessas sementes{CLEAR}para trocar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#18",
+      "source_sha256": "4d9ac91078b4bb777c4432e6f7efe8027932db032a7321959edaac5a1e9332ad",
+      "text": "Trocar uma Semente Milagrosa?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#19",
+      "source_sha256": "ba759a657ad2c1c483bc20e99c17546941df64a3174dfe4171d8f4613a8b9617",
+      "text": "Diz a lenda que Latios e Latias são as{NEWLINE}divindades guardiãs da Ilha Um.{SCROLL}Mas as pessoas só os viram em{NEWLINE}livros ilustrados.{SCROLL}Se eu conseguisse uma foto com um dos{NEWLINE}dois, a viagem já teria valido a pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#20",
+      "source_sha256": "fb21d68ec09034f4d80f1bfc3c49c153eabd7153ab7b2815c35ccb7fa3495fd5",
+      "text": "Boas-vindas às Ilhas de Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#21",
+      "source_sha256": "2a6340e67007fc250aa163c05bdb244d393b3ac88e0f5390319df584c70080bc",
+      "text": "Daqui se vê o mar aberto e calmo, e um{NEWLINE}barco solitário ao longe.{SCROLL}É mesmo uma paisagem à altura do nome{NEWLINE}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#22",
+      "source_sha256": "b3aeec9b3582dae4bab69066e8446fe820e5ad9ee0f5c9564d090fc4ded1483a",
+      "text": "É a sua primeira vez nas Ilhas de{NEWLINE}Alto Mare?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#23",
+      "source_sha256": "c3cdc1e148c65cb6a32d0e87b0bfec043b30c987d8ed0524e18dceda0d09533a",
+      "text": "Aproveite a sua estadia nas Ilhas de{NEWLINE}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#24",
+      "source_sha256": "81cee2a7d688136c910081775f2478e2e6966cd8d41bc0380e8208467404be95",
+      "text": "As Ilhas de Alto Mare têm 7 ilhas{NEWLINE}principais e 2 grandes recifes. As Ilhas{CLEAR}Um, Dois e Três são as mais{CLEAR}desenvolvidas. Com certeza são a melhor{CLEAR}opção para fazer compras na viagem. Se{CLEAR}quiser sentir o lado natural do{CLEAR}arquipélago, as Ilhas Quatro, Cinco,{CLEAR}Seis e Sete são uma experiência{CLEAR}completamente diferente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#25",
+      "source_sha256": "12bc5c0476a4a161f6c47129d439319234d56de3ab637f773653e505ce5fe5f7",
+      "text": "Uau! Esse Pokémon aí do seu lado não é{NEWLINE}a Latias?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#26",
+      "source_sha256": "c158b976ec36a3fd345e71c90e3644eda4f148d80ed8246e0f68761772214255",
+      "text": "Uau! Esse Pokémon aí do seu lado não é{NEWLINE}o Latios?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#27",
+      "source_sha256": "ec445abcec41a8ca691a51fc7489b97daa863699bb0511d23d7f118e9f302ddc",
+      "text": "Posso tirar uma foto com ele?{NEWLINE}Por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#28",
+      "source_sha256": "ab74c3a87cc5032980d9101e6a01dc638fa357aa925fbb8adec6aa531a759d4b",
+      "text": "Não? Que pena...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#29",
+      "source_sha256": "dd40d6599da46c038e2c0448f93a928bd4626353f62a081bc46f0b9e13346230",
+      "text": "Oba! Tire umas fotos bem bonitas da{NEWLINE}gente, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#30",
+      "source_sha256": "43b11788669bb3642bb21b03a8afd2f6fc36bdbbc7a546716bbfa25f14b79835",
+      "text": "{VAR:0103:0}: Prontos? Lá vai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#31",
+      "source_sha256": "4f7b9fcd161326b7acb96a27738d083cb819dac8b57a7f6aba74a3c11ec451d6",
+      "text": "Deixe-me ver como ficaram...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#32",
+      "source_sha256": "49ed8d30d95777b0b511d9e40b67221a479377cba670e329f76a5b84291dc416",
+      "text": "Uau! Ficaram ótimas!{SCROLL}Obrigada por me deixar tirar foto com um{NEWLINE}Pokémon lendário.{SCROLL}Tome, fique com estes óculos escuros{NEWLINE}de praia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#33",
+      "source_sha256": "1ffbf812a61416c683e4189bc5d7b3b06e526468a3d726a0435fcd57c45bf2bd",
+      "text": "Você capturou mesmo um Pokémon{NEWLINE}lendário? Que incrível.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#34",
+      "source_sha256": "872f0e3920fd72d42766133e6545c2770b2b22fbe7d1322022e50e48354e1aff",
+      "text": "{VAR:0103:0}: Tá, agora outra pose!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#35",
+      "source_sha256": "7b3002ed97f3eaa1bdf941dee9b59f1bca4cee7e18761e8bca1425160399139f",
+      "text": "{VAR:0103:0}: Pronto, já deu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#36",
+      "source_sha256": "30a096556b7e6b0ddb4d03240bf35969409e3da634e023348925a0ed728dee80",
+      "text": "No nosso Restaurante da Ilha, você{NEWLINE}prova petiscos deliciosos de toda parte{CLEAR}e ainda se diverte com batalhas! Não{CLEAR}deixe de nos visitar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#37",
+      "source_sha256": "03964ce2e33877f678e756aff6832b6536ccd57720c2586cd06dec40030700c2",
+      "text": "Quando o pessoal da Ilha Três se mudou,{NEWLINE}me deram este Azurill.{SCROLL}Ele é tããão fofo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#38",
+      "source_sha256": "b931c7911890caac877cef3a99e4203c8f16c1b3441ca5ea6c738db531280e52",
+      "text": "Azurill: Azu-riii!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#39",
+      "source_sha256": "334126e795570448b957694071553b776f2509795ead501d80cbf80a8fbfed6c",
+      "text": "Roserade: Rooo-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#40",
+      "source_sha256": "bc90b0f4c9d215eeb3fa9837e50deb377e2f94a59db171be90630df2c1f3a1d7",
+      "text": "Os Masquerain são nativos de Hoenn.{NEWLINE}Não dá para capturá-los em Kanto nem{CLEAR}em Johto.{SCROLL}Mas, graças à localização e ao clima{NEWLINE}especiais das Ilhas de Alto Mare,{CLEAR}muitos Pokémon de Hoenn e Sinnoh{CLEAR}aparecem por aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#41",
+      "source_sha256": "92e1cda334bb06123945ee894c1356d0d7d05d7e095cd3f8ececd434004afd93",
+      "text": "Pelas minhas pesquisas sobre as lendas,{NEWLINE}Latios e Latias não expulsaram os{CLEAR}malfeitores só por serem fortes.{SCROLL}Eles também tinham um item especial{NEWLINE}que aumenta o poder deles: o Orvalho{CLEAR}da Alma.{SCROLL}Se a lenda de Alto Mare aconteceu{NEWLINE}mesmo, o Orvalho da Alma deve estar{CLEAR}escondido em algum lugar das ilhas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#42",
+      "source_sha256": "41d0eb926c570d8f13247e3180a930c33212ac30b8291d363b545f49c7746a38",
+      "text": "Você acredita que Latios e Latias, os{NEWLINE}lendários guardiões das Ilhas de Alto{CLEAR}Mare, existem de verdade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#43",
+      "source_sha256": "7f4eab21da84a6ef53ac91eaa7d8468382b87dbc2963c5524181e077f36609ee",
+      "text": "Pense você o que pensar, acredito{NEWLINE}que todos esses Pokémon lendários{CLEAR}são reais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#44",
+      "source_sha256": "d7a362e67dde0342478aa9cf2781e759c8ef93f3273de110818626493bb7d0eb",
+      "text": "Né, né?! Quando eu era pequena, por{NEWLINE}exemplo, escorreguei e caí em uma{CLEAR}correnteza forte.{SCROLL}Enquanto me debatia na água, senti{NEWLINE}alguma coisa me erguer até a margem.{SCROLL}Mas, quando me levantei e olhei em{NEWLINE}volta, não havia nada.{SCROLL}Só que eu sei que foram o Latios e a{NEWLINE}Latias, me protegendo em segredo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#45",
+      "source_sha256": "99b97d0090182365ecc5e7d582e9decf7608c22e43c93b001e98bd87144c8856",
+      "text": "Masquerain: Masss-que!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#46",
+      "source_sha256": "78f0e7cfbd134ffc28b809685e0e2f9f2adaf47de9f4489c1b869779efba3e61",
+      "text": "Biblioteca de Alto Mare",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#47",
+      "source_sha256": "481bf2c8832c6bab608d4adf1010b4ca5feaf1ac5c533705163d52b0a31333fe",
+      "text": "Agência de Viagens Alto Mare{NEWLINE}Passeios pela nossa linda cidade{CLEAR}das águas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#48",
+      "source_sha256": "111b886719d99ca6a58c0a02e91115ac3b351526a676a0f153d33f5fa1792a85",
+      "text": "Parece que não há caminho à frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#49",
+      "source_sha256": "43fa316bd9471726229e58976a13b4fe871a35e4b0585868aae635946c12f2b5",
+      "text": "{VAR:FF01:200}Sr. {VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#50",
+      "source_sha256": "02811b72c18ddb19f07d7edf57197cbfcb80acee762e5f819846dce74b3fa232",
+      "text": "{VAR:FF01:200}Srta. {VAR:0103:0}!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#51",
+      "source_sha256": "510d2af88178e8019051e9c10619badfeb6d4c02e8f7151d36123e59cfa8aaab",
+      "text": "Olá. Sou inspetor disciplinar{NEWLINE}da Liga Pokémon.{SCROLL}Acabamos de receber da população{NEWLINE}provas de que você se aliou ao crime{CLEAR}organizado da Ilha Três, aceitou{CLEAR}dinheiro dele e lhe deu proteção.{SCROLL}O Presidente Goodshow leva isso muito{NEWLINE}a sério.{SCROLL}Ele espera que você mantenha as mãos{NEWLINE}limpas, honre o nome da Liga e nunca{CLEAR}siga os passos do criminoso Giovanni.{SCROLL}Para dar uma resposta ao público,{NEWLINE}vamos descontar como multa até o{CLEAR}dobro do valor recebido, conforme as{CLEAR}suas posses.{SCROLL}Pedimos a sua total colaboração.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#52",
+      "source_sha256": "bf0eea01df5790a0f9813f2171f77ba2fe8933337802d62adb0cb0fac716ff75",
+      "text": "{VAR:0103:0} pagou a multa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#53",
+      "source_sha256": "4b31bb230c5071426600b9ca605a48cbf4360f5d2e5cef6c248570c77e6ecaef",
+      "text": "Que isto lhe sirva de lição.{NEWLINE}Mantenha puro o coração com que{CLEAR}começou a jornada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#54",
+      "source_sha256": "6756241ea36ccb32433204a0a5797c3f72b3d34bcd19ce33764631cfcc46d959",
+      "text": "Meowth: Ai, ai, miau...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#55",
+      "source_sha256": "6aa17921d2eac666075be5841513a736f24480895a4d3631ba7916ffac56f155",
+      "text": "Lapras: Laaaa-pras!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#56",
+      "source_sha256": "5c30e13e518123dfc885c6addf1162aa5c7b85d10bcc785782ae4a110eb053a0",
+      "text": "Olá, visitante. É época de maré alta nas{NEWLINE}Ilhas de Alto Mare.{SCROLL}As águas públicas estão fechadas para a{NEWLINE}sua segurança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#57",
+      "source_sha256": "337056c839c2050fd513126af213c3d2cff37b8d1c7a26af31a0dec219c7e8a2",
+      "text": "A árvore à frente parece ser só{NEWLINE}uma ilusão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#58",
+      "source_sha256": "f81613ff2878e9ce3444e9d8d8878076fe079013fb677c7c4fbe03fc23ab694b",
+      "text": "Bianca: ...{SCROLL}A garota olha para você com os olhos{NEWLINE}bem abertos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#59",
+      "source_sha256": "f6321501fc05efc2a5f075ade6044365e6aec41f2cc1969157429bf24350c42f",
+      "text": "A garota piscou para você. Parece que{NEWLINE}quer brincar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#60",
+      "source_sha256": "27b648fafcfe5b56a8a675653c49ba949d3911760a9693911103eac6f1982868",
+      "text": "A garota acena para você. Parece que{NEWLINE}quer que você vá até lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#61",
+      "source_sha256": "96c97a070366dcb09f9e737785b8f37af2d314f61f358edd14c762dc338149f9",
+      "text": "A garota se enfiou nos arbustos{NEWLINE}e desapareceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0540#62",
+      "source_sha256": "13af1fdec4606926d017631fa8dec5e30a532b58ccc284aeb48ead3ff50bed2d",
+      "text": "A garota está brincando com a água{NEWLINE}cristalina da fonte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

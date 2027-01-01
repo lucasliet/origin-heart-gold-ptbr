@@ -43,9 +43,9 @@ test('starter examples reflect the ROM instead of the suggested five percent', (
 
 test('rate rendering never presents contest weights or unknown odds as percentages', () => {
 	assert.equal(encounterChance({ encounterRate: 5, rateKind: 'percent' }), '5%');
-	assert.equal(encounterChance({ encounterRate: 0, rateKind: 'weight' }), '0 (weight)');
-	assert.equal(encounterChance({ encounterRate: 80, rateKind: 'weight' }), '80 (weight)');
-	assert.equal(encounterChance({ encounterRate: null, rateKind: 'unknown' }), 'Not fixed');
+	assert.equal(encounterChance({ encounterRate: 0, rateKind: 'weight' }), '0 (peso)');
+	assert.equal(encounterChance({ encounterRate: 80, rateKind: 'weight' }), '80 (peso)');
+	assert.equal(encounterChance({ encounterRate: null, rateKind: 'unknown' }), 'Não fixada');
 	for (const mon of species) for (const e of mon.wildEncounters) {
 		assert.ok(areas.some(a => a.slug === e.area));
 		assert.ok(!e.method.startsWith('Scripted wild battle'), 'one-time battles are not random encounter odds');
@@ -57,17 +57,17 @@ test('built Pokémon pages show encounter tables and preserve gifts separately',
 	const read = (path) => readFileSync(new URL(`../dist/${path}/index.html`, import.meta.url), 'utf8');
 	const bulbasaur = read('pokemon/bulbasaur');
 	assert.ok(bulbasaur.includes('id="wild-encounters-table"'));
-	assert.ok(!bulbasaur.includes('Wild encounter rates'));
+	assert.ok(!bulbasaur.includes('Taxas de encontros selvagens'));
 	assert.ok(bulbasaur.includes('Pikachu starter only.') && bulbasaur.includes('After the Cascade Badge'));
 	assert.ok(bulbasaur.includes('Route 5 House'));
-	assert.ok(bulbasaur.includes('Starter choice'));
-	assert.ok(!bulbasaur.includes('gift (Lv 15), Route 5 House'));
+	assert.ok(bulbasaur.includes('Escolha de inicial'));
+	assert.ok(!bulbasaur.includes('presente (Nv. 15), Route 5 House'));
 	assert.ok(bulbasaur.includes("Pallet Oak&#39;s Lab") || bulbasaur.includes("Pallet Oak's Lab"));
 	assert.ok(bulbasaur.includes('Fuchsia City'));
-	assert.ok(bulbasaur.replace(/<[^>]*>/g, '').includes('Grass/cave, day'));
+	assert.ok(bulbasaur.replace(/<[^>]*>/g, '').includes('Grama / caverna, dia'));
 	assert.ok(bulbasaur.includes('data-time-hint="day"'));
 	assert.ok(bulbasaur.includes('<td>1%</td>'));
-	assert.ok(read('pokemon/goldeen').includes('aria-label="Filter Goldeen wild encounters"'));
-	assert.ok(read('locations/safari-zone').replace(/<[^>]*>/g, '').includes('Safari Zone areas'));
-	assert.ok(read('pokemon/pinsir').includes('0 (weight)'));
+	assert.ok(read('pokemon/goldeen').includes('aria-label="Filtrar encontros selvagens de Goldeen"'));
+	assert.ok(read('locations/safari-zone').replace(/<[^>]*>/g, '').includes('Áreas da Safari Zone'));
+	assert.ok(read('pokemon/pinsir').includes('0 (peso)'));
 });

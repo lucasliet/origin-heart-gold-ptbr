@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 426,
+  "source_bank_sha256": "8a5923381c02a5e61ef1bf6f1ba4efefef5049f61961adcc0c71dc131fd10ced",
+  "strings": [
+    {
+      "ref": "a027/0426#0",
+      "source_sha256": "723468178f022dfa7e3b9c07aac7b7192b326ef2f0a0df34515b4131a19cece7",
+      "text": "Boas-vindas!{SCROLL}Aqui, com {VAR:0132:0} BP, você compra{NEWLINE}três Raspadinhas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#1",
+      "source_sha256": "49be18c849af8722b8385e7b86c0ba1c7db11d36064e34404dbdf1786e3536f1",
+      "text": "Quer comprar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#2",
+      "source_sha256": "3670be365fe0c1449051a3e4eee2ab744d97cf9d748d9e39548f2e58a8088686",
+      "text": "RASPAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#3",
+      "source_sha256": "652834d520ebf0ac7b32977f9f24012fa856f72a5f595b32a3edfb3e94c858fe",
+      "text": "INFORMAÇÕES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#4",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#5",
+      "source_sha256": "383a9019d07acaefeef9c6a2ca9770421398fc422799f810ef9fc2ceca4a851e",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#6",
+      "source_sha256": "10b6e0b6300e0409c942a1fda1d7035caa7a06fad248f7e3e6e306a8a1543d06",
+      "text": "Com {VAR:0132:0} BP, você compra{NEWLINE}três Raspadinhas.{SCROLL}Cada cartão esconde símbolos{NEWLINE}de Pokémon.{SCROLL}Você raspa três vezes.{SCROLL}Se achar três símbolos iguais, ganha{NEWLINE}frutas e prêmios!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#7",
+      "source_sha256": "f03ebd9c78a9121be2aadce612b6ea0dc0a61e2076a79a6f192d825e0528a2a9",
+      "text": "São {VAR:0132:2} BP pelas Raspadinhas. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#8",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#9",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#10",
+      "source_sha256": "c885d804fe9ed27420cfa5f52227283ec44844766bbce3255cee966ef9ab4604",
+      "text": "Certo! Escolha três Raspadinhas.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#11",
+      "source_sha256": "9a7b89d27f02ed7ed8892d475f2dcc3caaba99bd2a697658f0ac8bff61a6934b",
+      "text": "Parabéns!{SCROLL}Raspadinhas premiadas: {VAR:0132:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#12",
+      "source_sha256": "b5ea20168ddca936fb73419065244a43234a61a94fa845adbc05d23148cb1d1b",
+      "text": "Que pena! Não cabe mais nenhum{NEWLINE}item: {VAR:0108:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#13",
+      "source_sha256": "6079f40f98ca111192939ab611cee4b82264c37a10a42c40b4b020f1e32aefcd",
+      "text": "Você recebeu {VAR:0132:1} x {VAR:0108:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#14",
+      "source_sha256": "f8c924d23ed6b20eef567c6f821a688f02437a7ca20c1ffb870e5c0d271370ca",
+      "text": "Você não tem BP suficientes. Volte{NEWLINE}outra hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0426#15",
+      "source_sha256": "497ee7981e9c2f1bfa83d52fd27af27a3998ae3f2649f3e75995572f2ab2be4e",
+      "text": "Boas-vindas!{SCROLL}Aqui, com {VAR:0132:0} BP, você compra{NEWLINE}três Raspadinhas!{SCROLL}Cada cartão esconde símbolos{NEWLINE}de Pokémon.{SCROLL}Você raspa três vezes.{SCROLL}Se achar três símbolos iguais, ganha{NEWLINE}frutas e prêmios!{SCROLL}E o símbolo do Ditto vale por qualquer{NEWLINE}outro Pokémon!{SCROLL}Capriche e junte os símbolos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

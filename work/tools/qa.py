@@ -76,6 +76,8 @@ import zh_redact  # noqa: E402
 EXTRACT_DIR = WORK / "extract" / "v4"   # source of redacted zh (zh_redact.py), filled in memory only
 
 GLOSSARY_DIR = WORK / "glossary"
+LOCALES_DIR = WORK / "translate" / "locales"
+LOCALE_CODES = ("en", "fr", "it", "de", "es", "pt-br")
 FW_DIGITS = str.maketrans("０１２３４５６７８９", "0123456789")
 ORDERED_CMDS_HI = (0xFF,)          # COLOR / SIZE / FF02: order matters
 ANCHOR_CMDS_HI = (0x02, 0xFF)      # YESNO/PAUSE/WAIT/CURSOR/ALIGN/COLOR/SIZE: position at start/end matters
@@ -115,6 +117,33 @@ def string_categories(bank: dict, cfg: dict) -> dict:
 def _norm_en(s: str) -> str:
     s = s.lower().replace("é", "e").replace("’", "'").replace("‘", "'")
     return re.sub(r"[^a-z0-9]", "", s)
+
+
+def _norm_locale(s: str) -> str:
+    s = s.lower().replace("’", "'").replace("‘", "'")
+    return re.sub(r"[^0-9a-zà-ÿ]", "", s)
+
+
+@lru_cache(maxsize=None)
+def load_locale_glossary(locale: str) -> dict[str, str]:
+    p = LOCALES_DIR / locale / "glossary.json"
+    if not p.is_file():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        return {}
+    return {k: v for k, v in data.items() if isinstance(k, str) and k and isinstance(v, str) and v}
+
+
+@lru_cache(maxsize=None)
+def locale_glossary_matcher(locale: str, min_len: int, skip: tuple):
+    g = load_locale_glossary(locale)
+    terms = {zh: val for zh, val in g.items()
+             if len(zh) >= min_len and zh not in skip and not re.search(r"[（(]", zh)}
+    if not terms:
+        return None, {}
+    rx = re.compile("|".join(re.escape(t) for t in sorted(terms, key=len, reverse=True)))
+    return rx, terms
 
 
 @lru_cache(maxsize=None)
@@ -435,8 +464,73 @@ def _count_noun_plural_matches(variant: str, en: str) -> bool:
     return bool(re.search(pattern, _spacing_text(en), re.I))
 
 
-def check_glossary(zh, en, catname, cfg, add):
+def _route_template_matches_ptbr(zh: str, text: str) -> bool:
+    source = _spacing_text(zh).translate(FW_DIGITS)
+    routes = re.findall(r"(?<![0-9□.,])([0-9]+)号道路", source)
+    if not routes or len(routes) != source.count("号道路"):
+        return False
+    needed = Counter(int(n) for n in routes)
+    found = Counter(int(n) for n in re.findall(
+        r"\bRota\s+([0-9]+)(?![\w□]|[.,][0-9□])", _spacing_text(text), re.I))
+    return all(found[n] >= count for n, count in needed.items())
+
+
+def _ptbr_variants(term: str) -> list[str]:
+    out = [term]
+    special = {
+        "Treinador": ["Treinadores", "Treinadora", "Treinadoras"],
+        "Campeão": ["Campeã", "Campeões", "Campeãs"],
+        "Líder de Ginásio": ["Líderes de Ginásio"],
+        "Centro Pokémon": ["Centros Pokémon"],
+        "Loja Pokémon": ["Lojas Pokémon"],
+        "Habilidade Oculta": ["Habilidades Ocultas"],
+        "Pedra Evolutiva": ["Pedras Evolutivas"],
+        "Golpe crítico": ["Golpes críticos"],
+        "Item": ["Itens"],
+        "Selvagem": ["Selvagens"],
+    }
+    if term in special:
+        out.extend(special[term])
+    elif " " not in term:
+        if term.endswith("ão"):
+            out.append(term[:-2] + "ões")
+        elif term.endswith(("r", "z")):
+            out.append(term + "es")
+        elif term.endswith(("a", "e", "i", "o", "u", "ã")):
+            out.append(term + "s")
+    return out
+
+
+def check_glossary(zh, en, catname, cfg, add, locale="en"):
     gcfg = cfg.get("glossary", {})
+    if locale != "en":
+        lg = load_locale_glossary(locale)
+        if catname in ("types", "natures") and zh in lg:
+            if tm.visible_text(en).strip().lower() != lg[zh].strip().lower():
+                add("warning", "glossary", "glossary %s says %s for %s" % (catname, lg[zh], zh))
+            return
+        if "max_chars" in cfg["categories"].get(catname, {}):
+            return
+        rx, terms = locale_glossary_matcher(locale, gcfg.get("min_term_len", 2),
+                                            tuple(gcfg.get("skip_terms", [])))
+        if rx is None:
+            return
+        nt = _norm_locale(tm.visible_text(en))
+        seen = set()
+        for mt in rx.finditer(tm.visible_text(zh)):
+            t = mt.group(0)
+            if t in seen:
+                continue
+            seen.add(t)
+            target = terms[t]
+            if t == "号道路" and target in ("Rota N", "Route N"):
+                matched = _route_template_matches_ptbr(zh, en) if target == "Rota N" else _route_template_matches(zh, en)
+            else:
+                variants = _ptbr_variants(target) if locale == "pt-br" else [target]
+                matched = any(_norm_locale(v) and _norm_locale(v) in nt for v in variants)
+            if not matched:
+                add("warning", "glossary", "%s → %s not found" % (t, target), key="glossary:" + t)
+        return
     g, _ = load_glossary()
     if catname in g and zh in g[catname]:          # a name bank entry: must be one of the variants
         vs = g[catname][zh]
@@ -504,24 +598,36 @@ PREFIX_TITLE_RE = re.compile(r"(?<![A-Za-z0-9.’'])(Mt|Prof|S\.S|Lt|Mr|Mrs|Ms|D
 PREFIX_NUM_RE = re.compile(r"(?<![A-Za-z0-9.’'])(Lv|No)\.$")
 PKMN_END_RE = re.compile(r"(?<![A-Za-z])Pok[ée]mon$", re.I)
 PKMN_NEXT_RE = re.compile(r"(Centers?|League)(?![A-Za-z])", re.I)
+PREFIX_TITLE_PTBR_RE = re.compile(r"(?<![A-Za-zÀ-ÿ0-9.’'])(Sr|Sra|Dr|Dra|Prof|Cap|Ten|Cel|Mt|S\.S)\.$")
+PREFIX_NUM_PTBR_RE = re.compile(r"(?<![A-Za-zÀ-ÿ0-9.’'])(?:(Nv|Lv|No)\.|(N\.?º))$")
+PTBR_PKMN_PREFIX_RE = re.compile(r"(?<![A-Za-zÀ-ÿ])(Centros?|Ligas?)$", re.I)
+PTBR_PKMN_NEXT_RE = re.compile(r"Pok[ée]mon(?![A-Za-zÀ-ÿ])", re.I)
 
 
-def check_prefix_split(en, add):
+def check_prefix_split(en, add, locale="en"):
     """A line ends with Mt./Prof./S.S./Lt./Mr./Mrs./Ms./Dr. (the name follows on the next line), with
     Lv./No. before a number, or with 'Pokémon' before 'Center'/'League'."""
     segs = BREAK_SPLIT_RE.split(en)
+    title_rx = PREFIX_TITLE_PTBR_RE if locale == "pt-br" else PREFIX_TITLE_RE
+    num_rx = PREFIX_NUM_PTBR_RE if locale == "pt-br" else PREFIX_NUM_RE
     for i in range(len(segs) - 1):
         s, nxt = segs[i].rstrip(), segs[i + 1].lstrip()
         if not tm.visible_text(nxt).strip() and not nxt.startswith("{VAR"):
             continue
-        m = PREFIX_TITLE_RE.search(s)
+        m = title_rx.search(s)
         if m:
             add("error", "prefix_split", "line %d ends with ‘%s.’; keep it with ‘%s’" % (i + 1, m.group(1), nxt[:20]))
             continue
-        m = PREFIX_NUM_RE.search(s)
+        m = num_rx.search(s)
         if m and re.match(r"\d|\{VAR:", nxt):
-            add("error", "prefix_split", "line %d ends with ‘%s.’; keep it with its number" % (i + 1, m.group(1)))
+            label = m.group(1) + "." if m.group(1) else m.group(2)
+            add("error", "prefix_split", "line %d ends with ‘%s’; keep it with its number" % (i + 1, label))
             continue
+        if locale == "pt-br":
+            pm = PTBR_PKMN_PREFIX_RE.search(s)
+            if pm and PTBR_PKMN_NEXT_RE.match(nxt):
+                add("error", "prefix_split", "‘%s Pokémon’ split over lines %d-%d" % (pm.group(1), i + 1, i + 2))
+                continue
         if PKMN_END_RE.search(s) and PKMN_NEXT_RE.match(nxt):
             add("error", "prefix_split", "‘Pokémon %s’ split over lines %d-%d" % (PKMN_NEXT_RE.match(nxt).group(1),
                                                                              i + 1, i + 2))
@@ -585,7 +691,7 @@ def _is_word(tok: str) -> bool:
     """A space-separated token of a raw line prints a word: a letter or digit, or a name/number placeholder.
     Punctuation alone ('...', '-') and nonprinting tags (prompt, colour, size) are not words."""
     t = NONPRINT_RE.sub("", tok)
-    return bool(re.search(r"[0-9A-Za-zÀ-ÿ]|\{VAR:", t))
+    return bool(re.search(r"[0-9A-Za-zÀ-ÿªº]|\{VAR:", t))
 
 
 def _views(en: str):
@@ -672,7 +778,7 @@ def _deletes(w: str, d: int) -> set:
 
 @lru_cache(maxsize=None)
 def _dictionary_words() -> frozenset:
-    for p in ("/usr/share/dict/words", "/usr/dict/words"):
+    for p in ("/usr/share/dict/words", "/usr/dict/words", "/usr/share/dict/cracklib-small"):
         try:
             with open(p, encoding="utf-8", errors="ignore") as f:
                 return frozenset(w.strip().lower() for w in f)
@@ -682,7 +788,7 @@ def _dictionary_words() -> frozenset:
 
 
 @lru_cache(maxsize=None)
-def known_names(banks_dir: str = str(BANKS_DIR), register: str = str(REGISTER)) -> dict:
+def known_names(banks_dir: str = str(BANKS_DIR), register: str = str(REGISTER), locale: str = "en") -> dict:
     """canon: {official name: category} from the glossary and the name banks ('abbreviated from X' notes);
     abbr: {abbreviated/Gen 4 form: full name} (glossary ABBREV, name-bank abbreviations);
     other: other known capitalised names (register terms, types, natures, locations, general terms,
@@ -701,7 +807,16 @@ def known_names(banks_dir: str = str(BANKS_DIR), register: str = str(REGISTER)) 
                         canon.setdefault(v, cat)
             else:
                 other.update(vs)
+    locale_banks = LOCALES_DIR / locale / "banks" if locale != "en" else None
     for key, cat in NAME_BANKS.items():
+        if locale != "en" and cat not in NAME_CATS and locale_banks is not None:
+            lp = locale_banks / (key + ".json")
+            if lp.exists():
+                for e in json.loads(lp.read_text(encoding="utf-8")).get("strings", []):
+                    val = tm.visible_text(e.get("text") or "").strip()
+                    if val:
+                        other.add(val)
+                        continue
         p = Path(banks_dir) / (key + ".json")
         if not p.exists():
             continue
@@ -710,7 +825,8 @@ def known_names(banks_dir: str = str(BANKS_DIR), register: str = str(REGISTER)) 
             if not en:
                 continue
             if cat not in NAME_CATS:
-                other.add(en)
+                if locale == "en":
+                    other.add(en)
                 continue
             m = re.search(r"abbreviated from ([^;,]+?)(?:[;,]|$)", e.get("notes") or "")
             if m and m.group(1).strip() != en:
@@ -718,8 +834,12 @@ def known_names(banks_dir: str = str(BANKS_DIR), register: str = str(REGISTER)) 
                 abbr.setdefault(en, m.group(1).strip())
             elif en not in abbr:
                 canon.setdefault(en, cat)
+    if locale != "en":
+        for val in load_locale_glossary(locale).values():
+            other.add(val.strip())
+    reg_path = LOCALES_DIR / locale / "decisions.jsonl" if locale != "en" else Path(register)
     try:
-        for line in Path(register).read_text(encoding="utf-8").splitlines():
+        for line in reg_path.read_text(encoding="utf-8").splitlines():
             if not line.strip():
                 continue
             r = json.loads(line)
@@ -796,12 +916,12 @@ def _fuzzy_name(s: str, kn: dict):
     return None
 
 
-def check_glossary_names(zh, en, add, kn=None):
+def check_glossary_names(zh, en, add, kn=None, locale="en"):
     """Tokenise capitalised word runs and compare every 1-4 word span with the known names.
     Untouched copies (en == zh: foreign-language data) are skipped."""
     if en == zh:
         return
-    kn = kn or known_names()
+    kn = kn or known_names(locale=locale)
     g = load_glossary()[0].get("species", {})
     canon, abbr, other, old = kn["canon"], kn["abbr"], kn["other"], kn["old"]
     allow = set(tm.load_config().get("glossary_names", {}).get("allow", {}))
@@ -845,7 +965,7 @@ def check_glossary_names(zh, en, add, kn=None):
                         hit = ("variant", f, want[0])
                     if hit:
                         break
-                if not hit and n <= 3:
+                if locale == "en" and not hit and n <= 3:
                     for f in forms:
                         k = _fuzzy_name(f, kn)
                         if k:
@@ -881,7 +1001,7 @@ def bank_context(bank: dict, cat: dict, cfg: dict, fset: dict) -> dict:
 
 
 def check_bank(bank: dict, cfg: dict | None = None, fset_name: str | None = None, statuses=None,
-               glossary=True) -> list:
+               glossary=True, locale: str = "en") -> list:
     cfg = cfg or tm.load_config()
     fset = tm.font_set(fset_name)
     full = tm.load_widths()
@@ -930,15 +1050,15 @@ def check_bank(bank: dict, cfg: dict | None = None, fset_name: str | None = None
         check_chars(en, cat.get("font", 1), fset, cm_en, add)
         check_layout(zh, en, cat, cname, bank["narc"], cfg, fset, fset_hack,
                      ctx if cname == catname else bank_context(bank, cat, cfg, fset), add)
-        check_prefix_split(en, add)
+        check_prefix_split(en, add, locale=locale)
         if "line_px" in cat:
             check_mid_sentence_page(zh, en, add)
             if cat.get("lines", 1) >= 2 and "%s/%04d#%d" % (bank["narc"], bank["bank"], e["id"]) not in sw_allow:
                 check_single_word_view(en, cat, cfg, bank["narc"], fset, add)
         if glossary:
-            check_glossary(zh, en, cname, cfg, add)
+            check_glossary(zh, en, cname, cfg, add, locale=locale)
             if "max_chars" not in cat:
-                check_glossary_names(zh, en, add)
+                check_glossary_names(zh, en, add, locale=locale)
         if cspec is not None:
             check_name_buffer(e["id"], storage_text, cspec, cm_en, add)
         if e.get("zh_changed"):
@@ -960,14 +1080,69 @@ def iter_bank_files(path: Path):
         yield from sorted(path.rglob("[0-9]*.json"))
 
 
-def run_check(path, fset_name=None, statuses=None, glossary=True):
+def _source_bank_meta(narc: str, bank_no: int) -> tuple[dict[int, str], str | None, dict[int, str]]:
+    """Return ({id: zh}, top_category, {id: category}) hydrated from EXTRACT_DIR or BANKS_DIR."""
+    ext_path = EXTRACT_DIR / narc / f"{bank_no:04d}.json"
+    en_path = BANKS_DIR / narc / f"{bank_no:04d}.json"
+    zh_map: dict[int, str] = {}
+    top_cat: str | None = None
+    str_cats: dict[int, str] = {}
+    if en_path.is_file():
+        en_bank = json.loads(en_path.read_text(encoding="utf-8"))
+        en_bank, _ = zh_redact.hydrate(en_bank, EXTRACT_DIR)
+        top_cat = en_bank.get("category")
+        for row in en_bank.get("strings", []):
+            zh_map[row["id"]] = row.get("zh", "")
+            if row.get("category"):
+                str_cats[row["id"]] = row["category"]
+    if ext_path.is_file():
+        ext_bank = json.loads(ext_path.read_text(encoding="utf-8"))
+        for row in ext_bank.get("strings", []):
+            zh_map[row["id"]] = row.get("text", "")
+    return zh_map, top_cat, str_cats
+
+
+def _load_bank_for_qa(path: Path, locale: str = "en") -> tuple[dict, str, bool, dict | None]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    is_locale = isinstance(raw, dict) and "locale" in raw and isinstance(raw.get("strings"), list) and (
+        not raw["strings"] or "ref" in raw["strings"][0])
+    if not is_locale:
+        hydrated, _ = zh_redact.hydrate(raw, EXTRACT_DIR)
+        return hydrated, locale, False, None
+    eff_locale = raw.get("locale") if locale == "en" else locale
+    narc, bank_no = raw["narc"], raw["bank"]
+    zh_map, top_cat, str_cats = _source_bank_meta(narc, bank_no)
+    adapted_strings = []
+    for row in raw["strings"]:
+        sid = int(row["ref"].rsplit("#", 1)[1])
+        entry = {
+            "id": sid,
+            "zh": zh_map.get(sid, row.get("zh", "")),
+            "en": row.get("text"),
+            "status": row.get("status", "todo"),
+            "notes": row.get("notes", ""),
+        }
+        cat = row.get("category") or str_cats.get(sid)
+        if cat:
+            entry["category"] = cat
+        if row.get("qa_ignore"):
+            entry["qa_ignore"] = row["qa_ignore"]
+        adapted_strings.append(entry)
+    adapted = {"narc": narc, "bank": bank_no, "strings": adapted_strings}
+    if raw.get("category") or top_cat:
+        adapted["category"] = raw.get("category") or top_cat
+    return adapted, eff_locale, True, raw
+
+
+def run_check(path, fset_name=None, statuses=None, glossary=True, locale="en"):
+    target_path = Path(path) if path is not None else (BANKS_DIR if locale == "en" else LOCALES_DIR / locale / "banks")
     issues, nbanks, nchecked = [], 0, 0
-    for p in iter_bank_files(path):
-        b, _ = zh_redact.hydrate(json.loads(p.read_text(encoding="utf-8")), EXTRACT_DIR)
+    for p in iter_bank_files(target_path):
+        b, eff_locale, _, _ = _load_bank_for_qa(p, locale)
         nbanks += 1
         nchecked += sum(1 for e in b["strings"] if e.get("en") is not None
                         and (not statuses or e.get("status") in statuses))
-        issues += check_bank(b, None, fset_name, statuses, glossary)
+        issues += check_bank(b, None, fset_name, statuses, glossary, locale=eff_locale)
     lv = Counter(i["level"] for i in issues)
     summary = {"banks": nbanks, "strings_checked": nchecked, "errors": lv.get("error", 0),
                "warnings": lv.get("warning", 0),
@@ -978,7 +1153,7 @@ def run_check(path, fset_name=None, statuses=None, glossary=True):
 
 def cmd_check(a):
     statuses = tuple(s for s in a.status.split(",") if s) if a.status else None
-    res = run_check(a.path, a.font_set, statuses, not a.no_glossary)
+    res = run_check(a.path, a.font_set, statuses, not a.no_glossary, locale=a.locale)
     if a.json:
         txt = json.dumps(res, ensure_ascii=False, indent=1)
         if a.json == "-":
@@ -1273,28 +1448,46 @@ def cmd_wrap(a):
     fset = tm.font_set(a.font_set)
     if a.bank:
         p = Path(a.bank)
-        b = json.loads(p.read_text(encoding="utf-8"))
-        hyd, _ = zh_redact.hydrate(b, EXTRACT_DIR)          # real zh for layout; never written back
-        src_zh = {e["id"]: e["zh"] for e in hyd["strings"]}
-        catname = bank_category(hyd, cfg)
-        scat = string_categories(hyd, cfg)
+        b, _, is_locale, raw = _load_bank_for_qa(p, a.locale)
+        src_zh = {e["id"]: e["zh"] for e in b["strings"]}
+        catname = bank_category(b, cfg)
+        scat = string_categories(b, cfg)
         ids = _parse_ids(a.ids) if a.ids else None
         n = 0
-        for e in b["strings"]:
-            if e.get("en") is None or (ids is not None and e["id"] not in ids):
-                continue
-            if re.search(r"\{(?:NEWLINE|SCROLL|CLEAR)\}", e["en"]) and not a.reflow:
-                continue            # already laid out; use --reflow to redo it
-            c = a.category or e.get("category") or scat.get(e["id"]) or catname
-            new = wrap(e["en"], src_zh[e["id"]], c, a.mode, a.reflow, b["narc"], cfg, fset, a.which)
-            if new != e["en"]:
-                n += 1
-                if not a.in_place:
-                    print(f"#{e['id']}: {new}")
-                e["en"] = new
-        if a.in_place:
-            import ws
-            ws.save_json(p, b)
+        if is_locale:
+            raw_by_id = {int(r["ref"].rsplit("#", 1)[1]): r for r in raw["strings"]}
+            for e in b["strings"]:
+                if e.get("en") is None or (ids is not None and e["id"] not in ids):
+                    continue
+                if re.search(r"\{(?:NEWLINE|SCROLL|CLEAR)\}", e["en"]) and not a.reflow:
+                    continue
+                c = a.category or e.get("category") or scat.get(e["id"]) or catname
+                new = wrap(e["en"], src_zh[e["id"]], c, a.mode, a.reflow, b["narc"], cfg, fset, a.which)
+                if new != e["en"]:
+                    n += 1
+                    if not a.in_place:
+                        print(f"#{e['id']}: {new}")
+                    raw_by_id[e["id"]]["text"] = new
+            if a.in_place:
+                import localization as loc
+                loc.atomic_json(p, raw)
+        else:
+            raw_b = json.loads(p.read_text(encoding="utf-8"))
+            for e in raw_b["strings"]:
+                if e.get("en") is None or (ids is not None and e["id"] not in ids):
+                    continue
+                if re.search(r"\{(?:NEWLINE|SCROLL|CLEAR)\}", e["en"]) and not a.reflow:
+                    continue            # already laid out; use --reflow to redo it
+                c = a.category or e.get("category") or scat.get(e["id"]) or catname
+                new = wrap(e["en"], src_zh[e["id"]], c, a.mode, a.reflow, raw_b["narc"], cfg, fset, a.which)
+                if new != e["en"]:
+                    n += 1
+                    if not a.in_place:
+                        print(f"#{e['id']}: {new}")
+                    e["en"] = new
+            if a.in_place:
+                import ws
+                ws.save_json(p, raw_b)
         print(f"wrapped {n} strings" + (" (written)" if a.in_place else ""), file=sys.stderr)
     else:
         if a.en is None or a.zh is None:
@@ -1307,7 +1500,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("check")
-    c.add_argument("path")
+    c.add_argument("path", nargs="?", default=None)
+    c.add_argument("--locale", default="en", choices=LOCALE_CODES)
     c.add_argument("--json")
     c.add_argument("--font-set")
     c.add_argument("--status", default="")
@@ -1321,6 +1515,7 @@ def main(argv=None):
     v.add_argument("--no-punct", action="store_true", help="hide groups that differ only in punctuation/case")
     w = sub.add_parser("wrap")
     w.add_argument("bank", nargs="?")
+    w.add_argument("--locale", default="en", choices=LOCALE_CODES)
     w.add_argument("--zh")
     w.add_argument("--en")
     w.add_argument("--category")

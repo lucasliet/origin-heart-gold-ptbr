@@ -1,7 +1,7 @@
 ---
 // A "Search the site" button for the 404 page: opens Starlight's search dialog.
 ---
-<p><button type="button" class="not-found-search" data-open-search>Search the site</button></p>
+<p><button type="button" class="not-found-search" data-open-search>Buscar no site</button></p>
 <script>
 	document.querySelector('[data-open-search]')?.addEventListener('click', () => {
 		document.querySelector<HTMLButtonElement>('site-search button[data-open-modal]')?.click();

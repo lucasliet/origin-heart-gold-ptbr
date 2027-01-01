@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 109,
+  "source_bank_sha256": "ba795300fd6c1727a6b62dc3e16894871741e002232cc0a6cd851790bddb9813",
+  "strings": [
+    {
+      "ref": "a027/0109#0",
+      "source_sha256": "a02ce284fc76afe90dde971a268bdec42a1cac4ccccac7bacb0ce06c5bd2d5c2",
+      "text": "Lance: Agora todas as pistas apontam{NEWLINE}para esta loja. Não adianta fingir nem{CLEAR}resistir. Digam logo onde os seus{CLEAR}cúmplices se escondem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#1",
+      "source_sha256": "cc048a29d5eeb2f197065fd503301d45c28ea0067cf05dfa31624b2501c546a7",
+      "text": "Sr. Lance, o senhor é da Elite dos{NEWLINE}Quatro da Liga. Não pode sair violando{CLEAR}a lei.{SCROLL}Dizer que somos da Equipe Rocket sem{NEWLINE}nenhuma prova... não é muito{CLEAR}correto, é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#2",
+      "source_sha256": "455945036dbea83ded4ad37f7cf5904ee3ace497ff1dce506adbe598df595071",
+      "text": "Lance: É claro que temos uma{NEWLINE}testemunha. A senhorita Crystal viu com{CLEAR}os próprios olhos aqueles três{CLEAR}suspeitos entrarem na sua loja.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#3",
+      "source_sha256": "27ce1615d6d4707957e4120ccd7e404bacb7f92b8dc292a5b11cf233edff4454",
+      "text": "Crystal: Isso mesmo. Três pessoas{NEWLINE}vestidas de pesquisador entraram nesta{CLEAR}loja. Tenho certeza absoluta do que vi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#4",
+      "source_sha256": "514795c2216d6830ff09f3ed23e4dc8204e499fd597ddd61dfaf8294290862b9",
+      "text": "Mocinha, todo mundo se confunde ou vê{NEWLINE}errado de vez em quando. É muito{CLEAR}normal. Não precisa ser tão teimosa.{SCROLL}Saiba que somos comerciantes{NEWLINE}honestos. Jamais nos misturaríamos{CLEAR}com uma organização criminosa como a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#5",
+      "source_sha256": "02f32e37180a31488919fac880f3b94d983e5f605740a43e49cc2b16513d7aed",
+      "text": "Crystal: Diga o que quiser, eu confio na{NEWLINE}minha memória. Ainda precisamos{CLEAR}continuar a busca.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#6",
+      "source_sha256": "bac45cde54b0fcca2c9de86d1adbd95725f07a81ad2fe82629696db0ed6d8eb9",
+      "text": "Sem problema. Podem procurar{NEWLINE}à vontade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#7",
+      "source_sha256": "cb15699f5d9057c91a1536204a0f6aa6cda6feefd281d34a33a90dc18e4499a0",
+      "text": "Gold: Conhecendo a Representante,{NEWLINE}ela não diria uma coisa dessas sem{CLEAR}ter certeza.{SCROLL}Mas já olhei até debaixo dos vasos e não{NEWLINE}achei nem uma pistinha... A Equipe{CLEAR}Rocket se escondeu bem mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#8",
+      "source_sha256": "71a2330828d8afbff30c731c077c1ac3584b0a461f9a963a688e23d037d178e3",
+      "text": "Pryce: Hmm... A busca e a investigação{NEWLINE}chegaram a um beco sem saída.{CLEAR}Precisamos achar uma brecha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#9",
+      "source_sha256": "449fdaf2d05d0916851f6c022aab20ac4f307b8ddca92c7776aec27c7e4a04c8",
+      "text": "Pryce: Ah, {VAR:0103:0}. Já vasculhamos{NEWLINE}este lugar, mas não achamos nenhuma{CLEAR}pista ou prova concreta. A investigação{CLEAR}está parada por ora.{SCROLL}Pryce: Acho que devemos tentar outro{NEWLINE}caminho. Nós quatro continuamos a{CLEAR}busca aqui dentro.{SCROLL}Você vai lá para fora e, partindo desta{NEWLINE}loja, procura nos arredores lugares{CLEAR}onde a Equipe Rocket possa se{CLEAR}esconder. Veja se descobre alguma{CLEAR}pista nova.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#10",
+      "source_sha256": "efd28b3d4646b905bc8cec44342e381d2cf2d3caf84af3cb1337975eb6ca078e",
+      "text": "O meu Jigglypuff adora cantar, mas toda{NEWLINE}vez que ouço a música dele eu caio no{CLEAR}sono. Ele fica muito triste com isso.{SCROLL}Então quero achar um Pokémon que{NEWLINE}não durma com o canto, para ser{CLEAR}amigo do Jigglypuff.{SCROLL}Você sabe que tipo de{NEWLINE}Pokémon conseguiria?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#11",
+      "source_sha256": "285a101b6464657dfca8d288de21d7ad1438efae726a2f9d85200e24744b44e6",
+      "text": "Do tipo Fantasma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#12",
+      "source_sha256": "e3784bf22d5320d92791465fe8c5afeef1094029dba9746ba239ad8dcb827831",
+      "text": "Com Insônia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#13",
+      "source_sha256": "57d541ebcfe007a1e8524912e1ccf153dbc3d65b05f569cdf8eb31383eebcc52",
+      "text": "Os lendários",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#14",
+      "source_sha256": "31b86e9372ca7d41351ea056bdee281dc23390204d378e54c7d6b77b4de925e1",
+      "text": "Não sei",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#15",
+      "source_sha256": "9ce4dfa1adc4069731c136a35ec94d421e3add79cafb4f8354d5cd8562e5212b",
+      "text": "Entendi. Pelo visto, um Pokémon assim é{NEWLINE}mesmo difícil de achar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#16",
+      "source_sha256": "baa9cf8aa5f3fe6f04bd2374e7f3eaec10f017a0c076267bbc9f7a1294dee471",
+      "text": "Hã? Do tipo Fantasma? Só de pensar{NEWLINE}nesses Pokémon já fico com medo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#17",
+      "source_sha256": "60dd9d415d1209f334d4ce68d0dcb236af0e9e062f40eabe4aff1d1d81e23eef",
+      "text": "Está brincando, não é? Onde uma{NEWLINE}Treinadora comum como eu ia achar um{CLEAR}Pokémon lendário?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#18",
+      "source_sha256": "5d07459b729fde69480518b47680968fb0958c59772eab4227642ee89c8c40e7",
+      "text": "É mesmo! Um Pokémon com a{NEWLINE}Habilidade Insônia não vai dormir{CLEAR}ouvindo o Jigglypuff.{SCROLL}E qual Pokémon de Johto tem Insônia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#19",
+      "source_sha256": "a8fef95a95f741076b57a7bdca2a342697ea1dca65f0ab90c8a82326090abf71",
+      "text": "Hoothoot",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#20",
+      "source_sha256": "0cb4bed999aa1e574f89638a11c11febb23b709193b199d180b05e13bec074de",
+      "text": "Natu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#21",
+      "source_sha256": "601ecfd243e7670f00596c10559fc6ca64af32877eb9b0a444804079695a36e8",
+      "text": "Marill",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#22",
+      "source_sha256": "4568f5dd1174ff0b1331cb71bd6446ecb16374d9331e0a3d351b0f6197b679dc",
+      "text": "Delibird",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#23",
+      "source_sha256": "6a4d0e1a3284933b7706b28b161d9185be05b6b0ea3cc1158436d371673e6ee8",
+      "text": "Esse Pokémon tem mesmo Insônia? Até{NEWLINE}onde eu sei, acho que não.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#24",
+      "source_sha256": "866e57dca5adf63a84714d8a506ba843938c9f9037db286b3ea28b13319377d9",
+      "text": "Então o Hoothoot tem Insônia! Eu não{NEWLINE}sabia disso.{SCROLL}Mas, com o meu nível, é muito difícil{NEWLINE}pegar um Hoothoot. Você tem um?{SCROLL}Se tiver, quer trocar pelo meu Pineco?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#25",
+      "source_sha256": "1a0b45ea7d623ba855b522696f0f2cf807949497b637d505c59dc801a79fb84f",
+      "text": "Que pena mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#26",
+      "source_sha256": "49322f12278c525b5641ae622dde57557f799bb775023840f4762c73cac58ce2",
+      "text": "Não quer trocar? Que pena mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#27",
+      "source_sha256": "0274dd82272f9d897ab1597e583daa1631f4d3ae4ed697532221543d8593e81c",
+      "text": "Tem que ser um Hoothoot, que consegue{NEWLINE}ouvir o Jigglypuff cantar. Outro{CLEAR}Pokémon não serve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#28",
+      "source_sha256": "f98bf93c6d1b0821e7d4c1354db77d3db29cb3ed4d01733bbc1ff57bed05c72d",
+      "text": "Que maravilha! Agora achei um ouvinte{NEWLINE}fiel para o meu Jigglypuffzinho.{SCROLL}Vou cuidar bem do Hoothoot e ajudá-lo a{NEWLINE}fazer amizade com o Jigglypuff.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#29",
+      "source_sha256": "bff5bd8b210540d5a31b304548cde5b018e0ece0ca51759fd963760a7917e93e",
+      "text": "Saia, Hoothoot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#30",
+      "source_sha256": "8d04e944178bcbb19000013225f861725e1fc1a92991da603020014096cc6fa5",
+      "text": "Hoothoot: Hooo-hoo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#31",
+      "source_sha256": "5979288017f33920343ff9cfe77d599fd4b5f01600361af5710b75a6aa3a481c",
+      "text": "Hoothoot, Jigglypuff, a partir de hoje{NEWLINE}vocês são amigos. Deem-se bem, viu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#32",
+      "source_sha256": "b954cc57a17fafdb7d071f4bd87271cc3bc3a2ce3c67363daec0bc88b93a6773",
+      "text": "O Jigglypuff gosta muito do Hoothoot.{NEWLINE}Afinal, foi o primeiro amigo que ouviu a{CLEAR}música dele até o fim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#33",
+      "source_sha256": "0978bcb688d10d08bab5e2519ff7a4b5fa551da1f7387eca634c6e8464924ea1",
+      "text": "Jigglypuff: Jiii-ly!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#34",
+      "source_sha256": "362e8f13a4eaf4d3593f0f53ed47c3f7b841e54607c61910dbf560e71115990c",
+      "text": "Esta é a loja de lembranças da Cidade de{NEWLINE}Mahogany. As especialidades locais ainda{CLEAR}estão para chegar, então por enquanto{CLEAR}só temos produtos comuns.{SCROLL}Se precisar de algo, fale com o{NEWLINE}atendente ali.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#35",
+      "source_sha256": "6458578c2522eac9acb262128ce14c15702471e1fada9f42bea8c0f9f49feef6",
+      "text": "Droga, como é que a passagem se{NEWLINE}abriu sozinha...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#36",
+      "source_sha256": "5dff158461349222d56ee97bc1e9276ca4b95608a383605165f3783861905241",
+      "text": "Só me contrataram para vender as{NEWLINE}coisas! Não tenho nada a ver com a{CLEAR}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#37",
+      "source_sha256": "8e96d7ef00332d53e48689c4a7a91cadada4d894a75aeb237630aa40a79dfceb",
+      "text": "A loja de lembranças da Cidade de{NEWLINE}Mahogany reabriu. Boas-vindas! O que{CLEAR}deseja comprar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#38",
+      "source_sha256": "b21ea3e4c1bc54af689fc86c0eeba51fa67cf9469f5a8854b0055fb795a54a73",
+      "text": "Biscoito de Lava $800",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#39",
+      "source_sha256": "68478c8e1fe296c3f3e0fe98d338def808565f52b647c3398fc0c4fbad5a6d4d",
+      "text": "Doce Antigo $800",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#40",
+      "source_sha256": "d5c7110dc8d6282391b99111fab45776bdea37f3f9f9d3d68e90017b88846b23",
+      "text": "Leite Moomoo $2000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#41",
+      "source_sha256": "97de5a68c5c9adbe7d3dbafd4e415e1a202c143597644a41c45ba69f148be987",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#42",
+      "source_sha256": "eac5bbc0bf7d24bf8cda092e3701e783f82d71238c1ace0cf0336ebd8e9f02bd",
+      "text": "Agradecemos a preferência.{NEWLINE}Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#43",
+      "source_sha256": "30c7def16b398834cc2def0764cdac4098cdb0264a74e1d3ec742a90e93096bf",
+      "text": "Aqui está o seu produto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#44",
+      "source_sha256": "1737dd3c07c2d3e46ee173976b93f8668bdd7e7ce7116328c1557de3e41e5673",
+      "text": "Desculpe, falta dinheiro para isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#45",
+      "source_sha256": "7e0f629cc54ede6d832162774ac78791ccd2d9363059073b89ea3268ffc69ad9",
+      "text": "Deseja mais alguma coisa?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#46",
+      "source_sha256": "a7714c1bc01a1200a17913a7bb98939fad9a387c3bb2459401e14bef13cbaa05",
+      "text": "Isto aqui era um esconderijo da Equipe{NEWLINE}Rocket, então precisa ser bem vigiado.{CLEAR}É proibida a entrada de estranhos.{SCROLL}Mas você é o número um da Liga, é claro.{NEWLINE}Pode entrar e sair quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#47",
+      "source_sha256": "72d1d45b18f8df820e8acf0db4205f27601e57283d8b297a30f939acabc081db",
+      "text": "Não há ninguém vestido de pesquisador{NEWLINE}aqui. Vocês não viram errado?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#48",
+      "source_sha256": "5a8e030dcb588e3f39629c52d58452bd4e415a2841eeaebf964c2514d71c654d",
+      "text": "Entrar assim, de repente, atrapalha o{NEWLINE}nosso negócio. Podem sair logo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#49",
+      "source_sha256": "e0070f8975c01d5b0476578a7af61d791ecf84bd7dbd5479972e553bafde6e96",
+      "text": "Lance: Se esta loja tem mesmo ligação{NEWLINE}com a Equipe Rocket, não podemos{CLEAR}acreditar em nada do que os{CLEAR}atendentes dizem. Temos que pensar{CLEAR}por conta própria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#50",
+      "source_sha256": "ced3aa3a71197a91db8236f5dc0a0607aa04edb4b0b1772ca91ca23dccb39d8a",
+      "text": "Gold: Ídolo, a Representante não ia ver{NEWLINE}errado. Mas aqueles três entraram aqui{CLEAR}e sumiram mesmo.{SCROLL}Será que não tem uma porta secreta em{NEWLINE}algum lugar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#51",
+      "source_sha256": "8606995877f23cf987f0c1e5c127f0e0059061173cc556172c81769c09a52448",
+      "text": "Crystal: Senpai, eu vi claramente{NEWLINE}gente entrando na loja, mas o{CLEAR}atendente insiste que não viu ninguém.{CLEAR}Aí tem coisa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#52",
+      "source_sha256": "36a06f773adc9f1dfa2348e93b41eae12b2eb11b5e8b3e6681addb5e089dfbdb",
+      "text": "Mamoswine: Maaaa-mo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#53",
+      "source_sha256": "9f6bb6ae6f27fa50a075c680083963cb2417bb7874230587967cf62a0d13e8a6",
+      "text": "Megaree: Meeee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#54",
+      "source_sha256": "cff5b12f2fa0f4d5670c887c989fdee95076426bf102c34a3e7486e908e50147",
+      "text": "Dragonite: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#55",
+      "source_sha256": "8878446e114cf08cc25d5304bad833a5d4e4af1aa125e37823ad75515a628d6d",
+      "text": "Exbo: Tyyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#56",
+      "source_sha256": "5b2bb52bdd14804ae3fed0ec0cc160c0f384e1690328bfdbea1d82624025c9d1",
+      "text": "A loja da Cidade de Mahogany pode ser{NEWLINE}pequena, mas os petiscos daqui são{CLEAR}deliciosos. E não é fácil achá-los em{CLEAR}outro lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0109#57",
+      "source_sha256": "0ca00e426cc0ea9741d5c98c37065f53fd2f284525b9d269c81255671365349a",
+      "text": "Burmy: Buuuu-my!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

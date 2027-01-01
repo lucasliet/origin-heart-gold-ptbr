@@ -1,0 +1,1401 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 38,
+  "source_bank_sha256": "045895e108cdd74f7aa4da67676e370b893739815cdeab51ba0e44fea18d50ee",
+  "strings": [
+    {
+      "ref": "a027/0038#0",
+      "source_sha256": "5db075d86dfc2923a4140e1c23d82fc2a77e00964193bd3669586fc966776436",
+      "text": "Olá! Boas-vindas ao{NEWLINE}Centro Pokémon.{SCROLL}Aqui, Pokémon cansados recuperam{NEWLINE}toda a saúde.{SCROLL}Quer deixar os seus{NEWLINE}Pokémon descansarem?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#1",
+      "source_sha256": "4e541cc501c852da774acad8dac2ec71c640ce0c21f29c391c34cd7698b74dc1",
+      "text": "Certo, vou cuidar dos seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#2",
+      "source_sha256": "01fe6ccaebd556f97c5e74cbdbd6ae1c6c5c9cb5e50e4167cd42641c8dc992f7",
+      "text": "Agradeço a espera.{SCROLL}Os seus Pokémon recuperaram toda{NEWLINE}a saúde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#3",
+      "source_sha256": "3f5f02314d53e18843cc9b58b26d4db3f7111552a70a4bf82377bdd537d95098",
+      "text": "Volte quando quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#4",
+      "source_sha256": "8505790ec96fa4940b46df933a1204be5d068cb62ca33529fd15de7b9c63a6be",
+      "text": "Olá! Boas-vindas ao Centro Pokémon.{SCROLL}Aqui, Pokémon cansados recuperam toda{NEWLINE}a saúde.{SCROLL}Quer deixar...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#5",
+      "source_sha256": "3ed2e63f43dcaefbd4077ba85bc899af737f0ca4e6369162c300febbf4315b83",
+      "text": "E-esse Cartão de Treinador!{SCROLL}Essa cor! E todas essas estrelas!{SCROLL}Já vi muitos Treinadores de{NEWLINE}alto nível...{SCROLL}Mas é a primeira vez que vejo um{NEWLINE}cartão incrível como esse Cartão{CLEAR}Preto, {VAR:0103:0}!{SCROLL}Agora, vamos dar um bom descanso{NEWLINE}aos Pokémon de {VAR:0103:0}! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#6",
+      "source_sha256": "11ce578eee1a5cf80a449e5372e39d3a4a5fa128b1f65a19ec185be0cfd857e8",
+      "text": "Que bom ver você, {VAR:0103:0}! O de{NEWLINE}sempre, né? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#7",
+      "source_sha256": "d47b4a99c1db4b03915230b8d4e91fe942ab501b887d2fbb58f43704927dff71",
+      "text": "Então deixe-os comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#8",
+      "source_sha256": "0ed96769bd64247c19b431a15904d92cbadc918d70093c42be70813ea6ea3d08",
+      "text": "Agradeço a espera.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#9",
+      "source_sha256": "eeadb8c0277833ca690d73ebd9161713a73644e2b1ce66ea3590a6c14bf24123",
+      "text": "Esperamos ver você de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#10",
+      "source_sha256": "23854be8541c97674f6c755919dd43f57f471a86518cbf7b94e321ad3b898fb1",
+      "text": "Parece que os Pokémon que você deixou{NEWLINE}comigo pegaram um vírus.{SCROLL}Não sei os detalhes, mas parece ser{NEWLINE}um serzinho minúsculo que se prende{CLEAR}aos Pokémon.{SCROLL}Enquanto ele está lá, fica mais fácil{NEWLINE}treinar o Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#11",
+      "source_sha256": "a9e860cc9a9215a668eb28f89d2b02455e9c12c6b6656d373e922b08a54b6659",
+      "text": "{VAR:0103:0} não tem mais Pokémon em{NEWLINE}condições de lutar!{SCROLL}A visão de {VAR:0103:0} escureceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#12",
+      "source_sha256": "11a6da8732a54044aa12e9e30970cb9cbf4b68a92a7c86804851f81a8becb976",
+      "text": "{VAR:0101:0}{NEWLINE}desmaiou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#13",
+      "source_sha256": "8898c66c78dd5e6c672a76d1cbf0179fdeca709d6b32147d3e4a2ae5b33b0a59",
+      "text": "Quer salvar o jogo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#14",
+      "source_sha256": "72ef075b60e821dad6079733fb0d0e8595b7ddc536235c3cdb823b1b1ff1ff86",
+      "text": "Já existe um jogo salvo. Tudo{NEWLINE}bem substituir? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#15",
+      "source_sha256": "f125fb79eddadffffdd79d9117506e0050e948bc6ff3698b07b33ea99c96e47f",
+      "text": "Salvando... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#16",
+      "source_sha256": "dc7e3f8f72f8e40170a6d1930a124a3cf53dfc2671a766cdbccb1d3b760976f8",
+      "text": "{VAR:0103:0} salvou o jogo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#17",
+      "source_sha256": "6125e28573588964d794dd6d956cc179c19a1e9b207cc418d6500c96eea0d0d4",
+      "text": "Atenção!!{SCROLL}Existe uma aventura salva que você joga{NEWLINE}em CONTINUAR!{SCROLL}Essa aventura, com todos os Pokémon e{NEWLINE}itens, será perdida...{SCROLL}Quer mesmo substituir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#18",
+      "source_sha256": "16a1597c725dde659c517b8ac8d39074eee9e745335aaf650a1e210df13333eb",
+      "text": "Erro ao salvar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#19",
+      "source_sha256": "7a20bc67a880848002e4c04b6d9aa5dd5d5ed748632e0b7fa79cf60442f1245c",
+      "text": "Salvando... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#20",
+      "source_sha256": "ecc05b939b292f198b50b4b2c8e52198b3c5b4f5765b01de577914dcf9bb7053",
+      "text": "Já existe outro arquivo salvo, então{NEWLINE}não é possível salvar o jogo.{SCROLL}Consulte o Manual de Instruções para{NEWLINE}saber mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#21",
+      "source_sha256": "fd8cf41bd3f6441aa29e45fa5c76dbfc7a68420d56197f0150986cd15bae5d9c",
+      "text": "Salvando... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#22",
+      "source_sha256": "ee35dee64cc8049dce0519c24768d701fc1ff15bc9f208356ebddbd112791ebe",
+      "text": "Dar um apelido{NEWLINE}a {VAR:0100:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#23",
+      "source_sha256": "190ed3e8fe97d378f585e3196719814a4c2aee228d7df1f33ef126a4cb285cf7",
+      "text": "{VAR:0103:0} entregou:{NEWLINE}{VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#24",
+      "source_sha256": "cc20492bc2505f0478a4223089aaf36e9f7a43777527b7444691e5b077466936",
+      "text": "{VAR:0103:0} ganhou o app do{NEWLINE}Pokétch: {VAR:0118:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#25",
+      "source_sha256": "90084362844ef6b138c8f012427180ca47fe2358ba4d20e34987cbdefa620249",
+      "text": "Você conseguiu: {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#26",
+      "source_sha256": "a5c940d269572a73353c539f4fe37e020fb55fa27f436ecea41dc0b3a461ac34",
+      "text": "{VAR:0103:0} pôs o app no Pokétch!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#27",
+      "source_sha256": "6c88276347effb63c62747a40b34aba72380a7397a3893af9943b032f6a299bf",
+      "text": "Que pena! A Mochila{NEWLINE}está cheia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#28",
+      "source_sha256": "e261536f0ff56cf3ec79681733585373ea4e2e5d6cf0bb2c26efe30fd711b432",
+      "text": "{VAR:0103:0} conseguiu:{NEWLINE}{VAR:FF00:2}{VAR:0108:1}{VAR:FF00:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#29",
+      "source_sha256": "a6f19185d39aba2c27dec96ab1d24e0de2fd1cb57793da3e0e304d1ef9bade32",
+      "text": "{VAR:0103:0} conseguiu:{NEWLINE}{VAR:FF00:1}{VAR:0108:1}{VAR:FF00:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#30",
+      "source_sha256": "48a4a94a4c8ffc50907d71a0c0db06ad1c4c4f0012cef5c5d155dd9ffaea5cbf",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1} no{NEWLINE}Bolso {VAR:FF00:2}{VAR:011F:2}{VAR:FF00:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#31",
+      "source_sha256": "e73969222798856311a42766d8d64c503f6d2009677e892fdb77eaab49da6f8b",
+      "text": "{VAR:0103:0} guardou {VAR:011F:1} na Caixa{NEWLINE}de Moda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#32",
+      "source_sha256": "8f475c0b748dd746d1a9a9704fd6cf5cca3f955f60306fb4c01f6cc01fc896ca",
+      "text": "{VAR:0103:0} ligou o PC.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#33",
+      "source_sha256": "42a5606f9099226c368a0fb1165fb114e61252862453992f1409e81b3205417b",
+      "text": "Qual PC quer acessar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#34",
+      "source_sha256": "e807213a78a73e38bebfb205815273b9a6aec30412c885462c47a520c505f8e5",
+      "text": "O Sistema de Armazenamento Pokémon{NEWLINE}foi acessado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#35",
+      "source_sha256": "c18cba1b13b2ec1d993ca55f310d7105ff2b0b93e76a58b313d01d9c3ff9a182",
+      "text": "O PC de {VAR:0103:0} foi acessado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#36",
+      "source_sha256": "e92b64b3eae12bb6606fd2adef1948bc4df9d9302ac6d2e03f2fb2c95c3f83b0",
+      "text": "As palavras do Prof. Carvalho{NEWLINE}ecoaram... {VAR:0103:0}! Há hora e lugar{CLEAR}para tudo! Mas não agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#37",
+      "source_sha256": "959d5cae7bbeeb85c03f443c6cb4478b4de80439d0e2abeadd556e88ac44ebf6",
+      "text": "Boas-vindas!{NEWLINE}O que deseja? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#38",
+      "source_sha256": "d8da3b74161305e97981952fb5c3ba8b541da12626ac063e1a41f09fd1789c21",
+      "text": "Primeiro, vamos recuperar toda a saúde{NEWLINE}dos seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#39",
+      "source_sha256": "777681b3156a022e21fd6d8a3fd54708b9764391fc2c2ecbd6579aa0a6dcdd96",
+      "text": "Prontinho! Todos bem e saudáveis!{SCROLL}Boa sorte e cuide-se!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#40",
+      "source_sha256": "bb489ad89dc5b93f0a1dfa3dd601bcffdebff00411a88069e8c0c9f142a9d57f",
+      "text": "Mãe: {VAR:0103:0}! Que{NEWLINE}bom que você voltou.{SCROLL}Você está com cara de cansaço.{SCROLL}Que tal descansar um pouco?{SCROLL}... ... ... ... ... ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#41",
+      "source_sha256": "7d7b7b3b8ca5aa91a3dd2893554012a40be2bb617bd001a44a5057d2314e4098",
+      "text": "Mãe: Nossa! Você e os seus Pokémon{NEWLINE}estão cheios de energia!{SCROLL}Ah, é! O Professor acabou de{NEWLINE}me contar...{SCROLL}O vigor dos Pokémon... Hã, aquele tal de{NEWLINE}PS... Se acabar,{SCROLL}é preciso ir a um Centro Pokémon{NEWLINE}para recuperar.{SCROLL}E, se for se aventurar longe, é mais{NEWLINE}seguro comprar Poções numa Loja{CLEAR}Pokémon antes.{SCROLL}Bem, vou torcer por você!{SCROLL}Cuidado!{NEWLINE}Boa viagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#42",
+      "source_sha256": "81d8758bbe7db847fc4075c9bf19054e248ed16e6e2c8147abae1068fb81e427",
+      "text": "Mãe: Nossa! Você e os seus Pokémon{NEWLINE}estão cheios de energia!{SCROLL}Ah, {VAR:0103:0}. Quando os PS de um{NEWLINE}Pokémon acabam, ele não pode mais{CLEAR}batalhar, então volte para casa{CLEAR}antes disso.{SCROLL}Um descansinho em casa, e a energia{NEWLINE}volta toda! Bem, vou torcer por você!{SCROLL}Cuidado!{NEWLINE}Boa viagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#43",
+      "source_sha256": "5cf57319f0fd1091ec206f67af1f95e8ceb512df02f942936b4312edc98d01a2",
+      "text": "Primeiro, vamos recuperar toda a saúde{NEWLINE}dos seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#44",
+      "source_sha256": "8482eaba068730acfecbd43af5b85382afeb6308bbb4e8cede397fed08cf70b5",
+      "text": "Os seus Pokémon estão em{NEWLINE}perfeita saúde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#45",
+      "source_sha256": "a5e07cb0cb50dfc3fc59158f1ed55142001add431c922c9ee456df811484fb9b",
+      "text": "Se os PS dos seus Pokémon acabarem,{NEWLINE}venha para cá.{SCROLL}Se for viajar para longe, leve um{NEWLINE}estoque de Poções de uma Loja Pokémon.{SCROLL}Bem, boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#46",
+      "source_sha256": "7cfef5b9aef3c13fa2df4bfdc913da2211c696bf8642118d48d91b5369d708f7",
+      "text": "Não há Cartas na Caixa de Cartas.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#47",
+      "source_sha256": "99600d06b3441d6641bc1f6861b272ebaf7c02adfc1c33a454b580570bd16d2a",
+      "text": "O conteúdo será perdido. Devolver{NEWLINE}mesmo assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#48",
+      "source_sha256": "0a3c53a36e6278c457ac767878e85b354f070357eafcd1036eca2bb43211eba7",
+      "text": "Que azar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#49",
+      "source_sha256": "1c031b1337ae82d0e3c17eb12e4a22a01ebd1c690990935cace136a19e6580be",
+      "text": "O Pokémon escapou...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#50",
+      "source_sha256": "a61aa24284cb9516bae571cbdb5d91c5cebc1a8209b55cad3a9ae9c98856d5d8",
+      "text": "Puxou rápido demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#51",
+      "source_sha256": "4623f16121571775ebde5beec4b472fbaa5b9ce4fde46b9a4b3a90bbb1cbef5f",
+      "text": "Fisgou um Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#52",
+      "source_sha256": "e4056a7754d50de49b6eb38c2c66f7cc6aca3b8cc78c6d09067a4eecb7d3b05e",
+      "text": "{VAR:0101:0} resistiu ao envenenamento.{NEWLINE}O veneno passou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#53",
+      "source_sha256": "c4da05a6ee255e70dd8c3330ff8e7c823fa65da37812003f12477eb64df98e0a",
+      "text": "É uma ventilação que leva ar fresco{NEWLINE}ao Subterrâneo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#54",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "♂",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#55",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "♀",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#56",
+      "source_sha256": "2907070686c8f4b89bf053f82adf4ec4649bc8daa5cd13b89752bacc06ad9290",
+      "text": "Parece não haver nada aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#57",
+      "source_sha256": "d6d37d29ddc9b6e703e44695e22f150066028e8e9d090c9a160af314620ef277",
+      "text": "O aroma doce sumiu, não se sabe{NEWLINE}por quê...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#58",
+      "source_sha256": "ee45eebeab1b95638848c3ee7bdb148b3377cd34d0b6dd515876f21e3e18b255",
+      "text": "Andar de bicicleta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#59",
+      "source_sha256": "37c7a5ca1fa88ebe9d0c9c2f61e2a1dc10874fa77cf18f5d1a58f47f4defd359",
+      "text": "Descer da bicicleta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#60",
+      "source_sha256": "b8d89def95577a7084d3024286ad7f5ff7231f89adcfa19cc5a90b7641a400e9",
+      "text": "Não dá para andar de bicicleta aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#61",
+      "source_sha256": "1136bb80709d10d3e96d473d523808f13c68ab1ab0c5c752dee41e1ac016b4f7",
+      "text": "Hã?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#62",
+      "source_sha256": "0ca6ee2256f01e09e13da64ec1cd66b3c4a358af7b462c18b7d0c5a4291619df",
+      "text": "O Ovo chocou, e {VAR:0100:0} nasceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#63",
+      "source_sha256": "440b48ce9640bb8ce1c32658c2b8001e90b12d1178c2665e4fdb3929a2041e66",
+      "text": "Quer dar um apelido a {VAR:0100:0}, que{NEWLINE}acabou de nascer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#64",
+      "source_sha256": "77996c00478f7002b1b4e0cf77d91114bbc7e9e4f6e6df9f07708510e3ae23ea",
+      "text": "O efeito do Repelente acabou...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#65",
+      "source_sha256": "90084362844ef6b138c8f012427180ca47fe2358ba4d20e34987cbdefa620249",
+      "text": "Você conseguiu: {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#66",
+      "source_sha256": "8e4b7a519949be61374b90d12fb69cbdc448845ae5ccbdda0e993afde4451cf9",
+      "text": "Você conseguiu:{NEWLINE}{VAR:0108:0} x{VAR:0133:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#67",
+      "source_sha256": "897269c3b39436084a6507f8d4b0fe8ddacdca84a59f58fcdc5fff50fc5dafe9",
+      "text": "Sinto muito.{SCROLL}O Subterrâneo está em ajustes, então{NEWLINE}ainda não dá para descer.{SCROLL}Volte outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#68",
+      "source_sha256": "e64c880b50fb91da026f44e095eb86c7190d88a385c72b32c3f785e66c8fd590",
+      "text": "Boas-vindas à Sala União do Clube{NEWLINE}Pokémon Sem Fio!{SCROLL}...Por enquanto, só guarde essa frase.{SCROLL}A Sala União abre em breve, então{NEWLINE}aguarde mais um pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#69",
+      "source_sha256": "b03601b811e7736e4af4d2b2936cd6c580963b4b424325a1eabc5fce50a0d4fb",
+      "text": "O Coliseu do Clube{NEWLINE}de Com. Pokémon!{SCROLL}...Por enquanto, só guarde essa frase.{SCROLL}O Coliseu abre em breve, então aguarde{NEWLINE}mais um pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#70",
+      "source_sha256": "3b847475615a3d6695c5d64b3949c19ef944b148c24ba7182439fe4f109a1f23",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}Parece ser um fragmento do nascimento{NEWLINE}do universo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#71",
+      "source_sha256": "45b0c9cc2dd6a85e51412de457af37e8c6c6b86b5b8eec8efb8c9256a6b8df00",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}O poder dado à Placa é o poder que{NEWLINE}derrotou os gigantes.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#72",
+      "source_sha256": "ac7303127f106f8f9c6f0fffa030d8bb07ceab3b2b0ae06b035ff3bac5180533",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}Ele enviou os seus dois avatares, do{NEWLINE}tempo e do espaço, ao mundo mortal.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#73",
+      "source_sha256": "a45c74f9f15a270031581168b8fa66e905fbf3d18c7a1e6a35d7ac7ad9cb0d64",
+      "text": "Há um texto gravado no verso da Placa{NEWLINE}que você conseguiu...{SCROLL}“Dele surgiu um terceiro Pokémon, para{NEWLINE}unir o tempo e o espaço.”{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#74",
+      "source_sha256": "88d38c0ad521a51898f2f6cb5b2963f4b66ac4abddbba7f4aafecad308b675fb",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}Dois corpos, três espíritos, a vida{NEWLINE}nutrida, o mundo criado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#75",
+      "source_sha256": "0ed0f2efe39fc4575f633dc34f514f0b0ff468b3ae561317caa9e8bcd6e6a407",
+      "text": "Há um texto gravado no verso da Placa{NEWLINE}que você conseguiu...{SCROLL}“O Original respirava só, antes de o{NEWLINE}universo surgir.”{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#76",
+      "source_sha256": "c46a437459e8043172304b264e552fd9d4a86cd1e7d4d0188930158a8707c604",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}Todos os Pokémon que nasceram{NEWLINE}receberam parte do poder das Placas.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#77",
+      "source_sha256": "d77ae68600f8acb6b00ff4d0b61852dc4696cb3859c9b4dea4ac4259d5120404",
+      "text": "Você leu a inscrição no verso da Placa{NEWLINE}que tem nas mãos.{SCROLL}Placas, muitas em mãos, transformação,{NEWLINE}o poder transborda.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#78",
+      "source_sha256": "5c4fe260a3168cbcb844f2b8e171b6b269c47e34e40946e8b9cab5741ccea8d0",
+      "text": "Não há nenhum Selo preso. Nenhuma{NEWLINE}Cápsula de Bola foi encontrada!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#79",
+      "source_sha256": "cba17f9ed03df041a8952c942b1ca1f720664e914055a6f55d2300d64d4191d0",
+      "text": "Salvando de novo... Não desligue{NEWLINE}o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#80",
+      "source_sha256": "310ee3bd972b1ac04aa8b2ebd22da01b6698df617a32701b29471897084d06d5",
+      "text": "Quer salvar o progresso até aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#81",
+      "source_sha256": "d0037b1846c535f799e738376648028aad8de9f03ddf623d50a2cf01644c3030",
+      "text": "Já existe um jogo salvo. Tudo{NEWLINE}bem substituir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#82",
+      "source_sha256": "65f4cb6e96f1175ab59fc73d70cb97ae33fc856c3a4cbb73747a1508580bbd28",
+      "text": "Bom dia! Boas-vindas{NEWLINE}ao Centro Pokémon.{SCROLL}Aqui, Pokémon cansados recuperam{NEWLINE}toda a saúde.{SCROLL}Quer deixar os seus{NEWLINE}Pokémon descansarem?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#83",
+      "source_sha256": "759ef27077806ff096a09849713056968296268afe4c992315ee4856c62121d3",
+      "text": "Olá! Boas-vindas ao{NEWLINE}Centro Pokémon.{SCROLL}Aqui, Pokémon cansados recuperam{NEWLINE}toda a saúde.{SCROLL}Quer deixar os seus{NEWLINE}Pokémon descansarem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#84",
+      "source_sha256": "f64ae94277164d6906594b0fb84b0c509bf79b09c3f95542b3ef95f1fba9733c",
+      "text": "A Flauta Celeste de {VAR:0103:0} está{NEWLINE}emitindo um som!{SCROLL}Quer soprar a Flauta Celeste? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#85",
+      "source_sha256": "1d1b0b485c14373d89e56e986e2be49028d7c51bcef05600f415a1bd939be856",
+      "text": "{VAR:0103:0} soprou a Flauta Celeste.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#86",
+      "source_sha256": "193de0a80119affc1bee346e9ba538e4bf306cdacbc6bf7121eecabf6756e83b",
+      "text": "Surgiu uma escadaria de luz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#87",
+      "source_sha256": "d897c2ada7ba716488699a65f309b6c11c52256c1e0d124dabf33ffa48894ae9",
+      "text": "A Flauta Celeste soou no vazio...{SCROLL}Parece que não adianta usá-la aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#88",
+      "source_sha256": "d2f501ad33c94974404c238fd8011b03b82db6bceafb2715b81ce43175e82ef2",
+      "text": "{VAR:0103:0} guardou {VAR:0108:1} no{NEWLINE}Bolso {VAR:FF00:2}{VAR:011B:2}{VAR:FF00:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#89",
+      "source_sha256": "8080aaee8bd70e2f78aacc3bc01947a088712481ab8ae2b17e5c53b792f40467",
+      "text": "{VAR:0103:0} guardou {VAR:011F:1} na Caixa{NEWLINE}de Moda.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#90",
+      "source_sha256": "0d343f4c9fa7ceebe0b80e7674ad6ac8016568f45d9f2a0d5b3593cb0685f12d",
+      "text": "{VAR:0119:0} foi enviado ao PC{NEWLINE}no Subterrâneo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#91",
+      "source_sha256": "d4598600f8fe908c865eef8660eef3deaa0b5a37cd6afdcf10bbde20db186ce7",
+      "text": "Confira o golpe que quer ensinar! Você{NEWLINE}verá de quais Cacos precisa!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#92",
+      "source_sha256": "97cc42ffa1ed99a6ea30d959208eab3d4dbfc5e876f476c5531185d1f5e9ac1d",
+      "text": "A sua Mochila está cheia.{SCROLL}Não dá para tirar o Orbe Platinado,{NEWLINE}então você não pode entrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#93",
+      "source_sha256": "ff34ca9449f4a2b68dd0227b850b5ce33f446af5173fc4acd8d25d247d554c28",
+      "text": "Os seus dados do Hall da Fama{NEWLINE}estão corrompidos.{SCROLL}Eles serão corrigidos quando você{NEWLINE}entrar no Hall da Fama de novo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#94",
+      "source_sha256": "edb3e1eb450fd82ffe9a29b91d5bae185fc69259244dc927d5c288de9b57be32",
+      "text": "{VAR:0103:0} recebeu:{NEWLINE}{VAR:011F:1}!{SCROLL}Mas não há espaço para {VAR:011F:1} na{NEWLINE}Caixa de Moda!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#95",
+      "source_sha256": "d614301e7d819a7e00a59770ebf5d7191b8c130380037c72a9270f3675c8693f",
+      "text": "{VAR:0103:0} guardou {VAR:011F:1} na Caixa{NEWLINE}de Moda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#96",
+      "source_sha256": "b627b013b1ca03fce55f6e7ad10ff2440b32de6d5235b6c2fc3f4fcca9c11e8b",
+      "text": "{VAR:0103:0} achou uma Folha Brilhante!{SCROLL}{VAR:0103:0} pôs a Folha Brilhante{NEWLINE}em {VAR:0101:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#97",
+      "source_sha256": "41fd0aee719c3a72d4b051be4b36bee1c3a939f33fd7add7c0806ea71f0b956d",
+      "text": "{VAR:0103:0} achou uma Folha Brilhante!{SCROLL}Mas {VAR:0101:1} já tem uma{NEWLINE}Folha Brilhante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#98",
+      "source_sha256": "88f0496fd50761d1083f5e7accc8151eef6343d833048d0712559c53229c00ea",
+      "text": "Hã? {VAR:0101:0} está agindo de um{NEWLINE}jeito estranho...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#99",
+      "source_sha256": "93e5867bebc1021009c98b2ef6e2693197d3532bc8723f2ffe174c576bae73dc",
+      "text": "{VAR:0101:0} mudou para a{NEWLINE}Forma Terrestre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#100",
+      "source_sha256": "9089b80b99b4d47f145dd1d0df393df8fd10778e1178d3a8ef1a8c9b994912af",
+      "text": "O número de telefone foi registrado{NEWLINE}no Pokégear!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#101",
+      "source_sha256": "609b83cc2aa42ced08cb72212432bca7bee08bb85ae980be4fc4825776471bee",
+      "text": "{VAR:0100:0} está melhor, então{NEWLINE}{VAR:0100:0} já pode seguir você{CLEAR}de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#102",
+      "source_sha256": "db0edcbc72a06261e4c4ec323d771353ddffd28a77efe7befe74b6b2d2ad2abd",
+      "text": "Ei, ei!{SCROLL}O que você sente antes de{NEWLINE}uma batalha ou quando{CLEAR}acaba perdendo...{SCROLL}Pode me contar sobre o sentimento{NEWLINE}que você mais conhece? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#103",
+      "source_sha256": "db706a6ee44316600de96a16d63c11506c3f99c99578f7ec9308169978e48132",
+      "text": "Certo, conte o que você sente antes{NEWLINE}da batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#104",
+      "source_sha256": "6c2cecb4cb441c15f7e2c82a8cf1247d308bf726da35d77ff85aab91682b61f9",
+      "text": "Certo, conte o que você sente{NEWLINE}quando vence!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#105",
+      "source_sha256": "274b21eb831997b679e173149c533cb242bf5683b60dfe6255bbc92e08f3083a",
+      "text": "Certo, conte o que você sente{NEWLINE}quando perde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#106",
+      "source_sha256": "8c31c5b331e47aed8f03601c481f332698434af364e67dbb92e190e79caf56a2",
+      "text": "Certo, conte como seria chegar ao{NEWLINE}primeiro lugar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#107",
+      "source_sha256": "026d953619c421a2f469b18c4c68b2dc255f4fdff44d7813180e4b313d77bce3",
+      "text": "Hã? Não vai contar? Que pena...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#108",
+      "source_sha256": "87838ecd24db9897f6a83202415b37d0982304efb5c722ddb1951f77f8f7dfd2",
+      "text": "Valeu! Quer contar mais{NEWLINE}alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#109",
+      "source_sha256": "8269a700606c967164d435520b83a0788b4161eae6f8c1a2e150102b0a8e5f44",
+      "text": "Entendi! Valeu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#110",
+      "source_sha256": "bde68e3af9b26ec19744d3cb37e174f309f16c32ffc0d74d7d3957f62039fe1b",
+      "text": "Entendi! Valeu!{NEWLINE}{VAR:011C:0}, é...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#111",
+      "source_sha256": "2f781d18b2b6e66fdd5286c6d8f8e806cf291e9e1279a310f355c930356f17d3",
+      "text": "ANTES DE LUTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#112",
+      "source_sha256": "aaa5b1642d3914317b14717ccb800a4a6bc1c6577b53207f29392d319cc4aaeb",
+      "text": "QUANDO VENCE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#113",
+      "source_sha256": "f6a33dcbdb199ca40fc3c90cad26e574798c452e751684fbdf3ffb7a3e47132c",
+      "text": "QUANDO PERDE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#114",
+      "source_sha256": "ca80bcda5be5dd15763dae60707842539051de731f82d88cd37fdcfe3947c5ee",
+      "text": "EM 1.º LUGAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0038#115",
+      "source_sha256": "ca9ff7def6d83b2565a4de5e349803175e66f90626d462be84bae78d9e2ccad3",
+      "text": "NÃO CONTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

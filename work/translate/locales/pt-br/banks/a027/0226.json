@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 226,
+  "source_bank_sha256": "9e7d6ceb9955d838ab06c582b5a788b74fa6b9d8ea45765844ccbe386118af1d",
+  "strings": [
+    {
+      "ref": "a027/0226#0",
+      "source_sha256": "73075237fd0f05f024dfe25d9b5289d70c27b9232a94ddb5dbb43eb0e9292f49",
+      "text": "Caixa de Cartas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#1",
+      "source_sha256": "4f3a303230046de2dae83750cd1584ae2e80f1f311ac92e95e8ec7bf0f1739e4",
+      "text": "LER CARTA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#2",
+      "source_sha256": "b7988e41175e1287ba445dc5a67d76bdac4ba109af942f27a12868662c55306f",
+      "text": "APAGAR CARTA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#3",
+      "source_sha256": "3e6e6d18c14c3f27e9743f1ca2f4ef51ae88e70c77c9c7dce070759480975afd",
+      "text": "DAR A UM POKéMON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#4",
+      "source_sha256": "498e1d59b4d787ee29cafe969574585589db49a4c02c093e8fca5e3b50600764",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#5",
+      "source_sha256": "745677f0e14bf1bdd94d58d88fcdf6b79063780598b55826d2306f999d219e22",
+      "text": "no id",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#6",
+      "source_sha256": "7a0377dd9d1c5519791097f7af346c060f59875d07e3d43884966daf870d1009",
+      "text": "O que fazer com a Carta de {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#7",
+      "source_sha256": "0288e6e42d8fd2a985884f5e1de26613bf7f5c1d82fb398fd8044b5e936b011f",
+      "text": "O texto da Carta será apagado.{NEWLINE}Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#8",
+      "source_sha256": "b46fa7763cca19fff6c657e110d4be1453f6c83c6c9d1aff7fbd2b67b964e612",
+      "text": "O texto foi apagado.{SCROLL}Dar a Carta a um Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#9",
+      "source_sha256": "84b669590579a477fe1c063569f4b12b371a6bc96b1382cd3f862868a5e820ff",
+      "text": "A Carta apagada foi guardada{NEWLINE}na Mochila.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#10",
+      "source_sha256": "a6c00723a6d5f36bf4f3515815a4d778ae2bc2e7dac9276055dfb9f6ef3b4dbd",
+      "text": "A Mochila está cheia... A Carta foi{NEWLINE}jogada fora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0226#11",
+      "source_sha256": "431beb22ce2bb6c3de7477e88b1354842a6b8c5720effa7e4ceb8bb7e304484c",
+      "text": "O Pokémon vai deixar de segurar{NEWLINE}a Carta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

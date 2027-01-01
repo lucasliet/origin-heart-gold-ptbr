@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 761,
+  "source_bank_sha256": "867e5ec3e2bcd6c67edf1d7d136f92addca8c895cc3b9c6fef9cc7ada7f3367f",
+  "strings": [
+    {
+      "ref": "a027/0761#0",
+      "source_sha256": "5ccc0dc8e3c15006403704827f193443a4994b037a3dc91bffdbc60e5e6c118e",
+      "text": "Falando com {VAR:0103:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0761#1",
+      "source_sha256": "0508877e4f3823280efc5031285a2fbc69aff39037fba5ee7d02c83158ec8260",
+      "text": "{VAR:0103:0} está falando com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0761#2",
+      "source_sha256": "1d01a3a6da61963448fd8cee5b8e647cd216bc0feb09b85561456fed288216a7",
+      "text": "Ver o Cartão de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0761#3",
+      "source_sha256": "16c8729feb96de2bfb3ed0bdbb5f9217c274710f7fc6a2ad9f15d1583454f052",
+      "text": "Vamos ver o Cartão de Treinador.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0761#4",
+      "source_sha256": "26f20e846a39423ead050347fc9a46c113b8d32a83367d87f6a987ac968b60eb",
+      "text": "Aguardando a outra pessoa ver o Cartão{NEWLINE}de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0761#5",
+      "source_sha256": "8a789718e6a99d40efc126837c0e62e2d8323f951723e62446ac10dfae301658",
+      "text": "Pronto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

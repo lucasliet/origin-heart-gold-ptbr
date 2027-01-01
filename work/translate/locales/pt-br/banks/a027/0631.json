@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 631,
+  "source_bank_sha256": "47e7a95fe482e5bbfa057172abb0fa0bf288020b373ee87f00a1e66221e8013b",
+  "strings": [
+    {
+      "ref": "a027/0631#0",
+      "source_sha256": "ee499c4fc23359d063112b81e897c0bcc94d66d48f3b6cd47666a2cd1fee4a57",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#1",
+      "source_sha256": "ee499c4fc23359d063112b81e897c0bcc94d66d48f3b6cd47666a2cd1fee4a57",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#2",
+      "source_sha256": "62b2a7b5d188fb168f7cc80dfe9b25dde4a103aec297d0c7984f8b1a6d4dcbc2",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Tudo bem?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#3",
+      "source_sha256": "ee499c4fc23359d063112b81e897c0bcc94d66d48f3b6cd47666a2cd1fee4a57",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Tudo bem?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#4",
+      "source_sha256": "ef8142786892244ab9c48fb61396a31fe721707fa669311b269d99ec4e89f68d",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#5",
+      "source_sha256": "ef8142786892244ab9c48fb61396a31fe721707fa669311b269d99ec4e89f68d",
+      "text": "Alô? Aqui é {VAR:0103:1}...{SCROLL}{VAR:0103:0}! Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#6",
+      "source_sha256": "4d572226571cab5e49ce490d9add7178211b7ea1dd1404f4797adead1c89f1a3",
+      "text": "{VAR:0103:0}, bom dia!{SCROLL}Aqui é {VAR:0103:1}. Ainda está na cama?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#7",
+      "source_sha256": "4d572226571cab5e49ce490d9add7178211b7ea1dd1404f4797adead1c89f1a3",
+      "text": "{VAR:0103:0}, bom dia!{SCROLL}Aqui é {VAR:0103:1}. Ainda está na cama?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#8",
+      "source_sha256": "4bb6b36f91bfede74e22cee65bb1bcf938fe14de0afc7a27ba2c00fb998cffd6",
+      "text": "{VAR:0103:0}, oi!{SCROLL}Aqui é {VAR:0103:1}. Tudo bem com você?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#9",
+      "source_sha256": "4bb6b36f91bfede74e22cee65bb1bcf938fe14de0afc7a27ba2c00fb998cffd6",
+      "text": "{VAR:0103:0}, oi!{SCROLL}Aqui é {VAR:0103:1}. Tudo bem com você?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#10",
+      "source_sha256": "809737cde6d8e0e1fb6a7f07020fe856b326257abb788279d85283a9126dca16",
+      "text": "Boa noite, {VAR:0103:0}!{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#11",
+      "source_sha256": "809737cde6d8e0e1fb6a7f07020fe856b326257abb788279d85283a9126dca16",
+      "text": "Boa noite, {VAR:0103:0}!{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#12",
+      "source_sha256": "70eb1e83443ed8bc0f7517728a400b706a75979dec64d3a7d00a78f719b88ae6",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah! Oi, {VAR:0103:0}! Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#13",
+      "source_sha256": "70eb1e83443ed8bc0f7517728a400b706a75979dec64d3a7d00a78f719b88ae6",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah! Oi, {VAR:0103:0}! Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#14",
+      "source_sha256": "17216979db02bd203894ff3ad3d9fa422090e9d7ce863d82acafbc9744badef4",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah, oi, {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#15",
+      "source_sha256": "17216979db02bd203894ff3ad3d9fa422090e9d7ce863d82acafbc9744badef4",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah, oi, {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#16",
+      "source_sha256": "ca69d20377bdad052405071dfd67fd3fcf9bcb8e80dd2ee6f72806a635e6ec28",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah, oi, {VAR:0103:0}! Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#17",
+      "source_sha256": "4f2c90497c83f2dfa333bf7aab4a55aeca98c8591dc4460b4e922aa4b6f5bed9",
+      "text": "Alô? Aqui é {VAR:0103:1}.{SCROLL}Ah, oi, {VAR:0103:0}! Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#18",
+      "source_sha256": "e03aaedc21fdee0d8bab8589e9fe4766a23d94f0472501fce5662c0a2997c443",
+      "text": "{VAR:0103:0}, bom dia!{SCROLL}Aqui é {VAR:0103:1}. Como você está?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#19",
+      "source_sha256": "e03aaedc21fdee0d8bab8589e9fe4766a23d94f0472501fce5662c0a2997c443",
+      "text": "{VAR:0103:0}, bom dia!{SCROLL}Aqui é {VAR:0103:1}. Como você está?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#20",
+      "source_sha256": "5c3aece7da046c268957de053ee37f6363b7dba0fcd68c50b132fbcfac51182d",
+      "text": "{VAR:0103:0}, oi!{SCROLL}Aqui é {VAR:0103:1}. O que está fazendo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#21",
+      "source_sha256": "5c3aece7da046c268957de053ee37f6363b7dba0fcd68c50b132fbcfac51182d",
+      "text": "{VAR:0103:0}, oi!{SCROLL}Aqui é {VAR:0103:1}. O que está fazendo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#22",
+      "source_sha256": "8084966e4f7b47df819b1b6d3c9540be04b674462b545242a51a5bf35423e7cc",
+      "text": "Boa noite, {VAR:0103:0}!{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#23",
+      "source_sha256": "8084966e4f7b47df819b1b6d3c9540be04b674462b545242a51a5bf35423e7cc",
+      "text": "Boa noite, {VAR:0103:0}!{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#24",
+      "source_sha256": "04a09e252b00eb7a53746bedf9d8822f476dccd34d6b2aee865250a76e6bb374",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#25",
+      "source_sha256": "04a09e252b00eb7a53746bedf9d8822f476dccd34d6b2aee865250a76e6bb374",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#26",
+      "source_sha256": "1df28a3d17ad0fbfabebf27f51d15f6354cf993eeaa71ed45e981f6c00ec1c17",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#27",
+      "source_sha256": "1df28a3d17ad0fbfabebf27f51d15f6354cf993eeaa71ed45e981f6c00ec1c17",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#28",
+      "source_sha256": "66238872428ea1d4a44bcfc97829bb100a00c5e4293d9be28dad07398bd85a86",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#29",
+      "source_sha256": "66238872428ea1d4a44bcfc97829bb100a00c5e4293d9be28dad07398bd85a86",
+      "text": "Oi, aqui é {VAR:0103:1}!{SCROLL}Ah! {VAR:0103:0}, boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#30",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#31",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#32",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#33",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#34",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#35",
+      "source_sha256": "3ec9c7069c85712b69ef2dc1dd36bda6cdc4e06488d9187d832256271d69c953",
+      "text": "E aí?{SCROLL}Aqui é {VAR:0103:1}. Tudo beleza?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#36",
+      "source_sha256": "283969822b8676e0a1e2e973ca6092796dcdef119cdf48459e0f80767b254aa3",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Bom dia.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#37",
+      "source_sha256": "283969822b8676e0a1e2e973ca6092796dcdef119cdf48459e0f80767b254aa3",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Bom dia.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#38",
+      "source_sha256": "7c323bba7a4ae9dd081a46917626d511e4adef9a9e0c1a1f721c9764b7960041",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Olá.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#39",
+      "source_sha256": "7c323bba7a4ae9dd081a46917626d511e4adef9a9e0c1a1f721c9764b7960041",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Olá.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#40",
+      "source_sha256": "aa489a57603a0e8c7bc724e2b26598c27aa01b7be1c08da3bddbd547e77f45b4",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Boa noite.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#41",
+      "source_sha256": "aa489a57603a0e8c7bc724e2b26598c27aa01b7be1c08da3bddbd547e77f45b4",
+      "text": "Sim? Aqui é {VAR:0103:1}.{SCROLL}Ah, {VAR:0103:0}. Boa noite.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#42",
+      "source_sha256": "3796470f87bc199cdf3bf47cbdec641d31b205fd2b96e5e04d9f057e6b6984f2",
+      "text": "Olá, {VAR:0103:0}. Bom dia.{SCROLL}Aqui é {VAR:0103:1}. Ainda estava dormindo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#43",
+      "source_sha256": "3796470f87bc199cdf3bf47cbdec641d31b205fd2b96e5e04d9f057e6b6984f2",
+      "text": "Olá, {VAR:0103:0}. Bom dia.{SCROLL}Aqui é {VAR:0103:1}. Ainda estava dormindo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#44",
+      "source_sha256": "01cc7ab06bba63c988be320092bbd54007543063d45532b817cdc6a4c33009ee",
+      "text": "Oi, {VAR:0103:0}.{SCROLL}Aqui é {VAR:0103:1}. Como tem passado?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#45",
+      "source_sha256": "01cc7ab06bba63c988be320092bbd54007543063d45532b817cdc6a4c33009ee",
+      "text": "Oi, {VAR:0103:0}.{SCROLL}Aqui é {VAR:0103:1}. Como tem passado?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#46",
+      "source_sha256": "8dbf3f95caa0ab185bbd3adfa34a07a7307fdbe440fef07ace53d3d638c36de6",
+      "text": "Boa noite, {VAR:0103:0}.{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir,{NEWLINE}não é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#47",
+      "source_sha256": "7e9c9b78188cacb6861266ee9be858d885de1d4795a0fae1ddb191d8b6b69dd8",
+      "text": "Boa noite, {VAR:0103:0}.{SCROLL}Aqui é {VAR:0103:1}. Ainda não foi dormir,{NEWLINE}não é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#48",
+      "source_sha256": "b64feb66907c6a1756b5c7b070294cbb275fa207152b4e7dbf73f4ec2ac559d1",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, bom dia.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#49",
+      "source_sha256": "b64feb66907c6a1756b5c7b070294cbb275fa207152b4e7dbf73f4ec2ac559d1",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, bom dia.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#50",
+      "source_sha256": "91d496d71dccc3795f58865b92b6cc6284b1688c8f5ff530a55748a1424554c4",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, boa tarde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#51",
+      "source_sha256": "91d496d71dccc3795f58865b92b6cc6284b1688c8f5ff530a55748a1424554c4",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, boa tarde.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#52",
+      "source_sha256": "227726107d7290723b0f86909d07d54fe103df8d246d3cb1e394d72be72c6694",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, boa noite.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#53",
+      "source_sha256": "227726107d7290723b0f86909d07d54fe103df8d246d3cb1e394d72be72c6694",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ora, ora, boa noite.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#54",
+      "source_sha256": "f2e9a05e1561bca83414bee974ae62a59032b4517380034d027098f362d0c816",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#55",
+      "source_sha256": "f2e9a05e1561bca83414bee974ae62a59032b4517380034d027098f362d0c816",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#56",
+      "source_sha256": "a091682ab371dfbe66ac1d4d59897ac95ae496b77a26622b1dafddf4fe124fc3",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#57",
+      "source_sha256": "a091682ab371dfbe66ac1d4d59897ac95ae496b77a26622b1dafddf4fe124fc3",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#58",
+      "source_sha256": "5169bc2340558d4f46b4b73ad25528e6ee60b3f188b39451acb0569609a2d27d",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#59",
+      "source_sha256": "5169bc2340558d4f46b4b73ad25528e6ee60b3f188b39451acb0569609a2d27d",
+      "text": "Alô, alô? Aqui é {VAR:0103:1}.{SCROLL}Tudo bem? Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#60",
+      "source_sha256": "dd4478b1d460b839087c1e813adb29ab554b244f818271061ee73111b5f1da44",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#61",
+      "source_sha256": "dd4478b1d460b839087c1e813adb29ab554b244f818271061ee73111b5f1da44",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Bom dia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#62",
+      "source_sha256": "f3db23078de85b3ea7023cf6e81d26ed7c03416e904cbae3e5ae2f873efc9a31",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#63",
+      "source_sha256": "f3db23078de85b3ea7023cf6e81d26ed7c03416e904cbae3e5ae2f873efc9a31",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Boa tarde!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#64",
+      "source_sha256": "648adbf3f44f4341acea1f44074c49ed469fec2a4620bec2dbbee6324dc97950",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#65",
+      "source_sha256": "648adbf3f44f4341acea1f44074c49ed469fec2a4620bec2dbbee6324dc97950",
+      "text": "Oi! Aqui é {VAR:0103:1}!{SCROLL}Boa noite!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#66",
+      "source_sha256": "6fd3b836b4ddf9889dae225cdc4d4d010c5c35437d376849c64683c7c14aac0e",
+      "text": "Alô, alô, bom dia!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#67",
+      "source_sha256": "6fd3b836b4ddf9889dae225cdc4d4d010c5c35437d376849c64683c7c14aac0e",
+      "text": "Alô, alô, bom dia!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#68",
+      "source_sha256": "b5763829772cbccb713714eeba36af9637bcccd8839a989cf9b42cd8a030c25e",
+      "text": "Alô, alô, boa tarde!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#69",
+      "source_sha256": "b5763829772cbccb713714eeba36af9637bcccd8839a989cf9b42cd8a030c25e",
+      "text": "Alô, alô, boa tarde!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#70",
+      "source_sha256": "662c16ad85768e99f170334842c073d170ba4bb2db948b0b3f314f590dff471b",
+      "text": "Alô, alô, boa noite!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#71",
+      "source_sha256": "662c16ad85768e99f170334842c073d170ba4bb2db948b0b3f314f590dff471b",
+      "text": "Alô, alô, boa noite!{SCROLL}Aqui é {VAR:0103:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#72",
+      "source_sha256": "69a1c5a8bd88ee980acf3cc430e3cab5a70c70ba30ac43133de3c9a400123372",
+      "text": "Bom dia!{SCROLL}Aqui é o serviço de administração do{NEWLINE}Sistema de Armazenamento de Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#73",
+      "source_sha256": "93902d6d36f5eb4fa7b95bf5ac170c86014aab84777a9748382a5a8ca1dc8d03",
+      "text": "Boa tarde!{SCROLL}Aqui é o serviço de administração do{NEWLINE}Sistema de Armazenamento de Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#74",
+      "source_sha256": "c48968661b8cb8a8ab9b8def02ec3938c3d5b3168f4adeca7d863a1e3f83d808",
+      "text": "Boa noite!{SCROLL}Aqui é o serviço de administração do{NEWLINE}Sistema de Armazenamento de Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#75",
+      "source_sha256": "7ef0be6dc324eccd26585c595121b379606f5b231c7ec0eea54fc3f7dce9d234",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ah, {VAR:0103:0}! Que ar gostoso de{NEWLINE}manhã, hein?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#76",
+      "source_sha256": "7ee6c9cfcb2afe0df77e717ff7ef3475947c6c582d3f5ef52faa3671c001e1cb",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ah, {VAR:0103:0}! Que tempo bonito{NEWLINE}hoje, hein?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0631#77",
+      "source_sha256": "22e6ccbf78c20b75ed696dde978ce79ff5d139b9190261b0bd8077ea1abcb9d4",
+      "text": "Aqui é {VAR:0103:1}...{SCROLL}Ah, {VAR:0103:0}! Que lua bonita, hein?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 545,
+  "source_bank_sha256": "a8e0bcde10a527816d70441577b2cb21f06e511b0287f281b6617ef2476707db",
+  "strings": [
+    {
+      "ref": "a027/0545#0",
+      "source_sha256": "a261b21819b4f95a718dbeb5608a539c1f491de512a3c3bebd1f7cfdb42673e3",
+      "text": "E aí, tudo certo? Tempos atrás, quando{NEWLINE}eu treinava artes marciais, um{CLEAR}Treinador Psíquico me deu uma surra.{SCROLL}Desde então, decidi treinar muito para{NEWLINE}vencer os Psíquicos. Quer me enfrentar{CLEAR}com tudo para testar a minha força?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#1",
+      "source_sha256": "ea202fdea55b16096ff01117fff511d2d771f39bbbe634415268e47b90af6d30",
+      "text": "Hitmonlee: Hit-mon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#2",
+      "source_sha256": "cac4aa32b44f0f84f98dce8895bf48ae103ef777373189efe6d128593e64df13",
+      "text": "Crystal: Você veio mesmo ver as{NEWLINE}crianças do orfanato! Muito obrigada!{CLEAR}Deixaria elas brincarem um pouco com os{CLEAR}seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#3",
+      "source_sha256": "df4e8a3fb6a4723304786a0efb578091a9e44ba8c261c004807e51d659361543",
+      "text": "Crystal: Não pode...? Que pena mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#4",
+      "source_sha256": "56e19c60fe728f77ff86019b83955edf9010f9391184a2144f04014093897067",
+      "text": "Crystal: Que maravilha! Vou chamar{NEWLINE}as crianças.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#5",
+      "source_sha256": "8b937819e986f94b4e35bd3ed00b6065934e6be8a5ad206db64d8e1feb586d95",
+      "text": "Crystal: Pessoal! Hoje um Treinador{NEWLINE}veio visitar o orfanato. Quem quiser{CLEAR}brincar com os Pokémon, venha cá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#6",
+      "source_sha256": "f1ba2bc62fbb9bdde5b0a604aa61f699d29780d4fb76494d5349d7c411df10aa",
+      "text": "Uau, desta vez veio um{NEWLINE}irmãozão Treinador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#7",
+      "source_sha256": "e0162b4c3ce82bbec94392ae6d9a4bc5f5c99e6f5f4bd3863fdc18d50f865127",
+      "text": "Uau, desta vez veio uma{NEWLINE}irmãzona Treinadora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#8",
+      "source_sha256": "f9f2062a374239807663f38b74c11b27f843859e5aa23c8d1db7e5e64684d024",
+      "text": "Mostra logo os seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#9",
+      "source_sha256": "13858bede4c76ae866dd1e07bc205686ad9a17175a7ecd1cdb9fc83cb2d4eb5c",
+      "text": "Hã? Trouxe um Pokémon raro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#10",
+      "source_sha256": "2ea0a874e68a113da4a98b5b15c1a857069eb71e973bd2b43f411d9c4cdad6a7",
+      "text": "Crystal: As crianças estão muito{NEWLINE}curiosas, então apresente os seus{CLEAR}Pokémon a elas, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#11",
+      "source_sha256": "c0d9d0d0c17ff69fac3c43aa3d93f0b5992e4250fbf0d270cd8e97c4c0220795",
+      "text": "{VAR:0103:0}: Aham. Oi, pessoal. Deixem eu{NEWLINE}apresentar o meu parceiro, {VAR:0100:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#12",
+      "source_sha256": "a312609b4182d656ff843089489154e63b24a3e8d90059837e73f308df0be669",
+      "text": "Quanta história, mas é só {VAR:0100:1},{NEWLINE}bem comum. Outro dia, ao norte de{CLEAR}Cherrygrove, eu vi um Slugma! Eles só{CLEAR}aparecem na Caverna Escura!{SCROLL}Em raridade, o Slugma que eu vi ganha{NEWLINE}de longe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#13",
+      "source_sha256": "1ba4e7e5d49db999bcb7932d9fedaac3eccb4eca58d050ca6816e74c6388804e",
+      "text": "Pare de inventar! Até parece que um{NEWLINE}Slugma viria até Cherrygrove.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#14",
+      "source_sha256": "0c6a3ffad7dc504ed46e441efe946cb65ba3e907bc768ec1ff54c5419b2bb9ca",
+      "text": "Quanta história, mas é só um Slugma{NEWLINE}comum. Outro dia, ao norte de{CLEAR}Cherrygrove, eu vi um monte de Slugma!{SCROLL}Isso não é um Pokémon raro{NEWLINE}coisa nenhuma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#15",
+      "source_sha256": "fa72ee9bb9875014688c333316c2d635bcf198dec898ae4c06994746f0532930",
+      "text": "Não estou inventando!{SCROLL}Se não acredita, vou pegar um Slugma{NEWLINE}agora mesmo e mostrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#16",
+      "source_sha256": "66c6e76a09c23b27af8c7a1111bfdfd31601b1cf4a5f9b2957ea302620dbd000",
+      "text": "Ai, francamente. Sair correndo assim,{NEWLINE}do nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#17",
+      "source_sha256": "0d20b1d5009bd217ca4f53f1879bc98706e2d3f2176e7d84e55aeebf9b73f479",
+      "text": "Crystal, se o Rhett for mesmo à{NEWLINE}Caverna Escura, vai ser perigoso{CLEAR}demais. Pode ir atrás dele e trazê-lo{CLEAR}de volta, por favor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#18",
+      "source_sha256": "42d3f7d5133700a876dcd43ed6a96651adc8049fbcff999b7833275bf452e7af",
+      "text": "Crystal: Sim, Diretora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#19",
+      "source_sha256": "abe62a3b4e7255e8130e029a17432348a7bd8c64872b40a52255b3dbd2dee2dc",
+      "text": "Crystal: Desculpe interromper a sua{NEWLINE}apresentação! Mas não posso deixar o{CLEAR}Rhett sozinho, então vou ter que sair{CLEAR}um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#20",
+      "source_sha256": "f6c5c3fe624b0a34ca60106deafd0bee57653c73a057d4d7aba818053e1acc1d",
+      "text": "Uau, é {VAR:0100:1}! É a primeira vez{NEWLINE}que vejo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#21",
+      "source_sha256": "c57ee9a7ab8dbf097e512028a04054a7664e7a7e40e8e0425504b9b603c14451",
+      "text": "Irmãozão, conta uma história sua{NEWLINE}com {VAR:0100:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#22",
+      "source_sha256": "7ba5928e07120a9f46d56b1ad17cdeb28cb374a6377cd0d834269485d02f531a",
+      "text": "{VAR:0103:0}: É uma longa história. Acho que{NEWLINE}conheci {VAR:0100:1} quando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#23",
+      "source_sha256": "eb88a014356421927e2501d4c2ee3c46165e823605a452b4d42b3ea772145e3b",
+      "text": "Irmãzona, conta uma história sua{NEWLINE}com {VAR:0100:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#24",
+      "source_sha256": "3ae1e9ecb045a4b2bdab480acb2a1db8f32d7da905878ec1b95c2d9edd141425",
+      "text": "Prof. Elm: Que bom que chegou, {VAR:0103:0}.{NEWLINE}Conversei com a Crystal. Ela é mesmo{CLEAR}uma Treinadora esforçada e habilidosa.{SCROLL}Prof. Elm: Tenho certeza de que posso{NEWLINE}confiar a ela um Pokémon e uma Pokédex.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#25",
+      "source_sha256": "95a94a227cc6cb6b6d7d67716149fe68b088755166a2d1ce1d9259732f93754f",
+      "text": "Prof. Elm: Crystal, siga a sua jornada e{NEWLINE}não se preocupe. Vou financiar o{CLEAR}orfanato para ajudar. Pense nisso como{CLEAR}a sua verba de pesquisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#26",
+      "source_sha256": "98baf6b5dc57e8685715a917680d98e8ebf96b921a167b06af302df6d31c7905",
+      "text": "Crystal: Obrigada, Professor! Vou{NEWLINE}completar a Pokédex o máximo que puder{CLEAR}e fazer a minha parte na sua pesquisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#27",
+      "source_sha256": "26ffab511357b462d3bce7b9d137d6666e9fbc709da4c45e04a0925beb06c95a",
+      "text": "Prof. Elm: Boa viagem para você e para a{NEWLINE}Chikorita. Se acontecer algo, me ligue a{CLEAR}qualquer hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#28",
+      "source_sha256": "af3e0ab5bf3175711d8ba3879ca0ad3c28a9bd82b5dd87c4cbf19f00012e88fc",
+      "text": "Crystal: Pode deixar, Professor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#29",
+      "source_sha256": "29f4d3207e098029b2ff1f901c38348d000e42d5350c1ad2d946929b627d3a96",
+      "text": "Prof. Elm: {VAR:0103:0}, graças a você,{NEWLINE}conheci uma Treinadora excelente como a{CLEAR}Crystal. Muito obrigado. Volte à Cidade{CLEAR}de New Bark quando tiver tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#30",
+      "source_sha256": "a4ca2e84a2436fa321f01f6be27084aa5af065e8f39f3a4359a115a76f4b9168",
+      "text": "Crystal: {VAR:0103:0}, obrigada por me{NEWLINE}recomendar. Agora posso sair em{CLEAR}jornada, e o orfanato também tem o{CLEAR}apoio do Professor Elm.{SCROLL}Vou seguir o seu exemplo e continuar me{NEWLINE}aprimorando na viagem, até ser uma{CLEAR}ótima Treinadora. Espero que continue{CLEAR}me mostrando o caminho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#31",
+      "source_sha256": "1146b5c85e2dce5e230370196c389f358a81f471f6a261f6a553a95464bde7e3",
+      "text": "Crystal: Veio ver as crianças de novo?{NEWLINE}Todas admiram tanto você. Se pudesse{CLEAR}brincar mais um pouco com elas, ficariam{CLEAR}tão felizes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#32",
+      "source_sha256": "3734e16ff90bbb6ab961b5e2b8c7c99c0d8e11d4601b0451cd07d3dcee6f3b57",
+      "text": "O meu treino nunca para. Venha me{NEWLINE}procurar quando quiser batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#33",
+      "source_sha256": "747468fad7160c7c81470b4f0ee2d1b0822ae549cb01c2e7c750ec005142702c",
+      "text": "Você prefere Batalha Individual ou{NEWLINE}em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#34",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#35",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#36",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#37",
+      "source_sha256": "c8b868b5cf7c4a2f7c5b4dff7b1b0e202ebd529778364fdb2cd14c35cf8e05e0",
+      "text": "Você só tem um Pokémon aí. Não posso{NEWLINE}atacar em bando assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#38",
+      "source_sha256": "73a7552b4530eaf6fa683cd0b698e1dfb4defbe6228cf8261bb8b6df12e4e92d",
+      "text": "Hiá! Vamos dar tudo o que temos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#39",
+      "source_sha256": "930eed94638ee99346174727ecefa14edc74edd2b4de4f352cd6561d34dc24f0",
+      "text": "Você é incrível! Mais forte até do que{NEWLINE}aquele cara dos poderes psíquicos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#40",
+      "source_sha256": "0ac2bee2884dbfe99d3bb613edddb21e7e49653c24386d43312a927148e9e0c6",
+      "text": "Sempre quis criar uma coreografia para{NEWLINE}a minha Bellossom. Mas ela nunca{CLEAR}dançou, então é difícil conseguir o{CLEAR}efeito que quero.{SCROLL}Se ao menos eu tivesse uma MT de um{NEWLINE}golpe de dança para ensinar a ela, só{CLEAR}para começar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#41",
+      "source_sha256": "fce79e15696223c417252785f0435ed48be2477b8ca328838ec7c29d1e0dffee",
+      "text": "Dar a ela a MT de Dança da Espada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#42",
+      "source_sha256": "6590bf758e26e56dd632f7c20d0987a669b2f8df280ac1bd621e56270c2f8d5b",
+      "text": "Você está me dando a MT de Dança da{NEWLINE}Espada?! Minha nossa, algo tão{CLEAR}valioso... Eu... não posso aceitar a sua{CLEAR}Dança da Espada de graça!{SCROLL}Em troca, posso ensinar aos seus{NEWLINE}Pokémon um golpe da minha{CLEAR}Bellossom, Síntese. Venha me ver{CLEAR}quando quiser aprender.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#43",
+      "source_sha256": "249a1ff8b479e98002a355678ea7e0ac44a8290508494f04c0d6d2f2b40a1d4b",
+      "text": "Graças à sua MT de Dança da Espada,{NEWLINE}a minha Bellossom dança com muito{CLEAR}mais leveza.{SCROLL}Como agradecimento, posso ensinar{NEWLINE}Síntese ao seu Pokémon. Quer{CLEAR}aprender agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#44",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#45",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#46",
+      "source_sha256": "5ce1dc3ececb3661e38906a382e427581e2b62d4901b7663562c536c0b2fdd03",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Síntese.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#47",
+      "source_sha256": "62d9f9843bf1db51ff27bc16dcb370eff05190ee54fe4e8f3489049253c7a1d0",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#48",
+      "source_sha256": "178272c9ccf1831b8130ad8f37b8c2e7078d8f6a1abc86b4eac1c6cc33840c50",
+      "text": "{VAR:0100:0} já sabe Síntese!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#49",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#50",
+      "source_sha256": "18929cb3041ce60999220e5564bf3f67b28903031a5724212f2159cb1f7c3f5b",
+      "text": "{VAR:0101:0} aprendeu Síntese!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#51",
+      "source_sha256": "5be7603de5d1979a1a32e0d7e28d86f0df3221f8501b08dbb65d3430bba5b227",
+      "text": "Pronto, {VAR:0100:0} aprendeu Síntese.{NEWLINE}Ela recupera os PS do Pokémon e, com{CLEAR}sol, o efeito dobra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#52",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#53",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#54",
+      "source_sha256": "e43b9b29f6b4485ab9564fd9dce255b077304e1c9c1c170d07bf548bf12f42a7",
+      "text": "{VAR:0101:0} quer{NEWLINE}aprender Síntese...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Síntese? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#55",
+      "source_sha256": "fea1353e34af2eb646a16620bbbd08e7872d1c7b17343185f762987b685dfcef",
+      "text": "Desistir de ensinar Síntese? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#56",
+      "source_sha256": "f7bc7e0d46a7326c3d4d945e2896680b41ccf8635d0cc98001bd48e732df281f",
+      "text": "Bellossom: Beeee-los!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#57",
+      "source_sha256": "55c22e90893af383eef6eefc1c478a39dcc8b6c1f6b664ddab1287dd6d11a74a",
+      "text": "Outro dia, vi um Slugma na entrada{NEWLINE}norte de Cherrygrove! Só dá para achar{CLEAR}esses na Caverna Escura. É um Pokémon{CLEAR}enorme, ENORME, de altíssima classe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#58",
+      "source_sha256": "8ed063ab5c597367cc4687b0c07d17a7c745eb657f8aa33ba292b54d8a05c11b",
+      "text": "Irmãozão, você é o Campeão da Liga?!{NEWLINE}Então os seus Pokémon devem ser bem{CLEAR}mais raros que um Slugma. Quando puder,{CLEAR}traz mais para a gente ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#59",
+      "source_sha256": "07388df94fe78460073dfd2013f8bb28cb3557d781e1373c59d7b1faa001424a",
+      "text": "Irmãzona, você é a Campeã da Liga?!{NEWLINE}Então os seus Pokémon devem ser bem{CLEAR}mais raros que um Slugma. Quando puder,{CLEAR}traz mais para a gente ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#60",
+      "source_sha256": "78a609f83adb4708d7e4b88f4125ec1685ad5437461ace1421fa72944d314c50",
+      "text": "O Rhett adora fugir para fora do{NEWLINE}orfanato. Depois ele volta e conta um{CLEAR}monte de histórias esquisitas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#61",
+      "source_sha256": "26b5bf4b8c21ef361702ad1299ec6d28728dd6571ee4567e0a1d1163401cb73b",
+      "text": "Diretora, conta mais histórias{NEWLINE}de Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#62",
+      "source_sha256": "711b943bd1c4b1fae392ac9d66e25907b673ae086eb529261b86057e6a223378",
+      "text": "Aham. Hoje já contei 3 histórias de{NEWLINE}Pokémon para você. Deixe-me descansar{CLEAR}um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#63",
+      "source_sha256": "9b1674df8ea825cab0d3b87f6b0e82428e73880060c79febda67aeaba5cd3c63",
+      "text": "Este orfanato foi fundado com dinheiro{NEWLINE}da Liga Pokémon, e eu sou a diretora.{SCROLL}A verba da Liga basta para criar estas{NEWLINE}crianças. Mas a Crystal, que amor de{CLEAR}moça, está sempre inventando um jeito{CLEAR}de ganhar dinheiro para o orfanato,{CLEAR}para elas terem uma vida melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#64",
+      "source_sha256": "492b46da6dc3b32a93435a9bfe877ee783663d7f3ef91b0c8a560c957aae5cc9",
+      "text": "Quando a Equipe Rocket veio a{NEWLINE}Cherrygrove, o pai do Rhett perdeu a{CLEAR}vida salvando a Crystal. Desde{CLEAR}então, ela se importa muito com as{CLEAR}crianças daqui.{SCROLL}Ela sempre quis viajar por Johto e{NEWLINE}treinar. Mas se preocupava demais com o{CLEAR}orfanato para sair.{SCROLL}Graças a você e ao Professor Elm, ela{NEWLINE}enfim pode deixar o orfanato um pouco{CLEAR}de lado e seguir o próprio sonho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#65",
+      "source_sha256": "1c61d12c66b3722935679eab49ad2fb859edfafbd989649a9359e9a853ac85ea",
+      "text": "Você teve a gentileza de visitar as{NEWLINE}crianças, e aí o Rhett sai aprontando{CLEAR}por aí. Sinto muito mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#66",
+      "source_sha256": "d45becd2ce3b1f7a22e18bb00bb803aa122d75b7cf7547cb051458f293ad31ba",
+      "text": "O Rhett vive inventando coisas. Não{NEWLINE}acredito que ele viu um Slugma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#67",
+      "source_sha256": "4ca199188710820341ee1ad6cf0276570c47def0a736d49d81c0c601ee3d8d91",
+      "text": "Quando a Crystal voltar da jornada, vou{NEWLINE}fazer ela me contar todas as histórias{CLEAR}da viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#68",
+      "source_sha256": "57cacfa90d7f8d125749f65c3398d21ae61f325fa00bbb919a9d08fbd01513cb",
+      "text": "Crystal: Desculpe todo o trabalho que{NEWLINE}as crianças deram. Vou ter uma boa{CLEAR}conversa com elas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#69",
+      "source_sha256": "a6ae5227ff53f371c41344fb057e091b6f4f5302d7fa10774737d958215c82db",
+      "text": "Chikorita: Chiii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#70",
+      "source_sha256": "086306454a29d3408e5c432fc0b70892a2491f22ca9143e46c9e71d508360888",
+      "text": "A força que você mostrou me fez ver{NEWLINE}que dá para vencer os Psíquicos. Para{CLEAR}agradecer a inspiração, aceite isto,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#71",
+      "source_sha256": "42719763d4d673d489db3fc792f9637155aff729af3552c762513ca97e9110ad",
+      "text": "Faça o seu Pokémon segurar isto{NEWLINE}enquanto treina. A Defesa dele vai{CLEAR}crescer mais rápido que o normal. É uma{CLEAR}ferramenta de treino muito útil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#72",
+      "source_sha256": "6f13b83af13edfb56b6a1cb29fd4ee0e81bc904840897b2da2ba9ee965b5d6c0",
+      "text": "E aí, garota. Tempos atrás, quando eu{NEWLINE}praticava escalada, topei com um{CLEAR}Treinador que usava poderes psíquicos.{CLEAR}Eu o desafiei e levei uma surra.{SCROLL}Desde então, decidi treinar muito para{NEWLINE}vencê-lo. Quer me enfrentar numa{CLEAR}batalha com tudo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#73",
+      "source_sha256": "d0a9f98ffdf4d909456a70e41ec56475cf9923235d0282fc1799091afeb36719",
+      "text": "Crystal: {VAR:0103:0}, graças a você, pude{NEWLINE}sair em jornada e virar Treinadora Ás.{CLEAR}Muito obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#74",
+      "source_sha256": "bec621595bdd712867028f02d71df455232722a5d87c92068fccfb9f5befe30f",
+      "text": "Crystal: Soube que a Liga Prateada vai{NEWLINE}começar logo. Vou me preparar e depois{CLEAR}sigo para o local.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#75",
+      "source_sha256": "f92b6feab13c69db478b22b2d2eb0833a95e29341b82394079e15a120670958a",
+      "text": "A Crystal saiu. Quando será que{NEWLINE}ela volta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#76",
+      "source_sha256": "29e59684908409de018f691f18690de31f8dc3212a30b0a4754f2882eb358657",
+      "text": "As histórias de viagem da Crystal são{NEWLINE}demais! Quando eu crescer, vou sair em{CLEAR}jornada igual a ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#77",
+      "source_sha256": "d527bca2f5846fe0ae8d5819822a46c9707c0679cc391f81101612743e44eefe",
+      "text": "Megaree: Meee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#78",
+      "source_sha256": "eab8689fa65581a6d4b53c42af9ee9ec4729d527a0b6a4234858b33d9006c245",
+      "text": "A Crystal voltou da jornada mais madura{NEWLINE}e serena do que nunca. Agora as{CLEAR}crianças daqui a admiram e se esforçam{CLEAR}para ser como ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#79",
+      "source_sha256": "bc718d2061b820c44072bb144f647ff838910b1b27207d2fa8a5db8e150a596e",
+      "text": "Crystal: Oh, {VAR:0103:0}! Soube que você{NEWLINE}tem estado sem tempo para nada. O que{CLEAR}traz você ao orfanato?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#80",
+      "source_sha256": "b9fc3d7b488f9f8c4ca336b2dea854cc005df2db1b10617d45c13e491c003be2",
+      "text": "{VAR:0103:0}: Bom, parece que as bestas{NEWLINE}lendárias foram vistas perto de{CLEAR}Cherrygrove. Vim conferir antes que a{CLEAR}Equipe Rocket as pegue.{SCROLL}Notou algo estranho por{NEWLINE}aqui ultimamente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#81",
+      "source_sha256": "82962cf513596e4fe783a6683e72c42788f8023d113ec8f9000c901a361a950d",
+      "text": "Crystal: Agora que você falou, as marés{NEWLINE}a oeste da cidade andam muito{CLEAR}esquisitas. E o vento do mar mudou do{CLEAR}oeste de sempre para o norte, o que{CLEAR}quase nunca acontece.{SCROLL}Se isso não for natural, podem ser as{NEWLINE}bestas lendárias.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#82",
+      "source_sha256": "123de85d7e0ca17cc7b11caa047e0c5c3b505710f9e8909fc70b06a04e64c340",
+      "text": "{VAR:0103:0}: O mar e o vento a oeste...{NEWLINE}Será o Suicune?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#83",
+      "source_sha256": "57bcc7e0f20c9578c762cd899a92278143ed46cda620254ecead44ac97dcda5e",
+      "text": "Crystal: Pelos tipos das bestas, só{NEWLINE}pode ser o Suicune. Estou livre agora,{CLEAR}então que tal eu ajudar a procurar o{CLEAR}Suicune por aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#84",
+      "source_sha256": "91193abb8bf83993c8e24f12a85bd6e476c91954d6f3452492d1b6dadb2eb80b",
+      "text": "{VAR:0103:0}: Claro. Com a sua ajuda, vai{NEWLINE}ser duas vezes mais fácil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#85",
+      "source_sha256": "292d985056981ad7079c1806a740f1919b6fe12b703cc3a0eaf6ce4ed1f45498",
+      "text": "Crystal: Certo, vamos agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#86",
+      "source_sha256": "019b34f5a875e792aaf012dcc42b1b2bf0f460132c09d51d5fd55e66c794947b",
+      "text": "Crystal: Nunca pensei que o Suicune me{NEWLINE}escolheria para treiná-lo. Que honra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#87",
+      "source_sha256": "37ad322765b957b462607b6908bb0248ca32961511b4cbfd490dd90da15cc553",
+      "text": "Crystal: Ultimamente tenho ajudado o{NEWLINE}Professor Elm a organizar os dados dos{CLEAR}Pokémon e quase não treinei batalha.{CLEAR}Desse jeito vou enferrujar!{SCROLL}Se tiver tempo agora, pode batalhar{NEWLINE}comigo para me ajudar a treinar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#88",
+      "source_sha256": "1eb1a1e27a044835b15eebd5dd82ec59931aedd1dc28ecc83a04eaa33ee91f28",
+      "text": "Crystal: Ótimo! Individual ou em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#89",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#90",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#91",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#92",
+      "source_sha256": "ba3d86974321ce52d10b382fbff04d04dde9dde88f4119e1f8986e968538c236",
+      "text": "Crystal: Vou levar este treino a sério.{NEWLINE}Então nem pense em pegar leve comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#93",
+      "source_sha256": "31e71b2a41133d9afbc8cdf362efd529d5743fda4cd1ae1ab692139cfe62f71f",
+      "text": "Crystal: Pelo visto, ainda tenho muito o{NEWLINE}que aprender. Obrigada pela lição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#94",
+      "source_sha256": "0c16ee6fe5bcc0b8389dbc536f32366890f3c533bf43d6fa04a952e97a6083fc",
+      "text": "Crystal: Você não tem Pokémon{NEWLINE}suficientes para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#95",
+      "source_sha256": "33aa1877ce0d015c1da841b6474203600bc53d6dfdd89be26261c07f97a9cc53",
+      "text": "Crystal: {VAR:0103:0}, você veio!{NEWLINE}Ultimamente, quando organizo os dados{CLEAR}para o Professor Elm, não consigo me{CLEAR}concentrar. Talvez... seja porque fico{CLEAR}pensando em você.{SCROLL}Estou tão feliz de ver você agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#96",
+      "source_sha256": "b1c945c960aff52ea4c984e2690bca8026bf07f79e5593360ae8a062ec20b7eb",
+      "text": "Vamos dar uma volta juntos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#97",
+      "source_sha256": "d4ea825677f90bec91da6d25ca2b1444afed821d5fce154715ae1dc1a4d13fb2",
+      "text": "Quero batalhar com você",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#98",
+      "source_sha256": "f12cd76253b321fe10b63155a7c6eb3f178193237fdf4430203e25057f980b58",
+      "text": "Tenho coisas a fazer. Até mais",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#99",
+      "source_sha256": "ce8b2d6945dc408861d9d58b225c3138595c56b32d12022410fa61ac4c3e5b9f",
+      "text": "Crystal: Tá bom, vá cuidar das suas{NEWLINE}coisas. Vou estar bem aqui{CLEAR}esperando você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0545#100",
+      "source_sha256": "2a480e8f6dab5f0da0cfd4f741f4b307fe73ac92594dbcbee907677615d6ffd0",
+      "text": "{VAR:0103:0}: Crystal, você está sempre{NEWLINE}ocupada, sem sair de Cherrygrove. Não{CLEAR}fica meio entediada? Que tal a gente{CLEAR}sair para dar uma volta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

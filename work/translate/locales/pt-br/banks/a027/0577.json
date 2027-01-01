@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 577,
+  "source_bank_sha256": "8c8b7b310ac2335b911dbedcb349f360c3a330c348edcfdd01fae38275c01572",
+  "strings": [
+    {
+      "ref": "a027/0577#0",
+      "source_sha256": "72b6ff31df9b56938d12a7834b16b02702d63eea6493f2faad5c6a980316496a",
+      "text": "Norman: Não o defenda, querida. Hoje{NEWLINE}esse menino vai levar 20 cintadas, custe{CLEAR}o que custar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#1",
+      "source_sha256": "f36ff3c2f649c057102a204d78661e8802cf52cb9069878e7a361aa7fe83acc2",
+      "text": "Você já deu 3 cintadas nele. É castigo{NEWLINE}suficiente, querido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#2",
+      "source_sha256": "dd55413180eae97d9d005dff0fdb4579ab4d6f0400f5edff6b6daee87aef306e",
+      "text": "Prof. Birch: Ora, Norman. As duas{NEWLINE}crianças só voltaram bem porque o{CLEAR}Ruby segurou aquele Salamence{CLEAR}arriscando a vida. Por que ainda está{CLEAR}culpando o menino?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#3",
+      "source_sha256": "4bb77329468643d8f7b0dd2730d6ed08350bef0b11d6ef9678935fd711ee5b31",
+      "text": "Sapphire: É isso mesmo, tio{NEWLINE}Norman! O Ruby foi tão corajoso{CLEAR}contra o Salamence. Até se{CLEAR}machucou para me proteger.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#4",
+      "source_sha256": "4a34753acb34a37c4c0e6ddf1c0bd946399c2fd2ec3d4f06ece981ad69dbeb8f",
+      "text": "Norman: Se o Ruby não tivesse levado{NEWLINE}a Sapphire para brincar no mato alto,{CLEAR}eles nem teriam corrido perigo!{CLEAR}Então, mesmo que tivesse morrido{CLEAR}para salvá-la, não teria feito mais do{CLEAR}que a obrigação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#5",
+      "source_sha256": "800bdf83228264bf29d9c7519eff76b51354228cfa5cc558e68365a2f75b8dbf",
+      "text": "Ruby: Eu errei... Pai, eu errei mesmo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#6",
+      "source_sha256": "dcb8ec1cd6e5404b78d865ce3930d3e1141bf705869c6eac5c02974dea862e16",
+      "text": "Norman: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#7",
+      "source_sha256": "428997053d75e3ac55ab44d84dd4afc05726472acc0de6961af4a5e49893919b",
+      "text": "Prof. Birch: Ai, ai... Olhe, Norman, o{NEWLINE}meu trem já vai sair. Em vez de ficar{CLEAR}bravo com o Ruby, por que não me leva{CLEAR}até a estação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#8",
+      "source_sha256": "91db178114768a3359134c2ffcf2c5dba8496514af28b0422eb0b84dfaa5daae",
+      "text": "Norman: Tá bom. Vamos primeiro{NEWLINE}à estação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#9",
+      "source_sha256": "d8ca57c3df777b52719cffa7e9ca65680f9cf66e31db31e4a4fd19c0b33e5524",
+      "text": "Prof. Birch: E aí, Norman, não{NEWLINE}quer se mudar para Littleroot e{CLEAR}ser meu vizinho?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#10",
+      "source_sha256": "0ab785c91f1f4b42d2e1cfefc1ef86d8a3b15b4baf1c9f34b2a445a9f2b03fd1",
+      "text": "Norman: Hmm... Mudar para a região de{NEWLINE}Hoenn deve ajudar a minha carreira de{CLEAR}Treinador. Em Kanto e Johto, Treinador{CLEAR}talentoso é o que não falta. Mesmo com{CLEAR}a minha qualificação de Treinador Ás, mal{CLEAR}teria chance de virar Líder de Ginásio,{CLEAR}muito menos de entrar na Elite dos{CLEAR}Quatro. Mas mudar de casa não é pouca{CLEAR}coisa. Acho que vou esperar o meu{CLEAR}menino crescer mais um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#11",
+      "source_sha256": "fa704e7d2a14dfec247a78b8dec52a4616ce39967d8ac9b32310117fd85ac4b9",
+      "text": "Prof. Birch: Então, quando se decidir,{NEWLINE}conte primeiro para mim! Vou achar para{CLEAR}você a melhor casa de Littleroot!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#12",
+      "source_sha256": "ea310c51e85b6c962fbcfb68412fa36d2d14ab3e9b4efb691038047a16965a7e",
+      "text": "Norman: Ha-ha, vou contar com você{NEWLINE}quando chegar a hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#13",
+      "source_sha256": "a776adc678748a94b5f023765ee39dd55f658f3784c7a6f002b35c80ce75d269",
+      "text": "Prof. Birch: Bom, está quase na hora{NEWLINE}do trem. Tenho que pegar a minha filha{CLEAR}e correr.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#14",
+      "source_sha256": "5e54d891543f3fc8c25dc6f8c57f0f27d9476ad261e22028cb3438aa7c84e3b0",
+      "text": "Prof. Birch: Hã? Aonde foram a Sapphire{NEWLINE}e o Ruby? Estavam aqui agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#15",
+      "source_sha256": "46e9cf3eb594afc28fffee0fc399d0db6d61827675f11fdb8903e7310b6e6563",
+      "text": "Norman: Falei para o Ruby fazer a{NEWLINE}Sapphire se divertir. Deve estar{CLEAR}brincando com ela em algum lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#16",
+      "source_sha256": "2c988fd82934e1ba1b890d50ef5a7233c2ab795e33a6f7baef5d618e802e77ef",
+      "text": "Norman: Oh, se não é {VAR:0103:0}, número{NEWLINE}um da Liga! Nunca esperei tal honra na{CLEAR}minha humilde casa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#17",
+      "source_sha256": "02c69c3da63348371adce5b7e6b963c7774e10f17ada9554d59cdbd76191ba87",
+      "text": "Prof. Birch: Ei, ei, ei! Não é {VAR:0103:0},{NEWLINE}que me salvou uma vez na Rota 12?{SCROLL}Prof. Birch: Há quanto tempo! E ainda{NEWLINE}ganhou o título de Campeão da Liga.{CLEAR}Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#18",
+      "source_sha256": "583c6787c9547b1853d8a80e8c88360e8ed2c80ccd158c75c663edaad38f7d17",
+      "text": "Norman: Oh? Você já conhecia {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#19",
+      "source_sha256": "6e9aa0514fcbebf68a20f26e458ed1f915febd1fd7f375930f6db85f75431c59",
+      "text": "Prof. Birch: Ha-ha, aposto que por essa{NEWLINE}você não esperava!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#20",
+      "source_sha256": "ef93b63720d92f1a766665d49c32a69693632d24953701d0cbddf9696e2a4922",
+      "text": "Norman: Puxa, perdão. A gente se{NEWLINE}empolgou na conversa. Entre e{CLEAR}sente-se, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#21",
+      "source_sha256": "c21acfb62316afbe0292c853a193580cfede7c53724a7829526c10a947e43b66",
+      "text": "Prof. Birch: Oh-ho, então é {VAR:0103:0}, o{NEWLINE}herói que ganhou o título de Campeão da{CLEAR}Liga tão jovem e derrotou o chefe da{CLEAR}Equipe Rocket? Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#22",
+      "source_sha256": "707b1de0745994907ce23ed5eb54c827d2984d9a249a79aaa5d49e8e42fd4dad",
+      "text": "Norman: Claro. Número um da Liga,{NEWLINE}{VAR:0103:0} é o exemplo e o orgulho de{CLEAR}todos os Treinadores de Kanto e Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#23",
+      "source_sha256": "66cdbdf89405f6e1f2c09b3cdaf474bfdc1fdd1c7af878ef4752238165b25538",
+      "text": "Prof. Birch: Ha-ha, é raro ver você{NEWLINE}admirar tanto alguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#24",
+      "source_sha256": "edee487bdef7ba4f48cf1f7e862262f432da113cf277093c6a4e82f356b8a72c",
+      "text": "{VAR:0103:0}: Quanta gentileza, Sr. Norman.{NEWLINE}Só estou de passagem por Goldenrod,{CLEAR}dando uma olhada. Por favor, continuem{CLEAR}o que estavam fazendo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#25",
+      "source_sha256": "b7f9761f55414bac48da9d210595e2f1e8bc8ab2dc5025fb70992f0eef28175e",
+      "text": "Norman: Não estamos fazendo nada de{NEWLINE}mais. O meu amigo Birch está de visita, e{CLEAR}eu o estou recebendo. Não quer se{CLEAR}sentar um pouco conosco?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#26",
+      "source_sha256": "57738e6ed35ecff56a03410c3dd6169f6046ef9e22bf97961902b51ebf2b0c25",
+      "text": "{VAR:0103:0}: Obrigado pelo convite,{NEWLINE}Sr. Norman, mas acabei de chegar a{CLEAR}Goldenrod e quero ver muitos lugares.{CLEAR}Não vou incomodar mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#27",
+      "source_sha256": "8989b0ef9958adfac99a55c46a947710005065851d72e24419c203a9dce61d90",
+      "text": "Norman: Então não vamos prender você.{SCROLL}Norman: Se encontrar em Goldenrod um{NEWLINE}menininho de bandana vermelha, é o meu{CLEAR}filho, o Ruby. Pode dizer para ele{CLEAR}voltar logo para casa com a Sapphire? O{CLEAR}tio Birch precisa se arrumar para pegar{CLEAR}o trem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#28",
+      "source_sha256": "b496b1eb8311ef89d940a8ebe03b8d48215e879e5bae1c11c9bb0941b7372a36",
+      "text": "{VAR:0103:0}: Claro. Se eu o vir, dou{NEWLINE}o recado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#29",
+      "source_sha256": "aae2ee72209cf025680c2aa86dad36ebffd819aadd193e8fdb623acb0f5628a9",
+      "text": "Norman: Venha, Birch. Ajudo você a{NEWLINE}arrumar as malas, e depois também{CLEAR}vamos procurar o Ruby e a Sapphire{CLEAR}pela cidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#30",
+      "source_sha256": "2f74a6267084418f1b68a4df65b5a363c050f804866ce6660224d14f02d6e682",
+      "text": "Prof. Birch: Está bem. Que recepção{NEWLINE}atenciosa a sua.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#31",
+      "source_sha256": "a610b17d09a94e3da5ba496f053f79bd8007aa57ab024aafe0ed3856a306784c",
+      "text": "{VAR:0103:0}: Na verdade, é o seguinte.{NEWLINE}Desafiei a Whitney no Ginásio de{CLEAR}Goldenrod, mas ela quer uma Batalha em{CLEAR}Dupla de 2 contra 2 e me pediu para{CLEAR}convidar o senhor para ser o parceiro{CLEAR}dela. Tem tempo agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#32",
+      "source_sha256": "fb07e3073c815fc36b1bd626f51ed7cde7aa3aaf507acfeab58e00cbf5451ac6",
+      "text": "Norman: Sem problema. Será um enorme{NEWLINE}prazer batalhar com o Treinador mais{CLEAR}forte. É só que o meu grande amigo Birch{CLEAR}tem que pegar um trem com a filha, e o{CLEAR}meu filho Ruby sumiu por aí com ela, a{CLEAR}Sapphire. Precisamos achar as duas{CLEAR}crianças primeiro.{SCROLL}Norman: Se tiver tempo, pode nos ajudar{NEWLINE}a procurar? O Ruby usa uma bandana{CLEAR}vermelha que chama bastante a atenção,{CLEAR}então deve ser fácil de achar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#33",
+      "source_sha256": "ddf2e43c2ee2a772df635e6d38d43fc002e1379758d625e3dbbb9410bfcc7c67",
+      "text": "{VAR:0103:0}: Claro, ajudo a procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#34",
+      "source_sha256": "02736dd513c00da4cf91e367908ac9cc482ce8eec3a2a6b7be1fe6a459f3804e",
+      "text": "Norman: Desculpe o trabalho. Assim que{NEWLINE}eu ajudar o Birch com as malas, saio{CLEAR}para procurar nas ruas também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#35",
+      "source_sha256": "62818027b7bea3181f7a66eefd847737b5d514665c82b7c10e771ca3bbd2c332",
+      "text": "Norman: Venha, Birch, vamos arrumar as{NEWLINE}malas primeiro. Aí dá para ir direto para{CLEAR}a estação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#36",
+      "source_sha256": "8c20529d34d71b7db31a5f051c1297116ad8362d3731019367bce92f87c5817c",
+      "text": "{VAR:0103:0}: Sr. Norman, o Ruby foi mesmo{NEWLINE}muito corajoso quando protegeu a{CLEAR}Sapphire. Por favor, não o culpe mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#37",
+      "source_sha256": "02371d2339a08e07595fde44b285661f9b26bb829b7f42dcba56ff11b8e61731",
+      "text": "Ruby: Não fique bravo, pai. Prometo que{NEWLINE}não vai acontecer de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#38",
+      "source_sha256": "8e46c707548066b224b6d67cc0089eb3afdb20f6516b68b9f11ac71d9df58999",
+      "text": "Prof. Birch: Exato! E eu não posso{NEWLINE}perder o trem. Vamos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#39",
+      "source_sha256": "c289b2a40fdbb8c6dadb77d2a3654baada242575c9c2ee4b7c8d100f123b031c",
+      "text": "Norman: Ah, é.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#40",
+      "source_sha256": "711c951dc49df181df5baf6aa8d5e5190c622c4ea8a1bbf4499e662bff0da85f",
+      "text": "Norman: Quanto ao desafio do Ginásio de{NEWLINE}Goldenrod, não se preocupe. Assim que{CLEAR}deixar o Birch no trem, vou direto para{CLEAR}lá. A gente se vê no Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#41",
+      "source_sha256": "db83a3f1dcb1682db19db01d99132bce87710d3ce2ba5c661b8406e44e4c0e62",
+      "text": "Norman: Obrigado por salvar a{NEWLINE}Sapphire e o meu filho quando estavam{CLEAR}em perigo. Mas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#42",
+      "source_sha256": "f8e2ab3519e56b1ccafa347b7beafed015b8badda3d9430f590d259706936037",
+      "text": "Norman: Que alegria, {VAR:0103:0}. Fico muito{NEWLINE}feliz com a sua visita. Toparia uma{CLEAR}batalha Pokémon comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#43",
+      "source_sha256": "4ec6ef811f16b930e44f346fce831ad31a6b9fd9735a1b0064e8b4538d213b50",
+      "text": "Norman: Prefere individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#44",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#45",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#46",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#47",
+      "source_sha256": "3110d65d057ca9ab445c5f7f4b85f46a4d549468e473a93fa287192c8394a93f",
+      "text": "Norman: Uma Batalha em Dupla exige dois{NEWLINE}Pokémon. Com um só não dá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#48",
+      "source_sha256": "e87b3deef2d9fe65b2e1efc86253df56990c758241b277376a2ce94232f395a6",
+      "text": "Norman: É uma chance rara de aprender{NEWLINE}com o Campeão. Vou dar tudo de mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#49",
+      "source_sha256": "35e6e68fc9ed016ddc122a43760a056a1745b574ef20e6fbf506a54c9b3d22eb",
+      "text": "Norman: Quanto mais forte o oponente,{NEWLINE}melhor vejo onde ainda falho. Ainda{CLEAR}tenho muito que melhorar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#50",
+      "source_sha256": "67b1ab6060457e611c892406ef2961681ca7d86bc56d8df0f4a8d7342ec6032a",
+      "text": "Norman: O meu amigo Birch não vem{NEWLINE}sempre me visitar. Tenho que ser um{CLEAR}bom anfitrião.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#51",
+      "source_sha256": "53b40873f98f4f3f82091536731c5d3a35eaa794f2b9ecb1d94bc53adb37b816",
+      "text": "Convidar o Norman ao Ginásio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#52",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#53",
+      "source_sha256": "c72730c201ade14aaad93c04e52f6424bba4045c0311a87d521d773574bfae7f",
+      "text": "{VAR:0103:0}: Sr. Norman, tenho um favor a{NEWLINE}pedir. Desafiei a Whitney no Ginásio de{CLEAR}Goldenrod, mas ela quer uma Batalha em{CLEAR}Dupla de 2 contra 2 e me pediu para{CLEAR}convidar o senhor para ser o parceiro{CLEAR}dela. Tem tempo agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#54",
+      "source_sha256": "9a510c907e0a7088b1877b58f766fbdb29c6ca172738b8cfd063b24f53698e5b",
+      "text": "Norman: Batalhar com o Treinador mais{NEWLINE}forte? Eu não poderia querer mais. É{CLEAR}só que o meu grande amigo Birch tem{CLEAR}que pegar um trem com a filha, e o meu{CLEAR}filho Ruby sumiu por aí com ela, a{CLEAR}Sapphire. Precisamos achar as duas{CLEAR}crianças primeiro.{SCROLL}Norman: Se tiver tempo, pode nos ajudar{NEWLINE}a procurar? O Ruby usa uma bandana{CLEAR}vermelha que chama bastante a atenção,{CLEAR}então deve ser fácil de achar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#55",
+      "source_sha256": "cd1d1336156074b743217658691dc95f2cf12cf06e79394542d2580e754207ed",
+      "text": "Ruby: Ai, ai... Eu também nunca quis pôr{NEWLINE}ninguém em perigo. Preciso mudar o meu{CLEAR}jeito mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#56",
+      "source_sha256": "20979e2bc6c96076f933efb88b83a1832958e0d9c879e340948a345575a7d224",
+      "text": "Ruby: Ai, ai... O papai anda cada vez{NEWLINE}mais rígido comigo. Que vida dura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#57",
+      "source_sha256": "646aba3955ba424f1720c4c9a5b23f0a68182437df97ff077d73f3fa5e6c17e4",
+      "text": "Ruby: É impressão minha ou está ficando{NEWLINE}mais fácil conversar com o papai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#58",
+      "source_sha256": "4cee8156e64585c299286f5a127d3b6e3d905c3fb24172f4a199986ac7171273",
+      "text": "Ruby: Comparados às batalhas Pokémon,{NEWLINE}em que alguém pode se machucar, acho{CLEAR}os Super Concursos bem mais seguros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#59",
+      "source_sha256": "c699838e1af29963ad9112b81318e46232626e910a988df618013116acffa83c",
+      "text": "O meu marido sempre diz que sou mole{NEWLINE}demais com o Ruby. Mas pôr tanta{CLEAR}pressão numa criança, como ele faz, é{CLEAR}mesmo melhor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#60",
+      "source_sha256": "aa2111734ba6b0d5d671c0f4935661800cedd68cf9576d3b9a618f10aa8af1f1",
+      "text": "O meu marido e eu conhecemos o{NEWLINE}Professor Birch na nossa lua de mel,{CLEAR}na região de Hoenn. Lembro que, da{CLEAR}primeira vez que o vi, uns Pokémon{CLEAR}selvagens corriam atrás dele por{CLEAR}toda parte.{SCROLL}Parece que foi ontem. Mas, num{NEWLINE}piscar de olhos, os nossos filhos{CLEAR}cresceram tanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#61",
+      "source_sha256": "fc0b005e40b36b9d6b9042eb8b6346f02849488e9d42b5d30e42d37794367796",
+      "text": "Vigoroth: Viii-go!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#62",
+      "source_sha256": "71c7fedd2cd736f6ce0c2f3f0d11e4981707143cf18409c8de87ca79a50bbad0",
+      "text": "Prof. Birch: Eu sou pesquisador, e o{NEWLINE}Norman é Treinador. Mas as profissões{CLEAR}diferentes não nos impediram de virar{CLEAR}grandes amigos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#63",
+      "source_sha256": "4187e9567d3c9b093d5b208959f178430d5e114a71fe6c62635765585a6a0ff7",
+      "text": "Steven: {VAR:0103:0}, o Sr. Norman e eu{NEWLINE}somos velhos conhecidos, então vim a{CLEAR}Johto especialmente para vê-lo.{CLEAR}Pensando bem, faz muito tempo que{CLEAR}nós dois não nos encontramos. Que tal{CLEAR}uma batalha, para ver o quanto cada{CLEAR}um cresceu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#64",
+      "source_sha256": "c777015c526e7b9a2b1e80d4ce2cd626f37c50b59112d6ae323129162b781a0b",
+      "text": "Steven: Certo. Então continue o que{NEWLINE}estava fazendo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#65",
+      "source_sha256": "dd162bca70c8791186fba036fdb096f1c9df66a233097a50153faf2cf9f89717",
+      "text": "Steven: Prefere individual ou em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#66",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#67",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#68",
+      "source_sha256": "aec95c64293518922e88a5751e044cd8e47d32788e70cb1433c9d159dd427223",
+      "text": "Você e o Norman, juntos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#69",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#70",
+      "source_sha256": "962b0db01b084bdc1d5953c98adf148b9ee51286e0a8e0b9428dc35f2677149b",
+      "text": "Steven: Vi a sua força na batalha final{NEWLINE}do Planalto Índigo, então sei que{CLEAR}preciso dar tudo de mim contra você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#71",
+      "source_sha256": "6d1b4cafba8c64f09b4f4dedf33558e6180caa0f9ee187fc3963eb3b902ede5a",
+      "text": "Steven: Ah, perdi. Ninguém na Liga é{NEWLINE}mais forte do que você, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#72",
+      "source_sha256": "8a62846d9b533b5231e42b9de2e0231c002303890fe64d7eae94a8832300b2ba",
+      "text": "Steven: Você não tem Pokémon{NEWLINE}suficientes para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#73",
+      "source_sha256": "17c6079518cb17707f78a1ec341c51e98e33c3f835866dc7544e0b1b208fcf88",
+      "text": "Steven: Enfrentar o Sr. Norman e{NEWLINE}a mim de uma vez? Até você,{CLEAR}{VAR:0103:0}, talvez...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#74",
+      "source_sha256": "5d9180543104e8ad9464862258ac859d3a0e9edbbe34acb8ee928b096c007e54",
+      "text": "Norman: Ha-ha, ora, Steven. {VAR:0103:0} é{NEWLINE}o número um da Liga, é quem salvou a{CLEAR}nossa região e derrotou Arceus.{CLEAR}Ninguém é mais forte. Não acha mesmo{CLEAR}que nós dois juntos bastamos para{CLEAR}vencer, acha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#75",
+      "source_sha256": "a2f5ea65ed52329eeccbeba9e0432ee4fb65267cf59f6c4efeb2cd945acdb76e",
+      "text": "Norman: Ha-ha, ora, Steven. Esta é a{NEWLINE}Campeã heroína da nossa região,{CLEAR}{VAR:0103:0}, a Treinadora mais forte, que{CLEAR}derrotou Arceus. Não acha mesmo que{CLEAR}nós dois juntos bastamos para{CLEAR}vencê-la, acha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#76",
+      "source_sha256": "773d95baeadde82eeaf864f2c951bb9a02cc9bd17e49a7e944588cefa2b273be",
+      "text": "Steven: Tem razão. Então o{NEWLINE}Sr. Norman e eu vamos sentir juntos a{CLEAR}sua força, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#77",
+      "source_sha256": "2fab7971de4c32b7009676640b9e99e8d25ba96085848c14c4ddc12bc81f5663",
+      "text": "Steven: É como o Sr. Norman disse. Só{NEWLINE}depois de batalhar com você dá para{CLEAR}entender mesmo a sua força, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0577#78",
+      "source_sha256": "c9e17d63b42da0c4adc162c40b864b70e185e1f78bb5eb72d8a4035e172f14b0",
+      "text": "Metagross: Meee-ta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -79,8 +79,8 @@ def page_order(fn):
     return 0 if fn == 'README.md' else 99
 
 
-POSTGAME_RE = re.compile(r"^(post-game|after the final hall of fame|after lance's visit)\b")
-OTHERS_RE = re.compile(r'\bothers?\b|\bother starters?\b')
+POSTGAME_RE = re.compile(r"^(pós-jogo|post-game|após o hall da fama final|após a visita de lance|after the final hall of fame|after lance's visit)\b")
+OTHERS_RE = re.compile(r'\b(?:others?|outros?|other starters?|outros iniciais)\b')
 
 
 def _segments(h):
@@ -107,20 +107,26 @@ def heading_tags(h):
     starters_alt = '|'.join(STARTERS)
     if not any(OTHERS_RE.search(s) for s in low):
         for s in segs:
-            m = re.fullmatch(r'non-(%s) starters?(?: only)?' % starters_alt, s)
+            m = re.fullmatch(r'(?:non-(%s) starters?(?: only)?|(?:apenas )?iniciais que não sejam (%s))' % (starters_alt, starters_alt), s)
             if m:
-                tags['starter'] = [x for x in STARTERS if x != m.group(1)]
+                excluded = m.group(1) or m.group(2)
+                tags['starter'] = [x for x in STARTERS if x != excluded]
                 break
-            m = re.fullmatch(r'((?:%s)(?:(?: / | or | and |, )(?:%s))*) starters?(?: only)?' % (starters_alt, starters_alt), s)
+            m = re.fullmatch(r'((?:%s)(?:(?: / | or | ou | and | e |, )(?:%s))*) starters?(?: only)?' % (starters_alt, starters_alt), s)
+            if m:
+                tags['starter'] = [x for x in STARTERS if re.search(r'\b%s\b' % x, m.group(1))]
+                break
+            m = re.fullmatch(r'(?:apenas )?iniciais de ((?:%s)(?:(?: / | ou | e |, )(?:%s))*)(?: apenas)?' % (starters_alt, starters_alt), s)
             if m:
                 tags['starter'] = [x for x in STARTERS if re.search(r'\b%s\b' % x, m.group(1))]
                 break
     for s in low:
-        m = re.fullmatch(r'(male|female|boy|girl) players?(?: only)?', s)
+        m = re.fullmatch(r'(?:(male|female|boy|girl) players?(?: only)?|(?:apenas )?(?:jogadores|jogadoras) (meninos|meninas|homens|mulheres)(?: apenas)?)', s)
         if m:
-            tags['gender'] = ['male' if m.group(1) in ('male', 'boy') else 'female']
+            tok = m.group(1) or m.group(2)
+            tags['gender'] = ['male' if tok in ('male', 'boy', 'meninos', 'homens') else 'female']
             break
-    if any(re.search(r'missable|one chance', s) for s in low):
+    if any(re.search(r'missable|one chance|perdível|chance única', s) for s in low):
         tags['missable'] = True
     if any(POSTGAME_RE.match(s) for s in low):
         tags['postgame'] = True
@@ -184,9 +190,14 @@ def norm_place(s):
 
 
 # Headings about the whole game, or about places with no location page: no location link expected.
-NO_PLACE = ('Romance route', 'Gym sparring partners', 'Optional strong Trainers', 'Sevii Islands', 'League HQ',
-            'The Hall of Fame', 'Small extras', 'Field moves', 'Mew', 'Forest of Time', "Dialga's and Palkia's spaces",
-            'Dialga, Palkia and Giratina')
+NO_PLACE = (
+    'Romance route', 'Gym sparring partners', 'Optional strong Trainers', 'Sevii Islands', 'League HQ',
+    'The Hall of Fame', 'Small extras', 'Field moves', 'Mew', 'Forest of Time', "Dialga's and Palkia's spaces",
+    'Dialga, Palkia and Giratina',
+    'Rota do romance', 'Parceiros de treino de Ginásio', 'Treinadores fortes opcionais', 'Ilhas Sevii',
+    'Quartel-General da Liga', 'O Hall da Fama', 'Pequenos extras', 'Movimentos de campo', 'Floresta do Tempo',
+    'Espaços de Dialga e Palkia', 'Dialga, Palkia e Giratina',
+)
 
 
 class AreaIndex:
@@ -224,7 +235,7 @@ class AreaIndex:
         for part in re.split(r'\s+(?:→|/)\s+', place):
             found = self.find_one(part)
             if not found:  # a list: "League gate, Mt. Silver, Route 29 and Cherrygrove"
-                found = [a for sub in re.split(r',\s+|\s+and\s+', part) for a in self.find_one(sub)]
+                found = [a for sub in re.split(r',\s+|\s+(?:and|e)\s+', part) for a in self.find_one(sub)]
             for a in found:
                 if a not in out:
                     out.append(a)
@@ -297,25 +308,26 @@ def tag_badges(tags):
     out = []
     if 'kind' in tags:
         kind = tags['kind']
-        out.append('<span class="tag tag-%s">%s quest</span>' % (kind, kind.capitalize()))
+        label = 'Missão principal' if kind == 'main' else 'Missão secundária'
+        out.append('<span class="tag tag-%s">%s</span>' % (kind, label))
     if 'starter' in tags:
-        out.append('<span class="tag tag-starter">%s only</span>' % ' / '.join(tags['starter']))
+        out.append('<span class="tag tag-starter">Apenas %s</span>' % ' / '.join(tags['starter']))
     if 'gender' in tags:
-        out.append('<span class="tag tag-gender">%s players only</span>' % ('Male' if tags['gender'] == ['male'] else 'Female'))
+        out.append('<span class="tag tag-gender">Apenas %s</span>' % ('menino' if tags['gender'] == ['male'] else 'menina'))
     if tags.get('missable'):
-        out.append('<span class="tag tag-missable">Missable</span>')
+        out.append('<span class="tag tag-missable">Perdível</span>')
     if tags.get('postgame'):
-        out.append('<span class="tag tag-postgame">Post-game</span>')
+        out.append('<span class="tag tag-postgame">Pós-jogo</span>')
     return ' '.join(out)
 
 
 def fold_sources(lines):
     out = []
     for ln in lines:
-        m = re.match(r'^\*Source(s)?:\*\s*(.*)$', ln)
+        m = re.match(r'^\*(?:Sources?|Fontes?):\*\s*(.*)$', ln)
         if m:
-            out += ['<details class="tech" data-pagefind-ignore="all"><summary>Technical source (script files and flags)</summary>', '',
-                    m.group(2), '', '</details>']
+            out += ['<details class="tech" data-pagefind-ignore="all"><summary>Fonte técnica (arquivos de script e flags)</summary>', '',
+                    m.group(1), '', '</details>']
         else:
             out.append(ln)
     return out
@@ -360,10 +372,10 @@ def strip_page_toc(lines):
     out, i = [], 0
     while i < len(lines):
         ln = lines[i]
-        if re.match(r'^\[← Guide index\]\(README\.md\)\s*$', ln):
+        if re.match(r'^\[← (?:Guide index|Índice do guia)\]\(README\.md\)\s*$', ln):
             i += 1
             continue
-        if ln.strip() == '**Quests on this page:**':
+        if ln.strip() in ('**Quests on this page:**', '**Missões nesta página:**'):
             i += 1
             while i < len(lines) and (lines[i].startswith('- ') or not lines[i].strip()):
                 i += 1
@@ -592,16 +604,16 @@ def convert(fn, src, areas, shared_ids=(), report=None, force_mdx=False, collect
     text = rewrite_links('\n'.join(body), depth, link_map, unresolved)
     text = re.sub(r'\n{3,}', '\n\n', text)
     fm = ['---', 'title: %s' % json.dumps(title or slug)]
-    desc = page_description(lines, 'Origin HeartGold walkthrough: ' if slug == 'index' else '')
+    desc = page_description(lines, 'Detonado de Origin HeartGold: ' if slug == 'index' else '')
     if desc:
         fm += ['description: %s' % json.dumps(desc, ensure_ascii=False)]
     fm += ['sidebar:', '  order: %d' % page_order(fn)]
     if slug == 'index':
-        fm += ['  label: Overview']
+        fm += ['  label: Visão geral']
     if fn == 'known-issues.md':
-        fm += ['  label: Known issues']
+        fm += ['  label: Problemas conhecidos']
     if fn == 'hidden-items.md':
-        fm += ['  label: Hidden items']
+        fm += ['  label: Itens ocultos']
     fm += ['source: guide/%s' % fn, 'editUrl: false', '---', '']
     text = text.strip('\n') + '\n'
     if not (solvers or force_mdx):
@@ -629,11 +641,11 @@ def hidden_item_sections(source):
     sections = {}
     for part in re.split(r'^## ', source, flags=re.M)[1:]:
         heading, _, body = part.partition('\n')
-        count = len(re.findall(r'^\*Source:\* hidden-item event ', body, flags=re.M))
+        count = len(re.findall(r'^\*(?:Source|Fonte):\* (?:hidden-item event|evento de item oculto) ', body, flags=re.M))
         if count:
             sections[heading.strip()] = {
                 'anchor': gh_slug(heading), 'count': count,
-                'missing': body.count('**Missing screenshot.**'),
+                'missing': body.count('**Missing screenshot.**') + body.count('**Sem captura de tela.**'),
                 'body': body.strip('\n'),
             }
     return sections
@@ -642,7 +654,7 @@ def hidden_item_sections(source):
 def chapter_hidden_areas(ch, sections):
     """The chapter's hidden-item locations in full (directions and pictures), one section per location, for the
     phone layout: site/public/ohg.js moves each under the walkthrough step that visits the place. Wider screens never
-    show them (they keep the disclosure's links), so they stay out of the search index. The *Source:* lines are technical
+    show them (they keep the disclosure's links), so they stay out of the search index. The *Fonte:* lines are technical
     and stay on the hidden-items page."""
     names = ch.get('hidden_items', [])
     if not names:
@@ -650,7 +662,7 @@ def chapter_hidden_areas(ch, sections):
     out = ['<div class="chapter-hidden-areas" data-pagefind-ignore="all" hidden>', '']
     for name in names:
         entry = sections[name]
-        body = re.sub(r'^\*Source:\*.*\n?', '', entry['body'], flags=re.M).strip('\n')
+        body = re.sub(r'^\*(?:Source|Fonte):\*.*\n?', '', entry['body'], flags=re.M).strip('\n')
         body = re.sub(r'\n{3,}', '\n\n', body)
         out += ['<section class="chapter-hidden-area" data-area="%s" data-spots="%d" data-anchor="%s">' % (
             html.escape(name), entry['count'], entry['anchor']), '', body, '', '</section>', '']
@@ -666,16 +678,16 @@ def chapter_hidden_items(ch, sections):
     if len(names) != len(set(names)) or any(name not in sections for name in names):
         raise SystemExit('%s: hidden_items must name unique locations from guide/hidden-items.md' % ch['_file'])
     out = ['<details class="chapter-hidden-items">',
-           '<summary>Hidden items along the way</summary>', '',
-           'Optional stops in this chapter’s locations. Some spots may need a return visit; check the location notes for access limitations.', '',
-           'Open a location for item names, directions and available screenshots.', '']
+           '<summary>Itens ocultos pelo caminho</summary>', '',
+           'Paradas opcionais nos locais deste capítulo. Alguns pontos podem exigir uma visita posterior; confira as observações do local para ver restrições de acesso.', '',
+           'Abra um local para ver nomes de itens, direções e capturas de tela disponíveis.', '']
     for name in names:
         entry = sections[name]
         count = entry['count']
-        label = '%s — %d %s' % (name, count, 'spot' if count == 1 else 'spots')
-        note = ' (%d without screenshots)' % entry['missing'] if entry['missing'] else ''
+        label = '%s — %d %s' % (name, count, 'ponto' if count == 1 else 'pontos')
+        note = ' (%d sem captura de tela)' % entry['missing'] if entry['missing'] else ''
         out.append('- [%s](hidden-items.md#%s)%s' % (label, entry['anchor'], note))
-    out += ['', '[Browse all hidden items](hidden-items.md)', '', '</details>', '']
+    out += ['', '[Ver todos os itens ocultos](hidden-items.md)', '', '</details>', '']
     return out
 
 
@@ -692,7 +704,7 @@ def build_chapter_page(ch, collect, chapter_of, link_map, unresolved, force_mdx=
         if q.get('level_note'):
             notes.append(q['level_note'].strip())
         if q.get('needs'):
-            notes.append('Do first: ' + ', '.join(chapters_mod.quest_link(n, info, chapter_of, ch['id']) for n in q['needs']) + '.')
+            notes.append('Faça antes: ' + ', '.join(chapters_mod.quest_link(n, info, chapter_of, ch['id']) for n in q['needs']) + '.')
         if notes:
             # after the heading and its tag line
             i = next(k for k, x in enumerate(lines) if x.startswith('## '))
@@ -720,7 +732,7 @@ def build_chapter_page(ch, collect, chapter_of, link_map, unresolved, force_mdx=
     text = rewrite_links('\n'.join(body), 1, link_map, unresolved)
     text = re.sub(r'\n{3,}', '\n\n', text)
     order = 10 + ch['order']
-    fm = ['---', 'title: %s' % json.dumps(ch['title'], ensure_ascii=False), 'description: %s' % json.dumps(clamp_description('Origin HeartGold walkthrough, chapter %d: %s' % (ch['order'], ch['summary'])), ensure_ascii=False),
+    fm = ['---', 'title: %s' % json.dumps(ch['title'], ensure_ascii=False), 'description: %s' % json.dumps(clamp_description('Detonado de Origin HeartGold, capítulo %d: %s' % (ch['order'], ch['summary'])), ensure_ascii=False),
           'sidebar:', '  order: %d' % order, '  label: %s' % json.dumps(chapters_mod.short_label(ch), ensure_ascii=False),
           'source: guide/chapters/%s' % ch['_file'], 'editUrl: false', '---', '']
     text = text.strip('\n') + '\n'

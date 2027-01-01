@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 360,
+  "source_bank_sha256": "359ad6ca106361a2339844fbc032b2ae617c14d84fa456ddb38b9493dce459a5",
+  "strings": [
+    {
+      "ref": "a027/0360#0",
+      "source_sha256": "6df57d33fc7c748d41ecefb5d298d0871624c02323aad9c572e21d4444e90f5d",
+      "text": "...Há algo escrito no caderno! Ler?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#1",
+      "source_sha256": "b61446384f6cbad713e162b244ec965905113aa51ae070c8ba343ab0a41cf3c2",
+      "text": "Aos meus irmãos e irmãs:{SCROLL}Temos orgulho de ajudar os{NEWLINE}Treinadores Pokémon.{SCROLL}Quando falarem com vocês, deem{NEWLINE}algo útil.{SCROLL}Monica, a irmã mais velha{SCROLL}Continuar lendo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#2",
+      "source_sha256": "f42e3203c8aa9f7453b39828e7a85f931552dca99b5851118b4b46bf0b313569",
+      "text": "Segunda, Monica{NEWLINE}Rota 40{SCROLL}Terça, Tuscany{NEWLINE}Rota 29{SCROLL}Quarta, Wesley{NEWLINE}Lago da Fúria{SCROLL}Quinta, Arthur{NEWLINE}Rota 36{SCROLL}Sexta, Frieda{NEWLINE}Rota 32{SCROLL}Sábado, Santos{NEWLINE}Cidade de Blackthorn{SCROLL}Domingo, Sunny{NEWLINE}Rota 37",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#3",
+      "source_sha256": "2b8afbba79e29a051b7103fb3418cd7a8ba9ce70f4fff16d0b187051b7400a3c",
+      "text": "Nossa família adora ajudar os{NEWLINE}Treinadores que estão viajando.{SCROLL}Se você acertar as minhas perguntas,{NEWLINE}eu lhe dou um item.{SCROLL}Quer tentar responder?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#4",
+      "source_sha256": "c731879f1a5483643fec8760ecc6ecd716a1983e192c7dbcdb23e94c39bd8281",
+      "text": "Para um Pokémon com a Habilidade{NEWLINE}Tenacidade, qual destes itens mais{CLEAR}aumenta o dano quando ele o segura?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#5",
+      "source_sha256": "509bfbb4261f23ee02d13117454a5dcfd240c1a9bd5f9bf48206625491eb6d4a",
+      "text": "Orbe da Vida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#6",
+      "source_sha256": "ade07e3f0b731eb66c14b71362d5e2696e37e6b5fa3daf0e2af9732124b33193",
+      "text": "Faixa Musculosa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#7",
+      "source_sha256": "0eef3a9545e052ab0b70d86959adc8549f5a1f9335d57217de381f2464380680",
+      "text": "Cachecol Escolha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#8",
+      "source_sha256": "98d477c54277d02ae04caf8e2226dd596b466224b731c9ea52303b9ef1335b5a",
+      "text": "Orbe das Chamas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#9",
+      "source_sha256": "2de5f01abf16e2ffb5d19036626b25fcac0a942f995122b1ff9ddb7661f598ed",
+      "text": "Qual destes itens só pode ser usado{NEWLINE}uma vez?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#10",
+      "source_sha256": "41055caca91fed59f801b8b5e97d679bf1bcb152b80aaeabd5f34004e534729d",
+      "text": "Talismã Puro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#11",
+      "source_sha256": "9134045471b91e868ed0be7ee229083b4aec169350a20dd599714fa75a55d383",
+      "text": "Apólice de Fraqueza",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#12",
+      "source_sha256": "8906e381b41d9cb111c65f74682d1bf5afb2adb37da91fe93235bcf6ccf9b400",
+      "text": "Bandana de Foco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#13",
+      "source_sha256": "1f430fabfea35baa3492ba0f430695e9d45ec9d952a5f0db31b26fd83e4321db",
+      "text": "Orvalho da Alma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#14",
+      "source_sha256": "6c39b25ac7870531c2d99250c2993e5bc9f4c1afb3cf81dabf5aded6eff5fc95",
+      "text": "Qual item faz o efeito de um golpe durar{NEWLINE}mais turnos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#15",
+      "source_sha256": "826beb8e253d7953db296cee8598244439d4f37c6f856548efda0dca3aeedcea",
+      "text": "Argila de Luz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#16",
+      "source_sha256": "b5e898993ff581141601c54e6d46dbc47550dc20411d53434edd6d7c4b1f9d0d",
+      "text": "Gelo Eterno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#17",
+      "source_sha256": "c06b42c4f41e4eafca9dc31c5fda9d48120962e024dff27d0070a6dda86c7880",
+      "text": "Areia Fina",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#18",
+      "source_sha256": "8f1e789ef1e1f53c5de3c95aeb4775d28bdf210183aa010e2f4e961bf17dffd8",
+      "text": "Incenso Ondular",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#19",
+      "source_sha256": "93f0c286401121f53c582f91011d4d6279cdcdfa180208d9753d1430e1a30b20",
+      "text": "Qual destes itens é mais afetado por{NEWLINE}Pedras Furtivas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#20",
+      "source_sha256": "7374167107c18065354bebf46011de78911a81e6c2579bd323ad71ac3fb26cbe",
+      "text": "Rocha Ígnea",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#21",
+      "source_sha256": "370828152edd7e6378162a5de598f431a471720b7fb76018cffaac4013d47259",
+      "text": "Bola de Luz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#22",
+      "source_sha256": "c92ebc4c740b411b7059d8f278ee6a310516197dfec0e5066ca8d6a026b544c7",
+      "text": "Faixa Foco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#23",
+      "source_sha256": "3ee0cad44486798514928dd486ce619bdbbe0a53ec27c5ee98beef57371ceb6e",
+      "text": "Sobras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#24",
+      "source_sha256": "5e0719722379bea16ac54472d6b62d406646752e9a37886ec9d778a77c162597",
+      "text": "Qual destes itens não tem efeito{NEWLINE}em batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#25",
+      "source_sha256": "26da7fd47fa00965a9c11dbddb426a1348b05f872a737fd945487876f1d41ab7",
+      "text": "Nó do Destino",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#26",
+      "source_sha256": "afc6bd28d37d9ecef049c3c9400742b79967c2b67e07d0cabc321c5d1dbdd3bd",
+      "text": "Placa de Pedra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#27",
+      "source_sha256": "a9c3c4e7077dad35050af3c5ce0aa06126a55a29942c5195b5c418234d4c6abf",
+      "text": "Balão de Ar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#28",
+      "source_sha256": "eefdb4a76bb1f9eb3b32b27806ac6bd18dd20696e6684434124ea2cb45e21c90",
+      "text": "Sino da Calma",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#29",
+      "source_sha256": "048489d3c840a816a98ace90dd703a7e40a0946690574b42afd700f20f60ab13",
+      "text": "Você errou algumas perguntas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#30",
+      "source_sha256": "dcc068461a8099fb68d012221a13af00493d8a69b80e89daa4a227307f94113e",
+      "text": "Pelo jeito, você entende mesmo de{NEWLINE}itens! Então vou lhe dar isto aqui.{SCROLL}Alguém com tanto conhecimento deve{NEWLINE}conseguir usar todo o poder dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0360#31",
+      "source_sha256": "d1967d5efd262212857e74d47955ebb0cdae18f13419c3bf8902e9f247d716ec",
+      "text": "Os meus filhos estão espalhados por{NEWLINE}Johto, dando itens úteis a quem{CLEAR}está viajando.{SCROLL}Talvez você encontre algum deles na{NEWLINE}sua jornada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

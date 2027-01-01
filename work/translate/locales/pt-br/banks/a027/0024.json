@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 24,
+  "source_bank_sha256": "c7c3527b367b17213d4d6fe8b3ad937cbeb827df4d97c8cc3c3862009fa54486",
+  "strings": [
+    {
+      "ref": "a027/0024#0",
+      "source_sha256": "c6894532406076f06400b1789d0f0b92b0c113fac11e835e919ea4e0762a5fe5",
+      "text": "{VAR:0101:0} selecionado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#1",
+      "source_sha256": "ba89a39d3ae97be47acaae30e0efac9434639dc9a0b43e60fc0731604e22c291",
+      "text": "Escolha as marcas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#2",
+      "source_sha256": "df408b2995de2b409fe42cf7e5113d254f00d77104213a169a10fdb76d63fb95",
+      "text": "Soltar este Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#3",
+      "source_sha256": "d7154adccb08948a11d5df0e69ca19d2ecbfa2005274ad6e0a749dd0ce8d5afd",
+      "text": "Você soltou {VAR:0101:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#4",
+      "source_sha256": "6d40d9045961a7006477b0145005f7bd6fd4cdcd70f99f1ef01303c8600b605f",
+      "text": "Adeus, {VAR:0101:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#5",
+      "source_sha256": "a947bd391cde0f82bf330d100038738030bc5234b0751a7380277debf8b8d09f",
+      "text": "Sua equipe está cheia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#6",
+      "source_sha256": "f09ade6096706e75c98b4e42fa0382426355be902ef5b1108126c64b1ec3c57b",
+      "text": "Não há Pokémon que possa lutar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#7",
+      "source_sha256": "d7ca79c3fa0dedb99c5f80150bd80ca49cb13f1629a9d02345066b71f028bbe7",
+      "text": "O que fazer com a Caixa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#8",
+      "source_sha256": "d0eb6aea5dd5c1ea68548cacc12da5bdb6ee7cbb46f4fa8cdc19ebc293c0630f",
+      "text": "Ir para qual Caixa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#9",
+      "source_sha256": "16c911b943477d6d3af2f084a5987c3376031da7661fc6f8309f4ec7182966f0",
+      "text": "Escolha o tema.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#10",
+      "source_sha256": "0bc1dd0f4885446e05e24239c2595997db07c66748ace7c69a8dac5494b4126a",
+      "text": "Escolha o papel de parede.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#11",
+      "source_sha256": "b6b0fe2a60c3ba6475d35855f13b1926c6a15d28ec6591f18c7cda8600e7a10a",
+      "text": "Sair da Caixa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#12",
+      "source_sha256": "3d41db0af6bbbb3d462872a777807f6bcdabe0be36ddd35b51ad46c445a7da4a",
+      "text": "Continuar mexendo nas Caixas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#13",
+      "source_sha256": "3a338a27fe33f0f5709a215ef94b4c177878846e42cc64c57fb49359ded79146",
+      "text": "A Caixa está cheia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#14",
+      "source_sha256": "e5400abf4be97afe50ae17b55dbe48fadd8e3e33f8268eecf5f38234cc17006f",
+      "text": "A Mochila está cheia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#15",
+      "source_sha256": "0a657dc8062449d4cb9659265826ad891061f1bb887ac98f1f8cff53ae582a75",
+      "text": "Pegou {VAR:0108:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#16",
+      "source_sha256": "f298c13849e7a6cfb3d73a039c32f2955fe6f2c5c2ce6878c140d561c68a2082",
+      "text": "Equipou {VAR:0108:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#17",
+      "source_sha256": "65c01c95cd9806457a08fc49986d22f1211775642b32d07b48b8704b4d8eb01c",
+      "text": "Ele não quer largar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#18",
+      "source_sha256": "9d30cd5f0ad9d58e87d9bfebdecdf01471506e485411d61e4ea87fc867f78a84",
+      "text": "Toque em um Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#19",
+      "source_sha256": "01cc76ca767cd15b0c43ac2f40b1fb37df603486a42cb93cc9a7802ceaaacbdc",
+      "text": "Guardar onde?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#20",
+      "source_sha256": "b0b1a07c9b37db487136949198c63207820a4cc3af549a7e5491488ea881e9b9",
+      "text": "Sem item",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#21",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "♂",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#22",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "♀",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#23",
+      "source_sha256": "542266fe23a063bef744b841ae9ede108b6203e63d4df2164286f7953503eadf",
+      "text": "Pegar {VAR:0108:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#24",
+      "source_sha256": "35c3c5d97340d957e570de426b80226f7a6e00d8343d05316400dcd949dd01d8",
+      "text": "Não dá para pegar a Carta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#25",
+      "source_sha256": "541b791cd4759af25220ceb650196ff911cea50e1364d8139a78d36e00a263bc",
+      "text": "{VAR:0108:0} selecionado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#26",
+      "source_sha256": "64679a08da51e598d001d57e0bca1473e329bd78dfb37b355b6f8c9f71eb9379",
+      "text": "Guardar {VAR:0108:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#27",
+      "source_sha256": "b8e727551d2583cd51dbd38157bad1598f75b19c51ce962e2ce3f6c4347689e3",
+      "text": "Guardou {VAR:0108:0} na Mochila.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#28",
+      "source_sha256": "55f0e887b675e6bd6ce9880e05f23cf46ee834171c31f231c68374d12ee42245",
+      "text": "Dar um item a um Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#29",
+      "source_sha256": "1c204b7c2718dae9ea1f0086e527a12f699ebfac80d367d64ecbada859ae7f32",
+      "text": "Tire antes a Cápsula de Bola.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#30",
+      "source_sha256": "3e287bb54b92d424b54208468a325e6321f4ee06bf30c329ad30b1349e3ddaaf",
+      "text": "Tire antes a Carta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#31",
+      "source_sha256": "4f548121ae535ec3cccf7be512b74882d971541e0714a783edd6178edf2a52ff",
+      "text": "Não dá para soltar um Ovo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#32",
+      "source_sha256": "4e068e485804cbc7d0ff27f612662ed9e948daa535161f29b34d2214dec06a45",
+      "text": "{VAR:0101:0} voltou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#33",
+      "source_sha256": "798680a0ca1c22bc2498cfc255b8869fd9744f2e0513abbd9d00f5932bf75cba",
+      "text": "Ficou com saudade de você?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#34",
+      "source_sha256": "73311ee93a7daf8e4891d93566681ffe6e105dd64f5407c75f722b48a92faf24",
+      "text": "Um Ovo não pode segurar itens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#35",
+      "source_sha256": "b91a485bafa0d5c133fffaed72ab751c37ec5b5ac62d222254f295c5eb339659",
+      "text": "Toque na Marca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#36",
+      "source_sha256": "cd34bd2ddfc2de58465c38a39f174603de390798bc58c99312425a3ff6f3b7ce",
+      "text": "Ponha na Caixa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#37",
+      "source_sha256": "4e638c2367f82530b8a4fca289c1aae8fa72d83c65516c534c3f266109b1b48d",
+      "text": "Dá para pôr na sua equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#38",
+      "source_sha256": "3a338a27fe33f0f5709a215ef94b4c177878846e42cc64c57fb49359ded79146",
+      "text": "Esta Caixa está cheia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#39",
+      "source_sha256": "a6188777d41f2e552bc149823afb8909cd02372b647f2b849ccd394819090154",
+      "text": "Sua equipe está cheia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#40",
+      "source_sha256": "eac170cddbc4dccad418bfa144a6c5ede5a8c9551ed7555949c1e7b651da0f5d",
+      "text": "NATUREZA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#41",
+      "source_sha256": "d6b54a3aeea964726ce18dea43fc6a5d0ed800f4bfac29f8f05e1f157930654f",
+      "text": "Nv.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#42",
+      "source_sha256": "1b69c93d3e00675b1fe658b92534819cae021aabca0238bffe61e5574ed10fc4",
+      "text": "PS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#43",
+      "source_sha256": "8226ca02ff365b0793dc16f871b206dd15f7aed081c2f82a37ab950fd1409a33",
+      "text": "ATAQUE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#44",
+      "source_sha256": "75ba7a572706c98eaf57aab152664e4b3f6d6bbc0430a2d469155aa95d463466",
+      "text": "Defesa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#45",
+      "source_sha256": "7130c0c89825d3d54ed654439edf32cb1b973a52be2eecf79d91e5fad5b86375",
+      "text": "Atq. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#46",
+      "source_sha256": "68cf98e326ead8d352458325098ab2129105ff3b687081ec6b38308d2424c0c2",
+      "text": "Def. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#47",
+      "source_sha256": "0e14d148b46b8c0bcb53c2a69c9cc859763761443121eb2c2dd35bdb814d75b9",
+      "text": "Velocidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0024#48",
+      "source_sha256": "99aea2f9131ad6dad0e5f8eeea0746886e0de673cb2c9cae977e7e39f1889d54",
+      "text": "GOLPES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#49",
+      "source_sha256": "3fe3a9d5ff5031b4a1a9f594cb565c8f7ef7186527690676d3e3ef2f40304c71",
+      "text": "???",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#50",
+      "source_sha256": "8dd029b8064bce06c1f86c8709d17713673ad2a4595d78ef14ddc47ffc4b9832",
+      "text": "Guardar Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#51",
+      "source_sha256": "2ada90c3096401aa8dc727a9f0c7848c294517df9fdc64c48c630186bc2d53b2",
+      "text": "Retirar Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#52",
+      "source_sha256": "75f979a2a8bcd64c56a5a0b2d085f57b3da68866a44c0719073b9ee7ff8d67e5",
+      "text": "Mover Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#53",
+      "source_sha256": "3d57baf82ede7d5d0adde0f9a7ed9bb7bfab767669ae157a5c1e1496d50f37fd",
+      "text": "Mover Itens",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#54",
+      "source_sha256": "703105a99db7a19c562f9a73f65503ea20f631eb34c54045984378d6033ff5e9",
+      "text": "Não dá para mover a Carta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#55",
+      "source_sha256": "4b6fe695387931069218468a76d0823e67fa5cd2986c7df5b1e90f0299d4cedc",
+      "text": "Não dá para segurar {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#56",
+      "source_sha256": "dee8945caca6d19020c99723a26d447ee060bd58a185b59cd6e0f2806ae038dc",
+      "text": "Tem uma Carta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#57",
+      "source_sha256": "24d26e8a59fe1d5071349fa41f01452c6c84e3ae812f325c07bde6fe6d6574aa",
+      "text": "Tem uma Cápsula de Bola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#58",
+      "source_sha256": "8ac4b0eb333c684121e9f3af4b7b66b21862c51badb714d1c012da7bab1bd50a",
+      "text": "Assim você fica sem Pokémon{NEWLINE}que possa batalhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#59",
+      "source_sha256": "703105a99db7a19c562f9a73f65503ea20f631eb34c54045984378d6033ff5e9",
+      "text": "Não dá para mover a Carta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0024#60",
+      "source_sha256": "6a333373e899ce4ec9e492c7b310248e36fa16f53e61ffd65c007c5510a09c16",
+      "text": "Um Pokémon pode segurar este item.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

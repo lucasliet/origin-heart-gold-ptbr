@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 305,
+  "source_bank_sha256": "43196ef10c46d890ea31fbb39d8c65016f71ab67a14bc0f21bbb9d03e9390697",
+  "strings": [
+    {
+      "ref": "a027/0305#0",
+      "source_sha256": "59c1b322365c18289c783cae45cd3f612e8a4472c1362b98b009d283e668d735",
+      "text": "Boas-vindas! Aqui é a recepção{NEWLINE}do Pokéathlon.{SCROLL}Quer que os seus{NEWLINE}Pokémon participem?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#1",
+      "source_sha256": "63d8fa4edde579f156e9aad22ae948f229014789b7c405a002a7d8e28e10428f",
+      "text": "Boas-vindas. Aqui é a recepção da{NEWLINE}Copa Suprema.{SCROLL}Quer encarar uma disputa acirrada,{NEWLINE}só para Pokéatletas?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#2",
+      "source_sha256": "3edbbada7b7f6ae09312aa6f57e1ba5335282b17a8f80cb526899c4c00b2f50a",
+      "text": "Deseja mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#3",
+      "source_sha256": "b6a7d9b07cda721df4572b7254170d4fda49bd678c728ed29294133136dbfa5b",
+      "text": "De qual circuito quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#4",
+      "source_sha256": "55d8a19dfe804bdae4772432234923f2e0bb1bf502ed416d702298073e4456dd",
+      "text": "{VAR:0401:3}, então? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#5",
+      "source_sha256": "bf341400589dd14e0194a40046b1f26af4157f1d7da2480d5bb323ee61ab6d18",
+      "text": "Por aqui, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#6",
+      "source_sha256": "024ad244a957161518da20b0c371eda6c6e270c692b009c4f7cb42359a28cef8",
+      "text": "O Pokéathlon já vai começar. A cor da{NEWLINE}sua equipe é vermelho.{SCROLL}Boa sorte!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#7",
+      "source_sha256": "2f0fedfa0d04c4c814c88e8c4540bf209bceed3b7c40457c48b7e0cfa8712539",
+      "text": "O Pokéathlon vai começar em breve. Siga{NEWLINE}em frente, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#8",
+      "source_sha256": "737c3fba5634c9476fe11e1a5b4a4e6850c753427d9d13cf6441af2677c277b4",
+      "text": "{VAR:0103:0} vestiu o uniforme!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#9",
+      "source_sha256": "51a365bd12395aebec24ec6cfbc41858baf8df2ee9f7cd2bc2597c0a6357cf7e",
+      "text": "Por aqui, por favor! Boa sorte!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#10",
+      "source_sha256": "1f8e15b2338fc68e13dff7e09fcae6a82a5393d2936db42ffd6fd30212c64f23",
+      "text": "Participe da próxima vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#11",
+      "source_sha256": "798bd999e70f45b80119406cbafb2cc4cb20695991a368256a07c3be6ecf01dc",
+      "text": "O que gostaria de saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#12",
+      "source_sha256": "5dc1b4cf3ab9dea4ef1191d44169a726e4482e18a85b01cd7b131f72c3096dfd",
+      "text": "O Pokéathlon é um festival esportivo em{NEWLINE}que você e três Pokémon competem em{CLEAR}três provas.{SCROLL}Há várias provas, conforme o tipo de{NEWLINE}Desempenho de cada Pokémon.{SCROLL}Venha participar com três Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#13",
+      "source_sha256": "0b80ee3da0409b4e122bcdf716927654e21ee04869307ea7c285041ac6d8c8d4",
+      "text": "A Copa Suprema é um circuito especial,{NEWLINE}só para os melhores Pokéatletas de{CLEAR}cada região.{SCROLL}Quem vence a Copa Suprema ganha mais{NEWLINE}pontos do que o normal!{SCROLL}Venha desafiar esses Pokéatletas{NEWLINE}de ponta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#14",
+      "source_sha256": "e4a3140ced66625eb2bb4d5dbeba26e595470f441eab8f7c3c21ba070258ecf2",
+      "text": "O Circuito Velocidade tem três provas{NEWLINE}que exigem boa Velocidade.{SCROLL}“Barreiras” Salte as barreiras e chegue{NEWLINE}em primeiro!{SCROLL}“Pega-Bandeira” Pegue as{NEWLINE}bandeiras depressa!{SCROLL}“Revezamento” Mostre o entrosamento{NEWLINE}dos três Pokémon!{SCROLL}Quem vence recebe a Medalha{NEWLINE}de Velocidade.{SCROLL}Escolha três Pokémon velozes, que{NEWLINE}confiem em si!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#15",
+      "source_sha256": "a974e58d332532c76a80baa848c6856cae1de178453ac0814961d3396e97da34",
+      "text": "O Circuito Força tem três provas que{NEWLINE}exigem boa Força.{SCROLL}“Quebra-Blocos” Quebre os{NEWLINE}blocos empilhados!{SCROLL}“Empurra-Círculo” Abra caminho para{NEWLINE}dentro do círculo!{SCROLL}“Futebol” Chute sem parar e{NEWLINE}marque gols!{SCROLL}Quem vence recebe a Medalha de Força.{SCROLL}Escolha três Pokémon fortes, que{NEWLINE}confiem em si!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#16",
+      "source_sha256": "cbfa7ad2939fe890559ab75f3e0ec4f94b26beae566d87937c99781512763988",
+      "text": "O Circuito Vigor tem três provas que{NEWLINE}exigem bom Vigor.{SCROLL}“Derruba-Ringue” Empurre os rivais{NEWLINE}para fora do ringue!{SCROLL}“Revezamento” O Vigor dos três é{NEWLINE}a chave!{SCROLL}“Quebra-Blocos” Quebre enquanto o{NEWLINE}Vigor durar!{SCROLL}Quem vence recebe a Medalha de Vigor.{SCROLL}Escolha três Pokémon resistentes, que{NEWLINE}confiem em si!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#17",
+      "source_sha256": "502d5e5ed5c4d467d7ff7e17da195831f1186d421243172167ee3b2fad41535d",
+      "text": "O Circuito Salto tem três provas que{NEWLINE}exigem bom Salto.{SCROLL}“Salto na Lâmpada” Quique no trampolim{NEWLINE}rumo ao céu!{SCROLL}“Pega-Disco” Salte e pegue os discos{NEWLINE}no ar!{SCROLL}“Barreiras” Salte as barreiras{NEWLINE}com estilo!{SCROLL}Quem vence recebe a Medalha de Salto.{SCROLL}Escolha três Pokémon saltadores, que{NEWLINE}confiem em si!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#18",
+      "source_sha256": "ef9560b750d9bd4abc0add754f3d11ee4f25d153018b0ee4fc6c9d7f30023358",
+      "text": "O Circuito Perícia tem três provas que{NEWLINE}exigem boa Perícia.{SCROLL}“Guerra de Neve” Jogue as bolas de{NEWLINE}neve com precisão!{SCROLL}“Futebol” Um belo chute, de olho{NEWLINE}no amanhã!{SCROLL}“Pega-Bandeira” Troque depressa e{NEWLINE}pegue as bandeiras!{SCROLL}Quem vence recebe a Medalha de Perícia.{SCROLL}Escolha três Pokémon habilidosos, que{NEWLINE}confiem em si!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#19",
+      "source_sha256": "2397bec47595fa1d860748afa8009bc1604df5e5a783d80ccea552fb5c7cbe4a",
+      "text": "Bom trabalho!{SCROLL}A sua pontuação vai ser convertida em{NEWLINE}Pontos de Atleta.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#20",
+      "source_sha256": "fde0c032888dc45390cf419d14dc8f5cbd8d53fdc896bf4d609ca4da08925d04",
+      "text": "{VAR:0103:0} recebeu {VAR:0135:2} pontos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#21",
+      "source_sha256": "5ce437cb42f5308e307a485abbae248b902fc78e549eef7cf715f2ad7c0c289b",
+      "text": "Esperamos a sua próxima visita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#22",
+      "source_sha256": "50f21327bf9cb0e6ad9cd75ef37a6882dbf441de0125ccf7016ace7f1010fad2",
+      "text": "Além disso, pela vitória, você ganha um{NEWLINE}bônus de {VAR:0134:2} pontos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#23",
+      "source_sha256": "dadd4ddd261b22600ba38cc73c85c9d03204dbb579e984232fda8f11f9f8eab9",
+      "text": "Parabéns! Com estes resultados,{NEWLINE}{VAR:0103:0} agora pode entrar na sala{CLEAR}“Confiança” do Museu.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#24",
+      "source_sha256": "6d0ebd1fb5464a38972bad18416d7e071395ddd380d665d0c776f1c8a6825655",
+      "text": "Parabéns! Com estes resultados,{NEWLINE}{VAR:0103:0} agora pode entrar na sala{CLEAR}“Potencial” do Museu.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#25",
+      "source_sha256": "bf5249f6258221a2601047f7e26c1b984e24c0ed83d9a5c9b09911bde90a4f91",
+      "text": "Parabéns! Com estes resultados,{NEWLINE}{VAR:0103:0} agora pode entrar na sala{CLEAR}“Amizade” do Museu.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#26",
+      "source_sha256": "d642701a0c0834da0dd6e1a8ec48346be786119f518f40e1e679c5cd853b8376",
+      "text": "Boas-vindas. Aqui é a recepção do{NEWLINE}Pokéathlon em Conexão.{SCROLL}Os seus Pokémon podem competir{NEWLINE}no mesmo circuito que os dos{CLEAR}seus amigos.{SCROLL}Quer participar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#27",
+      "source_sha256": "f365de926428e795eda9a30f2becfb51b0f9cbe1118da4e0f5bbb536983ee759",
+      "text": "Decidam entre vocês quem vai liderar{NEWLINE}o grupo.{SCROLL}Os demais devem escolher “ENTRAR{NEWLINE}NUM GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#28",
+      "source_sha256": "edf80c40701c8483abe41a73e71369ed2d1ecdaba4d9327ce868333fc9e9de1c",
+      "text": "Iniciando a comunicação sem fio{NEWLINE}do DS. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#29",
+      "source_sha256": "c70a433ea0ad47d7d9039062c27cdded9c1df558ce2690a03745b105f45340ba",
+      "text": "Ocorreu um erro de comunicação.{SCROLL}Tente de novo desde o começo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#30",
+      "source_sha256": "50c49fc243bfb2344e15d5e7503f90864b58b3f26cd1a82a57a7dc5cfd2fd7bc",
+      "text": "{VAR:0401:3}: a cor da sua equipe{NEWLINE}é vermelho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#31",
+      "source_sha256": "ab692322194e168994edf04aebae65ee15f91cbb6895f9bb4f80ad8ca6ca1994",
+      "text": "{VAR:0401:3}: a cor da sua equipe{NEWLINE}é azul.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#32",
+      "source_sha256": "ad777b5db6bed3841d695cf2678d4e9e0c795864a4b7230980ac14f810e2d694",
+      "text": "{VAR:0401:3}: a cor da sua equipe{NEWLINE}é verde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#33",
+      "source_sha256": "99605817737a1187ea33e4c95a22f321065f2ab39bf0070e0fa10c513769859e",
+      "text": "{VAR:0401:3}: a cor da sua equipe{NEWLINE}é amarelo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#34",
+      "source_sha256": "5f704682096b8782f9f0b4fe420f9b8fd8df16ebf8859f3dc065e1176852fc8d",
+      "text": "Além disso, desta vez você ganha um{NEWLINE}bônus de {VAR:0134:2} pontos pela vitória.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#35",
+      "source_sha256": "737c3fba5634c9476fe11e1a5b4a4e6850c753427d9d13cf6441af2677c277b4",
+      "text": "{VAR:0103:0} vestiu o uniforme!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#36",
+      "source_sha256": "4f32129e61cc193b2b91b7332c128321d0a30aed823fd315c4a1e448c7df7fb5",
+      "text": "Por aqui, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#37",
+      "source_sha256": "8f87bbceacf4bfea0ebd6aaa77f54ac46224a995698b7a5aa52b199f289706cc",
+      "text": "Que pena! Parece que você não tem{NEWLINE}Pokémon suficientes.{SCROLL}Para participar do Pokéathlon, é{NEWLINE}preciso ter pelo menos três Pokémon.{SCROLL}E, quanto mais Pokémon, mais{NEWLINE}divertido fica.{SCROLL}Volte com mais Pokémon, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#38",
+      "source_sha256": "74e6808c84c2efee4631c1ce16162c85f1e437026927ce34bda0ce2640438b26",
+      "text": "Boas-vindas. Aqui é a recepção do{NEWLINE}Pokéathlon em Conexão.{SCROLL}Ora! É a sua primeira vez?{SCROLL}Então passe antes na{NEWLINE}recepção individual.{SCROLL}É o balcão do meio, indo para a{NEWLINE}direita daqui.{SCROLL}Lá explicam como funciona o Pokéathlon,{NEWLINE}então recomendo começar por lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#39",
+      "source_sha256": "be95582481d193177ff8845940ffc16bf9e2d0e496a1660974ba4b0c4e6121e5",
+      "text": "O Pokéathlon em Conexão é um festival{NEWLINE}esportivo em que você e três Pokémon{CLEAR}competem em quatro provas.{SCROLL}Os seus amigos podem entrar no mesmo{NEWLINE}circuito que você.{SCROLL}Há várias provas, conforme o tipo de{NEWLINE}Desempenho de cada Pokémon.{SCROLL}Traga os seus amigos ao Pokéathlon{NEWLINE}em Conexão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#40",
+      "source_sha256": "b3d0585b7125b4edf9440ddb60f76d093a1289357794444ef0a19ffb67e079bc",
+      "text": "O Circuito Velocidade e Salto tem{NEWLINE}quatro provas que exigem boa{CLEAR}Velocidade e bom Salto.{SCROLL}“Barreiras”{NEWLINE}Salte as barreiras e chegue{CLEAR}em primeiro!{SCROLL}“Salto na Lâmpada”{NEWLINE}Pegue depressa as lâmpadas acesas!{SCROLL}“Pega-Disco”{NEWLINE}Pegue os discos rapidinho!{SCROLL}“Revezamento”{NEWLINE}Tudo na Velocidade!{SCROLL}Quem vence recebe a Medalha de{NEWLINE}Velocidade e a Medalha de Salto.{SCROLL}Venha com os amigos e três Pokémon que{NEWLINE}confiem na própria Velocidade e no{CLEAR}próprio Salto!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#41",
+      "source_sha256": "5c65bce9f43fda8425fb113b911bca0c9b96b305f9a37dda4b62210ab6f154ae",
+      "text": "O Circuito Salto e Perícia tem{NEWLINE}quatro provas que exigem bom Salto{CLEAR}e boa Perícia.{SCROLL}“Salto na Lâmpada”{NEWLINE}Salte com perícia e toque nas lâmpadas!{SCROLL}“Pega-Disco”{NEWLINE}Salte e pegue os discos!{SCROLL}“Pega-Bandeira”{NEWLINE}Mova-se com perícia e junte bandeiras!{SCROLL}“Guerra de Neve”{NEWLINE}Mire nos rivais e jogue!{SCROLL}Quem vence recebe a Medalha de Salto e{NEWLINE}a Medalha de Perícia.{SCROLL}Venha com os amigos e três Pokémon{NEWLINE}que confiem no próprio Salto e na{CLEAR}própria Perícia!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#42",
+      "source_sha256": "d5ce6046ff51955a36638b24437c3060d5b8ff193e233b7ad61d449c6d4ad910",
+      "text": "O Circuito Perícia e Força tem{NEWLINE}quatro provas que exigem boa{CLEAR}Perícia e boa Força.{SCROLL}“Futebol”{NEWLINE}Um belo chute, de olho no amanhã!{SCROLL}“Guerra de Neve”{NEWLINE}Mire bem no alvo e jogue!{SCROLL}“Pega-Bandeira”{NEWLINE}Mova-se com perícia e junte bandeiras!{SCROLL}“Quebra-Blocos”{NEWLINE}Quebre os blocos!{SCROLL}Quem vence recebe a Medalha de Perícia{NEWLINE}e a Medalha de Força.{SCROLL}Venha com os amigos e três Pokémon{NEWLINE}que confiem na própria Perícia e na{CLEAR}própria Força!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#43",
+      "source_sha256": "815e304a4e37e1d4cb980ca1fbbffb28901516c19a2a886663f31c5403a71d4c",
+      "text": "O Circuito Força e Vigor tem{NEWLINE}quatro provas que exigem boa{CLEAR}Força e bom Vigor.{SCROLL}“Quebra-Blocos”{NEWLINE}Quebre os blocos!{SCROLL}“Empurra-Círculo”{NEWLINE}Empurre os rivais para fora do círculo!{SCROLL}“Futebol”{NEWLINE}Chute até a exaustão!{SCROLL}“Derruba-Ringue”{NEWLINE}Jogue os rivais para fora do ringue!{SCROLL}Quem vence recebe a Medalha de Força e{NEWLINE}a Medalha de Vigor.{SCROLL}Venha com os amigos e três Pokémon{NEWLINE}que confiem na própria Força e no{CLEAR}próprio Vigor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#44",
+      "source_sha256": "4b1c5050874a34b23bc32e4f1f315da3240ee4a5bb5a62dc1d7f3ae9577ea7a9",
+      "text": "O Circuito Vigor e Velocidade tem{NEWLINE}quatro provas que exigem bom Vigor e{CLEAR}boa Velocidade.{SCROLL}“Revezamento”{NEWLINE}Vigor e Velocidade contam!{SCROLL}“Derruba-Ringue”{NEWLINE}Jogue os rivais para fora do ringue!{SCROLL}“Barreiras”{NEWLINE}Salte as barreiras e chegue{CLEAR}em primeiro!{SCROLL}“Empurra-Círculo”{NEWLINE}Empurre todos e entre no círculo!{SCROLL}Quem vence recebe a Medalha de Vigor e{NEWLINE}a Medalha de Velocidade.{SCROLL}Venha com os amigos e três Pokémon{NEWLINE}que confiem no próprio Vigor e na{CLEAR}própria Velocidade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#45",
+      "source_sha256": "11cdc3191d1c515f2753e091745b537828ba9a9353abe5e93179f6fd9b8b7a6d",
+      "text": "O Circuito Mestre é dificílimo, com{NEWLINE}provas diferentes a cada vez.{SCROLL}É preciso uma equipe versátil, que dê{NEWLINE}conta de qualquer prova!{SCROLL}O Circuito Mestre não dá medalhas,{SCROLL}mas rende o dobro de Pontos de Atleta!{SCROLL}Venha encarar o desafio com os{NEWLINE}seus amigos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#46",
+      "source_sha256": "449adb8eb1ab485a7a594c1d47ecdb4f65f5bccdee38cdbdac516b95864e42dc",
+      "text": "Desta vez, {VAR:0103:0} fez {VAR:0134:1} pontos! São{NEWLINE}{VAR:0135:2} Pontos de Atleta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#47",
+      "source_sha256": "76e1c1fba04ea663e434cc99b40f126a67613b6194933a6ea25fba61525280a3",
+      "text": "Desta vez, {VAR:0103:0} fez {VAR:0134:1} pontos!{SCROLL}Com o bônus em dobro do Circuito{NEWLINE}Mestre, são {VAR:0135:2} Pontos de Atleta!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#48",
+      "source_sha256": "d904e8eef498814abee74fe85ca40cbcd35b13d7637af8cfb399ff435a322887",
+      "text": "Boas-vindas à Loja dos Atletas!{NEWLINE}Suou bastante, não foi?{SCROLL}O suor que escorre! A respiração em{NEWLINE}sintonia! A amizade que brota!{SCROLL}Daqui, torço pela sua vida{NEWLINE}de Pokéatleta!{SCROLL}Os pontos que ganhar no Pokéathlon{NEWLINE}podem ser trocados por prêmios.{SCROLL}Continue competindo e junte muitos!{SCROLL}Pois bem...{SCROLL}Boas-vindas à Loja dos Atletas! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#49",
+      "source_sha256": "5ad6a5ce724e0d57e99f8badc616251faa9bebb41c7ae3a96bb8b6f0364a103d",
+      "text": "Boas-vindas à Loja dos Atletas! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#50",
+      "source_sha256": "ab8b2c8beed13d7af4384924462a245175cea05898eaca088aef51f0e2715ac4",
+      "text": "Trocar os seus pontos por{NEWLINE}{VAR:010A:0}, certo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#51",
+      "source_sha256": "26ace137cd8c99900d838e43680fee8748cf8722854cf73e0abfbf644e744e1b",
+      "text": "Os seus pontos não bastam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#52",
+      "source_sha256": "bee4362e1d233f4d267096bb01b1c814788fd24b811f7f36e1ff01395787acf5",
+      "text": "Você não pode levar mais nada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#53",
+      "source_sha256": "099019e968975a7833f7420996b5117cf9b7c84736636e13bee5b224886d62bd",
+      "text": "Você trocou pontos por {VAR:010A:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#54",
+      "source_sha256": "2c8839033b8ec27d7c21625c72d05ef1650b33d5dfe709831f0a9ae3db55bc59",
+      "text": "Muito obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#55",
+      "source_sha256": "e0c3bd4ded766be1787becf4042b18d77c318d15780105aa617ad1c30c693514",
+      "text": "A pontuação do Pokéathlon...{SCROLL}...a prova da amizade com os seus{NEWLINE}Pokémon, vira pontos!{SCROLL}E aqui você troca os pontos{NEWLINE}por prêmios!{SCROLL}Busque o primeiro lugar no{NEWLINE}Pokéathlon, junte muitos pontos e{CLEAR}volte aqui para trocar!{SCROLL}Deseja mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#56",
+      "source_sha256": "da2ca42c050913a458e6c64d48aa8b5c722ccc55f7866c59ed71ff2501d42fb0",
+      "text": "Boas-vindas!{SCROLL}É aqui que guardamos os recordes{NEWLINE}do Pokéathlon.{SCROLL}Comprando um Cartão de Dados, você{NEWLINE}vê os recordes na tela aqui ao lado!{SCROLL}Tem todo tipo de recorde do{NEWLINE}Pokéathlon! Este, aquele... até uns{CLEAR}meio embaraçosos!{SCROLL}Não deixe de ver!{SCROLL}Quer comprar um Cartão de Dados{NEWLINE}do Pokéathlon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#57",
+      "source_sha256": "642cacff3020610a1c1e164927b1847b06ed416b88d3c7b3d2b7c6f7e794f3c9",
+      "text": "Boas-vindas!{SCROLL}Aqui vendemos o Cartão de Dados,{NEWLINE}com os recordes do Pokéathlon!{SCROLL}Quer comprar um Cartão de Dados? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#58",
+      "source_sha256": "224aa9ffd50e1764c80f8a5cf7f24c956170a61b2cfa2b4ccb3341571fecdd4b",
+      "text": "Hi-hi! Na verdade, sei muito sobre você!{NEWLINE}Por exemplo...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#59",
+      "source_sha256": "5f7cf6098278820727461e3809d0b82aea8fad05b80f0b196f43179c594bbdd9",
+      "text": "O número de vezes que você venceu o{NEWLINE}Pokéathlon é... {VAR:0133:0}, certo? Hi-hi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#60",
+      "source_sha256": "4ace2051bcb2d1580795a646be94234d3ce7ca7507789af78647ee232ddc89cf",
+      "text": "O número de vezes que você venceu o{NEWLINE}Pokéathlon é... {VAR:0133:0}, certo?{SCROLL}Que incrível!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#61",
+      "source_sha256": "0b7e5e566cb915856b2932d8f8be012bd7ba39c1fbaca0d2cf80d9f667fed254",
+      "text": "Viu só? O Pokéathlon registra{NEWLINE}todo tipo de dado. Ficou com{CLEAR}vontade de ver?{SCROLL}É só trocar pontos por Cartões{NEWLINE}de Dados e ver tudo na tela aqui{CLEAR}ao lado.{SCROLL}Experimente!{SCROLL}Deseja mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0305#62",
+      "source_sha256": "89543484a8bb0d4eccf8aa729c9eaace993bac645d1655911a89474a71aefb9c",
+      "text": "Muito obrigada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

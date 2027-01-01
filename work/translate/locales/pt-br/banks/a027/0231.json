@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 231,
+  "source_bank_sha256": "349e0337e4345feeb66b5235a621f65aa4fca268532d65c0c6242e1c3d2ccd3a",
+  "strings": [
+    {
+      "ref": "a027/0231#0",
+      "source_sha256": "4b182a1b791cf97af440ca2f362abc215ea06109139486903881249280024b75",
+      "text": "Estes são os participantes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#1",
+      "source_sha256": "3c82bbc800d7e9d11ce2f2e5817834b92d55adcbefce51b9da6577726e203bdf",
+      "text": "E aqui estão os resultados!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#2",
+      "source_sha256": "a3ffa9739d6d6146b1851e90608fa82e5a55afa4b79ed11e46a4207609abc9e4",
+      "text": "O Toca-Toca de {VAR:0103:0},{NEWLINE}{VAR:0302:1}, ficou mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#3",
+      "source_sha256": "2a17d2f2792209af297b30c78487f7f1dbeee44c814b58035de1619a739245bb",
+      "text": "Quer continuar jogando{NEWLINE}{VAR:0300:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#4",
+      "source_sha256": "7d6739abb05e10909ca875067193a47f1487787349e58f840f46dcfff361d228",
+      "text": "JOGAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#5",
+      "source_sha256": "bf178db876616f66dc54a95d66b65060918500d786e8a30271e254f17858cd52",
+      "text": "NÃO JOGAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#6",
+      "source_sha256": "29665af3a774a1cfaccb8f225fb9ed9d003f11c6f1155411c4753b63b26e60b0",
+      "text": "Alguém não pode jogar.{NEWLINE}O Jogo da Praça será cancelado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#7",
+      "source_sha256": "537856e29d95ba75721aa2ae3b0807165d2c6442d9d9970ae9bca5163f66833d",
+      "text": "Balões estourados por{NEWLINE}todos juntos: {VAR:0133:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#8",
+      "source_sha256": "5c5cd278771b59d6387c20f9838acb1d5de85038dcfbe1f9eba8d474d239629e",
+      "text": "Parabéns! O Toca-Toca{NEWLINE}de todos ficou mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#9",
+      "source_sha256": "f95d22c02cc16f0fc8a5e842f68efb9b373d161430e15b1126a0443d5bfc1e68",
+      "text": "Que pena... O seu Toca-Toca{NEWLINE}não ficou mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#10",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#11",
+      "source_sha256": "3203850c1f37ec375afa6c0f993a4dad3399cac28101ba812bb64dbaa9f14e15",
+      "text": "{VAR:0124:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#12",
+      "source_sha256": "50b18ef619f65900482aa1784aa76d182eef0d1f2fdb139c423175323cf687d8",
+      "text": "{VAR:0125:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#13",
+      "source_sha256": "c2b13abec33f934524adf7cd880a008e32138d9654fba436b6bff6918a26498d",
+      "text": "{VAR:0137:0} Pontos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#14",
+      "source_sha256": "8ca679f2c78ce6112be30e04be185916d4ff68db886acd0395cf6c4576090bb4",
+      "text": "{VAR:0136:0} Pontos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#15",
+      "source_sha256": "31e55d2f9cfcbd1bf49c2bc22b542fcf890e02a937169522a9a552eead402323",
+      "text": "Comunicando. Aguarde...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#16",
+      "source_sha256": "7256881bb0ae39e4cbe362d00ce614d50e32243d3bb0de13a95238dd9ddd6cee",
+      "text": "{VAR:0300:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#17",
+      "source_sha256": "b3e06708a9e7528ad7d50428786f43b6a97641529b6f7fd2fdcdb37acf1e21d7",
+      "text": "Parabéns!{NEWLINE}{VAR:0103:0} venceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#18",
+      "source_sha256": "d2f52c4a10e207440080a33cd6fd4334b3bad4b25f9c50eb87986688a6ea3919",
+      "text": "{VAR:0103:0}{NEWLINE}não conseguiu vencer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#19",
+      "source_sha256": "45a54fb8164e83c0bf1609af527c77cb2f8c047661fa807aa419bdf6d3f53575",
+      "text": "Mas o seu Toca-Toca não{NEWLINE}pode ficar mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#20",
+      "source_sha256": "201c122a75026c7c74c613a5f69aa4d31af94b2f1c4d5ad715c7b1c518c8042d",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}: o Toca-Toca{NEWLINE}{VAR:0302:1} ficou mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#21",
+      "source_sha256": "725a0a8edb637ab2711984587287115f7f7514652b17969964015dcd0ebf16b2",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#22",
+      "source_sha256": "0d89e4e0498ae08e73b45afb33734b75384f56140cca71f49c42d802384e72c7",
+      "text": "Parabéns!{NEWLINE}{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0} venceu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0231#23",
+      "source_sha256": "fca36042d6f963f3c508669fc140d21b2f21783be6fe9ab58514904665ddf3da",
+      "text": "{VAR:FF00:2}{VAR:0103:0}{VAR:FF00:0}{NEWLINE}não conseguiu vencer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

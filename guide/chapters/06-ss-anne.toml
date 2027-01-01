@@ -1,39 +1,39 @@
 id = "ch06-ss-anne"
 order = 6
-title = "Chapter 6: The S.S. Anne"
-summary = "The party on board, the Team Rocket hijack and the one chance to save the ship."
+title = "Capítulo 6: O S.S. Anne"
+summary = "A festa a bordo, o sequestro da Equipe Rocket e a única chance de salvar o navio."
 kind = "story"
-hidden_items = ["Vermilion Harbor pier"]
+hidden_items = ["Píer do Porto de Vermilion"]
 intro = """
-The S.S. Anne leaves Vermilion Harbor on a cruise to Olivine City, and Team Rocket has other plans. You can only board with the **Thunder Badge** and the **S.S. Ticket** Bill gave you at the Sea Cottage.
+O S.S. Anne parte do Porto de Vermilion em um cruzeiro para Olivine City, e a Equipe Rocket tem outros planos. Você só pode embarcar com a **Insígnia do Trovão** e o **S.S. Ticket** que Bill deu a você na Cabana do Mar.
 
-**Main quest in this chapter:** survive the party, follow the Teddiursa trail, stop the hijack and **win the final fight against Archie with the bomb defused**. There is no retry once you have fought Archie. If the ship sinks, later NPCs in Johto speak as if passengers died, and the S.S. Anne passenger gift in Celadon never appears.
+**Missão principal neste capítulo:** sobreviva à festa, siga a trilha da Teddiursa, impeça o sequestro e **vença a luta final contra Archie com a bomba desarmada**. Não há segunda tentativa depois que você enfrenta Archie. Se o navio afundar, NPCs posteriores em Johto falam como se passageiros tivessem morrido, e o presente do passageiro do S.S. Anne em Celadon nunca aparece.
 
-Beating Archie also opens Rock Tunnel's north entrance for the next chapter, and Cynthia leaves the Route 10 Pokémon Center.
+Derrotar Archie também abre a entrada norte de Rock Tunnel para o próximo capítulo, e Cynthia deixa o Centro Pokémon da Rota 10.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Boarding.** At Vermilion Harbor the clerk lets you through once you have the Thunder Badge and the S.S. Ticket (the ticket is Bill's thank-you from Chapter 3). **Save first**: two orders of events below can leave you stuck on the ship for good.
+**Embarque.** No Porto de Vermilion o funcionário deixa você passar assim que tiver a Insígnia do Trovão e o S.S. Ticket (o bilhete é o agradecimento de Bill do Capítulo 3). **Salve antes**: duas ordens de eventos abaixo podem travar você no navio para sempre.
 """
-evidence = "script file 154 (harbor greeter: L890 CheckBadge 2 else 'final preparations, come back later'; L946 HasItem 478 S.S. Ticket else 'You don't seem to have an S.S. Ticket'); ticket given in file 217 @1249 (Chapter 3)."
+evidence = "script file 154 (recepcionista do porto: L890 CheckBadge 2 senão 'preparativos finais, volte depois'; L946 HasItem 478 S.S. Ticket senão 'Você não parece ter um S.S. Ticket'); bilhete entregue no file 217 @1249 (Capítulo 3)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**The old man, then the girl's Honey.** From the moment you board, the party guests stand in the main hall and Blue offers a battle. Do it in this order: **beat the old man in the main hall first**, do **not** talk to Blue yet, then help the girl with the Teddiursa in the first north-west cabin. She wants Honey: give her yours, or swap one Shoal Salt with the cook in the B1F kitchen for Honey (a merchant in the hall sells Shoal Salt for $1,500). Her grandfather rewards you with a Water Stone. Giving the Honey before the old man's battle, or talking to Blue first, soft-locks the story.
+**O idoso, depois o Honey da garota.** Desde o momento em que você embarca, os convidados da festa ficam no salão principal e Blue oferece uma batalha. Faça nesta ordem: **derrote o idoso no salão principal primeiro**, **não** fale com o Blue ainda, depois ajude a garota com a Teddiursa na primeira cabine noroeste. Ela quer Honey: dê o seu, ou troque um Shoal Salt com o cozinheiro na cozinha do B1F por Honey (um mercador no salão vende Shoal Salt por $1.500). O avô dela recompensa você com uma Water Stone. Dar o Honey antes da batalha do idoso, ou falar com Blue primeiro, trava a história.
 """
 unlocks = ["q-0050"]
-evidence = "guide/03-vermilion-to-celadon.md q-0050 (script files 161, 162, 156 scripts 22/23, 157; flags 1423, 1424, 1440). Emulator-tested order per that entry."
+evidence = "guide/03-vermilion-to-celadon.md q-0050 (script files 161, 162, 156 scripts 22/23, 157; flags 1423, 1424, 1440). Ordem testada em emulador conforme aquela entrada."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**The party battles.** Win over the six guests in the main hall (Blue, the old boy, the Raticate Gentleman, the Trainer at the north, the Trainer on the west who "had my eye on you" and Sabrina's Psychic student). The waiter then wants to serve the food, but the Teddiursa has run off: go down to the B1F kitchen, where it is eating honey from the fridge. Back in the hall the Team Rocket hijack begins; you and Green/Red fight three Multi Battles in a row.
+**As batalhas da festa.** Vença os seis convidados no salão principal (Blue, o velhote, o Cavalheiro do Raticate, o Treinador ao norte, o Treinador a oeste que estava "de olho em você" e o aluno Psíquico da Sabrina). O garçom então quer servir a comida, mas a Teddiursa fugiu: desça até a cozinha do B1F, onde ela está comendo mel da geladeira. De volta ao salão começa o sequestro da Equipe Rocket; você e Green/Red lutam três Batalhas Múltiplas seguidas.
 """
 unlocks = ["q-0051"]
 evidence = "guide/03 q-0051 (file 156 scripts 30-32, 34, 40; 162 scripts 5, 6; 158 script 5)"
@@ -42,19 +42,19 @@ evidence = "guide/03 q-0051 (file 156 scripts 30-32, 34, 40; 162 scripts 5, 6; 1
 id = "s04"
 main = true
 text = """
-**The bomb and Archie.** After the hijack, go down to the B1F engine room and beat the "maintenance" man to **defuse the bomb**. Then climb to the captain's cabin and fight Archie. You can lose his first battle, but **the last one must be won** or the ship sinks even with the bomb defused. With the bomb defused and Archie beaten, the Captain sails back to Vermilion and Lt. Surge gives you a Magnet outside.
+**A bomba e Archie.** Após o sequestro, desça à sala de máquinas no B1F e derrote o homem da "manutenção" para **desarmar a bomba**. Depois suba à cabine do capitão e enfrente Archie. Você pode perder a primeira batalha dele, mas **a última precisa ser vencida** ou o navio afunda mesmo com a bomba desarmada. Com a bomba desarmada e Archie derrotado, o Capitão navega de volta a Vermilion e Lt. Surge dá um Magnet lá fora.
 """
 unlocks = ["q-0052"]
-evidence = "guide/03 q-0052 (file 162 script 9; file 157 script 4: only @2154 sets 'bomb defused'; a loss on the last Archie fight jumps to the sinking). Aftermath: Archie fight sets Cynthia's Route 10 hide flag 1102 (157 @1492) and removes the Rock Tunnel guard (see chapter 7)."
+evidence = "guide/03 q-0052 (file 162 script 9; file 157 script 4: apenas @2154 ativa 'bomba desarmada'; derrota na última luta de Archie pula para o naufrágio). Consequências: luta de Archie ativa flag de ocultação da Cynthia na Rota 10 1102 (157 @1492) e remove o guarda de Rock Tunnel (veja capítulo 7)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**After the ship.** Blue says he is aiming for Kanto's eight Badges; Green/Red warns you about Team Rocket. The guard in front of Rock Tunnel's north door is gone, so the tunnel is open, and Cynthia has left the Route 10 Pokémon Center.
+**Depois do navio.** Blue diz que está mirando as oito Insígnias de Kanto; Green/Red avisa sobre a Equipe Rocket. O guarda na frente da porta norte de Rock Tunnel sumiu, então o túnel está aberto, e Cynthia saiu do Centro Pokémon da Rota 10.
 """
 closes = ["q-0052"]
-evidence = "script file 157 (@1488-@1496 the Archie fight sets hide flags 1101 (Steven on Route 10), 1102 (Cynthia in the Route 10 Pokémon Center) and 1092 (the 'archaeologists at work' guard in front of the Rock Tunnel door); @1961-@2117 Blue/Green lines; Surge's Magnet only with the bomb defused) Closes q-0052: the bomb can only be defused between the hijack and the last Archie fight (guide/03 q-0052 When line), which has been played by now."
+evidence = "script file 157 (@1488-@1496 a luta de Archie ativa flags de ocultação 1101 (Steven na Rota 10), 1102 (Cynthia no Centro Pokémon da Rota 10) e 1092 (o guarda de 'arqueólogos trabalhando' na frente da porta de Rock Tunnel); @1961-@2117 falas de Blue/Green; Magnet de Surge apenas com a bomba desarmada) Fecha q-0052: a bomba só pode ser desarmada entre o sequestro e a última luta com Archie (guide/03 q-0052 linha Quando), que já foi jogada a essa altura."
 
 [[quests]]
 id = "q-0050"
@@ -67,4 +67,4 @@ needs = ["q-0050"]
 id = "q-0052"
 missable = true
 needs = ["q-0051"]
-available_note = "One chance: the ship sinks if the bomb isn't defused or you lose the last fight with Archie."
+available_note = "Chance única: o navio afunda se a bomba não for desarmada ou se você perder a última luta contra Archie."

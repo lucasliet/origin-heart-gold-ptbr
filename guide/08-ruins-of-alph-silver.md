@@ -1,25 +1,25 @@
-# Ruins of Alph: blocked grass and Silver's door
+# Ruins of Alph: grama bloqueada e a porta do Silver
 
-**Can't get past the grass or enter the door where Silver is waiting?** The green patch beside the north-east ruin is solid scenery. You can't walk through it. Go around the large ruin immediately south of the doorway and approach from the east (right).
+**Não consegue passar pela grama nem entrar pela porta onde o Silver está esperando?** O trecho verde ao lado da ruína do nordeste é cenário sólido. Não dá para atravessá-lo. Dê a volta na ruína grande logo ao sul da porta e aproxime-se pelo leste (direita).
 
-1. **Start at the blocked green patch.** Step left onto the main path, then head south (down). Keep left of the person beside the large ruin.
+1. **Comece no trecho verde bloqueado.** Dê um passo para a esquerda até o caminho principal e depois siga para o sul (baixo). Mantenha-se à esquerda da pessoa ao lado da ruína grande.
 
-   ![Ruins of Alph: the blocked grass beside the Kabuto chamber, with the player on the path to its left.](images/ruins-of-alph-blocked-grass.png)
+   ![Ruins of Alph: a grama bloqueada ao lado da câmara de Kabuto, com o jogador no caminho à esquerda.](images/ruins-of-alph-blocked-grass.png)
 
-2. **Go around the bottom of the large ruin.** Turn east (right) below it, toward the path beside the trees.
+2. **Contorne a parte de baixo da ruína grande.** Vire para o leste (direita) abaixo dela, em direção ao caminho junto às árvores.
 
-   ![Below the large ruin, the player has turned right onto the southern path beside the trees.](images/ruins-of-alph-south-path.png)
+   ![Abaixo da ruína grande, o jogador virou para a direita no caminho sul ao lado das árvores.](images/ruins-of-alph-south-path.png)
 
-3. **Follow the eastern path north (up).** Continue around the right side of the ruins toward the narrow passage.
+3. **Siga pelo caminho leste para o norte (cima).** Continue contornando o lado direito das ruínas até a passagem estreita.
 
-   ![The player on the eastern path between the ruins and the trees, heading north toward the Kabuto chamber.](images/ruins-of-alph-east-path.png)
+   ![O jogador no caminho leste entre as ruínas e as árvores, seguindo para o norte rumo à câmara de Kabuto.](images/ruins-of-alph-east-path.png)
 
-4. **Turn west (left) toward the door, then walk north into it.** This is the Kabuto-puzzle chamber where you meet Silver.
+4. **Vire para o oeste (esquerda) em direção à porta e entre para o norte.** Esta é a câmara do quebra-cabeça de Kabuto onde você encontra o Silver.
 
-   ![The player directly in front of the Kabuto chamber entrance after approaching from the right.](images/ruins-of-alph-kabuto-door.png)
+   ![O jogador diretamente em frente à entrada da câmara de Kabuto após se aproximar pela direita.](images/ruins-of-alph-kabuto-door.png)
 
-**Silver isn't inside?** Speak to the Research Center assistant, then ask **both Gold and Crystal about Molly**, answering Yes to each. See [the missing Molly story steps](08-cherrygrove-to-azalea.md#ruins-of-alph-the-missing-molly-story-chapter-how-to-move-it-along).
+**O Silver não está lá dentro?** Fale com o assistente do Centro de Pesquisa e depois pergunte **tanto ao Gold quanto à Crystal sobre a Molly**, respondendo Sim para cada um. Veja [os passos perdidos da história da Molly](08-cherrygrove-to-azalea.md#ruins-of-alph-os-passos-perdidos-da-história-da-molly-como-avançar).
 
-The blocked shortcut is also present in the original Chinese hack. The route above was walked successfully in the English version.
+O atalho bloqueado também está presente na hack chinesa original. A rota acima foi percorrida com sucesso no emulador.
 
-*Source:* Map 113 collision and event data compared between untouched CN v4.0.3 and the local English build; actual walking reached map 312 through the door at (436,266). Investigation and screenshot provenance: work/notes/alph_kabuto_door_report_20261010.md; emulator captures 2026-10-10. Screenshots show the walking route; NPCs may differ with story progress.
+*Fonte:* dados de colisão e eventos do mapa 113 comparados entre a versão CN v4.0.3 intocada e a build traduzida local; a caminhada real alcançou o mapa 312 pela porta em (436,266). Investigação e proveniência das capturas: work/notes/alph_kabuto_door_report_20261010.md; capturas em emulador 2026-10-10. As capturas mostram o trajeto; os NPCs podem variar conforme o progresso da história.

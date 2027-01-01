@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 695,
+  "source_bank_sha256": "33b55bfe7d01997774c1d06b96a72e92af0791cc0333566273727054b021b0d2",
+  "strings": [
+    {
+      "ref": "a027/0695#0",
+      "source_sha256": "7efceec887381330b1a925afc4eb839a3d1167141176d35dc44c5ba745b2d565",
+      "text": "Jack",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#1",
+      "source_sha256": "452a897d6862b507680196e750b680b58475ebbc2588bc6df96ff6152fddd6c3",
+      "text": "Você sabe mesmo das coisas! Gostei!{SCROLL}Para ganhar mais batalhas, vamos{NEWLINE}trocar informações.{SCROLL}Quando eu souber de algo, ligo{NEWLINE}para contar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#2",
+      "source_sha256": "de345a7bfefa9dbe07138c2f62c3b4d0af2919c2fff48fcee8eaab7bd9972241",
+      "text": "Quando eu souber de algo, ligo{NEWLINE}para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#3",
+      "source_sha256": "959b75ca6ec4e115f040ec5533e621267972e0384094bca928b916d2a33cf3b0",
+      "text": "Ah, que pena... Se mudar de ideia sobre{NEWLINE}o telefone, venha falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#4",
+      "source_sha256": "080da196460714a583ac26ce13fd044155fe52411f3f9b518bd724eb26e5b970",
+      "text": "Para ganhar mais batalhas, vamos{NEWLINE}trocar informações.{SCROLL}Quando eu souber de algo, ligo{NEWLINE}para contar. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#5",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0695#6",
+      "source_sha256": "93d8b06641bd617abfa1b9accf8a60bb97b7eea8bc52e0803c3423ec21655c33",
+      "text": "O que foi? Estamos tão perto! Por que{NEWLINE}não vem falar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#7",
+      "source_sha256": "844b7c55f40991ab2587cdbababe1c2ff9d0aff6812e84b6da5c519c986713e7",
+      "text": "O meu {VAR:0100:10} ficou inteligente de{NEWLINE}repente! Deve ser mais inteligente do{CLEAR}que o seu Pokémon.{SCROLL}Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#8",
+      "source_sha256": "b5b9e502882b77aa74a7059bac41d4e51b20e55bbbf07ffda8bccf0a1c6ab044",
+      "text": "Outro dia, derrotei um {VAR:0100:11}{NEWLINE}com facilidade!{SCROLL}Será efeito das informações{NEWLINE}que trocamos?{SCROLL}Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#9",
+      "source_sha256": "bc46f546b0042d090616d0091020ee08a328964fb7a6a4e26901743281f7d9d6",
+      "text": "Outro dia, quase peguei{NEWLINE}um {VAR:0100:11}...{SCROLL}Se eu soubesse um pouco mais, com{NEWLINE}certeza teria conseguido...{SCROLL}Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#10",
+      "source_sha256": "19310577d397ddbff25e1a6e19a8add0fe095423b554eac3a2e0035c897358f0",
+      "text": "Sabia?{SCROLL}Quando chove, Trovão tem mais chance{NEWLINE}de acertar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#11",
+      "source_sha256": "b304bcce51b7ba3b7e5ed838368fd9b58b5c47f1cf630a2350415abdde5facd0",
+      "text": "Sabia?{SCROLL}Se usar Rolagem depois de Defesa{NEWLINE}Enrolada, o poder de Rolagem aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#12",
+      "source_sha256": "e7745b6132804a355faf03b2c81a68b0de1bf1b459c89da042ab197eb020c272",
+      "text": "Sabia?{SCROLL}Sob sol forte, Raio Solar não{NEWLINE}precisa carregar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#13",
+      "source_sha256": "640fd23bc53d60ce9d3fa8196bb87286a74a90d7108f6a300e4427d28171b8b1",
+      "text": "Sabia?{SCROLL}Se o adversário usar Minimizar, o poder{NEWLINE}de Pisotear aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#14",
+      "source_sha256": "4c94b942f4b8ea4116530187895060074db24a701977a2060339d4046ec9a0d7",
+      "text": "Sabia?{SCROLL}Se usar Lufada de Vento quando o{NEWLINE}adversário estiver no céu, o poder do{CLEAR}golpe aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#15",
+      "source_sha256": "511611d24a8285ede06ed376604255422037f16930010091289d930408c12c71",
+      "text": "Sabia?{SCROLL}Se usar Tornado quando o{NEWLINE}adversário estiver no céu, o poder{CLEAR}do golpe aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#16",
+      "source_sha256": "7ceaf6d1d2c91ee5f52b1e3244e05bdc95aa67606b5a3f0bf2022647635b8d1d",
+      "text": "Sabia?{SCROLL}Se usar Terremoto quando o adversário{NEWLINE}estiver debaixo da terra, o poder do{CLEAR}golpe aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#17",
+      "source_sha256": "ac11d9d570c330eedc21991057931259194950f628674c0a4c2d3d0615f3af0c",
+      "text": "Sabia?{SCROLL}Se usar Magnitude quando o adversário{NEWLINE}estiver debaixo da terra, o poder do{CLEAR}golpe aumenta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#18",
+      "source_sha256": "1a0f8c5c9c8edc27f3de145c7eb0e69f1b408a06937ac6ff9a6f9ef98bef421c",
+      "text": "Sabia?{SCROLL}Pokémon dos tipos Pedra, Terrestre{NEWLINE}e Aço não sofrem dano na tempestade{CLEAR}de areia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#19",
+      "source_sha256": "3dd75c82212752ce323c1c08199be4cda02f9d091b69fc44767efc642b9995a9",
+      "text": "Sabia?{SCROLL}Sob sol forte, os golpes do tipo Água{NEWLINE}ficam mais fracos do que o normal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#20",
+      "source_sha256": "e2c8f14b4e76d12ac59981d94c0a3ff5a41b341761de87bcb0d40ea7f8e1a8f6",
+      "text": "Sabia?{SCROLL}Quando chove, os golpes do tipo Fogo{NEWLINE}ficam mais fracos do que o normal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#21",
+      "source_sha256": "f8faa2221e49055c8c8bdc5d6a284db7b9f21cdfd27126f4a57ef9ed08682e74",
+      "text": "Ei, que tal uma batalha? Vou{NEWLINE}mostrar uma tática de quem sabe{CLEAR}usar o que aprendeu!{SCROLL}Local: {VAR:0104:3}! Quando{NEWLINE}chegar, venha falar comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#22",
+      "source_sha256": "c6c07cd3db4dcae16fe9835bac19ae704e7a72faffdeb5c93cd4ee7b1ad973d1",
+      "text": "Ei, {VAR:0103:0}!{SCROLL}Lembra do nosso combinado? Venha{NEWLINE}logo batalhar!{SCROLL}Local: {VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#23",
+      "source_sha256": "c6c07cd3db4dcae16fe9835bac19ae704e7a72faffdeb5c93cd4ee7b1ad973d1",
+      "text": "Ei, {VAR:0103:0}!{SCROLL}Lembra do nosso combinado? Venha{NEWLINE}logo batalhar!{SCROLL}Local: {VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0695#24",
+      "source_sha256": "677082aa70d6be266931c63365d46126bdebb0dd23eeadb542566d606a68d725",
+      "text": "Consegui umas informações com um amigo{NEWLINE}e quero dividir com alguém. Se quiser{CLEAR}saber, eu conto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

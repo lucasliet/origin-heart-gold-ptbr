@@ -1,93 +1,93 @@
 id = "ch07-rock-tunnel-lavender"
 order = 7
-title = "Chapter 7: Rock Tunnel and Lavender Town"
-summary = "Rescue Prof. Hale in Rock Tunnel, then Lavender Town and the haunted Pokémon Tower."
+title = "Capítulo 7: Rock Tunnel e Lavender Town"
+summary = "Resgate o Prof. Hale no Rock Tunnel, depois Lavender Town e a assombrada Torre Pokémon."
 kind = "story"
-hidden_items = ["Rock Tunnel", "Rock Tunnel B1F", "Route 10 South", "Route 12", "Route 13"]
+hidden_items = ["Rock Tunnel", "Rock Tunnel B1F", "Rota 10 Sul", "Rota 12", "Rota 13"]
 intro = """
-With the S.S. Anne behind you, the road goes through Rock Tunnel to Lavender Town. Team Rocket is after Prof. Hale's research in the tunnel, and in Lavender it is after something in the Pokémon Tower.
+Com o S.S. Anne para trás, a estrada segue pelo Rock Tunnel até Lavender Town. A Equipe Rocket está atrás da pesquisa do Prof. Hale no túnel, e em Lavender está atrás de algo na Torre Pokémon.
 
-**Main quest in this chapter:** rescue Prof. Hale in Rock Tunnel, climb Pokémon Tower (**twice**, with a trip back to Cubone in between), and reach the end of the tower story, when Agatha breaks up Team Rocket there. Afterwards the guard at the Route 8 gatehouse lets you into Saffron City.
+**Missão principal neste capítulo:** resgate o Prof. Hale no Rock Tunnel, suba a Torre Pokémon (**duas vezes**, com uma volta até o Cubone entre elas) e chegue ao fim da história da torre, quando Agatha dispersa a Equipe Rocket ali. Depois disso o guarda na guarita da Rota 8 deixa você entrar em Saffron City.
 
-Three things close as you go: the Underground Path (the Rock Tunnel rescue), the tower's optional Trainers if you skip them (they vanish after the two illusion grunts), and Cynthia's optional battle on Route 12 (she leaves when you first reach Saffron).
+Três coisas fecham pelo caminho: o Caminho Subterrâneo (o resgate no Rock Tunnel), os Treinadores opcionais da torre se você os pular (eles somem após os dois recrutas das ilusões) e a batalha opcional da Cynthia na Rota 12 (ela sai quando você chega a Saffron pela primeira vez).
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Rock Tunnel.** Enter from the north door on Route 10 (a Pokémon that knows Flash lights the cave). Somewhere inside, Prof. Hale shouts that someone is stealing his research: Jessie, James and Meowth have him cornered. Beat them in a Double Battle. **The rescue closes the Underground Path doorways** (an invisible barrier stops you at each one).
+**Rock Tunnel.** Entre pela porta norte na Rota 10 (um Pokémon que conheça Flash ilumina a caverna). Em algum lugar lá dentro, o Prof. Hale grita que alguém está roubando a pesquisa dele: Jessie, James e Meowth o encurralaram. Derrote-os em uma Batalha em Dupla. **O resgate fecha as portas do Caminho Subterrâneo** (uma barreira invisível barra você em cada uma).
 """
 closes = ["q-0034"]
 unlocks = ["q-0059"]
-evidence = "script file 129 (scripts 3-5 coord triggers at 26,15 / 24,35 / 32,29 var 0x40B2 = 0; Double Battle trainers 974+975 @838; @1101-@1141: sets 1153 (shops/gates in Lavender), 1567 (needed for the tower's 'Mom' fight) and ClearFlag 1226, the hide flag of the Underground Path doorway blockers, so the blockers return)"
+evidence = "script file 129 (scripts 3-5 gatilhos por coordenada em 26,15 / 24,35 / 32,29 var 0x40B2 = 0; Batalha em Dupla treinadores 974+975 @838; @1101-@1141: ativa 1153 (lojas/portões em Lavender), 1567 (necessária para a luta 'Mãe' na torre) e ClearFlag 1226, a flag de ocultação dos bloqueadores de porta do Caminho Subterrâneo, então os bloqueadores voltam)"
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**Rock Tunnel's hide-and-seek.** On the lower level a schoolkid "seeker" wants you to find four of his friends hidden in the tunnel: the corner kid (battle him *carefully*: losing freezes the game), the fake archaeologist, a "Pikachu" and a ninja disguised as a boulder. He pays you TM80 Rock Slide.
+**O esconde-esconde do Rock Tunnel.** No andar inferior um estudante "pegador" quer que você encontre quatro amigos dele escondidos no túnel: o garoto do canto (batalhe com ele *com cuidado*: perder congela o jogo), o falso arqueólogo, um "Pikachu" e um ninja disfarçado de pedra. Ele paga com TM80 Rock Slide.
 """
-evidence = "guide/03-vermilion-to-celadon.md q-0059 (script file 129 scripts 8, 10-12, 18; hack bug: a loss to the corner kid freezes, D-1395 / D-1548)"
+evidence = "guide/03-vermilion-to-celadon.md q-0059 (script file 129 scripts 8, 10-12, 18; bug da hack: perder para o garoto do canto congela, D-1395 / D-1548)"
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Lavender Town.** Beyond the tunnel, a girl on Route 10 just south-east of the south exit asks you not to go. The Lavender fortune-teller can turn that into a curse that keeps pulling you back into town (Cleanse Tags break it, see the quest). The House of Memories trades one Big Pearl for one Heart Scale, as often as you like.
+**Lavender Town.** Depois do túnel, uma garota na Rota 10 logo a sudeste da saída sul pede para você não ir. A cartomante de Lavender pode transformar isso em uma maldição que fica puxando você de volta para a cidade (Cleanse Tags a quebram, veja a missão). A Casa das Memórias troca uma Big Pearl por uma Heart Scale, quantas vezes você quiser.
 """
 unlocks = ["q-0061", "q-0063"]
-evidence = "script files 194 (girl), 771 (fortune-teller), 765/770 (storyteller, Heavy Ball), 772 script 4 (Heart Scale trade L296-L391, no one-time flag)"
+evidence = "script files 194 (garota), 771 (cartomante), 765/770 (contador de histórias, Heavy Ball), 772 script 4 (troca de Heart Scale L296-L391, sem flag de uso único)"
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Pokémon Tower, first climb.** Beat Blue at the stairs and climb. At the upper staircase a voice sends you back: nothing lets you continue yet. Go to Mr. Fuji's Volunteer Pokémon House (door about eight steps south of the Pokémon Center door) and talk to Cubone, who now warms to you, cries and runs out of the house. Let the scene finish.
+**Torre Pokémon, primeira subida.** Derrote Blue na escada e suba. Na escada superior uma voz manda você voltar: nada permite continuar ainda. Vá à Casa de Pokémon Voluntários do Sr. Fuji (porta cerca de oito passos ao sul da porta do Centro Pokémon) e fale com Cubone, que agora se afeiçoa a você, chora e sai correndo da casa. Deixe a cena terminar.
 """
-evidence = "guide/03 q-0062 (first-climb/Cubone sequence checked against the Chinese v4.0.3 scripts: file 17 script 2 @128-167 sets flag 2276; file 769 script 6 L2399 resets the tower and clears flag 1155/1356; Blue = trainer 200, coord script 4 at x=14 z=2-5)"
+evidence = "guide/03 q-0062 (sequência primeira subida/Cubone verificada contra os scripts do chinês v4.0.3: file 17 script 2 @128-167 ativa flag 2276; file 769 script 6 L2399 reinicia a torre e limpa flag 1155/1356; Blue = treinador 200, coord script 4 em x=14 z=2-5)"
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Pokémon Tower, return climb.** The tower's Trainers and illusions now appear, including "Mom" (**answer No and win**; she blocks the only way on). After you beat the two illusion grunts, the Magcargo behind them can be caught (catch it before you take any stairs; a loss freezes the game). Grab the Silph Scope that appears, and fight the Trainers you skipped before you take a staircase: they vanish afterwards. Then Maxie, Team Rocket and Mr. Fuji, until Agatha breaks up the Team Rocket group in the tower.
+**Torre Pokémon, subida de volta.** Os Treinadores e ilusões da torre agora aparecem, incluindo "Mãe" (**responda Não e vença**; ela bloqueia o único caminho adiante). Depois de derrotar os dois recrutas das ilusões, o Magcargo atrás deles pode ser capturado (capture-o antes de usar qualquer escada; perder congela o jogo). Pegue o Silph Scope que aparece e enfrente os Treinadores que pulou antes de pegar uma escada: eles somem depois. Em seguida vêm Maxie, Equipe Rocket e Sr. Fuji, até Agatha dispersar o grupo da Equipe Rocket na torre.
 """
 unlocks = ["q-0062"]
-evidence = "guide/03 q-0062 (file 17 scripts 4, 7, 10, 12; 'Mom' trainer 207 needs flag 1567 = the Rock Tunnel rescue; hack bug: a loss to the Magcargo freezes)"
+evidence = "guide/03 q-0062 (file 17 scripts 4, 7, 10, 12; 'Mãe' treinador 207 exige flag 1567 = o resgate no Rock Tunnel; bug da hack: perder para o Magcargo congela)"
 
 [[steps]]
 id = "s06"
 main = false
 text = """
-**Mr. Fuji's house.** After Agatha, the Cubone is yours to take, Mr. Fuji gives you the Poké Flute and then the Mystery Stone (talk to him twice).
+**Casa do Sr. Fuji.** Depois de Agatha, o Cubone é seu se quiser levar, o Sr. Fuji dá a Poké Flute e depois a Mystery Stone (fale com ele duas vezes).
 """
 unlocks = ["q-0064"]
-evidence = "script file 769 (scripts 7, 8; L1662), file 17 @8203 (shows Cubone)"
+evidence = "script file 769 (scripts 7, 8; L1662), file 17 @8203 (mostra Cubone)"
 
 [[steps]]
 id = "s07"
 main = true
 text = """
-**Route 8 and Saffron's east gate.** East of Lavender, Route 8 has a quarrelling Persian and Skitty owner pair that rewards you with TM40 Aerial Ace. At the Route 8 gatehouse the guard first says Saffron is under lockdown, then lets you through as one of the Trainers Lady Agatha mentioned. That opens Saffron City's gates for you. **Before you walk in,** battle Cynthia at the north end of Route 12 if you want to (next step): she leaves when you first reach Saffron.
+**Rota 8 e o portão leste de Saffron.** A leste de Lavender, a Rota 8 tem o par de donos brigando por Persian e Skitty que recompensa você com TM40 Aerial Ace. Na guarita da Rota 8 o guarda primeiro diz que Saffron está sob bloqueio, depois deixa você passar como um dos Treinadores mencionados pela Senhora Agatha. Isso abre os portões de Saffron City para você. **Antes de entrar**, enfrente Cynthia na ponta norte da Rota 12 se quiser (próximo passo): ela sai quando você chega a Saffron pela primeira vez.
 """
 unlocks = ["q-0069"]
-evidence = "script file 189 (Route 8 gatehouse coord script 2: when flag 1153 is clear, 'Oh! You're one of the young Trainers Lady Agatha mentioned! ... go right ahead!' sets var 0x409F = 1); flag 1153 is set by the Rock Tunnel rescue (129 @1105) and cleared at the end of the tower story (17 @8199). Route 5/6 gates (182/185) stay shut while 0x409F = 0. Route 8 owners: file 188 scripts 3, 4, 5, 11."
+evidence = "script file 189 (guarita da Rota 8 coord script 2: quando flag 1153 está limpa, 'Ah! Você é um dos jovens Treinadores que a Senhora Agatha mencionou! ... pode passar!' define var 0x409F = 1); flag 1153 é ativada pelo resgate no Rock Tunnel (129 @1105) e limpa no fim da história da torre (17 @8199). Portões das Rotas 5/6 (182/185) ficam fechados enquanto 0x409F = 0. Donos da Rota 8: file 188 scripts 3, 4, 5, 11."
 
 [[steps]]
 id = "s08"
 main = false
 text = """
-**Silence Bridge (Route 12) and Route 13.** South of Lavender, the long bridge on Route 12 is open once the tower story is over. A sleeping Snorlax blocks it halfway: wake it with the **Poké Flute** from Mr. Fuji. North of the Snorlax you meet the TM salesman, the fish-zapper and the Milotic, and the couple whose Pokémon Team Rocket killed; south of it are the Fishing Guru (Super Rod, needs the Good Rod from Vermilion), Bug Catcher Harlan (if the Route 9 girl let her Butterfree go), Picnicker Lily and Prof. Birch. Route 13 beyond is an amateur "Southeast League".
+**Silence Bridge (Rota 12) e Rota 13.** Ao sul de Lavender, a longa ponte na Rota 12 abre assim que a história da torre termina. Um Snorlax adormecido a bloqueia no meio: acorde-o com a **Poké Flute** do Sr. Fuji. Ao norte do Snorlax você encontra o vendedor de TMs, o eletrocutador de peixes e o Milotic, e o casal cujo Pokémon a Equipe Rocket matou; ao sul dele ficam o Guru da Pesca (Super Rod, exige a Good Rod de Vermilion), o Caça-Insetos Harlan (se a garota da Rota 9 soltou o Butterfree dela), a Piqueniqueira Lily e o Prof. Birch. Além fica a Rota 13, com uma "Liga do Sudeste" amadora.
 
-**Two of these end soon:** Cynthia's optional battle at the north end of Route 12 ends when you reach Saffron for the first time (Chapter 8), and **Prof. Birch's Torchic is lost for good when the Rainbow Badge scene plays** in Celadon (Chapter 8). So wake the Snorlax and talk to Birch before you win the Rainbow Badge. From Route 13 you cannot walk on to Route 14 and Fuchsia yet: a League member blocks the way until the Battle Marathon is over or cancelled (Chapter 9).
+**Duas dessas coisas terminam logo:** a batalha opcional da Cynthia na ponta norte da Rota 12 acaba quando você chega a Saffron pela primeira vez (Capítulo 8), e **o Torchic do Prof. Birch se perde para sempre quando a cena da Insígnia do Arco-Íris toca** em Celadon (Capítulo 8). Então acorde o Snorlax e fale com Birch antes de conquistar a Insígnia do Arco-Íris. Da Rota 13 você ainda não consegue seguir para a Rota 14 e Fuchsia: um membro da Liga bloqueia o caminho até a Maratona de Batalha terminar ou ser cancelada (Capítulo 9).
 """
 unlocks = ["q-0098", "q-0099", "q-0100", "q-0101", "q-0102", "q-0103", "q-0104", "q-0105", "q-0097"]
-evidence = "guide/04 q-0097..q-0105 (script files 199 Route 12, 200 Fishing Guru, 201 Route 13). Poké Flute from Mr. Fuji after the tower story (769 L1662, step s06). Route 12 object flags (landmarks list of zone 20): Cynthia hidden by 1162 (set by file 795 @976, the Goodshow meeting), Prof. Birch by 1447/417 (set by file 853 @3790-@3802, the Rainbow Badge scene), Snorlax and the three blockers by 1158 (set by waking it, file 199 @1464). Route 13 -> Route 14 is blocked while var 0x40db = 0 (file 201 script 28), set to 1 by the marathon's end (202 L3578) or 2 by the takeover (17 @12563). UNVERIFIED: not walked from a fresh game; the Lavender exits are shut while flag 1153 is set (set by the Rock Tunnel rescue, cleared at the end of the tower story, 17 @8199), so Route 12 only opens after the tower story."
+evidence = "guide/04 q-0097..q-0105 (script files 199 Rota 12, 200 Guru da Pesca, 201 Rota 13). Poké Flute do Sr. Fuji após a história da torre (769 L1662, passo s06). Flags dos objetos da Rota 12 (lista de marcos da zona 20): Cynthia ocultada por 1162 (ativada por file 795 @976, a reunião com Goodshow), Prof. Birch por 1447/417 (ativada por file 853 @3790-@3802, a cena da Insígnia do Arco-Íris), Snorlax e os três bloqueadores por 1158 (ativada ao acordá-lo, file 199 @1464). Rota 13 -> Rota 14 é bloqueada enquanto var 0x40db = 0 (file 201 script 28), definida como 1 no fim da maratona (202 L3578) ou 2 na ocupação (17 @12563). NÃO VERIFICADO: não percorrido a partir de um jogo novo; as saídas de Lavender ficam fechadas enquanto flag 1153 está ativada (ativada pelo resgate no Rock Tunnel, limpa no fim da história da torre, 17 @8199), então a Rota 12 só abre após a história da torre."
 
 [[quests]]
 id = "q-0059"
-available_note = "Rock Tunnel's lower level. Do not lose to the corner kid: his battle freezes the game after a loss (hack bug), so save first."
+available_note = "Andar inferior de Rock Tunnel. Não perca para o garoto do canto: a batalha dele congela o jogo após uma derrota (bug da hack), então salve antes."
 
 [[quests]]
 id = "q-0061"
@@ -101,7 +101,7 @@ id = "q-0062"
 [[quests]]
 id = "q-0064"
 needs = ["q-0062"]
-available_note = "Opens after Agatha breaks up Team Rocket in the tower."
+available_note = "Abre depois que Agatha dispersa a Equipe Rocket na torre."
 
 [[quests]]
 id = "q-0069"
@@ -109,13 +109,13 @@ id = "q-0069"
 [[quests]]
 id = "q-0098"
 needs = ["q-0064"]
-available_note = "Needs the Poké Flute from Mr. Fuji."
+available_note = "Precisa da Poké Flute do Sr. Fuji."
 
 [[quests]]
 id = "q-0099"
 missable = true
 needs = ["q-0098"]
-available_note = "Only until the Rainbow Badge scene in Celadon (Chapter 8)."
+available_note = "Apenas até a cena da Insígnia do Arco-Íris em Celadon (Capítulo 8)."
 
 [[quests]]
 id = "q-0100"
@@ -125,12 +125,12 @@ id = "q-0101"
 
 [[quests]]
 id = "q-0102"
-available_note = "Only if the Route 9 girl let her Butterfree go."
+available_note = "Apenas se a garota da Rota 9 soltou o Butterfree dela."
 
 [[quests]]
 id = "q-0103"
 needs = ["q-0047"]
-available_note = "Needs the Good Rod (Vermilion City)."
+available_note = "Precisa da Good Rod (Vermilion City)."
 
 [[quests]]
 id = "q-0104"
@@ -138,8 +138,8 @@ id = "q-0104"
 [[quests]]
 id = "q-0105"
 missable = true
-available_note = "Cynthia leaves Route 12 when you first reach Saffron (Chapter 8)."
+available_note = "Cynthia deixa a Rota 12 quando você chega a Saffron pela primeira vez (Capítulo 8)."
 
 [[quests]]
 id = "q-0097"
-available_note = "Reached from the south end of Route 12, after you have woken the Snorlax."
+available_note = "Alcançada pela ponta sul da Rota 12, depois de você ter acordado o Snorlax."

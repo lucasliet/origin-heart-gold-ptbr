@@ -1,0 +1,933 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 103,
+  "source_bank_sha256": "27a0b32fd408e5eb1ef39adb6fd9ba3be9fbc8022f6c10b2c47aa327e4a1f74d",
+  "strings": [
+    {
+      "ref": "a027/0103#0",
+      "source_sha256": "16589ce12290ea86a14ab683c1b39226bb17db7228c3315b97f0e454a6cab50b",
+      "text": "Plano de aula do professor:",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#1",
+      "source_sha256": "4643c0bcced8d66adfdd8c524082378f0e0522391de557ca611c704531573fe8",
+      "text": "Oh, você é...{SCROLL}Você é {VAR:0103:0}, número um da Liga, não{NEWLINE}é? Nunca pensei que visitaria a nossa{CLEAR}Academia Pokémon! Os alunos vão vibrar{CLEAR}quando souberem.{SCROLL}Se tiver tempo agora, poderia dividir{NEWLINE}com eles um pouco da sua experiência{CLEAR}como Treinador?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#2",
+      "source_sha256": "41dead4fba14b74aefbf0ce0c3cfa0fe27140ca1bd1f7d913d0c573b39f825d3",
+      "text": "É porque você vive sem tempo, não é...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#3",
+      "source_sha256": "f90bb4d3b0d653adbb95bb1a80730a1a16c0f7cd1f335f653cb2c979e29e6515",
+      "text": "Que maravilha! Venha comigo até a{NEWLINE}frente da sala. Vou apresentar você{CLEAR}aos alunos agora mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#4",
+      "source_sha256": "b46be9836f56bfface8a639c0d29ef40e77f822189d543377e5a2881cfb5f036",
+      "text": "Turma, silêncio, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#5",
+      "source_sha256": "6f178f29c0091924f65c26ce143f9546509714f9ac6de81faf431db2e504fd86",
+      "text": "A pessoa ao meu lado é notável. Vocês{NEWLINE}sabem quem é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#6",
+      "source_sha256": "8e99370d33c6e56bb43a8f717a5b4ce9f1c945100dc14fbf6b8a3bebfdbce67c",
+      "text": "Hã? Alguém muito forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#7",
+      "source_sha256": "dae3faf5e7a59e6ff93c401fe0b89899af47abdf6e6023d9c60668980d438144",
+      "text": "Mais forte do que {VAR:0103:0}, número um{NEWLINE}da Liga?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#8",
+      "source_sha256": "bb4ec3cd3091b6a227df8e560faec18b8c7449f2b6047ff3ead9afe4b0ada51b",
+      "text": "Ainda acho que o Blue é mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#9",
+      "source_sha256": "8a388d44a948af62d68995b5faa1090f3900267f7b88cec8bb80e8360cb44a57",
+      "text": "Aham! Aham! Silêncio, todos! Talvez não{NEWLINE}tenham reconhecido, mas esta pessoa é{CLEAR}{VAR:0103:0}, o atual Campeão da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#10",
+      "source_sha256": "b060c298de2529c8308c2e6b57132639184a373f2dc341ad594578148b9ff1b1",
+      "text": "Uau! Parece que é mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#11",
+      "source_sha256": "034937f15a185217eb140e169cae8a4852be0024b13f4def3463d9ca43ff0e84",
+      "text": "Irmãozão {VAR:0103:0}! Me dá{NEWLINE}um autógrafo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#12",
+      "source_sha256": "2fe9605f32dbd253d487f0cbaaf834335d70903b8fdaade0a48690621aa6b562",
+      "text": "Irmãzona {VAR:0103:0}! Me dá{NEWLINE}um autógrafo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#13",
+      "source_sha256": "562455d52dc317e68031b896aec91ff41b84e63b368ba438f9e7f5694d306c97",
+      "text": "O quê? Não tem nem metade da presença{NEWLINE}do Líder Blue.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#14",
+      "source_sha256": "dd81796c3dd3ba5fd0a9d3a8af1b9b8c95726daf42eed6854d3e9a574c409263",
+      "text": "Parem de retrucar cada vez que eu{NEWLINE}digo algo!{SCROLL}{VAR:0103:0} veio hoje à nossa Academia,{NEWLINE}direto do topo da Liga, para dividir o{CLEAR}que aprendeu como Treinador. Se{CLEAR}tiverem perguntas, fiquem à vontade.{CLEAR}Quem quer começar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#15",
+      "source_sha256": "6deb3847a9ec00d91fc16811a0e946a081783630df8369906b6b3a4e1ba0cab8",
+      "text": "Eu primeiro!{SCROLL}Li há pouco num livro que descobriram um{NEWLINE}novo efeito da habilidade Flexibilidade.{CLEAR}Você sabe qual é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#16",
+      "source_sha256": "430d2b4728e421ba4fa9cf2cc66a74f6f7172eeadf27771223e57285ff584fb6",
+      "text": "Bloqueia mais condições",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#17",
+      "source_sha256": "45f6bb264013035cc2e76b7e73cf57346fc99d8eedc0f46f1c7da68373e9c78b",
+      "text": "Aumenta a evasão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#18",
+      "source_sha256": "9691b5d9bb80e8fb0eabfe979c6e6bc80692ac98314ba139fa2837fca0342d41",
+      "text": "Aumenta a precisão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#19",
+      "source_sha256": "15f34a7c7580c64d3bb2fbc24de3cc5157b3514aeb5da0c5aec12e76bbb5162e",
+      "text": "Reduz o dano físico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#20",
+      "source_sha256": "1dd49a7d3cc85c145bb7902e6dc32b41a9611db055a57dab7bc916dd99a981bf",
+      "text": "Tem certeza de que é isso? Pensei que{NEWLINE}reduzisse o dano físico...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#21",
+      "source_sha256": "c7afe74ebb8850c02fb5fec27c793307efdd17189f8d027612605cebf549c4a8",
+      "text": "Sim, sim, sim! Acho que era isso que o{NEWLINE}livro dizia! Você sabe tanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#22",
+      "source_sha256": "d0607b6d94355b0fa7d51d040637867e40f6df862ab1a89f54ce9a409f180f1b",
+      "text": "Hum... Ouvi dizer que o Eevee tem uma{NEWLINE}forma Sylveon. Mas como se faz o Eevee{CLEAR}virar Sylveon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#23",
+      "source_sha256": "d17b8570615205ca2e3c807e915a350d80eabe813b63f973d264f8431d522a83",
+      "text": "Usar uma Pedra Alvorada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#24",
+      "source_sha256": "6db4ad281c976c4a7607bfa1a1987e6ba82c35934bb9610da8c4fba278ee131e",
+      "text": "Aumentar a amizade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#25",
+      "source_sha256": "e2e02b5771f98e25b6b3140065ce702a25278b9858996ab1472f0ae558406271",
+      "text": "Ensinar golpe do tipo Fada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#26",
+      "source_sha256": "174df881ebeeaed3467c6cd6db8bdc5efe5c037f06ac6ba7418c4b9bb3ce0e87",
+      "text": "Eevee virar Sylveon? Eu nem sabia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#27",
+      "source_sha256": "d80ee015489a9dde625c658cc9114de217a1141eb1ce15a665344e0f9871496e",
+      "text": "Você nem sabia que o Eevee pode virar{NEWLINE}Sylveon? Você pode até ser o número{CLEAR}um da Liga, mas parece que não sabe{CLEAR}muita coisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#28",
+      "source_sha256": "b5863a3ecf53ceedb8136aa8a9e86cb38a0626339417ef69fad129e58e10e85b",
+      "text": "Hã? Então é assim? Que demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#29",
+      "source_sha256": "b4fb2121be1d2d05a4cbc865371a9e803092109d1364533674b73911c27362d2",
+      "text": "Eu tenho uma pergunta!{SCROLL}Ouvi dizer que você trapaceou para{NEWLINE}passar na primeira eliminatória da Liga{CLEAR}Índigo. É verdade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#30",
+      "source_sha256": "050fb8a6816858ff1a21cb9aa12ff30cb4f3f5b0a9b7d171af0969b71eb3883d",
+      "text": "É, trapaceei até a vitória",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#31",
+      "source_sha256": "97c88da8624fb90759c359c87ed61c083e7a28ba420e6a0f43baee45a2921471",
+      "text": "Ganhei tudo por mérito",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#32",
+      "source_sha256": "95a7f736f505ec4368993d6eeaaca5a4bc2ab42d73c144bff20edc502e6233fe",
+      "text": "Que pergunta mal-educada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#33",
+      "source_sha256": "f3ee1f723055310c1b240db7a66d84a268662c9d3dd93ee0b7a84d520e46ae9c",
+      "text": "Contra o Blue, nem precisa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#34",
+      "source_sha256": "8955611cde3ae442f9d70db399c9cf00c50dcfa2e5505e54a7bc91441074b8e2",
+      "text": "Que baixeza! Alguém como você no topo{NEWLINE}da Liga é um insulto a todos os{CLEAR}Treinadores da região!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#35",
+      "source_sha256": "534f6ced118ed3bee71a5ee1055e05ceb723ac36a0758ad3fba563b2f88d9359",
+      "text": "Mentira! Aposto que você não{NEWLINE}conseguiria nada disso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#36",
+      "source_sha256": "12128d50f352f15a95bf209e17f379cd0642c3895040d3d0c540f8b1bc01dfbb",
+      "text": "Ha-ha, pus o dedo na ferida, não foi?{NEWLINE}Você se sente culpado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#37",
+      "source_sha256": "44714a749e057c0823c7c2d80481c305f5daa213481aa3a13bbd225bd054d740",
+      "text": "Ora, seu, seu... Que raiva!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#38",
+      "source_sha256": "3a30348f2f34c5602ae23823d156d20a00aedcd9d3caf8587023a5120b287671",
+      "text": "Cale essa boca! Chega de{NEWLINE}criar confusão!{SCROLL}Alguém mais tem uma pergunta para{NEWLINE}o Campeão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#39",
+      "source_sha256": "938ddacee1e116f4782f1b5e48ef4d07df5c2a63c0a1288102042ae35c91ed35",
+      "text": "De todos os oponentes que você{NEWLINE}enfrentou, qual foi o mais difícil?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#40",
+      "source_sha256": "e757f11a2f4b161932f27671e123f1947d7d8d77bbbf3a8fe6c611857b21b049",
+      "text": "Meu rival, o Blue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#41",
+      "source_sha256": "16dbdb9aadfe8974478002ff2242a6ed0f26ecf599fb361a9ce57ed2b52b15a4",
+      "text": "O chefe Rocket Giovanni",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#42",
+      "source_sha256": "518c073c6007ed949eb5af299189eea67b6a0bf445f920896f46688a384f4369",
+      "text": "Lance, da Elite dos Quatro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#43",
+      "source_sha256": "8300ad099ac555388b71a5113dce2d80e90e35f58a67595bd1367155f2a2dca4",
+      "text": "Todos fracos perto de mim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#44",
+      "source_sha256": "e5e0fed6443642b9ed1ea4defa4c46a6cac13bc2537fbceca0ee9fa3e3083432",
+      "text": "Uau! Você fica tão legal olhando o mundo{NEWLINE}inteiro de cima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#45",
+      "source_sha256": "1fd61fc64990bd1c9d642b9c6245d7f4b7751ba52b997db6282c2122b0d3a74e",
+      "text": "Hã? Existe gente que até você{NEWLINE}acha difícil?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#46",
+      "source_sha256": "10046797b34d8b6e652525a3b065b15daf4b5a78ae2d8c93a461b5cc4e115eb6",
+      "text": "Pode recomendar uns Pokémon bons{NEWLINE}para iniciantes?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#47",
+      "source_sha256": "32c39dac8fc4f7eca2b37d2d9fc20f845f5801e2b140c3640ca71b9574e58f3a",
+      "text": "Os Pokémon iniciais",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#48",
+      "source_sha256": "aaa3d29f0b40b050d921a671e93d210b786f7fc78bcf44577dfcd16666ffacc1",
+      "text": "Insetos, que evoluem cedo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#49",
+      "source_sha256": "63788fd271b38db858db77ed87c98378969661487a8959439225ccc23c48fd07",
+      "text": "Os velozes e fortes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#50",
+      "source_sha256": "1069a2394fb9235a51ac3bd8865cf0f8cb85e2e0e0589e24c3eacfa6ff2d28a5",
+      "text": "Os resistentes e defensivos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#51",
+      "source_sha256": "0ea28df418a1b40f3deec076da7ffa09b101878cc6462c5600acaf20cdd88884",
+      "text": "Os Pokémon iniciais são legais, mas{NEWLINE}são tão raros. É muito difícil{CLEAR}conseguir um...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#52",
+      "source_sha256": "9a79dada3d03e1d6f6fcedc2ae5b5bb248a628b201c2e12ab6fb286c1c0ebbb2",
+      "text": "Se eu me esforçar tanto para criar{NEWLINE}Insetos e depois eles não servirem para{CLEAR}nada, não é perda de tempo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#53",
+      "source_sha256": "a71e058a9e2a6600ac7b16087b50b620feb899e9984ddfb66adcadaa76c1934d",
+      "text": "Pokémon defensivos são tão lentos{NEWLINE}na batalha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#54",
+      "source_sha256": "3e8ec6561ec04364fd3b661461d0ec8bfc57af9be864bfddba615f55c0d93846",
+      "text": "É! É! Mais rápido que todo mundo! Mais{NEWLINE}forte que todo mundo! Pokémon que{CLEAR}lutam assim é que são a escolha certa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#55",
+      "source_sha256": "040c24bc5a56120f0ac544768020e65a84a62b9d8cd81a3b5e54afc8b5010a42",
+      "text": "Odeio perguntas chatas. Batalhe{NEWLINE}comigo! É bem mais útil do que{CLEAR}responder perguntas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#56",
+      "source_sha256": "6100f44208f0bdd8f3a44087d5b11618c7287c6d20f815d64b636d89907043ea",
+      "text": "Por isso você venceu a Liga.{NEWLINE}Quanta força...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#57",
+      "source_sha256": "804d3470cd6e858b47841b6ca9ad4571723b689c4e36a2702ca690e58eb057fa",
+      "text": "Parece que todos aprenderam muito com{NEWLINE}esta conversa! Agora vamos agradecer{CLEAR}com uma grande salva de palmas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#58",
+      "source_sha256": "c5b1c1709a6db532bd14dcb9f5f412c9c97133230453dc48d8b9761f040155e2",
+      "text": "Obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#59",
+      "source_sha256": "9b29b22c7e5d6ca2599d7e762d306aed295f2b6f33bd911b7574682857310517",
+      "text": "Agradeço o tempo que passou com as{NEWLINE}crianças. Desculpe todo o incômodo.{CLEAR}Aceite isto como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#60",
+      "source_sha256": "a4589733fdf2928af4f2b908cd6a452124508b08f7acb9faba9879d9986bc809",
+      "text": "Volte à nossa Academia quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#61",
+      "source_sha256": "e001ca6818fa9469d55cc278e5cff415a2439548b8528abfba1f65648d605d47",
+      "text": "Depois de ver você de perto, as{NEWLINE}crianças estudam ainda mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#62",
+      "source_sha256": "32e482f068573c2646e727f9d5eb305ed7c4681fb0998283de7114f60ecacc99",
+      "text": "Preciso escolher bem o meu primeiro{NEWLINE}Pokémon. Ele pode ser o que vai ficar{CLEAR}mais tempo comigo, o que mais vou amar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#63",
+      "source_sha256": "1bc8474ebdd23e228c62385d994abaec93d4bdb297ad6ec1023b237c3beef94c",
+      "text": "Também quero um Cyndaquil como primeiro{NEWLINE}Pokémon, mas onde será que se arranja{CLEAR}um Pokémon tão raro...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#64",
+      "source_sha256": "172bec58ef1a1099fce363fb094a52212658ac68095497935777ac12ee4925af",
+      "text": "Como dizem, viajar dez mil milhas vale{NEWLINE}mais do que ler dez mil livros. Quando me{CLEAR}formar na Academia Pokémon, vou viajar{CLEAR}por toda Johto e juntar Insígnias!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#65",
+      "source_sha256": "72f6c76b66a1685546c82f4149056da81faa9fd1e6a72c27ce423a9332a04305",
+      "text": "Você deve ter viajado por toda Kanto{NEWLINE}antes de vencer a Liga, né? Que inveja{CLEAR}dessa vida de Treinador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#66",
+      "source_sha256": "5631cf35af1bb4fc301c68a85a918ddf0b8ff5b56a6b15c8f8b1ff4b77c8769b",
+      "text": "A nossa Academia Pokémon tem muitos{NEWLINE}alunos, mas pouquíssimos viram{CLEAR}Treinador Ás depois de formados...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#67",
+      "source_sha256": "cca9f5bf3a1ea560062a044a0894cbe07d55ac6f40e52cdb19ab18150388c9d6",
+      "text": "Para mim, ser Treinadora Ás não{NEWLINE}importa. Sou feliz se puder viver bem{CLEAR}com os meus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#68",
+      "source_sha256": "f9d60495d85dffeebfd1e18420c097d0fdf17df7f51aa5566c656f03c6baa570",
+      "text": "Quero ser um Treinador como o Blue, o{NEWLINE}Líder do Ginásio de Viridian. Ele tem{CLEAR}estilo e força!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#69",
+      "source_sha256": "aeb0fb3024b9f2c9163a84c0de34b78cb01610b38052326a640ec700b58b38cc",
+      "text": "E daí que você é o número um da Liga?{NEWLINE}No meu coração, o Líder Blue ainda é{CLEAR}mais forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#70",
+      "source_sha256": "aa14a5076a6c8cb13d42a3c9a316fefc40f17a48ebc29b69519579a7084bea4f",
+      "text": "A Academia Pokémon é onde se estuda{NEWLINE}Pokémon com método. Só com uma base{CLEAR}sólida se chega a Treinador Ás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#71",
+      "source_sha256": "8f803100e8af97e5a3ac6f759f2a5276dcaa11b929bdb41d7758e92600dc0f70",
+      "text": "Irmãozão {VAR:0103:0}! Sou sua fã número{NEWLINE}um! Você é meu ídolo, e foi por isso que{CLEAR}vim estudar na Academia Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#72",
+      "source_sha256": "39582a36dfbfe7b9a30a6ecbe01f83e1bd584a2160d6e9915f089e5afd6054e3",
+      "text": "Irmãzona {VAR:0103:0}! Sou sua fã número{NEWLINE}um! Você é minha ídola, e foi por isso{CLEAR}que vim estudar na Academia Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#73",
+      "source_sha256": "ff5b8ddb49ec9c43490542ab52a7dcb35853e74d3916aff2efc0dba44c69cd26",
+      "text": "Sabe que lugar é este aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#74",
+      "source_sha256": "cdecfa5e8972a7748971c96fe7809443329c7344786463f51f85cbebb413a407",
+      "text": "Que gente mais jeca. Dá para ver que{NEWLINE}você nunca foi à escola. Este é o melhor{CLEAR}lugar da sala para dormir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#75",
+      "source_sha256": "0bcae7374a45e8aa023998f257cee1c48f811ef0acebe03cfa0bdf91a02d132e",
+      "text": "He-he, não quero mesmo estudar, então{NEWLINE}o professor me pôs aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0103#76",
+      "source_sha256": "8bd4e21686491d3dd2de329facf8ba10e0de285810e66e0f9f281bcd19186686",
+      "text": "Vendo você, número um da Liga, de{NEWLINE}repente me deu vontade de ser alguém{CLEAR}assim. Acho melhor começar a estudar{CLEAR}para valer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

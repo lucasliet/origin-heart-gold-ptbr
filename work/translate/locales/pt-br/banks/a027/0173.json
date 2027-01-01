@@ -1,0 +1,2289 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 173,
+  "source_bank_sha256": "de5dec3da3bc70b806bb8f0a9b617c56e47e08eae9875b993b4644aa1650b7ee",
+  "strings": [
+    {
+      "ref": "a027/0173#0",
+      "source_sha256": "b27f38ae4f767c085634a992619de288ad1376fad954c05a6d1a86bec95237a7",
+      "text": "Light ON/OFF",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#1",
+      "source_sha256": "d4371fdf3b346cc78d31aa5576e90b09e6f616862714c2585eca006c3c63d044",
+      "text": "Light Color 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#2",
+      "source_sha256": "f0734c7062f6ba6211cbf42d7b4f7601e9a2a348356a978c98bb9801f4cc3497",
+      "text": "Light Color 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#3",
+      "source_sha256": "86893cd2041bed420f3a98d7349887d0936c7024efeaf11ae352a7591afd8de5",
+      "text": "Light Color 3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#4",
+      "source_sha256": "daa11111bbab25284b773e4f6779bf36143114d6a94e7ad1797865e2c5c85172",
+      "text": "Light Color 4",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#5",
+      "source_sha256": "9b9a1f8d629b7440c401d54c7d2adbe0f45bc385af2c33857fdf597a7f4ebd7c",
+      "text": "Light Vector 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#6",
+      "source_sha256": "8cca2f0313c88b8e888aba6705c01c16dfa2887b56ecc46955b2417708130a6a",
+      "text": "Light Vector 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#7",
+      "source_sha256": "0afb6a63f114c6f0c931297655ab214d9330624d8b8c362d59d91e78fea3b667",
+      "text": "Light Vector 3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#8",
+      "source_sha256": "44e69f809aea885bc9522c104a4e0a1e3a716814a6ed72c1ed3f368f893b3ea6",
+      "text": "Light Vector 4",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#9",
+      "source_sha256": "088e7edc195b4c6430d64d69a1a2455db6fb04d3c714422720a0e3adae8fee16",
+      "text": "Polygon Color: diffuse",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#10",
+      "source_sha256": "ea20c9efff3af913ab8c14a9eeada33b87fc6bf8843823539750b752a14be5dd",
+      "text": "Environment Lighting: ambient",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#11",
+      "source_sha256": "949c2f03acf357b83be4096b984befeb4898fafde6a9f462e58e087544b3c003",
+      "text": "Specular Reflexion: specular",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#12",
+      "source_sha256": "a7f3ab162042c1df53aa1f817c401ee1e454d4572042f63693045b0b94aea9ff",
+      "text": "Radiant Light: emission",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#13",
+      "source_sha256": "94bdba724c95d6b8609968ac13449a4960cd0116686d80711ca62d31c8c509fd",
+      "text": "Select debug windows",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#14",
+      "source_sha256": "c08bd40e1fd0d9caec374c62086d8f448b602b8a9389a342a3ac422ab6e9ad4b",
+      "text": "Light: End Frames",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#15",
+      "source_sha256": "e8a01133b1351e5fa434167135400d1998d3daa8ce74e3dd9bb57582fa4d7b97",
+      "text": "ON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#16",
+      "source_sha256": "38cca6bea010af8adaf4be7d270456fa9adef8c0252db91f2767c607d077319b",
+      "text": "OFF",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#17",
+      "source_sha256": "18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552",
+      "text": "Y",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#18",
+      "source_sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "text": "X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#19",
+      "source_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+      "text": "Z",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#20",
+      "source_sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+      "text": "A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#21",
+      "source_sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+      "text": "B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#22",
+      "source_sha256": "f390d19625f61ff20dc8b61d21897fbb62abfa1c56a65fd94dc5d19bdfadea5b",
+      "text": "Y up down",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#23",
+      "source_sha256": "cd59397afcef25289e2148eb9d37e6bd8068c5826922244258f464e1fd71f6f1",
+      "text": "X up down",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#24",
+      "source_sha256": "e2d30f098d1faf779615d5febda9fd47404f49afccd90888bc50703621939a2e",
+      "text": "A up down",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#25",
+      "source_sha256": "08dfc1abd486d4500eba0488fa514513af77e80845d03f54aa9cb324abcad738",
+      "text": "B up down",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#26",
+      "source_sha256": "b1a8c7314e615ea3d9ca6e0c42d1bb6e05327ac890b033fde3cff3dc04a344d3",
+      "text": "Y left",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#27",
+      "source_sha256": "070028a45c5221120e34ab4d2709987eeafd62421f05b09e38420c203f273c8f",
+      "text": "X up",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#28",
+      "source_sha256": "e7d8ad9148a1d10c9b52d8c893beae872b31b129b429f3e5b6f8268b4161561d",
+      "text": "A right",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#29",
+      "source_sha256": "7d1c0ecc233dc7b77854214d780a4db93af064b6ba164de7986c5522aca6b4df",
+      "text": "B down",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#30",
+      "source_sha256": "cd2c97c04b7c0ce6f5226d064b7debb07ae2eb2d2e80b788ba95f4d0e65be78f",
+      "text": "Red",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#31",
+      "source_sha256": "4a3163a213b274aff1395dd7311b0b702c7f715f0a104cee862f222d362788ea",
+      "text": "Green",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#32",
+      "source_sha256": "4f75c7738f7053232a7f5c268c73d2488b34e0b955a279e59464eb084628197b",
+      "text": "Blue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#33",
+      "source_sha256": "b8dd37fae61b0013731d4409ca9028285632227da2fac0708f00b26f072460c2",
+      "text": "Alpha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#34",
+      "source_sha256": "7ae6b81c45cd470eb76d89522ff1362298b4c7f66cf61f67368fcdfb79f430ec",
+      "text": "Light 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#35",
+      "source_sha256": "579e969968379da7754fcd78e54c816c4a223db0dcb98dc7b19e24d1a176c6f9",
+      "text": "Light 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#36",
+      "source_sha256": "799a518069bcacb6309ce269163fe565d0184304b544b252f1ff70e5025a22d5",
+      "text": "Light 3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#37",
+      "source_sha256": "f47bc02cbcebcd1d397c3081d908724ef48829d72f897f8e2faeafb9ae17a992",
+      "text": "Light 4",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#38",
+      "source_sha256": "100e9df841290e7e789e411fc4bbc4726c2579b50efff17dc57ff34b6e6d3488",
+      "text": "Change template LR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#39",
+      "source_sha256": "99d01e5c2b5fd389d898f9e664473e7b09aeb371d474d1f0b03f4b8b6acc1273",
+      "text": "Modes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#40",
+      "source_sha256": "2c6934490db61934b9065d8a89ec6ccb3b6dd1f8be132b53e5003fd4ec2a2715",
+      "text": "Strength",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#41",
+      "source_sha256": "7413d78c7e41d72f02683151078a57a15d33c25bc7d9e2208fac43f3ead995b2",
+      "text": "Offset",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#42",
+      "source_sha256": "9a243cdef5c97394a9183cca689e2b7c40e1b9906f520173ca2a56430902496d",
+      "text": "ON OFF",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#43",
+      "source_sha256": "7cc77e05d4c0149d8b0fb03c7ed664c55890695656038068315925fde0acf323",
+      "text": "1 B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#44",
+      "source_sha256": "6e337eb338603d8148387f744b8089178b3f094a7bec7cb0d5ab880f2a0610da",
+      "text": "10 A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#45",
+      "source_sha256": "83899b45349660a2d00104ea551e3fae2fa7c7542c36c1909331b463f54adbbc",
+      "text": "100 X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#46",
+      "source_sha256": "c459e700794842d1baa3f8eb3699a7d734027c9b534467e3886a5fe084723e5a",
+      "text": "1000 Y",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#47",
+      "source_sha256": "533e554993d0ed0bd0a0cb054b5d7bd9e4f1894a222ff2d298866649f7c332d2",
+      "text": "Fog Settings",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#48",
+      "source_sha256": "86744d7a86d57802b7722ae9328f90a4a52e9333b41accdb0889914452ced69f",
+      "text": "Fog Color",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#49",
+      "source_sha256": "4e39204b6f877765c61c543e6dde4782053cf33493928699ad1903bf014b59d4",
+      "text": "Fog Table",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#50",
+      "source_sha256": "74ed905861efc136906168275405a14b829e312df9f3bc9912d26bf7dd264e47",
+      "text": "Next data X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#51",
+      "source_sha256": "2964986b95529c61bdb4be506c37253f9316d57fa18b496437968e60b8c0e099",
+      "text": "Previous data B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#52",
+      "source_sha256": "16773842656e5304f2b4d9e8109ab8e981a87db72320700cd0be25219157cca8",
+      "text": "Data",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#53",
+      "source_sha256": "5dcde8efa07e58cb5d4ad1b24d9cf278076f830e93bbaf06ddfafec5f78f151b",
+      "text": "Show on BG layer SELECT",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#54",
+      "source_sha256": "57cd6cd753ec2ef9a989ebf31f53948501316b73ac72e3aeba7f70e5fc408596",
+      "text": "Sunny",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#55",
+      "source_sha256": "985d4469cb79df869cea2cfda967728ac0e7795096d41debcf750d6ecf67ba46",
+      "text": "Cloudy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#56",
+      "source_sha256": "559f2ae38222ca6a700c823ae623c4e59133bb0a929c07830d7ed151c3332cbf",
+      "text": "Rain",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#57",
+      "source_sha256": "c28138fb14f7d0fc9fb24b631e7f5d5a5bceb1674f4136d883fc60756403c826",
+      "text": "Heavy Rain",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#58",
+      "source_sha256": "b45b42a7e241875c7b5691ba5eebf211bac289bcdb74e5de53aa675ec44b2648",
+      "text": "Thunder",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#59",
+      "source_sha256": "8aaa2d6a8db294cdf939db7ede8c64cbffec0bcd263ca298b4815cfcfde18604",
+      "text": "Snow",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#60",
+      "source_sha256": "df5058ba66fa369d20a7939aa472501f4e7a4bc44ebffb28ead9c38dc7b39f6c",
+      "text": "Blizzard",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#61",
+      "source_sha256": "9647c1eaaa07b402aa22cdf9b6f6e77833bea48b86410705aa10fbd9a2681ac3",
+      "text": "Whiteout",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#62",
+      "source_sha256": "8063225e2076d24d145f404b50e42e9f6473132918108273bb56af0d90e986d8",
+      "text": "Fog",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#63",
+      "source_sha256": "25cd8b1649b70ca0991858b0983ae4f7e32ea0a0962428fb023876ffeaf41c4e",
+      "text": "Volcanic Ash",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#64",
+      "source_sha256": "696fe08c93a49996b2904513a5e2d1a1dbaf5b0ed1302c5a6d8446ca28d1e553",
+      "text": "Sandstorm",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#65",
+      "source_sha256": "de5e19821018315b91d2d6896ba303fd356f15549fdca66f3dabc646710be270",
+      "text": "Diamond",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#66",
+      "source_sha256": "5018d674b672b11b470094e16f0d4a1387f5decfcccb8b9bb6b0208e8f801e0f",
+      "text": "Defog",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#67",
+      "source_sha256": "508b7998258838cec5a744bea3ebe7c457bd89d3555003307560c048f6074789",
+      "text": "Flash",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#68",
+      "source_sha256": "8e64cfa3151ace6b67104ebf32abd02b3d36032da3ebe864efcde4108f818a3a",
+      "text": "Determination",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#69",
+      "source_sha256": "bbef81fd7fa21abd124b9bf5c76bacd371a9e38af8d895b44cf62e485da9c401",
+      "text": "Mystery",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#70",
+      "source_sha256": "162a9d585660f7f15a10b515d2c44bf7f65de0c107c1aeb9f07da577c7ff5a3b",
+      "text": "Rainbow",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#71",
+      "source_sha256": "5257fc84614311fe7603c01dc2b26062c0b1cda9c356ed3e564280a77eabee95",
+      "text": "Stop",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#72",
+      "source_sha256": "f13c06d7c48900aeaddc82b92cf4bb7e5219174fdf8d6f21aff8fc7f719a7ba4",
+      "text": "Ambition",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#73",
+      "source_sha256": "b352f97c50b10b078a42bbde4d7aba3f29d9dad435ad7fb1e42b67b0a7a22966",
+      "text": "Sunlight through leaves",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#74",
+      "source_sha256": "f853a699c5cfb137740957e215e1a2070dd00555a6d83dfaa93d0d3886adf1bd",
+      "text": "Scary Feel",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#75",
+      "source_sha256": "c13abc8954e99f17ff8f133f0d12b60edac7ae502e33b440eb64f0613fc6be76",
+      "text": "Galactic 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#76",
+      "source_sha256": "08b3b43de851065a6f83bc0d5adcfae760169dd9bd87421cc90333c1139cf0ae",
+      "text": "Lost Tower",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#77",
+      "source_sha256": "ec7cff49a89f8cc1f5b2ff7a453a65c853619839b3f0e0118fa39cbfb50e2b8d",
+      "text": "Stark Mt.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#78",
+      "source_sha256": "963ed47178e70abe7617bd7d2d5e28271da0e758d3416793fdff8fdf23740952",
+      "text": "Cave 02",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#79",
+      "source_sha256": "f1eeea61ea165eaf0bbb282788042b34b2d5146bc602da7e9a68658c07e9f90b",
+      "text": "Cell",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#80",
+      "source_sha256": "d62fca5b5073ab465d648b608d0e4a2ccf32c01aba979bc1c7f015a7aa047ada",
+      "text": "Image",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#81",
+      "source_sha256": "a0354684e1d28c94a550aa9ffe5deef8d2801ce7cd0ca973f932deb2e695c52a",
+      "text": "Wipe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#82",
+      "source_sha256": "3243ca4bfa9d0594760ef9cd1402183943fd6fd65b8e59e734dfa4628d104e7e",
+      "text": "Material",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#83",
+      "source_sha256": "1424ee09bbceefa1c529bf49e4a67085a394688e9ad74f968dadac72ac993cc9",
+      "text": "FOG",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#84",
+      "source_sha256": "a5c538ca30292f2c4e21a6ae05301cc93b35e5e6c1456e7ae1c3f9d806532c1c",
+      "text": "Weather",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#85",
+      "source_sha256": "b1b817447078219febd329f5f47befc52684aa83c19a45afa98cb829885bf70a",
+      "text": "Light",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#86",
+      "source_sha256": "41c2a76d5fc932a5b288a1c1f7156d25dbc3fbc80e2c0604f391ae3a17b95569",
+      "text": "Light speed",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#87",
+      "source_sha256": "e9eae261bb85ec183ccec5806230ed18cec1ed7dd71bb373a00e59ae91000aef",
+      "text": "Encounter",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#88",
+      "source_sha256": "572da90f062b10ced54911a35ca8ff67db9861e8383dcb7f08faf42165e531fd",
+      "text": "Close",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#89",
+      "source_sha256": "34e056606249bb9c9aa2b3d0d61428fec7932eb5dfc20de8088d4447336a1238",
+      "text": "3D Transfer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#90",
+      "source_sha256": "e8a01133b1351e5fa434167135400d1998d3daa8ce74e3dd9bb57582fa4d7b97",
+      "text": "ON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#91",
+      "source_sha256": "38cca6bea010af8adaf4be7d270456fa9adef8c0252db91f2767c607d077319b",
+      "text": "OFF",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#92",
+      "source_sha256": "cd6f6854353f68f47c9c93217c5084bc66ea1af918ae1518a2d715a1885e1fcb",
+      "text": "HI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#93",
+      "source_sha256": "ec0bade9ee7d01bd95281fc74d1d78dd15d8b622f50c17700855440025f8ec13",
+      "text": "LO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#94",
+      "source_sha256": "bb1e6c76c178daba37fbc45d1bd4baff4d47be80c22ed2715c539d36e33cc65f",
+      "text": "ST",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#95",
+      "source_sha256": "8a535a3f4dcd2c396db11b7c1e54221d04375c9f9be96bce47dc2fdb237e86c9",
+      "text": "Test",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#96",
+      "source_sha256": "e5dde0751ec4319aa5e662660a3225f8f4fda14373c82042de71d41b1b327f51",
+      "text": "Pokédex",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#97",
+      "source_sha256": "2a4ae57f42a296dd0ec15772444abaf970d052b6e16884545dd0f424efdc5dfc",
+      "text": "X　0",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#98",
+      "source_sha256": "7cec509d947225e37610903c2a956cdaccac397be0f75ab9c6e09461b206696b",
+      "text": "X 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#99",
+      "source_sha256": "a349ca95279177692523fb14356d86df0dd0e05457ddf0a69f1fe8ebf5f50ccb",
+      "text": "X 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#100",
+      "source_sha256": "c1928ee6ba6e75f7ba6330885769c65960c4ac50843cf9ffdb67ae971ee4bb44",
+      "text": "Y 0",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#101",
+      "source_sha256": "0cf579f00f800264f582937215732cd513103fd2cffd21100004ede884376698",
+      "text": "Y 1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#102",
+      "source_sha256": "aab79adea72d92af8191f1d4e1287e32fe2e962ce52071c4cae8056b5ee84c90",
+      "text": "Y 2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#103",
+      "source_sha256": "f0129f98ace1bc4a349c5d6a40df2484c4e6d42af9ae742b291a422482462805",
+      "text": "SELECT: Discard all Pokémon data{NEWLINE}key   A=1 right=10 up=100{NEWLINE}key   Y=-1 left=-10 down=-100{NEWLINE}L + key: Change start{NEWLINE}R + key: Change end{NEWLINE}START: Set{NEWLINE}B: Exit debug{NEWLINE}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#104",
+      "source_sha256": "36416ad239e2c20745641d1bbd8b224c0e6079735433784fbf709b58fd4d0db9",
+      "text": "Pokédex control",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#105",
+      "source_sha256": "070caeb6e1d50cab0c91e06f2f54f85a3fe7d1885da3183647b06a45d281ed7f",
+      "text": "Begin",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#106",
+      "source_sha256": "7655bdd4c6b2a6424092daf6f2bd519bcb80017f6584a9145f74994e09899e55",
+      "text": "End",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#107",
+      "source_sha256": "daae545dda2a9d18a930724563d0ca6c660bda8a9e8df41047bc2cfa492b7938",
+      "text": "National Pokédex flag ON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#108",
+      "source_sha256": "0df20f0d035f02f5a1ff6b7a2ff5d08a355d7e246069b8fde18948b6d0d34c1f",
+      "text": "Set Sinnoh Pokédex",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#109",
+      "source_sha256": "86b90fa511b48c4157a5af5df21994d2870af9a37627cbbba077969bdbe474ba",
+      "text": "Set National Pokédex",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#110",
+      "source_sha256": "c320f35cadd0e21ac6076ca082b17426268e00ed1288462671db052f4c4d694f",
+      "text": "Seen National Pokédex",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#111",
+      "source_sha256": "ee5970013f65b7a785c6e2b20593e0d77c8518fedf22a18b1627956ebb2681f1",
+      "text": "Seen Sinnoh Pokédex",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#112",
+      "source_sha256": "ac60ed7b8af2f1632003854afd27eb3abe0d6a4865def7caf49a32f2370a422d",
+      "text": "DEOXYS save data",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#113",
+      "source_sha256": "fe605478d3ab7505472ad915d7bac582e0e683626f397bfea42f9ca60938f57e",
+      "text": "SHELLOS save data",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#114",
+      "source_sha256": "13cde199ead6aadcf9f521fa9413cdcd7e5b3c154a7882aa8fb7ebd0f1da90eb",
+      "text": "Set all languages",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#115",
+      "source_sha256": "77d4928840461957822a16467b15987756b1961346d6aa1b8051bb8e0dbbd45c",
+      "text": "Set a random-select language",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#116",
+      "source_sha256": "6a95919baa083ea3111b5fd6368226ad9b3881a749e8ccc48e0cd2d34a930587",
+      "text": "Set English",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#117",
+      "source_sha256": "35b509f6e8d868dc653dbcacb89dfbb0ad1f7d6ef2c48a10c045fb20e926f012",
+      "text": "Set French",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#118",
+      "source_sha256": "094369339e114e07a65d4390f7a65f478cefb80acad837f075d50969a9fc7e93",
+      "text": "Set Italian",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#119",
+      "source_sha256": "c09c412a0f6a06a8dba826a4e6dc8a30565a400dcb4e7ac23a15cd5274dabc39",
+      "text": "Set German",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#120",
+      "source_sha256": "6a4084fa75d470e4928d9675a574442bc09934a8bcb89f46bd3c6e52ed4fd9a7",
+      "text": "Set Spanish",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#121",
+      "source_sha256": "e5c33a27d4328125b98854f5b5762a38971a89a0893fcfe0af293800a721a2ea",
+      "text": "Set Unown from A to Z",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#122",
+      "source_sha256": "a8fb55da124d9e82346892dc8de430109de671a6eca68775b19da4bca285e7f9",
+      "text": "Set full set of Unown",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#123",
+      "source_sha256": "777e866794ddee8df038cd27bbf218914d357946571f001482b8d7923856345e",
+      "text": "Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#124",
+      "source_sha256": "a3da9a63792b3e80d59ec4b88ab08acbebc8e714d5608e589d4ae844b2877883",
+      "text": "Poison",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#125",
+      "source_sha256": "46b4b469e7386a6ba3e6e08fdc79a3575108d82ec0dce9353e3a1f311c1666b1",
+      "text": "Climax",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#126",
+      "source_sha256": "0b58cb0db0a4c44344fd348668b24f6627e3770f74a7923508ef2a060b40a755",
+      "text": "Grass 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#127",
+      "source_sha256": "39d31e403322a71ca771c71d47b05120f8cfbf201141523376930e5ec93462a2",
+      "text": "Grass 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#128",
+      "source_sha256": "e1f80fbe4710495b09532c5b034f280ae169396d86ea1fdd0f563476ed327f37",
+      "text": "Water 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#129",
+      "source_sha256": "b38b8a56d28ddd93ccfe3692496a77fe71be0f6629fc499a6837beaef88088c5",
+      "text": "Water 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#130",
+      "source_sha256": "8f157264f8a1d799ec3056dbaf350f3b5dd78b2eb7aa3d6a982a9b911d03fa7a",
+      "text": "Sweet Scent",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#131",
+      "source_sha256": "67979a1c39be7ee29042cd13f6bd1addfacd07588874bbc5ac92505f6c16b4da",
+      "text": "Trade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#132",
+      "source_sha256": "9851a0bb8f7c60b2de6d64653916189bcb277c47dd28460832df0041a9c88df4",
+      "text": "Image records",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#133",
+      "source_sha256": "4e0687524a477f5ac3c3c7ffa1ed390516f37622e051fd24aae1b81c86ce0253",
+      "text": "Accessory Exchange",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#134",
+      "source_sha256": "ce30172faeef8dec87e4c7712a8f49adbe657bc8db11485d0a9b538530cb94ac",
+      "text": "HM00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#135",
+      "source_sha256": "4b59419525af53f5c105ff1072e07439581af92c42a8250ff29e5a53e51f5d46",
+      "text": "HM01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#136",
+      "source_sha256": "ee38da4aa7d66c56dd64fa511da46f767048490c37522e4bcc18d34546bb6887",
+      "text": "HM02",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#137",
+      "source_sha256": "38471731337fa2943362f018418322bd69c4f54563093c6222efb9334927899c",
+      "text": "Mixing teams",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#138",
+      "source_sha256": "42d8ef0991382ce25d96b384d9c80f2ff9c2967c22199a0d411776ee717fb29f",
+      "text": "World Clock",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#139",
+      "source_sha256": "71bdfa9821cbca1b9acfc6994792c179eab005ef179a8fd4649c905a805b41a7",
+      "text": "News",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#140",
+      "source_sha256": "08dfe54c7d012422d92187f2e55eecf2049ca235a991aa38a0ba7627ad280bbe",
+      "text": "Early Plaza Events",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#141",
+      "source_sha256": "3a3bd5d089241201ffa7b416e10ba0a839fd23a5cb44b87a5e7a8bd1bbad175a",
+      "text": "Plaza Room0",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#142",
+      "source_sha256": "9305b8d334e8cba163b6d06055ee57768124d2f93a8e32d5f6bffcaa435a08a9",
+      "text": "Plaza Room1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#143",
+      "source_sha256": "f22f90efa2b6d698be1d294c52212e685f3cbfd220677d85fac16b9f7c3479e6",
+      "text": "Plaza Room2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#144",
+      "source_sha256": "8643cd30fb997e931c12b09c826a4e6cd1564096c7ca2a8273b5982f66d1abb7",
+      "text": "Plaza: normal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#145",
+      "source_sha256": "03e277b6246c9d3f613d65a8dfbe1b1d5a3af46247bca4b0f70d83782fe73be2",
+      "text": "Plaza: everyone VIP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#146",
+      "source_sha256": "aa9ced82865892c11d0ffe911145c07cb9039ae4104ce80a037334d073256b15",
+      "text": "Plaza: long lock",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#147",
+      "source_sha256": "37292f023d235edd96ebb2cb635a5b393241a0183af45da9f4cd367297715d14",
+      "text": "Dungeon 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#148",
+      "source_sha256": "640f1119132c929a864e562b34271456ba1e53eda2312f19b3bc8658d37f834c",
+      "text": "Dungeon 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#149",
+      "source_sha256": "4842513e2c00b17cabc4adb101e98f34294c7840befb5eef24e1660d7a124c05",
+      "text": "TR Grass 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#150",
+      "source_sha256": "69d5559bb585c555308c49e203145dcf80cccfcb380dd8533a96c32d25328adf",
+      "text": "TR Grass 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#151",
+      "source_sha256": "14f33157117bdc8d23c5902a6229112131a681198828b1578c83dbbd114345b0",
+      "text": "TR Water 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#152",
+      "source_sha256": "19e8c94abc8b98ac9c3979f1d6ad4e9959911fe4b02f86c092ebd4246072c2f3",
+      "text": "TR Water 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#153",
+      "source_sha256": "53eda417345c440d1e1cee04f5b4963b1b0b98aa1bade1e58c444817b600e64e",
+      "text": "TR Dungeon 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#154",
+      "source_sha256": "26826e9ce9046161a0d0e7e5279ff295c009dfb5115519c0f137e48f5a3229b4",
+      "text": "TR Dungeon 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#155",
+      "source_sha256": "e30c21088190175c50305d58d54ea5ea2128fdaf843ab789ad8e288613dccd1f",
+      "text": "sp Tower",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#156",
+      "source_sha256": "36aa8f91f7af66254a089e214db0435e435842ccca6f77349f2d25baf623d226",
+      "text": "sp Double",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#157",
+      "source_sha256": "a9cf8a2a63ac1daca02eb2e563521ec87963d65060f765e33e12549d200a96f2",
+      "text": "GINGA 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#158",
+      "source_sha256": "d12fb1af76f4d262962ad367d5d6b6898ab98a3e17fb16087a98e33513e5192f",
+      "text": "GINGA 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#159",
+      "source_sha256": "3d8403ce9957075c6138d7b7c531654667b9c2771410e4c6e314c44674ec1791",
+      "text": "LEGEND",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#160",
+      "source_sha256": "19b723bc37c15fb257166f057eb49c85ed9758acd1eae99186609e97482d9e70",
+      "text": "PACKAGE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#161",
+      "source_sha256": "e892d6fb13ee30554d5c36d1f6b286d4acebe9af931cde3a129d864d270d3fb1",
+      "text": "Gym Oreburgh",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#162",
+      "source_sha256": "cbcc04affcd694b03dc6bd6781b55d8532b5172843b6d1de6a86b842b8c9da78",
+      "text": "Gym Eterna",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#163",
+      "source_sha256": "cb557369402ba7ecd50e7e84eacfb18b1653fa981bbfc39cf4a49b0652797676",
+      "text": "Gym Pastoria",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#164",
+      "source_sha256": "e8193d2291beb31c5f9d785a5bb000a940fa4c6aa2e457253ca0a57061f81df0",
+      "text": "Gym Veilstone",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#165",
+      "source_sha256": "a99154a7ed8dc2b67066b76d20dcc776c70ba37e390fbebf6494e161dc51daf9",
+      "text": "Gym Hearthome",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#166",
+      "source_sha256": "0e013540a07a002705b1d71107cd766554140aa2269715db3e8bc8be680a3b7b",
+      "text": "Gym Snowpoint",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#167",
+      "source_sha256": "c8195903fdec1707ce47c9d35f282932f346b39b977274a1e9d94e3fb28e7313",
+      "text": "Gym Canalave",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#168",
+      "source_sha256": "b34500b42130b1587aa606c8efa5ce21c3160e5069cd2f59de27a0d282011087",
+      "text": "Gym Sunyshore",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#169",
+      "source_sha256": "f3259736a73a8284ee68eb022207557fbaaad6edead66d59079df74817628c4f",
+      "text": "SITEN 00",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#170",
+      "source_sha256": "cd4c2e9800c3db6490b4ce8c835e426818f2601e4861d4da3c9c1f9e7ca4dadf",
+      "text": "SITEN 01",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#171",
+      "source_sha256": "82840faba48a77d211d6ee6dc21056bbede95ae375ed80071f723c9123118503",
+      "text": "SITEN 02",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#172",
+      "source_sha256": "d418833ac010b497b10c953712f54ee915499a0db7314275b92fe403a2188eb5",
+      "text": "SITEN 03",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#173",
+      "source_sha256": "70b5f9f1982f936581014c863bfc8e6820d3d248a61124918ad75492605043fd",
+      "text": "CHANP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#174",
+      "source_sha256": "b9d7fc97860dfa36af9252fafa008e174a43b4f8f69d003467ef00222bb92a59",
+      "text": "Brush paint",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#175",
+      "source_sha256": "0bf477dcbb8b967f1846d7d9659d1d965bdbdf8cdc87ddd1c91f0c307d7455ef",
+      "text": "Recreate the past",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#176",
+      "source_sha256": "81929ce96a57650b9041b3263d4fb499f20d45c6a9eab8e1193ae47ee49263c9",
+      "text": "Horizontal Rotation　A up down　value:{VAR:013B:0}{NEWLINE}　　　　　　　　　　　　　　　angle:{VAR:013B:5}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#177",
+      "source_sha256": "0976278c51d7b08aacc887a95e0f4736654edc2fa355bf774bab57fab3c402ba",
+      "text": "Vertical Rotation　B up down　value:{VAR:013B:1}{NEWLINE}　　　　　　　　　　　　　　　angle:{VAR:013B:6}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#178",
+      "source_sha256": "874086dc947351b7b1fe24ecaca36769cbf3f7e66f0c73ac8482d5418bc89bc5",
+      "text": "Overall Slope　Y up down　value:{VAR:013B:2}{NEWLINE}                              angle:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#179",
+      "source_sha256": "f9e1f2a27c5a6ba6c9b472b7c47ec5140929a893c73bd9c297c461bcf4e12729",
+      "text": "Camera Distance A up down　value:{VAR:013B:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#180",
+      "source_sha256": "1e32d119fde2ec808f23b50837603a3f58c25b6d0686f6a8f4ec46f36da764a2",
+      "text": "Camera Target　B up down　value:{VAR:013B:4}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#181",
+      "source_sha256": "98e761cc11c0a6248bad82cc78e6b460699914aa91a081b4746089ac393f02d1",
+      "text": "Stop Timer: START　Switch Control: R{NEWLINE}Stop Operation: X  End: L   Start drawing: right",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#182",
+      "source_sha256": "6ab1ba99532aa4e751bdb94c53474e1fa0d9444d25c619e3b4f6c239f43add76",
+      "text": "Camera Angle　Y up down value:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#183",
+      "source_sha256": "23afdb02a5bee3bb9074cc7e1598c8e7a9070eb6cbe287e378cb84e898968921",
+      "text": "Position　Y up down value:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#184",
+      "source_sha256": "a15e2d80717d041723ae1fca7e8bc10bf48aa03646bb6268ea3a95eefb8ac3b1",
+      "text": "Size　A up down value:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#185",
+      "source_sha256": "8599e92e67ea1fb4fb8ef7b1eb43e828d90c5fd3c9360acaa9a6cb8979f94728",
+      "text": "Gravity B up down value:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#186",
+      "source_sha256": "753801d1bd67e5a571fd34dd7b36710a263f1d0ae3246cf019620e26015e7b30",
+      "text": "Gravity Area　Y up down value:{VAR:013B:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#187",
+      "source_sha256": "879e625c410adbaee6d737c0a5aaeec0c6f6892f053d909e5f1833046f9ad32f",
+      "text": "Room kind？{VAR:0133:0} {NEWLINE}A...Confirm 　UP DOWN...Select",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#188",
+      "source_sha256": "abf516a1d5bf632ea808521054ae7dc7dc597ed66318714a90268551cca931aa",
+      "text": "Season？{VAR:0133:0}{NEWLINE}A...Confirm 　UP DOWN...Select",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0173#189",
+      "source_sha256": "c3ba160f6d35f736255f651febac5bb8905d787bb2a5a7f358cec2edb789cc43",
+      "text": "Which Tap Toy？{VAR:0302:0}{NEWLINE}A...Confirm 　UP DOWN...Select",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

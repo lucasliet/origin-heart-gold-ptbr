@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 503,
+  "source_bank_sha256": "fb868d79774d5d0f36a999eb49688d0918883a56bb2f9ce70a417d5bb5035d58",
+  "strings": [
+    {
+      "ref": "a027/0503#0",
+      "source_sha256": "b2c45bb6e7030d0b14351cf87868f5a8dd1e6574ad0af0986fd525a45a96d0c2",
+      "text": "Olá! Este é o Restaurante Celadon.{NEWLINE}Estamos com um concurso de{CLEAR}comilança agora.{SCROLL}A inscrição custa $2000.{NEWLINE}Quer participar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#1",
+      "source_sha256": "6eb8d07fbecb249081e3622da12b2e1f625d49ea287674b076164a679ce77d7a",
+      "text": "Arf, arf, nham, nham... Arf, arf,{NEWLINE}nham, nham...{SCROLL}Sou campeão em comer. Este concurso já{NEWLINE}é meu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#2",
+      "source_sha256": "726bd06aaa40bd548354d9fa8ce66695c3626079b5ab8208431570c5721300e8",
+      "text": "Nhac, nham, nhoc... (Não fale comigo{NEWLINE}agora, por favor!){SCROLL}Nhac, nham, cof... (A comida vai sair{NEWLINE}pela boca...){SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#3",
+      "source_sha256": "c08105b7ef80695edde07530b2632fe051ee0b54bd61c7fb52c68f1fdf8b206d",
+      "text": "Nham, nham, nham... ...O quê? Este é o{NEWLINE}concurso de quem come mais?{SCROLL}Ai!{SCROLL}Achei que fosse o de quem come{NEWLINE}mais rápido...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#4",
+      "source_sha256": "dc861b450652f872dc585b4c026fad2bb1728dfb0dcf69146ad74781eff0239e",
+      "text": "Croc... Croc...{SCROLL}Ainda cabe mais! Mais Frutas, chefe!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#5",
+      "source_sha256": "6e4a98ad6a83af735c3f9fe49e7222d499ac94f1eaba0b15f39616904a2a8f6f",
+      "text": "Croc... Croc...{SCROLL}Ninguém neste restaurante vai lhe dar{NEWLINE}um Porta-Fichas.{SCROLL}Tente procurar em Johto.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#6",
+      "source_sha256": "8c7b8767366f9495817197b9216a827cdebc8242a4ee5e869a638a4d32335574",
+      "text": "Nham, nham! Um concurso de comilança?{NEWLINE}Que coisa maravilhosa! Que felicidade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#7",
+      "source_sha256": "4f6b0bd18e98d4d78c6755e3ca29ce401f3ade8d973195d605b456c593ba705c",
+      "text": "Concurso de Comilança! Sem limite de{NEWLINE}tempo! Uma batalha sem fim!{SCROLL}Quem comer mais não paga nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#8",
+      "source_sha256": "dc18b0bdba93e36bead54a66b0bd912762b84a0439ae07bcb3778504d9e49d0e",
+      "text": "Green: Acabei de ouvir no{NEWLINE}restaurante que há uma casa secreta{CLEAR}na Cidade de Celadon que leiloa{CLEAR}Pokémon raros por fortunas.{SCROLL}Green: Tenho a sensação de que quem{NEWLINE}roubou o Gloom o levou para vender lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#9",
+      "source_sha256": "4266d079c4a5fe08008465658b810e1a0ba7531c2aa614dfdfcdd1f59c2fc354",
+      "text": "Red: Acabei de ouvir no restaurante{NEWLINE}que há uma casa secreta na Cidade{CLEAR}de Celadon que leiloa Pokémon raros{CLEAR}por fortunas.{SCROLL}Red: Tenho a sensação de que quem{NEWLINE}roubou o Gloom o levou para vender lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#10",
+      "source_sha256": "1a0b45ea7d623ba855b522696f0f2cf807949497b637d505c59dc801a79fb84f",
+      "text": "Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#11",
+      "source_sha256": "c41a07c1c70819c176a92f0e97cf84eac80723356140d161a7758fc11d16548a",
+      "text": "Parece que o seu dinheiro não dá para{NEWLINE}a inscrição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#12",
+      "source_sha256": "e1e62279439948ab42aa6d991146232f580226c85486ad0eeeb34c42779875af",
+      "text": "Muito bem, recebi a sua inscrição.{SCROLL}Agora ouça as regras com atenção,{NEWLINE}por favor.{SCROLL}Ganha o concurso do nosso restaurante{NEWLINE}quem comer mais. Mas só oferecemos 10{CLEAR}Frutas Sitrus para começar.{SCROLL}Se quiser mais comida, tem que{NEWLINE}ganhá-la dos outros participantes em{CLEAR}batalhas Pokémon.{SCROLL}Se vencer todos os participantes do{NEWLINE}restaurante e comer todas as Frutas{CLEAR}Sitrus que ganhar, o título de rei da{CLEAR}comilança será seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#13",
+      "source_sha256": "95337245b15ce712e5cdc72360381211eda6fbe186f83da730f7c0e083d36a85",
+      "text": "Olá! As regras do nosso concurso são:{NEWLINE}o restaurante oferece 10 Frutas Sitrus{CLEAR}para começar.{SCROLL}Se quiser mais comida, tem que{NEWLINE}ganhá-la dos outros participantes em{CLEAR}batalhas Pokémon.{SCROLL}Se vencer todos os participantes do{NEWLINE}restaurante e comer todas as Frutas{CLEAR}Sitrus que ganhar, o título de rei da{CLEAR}comilança será seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#14",
+      "source_sha256": "62bf57b251887100d38819a26e4b9f33cf67122b6b9f5543c711d574782c6db3",
+      "text": "Aqui estão as suas Frutas Sitrus.{NEWLINE}Bom concurso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#15",
+      "source_sha256": "a22a4bbd3baf812e3c05276f939a4d33f206d23d478782b5b7f68be8cafad3f4",
+      "text": "Uau, uau, uau! Você já ganhou e comeu{NEWLINE}tantas Frutas Sitrus! Incrível!{SCROLL}Com um apetite desses, ninguém em toda{NEWLINE}Kanto se compara. Você merece mesmo o{CLEAR}título de rei da comilança.{SCROLL}Este é o seu prêmio: uma caixa de{NEWLINE}presente com um Conjunto de Frutas.{CLEAR}Aceite, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#16",
+      "source_sha256": "f5c146e0cff2d5583da7b0d8f6ed6ef714004ee8423d8ba82792534247818c84",
+      "text": "O nosso restaurante faz o concurso de{NEWLINE}comilança o ano inteiro. Volte para{CLEAR}competir de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#17",
+      "source_sha256": "74e7503b7daf685ac2818e47c3384f1c20025307c955436955005ad7edf9074f",
+      "text": "Você levou todas as minhas Frutas.{NEWLINE}Agora não tenho nada para comer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#18",
+      "source_sha256": "14a741956b5b56415294ac81d91c67d9b142c2ceedd2fe44ab723fa314162321",
+      "text": "Você só trouxe umas poucas Frutas. Eu{NEWLINE}não ganharia muito nem se vencesse. Não{CLEAR}vou batalhar com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#19",
+      "source_sha256": "d96c5b0cae1fb08cafca6a964a120c3b46c96def4eff439c5f9bfd0434434d0e",
+      "text": "Também veio competir?{SCROLL}Então batalhe comigo! Quem perder{NEWLINE}entrega as Frutas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#20",
+      "source_sha256": "948b19c4a2fcd507cb025960ee8b914c3fb7feaca637ef5099e32141048a6a7d",
+      "text": "Paciência... As minhas Frutas são suas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#21",
+      "source_sha256": "4bbd64da548c733c8bb01945b585b63bb9c44c9e0a8d79c7fccb77a89bde0b7b",
+      "text": "Hi-hi, ganhei. Pode entregar as{NEWLINE}suas Frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#22",
+      "source_sha256": "756ef27b34dd98484fbbeba89203aa8f2808d7f02a06e19796b38b6ccf6121a9",
+      "text": "Já como devagar, e você ainda levou{NEWLINE}tantas. Ai, ai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#23",
+      "source_sha256": "4ff922691ad13e4f4280e26d26854835c88a038352d767a5e55e7bf1f06310bb",
+      "text": "Você tem poucas Frutas. Não vale a{NEWLINE}pena batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#24",
+      "source_sha256": "72cd06c1f2733f505e76be83b805271157ba838c3f4f8fad51e18ea5dd54d59e",
+      "text": "Eu estava justamente com medo de ficar{NEWLINE}sem Frutas. Já que você também está{CLEAR}competindo, vamos batalhar valendo as{CLEAR}nossas Frutas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#25",
+      "source_sha256": "70a0bce71aa3aa47ea64ac9803aed27a6a24940ec6b4d4024e182b14535350e8",
+      "text": "Perdi. As minhas Frutas são suas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#26",
+      "source_sha256": "c683300fdebd86eed2de5025e45d706e300ff093ab2d8b47a4e0a791d241e9b7",
+      "text": "Como combinado, vou ficar com as{NEWLINE}suas Frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#27",
+      "source_sha256": "1d9b2ee96d002699739b755123ac60539d7fd078286c6ad0ef29a98a698dcaf5",
+      "text": "Aaah! As minhas preciosas Frutas...{NEWLINE}se foram...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#28",
+      "source_sha256": "d4621c9c907fbde6aa34b02a45c02a893c4d59dcc1d67f72f0075583bdb00b18",
+      "text": "Não vejo muita coisa na sua Mochila. Não{NEWLINE}veio me passar a perna para levar as{CLEAR}minhas Frutas, veio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#29",
+      "source_sha256": "ef55bb6245de319b5a9730c5d16f62632bf6977ea2dbbfcad0b99adc67235371",
+      "text": "10 Frutas não chegam nem perto de{NEWLINE}matar a fome. Se quiser me dar as suas{CLEAR}em uma batalha, vou agradecer muito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#30",
+      "source_sha256": "1fe3ff9b3d2df6474a49e94434e1732354d89783b73393088cee4ca28a495124",
+      "text": "No fim, fui eu quem acabou dando Frutas{NEWLINE}para você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#31",
+      "source_sha256": "227621b420ee32b5865595cc902fc9e3fc2e3023aa47044a8af5994c04bedfa3",
+      "text": "Ha-ha, valeu pelas Frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#32",
+      "source_sha256": "31bee2af65f41e71075f1686abddf7b1235674076a9ba10fa9798e7eaacac7b2",
+      "text": "As Frutas que você ganhou de mim não{NEWLINE}voltam nem com mágica.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#33",
+      "source_sha256": "f7b1ba1c14a0f7cea8b9caf445fc627c9a4c4a5e0226cd5a8cef07a265618a62",
+      "text": "Você não tem muitas Frutas, né?{SCROLL}Está tentando ganhar alguma coisa sem{NEWLINE}dar nada em troca?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#34",
+      "source_sha256": "71bf4ca3789c476436539c3369bcb8f860b2f8a462108218083295965d73bdd8",
+      "text": "Se eu ganhar só mais umas Frutas de{NEWLINE}você, consigo fazer uma grande mágica{CLEAR}com elas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#35",
+      "source_sha256": "20972b9f91579a670e2dbf257fbc792b984a28b0733639ff8a48d3ca89819b20",
+      "text": "Ah... Você fez as minhas{NEWLINE}Frutas sumirem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#36",
+      "source_sha256": "8e685e09b361395d91413d125c3683f8058bba6ef2129734a0c273984353e217",
+      "text": "Olhe a sua Mochila de novo. Não estão{NEWLINE}faltando umas Frutas? Ha-ha, fui eu que{CLEAR}fiz todas sumirem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#37",
+      "source_sha256": "19b43bbc79410443b580b1c6f6d5e2faade39fddcecb537d00fffab2ff1b3f1a",
+      "text": "Sem Frutas para comer... Acho que vou{NEWLINE}ter que comer terra...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#38",
+      "source_sha256": "97991f3e5c53f60edf0574211643d1be87d4db6a71cf222cff890e9e3b3d30d0",
+      "text": "A sua Mochila parece cheia, mas isso não{NEWLINE}são Frutas, são? O meu nariz é muito{CLEAR}bom para comida. Você não me engana.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#39",
+      "source_sha256": "aba0c527edd2a2a083ec734e2ed1494f1dbe604b61d78fa0fe623975f675d9f8",
+      "text": "Ha-ha-ha!{SCROLL}As minhas Frutas estão quase no fim.{NEWLINE}Hora perfeita para ganhar mais algumas{CLEAR}de você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#40",
+      "source_sha256": "4284a78a6d09d524d5213c348f9ce8b60fccc2fff42a906979caa5434098a93a",
+      "text": "As minhas últimas Frutas... Pode levar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#41",
+      "source_sha256": "6a4e78124a4d80fd8bacffe59fdb3f523d1b55852773924dc37f7e2fca012e05",
+      "text": "Que demais! Hora de atacar umas{NEWLINE}Frutas fresquinhas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0503#42",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

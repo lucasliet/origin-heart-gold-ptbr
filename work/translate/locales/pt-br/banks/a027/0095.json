@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 95,
+  "source_bank_sha256": "2d1bda0ba88de9ea49ecb12d200e3cb2f7dbcdabeae2bf73ab947b250c939ee8",
+  "strings": [
+    {
+      "ref": "a027/0095#0",
+      "source_sha256": "10ecc7c82bfee523a476aa91e85bf767b884bfaffa2f4a3ae99bfe0de3051e8d",
+      "text": "Os seus Pokémon serão{NEWLINE}totalmente curados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#1",
+      "source_sha256": "30ae27f1f79e6abe83e18a67ff2fd6ca3d77103148b10d6cb435d9cd14f769ca",
+      "text": "A próxima batalha é a de n.º {VAR:0132:0}.{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#2",
+      "source_sha256": "a9f7eca248b64c9e58ef11fc6a131368e68da35b86bb082f192654c2f9dd1f6c",
+      "text": "Quer salvar e sair do jogo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#3",
+      "source_sha256": "ddcd0073f2488462bc6db630e44be7da2892b284e6a62e304deeb2621a83aeff",
+      "text": "Quer cancelar o desafio na Sala{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#4",
+      "source_sha256": "f3adb4a8804fe4686d74b1b652544b2a0d6ccf477054b2d1217a923c18846595",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#5",
+      "source_sha256": "10ecc7c82bfee523a476aa91e85bf767b884bfaffa2f4a3ae99bfe0de3051e8d",
+      "text": "Os seus Pokémon serão{NEWLINE}totalmente curados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#6",
+      "source_sha256": "30ae27f1f79e6abe83e18a67ff2fd6ca3d77103148b10d6cb435d9cd14f769ca",
+      "text": "A próxima batalha é a de n.º {VAR:0132:0}.{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#7",
+      "source_sha256": "a9f7eca248b64c9e58ef11fc6a131368e68da35b86bb082f192654c2f9dd1f6c",
+      "text": "Quer salvar e sair do jogo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#8",
+      "source_sha256": "ddcd0073f2488462bc6db630e44be7da2892b284e6a62e304deeb2621a83aeff",
+      "text": "Quer cancelar o desafio na Sala{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#9",
+      "source_sha256": "4131d21cf6481fd905135ec2ded678611c4b573b92045d01febc1e8efab83b2b",
+      "text": "Quer salvar a última batalha como Vídeo{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#10",
+      "source_sha256": "57ba99d023556b384d5799dba2ad2a4c88e217c4c7492dea21ae44b62ad9f9b8",
+      "text": "A batalha de {VAR:0103:0} foi salva como{NEWLINE}Vídeo de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#11",
+      "source_sha256": "da8c638ca7522d6a34b66449bf22f8d55ebc8f2efd476fcb57d9845ad4781fa5",
+      "text": "A batalha não pôde ser salva por causa{NEWLINE}de instabilidade.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#12",
+      "source_sha256": "c338f22c5875d7a8e61cb66d952d765bfc2389b5559077d716549e217f4bf616",
+      "text": "Apagar o Vídeo de Batalha atual e{NEWLINE}salvar a última batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#13",
+      "source_sha256": "71f5396d6d5261d5ff465efe3efd8ea5fc5af88b2ffcfa5231c8cad409691acd",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#14",
+      "source_sha256": "7569ffda0419ff659a3dcd7a5d046bb877039087d476abee06f68c281ef55b2b",
+      "text": "Meus parabéns!{SCROLL}Reconhecemos a força que trouxe você{NEWLINE}até aqui. Parece que o nosso Ás quer{CLEAR}batalhar com você!{SCROLL}A próxima batalha é contra o Magnata da{NEWLINE}Torre! Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#15",
+      "source_sha256": "68ebdcbb8bee5ee7d97c2d443429ebd86584785ba39077ac10caa552865ab5e4",
+      "text": "Palmer: Quando soube que alguém saído{NEWLINE}de Pallet há menos de um ano tinha{CLEAR}vencido Giovanni, o mais forte dos{CLEAR}Treinadores, no Ginásio de Viridian,{CLEAR}fiquei pasmo.{SCROLL}Palmer: Depois, vi as suas batalhas{NEWLINE}com a Elite dos Quatro na{CLEAR}transmissão da Liga Índigo e soube{CLEAR}que o título de Campeão da Liga era{CLEAR}mais do que merecido.{SCROLL}Palmer: Desde então, batalhar com você{NEWLINE}é o meu sonho. Mostre-me o laço que une{CLEAR}você e os seus Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#16",
+      "source_sha256": "ca61e68bf6b72a8e858a1c69e89b69575dd8f73d9446aac20dce5c51a9d833f4",
+      "text": "Palmer: Chegar tão longe na Torre de{NEWLINE}Batalha pode ser difícil para um{CLEAR}Treinador Ás comum. Mas, para você,{CLEAR}número um da Liga, eu sabia que era{CLEAR}questão de tempo.{SCROLL}Palmer: Como Magnata da Torre, mesmo{NEWLINE}sabendo que não estou à sua altura,{CLEAR}devo me apresentar e lutar com tudo o{CLEAR}que tenho. É a melhor forma de quem ama{CLEAR}Pokémon mostrar respeito mútuo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#17",
+      "source_sha256": "14d680645f9753e02c8b54a5e32aa4bfb56418d5548d4637b4a15510464c72b2",
+      "text": "Bravo!{SCROLL}Foi mesmo a batalha que eu tanto{NEWLINE}esperava! Você mostrou toda a força de{CLEAR}quem está acima de todos os{CLEAR}Treinadores. Espero batalhar com você{CLEAR}muitas outras vezes, para que eu{CLEAR}também cresça.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#18",
+      "source_sha256": "2701c7d48fd04c52d4104c8a71fba38839cfbb112807b7de8910d99b4ec65b18",
+      "text": "Bravo! Estou comovido do fundo{NEWLINE}do coração!{SCROLL}O futuro e o mundo que se abrem{NEWLINE}para você...{SCROLL}Quando os corações de pessoas e{NEWLINE}Pokémon vibram juntos, esse laço não{CLEAR}tem limites!{SCROLL}Alguém com o seu talento pode{NEWLINE}realizar qualquer sonho! Pode ir a{CLEAR}qualquer lugar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#19",
+      "source_sha256": "c3834d1032291b8f8832beb7a62514c9e8c4f3bcf7b4bec42bccae729d66ddd8",
+      "text": "Parabéns por vencer 7 batalhas!{SCROLL}Em homenagem à sua força, oferecemos{NEWLINE}Pontos de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#20",
+      "source_sha256": "34794c9174610ed6bf173dbcdb71fad6ea3ceca3ec791b8ed5c568d4489a53e7",
+      "text": "Parabéns!{SCROLL}Você derrotou o Magnata da Torre de{NEWLINE}forma esplêndida!{SCROLL}Em homenagem à sua força, oferecemos{NEWLINE}Pontos de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#21",
+      "source_sha256": "4c8acb114f2e9cf9cf4f3e797bc105e88a997376d8995b3648cc580a59b1165d",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0095#22",
+      "source_sha256": "6da3ae4275a9b9a3c1cd34dfd76996395bbfe2c6ba799ff27f7ec9596e9875f1",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

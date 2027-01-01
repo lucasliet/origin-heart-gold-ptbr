@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 597,
+  "source_bank_sha256": "df8e54e59d2a290bd4e3afa1843e8545f0668ab645b8e8ac22c5a0d3cbc97b57",
+  "strings": [
+    {
+      "ref": "a027/0597#0",
+      "source_sha256": "7589270ff1fa93f394db179fe2f4715d0afe61770c59ab8e7b3dc35629673783",
+      "text": "Jasmine: Ah, você é {VAR:0103:0}, número um{NEWLINE}da Liga!{SCROLL}Jasmine: Oh... Eu... Acabei de sair de{NEWLINE}uma batalha de Ginásio e ainda estou{CLEAR}toda suada. Conhecer você assim...{CLEAR}Que vergonha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#1",
+      "source_sha256": "a31a9935b45e550cd5a85bbcf43a10d2407480af6b4f3b1fab1e80b430f14ceb",
+      "text": "Jasmine: Só podia ser você. Mesmo com{NEWLINE}tantas restrições, ainda rompeu a minha{CLEAR}defesa de aço.{SCROLL}Então, como combinamos, aceite a minha{NEWLINE}Insígnia Mineral, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#2",
+      "source_sha256": "5b9c7525bc456a8faf05ca233a225abca5cb91ad31c149660879ae32fac5c0dc",
+      "text": "{VAR:0103:0} recebeu a Insígnia Mineral{NEWLINE}de Jasmine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#3",
+      "source_sha256": "6149b399ba0e4b2de6d1a27a0babb00212fde2a380c6c3ba03259b70c51b8b38",
+      "text": "Jasmine: E esta MT também...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#4",
+      "source_sha256": "6c93b5327071cbd43e3faee7dc74c77e81a26216ae59d3eec46e7db4f63f010b",
+      "text": "{VAR:0103:0} recebeu a MT23 de Jasmine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#5",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#6",
+      "source_sha256": "21f09489abedd573938e3624f2f1803cd8a92b45d167baf16580c76a0cf7f19a",
+      "text": "Jasmine: Que bom ver você. Como{NEWLINE}tem passado?{SCROLL}Hum... Veio ao Ginásio de Olivine só para{NEWLINE}batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#7",
+      "source_sha256": "3db2543216413d6f72156f37a2b23c5ce0c6899d5dd4be24868b70b013deccb9",
+      "text": "Jasmine: Não veio batalhar? E-então{NEWLINE}veio só para me ver? Ai, minha nossa...{CLEAR}N-não estou com vergonha nenhuma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#8",
+      "source_sha256": "3198d108f27881521ea73fe7d3fc8c8c6de4583501cd3b87f51934aabbddd306",
+      "text": "Jasmine: Obrigada por visitar todos no{NEWLINE}Ginásio de Olivine. Venha de novo quando{CLEAR}tiver um tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#9",
+      "source_sha256": "cf4c33259c893db323567a68b283308443881a33cf80a3c1bc2f147b92286338",
+      "text": "Jasmine: Nesta batalha, dê tudo de si,{NEWLINE}por favor, e deixe-me ver do que um{CLEAR}Campeão é capaz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#10",
+      "source_sha256": "71c37069a32b67cff81540d181cafbf06c5d61705ce875b9533185fe07bdde8f",
+      "text": "Jasmine: Prefere Individual ou em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#11",
+      "source_sha256": "94fd6812e11f77bc4757895295f1acaeac242503967950ab88aaa1e50b5979c4",
+      "text": "Jasmine: Entendo... Que pena.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#12",
+      "source_sha256": "ac4af16f6a410546eebf6fd7a0b15b667d27f661ef421b8366614a5fdd56ea0a",
+      "text": "Jasmine: Perdi, mas ainda estou tão{NEWLINE}feliz por ter batalhado com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#13",
+      "source_sha256": "995c7db45bd85c03e3651082b7750fde696db3b928e46ccde1781b0aecdf1cc0",
+      "text": "Jasmine: Você tem menos de dois{NEWLINE}Pokémon, então não podemos fazer uma{CLEAR}Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#14",
+      "source_sha256": "5d2b57752feab44928e3e0de75fcb1394a6ca7fb0af35fafd5879e1fd36f7508",
+      "text": "Jasmine: Também pode ser um Ovo.{NEWLINE}Qualquer Pokémon criado por você,{CLEAR}{VAR:0103:0}, com certeza é forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#15",
+      "source_sha256": "d56a4c982bca001dab941357b86550f8f1c17fe240ba832277c3a75a72288874",
+      "text": "Jasmine: Fico tão agradecida... Só{NEWLINE}que não posso aceitar um Pokémon{CLEAR}tão precioso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#16",
+      "source_sha256": "9621fa31c9a66b16a3a610a2817b08295dae5d453d5fce5235cf014ac80aefe6",
+      "text": "A Jasmine, a Líder?{SCROLL}O Pokémon do Farol não parece estar{NEWLINE}bem, então ela foi cuidar dele!{SCROLL}Um Treinador forte de verdade tem{NEWLINE}força e bondade...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#17",
+      "source_sha256": "67b28f6024a02964e3c0e004ef75ab6856c077947e8fb05ec2612521b98161c9",
+      "text": "A Líder Jasmine é muito habilidosa com{NEWLINE}Pokémon do tipo Aço.{SCROLL}Ela esconde o coração bondoso sob uma{NEWLINE}frieza de aço, para que os desafiantes{CLEAR}não o vejam!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#18",
+      "source_sha256": "f35d47f06589c5548e53e202267cc839acfff1771bdf792cf3f2018a11b5fb94",
+      "text": "A sua batalha no Farol foi incrível.{NEWLINE}É mesmo o lendário pesadelo da{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#19",
+      "source_sha256": "2af4b4865cbc7d527735e8272071b9cc7c5112cdb887f27f9e7fa0952d0922f9",
+      "text": "Hum, eu sabia que você viria!{SCROLL}Você ajudou muito a Líder, mas Ginásio{NEWLINE}é Ginásio!{SCROLL}Leve isto a sério!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#20",
+      "source_sha256": "11ee2a009abf9fa5e74a451a5581fc0d3efba78c1e627df532a18865c37c747c",
+      "text": "Impressionante!{SCROLL}Continue a sua jornada por{NEWLINE}outros lugares.{SCROLL}Já que pode usar Surfar, que tal ir ao{NEWLINE}Lago da Fúria?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#21",
+      "source_sha256": "9b5869dbee2c1a65d7e4e34a8affefe45c1bc0c2c9f4f3a9a7296feb57f0f66b",
+      "text": "He-he...{SCROLL}Já vi do que é capaz lá no Farol.{SCROLL}Desta vez, você e a Jasmine estão{NEWLINE}no mesmo nível! ...Estou torcendo{CLEAR}por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#22",
+      "source_sha256": "fbeb05bb61f5b4f037ca8cf44488db467491c7b7a6f489774207391142837400",
+      "text": "Você é incrível...{SCROLL}Com um potencial desses, deve mirar{NEWLINE}ainda mais alto.{SCROLL}Já foi à Cidade de Mahogany?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#23",
+      "source_sha256": "80ace9c554b1192b44232e0dacb3f60dda29fc1ded2264a88432642832efcea4",
+      "text": "Ginásio Pokémon de Olivine",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#24",
+      "source_sha256": "afe4178b46d6a38ddc733409889dc3729a8e34260073a0ad4ce9302ced8f64d4",
+      "text": "Ginásio Pokémon de Olivine{SCROLL}Líder: Jasmine{NEWLINE}Treinadores certificados:{CLEAR}{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#25",
+      "source_sha256": "a3de1b17f39d46a60637520b1d752d637df9b1200018205ed53e81c25e5a2c84",
+      "text": "Vim desafiar o Ginásio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#26",
+      "source_sha256": "deae6a7b3b67a200bc8b57ceb3658f3b07e342fbc5b718957fcb48ca76677f6e",
+      "text": "Nada, só estou olhando",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#27",
+      "source_sha256": "f7eb0540b6a32b09dcb6aa4f01cc90ea39faa0687d7716c4dc5fe0bed89b9935",
+      "text": "Jasmine: Hum... Veio inspecionar o nosso{NEWLINE}trabalho hoje?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#28",
+      "source_sha256": "d233f88e757cf5b2f6cb4c2a9135264b9ef6fdc05d006a8b7c87a1f57540575f",
+      "text": "{VAR:0103:0}: Na verdade, estou numa{NEWLINE}corrida com o Gold para juntar as 8{CLEAR}Insígnias de Johto. Então quero{CLEAR}desafiar você pela Insígnia Mineral.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#29",
+      "source_sha256": "20280495719633fb83f782a043258942f8a568846c975af3c5aa13c20327fdbe",
+      "text": "Jasmine: Ah! Oh, não, não. Como uma{NEWLINE}batalha entre nós pode ser um desafio{CLEAR}seu? Eu é que devia desafiar você.{SCROLL}Claro, não sou páreo. Eu adoraria só{NEWLINE}entregar a Insígnia Mineral, mas acho{CLEAR}que não seria bem o que manda a regra.{SCROLL}Então, por favor, enfrente-me numa{NEWLINE}batalha com restrições.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#30",
+      "source_sha256": "bbadd48d649351752061012fd49a91eaf0d86316ac8a4825efa94ec915ae0531",
+      "text": "Jasmine: Você precisa usar três{NEWLINE}Pokémon com Defesa base de 130 ou mais{CLEAR}e me enfrentar numa Batalha Individual{CLEAR}de 3 contra 3.{SCROLL}Se me vencer com essas regras, entrego{NEWLINE}a Insígnia Mineral.{SCROLL}Jasmine: Tudo pronto para a batalha{NEWLINE}de Ginásio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#31",
+      "source_sha256": "c906e79b2fa97ae5c9be497ab06fb8fa0ef93a2c03a9bbdd5f7c512a1253c008",
+      "text": "Jasmine: Quando estiver tudo pronto, é{NEWLINE}só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#32",
+      "source_sha256": "21145dc158c972e60023c169583386374e93c76d819df0dfd638ff4e5b102793",
+      "text": "Jasmine: É uma batalha de 3 contra 3.{NEWLINE}Você não tem Pokémon suficientes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#33",
+      "source_sha256": "dd1f0b1e464b8b375fc89d7a690a6519a3b3d28310d0a39f3b07205a1b031fdb",
+      "text": "Jasmine: É uma batalha de 3 contra 3.{NEWLINE}Você está com Pokémon demais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#34",
+      "source_sha256": "89aa09b52ee04e941a2f24e9cf5c3515f65a4a677506a9c12bf239e4146704ef",
+      "text": "Jasmine: Nesta batalha, você deve usar{NEWLINE}Pokémon com Defesa base de 130 ou mais,{CLEAR}numa Batalha Individual de 3 contra 3.{SCROLL}Alguns dos seus Pokémon não atendem à{NEWLINE}condição. Organize a sua equipe e volte,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#35",
+      "source_sha256": "8706a377efcd932669a3bb07bf8a808a3186622ee1fa2de0102aa192400a9ec0",
+      "text": "Jasmine: Quando vi você batalhar na{NEWLINE}transmissão da Liga Índigo, virei a sua{CLEAR}maior fã.{SCROLL}Hoje vou usar a minha especialidade, uma{NEWLINE}defesa sólida como uma muralha de aço,{CLEAR}e batalhar com tudo o que tenho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#36",
+      "source_sha256": "47add317109701c40b95abe04bcc4f6d54461fc73ec2e9054e3c441f27634d49",
+      "text": "{VAR:FF01:200}Senhorita Jasmine! Problemas!!!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#37",
+      "source_sha256": "c1fcf893761ab19f269210ad1a14ac507c01631202f9931a0d9ef7dc30990c2e",
+      "text": "Jasmine: O que aconteceu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#38",
+      "source_sha256": "eed063bc15cbed209bfcf0dfc5edf36604371546bd6b4f8cde235a16dd5bc95d",
+      "text": "É a Equipe Rocket! A Equipe{NEWLINE}Rocket apareceu de repente no{CLEAR}Farol de Olivine. Parece que está{CLEAR}atrás do Amphy!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#39",
+      "source_sha256": "6c865936ee2fa2d5c1f12230a2fac7523970909b99d6fa1aa016fb018d59d57d",
+      "text": "Jasmine: Ousam aparecer em plena luz do{NEWLINE}dia! A Equipe Rocket se acha mesmo{CLEAR}acima de todos.{SCROLL}Reúnam o pessoal do Ginásio e vão{NEWLINE}juntos ao Farol de Olivine.{SCROLL}Seja lá o que querem, não os{NEWLINE}deixem voltar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#40",
+      "source_sha256": "6c741f8691099cfaf676308ee513aa93290c7ff5b25d2f7c0c1c2085948c98fb",
+      "text": "Sim, senhorita Jasmine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#41",
+      "source_sha256": "fed2525f3858cd374eb685416837d7302c93565b6f826923dbad32b6113bf414",
+      "text": "Gold: Ídolo, disseram que a Equipe{NEWLINE}Rocket apareceu no Farol? Vamos lá ver{CLEAR}também. Não podemos deixar esses{CLEAR}canalhas fazerem o que querem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#42",
+      "source_sha256": "2fda8ae2f1a34710392030806e5861425b2a32085f169aa4aa28a55887971bf2",
+      "text": "Jasmine: {VAR:0103:0}, a Equipe Rocket{NEWLINE}apareceu de repente em Olivine. O alvo{CLEAR}pode ser o Amphy, o Ampharos que{CLEAR}ilumina o nosso Farol. Tenho que cuidar{CLEAR}disso agora. Se tiver tempo... venha{CLEAR}também, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#43",
+      "source_sha256": "894f1a0bfcb3748dabfa4ae9da4c01f04550d3be9bfccac6c67ad0e44d899504",
+      "text": "Gold: Ídolo, acabei de ganhar a Insígnia{NEWLINE}Mineral da Jasmine!{SCROLL}Ela parece uma moça delicada, mas em{NEWLINE}batalha não brinca nem um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#44",
+      "source_sha256": "cbc58d867c01c60536441b3fbdd28bfce8d109858a68b6e96416c2b471761359",
+      "text": "Exbo: Tyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#45",
+      "source_sha256": "0f5ace080b7e7191b446917479933c36a1c6afe7d21a8345132ae4c36485b247",
+      "text": "Olá! Ensino golpes a quem conquistou a{NEWLINE}Insígnia Mineral.{SCROLL}Se ganhar a Insígnia Mineral da{NEWLINE}senhorita Jasmine, posso ensinar{CLEAR}Explosão Metal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#46",
+      "source_sha256": "9474eadfb68d9bad67c9aca78d528a06cd158dbe0bc58fda51a41aa421c1df05",
+      "text": "Olá! Obrigado por nos ajudar a{NEWLINE}expulsar a Equipe Rocket do Farol.{CLEAR}Quer que o seu Pokémon aprenda{CLEAR}Explosão Metal agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#47",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#48",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#49",
+      "source_sha256": "92ea87225cf60071cbe93a0d84952f797e69cf59c38f192e1b27f0567ecde7a7",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Explosão Metal.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#50",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#51",
+      "source_sha256": "dee319f5bb8ed33dcb35664a1fb5b30991c8d269dd8e1bca570f1689c24c67f4",
+      "text": "{VAR:0100:0} já sabe Explosão Metal!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#52",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#53",
+      "source_sha256": "58783ee6b97e331a6e7b6be0fb40da123a4d4e9adf5d0e27dc387b660dcf70b5",
+      "text": "{VAR:0101:0} aprendeu Explosão Metal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#54",
+      "source_sha256": "e2432a6869f2db3e26a8e126ff4fd54da527169fbf48b62455e5df39ad1a97f4",
+      "text": "Pronto, {VAR:0100:0} aprendeu{NEWLINE}Explosão Metal!{SCROLL}É um golpe de status, mas, junto com a{NEWLINE}grande defesa do tipo Aço, costuma{CLEAR}causar um dano enorme.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#55",
+      "source_sha256": "c312c485a846e9d0dc2b3e9ce0a3831318dec6ab6a79949b664490354d5a96c1",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Explosão Metal...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Explosão Metal? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#56",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#57",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#58",
+      "source_sha256": "1d78f048f3ff67b36b2ece49deba490ed017885ef1dd0662fd8e6f411ae0b1b7",
+      "text": "Desistir de ensinar Explosão Metal? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#59",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#60",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0597#61",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

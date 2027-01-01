@@ -1,0 +1,3762 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 302,
+  "source_bank_sha256": "5d8d6a4e3677f5f351213b411616882d354a561d7668c879068eeebbbdacd63e",
+  "strings": [
+    {
+      "ref": "a027/0302#0",
+      "source_sha256": "e28f583646fb5a3a5d59d0e68677d7cbb66530ca844f100f5080d95419131662",
+      "text": "Boas-vindas ao Pokéathlon!{SCROLL}Desta vez, {VAR:0401:0}!{SCROLL}Quem ficará com a vitória? Primeiro,{NEWLINE}vamos apresentar os atletas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#1",
+      "source_sha256": "711aa741b2a1321a01297a47349540a641d9c8e1178ba4efe27b93b601e921ab",
+      "text": "Da Equipe {VAR:0103:0}: {VAR:0101:1},{NEWLINE}{VAR:0101:2} e {VAR:0101:3}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#2",
+      "source_sha256": "9b886990f50c75c2bb11d774a2bf367781a5143d3ed36fd0fbc7b903565a7b1a",
+      "text": "Que comece a competição! Todo mundo de{NEWLINE}olho no primeiro lugar!{SCROLL}{VAR:0205}{VAR:FF01:200}Pokéathlon~!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#3",
+      "source_sha256": "51d8afbdc2505b06bb100b569f9982cfd09934d9208daed7efa70a5d1c693acf",
+      "text": "Bom trabalho, atletas!{SCROLL}Que equipe venceu esta disputa{NEWLINE}acirrada? Vamos anunciar agora!{SCROLL}Primeiro, um prêmio para quem{NEWLINE}transbordou espírito de desafio...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#4",
+      "source_sha256": "948f10761ac4e7d56402390a32c5ca2e540526ac9fec0830d2a7ed9fb6614f05",
+      "text": "O Bônus de Desafio, para os Pokémon e{NEWLINE}as Equipes!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#5",
+      "source_sha256": "55222e4091f9871c766bd06875722fea34fc958fca0a552b79a3b340e0110450",
+      "text": "{VAR:0134:1} pontos para a Equipe {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#6",
+      "source_sha256": "907c2613794b9e86ec28be67eec57a073271c445befe79277cb8aa15d9eb5468",
+      "text": "O próximo prêmio é...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#7",
+      "source_sha256": "9e039f79a89cc71bb9f7c22ff592435f3d85d6a1f182df2e0d1e36f26dd365a3",
+      "text": "O Bônus Sem Falhas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#8",
+      "source_sha256": "3f1319327c00781600be12e19fd37383faea98020ddd8db2fc52ab255c0332e3",
+      "text": "{VAR:0100:1}, da Equipe {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#9",
+      "source_sha256": "9d2a7af622de06fe84665ba6dacc8de1f72e68d03f9ae4ccd75aa94e264bce0b",
+      "text": "Desta vez, ninguém ganhou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#10",
+      "source_sha256": "563d13e30f1ba7fd8c75e514d8c79a7807dda4ed7945c27647a8f8b852fef8b8",
+      "text": "E foi isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#11",
+      "source_sha256": "0544ec9fced79027a93a49166ace1301d6e3a7a483554d74e0847491aa3f5436",
+      "text": "E agora... quem fez mais pontos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#12",
+      "source_sha256": "2efc7574bbc8616051af136f524cd332d8bb59a9b77ad1579cacfec774c75632",
+      "text": "{VAR:0100:1}, da Equipe {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#13",
+      "source_sha256": "563d13e30f1ba7fd8c75e514d8c79a7807dda4ed7945c27647a8f8b852fef8b8",
+      "text": "E foi isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#14",
+      "source_sha256": "aed0c578f54909c7e2c9f04cf7f12bdbf31366043b990d4237fe7f15b49b9dec",
+      "text": "A seguir... os prêmios de esforço!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#15",
+      "source_sha256": "5aa6eecebe0390fb282dd6cd93b8a1d94286e76bd037a6bfb494a9d4b0447bf3",
+      "text": "O Pokémon que mais saltou foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#16",
+      "source_sha256": "7cb598aa7baff3585b9ba0e7287b518cef8a1921e4501e3a780ec3bca97175d3",
+      "text": "O Pokémon que mais deu trombadas foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#17",
+      "source_sha256": "5f4ca9e5181d62c0f5e5bdc16f04de9ccef7f101d1d04a10dc4308fe17b90791",
+      "text": "O Pokémon que mais falhou foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#18",
+      "source_sha256": "e5948493ebcc0f8f633e0e970bb08a9062dafa1ce02753c6a9305963b5402605",
+      "text": "O Pokémon que mais correu foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#19",
+      "source_sha256": "5648ca5d502cfaa88b18d14925ca4c0f25435065c855494cdbe2b8a25e6a0b7c",
+      "text": "O Pokémon que menos pontuou foi...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#20",
+      "source_sha256": "3f1319327c00781600be12e19fd37383faea98020ddd8db2fc52ab255c0332e3",
+      "text": "{VAR:0100:1}, da Equipe {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#21",
+      "source_sha256": "563d13e30f1ba7fd8c75e514d8c79a7807dda4ed7945c27647a8f8b852fef8b8",
+      "text": "E foi isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#22",
+      "source_sha256": "7b63b17e42d3ce79870b7512a3d97839e910a62b3932c499993c72f94c363f75",
+      "text": "Por fim... vamos somar os pontos{NEWLINE}das provas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#23",
+      "source_sha256": "f815c362a229c13576d0062e6ac0bf15158fe482437a7b9bd2b402b9bb7c2eec",
+      "text": "{VAR:0132:0}.ª prova!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#24",
+      "source_sha256": "9069e62377c3010ba162a743af6472b4185de97838dfd1392b7e3049d0de4406",
+      "text": "O q-quê? Empate! Então vamos decidir{NEWLINE}no sorteio!{SCROLL}Hum, hum, hum... ... ... ...{SCROLL}... ... ... Saiu o resultado!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#25",
+      "source_sha256": "b2621db79c4a1502c352df2bed891bafd32b3389fe105d723ab6e419f2cf64d9",
+      "text": "Com {VAR:0134:0} pontos, a equipe campeã é...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#26",
+      "source_sha256": "244b41e2dceb596978ff6f920503f52623648c098bb8d83e9d9e034e9f7d5976",
+      "text": "{VAR:0205}{VAR:FF01:200}Equipe {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#27",
+      "source_sha256": "641a453569354878c95929ca70f5c5c6b0d2d3cc44460542caaf5f65f85fb48e",
+      "text": "A Equipe {VAR:0103:0} ganhou: {VAR:0403:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#28",
+      "source_sha256": "c13f90786ef92ce238c4f1dce3a5c5c4676d7869ea35ee761eec1f5a104c12e7",
+      "text": "A Equipe {VAR:0103:0} ganhou: {VAR:0100:1}{NEWLINE}e {VAR:0100:2}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#29",
+      "source_sha256": "cd991af4fb049a2db9f4449c241859ee4efaf1462034c0549e58cb0af6bad7a2",
+      "text": "Novo recorde pessoal da Equipe{NEWLINE}{VAR:0103:0}: {VAR:0401:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#30",
+      "source_sha256": "90048ef0c0b59a9704e9b42d6268528ad775e0202fc7b3d549c17d0a654539a2",
+      "text": "Bom trabalho na prova {VAR:0401:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#31",
+      "source_sha256": "0d042762b3c830795ccc7d88fdc2dc311dc10ea774c7b5cd4262223f6ccb0c7c",
+      "text": "Meus parabéns! Foi uma{NEWLINE}atuação esplêndida.{SCROLL}Continuem buscando o topo entre{NEWLINE}os Pokéatletas!{SCROLL}É isso aí. Pokéathlon,{SCROLL}{VAR:0205}{VAR:FF01:200}VIVA!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#32",
+      "source_sha256": "ca7c30d346f9b087a77b5c46dfe533c40d290eb8cc39f773401932914ef67e6d",
+      "text": "{VAR:0137:1} participações! Uma nova{NEWLINE}promessa do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#33",
+      "source_sha256": "cdfa88664b2f5e1dac1013d90a4005b7685ac61674e63db489c8ca308ad4711a",
+      "text": "{VAR:0137:1} participações! Uma estrela{NEWLINE}cadente do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#34",
+      "source_sha256": "06ee5a200b7af5e5d51d0ae7e38689b374cf46875f016b1dd786ef4d765481a2",
+      "text": "{VAR:0137:1} participações! Uma supernova{NEWLINE}do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#35",
+      "source_sha256": "5cb72a506b917041417a5219ee78f98497372099569a1d5f679afd5325061d16",
+      "text": "{VAR:0137:1} participações! Uma superestrela{NEWLINE}do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#36",
+      "source_sha256": "57c63fce6efb453dc8934a8a2ae416359b46c32d31267201e7398a2b53b8ec50",
+      "text": "De olho no título! A estrela da{NEWLINE}esperança do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#37",
+      "source_sha256": "3de9d132b6e61a613e9c6d603a403c32df1ecb4e8e90677cb1ec085898b9d605",
+      "text": "{VAR:0137:1} títulos! O futuro do Pokéathlon{NEWLINE}está nos seus ombros!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#38",
+      "source_sha256": "a585d96d33ee32cc7b97bbd3ac886f27ad8d3758e29d2543234edf66c026f75a",
+      "text": "{VAR:0137:1} títulos! O amanhã do Pokéathlon{NEWLINE}está nas suas mãos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#39",
+      "source_sha256": "8a3c69137f8550a1062cf9cc8b45f8aad24c4fbcabc66b4a3d8525adec6759c9",
+      "text": "{VAR:0137:1} títulos! O Pokéathlon é o{NEWLINE}quintal da sua casa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#40",
+      "source_sha256": "c3625c93c420704ee90253ccd928d66f791ea91186dfb88cd20c5bdb46e5b765",
+      "text": "Perdeu? Não desanime! A deusa da{NEWLINE}vitória ainda vai sorrir para você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#41",
+      "source_sha256": "939c20c2ded469838aad290500300ec89a7d3dd27c712144cdc0b2dc30f7414d",
+      "text": "{VAR:0137:1} vezes em último! Mas a garra{NEWLINE}continua a mesma!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#42",
+      "source_sha256": "90253b97d747b05a7e1d9f16a4d9c3c275bfe8d48afb26191b9b4de863e0df3f",
+      "text": "{VAR:0137:1} vezes em último! E daí? Não faz a{NEWLINE}menor diferença!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#43",
+      "source_sha256": "b15e50af4cf18d8b679bdb83aeb0a94f998f5d5d9753917761d1b81d6c156313",
+      "text": "{VAR:0137:1} vezes em último! Não tem mais{NEWLINE}ninguém atrás de mim!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#44",
+      "source_sha256": "b03cebcfb01df3ebbc5205cf8ac497edb0a47c12b6fe2a0e41222ac35650bb5c",
+      "text": "Quer ser o número um?! Ainda falta{NEWLINE}muito chão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#45",
+      "source_sha256": "bdf815e8d4be4c4e839ca1d66d226cf6e785bc6f27defd14d59a88fd70549910",
+      "text": "{VAR:0137:1} vezes em primeiro! Boa!{NEWLINE}Consegue acompanhar o meu ritmo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#46",
+      "source_sha256": "89548c703cc68731d7d5f63052c498421b301a399548aa7a3a90bbddd741bb2d",
+      "text": "{VAR:0137:1} vezes em primeiro! Será que vem{NEWLINE}outro recorde aí?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#47",
+      "source_sha256": "20e7cdb96c53ffb651fc28c79b6f56388a1d4b1530e0e5aa9f8b4534948c2ff9",
+      "text": "{VAR:0137:1} vezes em primeiro! Será que dá{NEWLINE}para repetir?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#48",
+      "source_sha256": "17b198434e571cc27c40b0cdbe1615f77453061c49e6351df73b6878b53cc3d0",
+      "text": "Não tenha medo de errar! Se cair,{NEWLINE}levante-se de novo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#49",
+      "source_sha256": "4aae4f85321fc645466cb093bfaa5efcef812a3d5777585479fbbe570ea1e3a4",
+      "text": "{VAR:0137:1} vezes em último! É errando que{NEWLINE}se aprende!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#50",
+      "source_sha256": "a41e7ba64ebd79463c0280b687830161eb00c09f5b5727042d98797fa684d6ee",
+      "text": "{VAR:0137:1} vezes em último! É a minha{NEWLINE}medalha de honra!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#51",
+      "source_sha256": "0475433f4483278a33ca2cd29911d62b7f15500f6bf757438ecea20a104f348c",
+      "text": "{VAR:0137:1} vezes em último! Esse recorde é{NEWLINE}a minha marca!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#52",
+      "source_sha256": "e2dada0481022ed4d95f608e734c70579e82105dce00496841eadcd92e735517",
+      "text": "Vence pela força? Ou vence só{NEWLINE}pela sorte?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#53",
+      "source_sha256": "46b8079c141bc4e219516bb64d755f7c45c1f81d0514afe368ff92bf0616529f",
+      "text": "{VAR:0137:1} bônus no encerramento! Será{NEWLINE}que é só sorte?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#54",
+      "source_sha256": "2941b87e8f109283e27b028f8f89f4e43cb26c7033649cf863d9ead66a5f53c4",
+      "text": "{VAR:0137:1} bônus no encerramento! Isso{NEWLINE}também é talento!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#55",
+      "source_sha256": "a02e42d54b91e24d3968135333fa6aa8cae310746f721520422c7eaf2108fd42",
+      "text": "{VAR:0137:1} bônus no encerramento! Sorte{NEWLINE}também é talento!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#56",
+      "source_sha256": "98201136f30bae16b32b378b4f09a3bb88a9760d5100f44749e0df4036ad9f4a",
+      "text": "Sempre com os seus Pokémon! Suba a{NEWLINE}montanha dos títulos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#57",
+      "source_sha256": "e7f237781a809ce46ff2ef9f0f8872df46e0af5af04155120aec937cd8655a89",
+      "text": "Esse trabalho em equipe pode até{NEWLINE}entrar para a história!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#58",
+      "source_sha256": "eb56008bb36a01580ec289936e849170a3cf93d6a9e04a19a6099b378d0ade4e",
+      "text": "Vejam! Que trabalho em equipe! Sintam!{NEWLINE}Que amizade!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#59",
+      "source_sha256": "3612bf8a6f3913a1bc3c2370800444f84342278b029bd2b6a5aab88b45707a97",
+      "text": "Isso mesmo, as nossas almas vão estar{NEWLINE}sempre ligadas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#60",
+      "source_sha256": "4446f343c181e82cb13ad8f48be192e3c92dacbc3ee6ed0f5dea241c55d32d76",
+      "text": "Cair não é problema! O que importa é{NEWLINE}ganhar o título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#61",
+      "source_sha256": "d3d48892dc83cb77be3667dffae5106022df4389db0156177081c7c6e11e7ee4",
+      "text": "{VAR:0137:1} falhas! Só os tombos é{NEWLINE}que aumentam!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#62",
+      "source_sha256": "3ea0aacfdecc1b984f3f55b11e7d0ee7911e914ea71c120007e11cca2c512ac9",
+      "text": "{VAR:0137:1} falhas! Errar faz parte do{NEWLINE}caminho para o sucesso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#63",
+      "source_sha256": "045e3860b5cba6aa831f29598bcc424858f59bb4e35c124ea6eda162e65b5098",
+      "text": "{VAR:0137:1} falhas! É errando que{NEWLINE}se aprende!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#64",
+      "source_sha256": "8715435bea262ab13de511db269bff538dbdbd73be31df3501c2e3d70333f230",
+      "text": "O céu é tão alto! Vá, chegue a todos os{NEWLINE}cantos dele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#65",
+      "source_sha256": "39eaba064f1554172c4275bfac77d8df048344d2dfe6037276fcaec66bfcc48c",
+      "text": "Quero voar mais alto! Cada vez{NEWLINE}mais alto!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#66",
+      "source_sha256": "a5b696ee609b34d3233c3da662fea9e50ae4ebe1c0e064c6ddf25d85c2a39347",
+      "text": "Há um amanhã que só você enxerga.{NEWLINE}Salte até ele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#67",
+      "source_sha256": "7a30b22719dac026c7b31b4735985667886d66fea81fdf825a430c8c4e2a2073",
+      "text": "Além do céu, brilha um amanhã colorido!{NEWLINE}Você nasceu para alcançá-lo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#68",
+      "source_sha256": "c01356ab133a7c024d96a675e16baee8d77f85753de43577f51d2694d14f43da",
+      "text": "Este ponto, aquele ponto... Vamos{NEWLINE}pegar todos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#69",
+      "source_sha256": "ec9290756e7fab89c523ab8555200da1b26a03ea0c86ef9301d282e4fd6fa33b",
+      "text": "Não desperdice nem um ponto! Esse é o{NEWLINE}atalho para a vitória!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#70",
+      "source_sha256": "19328421f764c9e9ac70a7c6c3b2ee91c5a1da985f11ece2f98c2a0ea022d6e4",
+      "text": "Não deixe escapar nem um ponto! Por um{NEWLINE}ponto que seja, avance!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#71",
+      "source_sha256": "90d1c791dc3d0ab9720648af9b720f625314ad52335a63c21a08a82dfdeb8932",
+      "text": "Apareceu! A realeza dos pontos do{NEWLINE}Pokéathlon! Todos os pontos são seus!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#72",
+      "source_sha256": "feea078c9dcbec209bc0c1b0f4d59604d7452c5db9dcc1b33ace32382c8aa3ce",
+      "text": "Não pense demais! Trombe! Mande tudo{NEWLINE}pelos ares!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#73",
+      "source_sha256": "93e11b157a43f263c7ae5439077e31216432cc60b7569f38f2e2f224547d6b39",
+      "text": "Boa! Apareceu o terror das trombadas!{NEWLINE}Foram {VAR:0137:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#74",
+      "source_sha256": "cd6bae74339485e3e87ebcca113ee05c8b568aa5bad1ca1a3078b2be14130ad2",
+      "text": "Trombe com tudo pela vitória! Foram{NEWLINE}{VAR:0137:1} trombadas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#75",
+      "source_sha256": "c312737967f8aa9bfb4198a6b71bb544b6cb2e037322ff72668f5fd7220ebcd7",
+      "text": "Nada fica no meu caminho! Foram{NEWLINE}{VAR:0137:1} trombadas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#76",
+      "source_sha256": "3b095eadcbef3b6d3163339d8f5436f0161c785e4acdcb43150d324024848f7e",
+      "text": "Como você foi cair logo ali?! Ué, porque{NEWLINE}tinha um buraco!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#77",
+      "source_sha256": "6c39ed140bb3b239885ddc80f241b65fad7c8610b7c4f8a752341fa52418012d",
+      "text": "Cair lá do alto! Essa emoção{NEWLINE}é irresistível!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#78",
+      "source_sha256": "7647f1b77c85c67dfff4e2da209b262a61f903443221cd40319c9f15b730b802",
+      "text": "Atletas que lutam no aperto! É a prova{NEWLINE}de que levam a sério!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#79",
+      "source_sha256": "ee3611df7383208f43ff6ad37acc7cb5d0ec92e5bb418fbb6ef57e3814ac264f",
+      "text": "É sempre tudo ou nada! Por isso, a{NEWLINE}seriedade é total!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#80",
+      "source_sha256": "821efd9637a5116011d223d5db29923c6756778d35ee01441660271131e8913c",
+      "text": "Que velocidade incrível! Domine{NEWLINE}o Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#81",
+      "source_sha256": "227ed0569450419dd78605cc2204d79a3e1563e50043dd0ee7c802068dce192c",
+      "text": "Corra! Agarre a vitória! Vá! Agarre{NEWLINE}o amanhã!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#82",
+      "source_sha256": "682df354d7181f46c7b5f94cee5288490d50c64f8e1095fe1f3a8c214e7bb080",
+      "text": "Consegue acompanhar? Rápido, mais{NEWLINE}rápido, o mais rápido!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#83",
+      "source_sha256": "aa689a7e56eb0e2e577a3920a51fdbf222337203b498a810573eb909b2bfc060",
+      "text": "Essa corrida é um raio! Os seus olhos{NEWLINE}conseguem acompanhar?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#84",
+      "source_sha256": "caf9d087d9bb8d841ef0c9f0dda92caa37af378a6616bd9a03ec4303ba660c55",
+      "text": "Força não é tudo! A estratégia é o{NEWLINE}atalho para a vitória!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#85",
+      "source_sha256": "26af7d05c0c12934536defde185b16d8f83da9853f27b9525cb09e882ded0061",
+      "text": "É um duelo de inteligência! Controle a{NEWLINE}disputa como quiser!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#86",
+      "source_sha256": "61343ce1ef718b46702c09977f55a1f524af4896cee5997262e4c920d0529c92",
+      "text": "Não se descuide! Com essa estratégia,{NEWLINE}podem virar o jogo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#87",
+      "source_sha256": "f74842962a1c8a542e3124c5b31d46e2d4b65637c5eae2774a1cec1002e01f3e",
+      "text": "Conheça tudo dos seus Pokémon e mostre{NEWLINE}o que têm de especial!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#88",
+      "source_sha256": "0b61c8db304206256cef729b167ce7a321ab5cb5d979f5da7de6baa13dd4085e",
+      "text": "Você não joga só! Está sempre{NEWLINE}competindo com a galera!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#89",
+      "source_sha256": "e485a587c2ddd6323d7763d28f9b57983293f0a872a55a383a07419356fd3c0b",
+      "text": "Você está sempre competindo com a{NEWLINE}galera! Isso é força de verdade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#90",
+      "source_sha256": "053545e2999fdfe1b94ad251f21e930dad8745d9e31e68e0ed94a7202810bbf3",
+      "text": "Competir com a galera fortalece. Lute{NEWLINE}com a força de todos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#91",
+      "source_sha256": "8a690c15fbd03801739adf665864f08ba799900607a94a1f53fde57d35a0a9d2",
+      "text": "Ao seu lado, há muitos amigos e{NEWLINE}muitos Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#92",
+      "source_sha256": "e78d1bbb638559a040cea500bfe7c2042295d5e3cc3133f75a12d6cc69dca9f0",
+      "text": "Enfrente os guerreiros e conquiste{NEWLINE}o título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#93",
+      "source_sha256": "13cb19877b6ea5afe66308cc77eb61f5dd56cc5593bb46e6a04afc9f7c96ba85",
+      "text": "Há muita gente forte por aí! Continue{NEWLINE}competindo com ela!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#94",
+      "source_sha256": "e8362238d294173bd136695cb131c68ace6149bad65ad94ee4221f3fe888782f",
+      "text": "Não dá para perder para essa turma!{NEWLINE}Você já tem tantos títulos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#95",
+      "source_sha256": "47efb6ded6b2e15c4ee54824ccf9d341167b4c18c591d95ed5bbd615de896620",
+      "text": "Busque mais força no Pokéathlon! As{NEWLINE}vitórias virão junto!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#96",
+      "source_sha256": "512c2cd02fa6b116878ec5061bbf437baf775edd622bc648dd17702c246c373f",
+      "text": "As derrotas provam a sua força! Treine{NEWLINE}ao lado dos guerreiros!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#97",
+      "source_sha256": "296127fb8821acebd60f14933b23bb8433629bbd9f7f3f71e4d67bf5d7e6488e",
+      "text": "Sempre existe alguém melhor. Ninguém{NEWLINE}sabe disso como você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#98",
+      "source_sha256": "bb866f1ce9139050993e283d67881b5ce774138b83e3546e22c7c477ef118cc2",
+      "text": "Sempre contra os outros! E também ao{NEWLINE}lado deles!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#99",
+      "source_sha256": "6f2a426c73e9a38b7bc3fe8d340fc1fbb49d1d692dc2e51a49302ceb738a1e4a",
+      "text": "Ganhar ou perder, tanto faz. Só quero{NEWLINE}competir com os melhores!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#100",
+      "source_sha256": "f9d5623c0f0f77e7df1863ac7081a02618a7ae1e42c74ae87527d37958b89b1c",
+      "text": "Deixe as Barreiras comigo! É do que eu{NEWLINE}mais gosto no Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#101",
+      "source_sha256": "4b38cf9f907402bc117f0fe4e7d7a19ce23198999e7ce29c243518deb826676f",
+      "text": "Não há barreira que eu não salte! Veja{NEWLINE}só a minha agilidade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#102",
+      "source_sha256": "9848cb79cb5360e2cbc14e19c3d19f38ca1549e8cdb8d38213686ae5836d6a11",
+      "text": "Supero qualquer obstáculo e salto{NEWLINE}qualquer barreira!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#103",
+      "source_sha256": "d6ffc503bc2718d31836b1904792a100002f0e8e582d1166f1c36bd0799e6a92",
+      "text": "Barreira não é obstáculo! Saltar é{NEWLINE}brincadeira de criança!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#104",
+      "source_sha256": "b30c6eb2eccacaab2f7da063f881a03aeca0e5c60488672b86657b02cba23103",
+      "text": "Nasci para pegar bandeiras! Quem manda{NEWLINE}nesta praia sou eu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#105",
+      "source_sha256": "1eab61d4882bf1ba76aa105e85ba4999b353edf2056b4fac545372b5ab7b2a3c",
+      "text": "Viu uma bandeira? É minha! Ninguém pega{NEWLINE}bandeiras como eu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#106",
+      "source_sha256": "7781ad92387dfcb451fdfca0759f35cc1dbd14c7f78754ad7e57b85c2d2631b2",
+      "text": "A areia da praia é o meu campo! Nela eu{NEWLINE}corro livremente!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#107",
+      "source_sha256": "74551d85283122bd5fc98f412a29fc22400ca2819879a26e2daa88f7b48f655d",
+      "text": "Não há bandeira que eu não pegue! A do{NEWLINE}título também será minha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#108",
+      "source_sha256": "c208b0daa7c1ac6a3c45f0220445c5bdf2350d8addfc4137dc640319f8557a33",
+      "text": "Empurre! Empurre! Empurre!{NEWLINE}Continue empurrando!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#109",
+      "source_sha256": "28c19fdb648d32c46727a64ac3aaed49cd9a76832459d656cf24e49639de8a0c",
+      "text": "Não há nada que eu não empurre! Número{NEWLINE}um do Clube do Empurrão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#110",
+      "source_sha256": "ebe118f5ad64301fa432aeb63f820ca78e4a1902235fd16c349fc560e116f942",
+      "text": "O meu empurrão é de outra dimensão! Eu{NEWLINE}nasci para empurrar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#111",
+      "source_sha256": "a51011c285b83ab206765f8cf647445bb5f69dde0881fffca2a9deb3b78bcc2e",
+      "text": "Que imponência! Dá para empurrar só com{NEWLINE}a presença!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#112",
+      "source_sha256": "715dd77d4a813311894100b75e08da54e8203dc837a7849b8c9bd3960588dd84",
+      "text": "Palmas! Palmas! Palmas! Eu nasci só{NEWLINE}para quebrar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#113",
+      "source_sha256": "c891e7aa1d9e71c1cd3ca95865922635aff08c836f9869ad8e08e23041e165f0",
+      "text": "Não há nada que eu não quebre! No{NEWLINE}Pokéathlon, sou a destruição!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#114",
+      "source_sha256": "27ae601ebcff28d7d30d953e891dcac9ecd5d9cd9025259e64608fce2c56df85",
+      "text": "Mesmo que haja uma parede aqui, eu{NEWLINE}quebro e atravesso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#115",
+      "source_sha256": "d6e039ce0f70e23ba2e0b39ca4c4c0600fcd6b637c0b42b56b6982e5bd12c448",
+      "text": "Quebrando sem parar... mesmo que seja{NEWLINE}uma montanha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#116",
+      "source_sha256": "0f699e77d50dee427dc19e6f6774c24d4137daf587fd6cd7681e5ffcbab6e0f5",
+      "text": "É só ver um disco voando que o meu{NEWLINE}corpo pula sozinho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#117",
+      "source_sha256": "0cf732d6e0ae8e67edf710aaffb18e5da36f9d879462e024c2a3ef128c979ec4",
+      "text": "Pegando o amanhã do Pokéathlon! Vim{NEWLINE}aqui só pelos discos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#118",
+      "source_sha256": "a1cb498ccf4e7997d86c092392685d68aa96087382fc17ce0587eaa6aa32cff1",
+      "text": "O disco que você pegou é uma estrela de{NEWLINE}esperança chamada futuro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#119",
+      "source_sha256": "b0f666909719c2305149187fd8c88ad6a7414b52ea6814c2d22c352bca97f57f",
+      "text": "Pode mandar, que eu pego! Pego{NEWLINE}qualquer disco que vier!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#120",
+      "source_sha256": "00ab1e7c8abb37bacbb010713ee12ca5f16c0eb966dfb7a089d52adc241147c7",
+      "text": "O salto foi como o vento! A silhueta,{NEWLINE}como uma nuvem!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#121",
+      "source_sha256": "d6b82629fb353e55b631b8b47a3945d7cbbf0935f9283ca644a849fb6085796c",
+      "text": "Salte bem alto, rumo ao céu! Parece que{NEWLINE}nem existe gravidade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#122",
+      "source_sha256": "641e8905b466cf4d37a088ece7fdc07d7b4244b4808708262a818614c451fb41",
+      "text": "Atletas que leem o fluxo do vento e{NEWLINE}dominam os ares.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#123",
+      "source_sha256": "c06ca339b990edc1da53c13443d12e0700041116e1d0f04b449a10e16cb6e6c2",
+      "text": "Para mim, não existe fronteira entre o{NEWLINE}céu e o chão!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#124",
+      "source_sha256": "384d30b924ea0841240c8638c92106b89d950a2e07ccef0324352133043c939c",
+      "text": "Ninguém me segura mais! Eu nasci{NEWLINE}para correr!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#125",
+      "source_sha256": "99f879a2b27224f94e4ab49e1bb9b6a0cf0d758438b08150a909b911c32dc348",
+      "text": "O meu fôlego nem acabou! Consigo correr{NEWLINE}o dia inteiro!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#126",
+      "source_sha256": "7ade88c0f0f872323a6f21b07d124c222387f30a76b915839a69112168c4704e",
+      "text": "Depois que começo, não paro mais! A{NEWLINE}máquina sem fim do Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#127",
+      "source_sha256": "7431047c6283e8551d33dd31c06a36d28f348c987df42ae16a53028334c7b5f6",
+      "text": "O meu motor é o título! O meu{NEWLINE}combustível é a vitória!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#128",
+      "source_sha256": "716c77a5c24a4aeb302b9890b6c291868d94d9312f1dd74bd896d930e5edf024",
+      "text": "Uma postura sem brechas! Derrube{NEWLINE}todos os Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#129",
+      "source_sha256": "588349a77c4a2f46c804e8e0c4c07106dda48b08b00a221f24894872f0e4ca15",
+      "text": "Se ficar contra a parede, já era!{NEWLINE}Derrube todos, até o último!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#130",
+      "source_sha256": "072be7ae8e3f46564c5408024653597367be48a99fb030d4475469b823bb318d",
+      "text": "O ringue é seu! Tenho pena de quem{NEWLINE}entrar nele com você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#131",
+      "source_sha256": "6c8794e1a37380bb31bacbea735b950a3e84d05cc83dd34c516243442afb64f9",
+      "text": "Quem é você, afinal?! O ringue vai dizer!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#132",
+      "source_sha256": "b3175bc0aded65f21a8d5a7bd763dce209b8526c20db580d5a85ecbae7dc4530",
+      "text": "Ninguém joga bolas de neve melhor! Mire{NEWLINE}bem no título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#133",
+      "source_sha256": "a2f8c64080a22d6027db0885632d683b2fe45e9c5035cf5f318aa50fe6476ee3",
+      "text": "As bolas de neve que jogamos são{NEWLINE}cristais de campeão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#134",
+      "source_sha256": "527e5e07e4a5f443192f51eb8ebe01d62eed2f52f6009bd5804e0633a49354d6",
+      "text": "Que rajada é essa?! São bolas de neve{NEWLINE}ou um vendaval?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#135",
+      "source_sha256": "d95b0f15f848671669b99a617cc0d7f31a95aaeed96700a97eaefb826baf2de2",
+      "text": "De onde virá a próxima?! As bolas de{NEWLINE}neve até parecem ter clones!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#136",
+      "source_sha256": "d8fccafc5f8876b914ffba9ffe9a11dfb708f46d1c74bb5ede2ebd1a6acf45ed",
+      "text": "Ninguém para esta bola! Ela nunca erra{NEWLINE}o alvo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#137",
+      "source_sha256": "b06683582e178d10b159c2ce0a6a718f8b5c84e6df1cb5f9a310d8cbf204a567",
+      "text": "Use esse belo trabalho em equipe e faça{NEWLINE}o gol!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#138",
+      "source_sha256": "b884f19c9b054698d2668049b417cfbc26980cd5f5e63ce86a4c66f4f72fc03c",
+      "text": "Que elegância! Um chute para a vitória!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#139",
+      "source_sha256": "9c3ece9bf5612ba2e0b53bcab6d55cb4c5bc0fdb3cf60ab863e12883a0efa97c",
+      "text": "Viva com a bola! Viva dentro da bola!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#140",
+      "source_sha256": "baca3af352cca3be003dfba3ec09cd8f2283c43a375f5b04c0e400dce4b45044",
+      "text": "Dê os pontos a eles! Ponha em prática o{NEWLINE}espírito esportivo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#141",
+      "source_sha256": "60a339969776daa4f33b651e6756ec2f86196d800e2a796b22f88f3b3f52439b",
+      "text": "Sorria até quando errar! Vencer não é{NEWLINE}tudo no Pokéathlon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#142",
+      "source_sha256": "515e1facd429b3edd7c5b573ee670a10cf93459f989c9c19dc577fe852a7fabd",
+      "text": "Nem no próprio gol você hesita{NEWLINE}em chutar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#143",
+      "source_sha256": "45e1817edb736c22e9c418f6a04738329fb3c38ba555bc31799a8fcbb682bd11",
+      "text": "Nada abala a nossa união! Gol contra é{NEWLINE}prova de amizade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#144",
+      "source_sha256": "5555ea78dad234b48ea3faeb6f2ddebf13e32004fc899cb8fbd5fa1634915f8f",
+      "text": "Por que chamar tanta atenção? Porque{NEWLINE}vencer não é tudo no Pokéathlon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#145",
+      "source_sha256": "2526250904bf41b22143a5b2e4ce548e392577e35a024975d21458d6aa4d02ab",
+      "text": "Aí vem a sensação da galera!{NEWLINE}Autógrafos, só depois do título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#146",
+      "source_sha256": "0af69462522907ba12fc0d16573375ca2b613ad62999d91b8062cc819b07ef8c",
+      "text": "Quer me ver vencer? Então vou mostrar{NEWLINE}como se vence!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#147",
+      "source_sha256": "828c475fbd726a7caf12fc1aef11ee86d48e9550e191cdecbf8aa1d0968fb406",
+      "text": "Só me esforço assim porque a vitória{NEWLINE}deixa todo mundo feliz!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#148",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0302#149",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0302#150",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0302#151",
+      "source_sha256": "e86b7fb52fc7962f7bcc0872b26929833454c265a3604991707169d5c5cadaeb",
+      "text": "+{VAR:0133:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#152",
+      "source_sha256": "b79ddb1a0dc6e9e565cbebc9c250bc29a9f0902186f8c5c083998d2860a77578",
+      "text": "{VAR:0132:0}/6 Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#153",
+      "source_sha256": "93c242b649112cbadcfaad3bf5a01910c680f3855a9f1287256d75c63e433bfb",
+      "text": "{VAR:0103:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#154",
+      "source_sha256": "a43833bdd02a7a6709e1460c7b4b098f96b0b6841ea7cd37bdca2799dbb726f4",
+      "text": "Próximo: {VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#155",
+      "source_sha256": "8400901ed863a7375dece4bf433675b6bbb0621b9a7249bfd613171398a98e87",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0133:0}.{VAR:0132:1} Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#156",
+      "source_sha256": "e658efd59a67e75b8efb45c688c0286364bfdf45ae660e1fa7cba5a6de1cfc86",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}.{VAR:0133:1} Seg.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#157",
+      "source_sha256": "3c050c37b08dd2c5b4bb4a7a2b8440de2c032c7b9cd64b53369c1c13cb9fd970",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#158",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#159",
+      "source_sha256": "9e9dc417237e130ba92548fd93d849848f5c7bc3172e30e2ac6c41a7f32c4388",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Peças",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#160",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#161",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#162",
+      "source_sha256": "84e31032863cd05e047a3b18db2f55ba5bbb5b4fb5a5e1fbfefcf525edaf7e73",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0133:0}.{VAR:0132:1} Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#163",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#164",
+      "source_sha256": "9e9dc417237e130ba92548fd93d849848f5c7bc3172e30e2ac6c41a7f32c4388",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#165",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#166",
+      "source_sha256": "bdff454fc9676f009bdb9476f52e3a29f8fd0b4e76d46d2ab3286f112f221e3a",
+      "text": "{VAR:0205}{VAR:FF01:200}Barreiras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#167",
+      "source_sha256": "111e4bf84bdc807219495690ff7dd2cf433b903310f3604945506c394f9fec23",
+      "text": "{VAR:0205}{VAR:FF01:200}Pega-Bandeira",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#168",
+      "source_sha256": "38962c36d6c74303b51f26f9288a80c2d64850078a6e19ce3edbf5d7154cfcf6",
+      "text": "{VAR:0205}{VAR:FF01:200}Empurra-Círculo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#169",
+      "source_sha256": "19dc83f9de2a67c838ab142a7764668ef5959aabf60136fe0315e5bba0e8f0b5",
+      "text": "{VAR:0205}{VAR:FF01:200}Quebra-Blocos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#170",
+      "source_sha256": "982b4c6e9fc0e0d954ec2753febe83034e7bc723f1419c5e371ae0a045099518",
+      "text": "{VAR:0205}{VAR:FF01:200}Pega-Disco",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#171",
+      "source_sha256": "21f0a87e07c834211a3198865def23b645fe76a3acd72c35dafa2398f30009a9",
+      "text": "{VAR:0205}{VAR:FF01:200}Salto na Lâmpada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#172",
+      "source_sha256": "7a047430299c51eb59439f8259547e6aaa213eb74cb95a09ac0c0377edbf1644",
+      "text": "{VAR:0205}{VAR:FF01:200}Revezamento",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#173",
+      "source_sha256": "63b014aaec0891f29536054e5711ce0372fa209173a860d75fb26954f3d71a42",
+      "text": "{VAR:0205}{VAR:FF01:200}Derruba-Ringue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#174",
+      "source_sha256": "426fd5c5c6f0c64d3cdd809109cc9af7c15f5f49693bda67ddd140c55d0a0faf",
+      "text": "{VAR:0205}{VAR:FF01:200}Guerra de Neve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#175",
+      "source_sha256": "24e90f4d0ddc0973561a5c43b9a7c8b6770d58291c75cf2ce572dc129cfaae24",
+      "text": "{VAR:0205}{VAR:FF01:200}Futebol",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#176",
+      "source_sha256": "72de70e61442d7f5f63e231b2eb920f4d9de2a7e6f1f47cedfeea00240108b9a",
+      "text": "{VAR:0205}Melhor Recorde",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#177",
+      "source_sha256": "e658efd59a67e75b8efb45c688c0286364bfdf45ae660e1fa7cba5a6de1cfc86",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}.{VAR:0133:1} Seg.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#178",
+      "source_sha256": "3c050c37b08dd2c5b4bb4a7a2b8440de2c032c7b9cd64b53369c1c13cb9fd970",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#179",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#180",
+      "source_sha256": "9e9dc417237e130ba92548fd93d849848f5c7bc3172e30e2ac6c41a7f32c4388",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Peças",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#181",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#182",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#183",
+      "source_sha256": "8400901ed863a7375dece4bf433675b6bbb0621b9a7249bfd613171398a98e87",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0133:0}.{VAR:0132:1} Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#184",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#185",
+      "source_sha256": "9e9dc417237e130ba92548fd93d849848f5c7bc3172e30e2ac6c41a7f32c4388",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#186",
+      "source_sha256": "d1dcc0be966f1af12569783334efcbc52a1c9c15804c791af4286dba725ebde5",
+      "text": "{VAR:0205}Total dos 3 Pokémon: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#187",
+      "source_sha256": "8d5a3890fa30b23f92bb3f6a4f81d1adb5e097415d006d3b7dc6987448d16d04",
+      "text": "{VAR:0205}Local: Domo da Pista",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#188",
+      "source_sha256": "06ea3e0472a5a696a7637b423e5d1f55b9738f820dbf67c6a635a907bf64262f",
+      "text": "{VAR:0205}Local: Domo da Praia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#189",
+      "source_sha256": "0cc6ad3773560b825d56858125229c120545b7400d4f8bc6e3bf06f70cf7bcda",
+      "text": "{VAR:0205}Local: Domo da Luta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#190",
+      "source_sha256": "0cc6ad3773560b825d56858125229c120545b7400d4f8bc6e3bf06f70cf7bcda",
+      "text": "{VAR:0205}Local: Domo da Luta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#191",
+      "source_sha256": "06ea3e0472a5a696a7637b423e5d1f55b9738f820dbf67c6a635a907bf64262f",
+      "text": "{VAR:0205}Local: Domo da Praia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#192",
+      "source_sha256": "67db6fa849707d3a0fbc998a334b0d4d44de4e9a074328b1f6883096ec8c7762",
+      "text": "{VAR:0205}Local: Domo do Salto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#193",
+      "source_sha256": "234091e7e24fb64a49632aa00a442dca56e432e1752dfbdb6c8a09c6fc7b44f1",
+      "text": "{VAR:0205}Local: Domo de Argila",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#194",
+      "source_sha256": "0cc6ad3773560b825d56858125229c120545b7400d4f8bc6e3bf06f70cf7bcda",
+      "text": "{VAR:0205}Local: Domo da Luta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#195",
+      "source_sha256": "1e90085198003386c7c2a2a779890220732ba9e2eb340ba74d169a481391d6c6",
+      "text": "{VAR:0205}Local: Domo de Neve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#196",
+      "source_sha256": "97bbb01ef06a8aabfd64f44a9bf9ab93224f8667b0bce8d5a10afb3e050ced58",
+      "text": "{VAR:0205}Local: Domo do Campo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#197",
+      "source_sha256": "f70d6ebae6319dc0483aa43f244090fa6c863667a2fbd175aea0116777e388dd",
+      "text": "{VAR:0205}Regras da Prova",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#198",
+      "source_sha256": "baef3cc2a9d54d3bcbdb41913b633bf6b5d1d59ceb11d2deecee83fd896aa628",
+      "text": "Corra até a chegada e salte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#199",
+      "source_sha256": "6125734227331cc50f52b5efba52c2f559b94796f11ae94f8e687542faaea5a8",
+      "text": "Corra e pegue as bandeiras!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#200",
+      "source_sha256": "798a96119bb84312b08d22fb69a80644613168a1ce3b1d323abec63ddae1e885",
+      "text": "Entre no círculo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#201",
+      "source_sha256": "5e23a55b660724a454af2ec33994534b61feebef22ac5f4e6c09011edb83a673",
+      "text": "Quebre muitos blocos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#202",
+      "source_sha256": "b9e91a87adf6f700969a5a4fb2a330bcfdf924a44a474ab2eab47371e01a3d0f",
+      "text": "Pegue os discos voadores!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#203",
+      "source_sha256": "b9425eea87d410ec291966bb51f4a0f60933415f05214bbf167eb5e24db66cc2",
+      "text": "Salte até as lâmpadas acesas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#204",
+      "source_sha256": "d155279e7c952b6f6e1f3565621c898416049f850a6b5d62df03fa3d14943b87",
+      "text": "Corra com os Pokémon no Revezamento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#205",
+      "source_sha256": "d6004517e05f217356dbb9b22d0e6ebaebb93da6720018a612d489ea174716be",
+      "text": "Empurre os rivais para fora do ringue!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#206",
+      "source_sha256": "91026765b9165cfc1231cadd5fa81a112e2963d01b59d1d855e325a3ae2dba5a",
+      "text": "Jogue muitas bolas de neve!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#207",
+      "source_sha256": "85651e440e705a909c86757b87c3fd0e0de6ff4637a4a1be618abb50d76f52fe",
+      "text": "Faça gol na meta do oponente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#208",
+      "source_sha256": "0b1c8eddeec807d8aa4afe88c6efa8e7c542b741b8ec448caf188bd00feec2ed",
+      "text": "{VAR:0205}Controles",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#209",
+      "source_sha256": "47b6e081e82527c57127ad7f2da13de32739817c2ddc29f0a462cd3faa7fb132",
+      "text": "Toque nos Pokémon para pular!{NEWLINE}Controle os três ao mesmo tempo!{NEWLINE}Pule barreiras como você-sabe-quem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#210",
+      "source_sha256": "f513520bdb2a449ed31394c1673aff40d3c69ff0ad80c2adcb444e649cdf21c6",
+      "text": "Em Barreiras, todos correm contra o{NEWLINE}tempo até a linha de chegada. Pule as{NEWLINE}barreiras e seja o primeiro a chegar. Os{NEWLINE}pontos dependem da soma dos tempos dos{NEWLINE}três Pokémon.{NEWLINE}{NEWLINE}Velocidade: velocidade da corrida{NEWLINE}Salto: altura do salto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#211",
+      "source_sha256": "28b35bbf5e48c7ff252db4455d57ef5fbc696d0fd6a04ef22aa9d35817be79ba",
+      "text": "Toque nos Pokémon para pular!{NEWLINE}Pule para passar pelas barreiras!{NEWLINE}{NEWLINE}Controle três Pokémon ao mesmo{NEWLINE}tempo e chegue antes de{NEWLINE}todo mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#212",
+      "source_sha256": "0084a90ad794761a6d4990ac7ae2358e0e596d57f0474fde23be886fe1abc7e6",
+      "text": "Deslize o Pokémon para movê-lo!{NEWLINE}Bata nos outros por trás para{NEWLINE}roubar as bandeiras!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#213",
+      "source_sha256": "82a5f8f7c1e1c34ebd3bf2473c537e7be5ae84abee8b855177a5641680c1fafd",
+      "text": "Em Pega-Bandeira, três Pokémon se{NEWLINE}revezam para pegar bandeiras. Vence quem{NEWLINE}tiver mais no final. Dá para levar até{NEWLINE}nove por vez. Bata nos oponentes por{NEWLINE}trás para roubar as deles.{NEWLINE}{NEWLINE}Perícia: facilidade de se mover{NEWLINE}Velocidade: velocidade da corrida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#214",
+      "source_sha256": "96ac56d4670646af5262f783c2dbe1c0bda3b405e3ea7c0150cbd02df5baf277",
+      "text": "Deslize o Pokémon rápido para{NEWLINE}movê-lo!{NEWLINE}Quanto mais você deslizar, mais{NEWLINE}rápido ele vai!{NEWLINE}{NEWLINE}Pegue mais bandeiras do que todo{NEWLINE}mundo no menor tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#215",
+      "source_sha256": "4056888e4fa5d0c2637cdb615cc73dd23c4f52f30b76bd209d2f2c1d67cd3df3",
+      "text": "Use a caneta para mover os{NEWLINE}Pokémon! Controle os três{NEWLINE}ao mesmo tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#216",
+      "source_sha256": "d7addfcf12eb586b3458dd9fbe6a53fab3a41070e2555537bbeae7bddfcddd47",
+      "text": "Empurra-Círculo é uma prova de empurrar{NEWLINE}o oponente. Se você estiver dentro do{NEWLINE}círculo quando o tempo acabar, ganha{NEWLINE}pontos. O número escrito no círculo é{NEWLINE}a quantidade de pontos.{NEWLINE}{NEWLINE}Força: força do empurrão{NEWLINE}Vigor: resistência ao cansaço",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#217",
+      "source_sha256": "2197459e93c4dba65efed507d2cf21f5cb8e329df1901f6895860ecafb64d457",
+      "text": "Use a caneta para mover os{NEWLINE}Pokémon!{NEWLINE}{NEWLINE}Controle os três ao mesmo tempo e{NEWLINE}entre no círculo que vale{NEWLINE}mais pontos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#218",
+      "source_sha256": "59e04af168e3b817296567cc58f464cc469d5231cbc831422bdcf327ae41bb1c",
+      "text": "Toque nos blocos para bater!{NEWLINE}Toque no botão Trocar para{NEWLINE}passar ao próximo Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#219",
+      "source_sha256": "560f4f21e3e417c5983dac19783bec8eec2c7d19a53b0f43eed305764e589a48",
+      "text": "Quebra-Blocos é uma prova de quebrar{NEWLINE}blocos, e só! Quando um Pokémon se{NEWLINE}cansar, troque por outro. Cada bloco{NEWLINE}quebrado vale pontos.{NEWLINE}{NEWLINE}Força: poder de destruição{NEWLINE}Vigor: resistência ao cansaço",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#220",
+      "source_sha256": "1f2ee79f0c5d5791f9150ab540044e94f266e58a81db1e030da51b2c52c76ff5",
+      "text": "Toque nos blocos para quebrá-los!{NEWLINE}Toque bem rápido para quebrar{NEWLINE}o máximo que puder!{NEWLINE}{NEWLINE}Toque no botão Trocar para passar{NEWLINE}ao próximo Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#221",
+      "source_sha256": "b5e42a835f9bc03537a51310faf03d5f8ff37faddd458d2c612685c2ad72361e",
+      "text": "1) Use a caneta para mover{NEWLINE}três Pokémon ao mesmo tempo.{NEWLINE}2) Toque para pular e pegar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#222",
+      "source_sha256": "8bd048f971e7d106f9c7636fe461678bef9701ee18c0c7917db440ed3547ec12",
+      "text": "Em Pega-Disco, você controla três{NEWLINE}Pokémon ao mesmo tempo e pula para pegar{NEWLINE}os discos que vêm voando do mar. Quanto{NEWLINE}mais perto do fim da prova, mais pontos{NEWLINE}vale cada disco.{NEWLINE}{NEWLINE}Salto: altura do salto{NEWLINE}Força: força do empurrão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#223",
+      "source_sha256": "499ea9ce90e75a86b81e79dd2e4ec527db15402a2b2e368d67b030051d76a0a9",
+      "text": "1) Use a caneta para mover os{NEWLINE}Pokémon. Controle os três ao mesmo{NEWLINE}tempo e leve-os para baixo dos discos!{NEWLINE}{NEWLINE}2) Toque de leve no Pokémon para{NEWLINE}pular! Pegue o máximo de discos{NEWLINE}que puder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#224",
+      "source_sha256": "5ba6e31fb1f314ea7658a78ec17df7185507d9089cf21dcb6652748d86cfc328",
+      "text": "Puxe rápido os três Pokémon{NEWLINE}para baixo e faça-os pular!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#225",
+      "source_sha256": "bca4d7ceab08234c6e5443ad6e04cc9f44c3056dc58c6788b5fbb48f5bd58e03",
+      "text": "Em Salto na Lâmpada, você controla três{NEWLINE}Pokémon ao mesmo tempo e pula para tocar{NEWLINE}nas lâmpadas acesas. Aproveite bem cada{NEWLINE}salto e toque em mais lâmpadas para{NEWLINE}ganhar mais pontos.{NEWLINE}{NEWLINE}Salto: altura do salto{NEWLINE}Perícia: facilidade de saltar de lado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#226",
+      "source_sha256": "4aa6278f23c4ef1f7547c43770c6746a93ca1dd997cd9c2e0401d9435807c6f9",
+      "text": "Puxe rápido os três Pokémon para{NEWLINE}baixo e veja-os pular!{NEWLINE}{NEWLINE}Puxe na diagonal para pular{NEWLINE}de lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#227",
+      "source_sha256": "9f6527e96bcc10d056d955239b9ca522a969f66c6010a855f93953bb4249c211",
+      "text": "Deslize rápido para correr!{NEWLINE}Quanto mais rápido, mais veloz!{NEWLINE}Cansou? Faça a troca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#228",
+      "source_sha256": "8e6ea4390fdbddd0729697f272716cff6f138c9121397495d3644f0cc22ffee9",
+      "text": "Em Revezamento, os Pokémon se revezam{NEWLINE}para correr o mais longe que puderem.{NEWLINE}Quando um se cansar, faça a troca. Os{NEWLINE}pontos dependem só da distância{NEWLINE}percorrida.{NEWLINE}{NEWLINE}Vigor: resistência ao cansaço{NEWLINE}Velocidade: velocidade da corrida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#229",
+      "source_sha256": "1fee6abec604f6b8ee880c2d02d7cb96713841b7dc80cd531b3f8e7305c68712",
+      "text": "Deslize a caneta rápido para a direita{NEWLINE}e faça o Pokémon correr!{NEWLINE}{NEWLINE}Quanto mais você deslizar, mais{NEWLINE}rápido ele vai!{NEWLINE}{NEWLINE}Toque no botão Trocar para passar{NEWLINE}ao próximo Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#230",
+      "source_sha256": "3e6f37454deb8c5ee5c23803eb60078310fc7e335e1ec4ff3b4680cb0c136e16",
+      "text": "1) Use a caneta para mover.{NEWLINE}2) Deslize rápido para trombar!{NEWLINE}3) Toque de leve para pular!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#231",
+      "source_sha256": "efa26c6f7848b87fa1f5cc4cd67dc130a45af700a45c2a08ac51147af464464e",
+      "text": "Derruba-Ringue é uma prova de derrubar{NEWLINE}o oponente. Você ganha pontos cada vez{NEWLINE}que o tira do ringue. No seu canto,{NEWLINE}toque no botão Trocar para trocar{NEWLINE}de Pokémon.{NEWLINE}{NEWLINE}Vigor: resistência a empurrões{NEWLINE}Força: força da trombada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#232",
+      "source_sha256": "a2482a37f9f84595843b82168dbe5431a5b8b73a766020212a5679271a619261",
+      "text": "1) Use a caneta para mover o Pokémon!{NEWLINE}{NEWLINE}2) Deslize rápido para trombar nessa{NEWLINE}direção! Mande o oponente longe!{NEWLINE}{NEWLINE}3) Toque de leve no Pokémon para pular!{NEWLINE}Ele pode cair em cima dos{NEWLINE}outros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#233",
+      "source_sha256": "1e6b913d793669d24d31b45d55218afcb7bd03613fe458771add0dff9ee646cd",
+      "text": "1) Deslize rápido para cima no{NEWLINE}Pokémon para jogar neve!{NEWLINE}2) Toque para aumentar a bola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#234",
+      "source_sha256": "a77bf4479105714e3fca222bf2973a83fbf31c38b7f9844cd601a53f6dc67dd2",
+      "text": "Em Guerra de Neve, você controla três{NEWLINE}Pokémon ao mesmo tempo e joga bolas de{NEWLINE}neve nos oponentes. Vence quem acertar{NEWLINE}mais. Acertar qualquer Pokémon do outro{NEWLINE}time vale pontos.{NEWLINE}{NEWLINE}Perícia: precisão do arremesso{NEWLINE}Força: força da bola de neve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#235",
+      "source_sha256": "c3d387c4d74a810826b510b76b2cb060e79e2e258f8e188c1385828876eb85aa",
+      "text": "1) Deslize para cima no Pokémon para{NEWLINE}jogar uma bola de neve!{NEWLINE}{NEWLINE}2) Com a bola na mão, toque no{NEWLINE}Pokémon para ela crescer!{NEWLINE}{NEWLINE}Uma bola grande pode fazer o{NEWLINE}oponente desmaiar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#236",
+      "source_sha256": "34c0c5fb69c3eed2e30d3cb3b5974b99243a7e03a14dfa56b177db0723f61397",
+      "text": "1) Controle três Pokémon! Use{NEWLINE}a caneta para mover!{NEWLINE}2) Deslize rápido para correr!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#237",
+      "source_sha256": "75ead79e97ead19d12c18dfa0f8bac8cf65f90cd532712866e70d70a107075d9",
+      "text": "Em Futebol, você tenta pôr a bola no gol{NEWLINE}do oponente. Vale qualquer gol dele: em{NEWLINE}todos você ganha pontos. Mas, se a bola{NEWLINE}entrar no seu próprio gol, você perde{NEWLINE}pontos.{NEWLINE}{NEWLINE}Perícia: alcance do chute{NEWLINE}Força: força do chute",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#238",
+      "source_sha256": "dc11209e0d6edb2a561186a27e857dea976a107f0a8a89b1df4a916fad2ac930",
+      "text": "1) Controle três Pokémon ao mesmo tempo.{NEWLINE}Use a caneta para movê-los!{NEWLINE}{NEWLINE}2) Deslize rápido para correr nessa{NEWLINE}direção! Correndo, dá para{NEWLINE}chutar a gol!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#239",
+      "source_sha256": "2208aa4f028e7781d23ef5aba6b6893a398a729a76397f2bd66b40f752254219",
+      "text": "{VAR:0205}{VAR:0132:0}.ª prova",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#240",
+      "source_sha256": "6050594cba0eee54ac7946df452041399286452d09d7213480e179972b7db883",
+      "text": "{VAR:0205}Detalhes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#241",
+      "source_sha256": "06a97295b6ae770b9d747214954ff164692901bc63ef200bbb413ea41a6976d9",
+      "text": "{VAR:0205}Regras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#242",
+      "source_sha256": "7aa36115c0e04aaeb59bdcac5b7642b813241819ff02ef4f904de716ffabd8e8",
+      "text": "{VAR:0205}Controles",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#243",
+      "source_sha256": "8aeef876587ad19a95d56f08fb48379487be4499cc511d127e8ce2490de64ee1",
+      "text": "{VAR:0205}VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#244",
+      "source_sha256": "5aabd00904043022946e957659f3f92de7c938478ae1b3d4b8f7e75b733362b2",
+      "text": "{VAR:0205}Sobre as Regras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#245",
+      "source_sha256": "0b1c8eddeec807d8aa4afe88c6efa8e7c542b741b8ec448caf188bd00feec2ed",
+      "text": "{VAR:0205}Como Jogar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#246",
+      "source_sha256": "d3a79b4dfb739a3ef3ec8738a024ad63437d7b0aaf73c808bf043b20e70589e2",
+      "text": "Muito bem! Qual será o resultado da{NEWLINE}1.ª prova?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#247",
+      "source_sha256": "c7b27ec55a716fec290b98fa77acb0f320975ca8fa4c8e648882b36da039e88c",
+      "text": "Que emoção! Qual será o resultado da{NEWLINE}2.ª prova?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#248",
+      "source_sha256": "d3e62aa8bfe4e2bf04d40029377f52e2bd2cffe9a32d4eb70e49810c8c231276",
+      "text": "Para fechar! Qual será o resultado da{NEWLINE}3.ª prova?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#249",
+      "source_sha256": "d3a79b4dfb739a3ef3ec8738a024ad63437d7b0aaf73c808bf043b20e70589e2",
+      "text": "Muito bem! Qual será o resultado da{NEWLINE}1.ª prova?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#250",
+      "source_sha256": "c7b27ec55a716fec290b98fa77acb0f320975ca8fa4c8e648882b36da039e88c",
+      "text": "Que emoção! Qual será o resultado da{NEWLINE}2.ª prova?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#251",
+      "source_sha256": "657b53c0df9de8f60c2d8457655a53c8f9ebd40d11525c49db939fd739d449a8",
+      "text": "Agora, qual será o resultado da{NEWLINE}3.ª prova?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#252",
+      "source_sha256": "71d75a1ed25f108c27fa69624b3f91c7a5fbf964b52811c07dc0f46eb4bd8ff4",
+      "text": "Para fechar! Qual será o resultado da{NEWLINE}4.ª prova?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#253",
+      "source_sha256": "9f69ce32628519fe709aa76efbfbd1da5b76490074621193850b4ed379f3a757",
+      "text": "{VAR:FF01:200}Equipe {VAR:0103:0}!{VAR:FF01:100}{SCROLL}Parabéns pelo primeiro lugar!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#254",
+      "source_sha256": "eed16c0343523f56663910f0f657846d952c49f36f8fe85c4ce10fe9fcc1575f",
+      "text": "Essa... foi decidida por um triz!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#255",
+      "source_sha256": "9fb348e8fc5b3cda28834d371812b85b2badbd2c8646425fa8e1b5d2ffe22616",
+      "text": "O resultado desta prova vale pontos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#256",
+      "source_sha256": "59f7ac64b73aa5788c1fa9f1965889f66b0c8d4d348b1afb37f9d70640b995af",
+      "text": "Na próxima prova, também busquem{NEWLINE}muitos pontos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#257",
+      "source_sha256": "d86a2e8935b6b6bbe6c7828af2780950ac5ca5e78f6ccc135e158f21dacb66a0",
+      "text": "Isto é só o começo! Capriche também na{NEWLINE}próxima prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#258",
+      "source_sha256": "a2843a9287e7b48caca1f042ebdf4ad9cb4e96aa95219d3b9560dc10f5e1d57b",
+      "text": "Que tipo de duelo nos espera na{NEWLINE}próxima prova?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#259",
+      "source_sha256": "bf70f1f905c9dc5b53884ddfc4e7219fab1b3a3d5da545aa7de441b6dfad1e1d",
+      "text": "Será que ainda estão se estudando? Mal{NEWLINE}posso esperar pela próxima!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#260",
+      "source_sha256": "9b6f45d7b081be459e8ba127ced9440534e80de323fa79534dfadf26f2434bbe",
+      "text": "A primeira prova acabou! Agora é que{NEWLINE}começa para valer!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#261",
+      "source_sha256": "418b6cc27863ecc23ea7d8620527eae3c88e0d3b0b8db224262dbedd5a74167d",
+      "text": "Enfim, a última prova! Será que vem uma{NEWLINE}virada aí?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#262",
+      "source_sha256": "3e2bf6b11282c7439ae0fb7eed1dec913ab53e54d1e6d7971350398c14b4e20b",
+      "text": "A seguir, a última prova! Força!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#263",
+      "source_sha256": "4884d9dfe3d94ff8b8db8d97891c6cf5fa0d3f36c1f09611b2c3fc7b91b50a59",
+      "text": "Enfim, a última prova! Quem ficará com a{NEWLINE}vitória final?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#264",
+      "source_sha256": "f79c21e1843c41bda6b25228da7fa47ae879700a163006bb282a6401a7691991",
+      "text": "A próxima prova decide tudo! Deem o{NEWLINE}máximo, para não se arrepender!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#265",
+      "source_sha256": "06394a6c1bb42959e2c9a8ff5d575213be83c3af3ce58b8163f5d65b5f45a699",
+      "text": "O estádio está pegando fogo! Enfim, a{NEWLINE}última prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#266",
+      "source_sha256": "5a64e9a0992addf6d40c302b154567fe602b649831a9d65d2a97e9128dcb1ba1",
+      "text": "Muito bem! Vou anunciar o{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#267",
+      "source_sha256": "96334411a5b583d6cc1793171b88ad641db4769df5a180bef749340776525016",
+      "text": "Qual será o resultado final?! Vamos{NEWLINE}à pontuação!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#268",
+      "source_sha256": "65df7c1e428e03722461763acda778a15014907606b1d3e921eeb827dcb11fbf",
+      "text": "Todo mundo se esforçou muito! Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#269",
+      "source_sha256": "680cdc801255a7d3322d681f9bd80622b722145e67f787c65444ff028b862b6f",
+      "text": "Que equipe ficou em primeiro?! Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#270",
+      "source_sha256": "574f336efc22d6b5b3988009667f3561016043f90ec2ea4a6f0b124270bbd6ba",
+      "text": "Que equipe leva o título?! Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#271",
+      "source_sha256": "6f473c5b93b74fae7cd84ff70a0e529f31d0b5a5eee4b0b436c952770f983020",
+      "text": "Na próxima prova, também busquem{NEWLINE}muitos pontos!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#272",
+      "source_sha256": "d86a2e8935b6b6bbe6c7828af2780950ac5ca5e78f6ccc135e158f21dacb66a0",
+      "text": "Isto é só o começo! Capriche também na{NEWLINE}próxima prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#273",
+      "source_sha256": "a2843a9287e7b48caca1f042ebdf4ad9cb4e96aa95219d3b9560dc10f5e1d57b",
+      "text": "Que tipo de duelo nos espera na{NEWLINE}próxima prova?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#274",
+      "source_sha256": "bf70f1f905c9dc5b53884ddfc4e7219fab1b3a3d5da545aa7de441b6dfad1e1d",
+      "text": "Será que ainda estão se estudando? Mal{NEWLINE}posso esperar pela próxima!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#275",
+      "source_sha256": "9b6f45d7b081be459e8ba127ced9440534e80de323fa79534dfadf26f2434bbe",
+      "text": "A primeira prova acabou! Agora é que{NEWLINE}começa para valer!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#276",
+      "source_sha256": "6cd0f1e2f7253c2c5a4656be29e506a33db3c5a8abb59a26a52b9d36bb7aee87",
+      "text": "A seguir, a segunda prova! Que emoções{NEWLINE}nos esperam?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#277",
+      "source_sha256": "39f8331a814c301ab4776f54d160a33dda69ac0cf3101df60da9dc3b14c6fd28",
+      "text": "Os atletas ainda têm fôlego? A seguir, a{NEWLINE}terceira prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#278",
+      "source_sha256": "1d12087a5f2768aa130044cfe105419642b4807a5e4d6e70ac5f19ba98267e43",
+      "text": "Ainda não há nada decidido! A seguir, a{NEWLINE}terceira prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#279",
+      "source_sha256": "4b0f302594add65c41a18de9bb1a066b43da99fabf212ba0e3e8be719b989be5",
+      "text": "Quem está em último ainda tem chance!{NEWLINE}Vamos à terceira prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#280",
+      "source_sha256": "e4860264f3edcab049e8556b71e83aed262487ce589a1f957f9163191c839857",
+      "text": "A emoção chegou ao máximo! A seguir, a{NEWLINE}terceira prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#281",
+      "source_sha256": "418b6cc27863ecc23ea7d8620527eae3c88e0d3b0b8db224262dbedd5a74167d",
+      "text": "Enfim, a última prova! Será que vem uma{NEWLINE}virada aí?!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#282",
+      "source_sha256": "3e2bf6b11282c7439ae0fb7eed1dec913ab53e54d1e6d7971350398c14b4e20b",
+      "text": "A seguir, a última prova! Força!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#283",
+      "source_sha256": "4884d9dfe3d94ff8b8db8d97891c6cf5fa0d3f36c1f09611b2c3fc7b91b50a59",
+      "text": "Enfim, a última prova! Quem ficará com a{NEWLINE}vitória final?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#284",
+      "source_sha256": "f79c21e1843c41bda6b25228da7fa47ae879700a163006bb282a6401a7691991",
+      "text": "A próxima prova decide tudo! Deem o{NEWLINE}máximo, para não se arrepender!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#285",
+      "source_sha256": "06394a6c1bb42959e2c9a8ff5d575213be83c3af3ce58b8163f5d65b5f45a699",
+      "text": "O estádio está pegando fogo! Enfim, a{NEWLINE}última prova!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#286",
+      "source_sha256": "5a64e9a0992addf6d40c302b154567fe602b649831a9d65d2a97e9128dcb1ba1",
+      "text": "Muito bem! Vou anunciar o{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#287",
+      "source_sha256": "96334411a5b583d6cc1793171b88ad641db4769df5a180bef749340776525016",
+      "text": "Qual será o resultado final?! Vamos{NEWLINE}à pontuação!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#288",
+      "source_sha256": "65df7c1e428e03722461763acda778a15014907606b1d3e921eeb827dcb11fbf",
+      "text": "Todo mundo se esforçou muito! Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#289",
+      "source_sha256": "680cdc801255a7d3322d681f9bd80622b722145e67f787c65444ff028b862b6f",
+      "text": "Que equipe ficou em primeiro?! Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#290",
+      "source_sha256": "574f336efc22d6b5b3988009667f3561016043f90ec2ea4a6f0b124270bbd6ba",
+      "text": "Que equipe leva o título? Vamos ao{NEWLINE}resultado final!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#291",
+      "source_sha256": "95a0b1dd55a6f56d4e697c26ac642ecaaffbb3dcfc979ada525860a84b6e16bc",
+      "text": "Tempo total: {VAR:0134:0}.{VAR:0133:1} s",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#292",
+      "source_sha256": "0a443d539e3be0a303faae9472c33c665d052d7845f94b005ac21dfbd23b687d",
+      "text": "Total: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#293",
+      "source_sha256": "8f930092338a3e6240fd0e7291057073d5e87dd901dc9fc9f9fe8e7a8b8af202",
+      "text": "Total: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#294",
+      "source_sha256": "cab5ac47999b0b561fd5931b6894e30bec7d05923825787de5d01f1c09dd7fcb",
+      "text": "Total: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#295",
+      "source_sha256": "8f930092338a3e6240fd0e7291057073d5e87dd901dc9fc9f9fe8e7a8b8af202",
+      "text": "Total: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#296",
+      "source_sha256": "8f930092338a3e6240fd0e7291057073d5e87dd901dc9fc9f9fe8e7a8b8af202",
+      "text": "Total: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#297",
+      "source_sha256": "41d2b620552610e2e781a0fd8bb7fa7f9da6c2f386c19da79185d70145838e50",
+      "text": "Distância: {VAR:0133:0}.{VAR:0132:1} Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#298",
+      "source_sha256": "8f930092338a3e6240fd0e7291057073d5e87dd901dc9fc9f9fe8e7a8b8af202",
+      "text": "Total: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#299",
+      "source_sha256": "b544e5603dca608d9f68735bb595fb7ee8906e4143c253942260de08f7add5fc",
+      "text": "Total: {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#300",
+      "source_sha256": "8f930092338a3e6240fd0e7291057073d5e87dd901dc9fc9f9fe8e7a8b8af202",
+      "text": "Total: {VAR:0134:0} Pts.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#301",
+      "source_sha256": "3a116815bc9da10d888ffcca7311803a13f3cde7557078ce300fda0f393b3bab",
+      "text": "Pçs.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#302",
+      "source_sha256": "fc64189c1d79fc18f93b44ec1acca059d61cebf145aef140eb6b5561d72f75af",
+      "text": "{VAR:0133:0}/{VAR:0133:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#303",
+      "source_sha256": "a3555426e99748a19c522d7f6077a9b322f03c4dfcafc5fe422044efdb7d7e63",
+      "text": "{VAR:0205}Resultados",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#304",
+      "source_sha256": "1251e35c137ac764740b8d53aefad650e9a5f430d5967ca689e85569bf8c72d6",
+      "text": "Pontos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#305",
+      "source_sha256": "d5ed22797e012fa0e43b01d9995d0c8f2671ccedb97a541a9cded1a2d37307c8",
+      "text": "Voltas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#306",
+      "source_sha256": "996e9a20752573756655c78a995b035fba1a03b4420c5100bbc3d8465e9f0eaa",
+      "text": "{VAR:0205}{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#307",
+      "source_sha256": "81e03e51729dc3c86a75cb82de7188dc8c8b58043988c6572ab4c4afe2451673",
+      "text": "{VAR:0205}+1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#308",
+      "source_sha256": "7af28d9b735d9b250ad9f3872fdfaa5b31a562ee813b3772f31d12b3f46673d9",
+      "text": "{VAR:0205}+2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#309",
+      "source_sha256": "a61b129ec0aaeaf4ef3d96a49eea41329a373c2d1ff9eaf7d8c082958f00e24b",
+      "text": "{VAR:0205}-1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#310",
+      "source_sha256": "bf3e01c2c5f6a705ddc93bc297e0aab47f91fbb2fe109ac7aa93242a69c47434",
+      "text": "Aguardando todos escolherem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0302#311",
+      "source_sha256": "80516c8b0804afcd030f0f101e771fb2395a44197a0013bd31a401b554e6b25e",
+      "text": "{VAR:0205}Arrancada {VAR:0205}Total!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

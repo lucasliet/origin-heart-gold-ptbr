@@ -1,791 +1,791 @@
-# Cherrygrove City to Azalea Town
+# Cherrygrove City a Azalea Town
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Before you walk out of Union Cave onto Route 33:** finish [the Route 32 Pokémon Center storm patients](#route-32-pokémon-center-the-storm-patients-and-the-injured-igglybuff-missable-before-route-33) (carry Moomoo Milk and a Hard Stone). **Before the Sprout Tower ceremony:** [Tamao and Crystal's battles](#violet-city-tamao-and-crystal-before-the-sprout-tower-ceremony) and [the repentant thief](#violet-city-the-repentant-thief-choice-no-reward).
+**Antes de sair da Union Cave para a Rota 33:** conclua [os pacientes da tempestade do Centro Pokémon da Rota 32](#centro-pokémon-da-rota-32-os-pacientes-da-tempestade-e-o-igglybuff-ferido-perdível-antes-da-rota-33) (leve Moomoo Milk e uma Hard Stone). **Antes da cerimônia da Sprout Tower:** [as batalhas contra Tamao e Crystal](#violet-city-tamao-e-crystal-antes-da-cerimônia-da-sprout-tower) e [o ladrão arrependido](#violet-city-o-ladrão-arrependido-escolha-sem-recompensa).
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Cherrygrove City: Crystal, the orphanage and Rhett's Slugma (story chain; where to go next)](#cherrygrove-city-crystal-the-orphanage-and-rhetts-slugma-story-chain-where-to-go-next)
-- [Route 30: the Stantler roadblock (Noctowl's Foresight)](#route-30-the-stantler-roadblock-noctowls-foresight)
-- [Route 30 → Route 31: the wild Chikorita that challenges Trainers (catch it; one chance)](#route-30--route-31-the-wild-chikorita-that-challenges-trainers-catch-it-one-chance)
-- [Route 30: Mr. Pokémon's quiz (→ Exp. Share)](#route-30-mr-pokémons-quiz--exp-share)
-- [Route 31: give Crystal your Flash TM (the way into Dark Cave)](#route-31-give-crystal-your-flash-tm-the-way-into-dark-cave)
-- [Cherrygrove City: small extras](#cherrygrove-city-small-extras)
-- [Violet City: Tamao and Crystal (before the Sprout Tower ceremony)](#violet-city-tamao-and-crystal-before-the-sprout-tower-ceremony)
-- [Violet City: the S.S. Anne passenger and his girlfriend (only if you saved the S.S. Anne)](#violet-city-the-ss-anne-passenger-and-his-girlfriend-only-if-you-saved-the-ss-anne)
-- [Sprout Tower: the monks' toll (pay or fight)](#sprout-tower-the-monks-toll-pay-or-fight)
-- [Sprout Tower: optional battles (Gold, the S.S. Anne monk, the Elder)](#sprout-tower-optional-battles-gold-the-ss-anne-monk-the-elder)
-- [Violet City: the repentant thief (choice, no reward)](#violet-city-the-repentant-thief-choice-no-reward)
-- [Violet City: the runaway Marill (→ Heart Scale, 2 PP Max)](#violet-city-the-runaway-marill--heart-scale-2-pp-max)
-- [Violet City: teach Goh a lesson (before the Ruins of Alph chapter ends)](#violet-city-teach-goh-a-lesson-before-the-ruins-of-alph-chapter-ends)
-- [Violet City: the Pokémon Academy class Q&A (→ TM67 Recycle or 2 Big Pearls)](#violet-city-the-pokémon-academy-class-qa--tm67-recycle-or-2-big-pearls)
-- [Violet City: Gyro Ball TM for the Forretress kid (unlocks Shell Smash)](#violet-city-gyro-ball-tm-for-the-forretress-kid-unlocks-shell-smash)
-- [Violet Gym: Falkner's rules (Flying types only, 4 Pokémon max)](#violet-gym-falkners-rules-flying-types-only-4-pokémon-max)
-- [Violet City: the stolen trophy and the Jade Orb (League HQ round 3)](#violet-city-the-stolen-trophy-and-the-jade-orb-league-hq-round-3)
-- [Violet City: show the runner a Rapidash (→ Magmarizer)](#violet-city-show-the-runner-a-rapidash--magmarizer)
-- [Violet City: small extras](#violet-city-small-extras)
-- [Route 32: the Hoppip blown away by the storm (→ Hurricane tutor)](#route-32-the-hoppip-blown-away-by-the-storm--hurricane-tutor)
-- [Route 32: the fire-breather's Fire-only battle (→ TM50 Overheat)](#route-32-the-fire-breathers-fire-only-battle--tm50-overheat)
-- [Route 32: give the Mareep girl a Magnet (→ Max Revive)](#route-32-give-the-mareep-girl-a-magnet--max-revive)
-- [Route 32: "Should people eat Pokémon?" (Leftovers or Sharp Beak)](#route-32-should-people-eat-pokémon-leftovers-or-sharp-beak)
-- [Route 32 Pokémon Center: the storm patients and the injured Igglybuff (missable; before Route 33)](#route-32-pokémon-center-the-storm-patients-and-the-injured-igglybuff-missable-before-route-33)
-- [Route 32: the Quagsire's revenge (only if you took the Wooper's Poké Ball by force)](#route-32-the-quagsires-revenge-only-if-you-took-the-woopers-poké-ball-by-force)
-- [Ruins of Alph: blocked grass — how to reach Silver and the Kabuto chamber](#ruins-of-alph-blocked-grass--how-to-reach-silver-and-the-kabuto-chamber)
-- [Ruins of Alph: the missing Molly (story chapter; how to move it along)](#ruins-of-alph-the-missing-molly-story-chapter-how-to-move-it-along)
-- [Ruins of Alph: the girl who saw her own face (→ Rock Incense)](#ruins-of-alph-the-girl-who-saw-her-own-face--rock-incense)
-- [Ruins of Alph: small extras](#ruins-of-alph-small-extras)
-- [Ruins of Alph: Giovanni catches Arceus (League HQ lead)](#ruins-of-alph-giovanni-catches-arceus-league-hq-lead)
-- [Route 32: small extras](#route-32-small-extras)
-- [Union Cave 1F: Goh and the wild Cyndaquil (before you finish the Ilex Forest story)](#union-cave-1f-goh-and-the-wild-cyndaquil-before-you-finish-the-ilex-forest-story)
-- [Union Cave 1F: the Zubat boy's evolution question (one gift)](#union-cave-1f-the-zubat-boys-evolution-question-one-gift)
-- [Union Cave: Heatran in the lava pool (Tuesdays, Magma Stone)](#union-cave-heatran-in-the-lava-pool-tuesdays-magma-stone)
-- [Union Cave: small extras](#union-cave-small-extras)
-- [Route 33: the rain-team Ace Trainer (→ 5 Dive Balls)](#route-33-the-rain-team-ace-trainer--5-dive-balls)
-- [Azalea Town: the Slowpoke quiz (→ King's Rock)](#azalea-town-the-slowpoke-quiz--kings-rock)
-- [Azalea Town: the data-obsessed Super Nerd (→ TM77 Psych Up)](#azalea-town-the-data-obsessed-super-nerd--tm77-psych-up)
-- [Azalea Gym: Bugsy's no-type-advantage battle (the Hive Badge)](#azalea-gym-bugsys-no-type-advantage-battle-the-hive-badge)
-- [Azalea Town: the Charcoal Kiln's Farfetch'd (Cut → Leek → battle → Solar Blade tutor)](#azalea-town-the-charcoal-kilns-farfetchd-cut--leek--battle--solar-blade-tutor)
-- [Azalea Town: small extras](#azalea-town-small-extras)
-- [Dark Cave: the Griseous Orb returns (after the final Hall of Fame entry)](#dark-cave-the-griseous-orb-returns-after-the-final-hall-of-fame-entry)
-- [Route 30: Green's (or Red's) dates (after the final Hall of Fame)](#route-30-greens-or-reds-dates-after-the-final-hall-of-fame)
+- [Cherrygrove City: Crystal, o orfanato e o Slugma de Rhett (sequência da história; para onde ir depois)](#cherrygrove-city-crystal-o-orfanato-e-o-slugma-de-rhett-sequência-da-história-para-onde-ir-depois)
+- [Rota 30: o bloqueio dos Stantler (Foresight do Noctowl)](#rota-30-o-bloqueio-dos-stantler-foresight-do-noctowl)
+- [Rota 30 → Rota 31: o Chikorita selvagem que desafia Treinadores (capture-o; chance única)](#rota-30--rota-31-o-chikorita-selvagem-que-desafia-treinadores-capture-o-chance-única)
+- [Rota 30: o quiz do Mr. Pokémon (→ Exp. Share)](#rota-30-o-quiz-do-mr-pokémon--exp-share)
+- [Rota 31: dê a Crystal seu TM de Flash (o caminho para a Dark Cave)](#rota-31-dê-a-crystal-seu-tm-de-flash-o-caminho-para-a-dark-cave)
+- [Cherrygrove City: pequenos extras](#cherrygrove-city-pequenos-extras)
+- [Violet City: Tamao e Crystal (antes da cerimônia da Sprout Tower)](#violet-city-tamao-e-crystal-antes-da-cerimônia-da-sprout-tower)
+- [Violet City: o passageiro do S.S. Anne e sua namorada (apenas se você salvou o S.S. Anne)](#violet-city-o-passageiro-do-ss-anne-e-sua-namorada-apenas-se-você-salvou-o-ss-anne)
+- [Sprout Tower: o pedágio dos monges (pagar ou lutar)](#sprout-tower-o-pedágio-dos-monges-pagar-ou-lutar)
+- [Sprout Tower: batalhas opcionais (Gold, o monge do S.S. Anne, o Ancião)](#sprout-tower-batalhas-opcionais-gold-o-monge-do-ss-anne-o-ancião)
+- [Violet City: o ladrão arrependido (escolha, sem recompensa)](#violet-city-o-ladrão-arrependido-escolha-sem-recompensa)
+- [Violet City: o Marill fujão (→ Heart Scale, 2 PP Max)](#violet-city-o-marill-fujão--heart-scale-2-pp-max)
+- [Violet City: dê uma lição em Goh (antes do fim do capítulo das Ruins of Alph)](#violet-city-dê-uma-lição-em-goh-antes-do-fim-do-capítulo-das-ruins-of-alph)
+- [Violet City: perguntas e respostas na Academia Pokémon (→ TM67 Recycle ou 2 Big Pearls)](#violet-city-perguntas-e-respostas-na-academia-pokémon--tm67-recycle-ou-2-big-pearls)
+- [Violet City: TM de Gyro Ball para o garoto do Forretress (libera Shell Smash)](#violet-city-tm-de-gyro-ball-para-o-garoto-do-forretress-libera-shell-smash)
+- [Ginásio de Violet: as regras de Falkner (apenas tipo Voador, máx. 4 Pokémon)](#ginásio-de-violet-as-regras-de-falkner-apenas-tipo-voador-máx-4-pokémon)
+- [Violet City: o troféu roubado e a Jade Orb (rodada 3 do QG da Liga)](#violet-city-o-troféu-roubado-e-a-jade-orb-rodada-3-do-qg-da-liga)
+- [Violet City: mostre um Rapidash ao corredor (→ Magmarizer)](#violet-city-mostre-um-rapidash-ao-corredor--magmarizer)
+- [Violet City: pequenos extras](#violet-city-pequenos-extras)
+- [Rota 32: os Hoppip levados pela tempestade (→ tutor de Hurricane)](#rota-32-os-hoppip-levados-pela-tempestade--tutor-de-hurricane)
+- [Rota 32: a batalha só de tipo Fogo do cospe-fogo (→ TM50 Overheat)](#rota-32-a-batalha-só-de-tipo-fogo-do-cospe-fogo--tm50-overheat)
+- [Rota 32: dê um Magnet à garota do Mareep (→ Max Revive)](#rota-32-dê-um-magnet-à-garota-do-mareep--max-revive)
+- [Rota 32: "As pessoas deveriam comer Pokémon?" (Leftovers ou Sharp Beak)](#rota-32-as-pessoas-deveriam-comer-pokémon-leftovers-ou-sharp-beak)
+- [Centro Pokémon da Rota 32: os pacientes da tempestade e o Igglybuff ferido (perdível; antes da Rota 33)](#centro-pokémon-da-rota-32-os-pacientes-da-tempestade-e-o-igglybuff-ferido-perdível-antes-da-rota-33)
+- [Rota 32: a vingança do Quagsire (apenas se você pegou a Poké Ball do Wooper à força)](#rota-32-a-vingança-do-quagsire-apenas-se-você-pegou-a-poké-ball-do-wooper-à-força)
+- [Ruins of Alph: grama bloqueada — como chegar ao Silver e à câmara de Kabuto](#ruins-of-alph-grama-bloqueada--como-chegar-ao-silver-e-à-câmara-de-kabuto)
+- [Ruins of Alph: os passos perdidos da história da Molly (como avançar)](#ruins-of-alph-os-passos-perdidos-da-história-da-molly-como-avançar)
+- [Ruins of Alph: a garota que viu o próprio rosto (→ Rock Incense)](#ruins-of-alph-a-garota-que-viu-o-próprio-rosto--rock-incense)
+- [Ruins of Alph: pequenos extras](#ruins-of-alph-pequenos-extras)
+- [Ruins of Alph: Giovanni captura Arceus (pista do QG da Liga)](#ruins-of-alph-giovanni-captura-arceus-pista-do-qg-da-liga)
+- [Rota 32: pequenos extras](#rota-32-pequenos-extras)
+- [Union Cave 1F: Goh e o Cyndaquil selvagem (antes de concluir a história da Ilex Forest)](#union-cave-1f-goh-e-o-cyndaquil-selvagem-antes-de-concluir-a-história-da-ilex-forest)
+- [Union Cave 1F: a pergunta sobre evolução do garoto do Zubat (um presente)](#union-cave-1f-a-pergunta-sobre-evolução-do-garoto-do-zubat-um-presente)
+- [Union Cave: Heatran na poça de lava (terças-feiras, Magma Stone)](#union-cave-heatran-na-poça-de-lava-terças-feiras-magma-stone)
+- [Union Cave: pequenos extras](#union-cave-pequenos-extras)
+- [Rota 33: o Ace Trainer de time de chuva (→ 5 Dive Balls)](#rota-33-o-ace-trainer-de-time-de-chuva--5-dive-balls)
+- [Azalea Town: o quiz sobre Slowpoke (→ King's Rock)](#azalea-town-o-quiz-sobre-slowpoke--kings-rock)
+- [Azalea Town: o Super Nerd obcecado por dados (→ TM77 Psych Up)](#azalea-town-o-super-nerd-obcecado-por-dados--tm77-psych-up)
+- [Ginásio de Azalea: a batalha sem vantagem de tipo do Bugsy (Insígnia da Colmeia)](#ginásio-de-azalea-a-batalha-sem-vantagem-de-tipo-do-bugsy-insígnia-da-colmeia)
+- [Azalea Town: o Farfetch'd da Carvoaria (Cut → Leek → batalha → tutor de Solar Blade)](#azalea-town-o-farfetchd-da-carvoaria-cut--leek--batalha--tutor-de-solar-blade)
+- [Azalea Town: pequenos extras](#azalea-town-pequenos-extras)
+- [Dark Cave: o retorno do Griseous Orb (após o Hall da Fama final)](#dark-cave-o-retorno-do-griseous-orb-após-o-hall-da-fama-final)
+- [Rota 30: os encontros de Green (ou Red) (após o Hall da Fama final)](#rota-30-os-encontros-de-green-ou-red-após-o-hall-da-fama-final)
 
-## Cherrygrove City: Crystal, the orphanage and Rhett's Slugma (story chain; where to go next)
+## Cherrygrove City: Crystal, o orfanato e o Slugma de Rhett (sequência da história; para onde ir depois)
 <!-- quest: kind=main; id=q-0199 -->
 
-**Where:** the orphanage, the middle house of Cherrygrove's south-west row (Crystal stands near the top of the room); then the north edge of town, a few steps north-west of the Poké Mart.
+**Onde:** o orfanato, a casa do meio na fileira sudoeste de Cherrygrove (Crystal fica perto do topo da sala); depois a ponta norte da cidade, alguns passos a noroeste da Loja Pokémon.
 
-**Who gets it / when:** after Crystal's city tour ends at the orphanage door (Cherrygrove chapter).
+**Quem recebe / quando:** depois que o passeio de Crystal pela cidade termina na porta do orfanato (capítulo de Cherrygrove).
 
-**How it works:**
-1. Talk to Crystal in the orphanage: "Would you let them play with your Pokémon for a bit?" → **Yes**. ("No" just ends the talk; you can ask again.)
-2. You introduce your lead Pokémon to the kids. Rhett brags that he saw a Slugma north of town and runs off to catch one. The director asks Crystal to go after him.
-3. Go to the north edge of Cherrygrove (north-west of the Poké Mart) and walk up to Rhett, who is surrounded by Slugma. Crystal asks "Will you help hold back the Slugma?":
-   - **Yes:** you battle the Slugma (Slugma Lv. 28, 25, 25). Win, and Crystal thanks you with **5 Heal Balls**. Losing whites you out.
-   - **No:** Crystal handles it alone. No item.
+**Como funciona:**
+1. Fale com Crystal no orfanato: "Você deixaria eles brincarem um pouco com seu Pokémon?" → **Sim**. ("Não" apenas encerra a conversa; você pode pedir de novo.)
+2. Você apresenta seu Pokémon líder às crianças. Rhett se gaba dizendo que viu um Slugma ao norte da cidade e sai correndo para capturá-lo. A diretora pede para Crystal ir atrás dele.
+3. Vá até a ponta norte de Cherrygrove (noroeste da Loja Pokémon) e aproxime-se de Rhett, que está cercado por Slugma. Crystal pergunta "Você ajuda a conter os Slugma?":
+   - **Sim:** você batalha contra os Slugma (Slugma Nv. 28, 25, 25). Vença e Crystal agradece com **5 Heal Balls**. Perder faz você desmaiar.
+   - **Não:** Crystal cuida disso sozinha. Sem item.
 
-   Either way Crystal catches the Slugma, and you learn she's a natural at catching Pokémon.
-4. Later, back in Prof. Elm's lab with Gold (after the Totodile theft and Silver's dropped Trainer Card), you recommend Crystal as a Pokédex holder. Elm goes to the orphanage.
-5. Talk to Crystal in the orphanage again: Elm gives her a Pokédex and Chikorita and promises to fund the orphanage.
+   De qualquer forma Crystal captura o Slugma, e você descobre que ela tem um talento natural para capturar Pokémon.
+4. Mais tarde, de volta ao laboratório do Prof. Elm com Gold (após o roubo do Totodile e o Trainer Card deixado cair por Silver), você recomenda Crystal como portadora de Pokédex. Elm vai ao orfanato.
+5. Fale com Crystal no orfanato de novo: Elm dá a ela uma Pokédex e Chikorita e promete financiar o orfanato.
 
-**Reward:** 5 Heal Balls if you help hold back the Slugma and win. Step 5 also releases the **wild Chikorita** on Route 30 (next entry).
+**Recompensa:** 5 Heal Balls se você ajudar a conter os Slugma e vencer. O passo 5 também libera o **Chikorita selvagem** na Rota 30 (próxima entrada).
 
-**Notes:** after the final Hall of Fame entry Crystal is back in the orphanage. She offers a repeatable Singles or Doubles battle. If you've confessed (to anyone) and Crystal hasn't been ruled out as your partner, she also offers "Let's go for a walk together", but that option only plays one line and ends: Crystal has no date scenes.
+**Notas:** após a entrada final no Hall da Fama, Crystal volta ao orfanato. Ela oferece uma batalha repetível em Simples ou Duplas. Se você já tiver se declarado (a alguém) e Crystal não tiver sido descartada como seu par, ela também oferece "Vamos dar uma volta juntos", mas essa opção só exibe uma fala e termina: Crystal não tem cenas de encontro.
 
-*Source:* script file 851 (scripts 4, 6; L1271–L2745; var 0x408b 7 → 9, flags 1964, 1965, 1967, 1968), file 847 (L7995–L8091 tour, coord 547,385 → L5553–L5763, L7374 sets 0x408b = 8; Slugma question L1945, trainer 745, Heal Balls (item 14) ×5 at L6549–L6561), file 840 (lab script 3, L1436–L1530: hides the orphanage Crystal (flag 1964) and shows the Elm scene (clears 1968)); post-game: L926 checks flags 1645 (confessed) and 2145 (Crystal ruled out) before the walk option; flag 1964 is cleared again at the final Hall of Fame (file 822 L2522). Positions: Crystal at 34,4 in the orphanage; Rhett at ≈547,385, north exit ≈549,386.
+*Fonte:* arquivo de script 851 (scripts 4, 6; L1271–L2745; var 0x408b 7 → 9, flags 1964, 1965, 1967, 1968), arquivo 847 (L7995–L8091 passeio, coord 547,385 → L5553–L5763, L7374 define 0x408b = 8; pergunta do Slugma L1945, treinador 745, Heal Balls (item 14) ×5 em L6549–L6561), arquivo 840 (script 3 do laboratório, L1436–L1530: oculta a Crystal do orfanato (flag 1964) e exibe a cena do Elm (limpa 1968)); pós-jogo: L926 checa flags 1645 (declarado) e 2145 (Crystal descartada) antes da opção de caminhada; flag 1964 é limpa novamente no Hall da Fama final (arquivo 822 L2522). Posições: Crystal em 34,4 no orfanato; Rhett em ≈547,385, saída norte ≈549,386.
 
-## Route 30: the Stantler roadblock (Noctowl's Foresight)
+## Rota 30: o bloqueio dos Stantler (Foresight do Noctowl)
 <!-- quest: kind=side; id=q-0200; missable=yes -->
 
-**Where:** the northern part of Route 30, north of the fishing pond and south of Mr. Pokémon's house: a herd of Stantler blocks one of the two paths north. A man standing just south of them, next to a sign, complains about it.
+**Onde:** a parte norte da Rota 30, ao norte do lago de pesca e ao sul da casa do Mr. Pokémon: um rebanho de Stantler bloqueia um dos dois caminhos para o norte. Um homem parado logo ao sul deles, perto de uma placa, reclama disso.
 
-**Who gets it / when:** from the start of the Johto chapter until the Team Rocket dig on Route 46 (later story), which removes the herd for good.
+**Quem recebe / quando:** do início do capítulo de Johto até a escavação da Equipe Rocket na Rota 46 (história posterior), que remove o rebanho para sempre.
 
-**How it works:**
-1. Put a **Noctowl** first in your party (it must be the first Pokémon that isn't fainted; it doesn't need to know Foresight) and talk to any Stantler.
-2. "Have it use Foresight on this mysterious force?" → **Yes**. The herd was an illusion and vanishes. One real **Stantler** is left, hiding in the corner.
-3. Talk to it: "Catch it?" → **Yes** → wild **Stantler, Lv. 15**.
+**Como funciona:**
+1. Coloque um **Noctowl** em primeiro lugar na sua equipe (ele precisa ser o primeiro Pokémon que não esteja desmaiado; não precisa saber Foresight) e fale com qualquer Stantler.
+2. "Fazer ele usar Foresight nessa força misteriosa?" → **Sim**. O rebanho era uma ilusão e desaparece. Sobra um **Stantler** real, escondido no canto.
+3. Fale com ele: "Capturá-lo?" → **Sim** → **Stantler selvagem, Nv. 15**.
 
-**Reward:** the path opens, and you can catch the Stantler.
+**Recompensa:** o caminho se abre, e você pode capturar o Stantler.
 
-**Notes:** the lone Stantler is gone once you leave the map, or after the Route 46 scene. If you don't have a Noctowl, use the other path; Hoothoot evolves into Noctowl at Lv. 20.
+**Notas:** o Stantler solitário some assim que você sai do mapa, ou após a cena da Rota 46. Se você não tiver um Noctowl, use o outro caminho; Hoothoot evolui para Noctowl no Nv. 20.
 
-*Source:* script file 227 (scripts 5, 10, 12; L2453–L2567, L3984–L4149; flag 1807), file 259 L3586 (Route 46 sets 1807). Positions: herd ≈548–553,311–313; complaining man ≈552,317.
+*Fonte:* arquivo de script 227 (scripts 5, 10, 12; L2453–L2567, L3984–L4149; flag 1807), arquivo 259 L3586 (Rota 46 define 1807). Posições: rebanho ≈548–553,311–313; homem reclamando ≈552,317.
 
-## Route 30 → Route 31: the wild Chikorita that challenges Trainers (catch it; one chance)
+## Rota 30 → Rota 31: o Chikorita selvagem que desafia Treinadores (capture-o; chance única)
 <!-- quest: kind=side; id=q-0201; missable=yes -->
 
-**Where:** Route 30 (a Youngster with a Rattata, a short way south of the Stantler herd) → Route 31 (a girl with an Oddish near the east end of Route 31; then a Bug Catcher with a Yanma in the west part of the route, towards the Violet City gatehouse).
+**Onde:** Rota 30 (um Youngster com um Rattata, um pouco ao sul do rebanho de Stantler) → Rota 31 (uma garota com um Oddish perto da ponta leste da Rota 31; depois um Bug Catcher com um Yanma na parte oeste da rota, rumo ao portão de Violet City).
 
-**Who gets it / when:** after Elm gives Crystal her Pokédex in the orphanage (previous entry).
+**Quem recebe / quando:** depois que Elm der a Crystal a Pokédex dela no orfanato (entrada anterior).
 
-**How it works:**
-1. **Route 30:** talk to the Youngster or the Chikorita beside him. The Chikorita beats his Rattata and runs off.
-2. **Route 31:** talk to the Oddish girl (or her Oddish). The Chikorita knocks out her Oddish and moves on to the Bug Catcher's spot west along the route.
-3. Talk to the **Bug Catcher first**. He says he doesn't want a Grass type: "If you like it, catch it yourself."
-4. Then talk to the Chikorita. His Yanma beats it, and you get "Catch Chikorita?" → **Yes** → wild **Chikorita, Lv. 5**.
+**Como funciona:**
+1. **Rota 30:** fale com o Youngster ou com o Chikorita ao lado dele. O Chikorita derrota o Rattata dele e sai correndo.
+2. **Rota 31:** fale com a garota do Oddish (ou o Oddish dela). O Chikorita nocauteia o Oddish e segue para o ponto do Bug Catcher mais a oeste na rota.
+3. Fale primeiro com o **Bug Catcher**. Ele diz que não quer um tipo Planta: "Se você gostou dele, capture-o você mesmo."
+4. Depois fale com o Chikorita. O Yanma dele o derrota, e você recebe "Capturar Chikorita?" → **Sim** → **Chikorita selvagem, Nv. 5**.
 
-**Reward:** a Chikorita. Afterwards the Bug Catcher offers a battle whenever you talk to him and gives a **Pecha Berry** after each win (repeatable).
+**Recompensa:** um Chikorita. Depois disso, o Bug Catcher oferece uma batalha sempre que você fala com ele e dá uma **Pecha Berry** após cada vitória (repetível).
 
-**Notes:**
-- If you talk to the Chikorita before the Bug Catcher, it just lies there hurt; talk to him, then to it again. The Chikorita disappears after the battle whether you catch it, knock it out or run. Losing whites you out.
-- **Don't talk to Brock in the Pewter Museum** between the orphanage scene and this event. While his siblings' quiz isn't finished, talking to him removes this Chikorita for good (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)).
+**Notas:**
+- Se você falar com o Chikorita antes do Bug Catcher, ele fica apenas caído ferido; fale com o Treinador, e então com ele de novo. O Chikorita desaparece após a batalha quer você o capture, derrote ou fuja. Perder faz você desmaiar.
+- **Não fale com Brock no Museu de Pewter** entre a cena do orfanato e este evento. Enquanto o quiz dos irmãos dele não for concluído, falar com ele remove este Chikorita para sempre (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)).
 
-*Source:* script file 227 (scripts 18, 21, L2586–L4206; flag 1323), file 230 (scripts 7, 15, 17, 18, 20; L1123–L2485, L1700–L2544; flags 1238, 1812, 1813; `WildBattle 152 Lv. 5`; trainer 799, item 151), file 851 L488–L492. Flag 1323 is also set by Brock in the Pewter Museum (file 753 script 16) whenever his siblings' quiz isn't finished (hack finding D-1424). Positions: Youngster ≈552,331; Oddish girl ≈562,282; Bug Catcher ≈531,278.
+*Fonte:* arquivo de script 227 (scripts 18, 21, L2586–L4206; flag 1323), arquivo 230 (scripts 7, 15, 17, 18, 20; L1123–L2485, L1700–L2544; flags 1238, 1812, 1813; `WildBattle 152 Nv. 5`; treinador 799, item 151), arquivo 851 L488–L492. A flag 1323 também é definida por Brock no Museu de Pewter (arquivo 753 script 16) sempre que o quiz dos irmãos não estiver concluído (achado da hack D-1424). Posições: Youngster ≈552,331; garota do Oddish ≈562,282; Bug Catcher ≈531,278.
 
-## Route 30: Mr. Pokémon's quiz (→ Exp. Share)
+## Rota 30: o quiz do Mr. Pokémon (→ Exp. Share)
 <!-- quest: kind=side; id=q-0202; missable=yes -->
 
-**Where:** Mr. Pokémon's house, at the north end of Route 30.
+**Onde:** a casa do Mr. Pokémon, na ponta norte da Rota 30.
 
-**Who gets it / when:** after the Dark Cave incident is over (Charon's scene in Dark Cave, or the Route 46 dig). Before that he only worries about the cave. **Get it before you own HM08 Rock Climb:** once you carry HM08 he only gives a Rock Climb tip and never asks the quiz.
+**Quem recebe / quando:** depois que o incidente da Dark Cave acabar (cena de Charon na Dark Cave, ou a escavação na Rota 46). Antes disso ele só se preocupa com a caverna. **Pegue antes de ter o HM08 Rock Climb:** assim que você carregar o HM08, ele só dá uma dica sobre Rock Climb e nunca faz o quiz.
 
-**How it works:** "Answer Mr. Pokémon's questions?" → Yes. He asks five questions in a row and tells you at the end whether any was wrong:
+**Como funciona:** "Responder às perguntas do Mr. Pokémon?" → Sim. Ele faz cinco perguntas em sequência e diz no final se alguma estava errada:
 
-| # | Question | Answer |
+| # | Pergunta | Resposta |
 |---|---|---|
-| 1 | How many Pokémon are native to Johto? | **100** |
-| 2 | In battle, which of these moves goes first? | **Focus Punch** |
-| 3 | Which of these Pokémon could gain an edge after being hit by Gastro Acid? | **Slaking** |
-| 4 | Which of these statements is true? | **Forretress has only one weakness** |
-| 5 | Which of these effects is NOT caused by weather? | **Attack and Speed both rise** |
+| 1 | Quantos Pokémon são nativos de Johto? | **100** |
+| 2 | Em batalha, qual destes golpes age primeiro? | **Focus Punch** |
+| 3 | Qual destes Pokémon poderia ganhar vantagem após ser atingido por Gastro Acid? | **Slaking** |
+| 4 | Qual destas afirmações é verdadeira? | **Forretress tem apenas uma fraqueza** |
+| 5 | Qual destes efeitos NÃO é causado por clima? | **Attack e Speed sobem ambos** |
 
-**Reward:** **Exp. Share** (once).
+**Recompensa:** **Exp. Share** (uma vez).
 
-**Notes:** a wrong answer costs nothing; talk to him again and retry.
+**Notas:** errar uma resposta não custa nada; fale com ele novamente e tente de novo.
 
-*Source:* script file 229 (script 1; L30 `HasItem 427`, L51 flag 1808 (Dark Cave incident over), L140–L631, flag 2335).
+*Fonte:* arquivo de script 229 (script 1; L30 `HasItem 427`, L51 flag 1808 (incidente da Dark Cave encerrado), L140–L631, flag 2335).
 
-## Route 31: give Crystal your Flash TM (the way into Dark Cave)
+## Rota 31: dê a Crystal seu TM de Flash (o caminho para a Dark Cave)
 <!-- quest: kind=main; id=q-0203 -->
 
-**Where:** Route 31, right in front of the Dark Cave entrance (Crystal, with Gold beside her).
+**Onde:** Rota 31, bem na frente da entrada da Dark Cave (Crystal, com Gold ao lado dela).
 
-**Who gets it / when:** when you reach Route 31, Gold wants to rush into Dark Cave and Crystal stops him because neither has Flash.
+**Quem recebe / quando:** quando você chega à Rota 31, Gold quer invadir a Dark Cave correndo e Crystal o impede porque nenhum dos dois tem Flash.
 
-**How it works:** talk to Crystal while you carry **TM70 Flash**: "Give Crystal the TM for Flash?" → **Yes**. Her Chikorita learns Flash, and she heads into the cave.
+**Como funciona:** fale com Crystal enquanto carrega **TM70 Flash**: "Dar o TM de Flash para Crystal?" → **Sim**. O Chikorita dela aprende Flash, e ela entra na caverna.
 
-**Reward:** the Dark Cave story continues. You lose TM70.
+**Recompensa:** a história da Dark Cave continua. Você perde o TM70.
 
-**Notes:** without TM70, Crystal just repeats that the cave Pokémon are fleeing. TM70 is sold for **$8,000** by a man in the Route 10 Pokémon Center (Kanto), whenever you don't already carry one. If you bought one for Rock Tunnel, keep it for this.
+**Notas:** sem o TM70, Crystal apenas repete que os Pokémon da caverna estão fugindo. O TM70 é vendido por **$8.000** por um homem no Centro Pokémon da Rota 10 (Kanto), sempre que você não estiver carregando um. Se você comprou um para Rock Tunnel, guarde-o para isto.
 
-*Source:* script file 230 (scripts 2, 8, 16; L896, L1829–L2741; `TakeItem 397`, flag 1809), file 192 (Route 10 Pokémon Center, L92–L416). Crystal at ≈565,270.
+*Fonte:* arquivo de script 230 (scripts 2, 8, 16; L896, L1829–L2741; `TakeItem 397`, flag 1809), arquivo 192 (Centro Pokémon da Rota 10, L92–L416). Crystal em ≈565,270.
 
-## Cherrygrove City: small extras
+## Cherrygrove City: pequenos extras
 <!-- quest: kind=side; id=q-0204 -->
 
-- **Fighter's house (west house of the south-west row):** "Want to battle?" → Singles or Doubles against him. Your first win gives a **Power Belt**; the battle is repeatable.
+- **Casa do lutador (casa oeste da fileira sudoeste):** "Quer batalhar?" → Simples ou Duplas contra ele. Sua primeira vitória dá um **Power Belt**; a batalha é repetível.
 
-*Source:* file 851 script 2, L840–L1638, L2325–L2370; trainer 610; flag 1647.
+*Fonte:* arquivo 851 script 2, L840–L1638, L2325–L2370; treinador 610; flag 1647.
 
-## Violet City: Tamao and Crystal (before the Sprout Tower ceremony)
+## Violet City: Tamao e Crystal (antes da cerimônia da Sprout Tower)
 <!-- quest: kind=side; id=q-0205; missable=yes -->
 
-**Where:** north part of Violet City: Kimono Girl Tamao a few steps north of the gap between the Poké Mart and the Gym; Crystal with her Chikorita further north, straight above the Gym door.
+**Onde:** parte norte de Violet City: a Garota de Quimono Tamao alguns passos ao norte da passagem entre a Loja Pokémon e o Ginásio; Crystal com seu Chikorita mais ao norte, reto acima da porta do Ginásio.
 
-**Who gets it / when:** from your first visit until the memorial ceremony on Sprout Tower 3F. The ceremony removes both of them from Violet for good (and marks Tamao's battle as done), so these battles are **missable**.
+**Quem recebe / quando:** da sua primeira visita até a cerimônia memorial no 3F da Sprout Tower. A cerimônia remove ambas de Violet para sempre (e marca a batalha da Tamao como concluída), então essas batalhas são **perdíveis**.
 
-**How it works:**
-- **Tamao:** "Might the Champion favor this humble maiden with another lesson?" → Yes: Kimono Girl Tamao, a full team at Lv. 84–85 (Umbreon, Clefairy, Raichu, Crawdaunt, Noctowl, Claydol). Win → **Black Glasses**. No → you can ask again later. Losing blacks you out; retry.
-- **Crystal:** Yes → Johto Trainer Crystal (Chikorita Lv. 11, Parasect Lv. 24, Cubone, Natu, Smoochum Lv. 10). One battle only, no reward.
+**Como funciona:**
+- **Tamao:** "O Campeão honraria esta humilde donzela com mais uma lição?" → Sim: Kimono Girl Tamao, um time completo no Nv. 84–85 (Umbreon, Clefairy, Raichu, Crawdaunt, Noctowl, Claydol). Vença → **Black Glasses**. Não → você pode pedir de novo depois. Perder faz você desmaiar; tente novamente.
+- **Crystal:** Sim → Johto Trainer Crystal (Chikorita Nv. 11, Parasect Nv. 24, Cubone, Natu, Smoochum Nv. 10). Apenas uma batalha, sem recompensa.
 
-**Reward:** Black Glasses (Tamao, once).
+**Recompensa:** Black Glasses (Tamao, uma vez).
 
-**Notes:** neither battle comes back after the ceremony. Crystal moves on to the Ruins of Alph.
+**Notas:** nenhuma das duas batalhas volta após a cerimônia. Crystal segue para as Ruins of Alph.
 
-*Source:* script file 854 (scripts 19, 20; L1981–L2115; flags 1839, 1849), file 18 (ceremony: HidePerson on the flag-739 objects, SetFlag 1839 at L3845). Tamao and Crystal are both hidden by flag 739, which the ceremony sets and nothing clears; the ceremony's L3861 clears flag 1851, which shows Crystal and Gold at the Ruins of Alph; the flag 1839 change on Route 34 (file 237) belongs to a different object (a Totodile). Positions: Tamao ≈474,252; Crystal ≈479,244.
+*Fonte:* arquivo de script 854 (scripts 19, 20; L1981–L2115; flags 1839, 1849), arquivo 18 (cerimônia: HidePerson nos objetos da flag 739, SetFlag 1839 em L3845). Tamao e Crystal são ambas ocultadas pela flag 739, que a cerimônia define e nada limpa; L3861 da cerimônia limpa flag 1851, que mostra Crystal e Gold nas Ruins of Alph; a mudança da flag 1839 na Rota 34 (arquivo 237) pertence a outro objeto (um Totodile). Posições: Tamao ≈474,252; Crystal ≈479,244.
 
-## Violet City: the S.S. Anne passenger and his girlfriend (only if you saved the S.S. Anne)
+## Violet City: o passageiro do S.S. Anne e sua namorada (apenas se você salvou o S.S. Anne)
 <!-- quest: kind=side; id=q-0206 -->
 
-**Where:** a woman and her boyfriend a few steps south of the Pokémon Academy door (the east house on the Gym's street).
+**Onde:** uma mulher e o namorado dela alguns passos ao sul da porta da Academia Pokémon (a casa leste na rua do Ginásio).
 
-**Who gets it / when:** the boyfriend only stands here if the S.S. Anne did **not** sink ([S.S. Anne: defuse the bomb or the ship sinks](03-vermilion-to-celadon.md#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance)). If it sank, only the woman is here and she says he "can never come back", until the post-game Celebi trip undoes the sinking ([Forest of Time: Celebi takes you back to the S.S. Anne](09-ilex-goldenrod.md#forest-of-time-celebi-takes-you-back-to-the-ss-anne-post-game-only-if-the-ship-sank)).
+**Quem recebe / quando:** o namorado só fica aqui se o S.S. Anne **não** afundou ([S.S. Anne: desarme a bomba ou o navio afunda](03-vermilion-to-celadon.md#ss-anne-desarme-a-bomba-ou-o-navio-afunda-chance-única)). Se afundou, apenas a mulher está lá e ela diz que ele "nunca mais pode voltar", até que a viagem pós-jogo com Celebi desfaça o naufrágio ([Floresta do Tempo: Celebi leva você de volta ao S.S. Anne](09-ilex-goldenrod.md#floresta-do-tempo-celebi-leva-você-de-volta-ao-ss-anne-pós-jogo-apenas-se-o-navio-afundou)).
 
-**Reward:** talk to him → **2 Mosaic Mail + 2 Brick Mail** (once). His girlfriend then thanks you too.
+**Recompensa:** fale com ele → **2 Mosaic Mail + 2 Brick Mail** (uma vez). A namorada dele então agradece também.
 
-**Notes:** the S.S. Anne monk in Sprout Tower ([Sprout Tower: optional battles](#sprout-tower-optional-battles-gold-the-ss-anne-monk-the-elder)) follows the same rule.
+**Notas:** o monge do S.S. Anne na Sprout Tower ([Sprout Tower: batalhas opcionais](#sprout-tower-batalhas-opcionais-gold-o-monge-do-ss-anne-o-ancião)) segue a mesma regra.
 
-*Source:* script file 854 (scripts 2, 16; L1320, L2431; flags 1093, 1822). The boyfriend (object 18) is hidden by flag 1093, set by the sinking (file 157 @2852) and cleared only by the Celebi trip (file 52 @4858). Positions ≈494,263 and 493,263.
+*Fonte:* arquivo de script 854 (scripts 2, 16; L1320, L2431; flags 1093, 1822). O namorado (objeto 18) é ocultado pela flag 1093, definida pelo naufrágio (arquivo 157 @2852) e limpa apenas pela viagem do Celebi (arquivo 52 @4858). Posições ≈494,263 e 493,263.
 
-## Sprout Tower: the monks' toll (pay or fight)
+## Sprout Tower: o pedágio dos monges (pagar ou lutar)
 <!-- quest: kind=main; id=q-0207 -->
 
-**Where:** Sprout Tower 1F, the three monks whose Bellsprout block the way up. You can tell them apart by what they say first.
+**Onde:** Sprout Tower 1F, os três monges cujos Bellsprout bloqueiam a subida. Você os diferencia pelo que dizem primeiro.
 
-**Who gets it / when:** you must pass them to reach the memorial ceremony on 3F, which opens the Violet Gym.
+**Quem recebe / quando:** você precisa passar por eles para chegar à cerimônia memorial no 3F, que abre o Ginásio de Violet.
 
-**How it works:** each monk asks for an offering.
+**Como funciona:** cada monge pede uma oferenda.
 
-| Monk | "Yes" (pay) | "No" (battle) |
+| Monge | "Sim" (pagar) | "Não" (batalhar) |
 |---|---|---|
-| 1st ("Would you care to make an offering, to pray for blessings…"), near a man worried that the pillar is swaying | **$3,000** | Sage Kongzhi, Lv. 62–65 |
-| 2nd ("The upkeep of Sprout Tower is no small expense…") | **$5,000** | Sage Kongxing, Lv. 62–65 |
-| 3rd, last before 3F ("ninety miles is only half of a hundred-mile journey"), a few steps west of the stairs to 3F | **$10,000** | Sage Kongwen, Lv. 62–65 |
+| 1º ("Gostaria de fazer uma oferenda, para rezar por bênçãos…"), perto de um homem preocupado que o pilar está balançando | **$3.000** | Sage Kongzhi, Nv. 62–65 |
+| 2º ("A manutenção da Sprout Tower não é uma despesa pequena…") | **$5.000** | Sage Kongxing, Nv. 62–65 |
+| 3º, o último antes do 3F ("noventa milhas são só metade de uma jornada de cem milhas"), alguns passos a oeste da escada para o 3F | **$10.000** | Sage Kongwen, Nv. 62–65 |
 
-Either answer moves his Bellsprout aside for good. Losing a battle blacks you out; talk again to retry.
+Qualquer uma das respostas tira o Bellsprout dele do caminho para sempre. Perder uma batalha faz você desmaiar; fale de novo para tentar novamente.
 
-**Notes:** the game takes the money without checking that you have it (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)).
+**Notas:** o jogo pega o dinheiro sem checar se você realmente o possui (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)).
 
-*Source:* script file 16 (scripts 8, 10, 13; L973, L1053, L1167; flags 2107–2109). Positions in the Sprout Tower map: 1st monk ≈19,45; 2nd ≈6,10; 3rd ≈8,59 (stairs to 3F at 15,59).
+*Fonte:* arquivo de script 16 (scripts 8, 10, 13; L973, L1053, L1167; flags 2107–2109). Posições no mapa da Sprout Tower: 1º monge ≈19,45; 2º ≈6,10; 3º ≈8,59 (escada para 3F em 15,59).
 
-## Sprout Tower: optional battles (Gold, the S.S. Anne monk, the Elder)
+## Sprout Tower: batalhas opcionais (Gold, o monge do S.S. Anne, o Ancião)
 <!-- quest: kind=side; id=q-0208 -->
 
-- **Gold** (1F, a few steps in from the entrance, with Exbo the Cyndaquil): asks for a warm-up battle, Lv. 10–11. Only before the ceremony (he leaves with it). No reward.
-- **The S.S. Anne monk** (1F, with a Victreebel, at the west end of the same area as the first toll monk): **only if you saved the S.S. Anne** (or after the post-game Celebi trip undoes the sinking). He battles you (Sage Zhishen, six Pokémon at Lv. 81–82) and gives **1 Chesto Berry** as thanks. Afterwards he offers a rematch any time, Singles or Doubles (Doubles needs at least two Pokémon).
-- **The Elder** (3F, top of the room): "I'm here to train" → Singles or Doubles against Elder Zhizhen (Lv. 81–82 Grass team: Victreebel, Carnivine, Ludicolo, Shiftry, Cacturne, Tangrowth), repeatable, no reward. "Please pray for me" → two sutras for **$5,000 each**; you only get the chanting, nothing else.
+- **Gold** (1F, alguns passos após a entrada, com Exbo o Cyndaquil): pede uma batalha de aquecimento, Nv. 10–11. Apenas antes da cerimônia (ele sai com ela). Sem recompensa.
+- **O monge do S.S. Anne** (1F, com um Victreebel, na ponta oeste da mesma área do primeiro monge do pedágio): **apenas se você salvou o S.S. Anne** (ou após a viagem pós-jogo do Celebi desfazer o naufrágio). Ele batalha com você (Sage Zhishen, seis Pokémon no Nv. 81–82) e dá **1 Chesto Berry** como agradecimento. Depois disso, oferece revanche a qualquer hora, Simples ou Duplas (Duplas exige pelo menos dois Pokémon).
+- **O Ancião** (3F, topo da sala): "Estou aqui para treinar" → Simples ou Duplas contra Elder Zhizhen (time de Planta Nv. 81–82: Victreebel, Carnivine, Ludicolo, Shiftry, Cacturne, Tangrowth), repetível, sem recompensa. "Por favor, reze por mim" → dois sutras por **$5.000 cada**; você só recebe os cânticos, nada além disso.
 
-*Source:* script file 16 (scripts 7, 11; flags 2106, 1810, 1093), file 18 (script 9; L2281–L2576). Positions: Gold ≈15,20; S.S. Anne monk ≈6,40.
+*Fonte:* arquivo de script 16 (scripts 7, 11; flags 2106, 1810, 1093), arquivo 18 (script 9; L2281–L2576). Posições: Gold ≈15,20; monge do S.S. Anne ≈6,40.
 
-## Violet City: the repentant thief (choice, no reward)
+## Violet City: o ladrão arrependido (escolha, sem recompensa)
 <!-- quest: kind=side; id=q-0209; missable=yes -->
 
-**Where:** a man a few steps south-east of the Sprout Tower entrance.
+**Onde:** um homem alguns passos a sudeste da entrada da Sprout Tower.
 
-**Who gets it / when:** only before the Sprout Tower ceremony (it removes him).
+**Quem recebe / quando:** apenas antes da cerimônia da Sprout Tower (ela o remove).
 
-**How it works:** he has stolen Pokémon all his life and asks what to do: "Turn yourself in", "Repent as a Sprout Tower monk", "Turn over a new leaf" or "Not my problem".
-- Any of the first three answers settles it: he says "Thanks for clearing up my doubts" if you talk to him again, and he's **gone the next time the map loads**.
-- "Not my problem" changes nothing, so you can ask again.
+**Como funciona:** ele roubou Pokémon a vida toda e pergunta o que fazer: "Entregar-se", "Arrepender-se como monge da Sprout Tower", "Recomeçar a vida" ou "Não é problema meu".
+- Qualquer uma das três primeiras respostas resolve: ele diz "Obrigado por tirar minhas dúvidas" se você falar com ele de novo, e **some na próxima vez que o mapa carregar**.
+- "Não é problema meu" não muda nada, então você pode responder de novo.
 
-No answer gives a reward.
+Nenhuma resposta dá recompensa.
 
-**Notes:** he turns up again in Union Cave in the Marill quest below.
+**Notas:** ele reaparece na Union Cave na missão do Marill abaixo.
 
-*Source:* script file 854 (script 17; answers 1–3 set his hide flag 1827 at L1932/L1947/L1962; "Thanks for clearing up my doubts" L1914); the ceremony also sets 1827 (file 18 L3857). Position ≈491,232.
+*Fonte:* arquivo de script 854 (script 17; respostas 1–3 definem a flag de ocultação 1827 dele em L1932/L1947/L1962; "Obrigado por tirar minhas dúvidas" L1914); a cerimônia também define 1827 (arquivo 18 L3857). Posição ≈491,232.
 
-## Violet City: the runaway Marill (→ Heart Scale, 2 PP Max)
+## Violet City: o Marill fujão (→ Heart Scale, 2 PP Max)
 <!-- quest: kind=side; id=q-0210; missable=yes -->
 
-**Where:** Violet City, the Marill's owner on the west side of town, south-west of the Poké Mart; the Marill at the east edge of town, north of the Route 31 gatehouse. Later, Union Cave 1F.
+**Onde:** Violet City, a dona do Marill no lado oeste da cidade, a sudoeste da Loja Pokémon; o Marill na ponta leste da cidade, ao norte do portão da Rota 31. Depois, Union Cave 1F.
 
-**Who gets it / when:** talk to the owner any time after arriving in Violet. The quest closes when Crystal's story scene in Ilex Forest plays.
+**Quem recebe / quando:** fale com a dona a qualquer momento após chegar a Violet. A missão fecha quando a cena de história da Crystal em Ilex Forest acontece.
 
-**How it works:**
-1. Talk to the owner: she scolded Marill and it ran off.
-2. Talk to the Marill (east edge, north of the Route 31 gatehouse) → "Tell Marill to hurry home?" → Yes. It is still angry and moves to the north-east corner of town.
-3. Talk to it again and choose:
+**Como funciona:**
+1. Fale com a dona: ela deu uma bronca no Marill e ele fugiu.
+2. Fale com o Marill (ponta leste, ao norte do portão da Rota 31) → "Dizer ao Marill para ir logo para casa?" → Sim. Ele ainda está bravo e vai para o canto nordeste da cidade.
+3. Fale com ele novamente e escolha:
 
-| Choice | What happens | Reward |
+| Escolha | O que acontece | Recompensa |
 |---|---|---|
-| **Talk it into going home** | Marill "finds you annoying" and vanishes. The owner gives you a **Heart Scale**, then leaves to find it herself. Continue at step 4. | Heart Scale (+ 2 PP Max) |
-| **Take it back by force** | You drag it home; the owner apologises and gives you a **Heart Scale**. But after the Ilex Forest scene the Marill has run away for good. | Heart Scale |
-| **Forget it** | The owner sobs; Marill never returns. | none |
+| **Convencer ele a ir para casa** | Marill "acha você chato" e desaparece. A dona dá uma **Heart Scale**, depois sai para procurá-lo sozinha. Continue no passo 4. | Heart Scale (+ 2 PP Max) |
+| **Levá-lo à força** | Você o arrasta para casa; a dona pede desculpas e dá uma **Heart Scale**. Mas após a cena de Ilex Forest, o Marill foge para sempre. | Heart Scale |
+| **Esquecer** | A dona chora; Marill nunca volta. | nenhuma |
 
-4. (Talk route only) In **Union Cave 1F**, walk up to the owner and Marill in the south-east part of the cave, east of the Route 33 exit. Shady Guy Yamamoto, the thief from Violet, knocks Marill out and throws a Poké Ball. "Step in and stop Marill from being caught?" → **Yes**: battle him (Girafarig, Vileplume, Ninjask, Rhyperior, Lv. 62–65). Win → owner and Marill make up and she gives you **2 PP Max**. Losing blacks you out, and the scene replays on your next visit.
+4. (Apenas na rota de convencer) Na **Union Cave 1F**, aproxime-se da dona e do Marill na parte sudeste da caverna, a leste da saída para a Rota 33. Shady Guy Yamamoto, o ladrão de Violet, nocauteia o Marill e joga uma Poké Ball. "Intervir e impedir que Marill seja capturado?" → **Sim**: batalhe contra ele (Girafarig, Vileplume, Ninjask, Rhyperior, Nv. 62–65). Vença → a dona e o Marill fazem as pazes e ela dá **2 PP Max**. Perder faz você desmaiar, e a cena recomeça na próxima visita.
 
-**Reward:** Heart Scale; 2 PP Max for the Talk route with the Union Cave rescue. On that route the owner and Marill are back in Violet straight after your Union Cave win.
+**Recompensa:** Heart Scale; 2 PP Max na rota de convencer com o resgate na Union Cave. Nessa rota, a dona e o Marill voltam a Violet imediatamente após sua vitória na Union Cave.
 
-**Notes:** if you haven't finished by Crystal's Ilex Forest scene, the quest ends there: the owner stays alone, and on the Talk route, if she has already left for Union Cave, she doesn't come back to Violet at all. In Union Cave, answering No lets him take Marill, but the game still gives the happy ending later (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)).
+**Notas:** se você não terminar até a cena de Crystal em Ilex Forest, a missão acaba ali: a dona fica sozinha e, na rota de convencer, se ela já tiver saído para a Union Cave, ela nem volta mais para Violet. Na Union Cave, responder Não deixa ele levar o Marill, mas o jogo ainda mostra o final feliz depois (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)).
 
-*Source:* script file 854 (scripts 5, 27; L1682–L1830, L2117–L2230, L3780–L3837, L3903–L5163; var 0x40AD, flags 1528, 1824–1826, 1896), file 231 (Route 31 gatehouse L179 sets 0x40AD = 1), file 56 (Union Cave script 5, L785–L989 and L2460–L2874; trainer #756; the return to Violet is set at L2848/L2852 right after the win), file 92 (Ilex Forest L10459–L10467 hide the Union Cave scene and the corner Marill; L10515–L10534 set 0x40AD = 8 and hide the Marill beside the owner unless the var is already 8, else L10927 shows the owner and Marill again; the owner's hide flag 1825, set when she leaves at L3815, is cleared only by the Union Cave win and L10927). Positions: owner ≈463,262; Marill ≈505,254 → ≈505,236; Union Cave ≈51,86.
+*Fonte:* arquivo de script 854 (scripts 5, 27; L1682–L1830, L2117–L2230, L3780–L3837, L3903–L5163; var 0x40AD, flags 1528, 1824–1826, 1896), arquivo 231 (portão da Rota 31 L179 define 0x40AD = 1), arquivo 56 (Union Cave script 5, L785–L989 e L2460–L2874; treinador #756; o retorno a Violet é definido em L2848/L2852 logo após a vitória), arquivo 92 (Ilex Forest L10459–L10467 oculta a cena da Union Cave e o Marill do canto; L10515–L10534 define 0x40AD = 8 e oculta o Marill ao lado da dona a menos que a var já seja 8, senão L10927 mostra a dona e o Marill novamente; a flag de ocultação 1825 da dona, definida quando ela sai em L3815, só é limpa pela vitória na Union Cave e em L10927). Posições: dona ≈463,262; Marill ≈505,254 → ≈505,236; Union Cave ≈51,86.
 
-## Violet City: teach Goh a lesson (before the Ruins of Alph chapter ends)
+## Violet City: dê uma lição em Goh (antes do fim do capítulo das Ruins of Alph)
 <!-- quest: kind=side; id=q-0211; missable=yes -->
 
-**Where:** a few steps south-east of the Poké Mart door, where Goh is mocking a local boy.
+**Onde:** alguns passos a sudeste da porta da Loja Pokémon, onde Goh está zombando de um garoto local.
 
-**Who gets it / when:** from your first visit until the end of the Ruins of Alph story (the Molly and Unown chapter), which sends Goh away. **Missable.**
+**Quem recebe / quando:** desde a sua primeira visita até o final da história das Ruins of Alph (o capítulo da Molly e dos Unown), que faz Goh ir embora. **Perdível.**
 
-**How it works:** watch the argument, then "Teach Goh a lesson?" → Yes. You face One-Ball Man Goh in a **Double Battle**: Pinsir, Cloyster, Misdreavus, Dragonite, Magmortar and Aggron, Lv. 84–85. No → you can come back and talk to the boy again. Losing blacks you out.
+**Como funciona:** assista à discussão, depois "Dar uma lição em Goh?" → Sim. Você enfrenta One-Ball Man Goh em uma **Batalha em Duplas**: Pinsir, Cloyster, Misdreavus, Dragonite, Magmortar e Aggron, Nv. 84–85. Não → você pode voltar e falar com o garoto de novo. Perder faz você desmaiar.
 
-**Reward:** the boy gives you a **Scope Lens** (once).
+**Recompensa:** o garoto dá uma **Scope Lens** (uma vez).
 
-*Source:* script file 854 (script 29; L2245–L4557; flag 1856, trainer #163), file 51 (Ruins of Alph, L4265 also sets 1856). Position ≈473,264.
+*Fonte:* arquivo de script 854 (script 29; L2245–L4557; flag 1856, treinador #163), arquivo 51 (Ruins of Alph, L4265 também define 1856). Posição ≈473,264.
 
-## Violet City: the Pokémon Academy class Q&A (→ TM67 Recycle or 2 Big Pearls)
+## Violet City: perguntas e respostas na Academia Pokémon (→ TM67 Recycle ou 2 Big Pearls)
 <!-- quest: kind=side; id=q-0212 -->
 
-**Where:** the Pokémon Academy (the east house on the Gym's street, to the right of the Gym), talk to the teacher at the front.
+**Onde:** a Academia Pokémon (a casa leste na rua do Ginásio, à direita do Ginásio), fale com o professor na frente.
 
-**Who gets it / when:** any time; one time only.
+**Quem recebe / quando:** a qualquer momento; apenas uma vez.
 
-**How it works:** agree to meet the class. Five students each ask you a question, then Youngster Ward battles you (Sentret Lv. 4, Gligar Lv. 5). Your answers decide the teacher's gift:
+**Como funciona:** concorde em conversar com a turma. Cinco alunos fazem cada um uma pergunta, depois Youngster Ward batalha com você (Sentret Nv. 4, Gligar Nv. 5). Suas respostas decidem o presente do professor:
 
-| Question | Answer that keeps you on the "Big Pearl" track | Any other answer |
+| Pergunta | Resposta que mantém você na rota das "Big Pearls" | Qualquer outra resposta |
 |---|---|---|
-| Limber's new effect | "Reduces physical damage" | switches to TM67 |
-| How to get Sylveon | "Eevee can become Sylveon?!" | switches to TM67 |
-| Did you cheat at the Indigo Conference? | anything except "Yep, I cheated all the way" | "Yep…" switches to TM67 |
-| Toughest opponent | any (no effect) | — |
-| Pokémon for beginners | "Fast, hard-hitting Pokémon" | switches to TM67 |
+| Novo efeito de Limber | "Reduz dano físico" | muda para TM67 |
+| Como conseguir Sylveon | "Eevee pode virar Sylveon?!" | muda para TM67 |
+| Você trapaceou na Conferência de Indigo? | qualquer coisa exceto "Sim, trapaceei o tempo todo" | "Sim…" muda para TM67 |
+| Oponente mais difícil | qualquer uma (sem efeito) | — |
+| Pokémon para iniciantes | "Pokémon rápidos e que batem forte" | muda para TM67 |
 
-**Reward:** keep to the left column all the way → **2 Big Pearls**. Any one answer from the right column → **TM67 Recycle**.
+**Recompensa:** fique na coluna da esquerda até o fim → **2 Big Pearls**. Qualquer resposta da coluna da direita → **TM67 Recycle**.
 
-**Notes:** the game uses the same marker for "TM67 chosen" and "gift given". If you give a TM67 answer and then lose to Ward, you black out and the teacher never gives you anything (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)).
+**Notas:** o jogo usa o mesmo marcador para "TM67 escolhido" e "presente entregue". Se você der uma resposta de TM67 e depois perder para Ward, você desmaia e o professor nunca dá nada a você (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)).
 
-*Source:* script file 82 (scripts 6–12; L946–L1958; flag 1858; trainer #752). Academy door ≈495,257.
+*Fonte:* arquivo de script 82 (scripts 6–12; L946–L1958; flag 1858; treinador #752). Porta da Academia ≈495,257.
 
-## Violet City: Gyro Ball TM for the Forretress kid (unlocks Shell Smash)
+## Violet City: TM de Gyro Ball para o garoto do Forretress (libera Shell Smash)
 <!-- quest: kind=side; id=q-0213 -->
 
-**Where:** the Youngster with a Forretress at the far west of town, right next to the Route 36 gatehouse door.
+**Onde:** o Youngster com um Forretress no extremo oeste da cidade, bem ao lado da porta do portão da Rota 36.
 
-**Who gets it / when:** he appears after the Sprout Tower ceremony.
+**Quem recebe / quando:** ele aparece após a cerimônia da Sprout Tower.
 
-**How it works:** talk to him with **TM74 Gyro Ball** in your Bag (it's sold for 10,000 coins at the Celadon Game Corner). "Give the Youngster the TM for Gyro Ball?" → Yes. The game doesn't actually take the TM: you keep it.
+**Como funciona:** fale com ele com **TM74 Gyro Ball** na Mochila (vendido por 10.000 fichas no Cassino de Celadon). "Dar ao Youngster o TM de Gyro Ball?" → Sim. Na verdade o jogo não pega o TM: você continua com ele.
 
-**Reward:** from then on he teaches **[Shell Smash](/moves/shell-smash/)**, free and repeatable, to 21 species (see the [tutor table](/tutors/), Violet City).
+**Recompensa:** a partir daí ele ensina **[Shell Smash](/moves/shell-smash/)**, de graça e repetível, para 21 espécies (veja a [tabela de tutores](/tutors/), Violet City).
 
-*Source:* script file 854 (script 15; L1843–L3895; flag 1850; L3872–L3895 only sets the flag, no TakeItem; hack finding D-1425). Position ≈457,244.
+*Fonte:* arquivo de script 854 (script 15; L1843–L3895; flag 1850; L3872–L3895 apenas define a flag, sem TakeItem; achado da hack D-1425). Posição ≈457,244.
 
-## Violet Gym: Falkner's rules (Flying types only, 4 Pokémon max)
+## Ginásio de Violet: as regras de Falkner (apenas tipo Voador, máx. 4 Pokémon)
 <!-- quest: kind=main; id=q-0214 -->
 
-**Where:** Violet Gym, Falkner at the top of the elevator.
+**Onde:** Ginásio de Violet, Falkner no topo do elevador.
 
-**Who gets it / when:** the Gym is closed until the Sprout Tower 3F memorial ceremony (a guard says Falkner is at the tower).
+**Quem recebe / quando:** o Ginásio fica fechado até a cerimônia memorial no 3F da Sprout Tower (um guarda diz que Falkner está na torre).
 
-**How it works:** Falkner only accepts the challenge if you carry **4 Pokémon or fewer** and every one is Flying-type. The species check skips Eggs, so an Egg never makes him refuse on species grounds. Otherwise he sends you away; nothing is lost.
+**Como funciona:** Falkner só aceita o desafio se você carregar **4 Pokémon ou menos** e todos forem do tipo Voador. A checagem de espécie pula Ovos, então um Ovo nunca faz ele recusar por espécie. Caso contrário ele manda você embora; nada é perdido.
 
-What the game actually checks is a fixed list of non-Flying species: if any of them is in your party, he refuses. The list covers every non-Flying species up to Sinnoh, but misses many later ones. Of the Pokémon you can get, Stunfisk, Yungoos and Gumshoos get through. Rotom is on the list, so Fan Rotom is refused even though it's Flying. Shaymin is on it too, but its Flying Sky Forme can't be obtained in this game.
+O que o jogo realmente checa é uma lista fixa de espécies que não são do tipo Voador: se qualquer uma delas estiver na sua equipe, ele recusa. A lista cobre todas as espécies não-Voadoras até Sinnoh, mas deixa de fora várias posteriores. Dos Pokémon que você pode obter, Stunfisk, Yungoos e Gumshoos passam. Rotom está na lista, então Fan Rotom é recusado mesmo sendo Voador. Shaymin também está nela, mas sua Sky Forme Voadora não pode ser obtida neste jogo.
 
-**Reward:** Zephyr Badge, **TM51 Roost**, Falkner's number. Afterwards the Gym's tutor teaches the Gym's improved **Sky Attack** (see the [tutor table](/tutors/)), and Falkner offers unrestricted rematches (Singles or Doubles).
+**Recompensa:** Insígnia do Zéfiro, **TM51 Roost**, número do Falkner. Depois disso, o tutor do Ginásio ensina o **Sky Attack** aprimorado do Ginásio (veja a [tabela de tutores](/tutors/)), e Falkner oferece revanches sem restrições (Simples ou Duplas).
 
-**Notes:** after your final Hall of Fame entry, Falkner is away on **Wednesdays**.
+**Notas:** após sua entrada final no Hall da Fama, Falkner fica ausente às **quartas-feiras**.
 
-*Source:* script file 856 (script 2, L971–L14824; party checks L14796, L14807; 692 listed species, hack finding D-1426; script 1: away on weekday 3 once flag 2261 is set).
+*Fonte:* arquivo de script 856 (script 2, L971–L14824; checagens de equipe L14796, L14807; 692 espécies listadas, achado da hack D-1426; script 1: ausente no dia da semana 3 assim que flag 2261 está definida).
 
-## Violet City: the stolen trophy and the Jade Orb (League HQ round 3)
+## Violet City: o troféu roubado e a Jade Orb (rodada 3 do QG da Liga)
 <!-- quest: kind=main; id=q-0215 -->
 
-**Where:** Violet Gym, then the house at the south end of town (well south of the Gym), then back to the Gym.
+**Onde:** Ginásio de Violet, depois a casa na ponta sul da cidade (bem ao sul do Ginásio), depois de volta ao Ginásio.
 
-**Who gets it / when:** when the Trainer Affairs desk sends you to check the Jade Orb ([League HQ: the Trainer Affairs Department's investigations](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next), round 3).
+**Quem recebe / quando:** quando o balcão de Assuntos de Treinadores manda você verificar a Jade Orb ([Quartel-General da Liga: as investigações do Departamento de Assuntos de Treinadores](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois), rodada 3).
 
-**How it works:**
-1. Talk to Falkner in the Gym. A guard reports that the marathon runner's golden trophy was stolen; Falkner leaves.
-2. Go to the runner's house (south of town). A scene plays: Team Rocket took the trophy, then word arrives that former Leader Verdell has taken something from the Gym.
-3. Go back to the Gym and talk to Falkner: the Jade Orb is gone. This counts as the Violet lead for the HQ report.
+**Como funciona:**
+1. Fale com Falkner no Ginásio. Um guarda relata que o troféu dourado do corredor de maratona foi roubado; Falkner sai.
+2. Vá à casa do corredor (sul da cidade). Uma cena acontece: a Equipe Rocket levou o troféu, e chega a notícia de que o ex-Líder Verdell levou algo do Ginásio.
+3. Volte ao Ginásio e fale com Falkner: a Jade Orb sumiu. Isso conta como a pista de Violet para o relatório do QG.
 
-**Notes:** while the trophy is missing, the runner won't do his Rapidash request (next entry). It comes back after your next Hall of Fame entry.
+**Notas:** enquanto o troféu estiver desaparecido, o corredor não faz o pedido do Rapidash dele (próxima entrada). Ele volta após sua próxima entrada no Hall da Fama.
 
-*Source:* script file 856 (script 2 L606–L14708, script 13; var 0x4078 7 → 8 → 10; flags 745, 1136, 1137, 2295), file 860 (script 7, L545–L862), file 822 L2494 clears 2295. House door ≈484,277.
+*Fonte:* arquivo de script 856 (script 2 L606–L14708, script 13; var 0x4078 7 → 8 → 10; flags 745, 1136, 1137, 2295), arquivo 860 (script 7, L545–L862), arquivo 822 L2494 limpa 2295. Porta da casa ≈484,277.
 
-## Violet City: show the runner a Rapidash (→ Magmarizer)
+## Violet City: mostre um Rapidash ao corredor (→ Magmarizer)
 <!-- quest: kind=side; id=q-0216 -->
 
-**Where:** the house at the south end of town (well south of the Gym), the runner in the right-hand room.
+**Onde:** a casa na ponta sul da cidade (bem ao sul do Ginásio), o corredor na sala da direita.
 
-**Who gets it / when:** any time the trophy is on display (not between the Jade Orb theft and your next Hall of Fame entry).
+**Quem recebe / quando:** sempre que o troféu estiver exposto (não entre o roubo da Jade Orb e sua próxima entrada no Hall da Fama).
 
-**How it works:** "If you have a Rapidash…" → Yes → pick a **Rapidash** from your party. Any other Pokémon: "That's not a Rapidash."
+**Como funciona:** "Se você tiver um Rapidash…" → Sim → escolha um **Rapidash** da sua equipe. Qualquer outro Pokémon: "Isso não é um Rapidash."
 
-**Reward:** **Magmarizer** (once).
+**Recompensa:** **Magmarizer** (uma vez).
 
-*Source:* script file 860 (script 6; L412–L906; flags 1857, 2295). House door ≈484,277.
+*Fonte:* arquivo de script 860 (script 6; L412–L906; flags 1857, 2295). Porta da casa ≈484,277.
 
-## Violet City: small extras
+## Violet City: pequenos extras
 <!-- quest: kind=side; id=q-0217 -->
 
-- **Primo's passwords** (Pokémon Center, the man to the right of the counter): he asks two Easy Chat phrases. These are HeartGold's own Primo passwords, worked out from your Trainer ID. The right pair gives a **Mareep, Wooper or Slugma Egg** (one of each), provided your party has room; other correct pairs unlock a Box wallpaper. Not confirmed in game.
+- **Senhas do Primo** (Centro Pokémon, o homem à direita do balcão): ele pede duas frases do Easy Chat. São as mesmas senhas do Primo de HeartGold, calculadas a partir do seu Trainer ID. A dupla certa dá um **Ovo de Mareep, Wooper ou Slugma** (um de cada), desde que sua equipe tenha espaço; outros pares corretos liberam papéis de parede da Box. Não confirmado em jogo.
   <!-- solver: primo-passwords -->
-- **Shard trader** (a few steps west of the Pokémon Center door): trades one Shard for three Berries, repeatable while you have room. Red Shard → Cheri, Pecha, Leppa; Blue → Oran, Chesto, Wiki; Yellow → Aspear, **Sitrus**, Iapapa; Green → Rawst, **Lum**, Aguav.
-- **Sprout Tower ceremony speech:** Falkner asks you to speak ("Speak of their bond", "Team Rocket isn't gone", "I'd rather not speak"). All paths lead to the same scene.
+- **Trocador de Shards** (alguns passos a oeste da porta do Centro Pokémon): troca um Shard por três Berries, repetível enquanto houver espaço. Red Shard → Cheri, Pecha, Leppa; Blue → Oran, Chesto, Wiki; Yellow → Aspear, **Sitrus**, Iapapa; Green → Rawst, **Lum**, Aguav.
+- **Discurso da cerimônia na Sprout Tower:** Falkner pede para você falar ("Falar sobre o vínculo deles", "A Equipe Rocket não foi embora", "Prefiro não falar"). Todos os caminhos levam à mesma cena.
 
-*Source:* script file 857 (script 5; flags 345–347), file 854 (script 4), file 18 (script 2). Positions: Primo ≈12,11 in the Pokémon Center; Shard trader ≈494,272.
+*Fonte:* arquivo de script 857 (script 5; flags 345–347), arquivo 854 (script 4), arquivo 18 (script 2). Posições: Primo ≈12,11 no Centro Pokémon; trocador de Shards ≈494,272.
 
-## Route 32: the Hoppip blown away by the storm (→ Hurricane tutor)
+## Rota 32: os Hoppip levados pela tempestade (→ tutor de Hurricane)
 <!-- quest: kind=side; id=q-0218 -->
 
-**Getting there (applies to every Route 32 entry below):** a railway crew stands across the only path south from Violet City, near the north end of Route 32. They stay until the end of the Ruins of Alph chapter (the missing Molly, below). Everything south of them waits until then: the fire-breather, the Friday sibling, the Quick Powder, the Mareep girl, the Hoppip owner, the "eat Pokémon" man, the Pokémon Center and Union Cave. Only the fossil seller at the very north end is reachable earlier. (Whether you can reach them earlier from the south, via Azalea and Union Cave, is not confirmed.)
+**Como chegar (vale para todas as entradas da Rota 32 abaixo):** uma equipe ferroviária fecha o único caminho ao sul de Violet City, perto da ponta norte da Rota 32. Eles ficam lá até o fim do capítulo das Ruins of Alph (os passos perdidos da Molly, abaixo). Tudo ao sul deles espera até lá: o cospe-fogo, o irmão de sexta-feira, a Quick Powder, a garota do Mareep, a dona dos Hoppip, o homem de "comer Pokémon", o Centro Pokémon e a Union Cave. Apenas o vendedor de fósseis na ponta norte é acessível antes. (Não está confirmado se dá para chegar neles antes pelo sul, via Azalea e Union Cave.)
 
-**Where:** Route 32. The Hoppip owner stands on the west bank about halfway down, south of the Mareep girl. The three lost Hoppip:
-- one up a tree in the north half of the route, on the west side (a sign there says "There's a Hoppip up there…");
-- one a little further south, just south-east of the Mareep girl;
-- one cornered by a Staravia a few steps north of the Pokémon Center door.
+**Onde:** Rota 32. A dona dos Hoppip fica na margem oeste na metade do caminho, ao sul da garota do Mareep. Os três Hoppip perdidos:
+- um no alto de uma árvore na metade norte da rota, no lado oeste (uma placa lá diz "Tem um Hoppip lá em cima…");
+- um um pouco mais ao sul, logo a sudeste da garota do Mareep;
+- um encurralado por um Staravia alguns passos ao norte da porta do Centro Pokémon.
 
-**Who gets it / when:** once the railway crew has gone (see above). The Hoppip only react after you've talked to the owner.
+**Quem recebe / quando:** assim que a equipe ferroviária tiver saído (veja acima). Os Hoppip só reagem depois que você tiver falado com a dona.
 
-**How it works:**
-1. Talk to the owner: a storm blew her Hoppip away. She asks you to bring them all back.
-2. **Tree Hoppip (north):** examine the spot below it. Your **lead Pokémon** (the first one that isn't fainted) must be a big Flying-type: Charizard, Pidgeot, Fearow, Scyther, Aerodactyl, Articuno, Zapdos, Moltres, Dragonite, Noctowl, Xatu, Skarmory, Mantine, Lugia, Ho-Oh, Swellow, Pelipper, Altaria, Tropius, Salamence, Rayquaza, Staraptor, Vespiquen, Honchkrow, Togekiss, Yanmega or Gliscor. With any other lead: "It'll take a bigger Flying-type Pokémon to bring it down."
-3. **Second Hoppip (south-east of the Mareep girl):** talk to it → "Take it back to its owner?" → Yes.
-4. **Cornered Hoppip:** talk to the Staravia → "Drive it away?" → Yes → wild **Staravia, Lv. 30** (you can beat it or catch it). Then you take that Hoppip back.
-5. After each rescue you're taken straight back to the owner. Once all three are back, she offers to teach **Hurricane**.
+**Como funciona:**
+1. Fale com a dona: uma tempestade levou os Hoppip dela. Ela pede para você trazer todos de volta.
+2. **Hoppip da árvore (norte):** examine o ponto abaixo dele. Seu **Pokémon líder** (o primeiro que não esteja desmaiado) precisa ser um Pokémon Voador grande: Charizard, Pidgeot, Fearow, Scyther, Aerodactyl, Articuno, Zapdos, Moltres, Dragonite, Noctowl, Xatu, Skarmory, Mantine, Lugia, Ho-Oh, Swellow, Pelipper, Altaria, Tropius, Salamence, Rayquaza, Staraptor, Vespiquen, Honchkrow, Togekiss, Yanmega ou Gliscor. Com qualquer outro líder: "Vai precisar de um Pokémon do tipo Voador maior para trazê-lo para baixo."
+3. **Segundo Hoppip (sudeste da garota do Mareep):** fale com ele → "Levá-lo de volta para a dona?" → Sim.
+4. **Hoppip encurralado:** fale com o Staravia → "Espantá-lo?" → Sim → **Staravia selvagem, Nv. 30** (você pode derrotá-lo ou capturá-lo). Depois você leva esse Hoppip de volta.
+5. Após cada resgate você volta direto para a dona. Assim que os três voltarem, ela se oferece para ensinar **Hurricane**.
 
-**Reward:** the **Hurricane** tutor. It's free and you can come back any time. 41 species can learn it (full list in the [tutor table](/tutors/)).
+**Recompensa:** o tutor de **Hurricane**. É grátis e você pode voltar a qualquer momento. 41 espécies podem aprender (lista completa na [tabela de tutores](/tutors/)).
 
-**Notes:** you can rescue them in any order. If you say No to any prompt, just ask again.
+**Notas:** você pode resgatá-los em qualquer ordem. Se disser Não para algum aviso, basta falar de novo.
 
-*Source:* script file 232 (scripts 14, 17, 18, 19; L11147–L12469, L12531–L13969; flags 304 = asked, 600 / 609 = rescued, 612 = the second Hoppip still missing, set at game start by file 149). Railway crew: flag 1904 (≈475–477,305), set at the end of the Molly chapter (file 51 L4253). Positions: owner ≈459,383; tree Hoppip ≈460–462,338; second Hoppip ≈461,368; Staravia and Hoppip ≈470–471,409.
+*Fonte:* arquivo de script 232 (scripts 14, 17, 18, 19; L11147–L12469, L12531–L13969; flags 304 = pediu, 600 / 609 = resgatados, 612 = o segundo Hoppip ainda sumido, definida no início do jogo pelo arquivo 149). Equipe ferroviária: flag 1904 (≈475–477,305), definida no fim do capítulo da Molly (arquivo 51 L4253). Posições: dona ≈459,383; Hoppip da árvore ≈460–462,338; segundo Hoppip ≈461,368; Staravia e Hoppip ≈470–471,409.
 
-## Route 32: the fire-breather's Fire-only battle (→ TM50 Overheat)
+## Rota 32: a batalha só de tipo Fogo do cospe-fogo (→ TM50 Overheat)
 <!-- quest: kind=side; id=q-0219 -->
 
-**Where:** Route 32, north part, east side, just south of where the railway crew stood.
+**Onde:** Rota 32, parte norte, lado leste, logo ao sul de onde a equipe ferroviária ficava.
 
-**Who gets it / when:** once the railway crew has gone (see the Hoppip entry).
+**Quem recebe / quando:** depois que a equipe ferroviária tiver saído (veja a entrada dos Hoppip).
 
-**How it works:** he asks for a battle using only Fire-type Pokémon. Say Yes. Your **whole party** must be Fire-types. If you carry a non-Fire Pokémon (fainted ones count too; Eggs are ignored), he refuses: "You can't use any Pokémon that aren't Fire types!" Then you battle him: **Charizard Lv. 62, Typhlosion 63, Blaziken 64, Infernape 65**.
+**Como funciona:** ele pede uma batalha usando apenas Pokémon do tipo Fogo. Diga Sim. **Toda a sua equipe** precisa ser do tipo Fogo. Se você carregar qualquer Pokémon que não seja de Fogo (desmaiados também contam; Ovos são ignorados), ele recusa: "Você não pode usar nenhum Pokémon que não seja do tipo Fogo!" Então você batalha contra ele: **Charizard Nv. 62, Typhlosion 63, Blaziken 64, Infernape 65**.
 
-What the game actually checks is a fixed list of non-Fire species. It covers every non-Fire species up to Sinnoh **except Carnivine and Magnezone**, and **no species after Sinnoh**, so those get through too.
+O que o jogo realmente checa é uma lista fixa de espécies que não são de Fogo. Ela cobre todas as espécies não-Fogo até Sinnoh **exceto Carnivine e Magnezone**, e **nenhuma espécie após Sinnoh**, então esses também passam.
 
-**Reward:** **TM50 Overheat** (one time).
+**Recompensa:** **TM50 Overheat** (uma vez).
 
-**Notes:** losing whites you out, and you can try again.
+**Notas:** perder faz você desmaiar, e você pode tentar de novo.
 
-*Source:* script file 232 (script 13, L2393 species check → L12247, TrainerBattle 672, flag 787; hack finding D-1426). Position ≈471,311.
+*Fonte:* arquivo de script 232 (script 13, L2393 checagem de espécie → L12247, TrainerBattle 672, flag 787; achado da hack D-1426). Posição ≈471,311.
 
-## Route 32: give the Mareep girl a Magnet (→ Max Revive)
+## Rota 32: dê um Magnet à garota do Mareep (→ Max Revive)
 <!-- quest: kind=side; id=q-0220 -->
 
-**Where:** Route 32, west bank, north of the Hoppip owner: a girl with her Mareep.
+**Onde:** Rota 32, margem oeste, ao norte da dona dos Hoppip: uma garota com seu Mareep.
 
-**Who gets it / when:** once the railway crew has gone (see the Hoppip entry).
+**Quem recebe / quando:** depois que a equipe ferroviária tiver saído (veja a entrada dos Hoppip).
 
-**How it works:** her Mareep (a gift from Crystal) keeps running off. If you have a **Magnet**, the game asks "Give her the Magnet from your Bag?" → Yes.
+**Como funciona:** o Mareep dela (presente da Crystal) vive fugindo. Se você tiver um **Magnet**, o jogo pergunta "Dar a ela o Magnet da sua Mochila?" → Sim.
 
-**Reward:** **Max Revive** (one time). The Magnet is taken.
+**Recompensa:** **Max Revive** (uma vez). O Magnet é entregue.
 
-**Notes:** Magnets come from Vermilion City, the S.S. Anne and Route 37 (gifts) or the Goldenrod shop.
+**Notas:** Magnets vêm de Vermilion City, do S.S. Anne e da Rota 37 (presentes) ou da loja de Goldenrod.
 
-*Source:* script file 232 (script 16, L11205, L12471; flag 384). Position ≈453,363.
+*Fonte:* arquivo de script 232 (script 16, L11205, L12471; flag 384). Posição ≈453,363.
 
-## Route 32: "Should people eat Pokémon?" (Leftovers or Sharp Beak)
+## Rota 32: "As pessoas deveriam comer Pokémon?" (Leftovers ou Sharp Beak)
 <!-- quest: kind=side; id=q-0221 -->
 
-**Where:** Route 32, a few steps west of the Pokémon Center door.
+**Onde:** Rota 32, alguns passos a oeste da porta do Centro Pokémon.
 
-**Who gets it / when:** once the railway crew has gone (see the Hoppip entry).
+**Quem recebe / quando:** depois que a equipe ferroviária tiver saído (veja a entrada dos Hoppip).
 
-**How it works:** he asks "Do you think people should eat Pokémon?"
+**Como funciona:** ele pergunta "Você acha que as pessoas deveriam comer Pokémon?"
 
-| Answer | Gift |
+| Resposta | Presente |
 |---|---|
-| Yes | **Leftovers** |
-| No | **Sharp Beak** |
+| Sim | **Leftovers** |
+| Não | **Sharp Beak** |
 
-**Reward:** one item only: Leftovers for Yes, Sharp Beak for No.
+**Recompensa:** apenas um item: Leftovers se Sim, Sharp Beak se Não.
 
-*Source:* script file 232 (script 22, L11784; flag 1849). Flag 1849 is also set by file 854 (Violet City, Crystal's battle, L2109) and cleared by file 18 (Sprout Tower 3F, L3853). He stands south of the railway crew (flag 1904, cleared only at the end of the Molly chapter, which needs the ceremony), and Crystal's Violet battle is hidden by flag 739 after the ceremony, so both items can't be had. Position ≈460,416.
+*Fonte:* arquivo de script 232 (script 22, L11784; flag 1849). A flag 1849 também é definida pelo arquivo 854 (Violet City, batalha da Crystal, L2109) e limpa pelo arquivo 18 (Sprout Tower 3F, L3853). Ele fica ao sul da equipe ferroviária (flag 1904, limpa apenas no fim do capítulo da Molly, que exige a cerimônia), e a batalha da Crystal em Violet é ocultada pela flag 739 após a cerimônia, então não dá para pegar os dois itens. Posição ≈460,416.
 
-## Route 32 Pokémon Center: the storm patients and the injured Igglybuff (missable; before Route 33)
+## Centro Pokémon da Rota 32: os pacientes da tempestade e o Igglybuff ferido (perdível; antes da Rota 33)
 <!-- quest: kind=side; id=q-0222; missable=yes -->
 
-**Where:** the Route 32 Pokémon Center (at the south end of the route, just north of Union Cave) and, outside, a Trainer kneeling by an injured Igglybuff, a short walk north-west of the Pokémon Center door.
+**Onde:** o Centro Pokémon da Rota 32 (na ponta sul da rota, logo ao norte da Union Cave) e, lá fora, um Treinador ajoelhado perto de um Igglybuff ferido, a uma curta caminhada a noroeste da porta do Centro Pokémon.
 
-**Who gets it / when:** from your first visit until you walk out of Union Cave onto Route 33 and see the Gold / Crystal / Silver scene (after Sprout Tower). That scene ends the storm event for good: the patients leave and all unfinished rewards are lost.
+**Quem recebe / quando:** desde a sua primeira visita até você sair da Union Cave para a Rota 33 e ver a cena de Gold / Crystal / Silver (após a Sprout Tower). Essa cena encerra o evento da tempestade para sempre: os pacientes vão embora e todas as recompensas não concluídas se perdem.
 
-**How it works:**
-1. Talk to **Nurse Joy** (standing in front of the counter, among the patients). She's overwhelmed by storm patients. You must talk to her before the patients will accept items.
-2. **Cubone** (west side of the room): its skull is cracked. If you carry **Moomoo Milk**, give it some → its owner gives you a **PP Max**. Crystal then heals the Tyrogue.
-3. **Bonsly** (bottom-right, just right of the entrance): it has a crack in its body. If you carry a **Hard Stone**, use it to patch Bonsly → its owner gives you a **PP Max**. Gold then fixes the Burmy.
-4. **Igglybuff (outside):** its Trainer asks you to fetch Nurse Joy. Tell Joy about it (talk to her). When both Cubone and Bonsly are treated, she treats the last patients and then comes out with you. She heals Igglybuff with Sacred Ash, and the grateful Trainer gives you a **Life Orb**.
+**Como funciona:**
+1. Fale com a **Enfermeira Joy** (em frente ao balcão, entre os pacientes). Ela está sobrecarregada com os pacientes da tempestade. Você precisa falar com ela antes de os pacientes aceitarem itens.
+2. **Cubone** (lado oeste da sala): o crânio dele está rachado. Se você tiver **Moomoo Milk**, dê um pouco a ele → o dono dá a você um **PP Max**. Crystal então cura o Tyrogue.
+3. **Bonsly** (canto inferior direito, logo à direita da entrada): ele está com uma rachadura no corpo. Se você tiver uma **Hard Stone**, use-a para remendar o Bonsly → o dono dá a você um **PP Max**. Gold então cuida do Burmy.
+4. **Igglybuff (lá fora):** o Treinador dele pede para você buscar a Enfermeira Joy. Avise a Joy (fale com ela). Quando tanto Cubone quanto Bonsly tiverem sido tratados, ela atende os últimos pacientes e vai lá fora com você. Ela cura o Igglybuff com Sacred Ash, e o Treinador agradecido dá uma **Life Orb**.
 
-**Reward:** 2 × **PP Max**, **Life Orb**.
+**Recompensa:** 2 × **PP Max**, **Life Orb**.
 
-**Notes:**
-- The Moomoo Milk and the Hard Stone are only checked, never taken. Moomoo Milk before you get here: an old man on Route 8, a few steps south-east of the door of the Saffron City gatehouse, sells it for $2,500 at any time, and Fern's Chatot quest on Two Island gives 2 ([Two Island: Fern's "sick" Chatot](06-sevii-islands-indigo.md#two-island-ferns-sick-chatot-chatot-needed)). MooMoo Farm's stall stays closed until much later. Hard Stone is sold in Pewter City and Union Cave, or comes from [Pewter's Sitrus Berry quest](01-pallet-to-pewter.md#pewter-city-sitrus-berries--hard-stone--tm69).
-- If you haven't finished by the Route 33 scene, the Igglybuff Trainer later thanks Nurse Joy instead of you. There's no Life Orb.
+**Notas:**
+- O Moomoo Milk e a Hard Stone são apenas checados, nunca consumidos. Onde conseguir Moomoo Milk antes de chegar aqui: um senhor na Rota 8, alguns passos a sudeste da porta do portão de Saffron City, vende por $2.500 a qualquer hora, e a missão do Chatot da Fern em Two Island dá 2 ([Two Island: o Chatot "doente" da Fern](06-sevii-islands-indigo.md#two-island-o-chatot-doente-da-fern-precisa-de-chatot)). A barraca da Fazenda MooMoo fica fechada até muito mais tarde. Hard Stone é vendida em Pewter City e na Union Cave, ou vem da [missão das Sitrus Berries de Pewter](01-pallet-to-pewter.md#pewter-city-sitrus-berries--hard-stone--tm69).
+- Se você não tiver terminado até a cena da Rota 33, o Treinador do Igglybuff agradece à Enfermeira Joy em vez de agradecer a você. Não há Life Orb.
 
-*Source:* script file 233 (Joy script 2, L1028–L1998; Cubone L1278/L2006/L2555; Bonsly L1322/L2160/L2855; auto-trip L3344; flags 1982–1984, var 0x40a6: 2 = told by the Trainer, 3 = Joy told, 4 = done), file 232 (script 21, Igglybuff Trainer), file 188 (Route 8, script 13: Moomoo Milk $2,500, object 17 at ≈1360,243, no hide flag), file 236 (Route 33 L6541–L6584: sets flag 117 to hide the patients, clears 1982–1984, sets var 0x40a6 = 5 unless it's 4). Positions: Pokémon Center door ≈468,418; Igglybuff Trainer ≈459,401; inside, Cubone ≈4,15, Bonsly ≈10,19.
+*Fonte:* arquivo de script 233 (Joy script 2, L1028–L1998; Cubone L1278/L2006/L2555; Bonsly L1322/L2160/L2855; ida automática L3344; flags 1982–1984, var 0x40a6: 2 = avisado pelo Treinador, 3 = Joy avisada, 4 = concluído), arquivo 232 (script 21, Treinador do Igglybuff), arquivo 188 (Rota 8, script 13: Moomoo Milk $2.500, objeto 17 em ≈1360,243, sem flag de ocultação), arquivo 236 (Rota 33 L6541–L6584: define flag 117 para ocultar os pacientes, limpa 1982–1984, define var 0x40a6 = 5 a menos que seja 4). Posições: porta do Centro Pokémon ≈468,418; Treinador do Igglybuff ≈459,401; lá dentro, Cubone ≈4,15, Bonsly ≈10,19.
 
-## Route 32: the Quagsire's revenge (only if you took the Wooper's Poké Ball by force)
+## Rota 32: a vingança do Quagsire (apenas se você pegou a Poké Ball do Wooper à força)
 <!-- quest: kind=side; id=q-0223 -->
 
-**Continues [Cherrygrove City: the Wooper and the lost Poké Ball](07-league-to-cherrygrove.md#cherrygrove-city-the-wooper-and-the-lost-poké-ball--focus-band).**
+**Continua [Cherrygrove City: o Wooper e a Poké Ball perdida](07-league-to-cherrygrove.md#cherrygrove-city-o-wooper-e-a-poké-ball-perdida--focus-band).**
 
-**Where:** Route 32, the riverbank just east of the Hoppip owner, where a local woman stands.
+**Onde:** Rota 32, a margem do rio logo a leste da dona dos Hoppip, onde uma moradora fica parada.
 
-**Who gets it / when:** only if you took the ball back **by force** in Cherrygrove. It triggers after the Ruins of Alph chapter (when you bring Molly back to the Research Center).
+**Quem recebe / quando:** apenas se você pegou a bola de volta **à força** em Cherrygrove. É disparado após o capítulo das Ruins of Alph (quando você traz Molly de volta ao Centro de Pesquisa).
 
-**How it works:**
-1. Walk along that stretch of bank: a Quagsire lunges at you → wild **Quagsire, Lv. 50** (beat or catch it; losing whites you out and the ambush repeats).
-2. The woman asks what you did. "I didn't do anything..." or "I grabbed their Poké Ball". The answer only changes her comment.
-3. Either way the Quagsire got its revenge: **10 Ultra Balls, 10 Great Balls and 10 Poké Balls** are removed from your Bag.
+**Como funciona:**
+1. Caminhe por esse trecho da margem: um Quagsire avança contra você → **Quagsire selvagem, Nv. 50** (derrote ou capture; perder faz você desmaiar e a emboscada se repete).
+2. A mulher pergunta o que você fez. "Eu não fiz nada..." ou "Eu peguei a Poké Ball deles". A resposta só muda o comentário dela.
+3. De qualquer jeito, o Quagsire teve sua vingança: **10 Ultra Balls, 10 Great Balls e 10 Poké Balls** são removidas da sua Mochila.
 
-**Reward:** none. It's the price of the Focus Band.
+**Recompensa:** nenhuma. É o preço da Focus Band.
 
-**Notes:** each type is removed only if you have at least 10 of it; with 9 or fewer of a type, none of that type is taken. Bank or spend your Balls first if you want to keep them. It happens once.
+**Notas:** cada tipo só é removido se você tiver pelo menos 10 dele; com 9 ou menos de um tipo, nenhuma daquele tipo é levada. Guarde ou gaste suas Balls antes se quiser mantê-las. Acontece uma vez.
 
-*Source:* script file 232 (coord trigger script 23, fires while var 0x40a7 = 2; L11838–L13681: WildBattle 195 Lv. 50, TakeItem 2/3/4 ×10, then var 0x40a7 = 1), file 51 L4297–L4308 (sets 0x40a7 = 2 if flag 1974 is set). TakeItem with fewer than requested removes nothing (Bag_TakeItem 0x02076AA4 returns 0 when the slot quantity is too low). Trigger strip ≈468–470,387; woman ≈470,385.
+*Fonte:* arquivo de script 232 (gatilho de coord script 23, dispara enquanto var 0x40a7 = 2; L11838–L13681: WildBattle 195 Nv. 50, TakeItem 2/3/4 ×10, depois var 0x40a7 = 1), arquivo 51 L4297–L4308 (define 0x40a7 = 2 se flag 1974 estiver definida). TakeItem com menos do que o solicitado não remove nada (Bag_TakeItem 0x02076AA4 retorna 0 quando a quantidade no slot é baixa demais). Faixa do gatilho ≈468–470,387; mulher ≈470,385.
 
-## Ruins of Alph: blocked grass — how to reach Silver and the Kabuto chamber
+## Ruins of Alph: grama bloqueada — como chegar ao Silver e à câmara de Kabuto
 <!-- quest: kind=main; id=q-0224 -->
 
-**Can't get past the grass to reach Silver?** That green patch is solid scenery. Go south around the large ruin, then north along its eastern side and west toward the Kabuto chamber door. Follow the [four-step route with screenshots](08-ruins-of-alph-silver.md).
+**Não consegue passar pela grama para chegar ao Silver?** Aquele trecho verde é cenário sólido. Contorne a ruína grande pelo sul, depois siga para o norte pelo lado leste dela e vire para oeste até a porta da câmara de Kabuto. Siga o [trajeto em quatro passos com capturas de tela](08-ruins-of-alph-silver.md).
 
-If Silver isn't inside, speak to the Research Center assistant and ask both Gold and Crystal about Molly, as described below.
+Se Silver não estiver lá dentro, fale com o assistente do Centro de Pesquisa e pergunte tanto a Gold quanto a Crystal sobre Molly, como descrito abaixo.
 
-## Ruins of Alph: the missing Molly (story chapter; how to move it along)
+## Ruins of Alph: os passos perdidos da história da Molly (como avançar)
 <!-- quest: kind=main; id=q-0225 -->
 
-**Where:** Ruins of Alph Research Center, the Kabuto-puzzle chamber (north-east), and a dream world under the ruins.
+**Onde:** Centro de Pesquisa das Ruins of Alph, a câmara do quebra-cabeça de Kabuto (nordeste) e um mundo dos sonhos sob as ruínas.
 
-**Who gets it / when:** after the Sprout Tower story (Gold and Crystal appear at the ruins then). It's the main story, but a few steps are easy to miss:
-1. **Research Center:** talk to the assistant by the entrance. Molly, Prof. Hale's 6-year-old daughter, has vanished.
-2. **Ask Gold** (a few steps north-west of the Research Center door) **and Crystal** (south of the small building in the middle of the ruins) about Molly. Answer Yes to "Ask … about Molly?" for **both**. Only then does Silver appear in the north-east (Kabuto) chamber.
-3. **Kabuto chamber:** battle **Silver**. If the grass blocks your approach, follow the [route with screenshots](08-ruins-of-alph-silver.md). The Unown drop everyone into a dead end (chamber layout: [Ruins of Alph: the four stone panels and the chamber walls](13-dungeons-and-common.md#ruins-of-alph-the-four-stone-panels-and-the-chamber-walls-continues-cherrygrove-city-to-azalea-towns-ruins-of-alph-entries)).
-4. **"Right, Idol?"** Escape Rope, Dig and Fly all fail. Keep choosing until the new option **"I don't know either"** appears, and pick it. Molly and Entei appear → battle **Entei**. Then **touch the statue** on the right (Yes).
-5. **Dream world:** Molly's clone battles you. Then help your three friends, each in a **Multi Battle**: Silver (north), Gold (middle), Crystal (south). The staircase to the sky stays shut ("Let's wait until everyone's here") until all three are won.
-6. Climb the steps: Entei attacks. Your party is fully healed once, then you fight **two Double Battles** in a row, both against **Entei's team**, sent out two at a time. Molly agrees to leave.
-7. Back at the Research Center you get the **Unown Report**.
+**Quem recebe / quando:** após a história da Sprout Tower (Gold e Crystal aparecem nas ruínas então). É a história principal, mas alguns passos são fáceis de deixar passar:
+1. **Centro de Pesquisa:** fale com o assistente perto da entrada. Molly, a filha de 6 anos do Prof. Hale, desapareceu.
+2. **Pergunte a Gold** (alguns passos a noroeste da porta do Centro de Pesquisa) **e a Crystal** (ao sul do prédio pequeno no meio das ruínas) sobre Molly. Responda Sim para "Perguntar a … sobre Molly?" para **ambos**. Só então Silver aparece na câmara nordeste (Kabuto).
+3. **Câmara de Kabuto:** enfrente **Silver**. Se a grama bloquear seu caminho, siga o [trajeto com capturas de tela](08-ruins-of-alph-silver.md). Os Unown derrubam todo mundo em um beco sem saída (layout da câmara: [Ruins of Alph: os quatro painéis de pedra e as paredes das câmaras](13-dungeons-and-common.md#ruins-of-alph-os-quatro-painéis-de-pedra-e-as-paredes-das-câmaras-continua-os-tópicos-das-ruins-of-alph-de-cherrygrove-city-a-azalea-town)).
+4. **"Certo, Ídolo?"** Escape Rope, Dig e Fly falham todos. Continue escolhendo até aparecer a nova opção **"Eu também não sei"**, e escolha-a. Molly e Entei aparecem → batalhe contra **Entei**. Depois **toque a estátua** à direita (Sim).
+5. **Mundo dos sonhos:** o clone de Molly batalha contra você. Depois ajude seus três amigos, cada um em uma **Batalha Múltipla**: Silver (norte), Gold (meio), Crystal (sul). A escadaria para o céu fica fechada ("Vamos esperar até todo mundo estar aqui") até as três serem vencidas.
+6. Suba os degraus: Entei ataca. Sua equipe é curada totalmente uma vez, depois você luta **duas Batalhas em Duplas** seguidas, ambas contra o **time de Entei**, mandado de dois em dois. Molly concorda em ir embora.
+7. De volta ao Centro de Pesquisa, você ganha o **Unown Report**.
 
-**Reward:** Unown Report. The Route 32 railway crew (north-east of the route) leaves afterwards.
+**Recompensa:** Unown Report. A equipe ferroviária da Rota 32 (nordeste da rota) vai embora depois disso.
 
-**Notes:** every battle here whites you out if you lose; you repeat it. If you lose the Unown Report, the assistant gives you another.
+**Notas:** toda batalha aqui faz você desmaiar se perder; basta repeti-la. Se você perder o Unown Report, o assistente dá outro.
 
-*Source:* script files 38 (L493, L445), 37 (L963–L1127, flags 1980/1981 → clears 1913), 39 (script 6, Silver), 49 (script 6, L1002–L4345; the menu at L2989 adds option 47 only after a first wrong pick), 50 (scripts 1, 2, 6, 7, 19; coord at 15,49 → L3272), 51 (script 2 to L4324; var 0x40ab 2 → 7, flag 1904; Entei battles `TrainerBattle 671 671` at L818 and L2623). Positions: Gold ≈438,280; Crystal ≈431,292.
+*Fonte:* arquivos de script 38 (L493, L445), 37 (L963–L1127, flags 1980/1981 → limpa 1913), 39 (script 6, Silver), 49 (script 6, L1002–L4345; o menu em L2989 adiciona a opção 47 apenas após uma primeira escolha errada), 50 (scripts 1, 2, 6, 7, 19; coord em 15,49 → L3272), 51 (script 2 até L4324; var 0x40ab 2 → 7, flag 1904; batalhas do Entei `TrainerBattle 671 671` em L818 e L2623). Posições: Gold ≈438,280; Crystal ≈431,292.
 
-## Ruins of Alph: the girl who saw her own face (→ Rock Incense)
+## Ruins of Alph: a garota que viu o próprio rosto (→ Rock Incense)
 <!-- quest: kind=side; id=q-0226 -->
 
-**Where:** Ruins of Alph, outside, west side: a few steps north-west of the small building in the middle of the ruins.
+**Onde:** Ruins of Alph, do lado de fora, lado oeste: alguns passos a noroeste do prédio pequeno no meio das ruínas.
 
-**How it works:**
-1. Talk to her: she scraped her knee. "Do you have a Potion I could borrow?" → **Yes** with a **Potion** in your Bag. She takes it, thanks you, and asks you to find out why her face appeared on a statue underground. (No: "You don't...?". Yes without a Potion: "Liar. You don't even have a Potion." Either way, talk to her again when you have one.)
-2. Go to the **Underground Hall** (enter the small building in the middle of the ruins and go down). Examine the **fourth statue from the left in the top row**: "{your name}'s face slowly appeared on the statue! Touch it?" → Yes → wild **Bronzor, Lv. 25** (beat it, catch it or run away). Before step 1 the statue is just "a replica of an ancient Pokémon."
-3. Go back and tell her.
+**Como funciona:**
+1. Fale com ela: ela ralou o joelho. "Você tem uma Potion que possa me emprestar?" → **Sim** com uma **Potion** na Mochila. Ela pega, agradece e pede para você descobrir por que o rosto dela apareceu em uma estátua no subsolo. (Não: "Você não tem...?". Sim sem Potion: "Mentiroso. Você nem tem uma Potion." De qualquer forma, fale com ela de novo quando tiver uma.)
+2. Vá ao **Salão Subterrâneo** (entre no prédio pequeno no meio das ruínas e desça). Examine a **quarta estátua da esquerda para a direita na fileira de cima**: "O rosto de {seu nome} apareceu lentamente na estátua! Tocá-la?" → Sim → **Bronzor selvagem, Nv. 25** (derrote, capture ou fuja). Antes do passo 1 a estátua é apenas "uma réplica de um Pokémon antigo".
+3. Volte e conte a ela.
 
-**Reward:** **Rock Incense** (one time). The quest costs one Potion.
+**Recompensa:** **Rock Incense** (uma vez). A missão custa uma Potion.
 
-**Notes:** losing to Bronzor whites you out and you can try again. Tested in an emulator (Chinese ROM and English build): without a Potion she calls you a liar; with one, the Potion is taken, the statue starts the Bronzor battle (running away also counts), and she then gives the Rock Incense.
+**Notas:** perder para Bronzor faz você desmaiar e você pode tentar de novo. Testado em emulador (ROM chinesa e build em inglês): sem Potion ela chama você de mentiroso; com uma, a Potion é pega, a estátua inicia a batalha contra Bronzor (fugir também conta), e ela então entrega o Rock Incense.
 
-*Source:* script file 37 (script 19, L616–L690: var 0x4079 0–2 → L1271 request, Yes → L1859 `HasItem 17` → L3312 `TakeItem 17`, sets 0x4079 = 3 at @3364; 3 → L1308; 4 → L1319, Rock Incense (item 315), sets 5), file 42 (script 12, L236 needs 0x4079 = 3; L273–L382: WildBattle 436 Lv. 25, sets 0x4079 = 4 unless you lose). Before Johto only Kanto story scenes write 0x4079, all with 0–2 (file 739 @965, file 212 @3120, file 115 @5535); the other writes of 3 (file 840 @3184/@3314) are in Elm's lab script 15, which never runs. Girl: object 1, no hide flag. Emulator (one-off run, `work/build/harness/guide-review-20261006/ch08/`, both ROMs; 0x4079 = 2 at the start): no Potion → 70#50, #52; with Potions → #50, #53, #54, one Potion taken, 0x4079 = 3; statue → wild Bronzor, fled, 0x4079 = 4; girl → #55–#57, Rock Incense, 0x4079 = 5. Positions: girl ≈425,279; statue 15,6 in the Underground Hall.
+*Fonte:* arquivo de script 37 (script 19, L616–L690: var 0x4079 0–2 → L1271 pedido, Sim → L1859 `HasItem 17` → L3312 `TakeItem 17`, define 0x4079 = 3 em @3364; 3 → L1308; 4 → L1319, Rock Incense (item 315), define 5), arquivo 42 (script 12, L236 exige 0x4079 = 3; L273–L382: WildBattle 436 Nv. 25, define 0x4079 = 4 a menos que você perca). Antes de Johto apenas cenas da história de Kanto escrevem 0x4079, todas com 0–2 (arquivo 739 @965, arquivo 212 @3120, arquivo 115 @5535); as outras escritas de 3 (arquivo 840 @3184/@3314) estão no script 15 do laboratório do Elm, que nunca roda. Garota: objeto 1, sem flag de ocultação. Emulador (execução pontual, `work/build/harness/guide-review-20261006/ch08/`, ambas as ROMs; 0x4079 = 2 no início): sem Potion → 70#50, #52; com Potions → #50, #53, #54, uma Potion pega, 0x4079 = 3; estátua → Bronzor selvagem, fugiu, 0x4079 = 4; garota → #55–#57, Rock Incense, 0x4079 = 5. Posições: garota ≈425,279; estátua 15,6 no Salão Subterrâneo.
 
-## Ruins of Alph: small extras
+## Ruins of Alph: pequenos extras
 <!-- quest: kind=side; id=q-0227 -->
 
-- **Infernape's owner** (just south-west of the Route 36 gatehouse door, at the north edge of the ruins): "Wanna see?" → Yes → pick a Single or Double Battle. The first win gets a **Power Bracer**. You can battle again, with no further reward.
-- **Ancient Power tutor** (south-east corner, a man with a Yanmega): teaches **Ancient Power** for **1 Rare Bone** each time (93 species; see the [tutor table](/tutors/)).
-- **Prof. Hale's legend hints** (Research Center): once Prof. Hale is rescued from the Team Rocket HQ (Mahogany) and back with Molly, talk to him. His menu gives hints on the legendary birds, the beasts, the Regis ("take a Wailord and a Relicanth to Rock Tunnel"), the lake trio (Lake of Rage, the storm pauses on Wednesdays), Mewtwo, Mew, Ho-Oh, Lugia, Groudon (Mt. Moon's lava pool), Kyogre (Seafoam), Rayquaza (Sky Pillar Peak, Jade Orb), Dialga (Ice Path), Palkia (Mt. Mortar), Giratina, Regigigas, Arceus (Azure Flute), Shaymin and Celebi (Ilex Forest), Deoxys (Six Island), Jirachi, Heatran (Union Cave's lava pool, "a seething-hot stone"), Darkrai and Cresselia (Route 39), Manaphy and Phione (Alto Mare). After the final Hall of Fame he takes Molly to Ecruteak's Burned Tower (the Research Center tells you where he is). This guide only lists the hints; follow each one in its own chapter.
-- **Entei in the dream world (post-game, Lv. 90, one chance):** after you've met Prof. Hale and Molly at the Burned Tower, Entei waits again in the dead-end chamber where you fought it during the story, on the west side of the room. "Battle Entei?" → Yes → wild **Entei, Lv. 90**. Beat it, catch it or run away, and it disappears for good. Tested in an emulator (Lv. 90; gone after running away). How to get back in: the back wall of the Kabuto chamber → the hall → touch the statue → walk west to the foot of the steps, which takes you to Entei's room (from the map data; this route wasn't walked in game).
-- **Return to the temple of Arceus (post-game):** after the final Hall of Fame, if you hold the **Azure Flute**, stand in the middle of that same dream hall and play it to warp to the temple (Sinjoh Ruins). In practice you probably can't get the flute back after the story ([Ritual Shrine: borrowing the Azure Flute](06-sevii-islands-indigo.md#ritual-shrine-borrowing-the-azure-flute-post-game-probably-unobtainable)). The story visit is in [Ruins of Alph: Giovanni catches Arceus](#ruins-of-alph-giovanni-catches-arceus-league-hq-lead).
+- **Dono do Infernape** (logo a sudoeste da porta do portão da Rota 36, na ponta norte das ruínas): "Quer ver?" → Sim → escolha Batalha Simples ou em Duplas. A primeira vitória dá um **Power Bracer**. Você pode batalhar novamente, sem outra recompensa.
+- **Tutor de Ancient Power** (canto sudeste, um homem com um Yanmega): ensina **Ancient Power** por **1 Rare Bone** cada vez (93 espécies; veja a [tabela de tutores](/tutors/)).
+- **Dicas de lendários do Prof. Hale** (Centro de Pesquisa): depois que o Prof. Hale for resgatado do QG da Equipe Rocket (Mahogany) e voltar com Molly, fale com ele. O menu dele dá dicas sobre as aves lendárias, as feras, os Regis ("leve um Wailord e um Relicanth ao Rock Tunnel"), o trio do lago (Lake of Rage, a tempestade dá uma pausa às quartas-feiras), Mewtwo, Mew, Ho-Oh, Lugia, Groudon (poça de lava de Mt. Moon), Kyogre (Seafoam), Rayquaza (Sky Pillar Peak, Jade Orb), Dialga (Ice Path), Palkia (Mt. Mortar), Giratina, Regigigas, Arceus (Azure Flute), Shaymin e Celebi (Ilex Forest), Deoxys (Six Island), Jirachi, Heatran (poça de lava da Union Cave, "uma pedra fervendo"), Darkrai e Cresselia (Rota 39), Manaphy e Phione (Alto Mare). Após o Hall da Fama final ele leva Molly à Burned Tower de Ecruteak (o Centro de Pesquisa diz onde ele está). Este guia apenas lista as dicas; siga cada uma em seu próprio capítulo.
+- **Entei no mundo dos sonhos (pós-jogo, Nv. 90, chance única):** depois de encontrar o Prof. Hale e Molly na Burned Tower, Entei espera novamente na câmara sem saída onde você o enfrentou durante a história, no lado oeste da sala. "Batalhar contra Entei?" → Sim → **Entei selvagem, Nv. 90**. Derrote, capture ou fuja, e ele desaparece para sempre. Testado em emulador (Nv. 90; sumiu após fugir). Como entrar de novo: a parede do fundo da câmara de Kabuto → o salão → toque a estátua → caminhe para oeste até a base dos degraus, que leva você à sala do Entei (pelos dados do mapa; essa rota não foi percorrida em jogo).
+- **Retorno ao templo de Arceus (pós-jogo):** após o Hall da Fama final, se você estiver com a **Azure Flute**, fique no meio daquele mesmo salão dos sonhos e toque-a para se teleportar ao templo (Sinjoh Ruins). Na prática provavelmente não dá para pegar a flauta de volta após a história ([Ritual Shrine: pegando a Azure Flute emprestada](06-sevii-islands-indigo.md#ritual-shrine-pegando-a-azure-flute-emprestada-pós-jogo-provavelmente-inatingível)). A visita da história está em [Ruins of Alph: Giovanni captura Arceus](#ruins-of-alph-giovanni-captura-arceus-pista-do-qg-da-liga).
 
-*Source:* Infernape's owner: file 37 L1185–L3299, flag 2114 (≈425,266). Ancient Power tutor ≈446,317. Prof. Hale: file 38 script 8 and the menus from L529. Entei: file 51 script 8, L2706, flag 2318 cleared by file 23 L6941; Entei stands at ≈18,33 in the Northwest Entrance Second room; route through files 39, 49 script 7, 50 script 3. Azure Flute: file 49 script 9, flag 2261 (final Hall of Fame entry).
+*Fonte:* dono do Infernape: arquivo 37 L1185–L3299, flag 2114 (≈425,266). Tutor de Ancient Power ≈446,317. Prof. Hale: arquivo 38 script 8 e os menus a partir de L529. Entei: arquivo 51 script 8, L2706, flag 2318 limpa por arquivo 23 L6941; Entei fica em ≈18,33 na segunda sala da Entrada Noroeste; rota pelos arquivos 39, 49 script 7, 50 script 3. Azure Flute: arquivo 49 script 9, flag 2261 (entrada final no Hall da Fama).
 
-## Ruins of Alph: Giovanni catches Arceus (League HQ lead)
+## Ruins of Alph: Giovanni captura Arceus (pista do QG da Liga)
 <!-- quest: kind=main; id=q-0228 -->
 
-**Continues [Ritual Shrine (Seven Island): Giovanni takes the Azure Flute](06-sevii-islands-indigo.md#ritual-shrine-seven-island-giovanni-takes-the-azure-flute).**
+**Continua [Ritual Shrine (Seven Island): Giovanni pega a Azure Flute](06-sevii-islands-indigo.md#ritual-shrine-seven-island-giovanni-pega-a-azure-flute).**
 
-**Where:** the Ruins of Alph hall behind the chamber walls (the dead end where you met Molly and Entei in the Ruins of Alph chapter), then the temple of Arceus.
+**Onde:** o salão das Ruins of Alph atrás das paredes das câmaras (o beco sem saída onde você encontrou Molly e Entei no capítulo das Ruins of Alph), depois o templo de Arceus.
 
-**Who gets it / when:** right after Team Rocket takes the Azure Flute at the Ritual Shrine on Seven Island. The shrine keeper sends you after them to the Ruins of Alph.
+**Quem recebe / quando:** logo após a Equipe Rocket pegar a Azure Flute no Ritual Shrine em Seven Island. A guardiã do santuário envia você atrás deles nas Ruins of Alph.
 
-**How it works:**
-1. Get into the hall. The Kabuto chamber's back wall closed again at the end of the Ruins of Alph chapter, so reopen the back wall of any of the four chambers ([the chamber walls](13-dungeons-and-common.md#ruins-of-alph-the-four-stone-panels-and-the-chamber-walls-continues-cherrygrove-city-to-azalea-towns-ruins-of-alph-entries)).
-2. Walk to the end of the hall with the stone replica statues, west of the temple door. Giovanni, Cyrus, Charon and Archer are waiting there. Giovanni plays the Azure Flute and everyone is taken to the temple of Arceus (the Sinjoh Ruins).
-3. Three battles follow, with **no healing in between**:
-   - **Executive Cyrus**: Murkrow, Weavile, Gyarados, Crobat, Weezing, Aggron (Lv. 89–90).
-   - Giovanni catches **Regigigas**, which was hiding in the temple. Then **Executive Charon**: Dragonite, Feraligatr, Dusclops, Magnezone, Cloyster, Coalossal (Lv. 87–88).
-   - Giovanni calls out Dialga, Palkia and Giratina. Then **Executive Archer**: a **Double Battle** against his team, sent out two at a time (Ho-Oh Lv. 95, Torkoal, Houndoom, Electrode, Shiftry, Muk, Lv. 91–92). His Torkoal brings harsh sunlight.
-4. Arceus appears. It refuses Giovanni's ball, and it pushes you away too, because you don't have the Azure Flute. Giovanni fights it with Beedrill, Nidoking and Rhydon (you only watch), catches it with a replica Master Ball and leaves with Palkia.
-5. Walk out of the temple at the bottom to get back to the hall.
+**Como funciona:**
+1. Entre no salão. A parede do fundo da câmara de Kabuto fechou novamente ao fim do capítulo das Ruins of Alph, então reabra a parede do fundo de qualquer uma das quatro câmaras ([as paredes das câmaras](13-dungeons-and-common.md#ruins-of-alph-os-quatro-painéis-de-pedra-e-as-paredes-das-câmaras-continua-os-tópicos-das-ruins-of-alph-de-cherrygrove-city-a-azalea-town)).
+2. Caminhe até o fim do salão com as estátuas réplicas de pedra, a oeste da porta do templo. Giovanni, Cyrus, Charon e Archer estão esperando lá. Giovanni toca a Azure Flute e todo mundo é levado ao templo de Arceus (as Sinjoh Ruins).
+3. Três batalhas acontecem em sequência, **sem cura entre elas**:
+   - **Executivo Cyrus**: Murkrow, Weavile, Gyarados, Crobat, Weezing, Aggron (Nv. 89–90).
+   - Giovanni captura **Regigigas**, que estava escondido no templo. Depois **Executivo Charon**: Dragonite, Feraligatr, Dusclops, Magnezone, Cloyster, Coalossal (Nv. 87–88).
+   - Giovanni chama Dialga, Palkia e Giratina. Depois **Executivo Archer**: uma **Batalha em Duplas** contra o time dele, mandado de dois em dois (Ho-Oh Nv. 95, Torkoal, Houndoom, Electrode, Shiftry, Muk, Nv. 91–92). O Torkoal dele traz luz solar forte.
+4. Arceus aparece. Ele recusa a bola de Giovanni e empurra você também, porque você não tem a Azure Flute. Giovanni luta contra ele usando Beedrill, Nidoking e Rhydon (você apenas assiste), o captura com uma réplica de Master Ball e parte com Palkia.
+5. Saia do templo pela parte de baixo para voltar ao salão.
 
-**Reward:** none. Go back and report to President Goodshow at League HQ ([League HQ: the Trainer Affairs Department's investigations](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)).
+**Recompensa:** nenhuma. Volte e reporte ao Presidente Goodshow no QG da Liga ([Quartel-General da Liga: as investigações do Departamento de Assuntos de Treinadores](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)).
 
-**Notes:** losing any of the three battles whites you out, and the scene starts again when you walk back to the statues. After your final Hall of Fame entry, Regigigas and Arceus can be caught in the temple ([Sinjoh Ruins (temple of Arceus): Regigigas and Arceus](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-temple-of-arceus-regigigas-and-arceus-after-the-final-hall-of-fame)).
+**Notas:** perder qualquer uma das três batalhas faz você desmaiar, e a cena recomeça quando você volta até as estátuas. Após sua entrada final no Hall da Fama, Regigigas e Arceus podem ser capturados no templo ([Sinjoh Ruins (templo de Arceus): Regigigas e Arceus](12-lake-of-rage-to-sinjoh.md#sinjoh-ruins-templo-de-arceus-regigigas-e-arceus-após-o-hall-da-fama-final)).
 
-*Source:* script file 49 (coord script 8 on var 0x40b7 = 2, triggers at x 5 / z 67–70 and x 2–5 / z 70 in map 324; L516–L5268; `TrainerBattle` 730 L1836, 675 L2119, 999+999 L2492; no heal command; Regigigas ball L1994, Arceus replica Master Ball L4951; sets 0x40b7 = 3 at L5260; Team Rocket objects hidden by flag 2304, cleared by file 942 L1870), file 942 L1874 (sets 0x40b7 = 2), map 522 exit warp (16,30) → map 324 warp 1, file 31 L3316 (report sets 0x40b7 = 4). Teams from site/src/data/trainers.json ids 730, 675, 999.
+*Fonte:* arquivo de script 49 (script de coord 8 em var 0x40b7 = 2, dispara em x 5 / z 67–70 e x 2–5 / z 70 no mapa 324; L516–L5268; `TrainerBattle` 730 L1836, 675 L2119, 999+999 L2492; sem comando de cura; bola do Regigigas L1994, réplica da Master Ball do Arceus L4951; define 0x40b7 = 3 em L5260; objetos da Equipe Rocket ocultados pela flag 2304, limpa por arquivo 942 L1870), arquivo 942 L1874 (define 0x40b7 = 2), mapa 522 warp de saída (16,30) → mapa 324 warp 1, arquivo 31 L3316 (relatório define 0x40b7 = 4). Times vindos de site/src/data/trainers.json ids 730, 675, 999.
 
-## Route 32: small extras
+## Rota 32: pequenos extras
 <!-- quest: kind=side; id=q-0229 -->
 
-- **Wandering seller** (the very north end, a few steps east of the Ruins of Alph gatehouse door): sells a **Skull Fossil** or an **Armor Fossil** for **$8,000** each, as often as you like. He stands north of the railway crew, so you can reach him from the start.
-- **Quick Powder** item on Route 32 (north half, a few steps west of the Hoppip tree): one Quick Powder. Once picked up it doesn't come back.
-- **The Friday weekday sibling** (Fridays only, north part, west side, across from the fire-breather): gives a **Poison Barb**. If you've met all seven siblings she gives your lead Pokémon a ribbon instead.
+- **Vendedor ambulante** (bem na ponta norte, alguns passos a leste da porta do portão das Ruins of Alph): vende um **Skull Fossil** ou um **Armor Fossil** por **$8.000** cada, quantas vezes você quiser. Ele fica ao norte da equipe ferroviária, então dá para alcançá-lo desde o início.
+- **Quick Powder** na Rota 32 (metade norte, alguns passos a oeste da árvore do Hoppip): uma Quick Powder. Depois de pega, não volta mais.
+- **O irmão de sexta-feira** (apenas às sextas-feiras, parte norte, lado oeste, em frente ao cospe-fogo): dá uma **Poison Barb**. Se você já tiver encontrado todos os sete irmãos, ela dá uma fita ao seu Pokémon líder em vez disso.
 
-*Source:* seller: file 232 script 1 (≈459,291). Quick Powder: file 232 script 4 (≈456,337); the script's HidePerson sets the item's hide flag 1314 for good. The only clear is Brock's Boulder Badge scene in Pewter Gym (file 750 @655), long before. Friday sibling: file 232 script 6 (≈458,308).
+*Fonte:* vendedor: arquivo 232 script 1 (≈459,291). Quick Powder: arquivo 232 script 4 (≈456,337); o HidePerson do script define a flag de ocultação 1314 do item para sempre. A única limpeza é a cena da Insígnia do Pedregulho de Brock no Ginásio de Pewter (arquivo 750 @655), muito antes. Irmão de sexta-feira: arquivo 232 script 6 (≈458,308).
 
-## Union Cave 1F: Goh and the wild Cyndaquil (before you finish the Ilex Forest story)
+## Union Cave 1F: Goh e o Cyndaquil selvagem (antes de concluir a história da Ilex Forest)
 <!-- quest: kind=side; id=q-0230; missable=yes -->
 
-**Where:** Union Cave 1F, west side. Goh ("One-Ball Man", with a Manectric) stands next to a woman who asks about "the old rhyme about Union Cave". About ten steps south of them, a Cyndaquil sits on a ledge; examine the spot just east of it (beside an item ball).
+**Onde:** Union Cave 1F, lado oeste. Goh ("One-Ball Man", com um Manectric) fica perto de uma mulher que pergunta sobre "a antiga rima sobre a Union Cave". Cerca de dez passos ao sul deles, um Cyndaquil está em uma saliência; examine o ponto logo a leste dele (ao lado de uma bola de item).
 
-**Who gets it / when:** anyone passing through Union Cave. It closes for good when you finish the Ilex Forest bug-catching story: that scene removes Goh and the Cyndaquil.
+**Quem recebe / quando:** qualquer um passando pela Union Cave. Fecha para sempre quando você conclui a história da captura de insetos da Ilex Forest: essa cena remove Goh e o Cyndaquil.
 
-**How it works:**
-1. Examine the spot → "There's a Cyndaquil up there. Lure it down and catch it?" → **Yes**. Goh rushes in and claims he saw it first.
-2. Pick an answer:
+**Como funciona:**
+1. Examine o ponto → "Tem um Cyndaquil lá em cima. Atraí-lo e capturá-lo?" → **Sim**. Goh corre e afirma que o viu primeiro.
+2. Escolha uma resposta:
 
-| Answer | What happens |
+| Resposta | O que acontece |
 |---|---|
-| **"I saw it first!"** | Battle Goh (Manectric Lv. 84, Slowbro 85, Dugtrio 84, Scizor 85, Slaking 84, Tangrowth 85). **Win:** Goh leaves. Examine the spot again → Yes → **wild Cyndaquil, Lv. 10**. Whether you catch it or knock it out, it's gone. **Lose:** you don't black out. Goh chases the Cyndaquil, gets himself trapped behind a boulder, and you get the rock choice below. |
-| **"You can have it"** | Goh chases the Cyndaquil, it tricks him, and he's trapped behind a boulder. "Help Goh move the rock?" |
+| **"Eu vi primeiro!"** | Batalhe contra Goh (Manectric Nv. 84, Slowbro 85, Dugtrio 84, Scizor 85, Slaking 84, Tangrowth 85). **Vitória:** Goh vai embora. Examine o ponto de novo → Sim → **Cyndaquil selvagem, Nv. 10**. Quer você o capture ou derrote, ele some. **Derrota:** você não desmaia. Goh persegue o Cyndaquil, fica preso atrás de uma rocha, e você recebe a escolha da rocha abaixo. |
+| **"Pode ficar com ele"** | Goh persegue o Cyndaquil, ele o engana, e Goh fica preso atrás de uma rocha. "Ajudar Goh a mover a pedra?" |
 
-3. The rock choice (after "You can have it"):
-   - **Yes:** you push the rock, and Goh catches the Cyndaquil. No Cyndaquil for you.
-   - **No:** Goh stays trapped. Examine the ledge again → **wild Cyndaquil, Lv. 10** is yours to catch. Later, walking past the boulder (a few steps south-east of the ledge) brings Goh back: if you already took the Cyndaquil he battles you and leaves. If not, you're asked "Let Goh go catch Cyndaquil?": **Yes** means he takes it, **No** means you battle him.
+3. A escolha da rocha (após "Pode ficar com ele"):
+   - **Sim:** você empurra a pedra, e Goh captura o Cyndaquil. Nada de Cyndaquil para você.
+   - **Não:** Goh continua preso. Examine a saliência de novo → o **Cyndaquil selvagem, Nv. 10** é seu para capturar. Depois, passar pela pedra (alguns passos a sudeste da saliência) traz Goh de volta: se você já pegou o Cyndaquil ele batalha contra você e vai embora. Se não, perguntam "Deixar Goh ir capturar Cyndaquil?": **Sim** significa que ele leva, **Não** significa que você batalha contra ele.
 
-**Reward:** a Lv. 10 Cyndaquil (your only reward; Goh gives nothing).
+**Recompensa:** um Cyndaquil Nv. 10 (sua única recompensa; Goh não dá nada).
 
-**Notes:** the best route is "You can have it" → **No** (you don't have to beat a Lv. 84–85 team). If you lose to Goh in the "I saw it first!" branch, the rock prompt can loop back to the start of the scene (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)), so save first.
+**Notas:** a melhor rota é "Pode ficar com ele" → **Não** (você não precisa derrotar um time Nv. 84–85). Se você perder para Goh no ramo "Eu vi primeiro!", a pergunta da pedra pode entrar em loop de volta ao começo da cena (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)), então salve antes.
 
-*Source:* script file 56 (Union Cave 1F): scripts 2 and 6, L1587–L3588, L4012; flags 1980/1981, var 0x40a8. File 92 (Ilex Forest) L10451–L10455 closes it (sets 1980, 1981). Positions: Cyndaquil ≈5,58, examine spot ≈6,58; Goh ≈7,48; boulder tile ≈10,62.
+*Fonte:* arquivo de script 56 (Union Cave 1F): scripts 2 e 6, L1587–L3588, L4012; flags 1980/1981, var 0x40a8. Arquivo 92 (Ilex Forest) L10451–L10455 fecha isso (define 1980, 1981). Posições: Cyndaquil ≈5,58, ponto de exame ≈6,58; Goh ≈7,48; tile da pedra ≈10,62.
 
-## Union Cave 1F: the Zubat boy's evolution question (one gift)
+## Union Cave 1F: a pergunta sobre evolução do garoto do Zubat (um presente)
 <!-- quest: kind=side; id=q-0231 -->
 
-**Where:** Union Cave 1F, east side: a boy with his Zubat, south-east of where you come in from Route 32.
+**Onde:** Union Cave 1F, lado leste: um garoto com seu Zubat, a sudeste de onde você entra vindo da Rota 32.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:** he asks how Zubat evolves into Crobat.
+**Como funciona:** ele pergunta como Zubat evolui para Crobat.
 
-| Answer | What happens |
+| Resposta | O que acontece |
 |---|---|
-| "Level up, then Dusk Stone" | Wrong, but if you carry a **Dusk Stone** he asks for it. Give it → **Moon Stone**. |
-| "Level up, then friendship" | Right. If you carry a **Soothe Bell** he asks for it. Give it → **Sun Stone**. |
-| "I don't know either" | Nothing. |
+| "Subir de nível, depois Dusk Stone" | Errado, mas se você estiver carregando uma **Dusk Stone** ele pede por ela. Entregue → **Moon Stone**. |
+| "Subir de nível, depois amizade" | Certo. Se você estiver carregando um **Soothe Bell** ele pede por ele. Entregue → **Sun Stone**. |
+| "Eu também não sei" | Nada. |
 
-**Reward:** a Moon Stone (for a Dusk Stone) or a Sun Stone (for a Soothe Bell). Only one trade ever: either one ends the quest.
+**Recompensa:** uma Moon Stone (por uma Dusk Stone) ou uma Sun Stone (por um Soothe Bell). Apenas uma troca na vida: qualquer uma encerra a missão.
 
-**Notes:** you can answer again until you have the right item. Refusing the hand-over costs nothing.
+**Notas:** você pode responder de novo até ter o item certo. Recusar a entrega não custa nada.
 
-*Source:* script file 56, script 3, L2396–L2458, L3827–L4702 (flags 641, 642). Position ≈41,56.
+*Fonte:* arquivo de script 56, script 3, L2396–L2458, L3827–L4702 (flags 641, 642). Posição ≈41,56.
 
-## Union Cave: Heatran in the lava pool (Tuesdays, Magma Stone)
+## Union Cave: Heatran na poça de lava (terças-feiras, Magma Stone)
 <!-- quest: kind=side; id=q-0232 -->
 
-**Where:** Union Cave B1F, the lava pool at the far south end (a pedestal in the middle of the pool). Gold hints on Route 33 that the lower level needs **Surf**.
+**Onde:** Union Cave B1F, a poça de lava na ponta sul (um pedestal no meio da poça). Gold dá a dica na Rota 33 de que o andar de baixo exige **Surf**.
 
-**Who gets it / when:** you need the **Magma Stone** from Diglett's Cave ([Diglett's Cave: the warm stone in the statue](03-vermilion-to-celadon.md#digletts-cave-the-warm-stone-in-the-statue-after-the-silver-conference)), which you can get from the Silver Conference closing ceremony on. No Hall of Fame entry is needed. The stone only reacts on a **Tuesday**.
+**Quem recebe / quando:** você precisa da **Magma Stone** da Diglett's Cave ([Diglett's Cave: a pedra quente na estátua](03-vermilion-to-celadon.md#digletts-cave-a-pedra-quente-na-estátua-após-a-conferência-prata)), que pode ser obtida a partir da cerimônia de encerramento da Conferência de Silver. Não precisa de entrada no Hall da Fama. A pedra só reage às **terças-feiras**.
 
-**Clues on the way (Union Cave):**
-- 1F, a woman on the west side (next to where Goh stood): "Have you heard the old rhyme about Union Cave?" → No → she recites a rhyme about offering "a red heart" to the "crimson lotus" in the deepest cave.
-- B1F, a man next to a ladder on the west side: answer Yes to hearing the rhyme → the method alone isn't enough, "it only works if you use it on a particular day".
-- B1F, deep in the south, a man a few steps south of the psychic healer asks what day it is. His reply to "Tuesday" calls it "the day of fire" (the hint).
+**Pistas no caminho (Union Cave):**
+- 1F, uma mulher no lado oeste (perto de onde Goh ficava): "Você já ouviu a antiga rima sobre a Union Cave?" → Não → ela recita uma rima sobre oferecer "um coração vermelho" ao "lótus carmesim" na caverna mais profunda.
+- B1F, um homem perto de uma escada no lado oeste: responda Sim sobre ter ouvido a rima → o método sozinho não basta, "só funciona se você usá-lo em um dia específico".
+- B1F, bem ao sul, um homem alguns passos ao sul da curandeira psíquica pergunta que dia é hoje. A resposta dele para "Terça-feira" a chama de "o dia do fogo" (a dica).
 
-**How it works:**
-1. A "mysterious wave of heat" on the path to the lava pool throws you back. To get past, either carry a **Cleanse Tag** (it drives the heat off every time) or pay the old woman just before it (west side) **$2,000** to lead you through (that works for one trip only).
-2. Examine the pedestal at the lava pool on a **Tuesday** with the Magma Stone → "Place the Magma Stone on the pedestal?" → **Yes**. The stone is used up and Heatran appears.
-3. "Try to catch it?" → Yes → **wild Heatran, Lv. 90**.
+**Como funciona:**
+1. Uma "onda misteriosa de calor" no caminho para a poça de lava joga você para trás. Para passar, leve uma **Cleanse Tag** (ela afasta o calor toda vez) ou pague **$2.000** à idosa logo antes dela (lado oeste) para guiar você (funciona apenas para uma ida).
+2. Examine o pedestal na poça de lava em uma **terça-feira** com a Magma Stone → "Colocar a Magma Stone no pedestal?" → **Sim**. A pedra é consumida e Heatran aparece.
+3. "Tentar capturá-lo?" → Sim → **Heatran selvagem, Nv. 90**.
 
-**Reward:** Heatran.
+**Recompensa:** Heatran.
 
-**Notes:** if you say No at step 3 or black out, Heatran stays at the pool. Examine the pedestal again (any day) to fight it. Once you catch it or knock it out it's gone, and the Magma Stone is gone too (no second Magma Stone is known: Diglett's Cave has the only one). On other days the pedestal just says "This is the center of the lava pool."
+**Notas:** se você disser Não no passo 3 ou desmaiar, Heatran permanece na poça. Examine o pedestal de novo (em qualquer dia) para enfrentá-lo. Depois que você o capturar ou derrotar ele some, e a Magma Stone também se vai (não se conhece segunda Magma Stone: a Diglett's Cave tem a única). Em outros dias o pedestal só diz "Este é o centro da poça de lava."
 
-*Source:* script file 57 (Union Cave B1F): scripts 7, 8, 9, L1354–L2280 (flag 1776, the Heatran hide flag, is set in file 851 and cleared only when you place the stone, L2226; the pedestal script 9 checks only 1776 and HasItem 458, no Hall of Fame flag); clues: file 56 script 8, file 57 scripts 4 and 5; `work/docs/items.md` lists one Magma Stone. Positions: pedestal ≈14,218; 1F rhyme woman ≈4,47; B1F men ≈6,60 and ≈7,181; heat ≈18,205; old woman ≈4,195.
+*Fonte:* arquivo de script 57 (Union Cave B1F): scripts 7, 8, 9, L1354–L2280 (flag 1776, a flag de ocultação do Heatran, é definida no arquivo 851 e limpa apenas quando você coloca a pedra, L2226; o script 9 do pedestal checa apenas 1776 e HasItem 458, nenhuma flag do Hall da Fama); pistas: arquivo 56 script 8, arquivo 57 scripts 4 e 5; `work/docs/items.md` lista uma Magma Stone. Posições: pedestal ≈14,218; mulher da rima do 1F ≈4,47; homens do B1F ≈6,60 e ≈7,181; calor ≈18,205; idosa ≈4,195.
 
-## Union Cave: small extras
+## Union Cave: pequenos extras
 <!-- quest: kind=side; id=q-0233 -->
 
-- **Hiker Jeb, "King of Exploration" (1F, south-west part, with a Tyranitar):** optional battle, Singles or Doubles (Tyranitar Lv. 82, Garchomp 83, Forretress 82, Marowak 83, Probopass 82, Aggron 83). First win: **Power Anklet**. He can be rematched.
-- **Weekday item seller (B1F, northern part):** sells one item, which changes with the day of the week, one per talk; talk again to buy more. Mon **Dawn Stone** $3,000 · Tue **Fluffy Tail** $1,000 · Wed **Protector** $5,000 · Thu **Twisted Spoon** $1,000 · Fri **Hard Stone** $1,000 · Sat **Focus Sash** $100 · Sun **Old Amber** $8,000.
-- **Psychic healer (B1F, deep in the south, with a Chingling):** heals your party for $500.
-- **The way from B1F into the Ruins of Alph chambers** (at the north end of B1F) is blocked by a guard until Professor Hale is back. The guard leaves after the Team Rocket HQ story in Mahogany.
+- **Hiker Jeb, "Rei da Exploração" (1F, parte sudoeste, com um Tyranitar):** batalha opcional, Simples ou Duplas (Tyranitar Nv. 82, Garchomp 83, Forretress 82, Marowak 83, Probopass 82, Aggron 83). Primeira vitória: **Power Anklet**. Pode ser enfrentado novamente.
+- **Vendedor de itens dos dias da semana (B1F, parte norte):** vende um item, que muda conforme o dia da semana, um por conversa; fale de novo para comprar mais. Seg **Dawn Stone** $3.000 · Ter **Fluffy Tail** $1.000 · Qua **Protector** $5.000 · Qui **Twisted Spoon** $1.000 · Sex **Hard Stone** $1.000 · Sáb **Focus Sash** $100 · Dom **Old Amber** $8.000.
+- **Curandeira psíquica (B1F, bem ao sul, com um Chingling):** cura sua equipe por $500.
+- **A passagem do B1F para as câmaras das Ruins of Alph** (na ponta norte do B1F) fica bloqueada por um guarda até o Professor Hale voltar. O guarda sai após a história do QG da Equipe Rocket em Mahogany.
 
-*Source:* file 56 script 7 / L3250–L4735; file 57 scripts 2, 3, 6. Jeb: flag 738, ≈15,79. Seller ≈11,42 (script 2: GetWeekday @70 picks the item; buy paths set no flag, so there is no daily cap); healer ≈8,177; guard ≈22,11 (flag 485, set by file 90).
+*Fonte:* arquivo 56 script 7 / L3250–L4735; arquivo 57 scripts 2, 3, 6. Jeb: flag 738, ≈15,79. Vendedor ≈11,42 (script 2: GetWeekday @70 escolhe o item; caminhos de compra não definem flag, então não há limite diário); curandeira ≈8,177; guarda ≈22,11 (flag 485, definida pelo arquivo 90).
 
-## Route 33: the rain-team Ace Trainer (→ 5 Dive Balls)
+## Rota 33: o Ace Trainer de time de chuva (→ 5 Dive Balls)
 <!-- quest: kind=side; id=q-0234 -->
 
-**Where:** Route 33, the Ace Trainer with a Blastoise, a few steps south-west of the Union Cave exit.
+**Onde:** Rota 33, o Ace Trainer com um Blastoise, alguns passos a sudoeste da saída da Union Cave.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:** he explains local weather and offers a battle: Singles, Doubles (you need at least two Pokémon) or Not now. His rain team: Politoed Lv. 82, Blastoise 83, Tentacruel 82, Ludicolo 83, Wailord 83, Pelipper 82.
+**Como funciona:** ele explica o clima local e oferece uma batalha: Simples, Duplas (você precisa de pelo menos dois Pokémon) ou Agora não. O time de chuva dele: Politoed Nv. 82, Blastoise 83, Tentacruel 82, Ludicolo 83, Wailord 83, Pelipper 82.
 
-**Reward:** first win → **5 Dive Balls**. Repeatable battle, no further reward.
+**Recompensa:** primeira vitória → **5 Dive Balls**. Batalha repetível, sem outra recompensa.
 
-*Source:* script file 236 (Route 33), script 4, L6594–L6848; flag 1273. Position ≈458,467.
+*Fonte:* arquivo de script 236 (Rota 33), script 4, L6594–L6848; flag 1273. Posição ≈458,467.
 
-## Azalea Town: the Slowpoke quiz (→ King's Rock)
+## Azalea Town: o quiz sobre Slowpoke (→ King's Rock)
 <!-- quest: kind=side; id=q-0235 -->
 
-**Where:** Azalea Town, a few steps south of the Pokémon Center door.
+**Onde:** Azalea Town, alguns passos ao sul da porta do Centro Pokémon.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:** say Yes, then answer five questions. You only learn at the end whether you got them all right.
+**Como funciona:** diga Sim e responda a cinco perguntas. Você só descobre no final se acertou todas.
 
-| Question | Answer |
+| Pergunta | Resposta |
 |---|---|
-| How did Slowpoke call Lugia to end the drought? | **Yawning** |
-| How long after being hit does Slowpoke feel pain? | **5 seconds** |
-| What flavour seeps from a Slowpoke's tail in water? | **Sweet** |
-| How many teeth can you see in its mouth? | **2** |
-| How many times can Slowpoke evolve? | **Once** |
+| Como Slowpoke chamou Lugia para acabar com a seca? | **Bocejando** |
+| Quanto tempo após ser atingido o Slowpoke sente dor? | **5 segundos** |
+| Que sabor escorre da cauda de um Slowpoke na água? | **Doce** |
+| Quantos dentes dá para ver na boca dele? | **2** |
+| Quantas vezes Slowpoke pode evoluir? | **Uma vez** |
 
-**Reward:** **King's Rock** (once).
+**Recompensa:** **King's Rock** (uma vez).
 
-**Notes:** a wrong answer just means "Think it over and come back". Retry as often as you like.
+**Notas:** errar significa apenas "Pense bem e volte". Tente quantas vezes quiser.
 
-*Source:* script file 863 (Azalea Town), script 26, L2378–L3364; flag 2121. Position ≈411,465.
+*Fonte:* arquivo de script 863 (Azalea Town), script 26, L2378–L3364; flag 2121. Posição ≈411,465.
 
-## Azalea Town: the data-obsessed Super Nerd (→ TM77 Psych Up)
+## Azalea Town: o Super Nerd obcecado por dados (→ TM77 Psych Up)
 <!-- quest: kind=side; id=q-0236 -->
 
-**Where:** Azalea Town, a few steps west of the Gym door, next to his Porygon-Z.
+**Onde:** Azalea Town, alguns passos a oeste da porta do Ginásio, ao lado do Porygon-Z dele.
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:** he boasts that no one beats his calculations, not even the League Champion.
-- "Sure, you're the best" → he gloats. Nothing happens.
-- **"I'm (your name)"** → he doesn't recognise you and challenges you → **Yes** → battle Super Nerd Shingo (Porygon-Z Lv. 62, Parasect 63, Octillery 64, Shedinja 65 with Wonder Guard: bring Fire, Flying, Rock, Ghost or Dark moves).
+**Como funciona:** ele se gaba de que ninguém vence os cálculos dele, nem mesmo o Campeão da Liga.
+- "Claro, você é o melhor" → ele se exibe. Nada acontece.
+- **"Eu sou (seu nome)"** → ele não reconhece você e o desafia → **Sim** → batalhe contra Super Nerd Shingo (Porygon-Z Nv. 62, Parasect 63, Octillery 64, Shedinja 65 com Wonder Guard: leve golpes de Fogo, Voador, Pedra, Fantasma ou Sombrio).
 
-**Reward:** **TM77 Psych Up** (once).
+**Recompensa:** **TM77 Psych Up** (uma vez).
 
-**Notes:** declining or losing (you black out) can be retried.
+**Notas:** recusar ou perder (você desmaia) permite tentar novamente.
 
-*Source:* script file 863, script 25, L2063–L2365; flag 2120. Position ≈401,472.
+*Fonte:* arquivo de script 863, script 25, L2063–L2365; flag 2120. Posição ≈401,472.
 
-## Azalea Gym: Bugsy's no-type-advantage battle (the Hive Badge)
+## Ginásio de Azalea: a batalha sem vantagem de tipo do Bugsy (Insígnia da Colmeia)
 <!-- quest: kind=main; id=q-0237 -->
 
-**Where:** Azalea Gym (the Spinarak-cart puzzle leads to him).
+**Onde:** Ginásio de Azalea (o quebra-cabeça dos carrinhos de Spinarak leva até ele).
 
-**Who gets it / when:** Bugsy is away in Ilex Forest until you finish the Ilex Forest bug-catching story. Until then the Gym guide says he's out, and Bugsy isn't in the Gym.
+**Quem recebe / quando:** Bugsy fica fora na Ilex Forest até você concluir a história de captura de insetos da Ilex Forest. Até lá, o guia do Ginásio diz que ele saiu, e Bugsy não está no Ginásio.
 
-**How it works:** Bugsy asks you to fight **without any Pokémon strong against Bug**. He calls it a 4-on-4 match, but the game never actually counts your party, so you can most likely bring six (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)). He checks your **party** against a fixed list of 203 species (Eggs are skipped). If any of them is in your party he refuses ("None of your Pokémon can have a type that's strong against Bug").
-- The list is essentially every Fire-, Flying- and Rock-type (Charmander line, Pidgey line, Geodude line, Gyarados, Scyther, Pinsir, Skarmory, Volcarona, Talonflame…). It also bans a few you might not expect, because of this hack's type changes and forms: **Conkeldurr, Tangrowth, Grumpig and Cursola** are part Rock here; **Lumineon and Sirfetch'd** are part Flying; **Cherrim** (its Sunshine Form is Grass/Fire), **Rotom** (Heat and Fan forms) and **Shaymin** (Sky Forme, a form you can't get here) are banned as a whole species because one of their forms has a banned type.
-- Some Pokémon with those types are *not* on it: **Hippowdon** (Ground/Rock in this hack) and 55 Fire, Flying or Rock species from after Sinnoh. (Altaria and Tropius aren't Flying here: Altaria is Dragon/Fairy and Tropius is Grass/Dragon.) Check your party before you go in.
-- His team: Scyther Lv. 80, Escavalier 80, Heracross 80, Volcarona 80.
+**Como funciona:** Bugsy pede para você lutar **sem nenhum Pokémon forte contra Inseto**. Ele chama de luta 4 contra 4, mas o jogo na verdade nunca conta sua equipe, então provavelmente dá para levar seis (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)). Ele checa sua **equipe** contra uma lista fixa de 203 espécies (Ovos são pulados). Se qualquer uma delas estiver na equipe, ele recusa ("Nenhum dos seus Pokémon pode ter um tipo forte contra Inseto").
+- A lista é basicamente todo tipo Fogo, Voador e Pedra (linha de Charmander, linha de Pidgey, linha de Geodude, Gyarados, Scyther, Pinsir, Skarmory, Volcarona, Talonflame…). Ela também bane alguns que você talvez não espere, por causa das mudanças de tipo e formas desta hack: **Conkeldurr, Tangrowth, Grumpig e Cursola** têm tipo Pedra aqui; **Lumineon e Sirfetch'd** têm tipo Voador; **Cherrim** (a Sunshine Form é Planta/Fogo), **Rotom** (formas Heat e Fan) e **Shaymin** (Sky Forme, forma impossível de obter aqui) são banidos como espécie inteira porque uma de suas formas tem um tipo banido.
+- Alguns Pokémon com esses tipos *não* estão nela: **Hippowdon** (Terrestre/Pedra nesta hack) e 55 espécies de Fogo, Voador ou Pedra posteriores a Sinnoh. (Altaria e Tropius não são Voadores aqui: Altaria é Dragão/Fada e Tropius é Planta/Dragão.) Confira sua equipe antes de entrar.
+- O time dele: Scyther Nv. 80, Escavalier 80, Heracross 80, Volcarona 80.
 
-**Reward:** **Hive Badge**, **TM81 X-Scissor**, and Bugsy's phone number.
+**Recompensa:** **Insígnia da Colmeia**, **TM81 X-Scissor** e o número do telefone de Bugsy.
 
-**Rematch:** after the badge, talk to him again → Singles or Doubles (Doubles needs two Pokémon). Level 86–87 team, no type restriction. After a rematch win he repeats his "None of your Pokémon can have a type…" line instead of a victory line; it means nothing. After your final Hall of Fame entry he is away on **Mondays, Wednesdays and Fridays**. Before that he's there every day.
+**Revanche:** após a insígnia, fale com ele de novo → Simples ou Duplas (Duplas exige dois Pokémon). Time Nv. 86–87, sem restrição de tipo. Após vencer uma revanche, ele repete a fala "Nenhum dos seus Pokémon pode ter um tipo…" em vez de uma fala de vitória; não significa nada. Após sua entrada final no Hall da Fama, ele fica ausente às **segundas, quartas e sextas-feiras**. Antes disso ele está lá todos os dias.
 
-**Notes:** the Gym guide by the entrance teaches **Megahorn** once you have the Hive Badge (see the [tutor list](/tutors/)).
+**Notas:** o guia do Ginásio na entrada ensina **Megahorn** assim que você tiver a Insígnia da Colmeia (veja a [lista de tutores](/tutors/)).
 
-*Source:* script file 866 (Azalea Gym), scripts 17 and 2, L367–L4610 (Bugsy appears with flag 2031, set by the Ilex Forest story); file 865 (Gym entrance). Species-list gaps: hack finding D-1426. Party-size check at L367 compares 0x8005 without a GetPartyCount; rematch win lines L4530/L4590 reuse message 22.
+*Fonte:* arquivo de script 866 (Ginásio de Azalea), scripts 17 e 2, L367–L4610 (Bugsy aparece com flag 2031, definida pela história da Ilex Forest); arquivo 865 (entrada do Ginásio). Lacunas da lista de espécies: achado da hack D-1426. Checagem de tamanho de equipe em L367 compara 0x8005 sem um GetPartyCount; falas de vitória da revanche L4530/L4590 reutilizam mensagem 22.
 
-## Azalea Town: the Charcoal Kiln's Farfetch'd (Cut → Leek → battle → Solar Blade tutor)
+## Azalea Town: o Farfetch'd da Carvoaria (Cut → Leek → batalha → tutor de Solar Blade)
 <!-- quest: kind=side; id=q-0238 -->
 
-**Where:** the Charcoal Kiln, the house in the south of Azalea, straight south of the Poké Mart (a girl with a Spinarak stands just west of its door). Inside, the apprentice stands to the right of the entrance and his master a few steps above it, both with a Farfetch'd. (Kurt's house is the other door, in the north-west of town.)
+**Onde:** a Carvoaria, a casa ao sul de Azalea, reto ao sul da Loja Pokémon (uma garota com um Spinarak fica logo a oeste da porta). Lá dentro, o aprendiz fica à direita da entrada e o mestre dele alguns passos acima, ambos com um Farfetch'd. (A casa do Kurt é a outra porta, no noroeste da cidade.)
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:**
-1. The apprentice's Farfetch'd can't learn Cut. "Give him the TM for Cut?" → **Yes** → you hand over **HM01 Cut** and he gives you a **Leek**.
-2. Talk to the master: he recognises you and asks to spar → **Yes** → battle Black Belt Collier (Farfetch'd Lv. 62, Ursaring 63, Exploud 64, Lickilicky 65). Losing blacks you out; you can retry.
-3. After the win, the master teaches **Solar Blade** as often as you like (listed in the [tutor table](/tutors/)).
+**Como funciona:**
+1. O Farfetch'd do aprendiz não consegue aprender Cut. "Dar a ele o TM de Cut?" → **Sim** → você entrega o **HM01 Cut** e ele dá um **Leek**.
+2. Fale com o mestre: ele reconhece você e pede um treino → **Sim** → batalhe contra Black Belt Collier (Farfetch'd Nv. 62, Ursaring 63, Exploud 64, Lickilicky 65). Perder faz você desmaiar; você pode tentar de novo.
+3. Após a vitória, o mestre ensina **Solar Blade** quantas vezes você quiser (listado na [tabela de tutores](/tutors/)).
 
-**Reward:** Leek; the Solar Blade tutor.
+**Recompensa:** Leek; o tutor de Solar Blade.
 
-**Notes:** the game doesn't check that you actually have HM01: without it you still get the Leek, with it you lose it (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)). The master's pitch talks about **Air Cutter**, but the move he teaches is Solar Blade. This quest shares its hidden progress markers with the Route 32 Pokémon Center patients. The Route 33 scene, which plays as you step out of Union Cave, resets them before you can reach Azalea, so in normal play this has no visible effect.
+**Notas:** o jogo não checa se você realmente tem o HM01: sem ele você ainda ganha o Leek, com ele você o perde (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)). A fala do mestre menciona **Air Cutter**, mas o golpe que ele ensina é Solar Blade. Esta missão compartilha seus marcadores ocultos de progresso com os pacientes do Centro Pokémon da Rota 32. A cena da Rota 33, que acontece quando você sai da Union Cave, os reinicia antes de você chegar a Azalea, então em jogo normal isso não tem efeito visível.
 
-*Source:* script file 871 (map 164, Kurt's house / Charcoal Kiln), scripts 14 and 15, L1428–L2783 (flags 1984, 1982). The Route 33 scene (file 236 coord script 3 on var 0x40ac = 3, two strips around the Union Cave exit; 0x40ac = 3 is set by the Sprout Tower ceremony, file 18 L3835, before the railway crew leaves) clears 1982–1984 at L6541–L6584. Kiln door ≈419,468 (≈399,454 is Kurt's room); inside, apprentice ≈40,7, master ≈37,5.
+*Fonte:* arquivo de script 871 (mapa 164, casa do Kurt / Carvoaria), scripts 14 e 15, L1428–L2783 (flags 1984, 1982). A cena da Rota 33 (arquivo 236 script de coord 3 em var 0x40ac = 3, duas faixas ao redor da saída da Union Cave; 0x40ac = 3 é definida pela cerimônia da Sprout Tower, arquivo 18 L3835, antes de a equipe ferroviária sair) limpa 1982–1984 em L6541–L6584. Porta da Carvoaria ≈419,468 (≈399,454 é o quarto do Kurt); lá dentro, aprendiz ≈40,7, mestre ≈37,5.
 
-## Azalea Town: small extras
+## Azalea Town: pequenos extras
 <!-- quest: kind=side; id=q-0239 -->
 
-- **The girl and the Spinarak (just west of the Charcoal Kiln door):** talking to her plays a short scene: she rejects the Spinarak and it runs off. It then turns up in **Ilex Forest**, where Bug Catcher Andy has caught it and asks you to be their first opponent (optional battle, no item).
-- **Kimono Girl Sakura (Ilex Forest gatehouse, north end):** part of the Ilex Forest Kimono Girl story; talking to her moves it on a step. See the Ilex Forest entry.
-- **Kurt's Apricorn Balls:** vanilla system. One Apricorn batch at a time, ready the next day.
+- **A garota e o Spinarak (logo a oeste da porta da Carvoaria):** falar com ela exibe uma cena curta: ela rejeita o Spinarak e ele foge. Ele reaparece então na **Ilex Forest**, onde Bug Catcher Andy o capturou e pede para você ser o primeiro oponente deles (batalha opcional, sem item).
+- **Garota de Quimono Sakura (portão da Ilex Forest, ponta norte):** parte da história da Garota de Quimono da Ilex Forest; falar com ela faz avançar uma etapa. Veja a entrada da Ilex Forest.
+- **Apricorn Balls do Kurt:** sistema padrão do jogo original. Um lote de Apricorns por vez, pronto no dia seguinte.
 
-*Source:* file 863 script 23 (flags 426, 427; girl ≈415,469) → file 92 script 21 / L3698; file 869 script 5 (Sakura: var 0x409a 1→3 or 2→4); file 871 script 8.
+*Fonte:* arquivo 863 script 23 (flags 426, 427; garota ≈415,469) → arquivo 92 script 21 / L3698; arquivo 869 script 5 (Sakura: var 0x409a 1→3 ou 2→4); arquivo 871 script 8.
 
-## Dark Cave: the Griseous Orb returns (after the final Hall of Fame entry)
+## Dark Cave: o retorno do Griseous Orb (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0240 -->
 
-**Where:** Dark Cave, the shrine in the deepest part, in the south-west of the cave (the Route 46 exit is at the far east end of that part).
+**Onde:** Dark Cave, o santuário na parte mais profunda, no sudoeste da caverna (a saída para a Rota 46 fica no extremo leste dessa parte).
 
-**Who gets it / when:** after your final Hall of Fame entry. Earlier, in the story, Charon takes the Griseous Orb from this shrine.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama. Antes, na história, Charon pega o Griseous Orb desse santuário.
 
-**How it works:** the old woman by the Route 45 entrance says the Pokémon League sent the Griseous Orb back. Examine the shrine.
+**Como funciona:** a idosa na entrada da Rota 45 diz que a Liga Pokémon mandou o Griseous Orb de volta. Examine o santuário.
 
-**Reward:** **Griseous Orb** (once).
+**Recompensa:** **Griseous Orb** (uma vez).
 
-*Source:* script file 108 (script 8, L1190–L1299; flags 2261 (final Hall of Fame entry), 2337; L1232 old woman). Shrine ≈11,144; Route 46 exit ≈55,152.
+*Fonte:* arquivo de script 108 (script 8, L1190–L1299; flags 2261 (entrada final no Hall da Fama), 2337; L1232 idosa). Santuário ≈11,144; saída da Rota 46 ≈55,152.
 
-## Route 30: Green's (or Red's) dates (after the final Hall of Fame)
+## Rota 30: os encontros de Green (ou Red) (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0241 -->
 
-**Continues [the Pallet Town romance entry](01-pallet-to-pewter.md#romance-route-victory-road-confessions-yellows-dates-and-your-house); partner rules in the [Romance route central entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry).**
+**Continua [a entrada do romance de Pallet Town](01-pallet-to-pewter.md#rota-do-romance-declarações-na-victory-road-encontros-da-yellow-e-sua-casa); regras de parceiros na [entrada central da Rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central).**
 
-**Where:** the house on Route 30 where Green (male players) or Red (female players) lives with their parents after the reunion.
+**Onde:** a casa na Rota 30 onde Green (jogadores meninos) ou Red (jogadoras meninas) mora com os pais após o reencontro.
 
-**Who gets it / when:** after the final Hall of Fame entry, and only if you have **never confessed to anyone**. This is the reverse of every other partner's dates, so confessing to Green or Red closes their dates (see [Known issues](known-issues.md#cherrygrove-city-to-azalea-town)).
-- **Female players (Red):** Red must not have been ruled out as your partner.
-- **Male players (Green):** the game checks a condition every player meets once they have their starter, instead of whether Green was ruled out, so any male player who never confessed can date Green, whatever his Dream World choice.
+**Quem recebe / quando:** após a entrada final no Hall da Fama, e apenas se você **nunca tiver se declarado a ninguém**. É o oposto dos encontros de todos os outros pares, então se declarar a Green ou Red fecha os encontros deles (veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town)).
+- **Jogadoras meninas (Red):** Red não pode ter sido descartado como seu par.
+- **Jogadores meninos (Green):** o jogo checa uma condição que todo jogador cumpre assim que pega o inicial, em vez de checar se Green foi descartada, então qualquer jogador menino que nunca se declarou pode sair com Green, seja qual for a escolha dele no Dream World.
 
-Otherwise they only offer a practice battle.
+Caso contrário eles só oferecem uma batalha de treino.
 
-**How it works:** menu "Let's go somewhere together" / "I want to battle you" / "I'm busy. See you later". The battle (Singles or Doubles) is repeatable.
+**Como funciona:** menu "Vamos sair juntos a algum lugar" / "Quero batalhar com você" / "Estou ocupado. Até mais". A batalha (Simples ou Duplas) é repetível.
 
-| Date stage | "Let's go somewhere together" |
+| Fase do encontro | "Vamos sair juntos a algum lugar" |
 |---|---|
-| first time | Date 1: a walk in the **National Park**. |
-| after date 1 | Date 2: the **Resort Zone**, with **four Multi Battles** at their side and a heal before them. Losing whites you out and you replay the date. |
-| after date 2 | the option becomes "**I want you to meet my mom**": a trip to Pallet Town. Afterwards they move out of the Route 30 house. |
+| primeira vez | Encontro 1: um passeio no **National Park**. |
+| após o encontro 1 | Encontro 2: a **Resort Zone**, com **quatro Batalhas Múltiplas** ao lado deles e uma cura antes. Perder faz você desmaiar e você repete o encontro. |
+| após o encontro 2 | a opção passa a ser "**Quero que conheça minha mãe**": uma viagem a Pallet Town. Depois disso eles se mudam da casa da Rota 30. |
 
-The rest (living together) is in [the Pallet Town romance entry](01-pallet-to-pewter.md#romance-route-victory-road-confessions-yellows-dates-and-your-house).
+O restante (morarem juntos) está na [entrada do romance de Pallet Town](01-pallet-to-pewter.md#rota-do-romance-declarações-na-victory-road-encontros-da-yellow-e-sua-casa).
 
-*Source:* script file 228 (script 12, L750–L1748; L1787–L6037 date 1; L3151–L7606 date 2; L3042 sets 0x40b5 = 5 and flag 1806; trainers 28/29; MultiBattle 28/29 with 426+982, 565+10, 560+915, 674+1023). Conditions: flag 2261 (final Hall of Fame), flag 1645 (confessed to anyone) must be clear; female branch checks Red's lock flag 2154; male branch checks flag 106 (set when you get your starter) instead of Green's lock flag 2141. Date stage is var 0x40b5: below 3 → date 1 (sets 3); 3 → date 2 (sets 4); 4 → meet Mom (sets 5).
+*Fonte:* arquivo de script 228 (script 12, L750–L1748; L1787–L6037 encontro 1; L3151–L7606 encontro 2; L3042 define 0x40b5 = 5 e flag 1806; treinadores 28/29; MultiBattle 28/29 com 426+982, 565+10, 560+915, 674+1023). Condições: flag 2261 (Hall da Fama final), flag 1645 (declarado a alguém) precisa estar limpa; ramo feminino checa flag de bloqueio 2154 de Red; ramo masculino checa flag 106 (definida quando você pega seu inicial) em vez da flag de bloqueio 2141 de Green. A fase do encontro é var 0x40b5: abaixo de 3 → encontro 1 (define 3); 3 → encontro 2 (define 4); 4 → conhecer a mãe (define 5).
 
-See [Known issues](known-issues.md#cherrygrove-city-to-azalea-town) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#cherrygrove-city-a-azalea-town) para suspeitas de bugs da hack nesta área.

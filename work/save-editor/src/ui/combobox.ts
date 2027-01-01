@@ -13,7 +13,7 @@ export function combobox(options: Options): HTMLElement {
   const current = () => options.choices.find(c => c.id === options.value)?.name ?? (options.value ? `#${options.value}` : '');
   const listId = `${options.id ?? Math.random().toString(36).slice(2)}-list`;
   const input = h('input', {type: 'text', role: 'combobox', 'aria-label': options.label, 'aria-expanded': 'false', 'aria-controls': listId,
-    'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false', placeholder: options.placeholder ?? 'Search…', id: options.id, disabled: options.disabled});
+    'aria-autocomplete': 'list', autocomplete: 'off', spellcheck: 'false', placeholder: options.placeholder ?? 'Buscar…', id: options.id, disabled: options.disabled});
   input.value = current();
   const list = h('ul', {class: 'combo-list', role: 'listbox', id: listId, hidden: true});
   const root = h('div', {class: 'combo'}, input, list);
@@ -22,7 +22,7 @@ export function combobox(options: Options): HTMLElement {
 
   const paint = () => {
     list.replaceChildren();
-    if (!matches.length) { list.append(h('li', {class: 'empty'}, 'No matches')); return; }
+    if (!matches.length) { list.append(h('li', {class: 'empty'}, 'Nenhum resultado')); return; }
     matches.forEach((choice, i) => {
       const li = h('li', {role: 'option', 'aria-selected': String(i === active), onmousedown: (e: Event) => { e.preventDefault(); commit(choice); }},
         choice.icon?.() ?? null, h('span', {}, choice.name), choice.meta ? h('span', {class: 'meta'}, choice.meta()) : null);

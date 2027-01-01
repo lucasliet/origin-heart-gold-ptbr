@@ -56,7 +56,7 @@ test('combined multivalue filters and search are AND; URL survives a fresh initi
 });
 test('invalid select/sort parameters are harmless and Reset clears owned state only',()=>{
  const f=fixture({query:'?type=Unknown&sort=99-desc&availability=banana&tech=1&other=keep#x'});assert.deepEqual(visible(f),['Alpha','Beta','Gamma']);assert.equal(f.type.value,'');assert.equal(f.check.checked,true);
- f.input.value='no such result';f.input.fire('input');assert.equal(f.target.afterElement.hidden,false);assert.match(f.count.textContent,/0 of 3/);assert.equal(f.count.attrs.role,'status');
+ f.input.value='no such result';f.input.fire('input');assert.equal(f.target.afterElement.hidden,false);assert.match(f.count.textContent,/0 de 3/);assert.equal(f.count.attrs.role,'status');
  f.reset();assert.deepEqual(visible(f),['Alpha','Beta','Gamma']);assert.equal(f.target.afterElement.hidden,true);assert.equal(f.location.search,'?tech=1&other=keep');assert.equal(f.location.hash,'#x');
 });
 test('numeric sort is stable, exposes real buttons and aria-sort; Reset restores original order',()=>{
@@ -74,6 +74,6 @@ test('checkbox exclusion and multiple table namespaces stay independent',()=>{
  f.check.checked=false;f.filter.fire('change',f.check);assert.deepEqual(visible(f),['Alpha']);assert.match(f.location.search,/one.availability=0/);f.reset();assert.match(f.location.search,/two.ability=3/);assert.equal(f.lists[1].ability.value,'3');
 });
 
-test('table filtering owns only direct body rows and never reparents nested party rows',()=>{ const f=fixture();assert.equal(f.count.textContent,'3 of 3 shown');f.ths[1].children[0].fire('click');assert.equal(f.body.rows.length,3); });
+test('table filtering owns only direct body rows and never reparents nested party rows',()=>{ const f=fixture();assert.equal(f.count.textContent,'3 de 3 exibidos');f.ths[1].children[0].fire('click');assert.equal(f.body.rows.length,3); });
 
 test('leading whitespace does not replace the original history entry before meaningful typing',()=>{ const f=fixture();f.input.value=' ';f.input.fire('input');assert.equal(f.historyEntries.length,1);f.input.value=' alpha';f.input.fire('input');assert.equal(f.historyEntries.length,2);f.back();assert.equal(f.input.value,'');assert.equal(visible(f).length,3); });

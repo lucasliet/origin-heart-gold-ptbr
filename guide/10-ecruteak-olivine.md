@@ -1,650 +1,650 @@
-# Radio Tower, Ecruteak City and Olivine City
+# Torre de Rádio, Ecruteak City e Olivine City
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Route 35: the Shuckle juice-maker wants a Jigglypuff (→ 2 Lum Berries)](#route-35-the-shuckle-juice-maker-wants-a-jigglypuff--2-lum-berries)
-- [Route 35: the Pidgey with a letter (starts a chain in Ecruteak City)](#route-35-the-pidgey-with-a-letter-starts-a-chain-in-ecruteak-city)
-- [Route 35: Granbull kid "Dog Fangs" (→ Dragon Scale)](#route-35-granbull-kid-dog-fangs--dragon-scale)
-- [National Park → Route 35: "the girl on a date with an old man" (→ 3 Heart Mail)](#national-park--route-35-the-girl-on-a-date-with-an-old-man--3-heart-mail)
-- [Route 36 gatehouse → National Park: the mother and the "puppy love" (two endings)](#route-36-gatehouse--national-park-the-mother-and-the-puppy-love-two-endings)
-- [Route 36: the odd tree (after the Plain Badge)](#route-36-the-odd-tree-after-the-plain-badge)
-- [Route 36: Lily's uncle and the Sudowoodo (Rock Incense → $10,000 + Power Lens)](#route-36-lilys-uncle-and-the-sudowoodo-rock-incense--10000--power-lens)
-- [Route 36 gatehouse → Blackthorn City: the runaway Dragonair Trainer (→ Play Rough tutor)](#route-36-gatehouse--blackthorn-city-the-runaway-dragonair-trainer--play-rough-tutor)
-- [National Park: the Bug-Catching Contest](#national-park-the-bug-catching-contest)
-- [Route 35 / Route 36 / National Park: small extras](#route-35--route-36--national-park-small-extras)
-- [Burned Tower → Bell Tower gate: bring Morty to the Marauder (story; the gate quiz)](#burned-tower--bell-tower-gate-bring-morty-to-the-marauder-story-the-gate-quiz)
-- [Ecruteak Gym: Morty's Ghost challenge (the Fog Badge)](#ecruteak-gym-mortys-ghost-challenge-the-fog-badge)
-- [Ecruteak City: which legendary beast is strongest? (one-time)](#ecruteak-city-which-legendary-beast-is-strongest-one-time)
-- [Ecruteak City: show the girl a Pokémon like Ho-Oh (→ Shed Shell)](#ecruteak-city-show-the-girl-a-pokémon-like-ho-oh--shed-shell)
-- [Ecruteak City: Grandpa's Pokémon lantern riddles (→ 2 Power Bands)](#ecruteak-city-grandpas-pokémon-lantern-riddles--2-power-bands)
-- [Ecruteak Pokémon Center: Gold's training battles (→ 12 Soda Pop; missable)](#ecruteak-pokémon-center-golds-training-battles--12-soda-pop-missable)
-- [Ecruteak City (Dance Theater): Sakura wants a Water Stone (→ Spell Tag; before the Rising Badge)](#ecruteak-city-dance-theater-sakura-wants-a-water-stone--spell-tag-before-the-rising-badge)
-- [Ecruteak City: Shellos for the boy without Badges (choice; one chance)](#ecruteak-city-shellos-for-the-boy-without-badges-choice-one-chance)
-- [Ecruteak City: milk for the baby Pichu (→ unlocks Volt Tackle)](#ecruteak-city-milk-for-the-baby-pichu--unlocks-volt-tackle)
-- [Ecruteak City: the wheelchair-bound writer's Pidgey letter (→ Wise Glasses; continues Route 35's hungry Pidgey)](#ecruteak-city-the-wheelchair-bound-writers-pidgey-letter--wise-glasses-continues-route-35s-hungry-pidgey)
-- [Bell Tower: Ho-Oh is stolen (League HQ round 4; continues Pokémon League, Mt. Silver and New Bark Town's League HQ entry)](#bell-tower-ho-oh-is-stolen-league-hq-round-4-continues-pokémon-league-mt-silver-and-new-bark-towns-league-hq-entry)
-- [Dance Theater → Bell Tower: catch Ho-Oh (after the final Hall of Fame)](#dance-theater--bell-tower-catch-ho-oh-after-the-final-hall-of-fame)
-- [Burned Tower: Prof. Hale, Molly and the three beasts (post-game; frees Entei, Suicune, Raikou)](#burned-tower-prof-hale-molly-and-the-three-beasts-post-game-frees-entei-suicune-raikou)
-- [Ecruteak City: small extras](#ecruteak-city-small-extras)
-- [Route 38: the Murkrow that stole a coin (Nugget trap; → 2 Rare Candies, 2 Lava Cookies or keep the Amulet Coin)](#route-38-the-murkrow-that-stole-a-coin-nugget-trap--2-rare-candies-2-lava-cookies-or-keep-the-amulet-coin)
-- [Route 39: the "Team Rocket grunt" who wants $10,000 (optional Lv. 62–65 battle)](#route-39-the-team-rocket-grunt-who-wants-10000-optional-lv-6265-battle)
-- [Route 39: the Donphan owner who needs a Protector (→ Power Weight)](#route-39-the-donphan-owner-who-needs-a-protector--power-weight)
-- [Route 39: the old lady's Sunflora story (→ Seal Case)](#route-39-the-old-ladys-sunflora-story--seal-case)
-- [MooMoo Farm: the sick Miltank investigation (League HQ round 3; leads to the Dream World)](#moomoo-farm-the-sick-miltank-investigation-league-hq-round-3-leads-to-the-dream-world)
-- [Olivine City: the Star-Chaser Sisters (talk to them from the middle)](#olivine-city-the-star-chaser-sisters-talk-to-them-from-the-middle)
-- [Olivine City: Sitrus Berries → Machine Part → Diving Suit → HM05 Whirlpool (with a Tentacool)](#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-with-a-tentacool)
-- [Olivine Café → fisherman: the three dishes and the Super Rod](#olivine-café--fisherman-the-three-dishes-and-the-super-rod)
-- [Olivine City: give Crystal your Super Rod (before the Mineral Badge; romance)](#olivine-city-give-crystal-your-super-rod-before-the-mineral-badge-romance)
-- [Olivine City: the "gold-laying Magikarp" con man (only if the S.S. Anne was saved)](#olivine-city-the-gold-laying-magikarp-con-man-only-if-the-ss-anne-was-saved)
-- [Olivine Gym: Jasmine's rule (three Pokémon with base Defense 130+)](#olivine-gym-jasmines-rule-three-pokémon-with-base-defense-130)
-- [Olivine Lighthouse: medicine for Amphy (→ TM91 Flash Cannon)](#olivine-lighthouse-medicine-for-amphy--tm91-flash-cannon)
-- [Route 38 → Olivine City: small extras](#route-38--olivine-city-small-extras)
+- [Rota 35: o fabricante de suco de Shuckle quer um Jigglypuff (→ 2 Lum Berries)](#rota-35-o-fabricante-de-suco-de-shuckle-quer-um-jigglypuff--2-lum-berries)
+- [Rota 35: o Pidgey com uma carta (inicia uma sequência em Ecruteak City)](#rota-35-o-pidgey-com-uma-carta-inicia-uma-sequência-em-ecruteak-city)
+- [Rota 35: a garota do Granbull "Dog Fangs" (→ Dragon Scale)](#rota-35-a-garota-do-granbull-dog-fangs--dragon-scale)
+- [National Park → Rota 35: "a garota num encontro com um velho" (→ 3 Heart Mail)](#national-park--rota-35-a-garota-num-encontro-com-um-velho--3-heart-mail)
+- [Portão da Rota 36 → National Park: a mãe e o "namorico" (dois finais)](#portão-da-rota-36--national-park-a-mãe-e-o-namorico-dois-finais)
+- [Rota 36: a árvore estranha (após a Insígnia da Planície)](#rota-36-a-árvore-estranha-após-a-insígnia-da-planície)
+- [Rota 36: o tio de Lily e o Sudowoodo (Rock Incense → $10.000 + Power Lens)](#rota-36-o-tio-de-lily-e-o-sudowoodo-rock-incense--10000--power-lens)
+- [Portão da Rota 36 → Blackthorn City: o Treinador fujão de Dragonair (→ tutor de Play Rough)](#portão-da-rota-36--blackthorn-city-o-treinador-fujão-de-dragonair--tutor-de-play-rough)
+- [National Park: o Concurso de Captura de Insetos](#national-park-o-concurso-de-captura-de-insetos)
+- [Rota 35 / Rota 36 / National Park: pequenos extras](#rota-35--rota-36--national-park-pequenos-extras)
+- [Burned Tower → Bell Tower (portão): leve Morty até Marauder (história; o quiz do portão)](#burned-tower--bell-tower-portão-leve-morty-até-marauder-história-o-quiz-do-portão)
+- [Ginásio de Ecruteak: o desafio Fantasma de Morty (a Insígnia da Névoa)](#ginásio-de-ecruteak-o-desafio-fantasma-de-morty-a-insígnia-da-névoa)
+- [Ecruteak City: qual fera lendária é a mais forte? (uma vez)](#ecruteak-city-qual-fera-lendária-é-a-mais-forte-uma-vez)
+- [Ecruteak City: mostre à garota um Pokémon parecido com Ho-Oh (→ Shed Shell)](#ecruteak-city-mostre-à-garota-um-pokémon-parecido-com-ho-oh--shed-shell)
+- [Ecruteak City: as charadas de lanterna de Pokémon do vovô (→ 2 Power Bands)](#ecruteak-city-as-charadas-de-lanterna-de-pokémon-do-vovô--2-power-bands)
+- [Centro Pokémon de Ecruteak: as batalhas de treino de Gold (→ 12 Soda Pop; perdível)](#centro-pokémon-de-ecruteak-as-batalhas-de-treino-de-gold--12-soda-pop-perdível)
+- [Ecruteak City (Teatro de Dança): Sakura quer uma Water Stone (→ Spell Tag; antes da Insígnia da Ascensão)](#ecruteak-city-teatro-de-dança-sakura-quer-uma-water-stone--spell-tag-antes-da-insígnia-da-ascensão)
+- [Ecruteak City: Shellos para o garoto sem Insígnias (escolha; chance única)](#ecruteak-city-shellos-para-o-garoto-sem-insígnias-escolha-chance-única)
+- [Ecruteak City: leite para o bebê Pichu (→ libera Volt Tackle)](#ecruteak-city-leite-para-o-bebê-pichu--libera-volt-tackle)
+- [Ecruteak City: a carta do Pidgey da escritora cadeirante (→ Wise Glasses; continua o Pidgey faminto da Rota 35)](#ecruteak-city-a-carta-do-pidgey-da-escritora-cadeirante--wise-glasses-continua-o-pidgey-faminto-da-rota-35)
+- [Bell Tower: Ho-Oh é roubado (4ª rodada do Quartel-General da Liga; continua a entrada do Quartel-General da Liga de Liga Pokémon, Mt. Silver e New Bark Town)](#bell-tower-ho-oh-é-roubado-4ª-rodada-do-quartel-general-da-liga-continua-a-entrada-do-quartel-general-da-liga-de-liga-pokémon-mt-silver-e-new-bark-town)
+- [Teatro de Dança → Bell Tower: capture Ho-Oh (após o Hall da Fama final)](#teatro-de-dança--bell-tower-capture-ho-oh-após-o-hall-da-fama-final)
+- [Burned Tower: Prof. Hale, Molly e as três feras (pós-jogo; liberta Entei, Suicune e Raikou)](#burned-tower-prof-hale-molly-e-as-três-feras-pós-jogo-liberta-entei-suicune-e-raikou)
+- [Ecruteak City: pequenos extras](#ecruteak-city-pequenos-extras)
+- [Rota 38: o Murkrow que roubou uma moeda (armadilha do Nugget; → 2 Rare Candies, 2 Lava Cookies ou fique com a Amulet Coin)](#rota-38-o-murkrow-que-roubou-uma-moeda-armadilha-do-nugget--2-rare-candies-2-lava-cookies-ou-fique-com-a-amulet-coin)
+- [Rota 39: o "Recruta da Equipe Rocket" que quer $10.000 (batalha opcional Nv. 62–65)](#rota-39-o-recruta-da-equipe-rocket-que-quer-10000-batalha-opcional-nv-6265)
+- [Rota 39: o dono de Donphan que precisa de um Protector (→ Power Weight)](#rota-39-o-dono-de-donphan-que-precisa-de-um-protector--power-weight)
+- [Rota 39: a história dos Sunflora da senhora (→ Seal Case)](#rota-39-a-história-dos-sunflora-da-senhora--seal-case)
+- [MooMoo Farm: a investigação das Miltank doentes (3ª rodada do Quartel-General da Liga; leva ao Dream World)](#moomoo-farm-a-investigação-das-miltank-doentes-3ª-rodada-do-quartel-general-da-liga-leva-ao-dream-world)
+- [Olivine City: as Irmãs Caça-Estrelas (fale com elas pelo meio)](#olivine-city-as-irmãs-caça-estrelas-fale-com-elas-pelo-meio)
+- [Olivine City: Sitrus Berries → Machine Part → Diving Suit → HM05 Whirlpool (com um Tentacool)](#olivine-city-sitrus-berries--machine-part--diving-suit--hm05-whirlpool-com-um-tentacool)
+- [Café de Olivine → pescador: os três pratos e a Super Rod](#café-de-olivine--pescador-os-três-pratos-e-a-super-rod)
+- [Olivine City: dê sua Super Rod para Crystal (antes da Insígnia do Mineral; romance)](#olivine-city-dê-sua-super-rod-para-crystal-antes-da-insígnia-do-mineral-romance)
+- [Olivine City: o golpista do "Magikarp que bota ouro" (apenas se o S.S. Anne foi salvo)](#olivine-city-o-golpista-do-magikarp-que-bota-ouro-apenas-se-o-ss-anne-foi-salvo)
+- [Ginásio de Olivine: a regra de Jasmine (três Pokémon com Defense base 130+)](#ginásio-de-olivine-a-regra-de-jasmine-três-pokémon-com-defense-base-130)
+- [Farol de Olivine: remédio para Amphy (→ TM91 Flash Cannon)](#farol-de-olivine-remédio-para-amphy--tm91-flash-cannon)
+- [Rota 38 → Olivine City: pequenos extras](#rota-38--olivine-city-pequenos-extras)
 
-## Route 35: the Shuckle juice-maker wants a Jigglypuff (→ 2 Lum Berries)
+## Rota 35: o fabricante de suco de Shuckle quer um Jigglypuff (→ 2 Lum Berries)
 <!-- quest: kind=side; id=q-0270 -->
 
-**Where:** Route 35, the man with two Shuckle, a few steps north-east of the gatehouse you come out of from Goldenrod City.
+**Onde:** Rota 35, o homem com dois Shuckle, alguns passos a nordeste do portão pelo qual você sai de Goldenrod City.
 
-**Who gets it / when:** any time. One time only.
+**Quem recebe / quando:** a qualquer momento. Uma única vez.
 
-**How it works:**
-1. He wants a Jigglypuff to sing his Shuckle to sleep so they can brew Berry Juice.
-2. Talk to him with a **Jigglypuff** in your party. "Give him the Jigglypuff in your party?" → Yes, then pick it from the party screen.
-3. It must be a Jigglypuff, not an Egg, and not your only Pokémon. Any other choice just gets a complaint, and you can try again.
+**Como funciona:**
+1. Ele quer um Jigglypuff para cantar e fazer seus Shuckle dormirem, para que possam preparar Berry Juice.
+2. Fale com ele com um **Jigglypuff** na equipe. "Dar a ele o Jigglypuff da sua equipe?" → Sim, depois escolha-o na tela da equipe.
+3. Precisa ser um Jigglypuff, não um Ovo, e não seu único Pokémon. Qualquer outra escolha gera apenas uma reclamação, e você pode tentar de novo.
 
-**Reward:** **2 Lum Berries**. The Jigglypuff is gone for good; it then stands next to him.
+**Recompensa:** **2 Lum Berries**. O Jigglypuff vai embora para sempre; depois ele fica parado ao lado do homem.
 
-*Source:* script file 240 (Route 35; script 14, L2823–L4176; flag 418). Man at ≈366,310.
+*Fonte:* arquivo de script 240 (Rota 35; script 14, L2823–L4176; flag 418). Homem em ≈366,310.
 
-## Route 35: the Pidgey with a letter (starts a chain in Ecruteak City)
+## Rota 35: o Pidgey com uma carta (inicia uma sequência em Ecruteak City)
 <!-- quest: kind=side; id=q-0271 -->
 
-**Where:** Route 35, the hungry Pidgey on the east side of the route, in the northern half (about a dozen steps south-east of the north gatehouse, and 8 steps north of the Ace Trainer with a Glaceon).
+**Onde:** Rota 35, o Pidgey faminto no lado leste da rota, na metade norte (cerca de uma dúzia de passos a sudeste do portão norte, e 8 passos ao norte da Ace Trainer com um Glaceon).
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:**
-1. "This Pidgey seems very hungry. Feed it an Oran Berry?" → Yes. You need an **Oran Berry** in your Bag (it isn't taken; the game only checks that you have one). Without one: "You don't have enough Oran Berries!"
-2. Pidgey recovers. "The Pidgey seems to be carrying a letter. Read it?" → Yes. The writer's health keeps her indoors, so she can only make friends by Pidgey post. She asks you to **come to Ecruteak City** and tell her stories from your journey.
-3. Pidgey flies off. If you answer No at step 2, talk to it again to read the letter.
-4. The writer lives in Ecruteak City, in the house just east of the Pokémon Center. Until you read the letter she only says that her Pidgey hasn't come back. For what happens there, see [the Ecruteak City Pidgey letter entry](#ecruteak-city-the-wheelchair-bound-writers-pidgey-letter--wise-glasses-continues-route-35s-hungry-pidgey) below.
+**Como funciona:**
+1. "This Pidgey seems very hungry. Feed it an Oran Berry?" → Sim. Você precisa de uma **Oran Berry** na Mochila (ela não é gasta; o jogo só verifica se você tem uma). Sem nenhuma: "Você não tem Oran Berries suficientes!"
+2. O Pidgey se recupera. "O Pidgey parece estar carregando uma carta. Ler?" → Sim. A saúde da autora a mantém dentro de casa, então ela só consegue fazer amigos por correio de Pidgey. Ela pede que você **vá até Ecruteak City** contar histórias da sua jornada.
+3. O Pidgey voa para longe. Se responder Não na etapa 2, fale com ele de novo para ler a carta.
+4. A escritora mora em Ecruteak City, na casa logo a leste do Centro Pokémon. Até você ler a carta ela só diz que o Pidgey dela não voltou. Para o que acontece lá, veja [o tópico da carta do Pidgey em Ecruteak City](#ecruteak-city-a-carta-do-pidgey-da-escritora-cadeirante--wise-glasses-continua-o-pidgey-faminto-da-rota-35) abaixo.
 
-**Reward:** none here.
+**Recompensa:** nenhuma aqui.
 
-*Source:* script file 240 (script 18, L1529–L4105; HasItem 155 at L1559, no TakeItem in the file; flags 1847, 1846; L4099 clears flag 1061), 925 (Ecruteak, script 15 L637–L1197 checks flag 1061). Letter text 380#44 (health keeps her indoors; no child). Pidgey at ≈375,278; writer's house door ≈407,183 (not the Pichu house at ≈386,183).
+*Fonte:* arquivo de script 240 (script 18, L1529–L4105; HasItem 155 em L1559, sem TakeItem no arquivo; flags 1847, 1846; L4099 limpa flag 1061), 925 (Ecruteak, script 15 L637–L1197 verifica flag 1061). Texto da carta 380#44 (a saúde a mantém em casa; não é uma criança). Pidgey em ≈375,278; porta da casa da escritora ≈407,183 (não a casa do Pichu em ≈386,183).
 
-## Route 35: Granbull kid "Dog Fangs" (→ Dragon Scale)
+## Rota 35: a garota do Granbull "Dog Fangs" (→ Dragon Scale)
 <!-- quest: kind=side; id=q-0272 -->
 
-**Where:** Route 35, the Battle Girl with a Granbull, on the east side of the route about halfway along.
+**Onde:** Rota 35, a Battle Girl com um Granbull, no lado leste da rota mais ou menos na metade do caminho.
 
-**Who gets it / when:** any time. One time only.
+**Quem recebe / quando:** a qualquer momento. Uma única vez.
 
-**How it works:** "Will you play with me for a while?" → Yes, then "Can we have a Pokémon battle?" → Yes. Battle Girl Zia: Granbull, Crawdaunt, Mismagius, Zangoose, Lv. 62–65. Losing whites you out, and you can try again.
+**Como funciona:** "Você quer brincar comigo um pouco?" → Sim, depois "Can we have a Pokémon battle?" → Sim. Battle Girl Zia: Granbull, Crawdaunt, Mismagius, Zangoose, Nv. 62–65. Perder faz você desmaiar, e é possível tentar de novo.
 
-**Reward:** **Dragon Scale**.
+**Recompensa:** **Dragon Scale**.
 
-*Source:* script file 240 (script 17, L1492–L3372; flag 1778; trainer 783). Battle Girl at ≈371,297.
+*Fonte:* arquivo de script 240 (script 17, L1492–L3372; flag 1778; treinador 783). Battle Girl em ≈371,297.
 
-## National Park → Route 35: "the girl on a date with an old man" (→ 3 Heart Mail)
+## National Park → Rota 35: "a garota num encontro com um velho" (→ 3 Heart Mail)
 <!-- quest: kind=side; id=q-0273 -->
 
-**Where:** starts with the heartbroken boy in the south-east corner of Route 35, about 20 steps east of the gatehouse from Goldenrod City. The couple are at the north end of the National Park, a few steps east of the sign near the north exit.
+**Onde:** começa com o garoto de coração partido no canto sudeste da Rota 35, cerca de 20 passos a leste do portão que vem de Goldenrod City. O casal está na extremidade norte do National Park, alguns passos a leste da placa perto da saída norte.
 
-**Who gets it / when:** any time (the couple are hidden during the Bug-Catching Contest).
+**Quem recebe / quando:** a qualquer momento (o casal fica oculto durante o Concurso de Captura de Insetos).
 
-**How it works:**
-1. The boy on Route 35 heard that the girl he likes is on a date with an old man in the National Park. Until you've done step 2 he only laments.
-2. In the National Park, talk to the rich man with the young woman: "Take a look at Uncle's little girlfriend here. Young and pretty, isn't she?" Answer **No**. He takes offence and battles you: Gentleman Mr. Benz, Tentacruel, Aggron, Cacturne, Purugly (Lv. 62–65). Losing whites you out. ("Yes" just gets a boast, and you can ask again.)
-3. Go back to the boy and pick **"She's with an old man"** ("Never mind" does nothing; ask again).
+**Como funciona:**
+1. O garoto na Rota 35 ouviu dizer que a garota de quem ele gosta está num encontro com um velho no National Park. Até você fazer a etapa 2 ele só lamenta.
+2. No National Park, fale com o homem rico acompanhado da jovem: "Take a look at Uncle's little girlfriend here. Young and pretty, isn't she?" Responda **Não**. Ele se ofende e batalha com você: Gentleman Mr. Benz, Tentacruel, Aggron, Cacturne, Purugly (Nv. 62–65). Perder faz você desmaiar. ("Sim" só rende um elogio arrogante, e você pode perguntar de novo.)
+3. Volte até o garoto e escolha **"She's with an old man"** ("Never mind" não faz nada; pergunte de novo).
 
-**Reward:** **3 Heart Mail** (the present he meant for her).
+**Recompensa:** **3 Heart Mail** (o presente que ele queria dar a ela).
 
-**Notes:** the young woman calls him "my uncle", who helped her and her mother after her father died. After the battle she recognises you as the Champion and flirts (the text changes with your gender). Once you've told the boy, he only sobs.
+**Observações:** a jovem o chama de "meu tio", que ajudou ela e a mãe depois que o pai morreu. Depois da batalha ela reconhece você como Campeão e flerta (o texto muda conforme seu gênero). Depois de contar ao garoto, ele só fica soluçando.
 
-*Source:* script files 25 (National Park, scripts 39–40, L3600–L3659; flag 1917; trainer 794), 240 (script 16, L1354–L3309; menu 46/47; flag 1718). Boy at ≈380,319; couple at ≈51,16.
+*Fonte:* arquivos de script 25 (National Park, scripts 39–40, L3600–L3659; flag 1917; treinador 794), 240 (script 16, L1354–L3309; menu 46/47; flag 1718). Garoto em ≈380,319; casal em ≈51,16.
 
-## Route 36 gatehouse → National Park: the mother and the "puppy love" (two endings)
+## Portão da Rota 36 → National Park: a mãe e o "namorico" (dois finais)
 <!-- quest: kind=side; id=q-0274 -->
 
-**Where:** the mother in the National Park gatehouse on Route 36 (just inside the Route 36 door), and two school kids with a Weepinbell and a Bellossom in the west of the National Park.
+**Onde:** a mãe no portão do National Park na Rota 36 (logo dentro da porta da Rota 36), e duas crianças da escola com um Weepinbell e um Bellossom no oeste do National Park.
 
-**Who gets it / when:** any time you meet her; she doesn't check for a Badge. In practice you can only get here after the Plain Badge, when Routes 35 and 36 open. The quest shares its progress counter with the Goldenrod Gym chain; see Notes.
+**Quem recebe / quando:** sempre que você encontrá-la; ela não verifica nenhuma Insígnia. Na prática você só chega aqui após a Insígnia da Planície, quando as Rotas 35 e 36 abrem. A missão compartilha seu contador de progresso com a missão do Ginásio de Goldenrod; veja Observações.
 
-**How it works:**
-1. The mother saw her son go into the National Park with a girl and asks you to catch his "puppy love" red-handed. Answer **Yes**. (Her son is the grade-schooler with glasses.)
-2. Walk up to the kids in the park (their Weepinbell is courting the girl's Bellossom). "Catch them in the act?" → Yes. They explain their Pokémon are the couple, not them. You choose:
+**Como funciona:**
+1. A mãe viu o filho entrar no National Park com uma garota e pede para você flagrar o "namorico" dele. Responda **Sim**. (O filho dela é o garoto de óculos.)
+2. Aproxime-se das crianças no parque (o Weepinbell dele está cortejando o Bellossom da garota). "Pegá-los no flagra?" → Sim. Eles explicam que os Pokémon é que são o casal, não eles. Você escolhe:
 
-| Choice | What happens | Reward |
+| Escolha | O que acontece | Recompensa |
 |---|---|---|
-| **"You'll be great Trainers"** | You promise to handle the grown-ups. Go back to the mother and explain it was a school project. Then talk to the boy again. | **Sport Ball** (from the boy) |
-| **"Excuses mean it's true"** | The kids battle you together: School Kids Dean and Hannah, Weepinbell and Bellossom Lv. 28 (Double Battle). Win and you march the boy back to his mother, who scolds him. | **Dawn Stone** (from the mother) |
+| **"Vocês serão ótimos Treinadores"** | Você promete dar um jeito nos adultos. Volte até a mãe e explique que era um trabalho escolar. Depois fale com o garoto novamente. | **Sport Ball** (do garoto) |
+| **"Excuses mean it's true"** | As crianças enfrentam você juntas: School Kids Dean e Hannah, Weepinbell e Bellossom Nv. 28 (Batalha em Dupla). Vença e você leva o garoto de volta à mãe, que dá uma bronca nele. | **Dawn Stone** (da mãe) |
 
-**Notes:**
-- The harsh ending is final: the boy and his Weepinbell leave the park and stand next to his mother in the gatehouse, and the girl sits alone with a listless Bellossom.
-- Losing the kids' battle whites you out; you can try again.
-- The mother's and kids' progress is kept in the same counter as the Goldenrod Gym Multi Battle chain (Radio Tower → Gold → Norman). If you accepted her request while that chain was still running, the chain's progress would be overwritten (Whitney restarts it from "want the Plain Badge?"). In normal play this can't happen, because this area only opens after the Plain Badge.
+**Observações:**
+- O final rígido é definitivo: o garoto e seu Weepinbell deixam o parque e ficam parados ao lado da mãe no portão, e a garota fica sentada sozinha com um Bellossom abatido.
+- Perder a batalha contra as crianças faz você desmaiar; você pode tentar de novo.
+- O progresso da mãe e das crianças fica no mesmo contador da missão da Batalha Múltipla do Ginásio de Goldenrod (Torre de Rádio → Gold → Norman). Se você aceitasse o pedido dela enquanto aquela missão ainda estivesse em andamento, o progresso dela seria sobrescrito (Whitney recomeça a partir de "quer a Insígnia da Planície?"). Em uma partida normal isso não acontece, porque essa área só abre após a Insígnia da Planície.
 
-*Source:* script files 245 (Route 36 gatehouse, script 4, L655–L1076; var 0x408d 5→7→8 / 6; values 0–4 all get the request, no Badge check; script 5 L788 moves the boy and Weepinbell to (6,6)/(5,6) beside the mother when var = 6), 25 (National Park, script 1 L184–L2533, L3716–L4375, L5199–L5297; var 0x408d → 9; flag 548; trainers 784/785), 883 (Goldenrod Gym: var 0x408d 1–4). Mother at ≈7,6 in the gatehouse; kids at ≈24,56 in the park.
+*Fonte:* arquivos de script 245 (portão da Rota 36, script 4, L655–L1076; var 0x408d 5→7→8 / 6; valores 0–4 recebem todos o pedido, sem verificação de Insígnia; script 5 L788 move o garoto e Weepinbell para (6,6)/(5,6) ao lado da mãe quando var = 6), 25 (National Park, script 1 L184–L2533, L3716–L4375, L5199–L5297; var 0x408d → 9; flag 548; treinadores 784/785), 883 (Ginásio de Goldenrod: var 0x408d 1–4). Mãe em ≈7,6 no portão; crianças em ≈24,56 no parque.
 
-## Route 36: the odd tree (after the Plain Badge)
+## Rota 36: a árvore estranha (após a Insígnia da Planície)
 <!-- quest: kind=main; id=q-0275 -->
 
-**Where:** Route 36, the odd tree at the junction west of the Violet City gatehouse.
+**Onde:** Rota 36, a árvore estranha no cruzamento a oeste do portão de Violet City.
 
-**Who gets it / when:** story. Nothing moves the tree before the Plain Badge. After it, **Crystal and Gold** (with Bayleef and Quilava) wait just south of the tree.
+**Quem recebe / quando:** história. Nada tira a árvore do lugar antes da Insígnia da Planície. Depois dela, **Crystal e Gold** (com Bayleef e Quilava) esperam logo ao sul da árvore.
 
-**How it works:** talk to **Crystal**. She got a Squirt Bottle from Ms. Saki at the Goldenrod Flower Shop and waters the tree. It turns out to be a **Sudowoodo**, which runs off. The way north to Ecruteak City (and east to Violet City) is open.
+**Como funciona:** fale com **Crystal**. Ela conseguiu uma Squirt Bottle com Ms. Saki na Floricultura de Goldenrod e rega a árvore. Ela revela ser um **Sudowoodo**, que foge. O caminho ao norte para Ecruteak City (e a leste para Violet City) fica aberto.
 
-**Reward:** the road.
+**Recompensa:** a estrada liberada.
 
-**Notes:**
-- You don't need the Squirt Bottle yourself; Crystal does it. Using Cut on the tree does nothing.
-- An unmasked Sudowoodo stands further west on Route 36, about a dozen steps east of Lily and her uncle by the National Park gate. It's already there from the Plain Badge, before the tree scene (a quirk; see [Known issues](known-issues.md#prof-birch-and-the-unmasked-sudowoodo)). It won't budge until you do the Rock Incense quest below.
-- To be safe, do this scene **before your first visit inside the Pokéathlon Dome** (see [Known issues](known-issues.md#radio-tower-ecruteak-city-and-olivine-city)).
+**Observações:**
+- Você mesmo não precisa da Squirt Bottle; Crystal faz isso. Usar Cut na árvore não faz nada.
+- Um Sudowoodo sem disfarce fica mais a oeste na Rota 36, cerca de uma dúzia de passos a leste de Lily e do tio perto do portão do National Park. Ele já aparece lá desde a Insígnia da Planície, antes da cena da árvore (uma peculiaridade; veja [Problemas conhecidos](known-issues.md#prof-birch-e-o-sudowoodo-desmascarado)). Ele não sai do lugar até você fazer a missão do Rock Incense abaixo.
+- Por segurança, faça esta cena **antes da sua primeira visita ao interior do Pokéathlon Dome** (veja [Problemas conhecidos](known-issues.md#radio-tower-ecruteak-city-e-olivine-city)).
 
-*Source:* script file 243 (Route 36, script 14, L634–L1217; flags 551, 463), 883 (Goldenrod Gym L617–L621 clears flags 111 and 551). Tree at ≈415,246; the second Sudowoodo at ≈392,235 (object 20) is hidden only by flag 111, which the Plain Badge clears (file 883 L617) and only the Rock Incense quest sets (file 243 L3814).
+*Fonte:* arquivo de script 243 (Rota 36, script 14, L634–L1217; flags 551, 463), 883 (Ginásio de Goldenrod L617–L621 limpa flags 111 e 551). Árvore em ≈415,246; o segundo Sudowoodo em ≈392,235 (objeto 20) fica oculto apenas pela flag 111, que a Insígnia da Planície limpa (arquivo 883 L617) e apenas a missão do Rock Incense marca (arquivo 243 L3814).
 
-## Route 36: Lily's uncle and the Sudowoodo (Rock Incense → $10,000 + Power Lens)
+## Rota 36: o tio de Lily e o Sudowoodo (Rock Incense → $10.000 + Power Lens)
 <!-- quest: kind=side; id=q-0276 -->
 
-**Where:** Route 36, the man and the little girl Lily, a few steps north-east of the National Park gatehouse door. The Sudowoodo stands about a dozen steps east of them.
+**Onde:** Rota 36, o homem e a menininha Lily, alguns passos a nordeste da porta do portão do National Park. O Sudowoodo fica cerca de uma dúzia de passos a leste deles.
 
-**Who gets it / when:** after the odd-tree scene, with a **Rock Incense** in your Bag (from [the girl at the Ruins of Alph](08-cherrygrove-to-azalea.md#ruins-of-alph-the-girl-who-saw-her-own-face--rock-incense), or an item ball in Diglett's Cave).
+**Quem recebe / quando:** depois da cena da árvore estranha, com um **Rock Incense** na Mochila (da [garota nas Ruins of Alph](08-cherrygrove-to-azalea.md#ruins-of-alph-a-garota-que-viu-o-próprio-rosto--rock-incense), ou de uma Poké Ball de item em Diglett's Cave).
 
-**How it works:**
-1. The uncle boasts he's an expert catcher; Lily wants him to catch the Sudowoodo from the odd tree.
-2. Talk to him while carrying the Rock Incense. The Sudowoodo is drawn to its scent and walks over, and Lily thinks her uncle called it.
-3. He admits he can't catch Pokémon and begs you to sell him the Rock Incense so Sudowoodo will stay. **You can't really refuse:** "No" just repeats the question.
+**Como funciona:**
+1. O tio se gaba de ser um capturador experiente; Lily quer que ele capture o Sudowoodo da árvore estranha.
+2. Fale com ele carregando o Rock Incense. O Sudowoodo é atraído pelo cheiro e caminha até lá, e Lily acha que o tio o chamou.
+3. Ele admite que não sabe capturar Pokémon e implora para você vender o Rock Incense a ele para que o Sudowoodo fique. **Não dá realmente para recusar:** "Não" apenas repete a pergunta.
 
-**Reward:** **$10,000** and a **Power Lens**. The Sudowoodo stays with Lily (it's not catchable).
+**Recompensa:** **$10.000** e uma **Power Lens**. O Sudowoodo fica com Lily (não é capturável).
 
-*Source:* script file 243 (script 21, L2127–L3824; item 315; flags 137, 111). Uncle at ≈379,235; Sudowoodo at ≈392,235.
+*Fonte:* arquivo de script 243 (script 21, L2127–L3824; item 315; flags 137, 111). Tio em ≈379,235; Sudowoodo em ≈392,235.
 
-## Route 36 gatehouse → Blackthorn City: the runaway Dragonair Trainer (→ Play Rough tutor)
+## Portão da Rota 36 → Blackthorn City: o Treinador fujão de Dragonair (→ tutor de Play Rough)
 <!-- quest: kind=side; id=q-0277 -->
 
-**Where:** the Violet City–Route 36 gatehouse, the Ace Trainer near the west door. His parents live in Blackthorn City. The Move Deleter's door is the westmost door in the row with the Poké Mart and Pokémon Center; the parents' door is about ten steps north of it, on the west side of town (not the Move Deleter's room).
+**Onde:** o portão entre Violet City e a Rota 36, o Ace Trainer perto da porta oeste. Os pais dele moram em Blackthorn City. A porta do Move Deleter é a mais a oeste na fileira com a Loja Pokémon e o Centro Pokémon; a porta dos pais fica cerca de dez passos ao norte dela, no lado oeste da cidade (não é a sala do Move Deleter).
 
-**Who gets it / when:** any time; you need to reach Blackthorn City to finish it.
+**Quem recebe / quando:** a qualquer momento; você precisa chegar a Blackthorn City para concluir.
 
-**How it works:**
-1. Talk to him: he's the Dragonair user you beat in the underground battles in Kanto. He left Blackthorn almost three years ago, has won hardly any Badges and is too ashamed to go home.
-2. In Blackthorn City, go into his parents' house and talk to the **father** (a few steps straight ahead from the door). He tells you their son left to train with his Dragonair and never came back.
-3. Return to the gatehouse and talk to him. "Convince him to go home?" → **Yes**. He goes home.
-4. Back in Blackthorn, his father thanks you.
+**Como funciona:**
+1. Fale com ele: ele é o usuário de Dragonair que você derrotou nas batalhas subterrâneas em Kanto. Ele saiu de Blackthorn há quase três anos, mal conquistou Insígnias e sente vergonha demais para voltar para casa.
+2. Em Blackthorn City, entre na casa dos pais dele e fale com o **pai** (alguns passos direto à frente a partir da porta). Ele conta que o filho saiu para treinar com seu Dragonair e nunca mais voltou.
+3. Volte ao portão e fale com ele. "Convince him to go home?" → **Sim**. Ele volta para casa.
+4. De volta a Blackthorn, o pai agradece.
 
-**Reward:** his father offers to teach **Play Rough** (free, any time you ask). From rc8 he teaches Play Rough. On rc7 and earlier the move he actually taught was **[Flail](/moves/flail/)** (a hack bug; see [Known issues](known-issues.md#play-rough-tutor-teaches-flail)).
+**Recompensa:** o pai oferece ensinar **Play Rough** (de graça, sempre que você pedir). A partir da rc8 ele ensina Play Rough. Na rc7 e anteriores, o movimento que ele ensinava de fato era **[Flail](/moves/flail/)** (um bug da hack; veja [Problemas conhecidos](known-issues.md#tutor-de-play-rough-ensina-flail)).
 
-**Notes:** if you haven't talked to his father yet, he only tells his story.
+**Observações:** se você ainda não tiver falado com o pai dele, ele apenas conta a própria história.
 
-*Source:* script files 862 (gatehouse, script 3, L181–L674; flags 391, 390, 513), 944 (Blackthorn Move Tutor house, script 8, L463–L481 and L787–L1001). Ace Trainer at ≈3,6 in the gatehouse. The parent at ≈37,5 is the father (626#54 我和孩子他妈, "his mother and I"). His room is reached from Blackthorn door ≈660,165; the Move Deleter's room is door ≈658,176. The tutor teaches move 175 (Flail) instead of Play Rough: decision D-1305.
+*Fonte:* arquivos de script 862 (portão, script 3, L181–L674; flags 391, 390, 513), 944 (casa do Move Tutor de Blackthorn, script 8, L463–L481 e L787–L1001). Ace Trainer em ≈3,6 no portão. O pai em ≈37,5 é o pai (626#54 我和孩子他妈, "eu e a mãe dele"). A sala dele é acessada pela porta ≈660,165 de Blackthorn; a sala do Move Deleter fica na porta ≈658,176. O tutor ensina o movimento 175 (Flail) em vez de Play Rough: decisão D-1305.
 
-## National Park: the Bug-Catching Contest
+## National Park: o Concurso de Captura de Insetos
 <!-- quest: kind=side; id=q-0278 -->
 
-**Where:** the National Park; register with the officer in either National Park gatehouse (Route 35 or Route 36 side).
+**Onde:** o National Park; inscreva-se com o policial em qualquer um dos portões do National Park (lado da Rota 35 ou da Rota 36).
 
-**Who gets it / when:** **Tuesdays, Thursdays and Saturdays** only, once per day.
+**Quem recebe / quando:** **apenas às terças, quintas e sábados**, uma vez por dia.
 
-**How it works:** the usual HeartGold contest. You enter with one Pokémon (the lead) and 20 Sport Balls. Your other Pokémon are held for you; with a full party the PC must have space. Catch one Bug Pokémon and keep the best one. Only Sport Balls work in the park during the contest. Time runs out or you can quit early at the gate.
+**Como funciona:** o concurso habitual de HeartGold. Você entra com um Pokémon (o líder) e 20 Sport Balls. Seus outros Pokémon ficam guardados; com a equipe cheia, o PC precisa ter espaço. Capture um Pokémon Inseto e fique com o melhor. Apenas Sport Balls funcionam no parque durante o concurso. O tempo acaba ou você pode sair antes no portão.
 
-**Reward:** a prize for first, second and third place and a consolation prize for everyone else, picked by the game itself rather than by a person you talk to. Which items this hack hands out isn't confirmed yet. If your Bag is full, the officer keeps your prize for your next visit.
+**Recompensa:** um prêmio para primeiro, segundo e terceiro lugar e um prêmio de consolação para os demais, escolhido pelo próprio jogo e não por alguém com quem você fala. Ainda não foi confirmado quais itens esta hack entrega. Se sua Mochila estiver cheia, o policial guarda o prêmio para sua próxima visita.
 
-**Notes:** during the contest most of the park's usual visitors (the couples, Will and Karen, the Charm tutor) are hidden.
+**Observações:** durante o concurso, a maioria dos visitantes habituais do parque (os casais, Will e Karen, a tutora de Charm) fica oculta.
 
-*Source:* script files 242, 245 (gatehouses; weekday checks at file 242 L205–L1492), 151 (common contest script: registration L253–L612, judging L832–L1268; flag 2727 = entered today).
+*Fonte:* arquivos de script 242, 245 (portões; verificações de dia da semana no arquivo 242 L205–L1492), 151 (script comum do concurso: inscrição L253–L612, julgamento L832–L1268; flag 2727 = participou hoje).
 
-## Route 35 / Route 36 / National Park: small extras
+## Rota 35 / Rota 36 / National Park: pequenos extras
 <!-- quest: kind=side; id=q-0279 -->
 
-- **National Park, Charm tutor:** the woman in the north-west of the park, about ten steps south of the north exit. She teaches **Charm** for a **Nugget** (listed in the [tutor table](/tutors/)).
-- **National Park, Will and Karen:** on the west side of the park, straight across from the east entrance. From the Plain Badge until Silver's scene on Route 37, the two ex-Elite Four stand here and mock you for coming to the "number one date spot" alone. "Teach them a lesson?" → Yes starts a **Double Battle** against Rocket Elites Will and Karen (six Pokémon each, **Lv. 90**). Losing whites you out. Winning gives nothing but their parting shots. **Answering No closes the offer for good:** afterwards they only say they're League-certified and you'd need evidence, and they never offer the battle again.
-- **National Park, date couples** (optional Double Battles, no reward): Rich Boy Alan & Lady Olivia (about ten steps north of the south entrance), Veteran Wilbur & Veteran Nancy (west side, east of the puppy-love kids), Karate King Ming & Aroma Lady Connie (just south of the east entrance), Ace Trainers Everett & Penny (middle of the park's north half). Lv. 62–65. One win each.
-- **National Park, Bugsy:** about 17 steps west of the east entrance. After your final Hall of Fame entry, on **Mondays, Wednesdays and Fridays**, Bugsy offers a photo.
-- **Route 35, Ace Trainer Marshal** (the man with a Glaceon, east side of the route): Single or Double Battle on request, Lv. 81–82, repeatable, no reward.
-- **Route 36, Arthur (Thursdays):** a few steps north of the gatehouse door that leads south to the Ruins of Alph. The weekday brother gives a **Hard Stone**. If you've met all seven siblings he gives your lead Pokémon a ribbon instead; the gift ends normally from rc8 (on rc7 and earlier its message stayed on screen until you walked away or pressed X; [known issue](known-issues.md#arthurs-ribbon-message)).
-- **Route 36, Honey seller** (the man with two Combee, a few steps west of the Violet City gatehouse): sells Honey, 1/3/5/10 for $200/$600/$1,000/$2,000.
-- **Pokéathlon Dome**: the usual HeartGold Pokéathlon. Three fans each give a **Rare Candy** once your records pass their goal: the old woman on 1F for **1,000 total jumps**, the man on 1F for **2,001 total tackles**, the man outside the Dome for **1,000 total dashes**.
+- **National Park, tutora de Charm:** a mulher no noroeste do parque, cerca de dez passos ao sul da saída norte. Ela ensina **Charm** por um **Nugget** (listada na [tabela de tutores](/tutors/)).
+- **National Park, Will e Karen:** no lado oeste do parque, bem em frente à entrada leste. Da Insígnia da Planície até a cena de Silver na Rota 37, os dois ex-membros da Elite dos Quatro ficam aqui e zombam de você por vir sozinho ao "ponto número um de encontros". "Teach them a lesson?" → Sim inicia uma **Batalha em Dupla** contra os Elites Rocket Will e Karen (seis Pokémon cada, **Nv. 90**). Perder faz você desmaiar. Vencer não dá nada além das provocações finais deles. **Responder Não encerra a oferta para sempre:** depois disso eles só dizem que são certificados pela Liga e você precisaria de provas, e nunca mais oferecem a batalha.
+- **National Park, casais em encontro** (Batalhas em Dupla opcionais, sem recompensa): Rich Boy Alan & Lady Olivia (cerca de dez passos ao norte da entrada sul), Veteran Wilbur & Veteran Nancy (lado oeste, a leste das crianças do namorico), Karate King Ming & Aroma Lady Connie (logo ao sul da entrada leste), Ace Trainers Everett & Penny (meio da metade norte do parque). Nv. 62–65. Uma vitória em cada.
+- **National Park, Bugsy:** cerca de 17 passos a oeste da entrada leste. Após sua entrada final no Hall da Fama, às **segundas, quartas e sextas-feiras**, Bugsy oferece uma foto.
+- **Rota 35, Ace Trainer Marshal** (o homem com um Glaceon, lado leste da rota): Batalha Simples ou em Dupla mediante pedido, Nv. 81–82, repetível, sem recompensa.
+- **Rota 36, Arthur (quintas-feiras):** alguns passos ao norte da porta do portão que leva ao sul para as Ruins of Alph. O irmão da quinta-feira dá uma **Hard Stone**. Se você tiver encontrado todos os sete irmãos, ele dá uma fita ao seu Pokémon líder no lugar; o presente termina normalmente a partir da rc8 (na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; [problema conhecido](known-issues.md#mensagem-da-ribbon-do-arthur)).
+- **Rota 36, vendedor de Honey** (o homem com dois Combee, alguns passos a oeste do portão de Violet City): vende Honey, 1/3/5/10 por $200/$600/$1.000/$2.000.
+- **Pokéathlon Dome**: o Pokéathlon habitual de HeartGold. Três fãs dão um **Rare Candy** cada quando seus recordes passam da meta deles: a senhora no 1F por **1.000 saltos no total**, o homem no 1F por **2.001 investidas no total**, o homem do lado de fora do Dome por **1.000 corridas no total**.
 
-*Source:* Charm tutor: file 25 script 41 (≈32,25). Will and Karen: file 25 scripts 7–8, trainers 786/787, flags 730, 1604, 1620 (≈27,39); No → L2620 sets flag 1620, after which script 7 jumps to L2574 (91#129 / #130 lines). Date couples: file 25 scripts 9–10, 30–33, 36–37 (Alan & Olivia ≈40,77; Wilbur & Nancy ≈39,56; Ming & Connie ≈72,45; Everett & Penny ≈48,33). Bugsy: file 25 script 27, flag 648 (≈58,39). Marshal: file 240 script 15 (≈373,286). Arthur: file 243 script 2 (≈431,244); ribbon freeze D-1331. Honey seller: file 243 script 12 (≈443,244). Pokéathlon fans: files 122 L1343–L2363, 123 scripts 22–23.
+*Fonte:* tutora de Charm: arquivo 25 script 41 (≈32,25). Will e Karen: arquivo 25 scripts 7–8, treinadores 786/787, flags 730, 1604, 1620 (≈27,39); Não → L2620 marca flag 1620, após o qual o script 7 salta para L2574 (falas 91#129 / #130). Casais: arquivo 25 scripts 9–10, 30–33, 36–37 (Alan & Olivia ≈40,77; Wilbur & Nancy ≈39,56; Ming & Connie ≈72,45; Everett & Penny ≈48,33). Bugsy: arquivo 25 script 27, flag 648 (≈58,39). Marshal: arquivo 240 script 15 (≈373,286). Arthur: arquivo 243 script 2 (≈431,244); travamento da fita D-1331. Vendedor de Honey: arquivo 243 script 12 (≈443,244). Fãs do Pokéathlon: arquivos 122 L1343–L2363, 123 scripts 22–23.
 
-## Burned Tower → Bell Tower gate: bring Morty to the Marauder (story; the gate quiz)
+## Burned Tower → Bell Tower (portão): leve Morty até Marauder (história; o quiz do portão)
 <!-- quest: kind=main; id=q-0280 -->
 
-**Where:** Burned Tower (north-west Ecruteak), the Bell Tower gatehouse (at the north end of town, east of the Burned Tower), Bellchime Trail behind it.
+**Onde:** Burned Tower (noroeste de Ecruteak), o portão da Bell Tower (na extremidade norte da cidade, a leste da Burned Tower) e Bellchime Trail atrás dele.
 
-**Who gets it / when:** the Ecruteak story chapter, after Silver's scene on Route 37.
+**Quem recebe / quando:** o capítulo da história de Ecruteak, após a cena de Silver na Rota 37.
 
-**How it works:**
-1. In the Burned Tower basement a man in a red cape (the **Marauder**) is about to smash the Sealing Mirror. Pick the option to stop him. He says he'll only listen to Morty. "I'll give you today…" is only talk: there is no real time limit.
-2. Go to the Bell Tower gatehouse. The guard at the back says the tower is closed. Choose **"I'm the Champion. I need Morty."**, then **Yes** to answer his questions. All six must be right in one go; one wrong answer ends it ("Wrong answer…") and you start again from question 1. The old man on the left tells the legend if you want hints.
+**Como funciona:**
+1. No subsolo da Burned Tower, um homem de capa vermelha (o **Marauder**) está prestes a quebrar o Sealing Mirror. Escolha a opção para detê-lo. Ele diz que só vai ouvir Morty. "Hoje eu vou te dar…" é só conversa: não há limite real de tempo.
+2. Vá ao portão da Bell Tower. O guarda lá atrás diz que a torre está fechada. Escolha **"Sou o Campeão. Preciso do Morty."**, depois **Sim** para responder às perguntas dele. Todas as seis precisam estar certas de uma vez; um erro encerra ("Wrong answer…") e você recomeça da pergunta 1. O senhor à esquerda conta a lenda se quiser dicas.
 
-| Question | Answer |
+| Pergunta | Resposta |
 |---|---|
-| What did Ho-Oh later do for the three Pokémon that burned to death? | **Revived them** |
-| Which three Pokémon are the legendary beasts? | **Raikou/Entei/Suicune** |
-| What did Ho-Oh do to them to keep them from clashing with people? | **Sealed them in a mirror** |
-| What did Ho-Oh choose to do itself? | **Left Ecruteak City** |
-| When will Ho-Oh and the beasts return? | **When people need them** |
-| What kind of Pokémon is Ho-Oh? | **Kind and forgiving** |
+| O que Ho-Oh fez depois pelos três Pokémon que morreram queimados? | **Revived them** |
+| Quais três Pokémon são as feras lendárias? | **Raikou/Entei/Suicune** |
+| O que Ho-Oh fez com eles para evitar conflitos com as pessoas? | **Sealed them in a mirror** |
+| O que o próprio Ho-Oh decidiu fazer? | **Left Ecruteak City** |
+| Quando Ho-Oh e as feras retornarão? | **When people need them** |
+| Que tipo de Pokémon é Ho-Oh? | **Kind and forgiving** |
 
-3. Walk up Bellchime Trail to Morty and Eusine (cutscene).
-4. Back in the Burned Tower: Gold and Silver at the entrance, then in the basement the Marauder breaks the seal and Team Rocket attacks. You fight **Marauder and Maxie together in a Double Battle** on your own. Losing whites you out; the scene replays.
+3. Suba por Bellchime Trail até Morty e Eusine (cena).
+4. De volta à Burned Tower: Gold e Silver na entrada, depois no subsolo Marauder quebra o selo e a Equipe Rocket ataca. Você enfrenta **Marauder e Maxie juntos em uma Batalha em Dupla** sozinho. Perder faz você desmaiar; a cena toca de novo.
 
-**Reward:** the story moves on. Afterwards Morty's Gym opens (until then a man a few steps inside the entrance says Morty is away at the Bell Tower, and he stands in the only way in), and Gold's training (below), the Aura Sphere tutor in the gatehouse and the Poltergeist disciple in the Gym appear.
+**Recompensa:** a história avança. Depois o Ginásio de Morty abre (até então um homem alguns passos dentro da entrada diz que Morty está na Bell Tower, e ele bloqueia o único caminho), e o treino de Gold (abaixo), o tutor de Aura Sphere no portão e o discípulo de Poltergeist no Ginásio aparecem.
 
-*Source:* script file 23 (script 5 L3965–L5402 sets 0x4098 = 4; script 4 sets 6; script 1 L1482 trainers 800 + 822, L3517 sets 7 and flag 462), file 922 (script 1, L370–L947, flag 457), file 22 (script 7, sets 0x4098 = 5), file 918 obj 6 (flag 462). Gatehouse door ≈392,153. The Gym man (≈16,49, hidden by flag 462) stands on the only tile leading onto the invisible floor.
+*Fonte:* arquivo de script 23 (script 5 L3965–L5402 define 0x4098 = 4; script 4 define 6; script 1 L1482 treinadores 800 + 822, L3517 define 7 e flag 462), arquivo 922 (script 1, L370–L947, flag 457), arquivo 22 (script 7, define 0x4098 = 5), arquivo 918 obj 6 (flag 462). Porta do portão ≈392,153. O homem do Ginásio (≈16,49, oculto pela flag 462) fica no único quadrado que leva ao piso invisível.
 
-## Ecruteak Gym: Morty's Ghost challenge (the Fog Badge)
+## Ginásio de Ecruteak: o desafio Fantasma de Morty (a Insígnia da Névoa)
 <!-- quest: kind=main; id=q-0281 -->
 
-**Where:** Ecruteak Gym (south-west of town). Morty is at the back, past the invisible-floor maze.
+**Onde:** Ginásio de Ecruteak (sudoeste da cidade). Morty fica ao fundo, depois do labirinto de piso invisível.
 
-**Who gets it / when:** after the Burned Tower chapter above. See Notes for when Morty refuses.
+**Quem recebe / quando:** depois do capítulo da Burned Tower acima. Veja Observações para saber quando Morty recusa.
 
-**How it works:** Morty only battles a **full party of six** from his accepted list (meant to be Psychic- and Ghost-types). The match is a **Double Battle** against Morty's six, sent out two at a time (see [Known issues](known-issues.md#mortys-lv-1-pokémon) for its Lv. 1 members).
-- Fewer than six Pokémon: "You're carrying fewer than six Pokémon…"
-- Any Pokémon he doesn't accept: "Some of the Pokémon you're carrying…". The game checks a fixed list of species, not types (Eggs are skipped by the species check). Psychic and Ghost lines from Gens 1–4 are accepted, plus **Golduck** and **Noctowl** (Psychic in this hack). **Exeggutor and Rotom are refused.** Stunfisk, Yungoos and Gumshoos also slip through.
-- Full list from Gens 1–4: Abra line, Slowpoke line (incl. Slowking), Gastly line, Drowzee, Hypno, Exeggcute, Starmie, Mr. Mime, Mime Jr., Jynx, Smoochum, Mewtwo, Mew, Natu, Xatu, Espeon, Misdreavus, Mismagius, Unown, Wobbuffet, Wynaut, Girafarig, Lugia, Celebi, Ralts line, Gallade, Shedinja, Sableye, Meditite, Medicham, Spoink, Grumpig, Lunatone, Solrock, Baltoy, Claydol, Shuppet, Banette, Duskull line, Chimecho, Chingling, Beldum line, Latias, Latios, Jirachi, Deoxys, Drifloon, Drifblim, Bronzor, Bronzong, Spiritomb, Froslass, Uxie, Mesprit, Azelf, Giratina, Cresselia, Golduck, Noctowl. Exeggutor and Rotom are refused, although they are Psychic/Ghost.
-- Losing whites you out; try again.
+**Como funciona:** Morty só batalha contra uma **equipe completa de seis** da lista aceita por ele (pensada para tipos Psíquico e Fantasma). A luta é uma **Batalha em Dupla** contra os seis de Morty, mandados de dois em dois (veja [Problemas conhecidos](known-issues.md#pokémon-nv-1-do-morty) para os membros Nv. 1 dele).
+- Menos de seis Pokémon: "Você está carregando menos de seis Pokémon…"
+- Qualquer Pokémon que ele não aceite: "Alguns dos Pokémon que você está carregando…". O jogo verifica uma lista fixa de espécies, não tipos (Ovos são pulados pela verificação de espécies). Linhas Psíquico e Fantasma das gerações 1–4 são aceitas, além de **Golduck** e **Noctowl** (Psíquico nesta hack). **Exeggutor e Rotom são recusados.** Stunfisk, Yungoos e Gumshoos também passam.
+- Lista completa das gerações 1–4: linha Abra, linha Slowpoke (incl. Slowking), linha Gastly, Drowzee, Hypno, Exeggcute, Starmie, Mr. Mime, Mime Jr., Jynx, Smoochum, Mewtwo, Mew, Natu, Xatu, Espeon, Misdreavus, Mismagius, Unown, Wobbuffet, Wynaut, Girafarig, Lugia, Celebi, linha Ralts, Gallade, Shedinja, Sableye, Meditite, Medicham, Spoink, Grumpig, Lunatone, Solrock, Baltoy, Claydol, Shuppet, Banette, linha Duskull, Chimecho, Chingling, linha Beldum, Latias, Latios, Jirachi, Deoxys, Drifloon, Drifblim, Bronzor, Bronzong, Spiritomb, Froslass, Uxie, Mesprit, Azelf, Giratina, Cresselia, Golduck, Noctowl. Exeggutor e Rotom são recusados, embora sejam Psíquico/Fantasma.
+- Perder faz você desmaiar; tente de novo.
 
-**Reward:** **Fog Badge**, **TM30 Shadow Ball**, Morty's number. Afterwards Morty offers repeatable practice battles (Single or Double, no restrictions), and his disciple by the door teaches **Poltergeist** (free, Ghost-types).
+**Recompensa:** **Insígnia da Névoa**, **TM30 Shadow Ball**, o telefone de Morty. Depois Morty oferece batalhas de treino repetíveis (Simples ou em Dupla, sem restrições), e o discípulo dele junto à porta ensina **Poltergeist** (de graça, para tipos Fantasma).
 
-**Notes:** Morty won't give the Gym battle in two windows of the League HQ investigation ([League HQ](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)): while the League has sent you to him about the Rainbow Wing, and **after Ho-Oh is stolen at the Bell Tower until your final Hall of Fame entry** ("We must defeat Team Rocket and rescue Ho-Oh!"). Get the badge before League HQ round 4. After the final Hall of Fame he asks for "three Pokémon… 3-on-3", but the check still needs six (see [Known issues](known-issues.md#radio-tower-ecruteak-city-and-olivine-city)).
+**Observações:** Morty não aceita a batalha de Ginásio em duas janelas da investigação do Quartel-General da Liga ([Quartel-General da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)): enquanto a Liga tiver enviado você a ele por causa da Rainbow Wing, e **depois que Ho-Oh é roubado na Bell Tower até sua entrada final no Hall da Fama** ("We must defeat Team Rocket and rescue Ho-Oh!"). Pegue a insígnia antes da 4ª rodada do Quartel-General da Liga. Depois do Hall da Fama final ele pede "three Pokémon… 3-on-3", mas a verificação ainda exige seis (veja [Problemas conhecidos](known-issues.md#radio-tower-ecruteak-city-e-olivine-city)).
 
-*Source:* script file 918 (script 2; L1055–L13734 party checks, 660 `PlayerHasSpecies` refusals; L1055–L1133 refuse party sizes 1–5; `TrainerBattle [31, 31, 0, 0]` at L13687, trainer 31 = Gengar, Dusclops, Mismagius Lv. 80 + Mimikyu, Dhelmise, Sinistcha Lv. 1; PlayerHasSpecies skips Eggs (arm9 0x0204D3D4); L14662 TM30; L500 var 0x40a9 ≥ 5 + flag 2261; L635 var 0x40a9 = 3).
+*Fonte:* arquivo de script 918 (script 2; L1055–L13734 verificações de equipe, 660 recusas `PlayerHasSpecies`; L1055–L1133 recusam tamanhos de equipe 1–5; `TrainerBattle [31, 31, 0, 0]` em L13687, treinador 31 = Gengar, Dusclops, Mismagius Nv. 80 + Mimikyu, Dhelmise, Sinistcha Nv. 1; PlayerHasSpecies pula Ovos (arm9 0x0204D3D4); L14662 TM30; L500 var 0x40a9 ≥ 5 + flag 2261; L635 var 0x40a9 = 3).
 
-## Ecruteak City: which legendary beast is strongest? (one-time)
+## Ecruteak City: qual fera lendária é a mais forte? (uma vez)
 <!-- quest: kind=side; id=q-0282 -->
 
-**Where:** two kids arguing in the middle of town, about a dozen steps west of the Dance Theater door.
+**Onde:** duas crianças discutindo no meio da cidade, cerca de uma dúzia de passos a oeste da porta do Teatro de Dança.
 
-**Who gets it / when:** any time; one answer per game.
+**Quem recebe / quando:** a qualquer momento; uma resposta por jogo.
 
-**How it works:** they ask you to settle it.
+**Como funciona:** eles pedem para você resolver a discussão.
 
-| Answer | Result |
+| Resposta | Resultado |
 |---|---|
-| **Raikou** | the Entei fan battles you (Magby) → **3 Cheri Berries** |
-| **Entei** | the Raikou fan battles you (Elekid) → **3 Rawst Berries** |
-| Suicune | they both laugh at you; nothing |
-| None of them | both battle you in a Double Battle; nothing |
+| **Raikou** | o fã de Entei enfrenta você (Magby) → **3 Cheri Berries** |
+| **Entei** | o fã de Raikou enfrenta você (Elekid) → **3 Rawst Berries** |
+| Suicune | os dois riem de você; nada |
+| Nenhum deles | ambos enfrentam você em uma Batalha em Dupla; nada |
 
-**Notes:** losing whites you out and the question comes back. After the answer they just repeat their favourite.
+**Observações:** perder faz você desmaiar e a pergunta volta. Depois da resposta eles só repetem o favorito de cada um.
 
-*Source:* script file 916 (scripts 26, 27; L3611–L4253; trainers 802, 803; flag 782). Kids at ≈385,171.
+*Fonte:* arquivo de script 916 (scripts 26, 27; L3611–L4253; treinadores 802, 803; flag 782). Crianças em ≈385,171.
 
-## Ecruteak City: show the girl a Pokémon like Ho-Oh (→ Shed Shell)
+## Ecruteak City: mostre à garota um Pokémon parecido com Ho-Oh (→ Shed Shell)
 <!-- quest: kind=side; id=q-0283 -->
 
-**Where:** west end of town, a few steps east of the Route 38 gate.
+**Onde:** ponta oeste da cidade, alguns passos a leste do portão da Rota 38.
 
-**How it works:** she asks to see a Pokémon as stunning as Ho-Oh. Pick one from your party: **Fearow**, **Rapidash** or **Milotic**. Anything else "looks pretty ordinary"; try again any time.
+**Como funciona:** ela pede para ver um Pokémon tão deslumbrante quanto Ho-Oh. Escolha um da sua equipe: **Fearow**, **Rapidash** ou **Milotic**. Qualquer outro "parece bem comum"; tente de novo a qualquer momento.
 
-**Reward:** **Shed Shell** (once).
+**Recompensa:** **Shed Shell** (uma vez).
 
-*Source:* script file 916 (script 29, L2393–L6002; flag 459). Girl at ≈365,167.
+*Fonte:* arquivo de script 916 (script 29, L2393–L6002; flag 459). Garota em ≈365,167.
 
-## Ecruteak City: Grandpa's Pokémon lantern riddles (→ 2 Power Bands)
+## Ecruteak City: as charadas de lanterna de Pokémon do vovô (→ 2 Power Bands)
 <!-- quest: kind=side; id=q-0284 -->
 
-**Where:** old man on the east side, about nine steps north of the Poké Mart door.
+**Onde:** senhor de idade no lado leste, cerca de nove passos ao norte da porta da Loja Pokémon.
 
-**How it works:** say you want to play. For each of five riddles, answer with the **last digit of the Pokémon's National Pokédex number** (menu 1–8). You only find out at the end whether you got all five.
+**Como funciona:** diga que quer brincar. Para cada uma das cinco charadas, responda com o **último dígito do número na Pokédex Nacional do Pokémon** (menu 1–8). Você só descobre no final se acertou todas as cinco.
 
-| Riddle | Answer | (Pokémon) |
+| Charada | Resposta | (Pokémon) |
 |---|---|---|
-| 1. "A horn on its head, a neck so long…" | **8** | Rapidash (#078) |
-| 2. "Round head, round hands, a body round too…" | **5** | not identified |
-| 3. "Eyes like bronze bells, a body like a nail…" | **3** | Yanma (#193) |
-| 4. "A plump old lady with a house on her back…" | **7** | probably Dwebble (#557) |
-| 5. "Wide bill, big eyes, a tuft on its head…" | **4** | Psyduck (#054) |
+| 1. "Um chifre na cabeça, um pescoço tão longo…" | **8** | Rapidash (#078) |
+| 2. "Cabeça redonda, mãos redondas, um corpo redondo também…" | **5** | não identificado |
+| 3. "Olhos como sinos de bronze, um corpo como um prego…" | **3** | Yanma (#193) |
+| 4. "Uma velhinha gordinha com uma casa nas costas…" | **7** | provavelmente Dwebble (#557) |
+| 5. "Bico largo, olhos grandes, um topete na cabeça…" | **4** | Psyduck (#054) |
 
-**Reward:** **2 Power Bands**. Repeatable until you get them all right.
+**Recompensa:** **2 Power Bands**. Repetível até acertar todas.
 
-**Notes:** if you get riddle 4 or 5 wrong, Grandpa asks riddles 2–5 again before telling you that you failed. That's only a quirk (suspected hack bug); just start over.
+**Observações:** se você errar a charada 4 ou 5, o vovô faz as charadas 2–5 de novo antes de dizer que você falhou. Isso é apenas uma peculiaridade (suspeita de bug da hack); basta recomeçar.
 
-*Source:* script file 916 (script 30, L5147–L6927; flag 432). Grandpa at ≈408,164.
+*Fonte:* arquivo de script 916 (script 30, L5147–L6927; flag 432). Vovô em ≈408,164.
 
-## Ecruteak Pokémon Center: Gold's training battles (→ 12 Soda Pop; missable)
+## Centro Pokémon de Ecruteak: as batalhas de treino de Gold (→ 12 Soda Pop; perdível)
 <!-- quest: kind=side; id=q-0285; missable=yes -->
 
-**Where:** Ecruteak Pokémon Center, Gold with his Quilava, just left of the entrance.
+**Onde:** Centro Pokémon de Ecruteak, Gold com seu Quilava, logo à esquerda da entrada.
 
-**Who gets it / when:** after the Burned Tower chapter. **Missable:** once Gold (with Crystal) stops you for a battle on Route 39, near its south end on the way to Olivine City, he leaves the Pokémon Center for good, finished or not.
+**Quem recebe / quando:** depois do capítulo da Burned Tower. **Perdível:** assim que Gold (com Crystal) para você para uma batalha na Rota 39, perto da ponta sul a caminho de Olivine City, ele deixa o Centro Pokémon para sempre, tendo você terminado ou não.
 
-**How it works:** three battles in a row (talk to him each time):
-1. Single Battle.
-2. Double Battle (a Single Battle if you only carry one Pokémon).
-3. Single Battle: his Quilava evolves into Typhlosion.
+**Como funciona:** três batalhas seguidas (fale com ele a cada vez):
+1. Batalha Simples.
+2. Batalha em Dupla (uma Batalha Simples se você só carregar um Pokémon).
+3. Batalha Simples: o Quilava dele evolui para Typhlosion.
 
-**Reward:** **12 Soda Pop** after the third battle. Losing whites you out; talk to him again.
+**Recompensa:** **12 Soda Pop** após a terceira batalha. Perder faz você desmaiar; fale com ele de novo.
 
-*Source:* script file 919 (script 12; trainers 804, 805; flags 2060–2062, obj flag 572), file 23 L3535 (shows him), file 249 (script 23, Gold's Route 39 battle, trainer 809; L4114 hides him). Gold at ≈5,18.
+*Fonte:* arquivo de script 919 (script 12; treinadores 804, 805; flags 2060–2062, flag de obj 572), arquivo 23 L3535 (mostra ele), arquivo 249 (script 23, batalha de Gold na Rota 39, treinador 809; L4114 o oculta). Gold em ≈5,18.
 
-## Ecruteak City (Dance Theater): Sakura wants a Water Stone (→ Spell Tag; before the Rising Badge)
+## Ecruteak City (Teatro de Dança): Sakura quer uma Water Stone (→ Spell Tag; antes da Insígnia da Ascensão)
 <!-- quest: kind=side; id=q-0286; missable=yes -->
 
-**Where:** Dance Theater, Kimono Girl Sakura (right end of the row).
+**Onde:** Teatro de Dança, Garota Kimono Sakura (ponta direita da fila).
 
-**How it works:** say Yes and hand over a **Water Stone**.
+**Como funciona:** diga Sim e entregue uma **Water Stone**.
 
-**Reward:** **Spell Tag**. After that (and in any case once you have the Rising Badge) she offers repeatable Single/Double Battles with her Vaporeon team.
+**Recompensa:** **Spell Tag**. Depois disso (e de todo modo assim que você tiver a Insígnia da Ascensão) ela oferece Batalhas Simples/em Dupla repetíveis com sua equipe de Vaporeon.
 
-**Notes:** once you have the **Rising Badge** she skips the request, so the Spell Tag is lost. While the League HQ's Bell Tower lead is running (and until the final Hall of Fame after Ho-Oh is stolen) the Kimono Girls only talk about Team Rocket. Tamao, next to her, also battles you (repeatable). The Guard Letter for Momo ([Route 27 → Ecruteak City: the outpost guard's letter](07-league-to-cherrygrove.md#route-27--ecruteak-city-the-outpost-guards-letter-to-momo-before-the-mineral-badge)) can't be handed over in that window either.
+**Observações:** depois de conquistar a **Insígnia da Ascensão** ela pula o pedido, então a Spell Tag é perdida. Enquanto a pista da Bell Tower do Quartel-General da Liga estiver em andamento (e até o Hall da Fama final depois que Ho-Oh for roubado), as Garotas Kimono só falam da Equipe Rocket. Tamao, ao lado dela, também batalha com você (repetível). A Guard Letter para Momo ([Rota 27 → Ecruteak City: a carta do guarda do posto avançado](07-league-to-cherrygrove.md#rota-27--ecruteak-city-a-carta-do-guarda-do-posto-para-momo-antes-da-insígnia-mineral)) também não pode ser entregue nessa janela.
 
-*Source:* script file 924 (script 13, L3513–L4297; flag 166; trainer 801; Tamao script 5, trainer 750; Momo script 4).
+*Fonte:* arquivo de script 924 (script 13, L3513–L4297; flag 166; treinador 801; Tamao script 5, treinador 750; Momo script 4).
 
-## Ecruteak City: Shellos for the boy without Badges (choice; one chance)
+## Ecruteak City: Shellos para o garoto sem Insígnias (escolha; chance única)
 <!-- quest: kind=side; id=q-0287 -->
 
-**Where:** the boy with a Shellos. Below the Burned Tower are two houses side by side; his is the right-hand (eastern) one.
+**Onde:** o garoto com um Shellos. Abaixo da Burned Tower há duas casas lado a lado; a dele é a da direita (leste).
 
-**How it works:** he can't control the Shellos a friend gave him.
+**Como funciona:** ele não consegue controlar o Shellos que um amigo lhe deu.
 
-| Choice | Result |
+| Escolha | Resultado |
 |---|---|
-| **Then give it to me** | **Shellos, Lv. 25** joins you (needs a free party slot) |
-| Don't give up on it | he keeps it for good. After your Glacier Badge he says he's won two Badges |
-| Not my problem | nothing; ask again later |
+| **Then give it to me** | **Shellos, Nv. 25** entra para sua equipe (precisa de um espaço livre) |
+| Don't give up on it | ele fica com o Shellos para sempre. Depois da sua Insígnia da Geleira ele diz que conquistou duas Insígnias |
+| Not my problem | nada; pergunte de novo depois |
 
-*Source:* script file 925 (scripts 5, 7; L771 GiveMon 422 Lv. 25; flags 1991, 1992). House door ≈385,164.
+*Fonte:* arquivo de script 925 (scripts 5, 7; L771 GiveMon 422 Nv. 25; flags 1991, 1992). Porta da casa ≈385,164.
 
-## Ecruteak City: milk for the baby Pichu (→ unlocks Volt Tackle)
+## Ecruteak City: leite para o bebê Pichu (→ libera Volt Tackle)
 <!-- quest: kind=side; id=q-0288 -->
 
-**Where:** the house between the Gym and the Pokémon Center, a woman with a Pichu.
+**Onde:** a casa entre o Ginásio e o Centro Pokémon, uma mulher com um Pichu.
 
-**How it works:** say Yes and give her **10 Moomoo Milk** (from MooMoo Farm, Route 39).
+**Como funciona:** diga Sim e dê a ela **10 Moomoo Milk** (da MooMoo Farm, Rota 39).
 
-**Reward:** she then teaches **Volt Tackle** to Pichu, Pikachu or Raichu, free and repeatable.
+**Recompensa:** ela passa a ensinar **Volt Tackle** para Pichu, Pikachu ou Raichu, de graça e de forma repetível.
 
-*Source:* script file 925 (script 12, L1095–L1147, flag 2034; tutor L1063–L2611). House door ≈386,183.
+*Fonte:* arquivo de script 925 (script 12, L1095–L1147, flag 2034; tutor L1063–L2611). Porta da casa ≈386,183.
 
-## Ecruteak City: the wheelchair-bound writer's Pidgey letter (→ Wise Glasses; continues Route 35's hungry Pidgey)
+## Ecruteak City: a carta do Pidgey da escritora cadeirante (→ Wise Glasses; continua o Pidgey faminto da Rota 35)
 <!-- quest: kind=side; id=q-0289 -->
 
-**Where:** the house just east of the Pokémon Center, near the east gate. The writer is a woman in a wheelchair.
+**Onde:** a casa logo a leste do Centro Pokémon, perto do portão leste. A escritora é uma mulher em cadeira de rodas.
 
-**Who gets it / when:** after the Pidgey carrying her letter flies off on Route 35 (see the Route 35 entry). Before that she only worries about her Pidgey.
+**Quem recebe / quando:** depois que o Pidgey carregando a carta dela voa na Rota 35 (veja o tópico da Rota 35). Antes disso ela só se preocupa com seu Pidgey.
 
-**How it works:** answer Yes ("you saw the letter"). She asks for stories from your journey. Only **"I broke up Team Rocket"** finishes it; the Sabrina and Mt. Silver stories are just chat and you can pick again.
+**Como funciona:** responda Sim ("você viu a carta"). Ela pede histórias da sua jornada. Apenas **"Eu acabei com a Equipe Rocket"** conclui a missão; as histórias da Sabrina e de Mt. Silver são só conversa e você pode escolher de novo.
 
-**Reward:** **Wise Glasses** (her late Pidgeot's item).
+**Recompensa:** **Wise Glasses** (o item do falecido Pidgeot dela).
 
-*Source:* script file 925 (script 15, L1160–L2323; flags 1061, 2035), file 240 L4099 (clears 1061). House door ≈407,183. Gender: the Chinese text (banks 610#54–#72, 380#44) uses no pronoun for the writer, but her object (zone 84, ≈69,37) uses overworld sprite 325, the same sprite as other NPCs who are women by their own lines (Buena in Radio Tower 2F, Molly, the Violet City woman with a boyfriend, the Cianwood woman minding "her" friend's Gligar, the National Park and Five Island girlfriends), so the player sees a woman. Wheelchair: 610#57 (her legs were broken standing up to Team Rocket).
+*Fonte:* arquivo de script 925 (script 15, L1160–L2323; flags 1061, 2035), arquivo 240 L4099 (limpa 1061). Porta da casa ≈407,183. Gênero: o texto chinês (bancos 610#54–#72, 380#44) não usa pronome para a escritora, mas o objeto dela (zona 84, ≈69,37) usa o sprite de mapa 325, o mesmo sprite de outros NPCs que são mulheres pelas próprias falas (Buena na Torre de Rádio 2F, Molly, a mulher de Violet City com namorado, a mulher de Cianwood cuidando do Gligar "da amiga", as namoradas do National Park e de Five Island), então o jogador vê uma mulher. Cadeira de rodas: 610#57 (as pernas dela foram quebradas ao enfrentar a Equipe Rocket).
 
-## Bell Tower: Ho-Oh is stolen (League HQ round 4; continues Pokémon League, Mt. Silver and New Bark Town's League HQ entry)
+## Bell Tower: Ho-Oh é roubado (4ª rodada do Quartel-General da Liga; continua a entrada do Quartel-General da Liga de Liga Pokémon, Mt. Silver e New Bark Town)
 <!-- quest: kind=main; id=q-0290 -->
 
-**Where:** Ecruteak Gym → Dance Theater → Bell Tower roof.
+**Onde:** Ginásio de Ecruteak → Teatro de Dança → telhado da Bell Tower.
 
-**Who gets it / when:** when the League HQ sends you to Ecruteak about Ho-Oh.
+**Quem recebe / quando:** quando o Quartel-General da Liga enviar você a Ecruteak por causa de Ho-Oh.
 
-**How it works:**
-1. Talk to Morty in the Gym. He needs a **Rainbow Wing**. Without one he tells you to search where Team Rocket has been (the item ball is in Archer's room in Mahogany Town's Team Rocket hideout; the player says it was in Team Rocket's base).
-2. With the Rainbow Wing, Morty leaves to prepare. The monk at the back of Bell Tower 1F now lets you climb the tower.
-3. On the roof Morty explains the Prayer Dance and the "Kimono Girls" arrive and dance. They are Team Rocket's Joy and her Ditto. You fight **Executive Archer and a Grunt together in a Double Battle** (losing whites you out; retry). Then Goh catches Ho-Oh with one ball and they escape.
+**Como funciona:**
+1. Fale com Morty no Ginásio. Ele precisa de uma **Rainbow Wing**. Sem uma, ele manda você procurar onde a Equipe Rocket esteve (a Poké Ball de item fica na sala de Archer no esconderijo da Equipe Rocket em Mahogany Town; o jogador diz que estava na base da Equipe Rocket).
+2. Com a Rainbow Wing, Morty sai para se preparar. O monge ao fundo da Bell Tower 1F agora deixa você subir a torre.
+3. No telhado Morty explica a Dança da Oração e as "Garotas Kimono" chegam e dançam. Elas são Joy da Equipe Rocket e seu Ditto. Você enfrenta **Executivo Archer e um Recruta juntos em uma Batalha em Dupla** (perder faz você desmaiar; tente de novo). Então Goh captura Ho-Oh com uma única Poké Ball e eles fogem.
 
-**Reward:** story only. From here until your final Hall of Fame Morty won't give the Gym battle (see the Ghost challenge entry).
+**Recompensa:** apenas história. Daqui até seu Hall da Fama final Morty não aceita a batalha de Ginásio (veja o tópico do desafio Fantasma).
 
-*Source:* script file 918 (L635–L14546; `HasItem 483`; sets 0x40a9 = 4), file 19 (script 2, 0x40f3), file 21 (script 8, L1706–L5910; trainers 485 + 729; sets 0x40a9 = 5).
+*Fonte:* arquivo de script 918 (L635–L14546; `HasItem 483`; define 0x40a9 = 4), arquivo 19 (script 2, 0x40f3), arquivo 21 (script 8, L1706–L5910; treinadores 485 + 729; define 0x40a9 = 5).
 
-## Dance Theater → Bell Tower: catch Ho-Oh (after the final Hall of Fame)
+## Teatro de Dança → Bell Tower: capture Ho-Oh (após o Hall da Fama final)
 <!-- quest: kind=side; id=q-0291 -->
 
-**Where:** Dance Theater (Satsuki, the eldest Kimono Girl), Ecruteak Gym, Bell Tower roof.
+**Onde:** Teatro de Dança (Satsuki, a Garota Kimono mais velha), Ginásio de Ecruteak, telhado da Bell Tower.
 
-**Who gets it / when:** after your final Hall of Fame entry.
+**Quem recebe / quando:** após sua entrada final no Hall da Fama.
 
-**How it works:**
-1. Talk to **Satsuki**: "I want to see Ho-Oh". She says Morty still has the **Clear Bell**.
-2. Talk to **Morty** in the Gym and agree to his challenge: a Single Battle against his full team (losing whites you out; retry). Win → **Clear Bell**.
-3. Talk to Satsuki again. The five sisters go to the Bell Tower.
-4. Climb to the roof: the Clear Bell ceremony summons Ho-Oh.
-5. Talk to Ho-Oh → **Yes** → battle **Ho-Oh (Lv. 95; Sacred Fire, Sky Attack, Will-O-Wisp, Protect, Lum Berry)** as a trainer-style battle (you can't throw balls). Win → "Will you catch Ho-Oh…?" → **Yes**.
+**Como funciona:**
+1. Fale com **Satsuki**: "I want to see Ho-Oh". Ela diz que Morty ainda está com o **Clear Bell**.
+2. Fale com **Morty** no Ginásio e aceite o desafio dele: uma Batalha Simples contra a equipe completa dele (perder faz você desmaiar; tente de novo). Vença → **Clear Bell**.
+3. Fale com Satsuki novamente. As cinco irmãs vão para a Bell Tower.
+4. Suba até o telhado: a cerimônia do Clear Bell invoca Ho-Oh.
+5. Fale com Ho-Oh → **Sim** → enfrente **Ho-Oh (Nv. 95; Sacred Fire, Sky Attack, Will-O-Wisp, Protect, Lum Berry)** como uma batalha contra Treinador (não dá para jogar Poké Balls). Vença → "Você vai capturar Ho-Oh…?" → **Sim**.
 
-**Reward:** **Ho-Oh, Lv. 95** joins your party. You need a free party slot ("Your party is full" otherwise; come back). If you say No, or lose, you can talk to it again.
+**Recompensa:** **Ho-Oh, Nv. 95** entra para sua equipe. Você precisa de um espaço livre ("Sua equipe está cheia" caso contrário; volte depois). Se disser Não, ou perder, pode falar com ele de novo.
 
-**Notes:** Satsuki's other option, **"I want to see Lugia"**, sends the sisters to the Whirl Islands for Lugia ([Whirl Islands: catch Lugia](11-cianwood-mahogany.md#whirl-islands-catch-lugia-after-the-final-hall-of-fame)). Once you've done both, she just thanks you. On **Fridays** after the Hall of Fame, Morty isn't in the Gym: he and Eusine are on Bellchime Trail (photo with Morty; repeatable battle with Eusine).
+**Observações:** a outra opção de Satsuki, **"I want to see Lugia"**, manda as irmãs para as Whirl Islands atrás de Lugia ([Whirl Islands: capture Lugia](11-cianwood-mahogany.md#whirl-islands-capture-lugia-após-o-hall-da-fama-final)). Depois de concluir os dois, ela só agradece. Às **sextas-feiras** após o Hall da Fama, Morty não está no Ginásio: ele e Eusine ficam em Bellchime Trail (foto com Morty; batalha repetível com Eusine).
 
-*Source:* script file 924 (L4299–L5610; menu 84–86; flag 265; sets 0x40a9 = 7 / 9), file 918 (L13817–L15482; trainer 715; Clear Bell item 474; sets 0x40a9 = 8), file 21 (script 7 L239–L1696; script 1 → L5969–L6288; trainer 88; GiveMon 250 Lv. 95; flag 1140), file 22 (L1023–L2617, flag 714), file 918 L477 (Friday flag 749).
+*Fonte:* arquivo de script 924 (L4299–L5610; menu 84–86; flag 265; define 0x40a9 = 7 / 9), arquivo 918 (L13817–L15482; treinador 715; item Clear Bell 474; define 0x40a9 = 8), arquivo 21 (script 7 L239–L1696; script 1 → L5969–L6288; treinador 88; GiveMon 250 Nv. 95; flag 1140), arquivo 22 (L1023–L2617, flag 714), arquivo 918 L477 (flag de sexta-feira 749).
 
-## Burned Tower: Prof. Hale, Molly and the three beasts (post-game; frees Entei, Suicune, Raikou)
+## Burned Tower: Prof. Hale, Molly e as três feras (pós-jogo; liberta Entei, Suicune e Raikou)
 <!-- quest: kind=side; id=q-0292; missable=yes -->
 
-**Where:** Burned Tower basement, where the Sealing Mirror stood.
+**Onde:** subsolo da Burned Tower, onde ficava o Sealing Mirror.
 
-**Who gets it / when:** after your final Hall of Fame entry and [Lance's visit to your house](01-pallet-to-pewter.md#pallet-town-lances-visit-home-after-the-final-hall-of-fame) (the scene where he gives you Team Rocket's legendary items).
+**Quem recebe / quando:** após sua entrada final no Hall da Fama e a [visita de Lance à sua casa](01-pallet-to-pewter.md#pallet-town-a-visita-de-lance-em-casa-após-o-hall-da-fama-final) (a cena em que ele devolve os itens lendários da Equipe Rocket).
 
-**How it works:** walk into the basement. Prof. Hale and Molly meet Entei, Raikou and Suicune, and all three run off.
+**Como funciona:** entre no subsolo. Prof. Hale e Molly encontram Entei, Raikou e Suicune, e todos os três saem correndo.
 
-**Warning:** come here **before** you talk to the [Mt. Mortar expedition leader](11-cianwood-mahogany.md#mt-mortar-the-five-member-expedition-the-way-to-the-altar-needed-in-the-final-chapter) again after Lance's visit. In that window he asks "Are you a really strong Trainer?" as if you'd never met. If you say Yes and beat him, this scene never plays, and Entei, Raikou and Suicune never appear. Answer No to be safe (suspected hack bug; [known issue](known-issues.md#burned-tower-beasts-scene-and-the-expedition-leader)). Tested in an emulator.
+**Aviso:** venha aqui **antes** de falar com o [líder da expedição de Mt. Mortar](11-cianwood-mahogany.md#mt-mortar-a-expedição-de-cinco-membros-o-caminho-até-o-altar-necessária-no-capítulo-final) de novo após a visita de Lance. Nessa janela ele pergunta "Você é mesmo um Treinador forte?" como se vocês nunca tivessem se visto. Se responder Sim e vencê-lo, essa cena nunca acontece, e Entei, Raikou e Suicune nunca aparecem. Responda Não para garantir (suspeita de bug da hack; [problema conhecido](known-issues.md#cena-das-feras-na-burned-tower-e-o-líder-da-expedição)). Testado em emulador.
 
-**Reward:** this unlocks the three beasts' post-game encounters: **Entei** in the Ruins of Alph dream room ([Ruins of Alph: small extras](08-cherrygrove-to-azalea.md#ruins-of-alph-small-extras)), **Suicune** on Route 25 ([Route 25: Suicune](02-pewter-to-vermilion.md#route-25-suicune-post-game)) and **Raikou** on Route 47 ([Route 47: Raikou](12-lake-of-rage-to-sinjoh.md#route-47-raikou-after-the-final-hall-of-fame)).
+**Recompensa:** isso libera os encontros de pós-jogo das três feras: **Entei** na sala do sonho das Ruins of Alph ([Ruins of Alph: pequenos extras](08-cherrygrove-to-azalea.md#ruins-of-alph-pequenos-extras)), **Suicune** na Rota 25 ([Rota 25: Suicune](02-pewter-to-vermilion.md#rota-25-suicune-pós-jogo)) e **Raikou** na Rota 47 ([Rota 47: Raikou](12-lake-of-rage-to-sinjoh.md#rota-47-raikou-após-o-hall-da-fama-final)).
 
-*Source:* script file 23 (script 14, trigger on var 0x409f = 11, L4276–L6961; clears flags 1855, 2318, 2319, 2320; sets 0x409f = 12 at L6953; objects need flag 2317 clear), file 842 L2181 (clears 2317 after Lance's visit; @2223 sets 0x409f = 11). Expedition leader: file 962 script 2 runs the first-meeting path unless 0x409f is 3, 5 or 10; a win over `TrainerBattle 897` (L2706) leads to L3482 `SetVar 0x409f, 3`, so the trigger never fires (D-1406). Emulator CN and EN (guide review 2026-10-06, work/build/harness/guide-review-20261006/known-issues/F/): Yes and a win → var 3, no scene; No → var 11, scene plays.
+*Fonte:* arquivo de script 23 (script 14, gatilho em var 0x409f = 11, L4276–L6961; limpa flags 1855, 2318, 2319, 2320; define 0x409f = 12 em L6953; objetos exigem flag 2317 limpa), arquivo 842 L2181 (limpa 2317 após a visita de Lance; @2223 define 0x409f = 11). Líder da expedição: arquivo 962 script 2 executa o caminho do primeiro encontro a menos que 0x409f seja 3, 5 ou 10; uma vitória sobre `TrainerBattle 897` (L2706) leva a L3482 `SetVar 0x409f, 3`, então o gatilho nunca dispara (D-1406). Emulador CN e EN (revisão do guia 2026-10-06, work/build/harness/guide-review-20261006/known-issues/F/): Sim e vitória → var 3, sem cena; Não → var 11, cena toca.
 
-## Ecruteak City: small extras
+## Ecruteak City: pequenos extras
 <!-- quest: kind=side; id=q-0293 -->
 
-- **Sunny, the Sunday sibling (Route 37, Sundays only):** gives a **Magnet**. If you've met all seven siblings she gives your lead Pokémon a ribbon instead (this ends normally from rc8; on rc7 and earlier the message stayed on screen until you walked away or pressed X; see [Known issues](known-issues.md#arthurs-ribbon-message)).
-- **Sage Mozhi (Route 37):** repeatable Single/Double Battle.
-- **S.S. Anne fan:** in the left-hand (western) of the two houses just south of the Burned Tower. Only if you saved the S.S. Anne. Gives a **Muscle Band** once.
-- **Eruption tutor (Burned Tower 1F):** the S.S. Anne survivor teaches Eruption only if the ship didn't sink. **Aura Sphere tutor (Bell Tower gatehouse):** after the Burned Tower battle, the guard at the back of the gatehouse (the one who gave you the quiz) teaches Aura Sphere.
-- **Dance rehearsal (Dance Theater):** watching the Kimono Girls' rehearsal and either answer to Satsuki's question give the same result. Plays once, after Koume's Ilex Forest story ([Ilex Forest: Koume](09-ilex-goldenrod.md#ilex-forest-koume-the-kimono-girl-who-lost-her-way-blocks-the-exit-to-route-34)).
+- **Sunny, o irmão do domingo (Rota 37, apenas aos domingos):** dá um **Magnet**. Se você tiver encontrado todos os sete irmãos ele dá uma fita ao seu Pokémon líder no lugar (isso termina normalmente a partir da rc8; na rc7 e anteriores a mensagem ficava na tela até você andar ou apertar X; veja [Problemas conhecidos](known-issues.md#mensagem-da-ribbon-do-arthur)).
+- **Sage Mozhi (Rota 37):** Batalha Simples ou em Dupla repetível.
+- **Fã do S.S. Anne:** na casa da esquerda (oeste) entre as duas logo ao sul da Burned Tower. Apenas se você salvou o S.S. Anne. Dá uma **Muscle Band** uma vez.
+- **Tutor de Eruption (Burned Tower 1F):** o sobrevivente do S.S. Anne ensina Eruption apenas se o navio não afundou. **Tutor de Aura Sphere (portão da Bell Tower):** após a batalha da Burned Tower, o guarda ao fundo do portão (o mesmo que fez o quiz) ensina Aura Sphere.
+- **Ensaio de dança (Teatro de Dança):** assistir ao ensaio das Garotas Kimono e dar qualquer resposta à pergunta de Satsuki dão o mesmo resultado. Toca uma vez, após a história de Koume em Ilex Forest ([Ilex Forest: Koume](09-ilex-goldenrod.md#ilex-forest-koume-a-garota-kimono-que-se-perdeu-bloqueia-a-saída-para-a-rota-34)).
 
-*Source:* Sunny: file 246 script 2 (ribbon gift dies at opcode 2009 @764: D-1331, D-1558). Mozhi: file 246 script 7, trainer 798. S.S. Anne fan: file 925 script 3, flag 1621, house door ≈375,164. Eruption tutor: file 23 script 7. Aura Sphere tutor: file 922 script 1 (the gate guard, object 0, no hide flag) → L329 with flags 457 (quiz passed) and 462 (Burned Tower battle won, file 23 L3527) → L1065. Dance rehearsal: file 924 script 14/18, trigger on var 0x409a = 1.
+*Fonte:* Sunny: arquivo 246 script 2 (presente da fita morre no opcode 2009 @764: D-1331, D-1558). Mozhi: arquivo 246 script 7, treinador 798. Fã do S.S. Anne: arquivo 925 script 3, flag 1621, porta da casa ≈375,164. Tutor de Eruption: arquivo 23 script 7. Tutor de Aura Sphere: arquivo 922 script 1 (o guarda do portão, objeto 0, sem flag de ocultação) → L329 com flags 457 (quiz passado) e 462 (batalha da Burned Tower vencida, arquivo 23 L3527) → L1065. Ensaio de dança: arquivo 924 script 14/18, gatilho em var 0x409a = 1.
 
-## Route 38: the Murkrow that stole a coin (Nugget trap; → 2 Rare Candies, 2 Lava Cookies or keep the Amulet Coin)
+## Rota 38: o Murkrow que roubou uma moeda (armadilha do Nugget; → 2 Rare Candies, 2 Lava Cookies ou fique com a Amulet Coin)
 <!-- quest: kind=side; id=q-0294 -->
 
-**Where:** the east end of Route 38, about 20 steps west of the Ecruteak gatehouse. The kid hides behind the fence; the Murkrow sits 7 steps south of him.
+**Onde:** a ponta leste da Rota 38, cerca de 20 passos a oeste do portão de Ecruteak. O garoto se esconde atrás da cerca; o Murkrow fica 7 passos ao sul dele.
 
-**Who gets it / when:** any time. One time only.
+**Quem recebe / quando:** a qualquer momento. Uma única vez.
 
-**How it works:**
-1. Talk to the kid and choose **"OK, I'll get it back"**. ("Figure it out yourself" just ends the talk; you can ask again.) Until you agree, the Murkrow only cries at you.
-2. Talk to the Murkrow → "Ask Murkrow for the coin?" → **Yes**.
-   - **No Nugget in your Bag:** it eyes you warily and hops away to another spot on the route. Follow it and try again.
-   - **With a Nugget:** "Trade the Nugget to Murkrow for the gold coin?" **Say No.** If you say Yes it takes your Nugget and then hops away to another spot, just as when you have none. The Nugget is lost; follow the Murkrow and try again with another Nugget.
-   - After refusing the trade: "Beat up Murkrow and take the gold coin by force?" → **Yes** → a wild **Murkrow, Lv. 25**. Beat it (losing whites you out) and it drops the coin: an **Amulet Coin**. Catching it or running away counts as a win too: the coin still drops.
-   So you need a **Nugget in your Bag** to get the fight at all, but you must refuse to hand it over.
-3. Go back to the kid → "Did you get my coin back?" → **Yes** to hand over the Amulet Coin, or **No** to keep it.
+**Como funciona:**
+1. Fale com o garoto e escolha **"OK, I'll get it back"**. ("Figure it out yourself" só encerra a conversa; você pode perguntar de novo.) Até você concordar, o Murkrow só pia para você.
+2. Fale com o Murkrow → "Pedir a moeda para Murkrow?" → **Sim**.
+   - **Sem Nugget na Mochila:** ele olha desconfiado e pula para outro ponto da rota. Siga-o e tente de novo.
+   - **Com um Nugget:** "Trocar o Nugget com Murkrow pela moeda de ouro?" **Diga Não.** Se disser Sim, ele pega seu Nugget e depois pula para outro ponto, igual a quando você não tem nenhum. O Nugget é perdido; siga o Murkrow e tente de novo com outro Nugget.
+   - Depois de recusar a troca: "Derrotar Murkrow e pegar a moeda de ouro à força?" → **Sim** → um **Murkrow, Nv. 25** selvagem. Derrote-o (perder faz você desmaiar) e ele deixa a moeda cair: uma **Amulet Coin**. Capturá-lo ou fugir também conta como vitória: a moeda cai do mesmo jeito.
+   Portanto, você precisa de um **Nugget na Mochila** para sequer ativar a luta, mas precisa recusar entregá-lo.
+3. Volte ao garoto → "Você recuperou a minha moeda?" → **Sim** para entregar a Amulet Coin, ou **Não** para ficar com ela.
 
-**Reward:** hand the coin back → **2 Rare Candies + 2 Lava Cookies** (the Amulet Coin is taken). Or keep the **Amulet Coin** and get nothing else. He'll take it any time later if you change your mind.
+**Recompensa:** devolva a moeda → **2 Rare Candies + 2 Lava Cookies** (a Amulet Coin é levada). Ou fique com a **Amulet Coin** e não ganhe mais nada. Ele a aceita a qualquer momento depois se você mudar de ideia.
 
-*Source:* script file 247 (scripts 5, 6; L580–L1105, L1107–L1748; flags 2160, 1614). Yes to the trade: L1976 takes the Nugget (item 92) at L1983, then L1467 (same hop-away as without one). Murkrow battle `WildBattle 198` L1681, `CheckBattleWon` L1688 false only on a loss (→ L1568), so a flee drops the coin like a win. Kid at ≈332,173, Murkrow at ≈332,180.
+*Fonte:* arquivo de script 247 (scripts 5, 6; L580–L1105, L1107–L1748; flags 2160, 1614). Sim na troca: L1976 pega o Nugget (item 92) em L1983, depois L1467 (o mesmo salto que sem um). Batalha do Murkrow `WildBattle 198` L1681, `CheckBattleWon` L1688 falso apenas em derrota (→ L1568), então fugir derruba a moeda como uma vitória. Garoto em ≈332,173, Murkrow em ≈332,180.
 
-## Route 39: the "Team Rocket grunt" who wants $10,000 (optional Lv. 62–65 battle)
+## Rota 39: o "Recruta da Equipe Rocket" que quer $10.000 (batalha opcional Nv. 62–65)
 <!-- quest: kind=side; id=q-0295 -->
 
-**Where:** Route 39, by the MooMoo Farm stable, a few steps east of the right-hand stable door.
+**Onde:** Rota 39, perto do estábulo da MooMoo Farm, alguns passos a leste da porta direita do estábulo.
 
-**Who gets it / when:** from your first visit. One time.
+**Quem recebe / quando:** desde sua primeira visita. Uma vez.
 
-**How it works:** he demands $10,000 "to stay safe".
-- **Yes (pay):** he's stunned and doesn't take your money at all. No battle, no cost. He stays for another try.
-- **No:** a tough battle (Lickilicky Lv. 62, Arbok Lv. 63, Weezing Lv. 64, Victreebel Lv. 65). Losing whites you out. Win, and he admits he's a fan in a fake uniform. Choose **"Arrest him first"** (he begs; it just asks again) or **"Just give him a talking-to"** to end it.
+**Como funciona:** ele exige $10.000 "para você ficar em segurança".
+- **Sim (pagar):** ele fica pasmo e não leva seu dinheiro de jeito nenhum. Sem batalha, sem custo. Ele continua lá para outra tentativa.
+- **Não:** uma batalha difícil (Lickilicky Nv. 62, Arbok Nv. 63, Weezing Nv. 64, Victreebel Nv. 65). Perder faz você desmaiar. Vença e ele admite que é um fã usando um uniforme falso. Escolha **"Arrest him first"** (ele implora; apenas pergunta de novo) ou **"Apenas dar uma bronca nele"** para encerrar.
 
-**Reward:** none besides the Exp. Afterwards he stays as a reformed kid.
+**Recompensa:** nenhuma além de Exp. Depois ele permanece como um garoto regenerado.
 
-*Source:* script file 249 (script 12, L527–L868, L1938, L2220–L2390; trainer 807; flag 1620). Grunt at ≈274,166.
+*Fonte:* arquivo de script 249 (script 12, L527–L868, L1938, L2220–L2390; treinador 807; flag 1620). Recruta em ≈274,166.
 
-## Route 39: the Donphan owner who needs a Protector (→ Power Weight)
+## Rota 39: o dono de Donphan que precisa de um Protector (→ Power Weight)
 <!-- quest: kind=side; id=q-0296 -->
 
-**Where:** the south part of Route 39, the man next to his Donphan, beside a sign.
+**Onde:** a parte sul da Rota 39, o homem ao lado do Donphan dele, perto de uma placa.
 
-**Who gets it / when:** any time you carry a **Protector**.
+**Quem recebe / quando:** a qualquer momento em que você carregar um **Protector**.
 
-**How it works:** talk to him with a Protector in your Bag → "Give him the Protector?" → **Yes**.
+**Como funciona:** fale com ele tendo um Protector na Mochila → "Dar a ele o Protector?" → **Sim**.
 
-**Reward:** **Power Weight**. The Protector is used up. One time.
+**Recompensa:** **Power Weight**. O Protector é gasto. Uma vez.
 
-*Source:* script file 249 (scripts 17, 18; L2535, L4825; flag 2064). Man at ≈276,210.
+*Fonte:* arquivo de script 249 (scripts 17, 18; L2535, L4825; flag 2064). Homem em ≈276,210.
 
-## Route 39: the old lady's Sunflora story (→ Seal Case)
+## Rota 39: a história dos Sunflora da senhora (→ Seal Case)
 <!-- quest: kind=side; id=q-0297 -->
 
-**Where:** MooMoo Farm, Route 39, the old lady among the Sunflora in the south of the farm.
+**Onde:** MooMoo Farm, Rota 39, a senhora de idade entre os Sunflora no sul da fazenda.
 
-**Who gets it / when:** only while the farm's Miltank are healthy: from your first visit until the League HQ's round-3 order, and again once you've cleared the sick-Miltank investigation ([MooMoo Farm](#moomoo-farm-the-sick-miltank-investigation-league-hq-round-3-leads-to-the-dream-world)). While they're sick she only worries about them. Tested in an emulator.
+**Quem recebe / quando:** apenas enquanto as Miltank da fazenda estão saudáveis: da sua primeira visita até a ordem da 3ª rodada do Quartel-General da Liga, e novamente depois de concluir a investigação das Miltank doentes ([MooMoo Farm](#moomoo-farm-a-investigação-das-miltank-doentes-3ª-rodada-do-quartel-general-da-liga-leva-ao-dream-world)). Enquanto estão doentes ela só se preocupa com elas. Testado em emulador.
 
-**How it works:** "Would you like to hear it?" → **Yes** and listen to her long love story. Her husband then walks up and tells you it was all made up.
+**Como funciona:** "Gostaria de ouvir?" → **Sim** e ouça a longa história de amor dela. O marido dela então se aproxima e conta que foi tudo inventado.
 
-**Reward:** **Seal Case** (as an apology). One time. With it:
-- The **seal girl in the MooMoo Farm stable** (east room) gives you three kinds of Seals, 3 each, once (only while the Miltank are healthy).
-- The **girl in Olivine City** behind the right-hand of the two doors side by side in the north-east of town gives you random Seals once a day.
-Seals go on Poké Balls through **BALL CAPSULES** in the PC menu.
+**Recompensa:** **Seal Case** (como pedido de desculpas). Uma vez. Com ela:
+- A **garota dos selos no estábulo da MooMoo Farm** (sala leste) dá três tipos de Seals, 3 de cada, uma vez (apenas enquanto as Miltank estão saudáveis).
+- A **garota em Olivine City** atrás da porta da direita entre as duas portas lado a lado no nordeste da cidade dá Seals aleatórios uma vez por dia.
+Os Seals vão para as Poké Balls através de **BALL CAPSULES** no menu do PC.
 
-*Source:* script file 249 (scripts 19, 20; L1082 flag 744 clear → L2565, 391#83 worry line; L2587–L2827; flags 744, 552), 251 (script 2, L147 flag 744 clear → L985; L1008–L1510; flag 257), 913 (script 3, L354, L755, L1254; flag 2745). Flag 744 set = Miltank healthy: set at new game (file 149 @492), cleared only by the League HQ round-3 order (file 31 @4666), set again by the Dream World (file 898 @2329); the lab's ClearFlag 744 (file 840 @3194/@3324) is in a script that never runs (see the MooMoo Farm entry). Emulator, CN and EN: work/build/harness/bugreports-20261006/miltank/ (old lady and farmer, healthy and sick). Old lady at ≈270,190; Olivine seal girl's door ≈292,241.
+*Fonte:* arquivos de script 249 (scripts 19, 20; L1082 flag 744 limpa → L2565, fala de preocupação 391#83; L2587–L2827; flags 744, 552), 251 (script 2, L147 flag 744 limpa → L985; L1008–L1510; flag 257), 913 (script 3, L354, L755, L1254; flag 2745). Flag 744 marcada = Miltank saudáveis: marcada em novo jogo (arquivo 149 @492), limpa apenas pela ordem da 3ª rodada do QG da Liga (arquivo 31 @4666), marcada novamente pelo Dream World (arquivo 898 @2329); o ClearFlag 744 no laboratório do Prof. Elm (arquivo 840 @3194/@3324) está em um script que nunca roda (veja o tópico de MooMoo Farm). Emulador, CN e EN: work/build/harness/bugreports-20261006/miltank/ (senhora e fazendeiro, saudáveis e doentes). Senhora em ≈270,190; porta da garota dos selos de Olivine ≈292,241.
 
-## MooMoo Farm: the sick Miltank investigation (League HQ round 3; leads to the Dream World)
+## MooMoo Farm: a investigação das Miltank doentes (3ª rodada do Quartel-General da Liga; leva ao Dream World)
 <!-- quest: kind=main; id=q-0298 -->
 
-**Where:** the MooMoo Farm stable on Route 39. Go in by the right-hand door: the farmer stands a few steps ahead in the east room. The Miltank are in the west room (the left-hand door).
+**Onde:** o estábulo da MooMoo Farm na Rota 39. Entre pela porta da direita: o fazendeiro fica alguns passos à frente na sala leste. As Miltank ficam na sala oeste (a porta da esquerda).
 
-**Who gets it / when:** after the League HQ's round-3 order, which sends you to MooMoo Farm about ghostly rumours ([League HQ](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next)), after the Silver Conference. That order makes the Miltank sick. Until then they're healthy: the farmer only greets you and talks about his milk, the milk stall and the farm's seal girl are open, and the Sunflora old lady tells her story. So you can't reach the Dream World earlier. Tested in an emulator.
+**Quem recebe / quando:** após a ordem da 3ª rodada do Quartel-General da Liga, que manda você à MooMoo Farm por causa de boatos fantasmagóricos ([Quartel-General da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)), após a Conferência Silver. Essa ordem deixa as Miltank doentes. Até lá elas estão saudáveis: o fazendeiro só cumprimenta e fala do leite dele, a barraca de leite e a garota dos selos da fazenda ficam abertas, e a senhora dos Sunflora conta a história dela. Portanto não é possível chegar ao Dream World antes. Testado em emulador.
 
-**How it works:**
-1. Talk to the farmer. "Could you please help us find out why our Miltank are sick?" → **Yes**.
-2. Go into the west room and walk up to the back of the stable. Will and Karen of Team Rocket appear, open a rift into "that world" and vanish, and you're pulled into the **Dream World**.
-3. The Dream World (partner choice, the Will and Karen Double Battle, the Lunar Wing and the way back) is in the [Romance route central entry, step 2](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry) and [Dream World: Cresselia and Darkrai](09-ilex-goldenrod.md#dream-world-cresselia-and-darkrai-post-game). **Do the Goldenrod love reading before this if you want the romance route.**
-4. Back at the farm, talk to the farmer again.
+**Como funciona:**
+1. Fale com o fazendeiro. "Poderia nos ajudar a descobrir por que nossas Miltank estão doentes?" → **Sim**.
+2. Entre na sala oeste e ande até o fundo do estábulo. Will e Karen da Equipe Rocket aparecem, abrem uma fenda para "aquele mundo" e somem, e você é puxado para o **Dream World**.
+3. O Dream World (escolha do par, a Batalha em Dupla contra Will e Karen, a Lunar Wing e o caminho de volta) está na [etapa 2 do guia central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central) e em [Dream World: Cresselia e Darkrai](09-ilex-goldenrod.md#dream-world-cresselia-e-darkrai-pós-jogo). **Faça a leitura amorosa de Goldenrod antes disso se quiser a rota do romance.**
+4. De volta à fazenda, fale com o fazendeiro novamente.
 
-**Reward:** **1 Moomoo Milk** (he says "this dozen", but you only get one). The Miltank are healthy again for good, and the milk stall, the seal girl and the Sunflora old lady are back to normal.
+**Recompensa:** **1 Moomoo Milk** (ele diz "esta dúzia", mas você só ganha uma). As Miltank ficam saudáveis de novo para sempre, e a barraca de leite, a garota dos selos e a senhora dos Sunflora voltam ao normal.
 
-**Notes:**
-- **Moomoo Milk stall** (the farmer's daughter at the farm entrance, a few steps south of the stable doors): 1 for $1,000, 3 for $3,000, 8 for $8,000, 12 for $12,000. Closed while the Miltank are sick.
-- **After your final Hall of Fame entry**, examine the back wall of the west stable room to return to the Dream World ([Dream World: Cresselia and Darkrai](09-ilex-goldenrod.md#dream-world-cresselia-and-darkrai-post-game)). You don't need a Lunar Wing for this.
+**Observações:**
+- **Barraca de Moomoo Milk** (a filha do fazendeiro na entrada da fazenda, alguns passos ao sul das portas do estábulo): 1 por $1.000, 3 por $3.000, 8 por $8.000, 12 por $12.000. Fechada enquanto as Miltank estão doentes.
+- **Após sua entrada final no Hall da Fama**, examine a parede dos fundos da sala oeste do estábulo para voltar ao Dream World ([Dream World: Cresselia e Darkrai](09-ilex-goldenrod.md#dream-world-cresselia-e-darkrai-pós-jogo)). Você não precisa de uma Lunar Wing para isso.
 
-*Source:* script file 251 (scripts 1, 8, 9; L903–L1431, L1283, L1295; flags 744, 2299, 2289, 2301; farmer script 1: L117 flag 744 set → greeting 391#4, clear → L925 asks for help 391#6/#23 and L1419–L1423 sets 2299 and var 0x40a3 = 5; coord script 8 at ≈7,3 in the west room needs 0x40a3 = 5), 249 (milk stall script 21, L1192 → L2851 while 744 is clear), flag 744 (set = healthy): set at new game (file 149 @492), cleared only by the League HQ round-3 order (file 31 @4666, after 0x40a2 = 17), set again by the Dream World (file 898 @2329, with 2289 at @2321); no other setter in any script file. The `ClearFlag 744` in Prof. Elm's lab (file 840 @3194/@3324) is in lab script 15, which needs var 0x4108 = 8, a value no script sets (emulator, CN and EN: work/build/harness/bugreports-20261006/miltank/). Return trip: script 9 @882 CheckFlag 2261 → L1295 → Warp, the file's only HasItem is 434 (Seal Case). Farmer at ≈38,5 in the stable; right-hand stable door ≈265,164 leads to the east room, left-hand door ≈260,164 to the west room. Milk stall at ≈268,169.
+*Fonte:* arquivo de script 251 (scripts 1, 8, 9; L903–L1431, L1283, L1295; flags 744, 2299, 2289, 2301; script 1 do fazendeiro: L117 flag 744 marcada → saudação 391#4, limpa → L925 pede ajuda 391#6/#23 e L1419–L1423 marca 2299 e var 0x40a3 = 5; coord script 8 em ≈7,3 na sala oeste exige 0x40a3 = 5), 249 (script 21 da barraca de leite, L1192 → L2851 enquanto 744 estiver limpa), flag 744 (marcada = saudável): marcada em novo jogo (arquivo 149 @492), limpa apenas pela ordem da 3ª rodada do QG da Liga (arquivo 31 @4666, após 0x40a2 = 17), marcada novamente pelo Dream World (arquivo 898 @2329, com 2289 em @2321); nenhum outro definidor em qualquer arquivo de script. O `ClearFlag 744` no laboratório do Prof. Elm (arquivo 840 @3194/@3324) está no script 15 do laboratório, que exige var 0x4108 = 8, um valor que nenhum script define (emulador, CN e EN: work/build/harness/bugreports-20261006/miltank/). Viagem de volta: script 9 @882 CheckFlag 2261 → L1295 → Warp, o único HasItem do arquivo é 434 (Seal Case). Fazendeiro em ≈38,5 no estábulo; porta direita ≈265,164 leva à sala leste, porta esquerda ≈260,164 leva à sala oeste. Barraca de leite em ≈268,169.
 
-## Olivine City: the Star-Chaser Sisters (talk to them from the middle)
+## Olivine City: as Irmãs Caça-Estrelas (fale com elas pelo meio)
 <!-- quest: kind=side; id=q-0299 -->
 
-**Where:** Olivine City, three girls standing together about eight steps north of the Café door.
+**Onde:** Olivine City, três garotas paradas juntas cerca de oito passos ao norte da porta do Café.
 
-**Who gets it / when:** any time. One time.
+**Quem recebe / quando:** a qualquer momento. Uma vez.
 
-**How it works:** stand in the **gap between the three of them** (the empty tile in the middle, which you step into from the east) and talk to any of them. From anywhere else they only gossip about Wallace and Magnus. They then battle you one after another: Wartortle Lv. 17, Azumarill Lv. 18, Chimecho Lv. 17 (order depends on who you spoke to). Losing a battle whites you out, and you start over.
+**Como funciona:** fique no **vão entre as três** (o espaço vazio no meio, onde você entra pelo leste) e fale com qualquer uma delas. De qualquer outro lugar elas só fofocam sobre Wallace e Magnus. Elas então enfrentam você uma após a outra: Wartortle Nv. 17, Azumarill Nv. 18, Chimecho Nv. 17 (a ordem depende de com quem você falou). Perder uma batalha faz você desmaiar, e é preciso recomeçar.
 
-**Reward:** **2 Max Potions, 2 Max Revives, 2 Star Pieces.**
+**Recompensa:** **2 Max Potions, 2 Max Revives, 2 Star Pieces.**
 
-*Source:* script file 907 (scripts 11, 16, 17; coordinate checks L431–L456, L1015–L1053, L1534–L1572; trainers 818–820; L3030; flag 176). Girls at ≈263–264,248–250; the gap tile is ≈264,249.
+*Fonte:* arquivo de script 907 (scripts 11, 16, 17; verificações de coordenadas L431–L456, L1015–L1053, L1534–L1572; treinadores 818–820; L3030; flag 176). Garotas em ≈263–264,248–250; o quadrado do vão é ≈264,249.
 
-## Olivine City: Sitrus Berries → Machine Part → Diving Suit → HM05 Whirlpool (with a Tentacool)
+## Olivine City: Sitrus Berries → Machine Part → Diving Suit → HM05 Whirlpool (com um Tentacool)
 <!-- quest: kind=side; id=q-0300 -->
 
-A chain across four places in Olivine. **HM05 Whirlpool** is the reward. Crossing whirlpools (for example to the Whirl Islands, [League HQ](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next) round 4) needs the Volcano Badge. According to the scripts a Pokémon that knows Whirlpool isn't required ([Field moves: which Badge each one needs](13-dungeons-and-common.md#field-moves-which-badge-each-one-needs)), but that isn't confirmed in game, so teaching it is the safe choice.
+Uma sequência por quatro lugares em Olivine. **HM05 Whirlpool** é a recompensa. Atravessar redemoinhos (por exemplo para as Whirl Islands, 4ª rodada do [Quartel-General da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois)) exige a Insígnia do Vulcão. Segundo os scripts, não é obrigatório ter um Pokémon que saiba Whirlpool ([Movimentos de campo: qual Insígnia cada um exige](13-dungeons-and-common.md#movimentos-de-campo-qual-insígnia-cada-um-exige)), mas isso não está confirmado no jogo, então ensiná-lo é a escolha segura.
 
-**How it works:**
-1. **Olivine Café:** the man with two Machoke, just left of the entrance, wants to feed them Sitrus Berries. Carry **20 Sitrus Berries** and say **Yes** → he takes 20 and gives you a **Machine Part**. With fewer than 20 he declines. (The man with the Pelipper in Olivine, a few steps south of the Lighthouse door, sells Sitrus Berries: 1 for $1,000, 3 for $3,000, 5 for $5,000, 10 for $10,000.)
-2. **Olivine Lighthouse 1F:** the engineer, a few steps up and to the right of the entrance, needs a machine part for the elevator. Talk to him with the Machine Part → **Yes** → **Diving Suit**. He isn't there from the moment you win the Mineral Badge until you've driven Team Rocket out of the Lighthouse; after that he's back at his spot (Amphy doesn't need to be cured). Tested in an emulator.
-3. **Olivine City, north-east house** (the left-hand of the two doors side by side in the north-east of town): a boy is afraid of the sea since a Remoraid knocked him into it. He needs a Water-type to get used to and a Diving Suit. Talk to him with a **Tentacool in your party** and the **Diving Suit** → **Yes** → pick the Tentacool. It must not be your only Pokémon; picking an Egg or another species just gets a comment.
+**Como funciona:**
+1. **Café de Olivine:** o homem com dois Machoke, logo à esquerda da entrada, quer alimentá-los com Sitrus Berries. Leve **20 Sitrus Berries** e diga **Sim** → ele pega 20 e dá a você uma **Machine Part**. Com menos de 20 ele recusa. (O homem com o Pelipper em Olivine, alguns passos ao sul da porta do Farol, vende Sitrus Berries: 1 por $1.000, 3 por $3.000, 5 por $5.000, 10 por $10.000.)
+2. **Farol de Olivine 1F:** o engenheiro, alguns passos acima e à direita da entrada, precisa de uma peça para o elevador. Fale com ele levando a Machine Part → **Sim** → **Diving Suit**. Ele não fica lá desde o momento em que você vence a Insígnia do Mineral até você expulsar a Equipe Rocket do Farol; depois disso ele volta ao posto dele (Amphy não precisa ser curada). Testado em emulador.
+3. **Olivine City, casa nordeste** (a porta da esquerda entre as duas portas lado a lado no nordeste da cidade): um garoto tem medo do mar desde que um Remoraid o derrubou na água. Ele precisa de um Pokémon tipo Água para se acostumar e de um Diving Suit. Fale com ele levando um **Tentacool na equipe** e o **Diving Suit** → **Sim** → escolha o Tentacool. Não pode ser seu único Pokémon; escolher um Ovo ou outra espécie só gera um comentário.
 
-**Reward:** **HM05 Whirlpool**. Your Tentacool and the Diving Suit are taken (the Tentacool then lives in his room).
+**Recompensa:** **HM05 Whirlpool**. Seu Tentacool e o Diving Suit são levados (o Tentacool passa a viver no quarto dele).
 
-*Source:* script files 915 (scripts 8, 9; L1447, L1832; flag 458), 907 (script 29, L3837–L4075), 62 (script 4, L1398–L1524; flag 256; the engineer is two objects at the same spot: object 18 hidden by flag 472, set at file 909 L16098 after the Mineral Badge and cleared at file 66 L3738 by the Amphy cure; object 28 hidden by flag 471, set by Gold's Route 39 battle (file 249 L4118) and cleared when Team Rocket leaves the Lighthouse (file 66 L2507); L1430 moves both. Emulator, EN: with 472 set and 471 clear he stands at ≈14,13 and gives the Diving Suit for the Machine Part; while Team Rocket is in the tower neither copy is there; work/build/harness/guide-review-20261006/ch10/eng_en_*.json), 913 (script 4, L400, L787, L1346–L2148; flag 470). Machoke man at ≈4,8 in the Café; Pelipper man at ≈299,267; engineer at ≈14,13 on Lighthouse 1F; boy's door ≈287,241.
+*Fonte:* arquivos de script 915 (scripts 8, 9; L1447, L1832; flag 458), 907 (script 29, L3837–L4075), 62 (script 4, L1398–L1524; flag 256; o engenheiro são dois objetos no mesmo ponto: objeto 18 oculto pela flag 472, marcada no arquivo 909 L16098 após a Insígnia do Mineral e limpa no arquivo 66 L3738 pela cura de Amphy; objeto 28 oculto pela flag 471, marcada pela batalha de Gold na Rota 39 (arquivo 249 L4118) e limpa quando a Equipe Rocket deixa o Farol (arquivo 66 L2507); L1430 move ambos. Emulador, EN: com 472 marcada e 471 limpa ele fica em ≈14,13 e dá o Diving Suit pela Machine Part; enquanto a Equipe Rocket está na torre nenhuma das cópias está lá; work/build/harness/guide-review-20261006/ch10/eng_en_*.json), 913 (script 4, L400, L787, L1346–L2148; flag 470). Homem dos Machoke em ≈4,8 no Café; homem do Pelipper em ≈299,267; engenheiro em ≈14,13 no 1F do Farol; porta do garoto ≈287,241.
 
-## Olivine Café → fisherman: the three dishes and the Super Rod
+## Café de Olivine → pescador: os três pratos e a Super Rod
 <!-- quest: kind=side; id=q-0301 -->
 
-**Where:** the head chef at the back right of the Olivine Café, then the fisherman in the house south-east of the Gym (the house door nearest the Star-Chaser Sisters, about ten steps east of them).
+**Onde:** o chef principal ao fundo à direita do Café de Olivine, depois o pescador na casa a sudeste do Ginásio (a porta de casa mais próxima das Irmãs Caça-Estrelas, cerca de dez passos a leste delas).
 
-**Who gets it / when:** any time.
+**Quem recebe / quando:** a qualquer momento.
 
-**How it works:**
-1. **Head chef:** "Can any of my stuff help?" He needs, all at once (all only checked, **nothing is taken**):
-   - a **Leek** (scallion pancake wraps),
-   - **Honey** and a **Sitrus Berry** (candied Sitrus Berries),
-   - a **Magcargo** in your party (sizzling pork belly: he cooks on its back).
-   He names the first thing you're missing. With everything, he cooks the three dishes and shows you how.
-2. **Fisherman:** he wants to cook his wife a dinner. After the chef's lesson, pick **"I just learned a few"** and pass the recipes on.
+**Como funciona:**
+1. **Chef principal:** "Alguma das minhas coisas pode ajudar?" Ele precisa, tudo de uma vez (tudo apenas conferido, **nada é levado**):
+   - um **Leek** (trouxinha de panqueca com cebolinha),
+   - **Honey** e uma **Sitrus Berry** (Sitrus Berries cristalizadas),
+   - um **Magcargo** na equipe (barriga de porco chiando: ele cozinha nas costas dele).
+   Ele cita a primeira coisa que estiver faltando. Com tudo, ele prepara os três pratos e ensina como fazer.
+2. **Pescador:** ele quer cozinhar um jantar para a esposa. Depois da aula do chef, escolha **"I just learned a few"** e passe as receitas adiante.
 
-**Reward:** chef: **2 Lum Berries**. Fisherman: **Super Rod**. Both one time.
+**Recompensa:** chef: **2 Lum Berries**. Pescador: **Super Rod**. Ambos uma vez.
 
-**Notes:** **the fisherman only offers the lesson if you have no Super Rod in your Bag.** If you already got one from the [Route 12 Fishing Guru](04-celadon-fuchsia-saffron.md#route-12-the-fishing-gurus-super-rod), he just talks about big fish. To get both rods, get this one first, or give your Route 12 rod to Crystal (next entry) first.
+**Observações:** **o pescador só oferece a aula se você não tiver nenhuma Super Rod na Mochila.** Se você já pegou uma com o [Fishing Guru da Rota 12](04-celadon-fuchsia-saffron.md#rota-12-a-super-rod-do-guru-da-pesca), ele só fala de peixes grandes. Para conseguir as duas varas, pegue esta primeiro, ou entregue sua vara da Rota 12 para Crystal (próximo tópico) antes.
 
-*Source:* script files 915 (script 11, L914–L1770; flag 2066), 913 (scripts 6, 7; L185–L301, L501–L1252; flag 2069). Chef at ≈11,4 in the Café. The fisherman's door is ≈273,247 (not ≈292,241, which is the seal girl's room).
+*Fonte:* arquivos de script 915 (script 11, L914–L1770; flag 2066), 913 (scripts 6, 7; L185–L301, L501–L1252; flag 2069). Chef em ≈11,4 no Café. A porta do pescador é ≈273,247 (não ≈292,241, que é o quarto da garota dos selos).
 
-## Olivine City: give Crystal your Super Rod (before the Mineral Badge; romance)
+## Olivine City: dê sua Super Rod para Crystal (antes da Insígnia do Mineral; romance)
 <!-- quest: kind=side; id=q-0302; missable=yes -->
 
-**Where:** Olivine City, Crystal and her Bayleef by the harbour entrance, a few steps north of the building that leads to the harbour.
+**Onde:** Olivine City, Crystal e seu Bayleef perto da entrada do porto, alguns passos ao norte do prédio que leva ao porto.
 
-**Who gets it / when:** while Crystal is here: **only until you beat Jasmine.** The Team Rocket alarm after the Gym battle removes her from Olivine for good.
+**Quem recebe / quando:** enquanto Crystal está aqui: **apenas até você derrotar Jasmine.** O alarme da Equipe Rocket após a batalha do Ginásio tira Crystal de Olivine para sempre.
 
-**How it works:** talk to her with a **Super Rod** in your Bag. She wishes she could catch a Kingler → "Give the Super Rod to Crystal?" → **Yes**.
+**Como funciona:** fale com ela tendo uma **Super Rod** na Mochila. Ela deseja poder capturar um Kingler → "Dar a Super Rod para a Crystal?" → **Sim**.
 
-**Reward:** no item. Your Super Rod is taken. This clears Crystal's romance lock (continuation of the [Romance route central entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry), step 3). See Notes.
+**Recompensa:** nenhum item. Sua Super Rod é levada. Isso limpa o bloqueio de romance de Crystal (continuação do [guia central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central), etapa 3). Veja Observações.
 
-**Notes:** Crystal's lock is set on Route 46 if you refuse to put your Pokémon away when Charon holds her hostage ([Route 46: Team Rocket's dig](12-lake-of-rage-to-sinjoh.md#route-46-team-rockets-dig-and-crystal-taken-hostage-story-romance-choice-continues-ilex-forest-and-goldenrod-citys-romance-entry)). That scene is mandatory and always comes before Olivine, so giving her the rod here **does** undo a Route 46 "No". The Dream World can also lock Crystal out, but it only opens with the League HQ's round-3 order, after the Silver Conference, long after Crystal has left Olivine in normal play. She's only in Olivine until you earn the Mineral Badge.
+**Observações:** o bloqueio de Crystal é marcado na Rota 46 se você se recusar a guardar seus Pokémon quando Charon a faz de refém ([Rota 46: a escavação da Equipe Rocket](12-lake-of-rage-to-sinjoh.md#rota-46-a-escavação-da-equipe-rocket-e-crystal-feita-refém-história-escolha-de-romance-continua-o-guia-de-romance-de-ilex-forest-e-goldenrod-city)). Essa cena é obrigatória e sempre vem antes de Olivine, então dar a vara aqui **realmente** desfaz um "Não" na Rota 46. O Dream World também pode bloquear Crystal, mas ele só abre com a ordem da 3ª rodada do QG da Liga, após a Conferência Silver, muito depois de Crystal ter deixado Olivine em uma partida normal. Ela só fica em Olivine até você conquistar a Insígnia do Mineral.
 
-*Source:* script file 907 (script 14, L3093–L3137, L4329–L4427; clears flag 2145, sets 175); Crystal is hidden by flag 173, set in file 909 L16090 after the Mineral Badge; Route 46 lock file 259 L2267 (coord script 4, the Dark Cave digging scene). No Dream World check (no 2289/2300 test on this path); the Dream World (file 898, sets 2145) needs the round-3 order (file 31 @4666, 0x40a2 = 17), which comes after the Silver Conference (0x40a2 = 13, file 107 @9518), while flag 173 hides Crystal from the Mineral Badge on. Not checked: whether the story can reach the Silver Conference without the Mineral Badge (Gold's Badge race, file 937 L3317–L3450, only changes his lines). Crystal at ≈277,272.
+*Fonte:* arquivo de script 907 (script 14, L3093–L3137, L4329–L4427; limpa flag 2145, marca 175); Crystal é ocultada pela flag 173, marcada no arquivo 909 L16090 após a Insígnia do Mineral; bloqueio da Rota 46 arquivo 259 L2267 (coord script 4, a cena da escavação de Dark Cave). Sem verificação do Dream World (sem teste de 2289/2300 nesse caminho); o Dream World (arquivo 898, marca 2145) exige a ordem da 3ª rodada (arquivo 31 @4666, 0x40a2 = 17), que vem após a Conferência Silver (0x40a2 = 13, arquivo 107 @9518), enquanto a flag 173 oculta Crystal da Insígnia do Mineral em diante. Não verificado: se a história pode alcançar a Conferência Silver sem a Insígnia do Mineral (a corrida de Insígnias de Gold, arquivo 937 L3317–L3450, só muda as falas dele). Crystal em ≈277,272.
 
-## Olivine City: the "gold-laying Magikarp" con man (only if the S.S. Anne was saved)
+## Olivine City: o golpista do "Magikarp que bota ouro" (apenas se o S.S. Anne foi salvo)
 <!-- quest: kind=side; id=q-0303 -->
 
-**Where:** Olivine City, about nine steps north of the Poké Mart door. A salesman and his Magikarp are pitching to a kid.
+**Onde:** Olivine City, cerca de nove passos ao norte da porta da Loja Pokémon. Um vendedor e seu Magikarp estão fazendo propaganda para uma criança.
 
-**Who gets it / when:** only if the **S.S. Anne didn't sink** ([S.S. Anne: defuse the bomb](03-vermilion-to-celadon.md#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance), or undone by [Celebi's trip back to the S.S. Anne](09-ilex-goldenrod.md#forest-of-time-celebi-takes-you-back-to-the-ss-anne-post-game-only-if-the-ship-sank)). One time.
+**Quem recebe / quando:** apenas se o **S.S. Anne não afundou** ([S.S. Anne: desarme a bomba](03-vermilion-to-celadon.md#ss-anne-desarme-a-bomba-ou-o-navio-afunda-chance-única), ou desfeito pela [viagem de Celebi de volta ao S.S. Anne](09-ilex-goldenrod.md#floresta-do-tempo-celebi-leva-você-de-volta-ao-ss-anne-pós-jogo-apenas-se-o-navio-afundou)). Uma vez.
 
-**How it works:** talk to either of them. You watch the pitch ($30,000 for a Magikarp that "lays gold"), then call him a con man. He recognises you as the Trainer who saved him on the S.S. Anne and gives up the sale.
+**Como funciona:** fale com qualquer um dos dois. Você assiste à lábia ($30.000 por um Magikarp que "bota ouro"), depois o chama de golpista. Ele reconhece você como o Treinador que o salvou no S.S. Anne e desiste da venda.
 
-**Reward:** **Nugget**.
+**Recompensa:** **Nugget**.
 
-*Source:* script file 907 (scripts 27, 28; L3554–L4974, L7022; flags 593, 1093). Salesman at ≈290,248, kid at ≈290,250.
+*Fonte:* arquivo de script 907 (scripts 27, 28; L3554–L4974, L7022; flags 593, 1093). Vendedor em ≈290,248, criança em ≈290,250.
 
-## Olivine Gym: Jasmine's rule (three Pokémon with base Defense 130+)
+## Ginásio de Olivine: a regra de Jasmine (três Pokémon com Defense base 130+)
 <!-- quest: kind=main; id=q-0304 -->
 
-**Where:** Olivine Gym. Jasmine is at the back.
+**Onde:** Ginásio de Olivine. Jasmine fica ao fundo.
 
-**Who gets it / when:** after Gold's battle at the south end of Route 39 (he's just won the Mineral Badge). This is the Mineral Badge.
+**Quem recebe / quando:** após a batalha de Gold na extremidade sul da Rota 39 (ele acabou de conquistar a Insígnia do Mineral). Esta é a Insígnia do Mineral.
 
-**How it works:** Jasmine's rule is a **3-on-3 Single Battle using only Pokémon with a base Defense of 130 or higher.**
-- Carry **3 Pokémon or fewer**. With 4 or more she refuses.
-- **Every** Pokémon must be on her list. The game checks a fixed list of species meant to match base Defense 130+, for example Steelix, Skarmory, Forretress, Shuckle, Aggron, Metagross, Bastiodon and Probopass. **Aegislash is refused**, though Doublade is allowed, and a few weak species slip through (Stunfisk, Yungoos and Gumshoos; see [Known issues](known-issues.md#radio-tower-ecruteak-city-and-olivine-city)). Eggs are skipped by the check.
-- Full list of obtainable species that pass: Golem, Cloyster, Onix, Steelix, Forretress, Shuckle, Skarmory, Nosepass, Probopass, Lairon, Aggron, Torkoal, Dusclops, Dusknoir, Relicanth, Metagross, Regirock, Registeel, Bastiodon, Rhyperior, Leafeon, Uxie, Lugia, Groudon, Gigalith, Cofagrigus, Carracosta, Ferrothorn, Doublade, Carbink, Avalugg, Toxapex, Pyukumuku.
-- Jasmine: Steelix, Metagross, Skarmory, all Lv. 80. Losing whites you out, and you can retry.
+**Como funciona:** a regra de Jasmine é uma **Batalha Simples 3 contra 3 usando apenas Pokémon com Defense base de 130 ou mais.**
+- Leve **3 Pokémon ou menos**. Com 4 ou mais ela recusa.
+- **Todo** Pokémon precisa estar na lista dela. O jogo verifica uma lista fixa de espécies pensada para corresponder a Defense base 130+, por exemplo Steelix, Skarmory, Forretress, Shuckle, Aggron, Metagross, Bastiodon e Probopass. **Aegislash é recusado**, embora Doublade seja permitido, e algumas espécies fracas passam (Stunfisk, Yungoos e Gumshoos; veja [Problemas conhecidos](known-issues.md#radio-tower-ecruteak-city-e-olivine-city)). Ovos são pulados pela verificação.
+- Lista completa de espécies obteníveis que passam: Golem, Cloyster, Onix, Steelix, Forretress, Shuckle, Skarmory, Nosepass, Probopass, Lairon, Aggron, Torkoal, Dusclops, Dusknoir, Relicanth, Metagross, Regirock, Registeel, Bastiodon, Rhyperior, Leafeon, Uxie, Lugia, Groudon, Gigalith, Cofagrigus, Carracosta, Ferrothorn, Doublade, Carbink, Avalugg, Toxapex, Pyukumuku.
+- Jasmine: Steelix, Metagross, Skarmory, todos Nv. 80. Perder faz você desmaiar, e você pode tentar de novo.
 
-**Reward:** **Mineral Badge**. She starts to give you a TM, but a Gym Trainer bursts in: Team Rocket is at the Lighthouse. **The TM is only handed over later** (next entry).
+**Recompensa:** **Insígnia do Mineral**. Ela começa a dar uma TM para você, mas um Treinador de Ginásio entra correndo: a Equipe Rocket está no Farol. **A TM só é entregue depois** (próximo tópico).
 
-**Notes:** her Gym Trainer by the entrance teaches **Metal Burst** ([tutor list](/tutors/)), but he's gone from the moment you win the badge until you've cured Amphy (next entry). Jasmine can be rematched later (Singles or Doubles).
+**Observações:** o Treinador de Ginásio dela junto à entrada ensina **Metal Burst** ([lista de tutores](/tutors/)), mas ele some do momento em que você vence a insígnia até você curar Amphy (próximo tópico). Jasmine pode ser desafiada novamente depois (Simples ou em Dupla).
 
-*Source:* script file 909 (script 1, L461, L796–L14993; species checks L839–L14930; L15126, L15137; trainer 33; GiveBadge 13 at L14972; L15154–L16114). The Metal Burst tutor is hidden by flag 472, set at L16098 after the badge and cleared by the Amphy cure (file 66 L3738).
+*Fonte:* arquivo de script 909 (script 1, L461, L796–L14993; verificações de espécies L839–L14930; L15126, L15137; treinador 33; GiveBadge 13 em L14972; L15154–L16114). O tutor de Metal Burst é ocultado pela flag 472, marcada em L16098 após a insígnia e limpa pela cura de Amphy (arquivo 66 L3738).
 
-## Olivine Lighthouse: medicine for Amphy (→ TM91 Flash Cannon)
+## Farol de Olivine: remédio para Amphy (→ TM91 Flash Cannon)
 <!-- quest: kind=main; id=q-0305 -->
 
-**Where:** the top of the Olivine Lighthouse.
+**Onde:** o topo do Farol de Olivine.
 
-**Who gets it / when:** after you drive Team Rocket out of the Lighthouse (story, right after the Mineral Badge). Amphy has been poisoned, and Jasmine asks you to fetch medicine.
+**Quem recebe / quando:** depois que você expulsa a Equipe Rocket do Farol (história, logo após a Insígnia do Mineral). Amphy foi envenenada, e Jasmine pede para você buscar remédio.
 
-**How it works:** bring the **Secret Potion** from the Cianwood Pharmacy ([Cianwood Pharmacy: getting the Secret Potion](11-cianwood-mahogany.md#cianwood-pharmacy-getting-the-secret-potion-continues-radio-tower-ecruteak-city-and-olivine-citys-olivine-lighthouse-medicine-for-amphy)) and talk to Jasmine at Amphy's side.
+**Como funciona:** traga a **Secret Potion** da Farmácia de Cianwood ([Farmácia de Cianwood: conseguindo a Secret Potion](11-cianwood-mahogany.md#farmácia-de-cianwood-conseguindo-a-secret-potion-continua-farol-de-olivine-remédio-para-amphy-de-torre-de-rádio-ecruteak-city-e-olivine-city)) e fale com Jasmine ao lado de Amphy.
 
-**Reward:** **TM91 Flash Cannon** (the TM she started to give you at the Gym) and **Jasmine's phone number**. She then goes back to her Gym.
+**Recompensa:** **TM91 Flash Cannon** (a TM que ela ia entregar no Ginásio) e o **telefone de Jasmine**. Ela então volta para o Ginásio dela.
 
-**Notes:** while Rocket is in the Lighthouse, the stairs are closed and you go up and down by elevator.
+**Observações:** enquanto a Equipe Rocket está no Farol, as escadas ficam fechadas e você sobe e desce pelo elevador.
 
-*Source:* script file 66 (script 16, L2754, L3416–L3756; var 0x4098 = 13), 62 (script 16).
+*Fonte:* arquivo de script 66 (script 16, L2754, L3416–L3756; var 0x4098 = 13), 62 (script 16).
 
-## Route 38 → Olivine City: small extras
+## Rota 38 → Olivine City: pequenos extras
 <!-- quest: kind=side; id=q-0306 -->
 
-- **Route 38, Magician Lott** (west part of the route): an Apricorn-picking Trainer offers a Singles or Doubles battle any time. His team is **Lv. 81–82** (Wobbuffet, Smeargle, Ditto, Porygon-Z, Aerodactyl, Meganium). Losing whites you out. Repeatable, no prize.
-- **Route 38 merchant** (at the west end of the route) sells Burn Heal $250, Ice Heal $250, Grass Mail $500 and **TM78 Captivate for $3,000**.
-- **Route 39, Hiker Kenneth** (just south-east of the Sunflora old lady): the same kind of optional Singles or Doubles battle, **Lv. 81–82** (Kabutops, Corsola, Armaldo, Rhyperior, Skarmory, Dugtrio). Losing whites you out.
-- **Olivine Café, the drunk veteran** (in the middle of the Café): one surprise battle (Veteran Gilbert: Qwilfish Lv. 63, Magneton Lv. 64, Swellow Lv. 65, Rampardos Lv. 65). Losing whites you out. No prize.
-- **Olivine City, the Aron kid** (a few steps west of the Gym door) teaches **Endeavor** for a **Heavy Ball** ([tutor list](/tutors/)).
-- **Olivine City salesman** (in the south-west of town, about 11 steps south of the Café door): sells **Weakness Policies** (1 for $500 up to 20 for $10,000).
-- **Photo spots:** after your final Hall of Fame entry, Lt. Surge poses for a photo at MooMoo Farm (Fridays and Saturdays), Sabrina at Olivine Harbor (Fridays) and Jasmine in the Olivine Café (with her phone number registered). The Route 39 photographer is there only on Thursdays and Sundays.
+- **Rota 38, Magician Lott** (parte oeste da rota): um Treinador colhendo Apricorns oferece uma batalha Simples ou em Dupla a qualquer momento. A equipe dele está no **Nv. 81–82** (Wobbuffet, Smeargle, Ditto, Porygon-Z, Aerodactyl, Meganium). Perder faz você desmaiar. Repetível, sem prêmio.
+- **Mercador da Rota 38** (na ponta oeste da rota) vende Burn Heal $250, Ice Heal $250, Grass Mail $500 e **TM78 Captivate por $3.000**.
+- **Rota 39, Hiker Kenneth** (logo a sudeste da senhora dos Sunflora): o mesmo tipo de batalha opcional Simples ou em Dupla, **Nv. 81–82** (Kabutops, Corsola, Armaldo, Rhyperior, Skarmory, Dugtrio). Perder faz você desmaiar.
+- **Café de Olivine, o veterano bêbado** (no meio do Café): uma batalha surpresa (Veteran Gilbert: Qwilfish Nv. 63, Magneton Nv. 64, Swellow Nv. 65, Rampardos Nv. 65). Perder faz você desmaiar. Sem prêmio.
+- **Olivine City, o garoto do Aron** (alguns passos a oeste da porta do Ginásio) ensina **Endeavor** por uma **Heavy Ball** ([lista de tutores](/tutors/)).
+- **Vendedor de Olivine City** (no sudoeste da cidade, cerca de 11 passos ao sul da porta do Café): vende **Weakness Policies** (1 por $500 até 20 por $10.000).
+- **Pontos de foto:** após sua entrada final no Hall da Fama, Lt. Surge posa para uma foto na MooMoo Farm (sextas e sábados), Sabrina no Porto de Olivine (sextas) e Jasmine no Café de Olivine (com o telefone dela registrado). O fotógrafo da Rota 39 só fica lá às quintas e domingos.
 
-*Source:* script files 247 (scripts 8, 11; trainer 806), 249 (script 16; trainer 808; L5047–L5228), 915 (script 10; trainer 821; L1158–L1830), 907 (scripts 10, 26; L2635), 153 (script 7, L643). Positions: Lott ≈315,174, merchant ≈298,171, Kenneth ≈276,197, drunk veteran ≈9,7 in the Café, Aron kid ≈265,240, salesman ≈266,268. The salesman's Leppa Berry menu (1 for $2,000 up to 10 for $20,000; file 907 script 26 → L3165) only appears while flag 106 is clear, and flag 106 is set when you get your starter and never cleared, so that menu is dead code (hack finding).
+*Fonte:* arquivos de script 247 (scripts 8, 11; treinador 806), 249 (script 16; treinador 808; L5047–L5228), 915 (script 10; treinador 821; L1158–L1830), 907 (scripts 10, 26; L2635), 153 (script 7, L643). Posições: Lott ≈315,174, mercador ≈298,171, Kenneth ≈276,197, veterano bêbado ≈9,7 no Café, garoto do Aron ≈265,240, vendedor ≈266,268. O menu de Leppa Berry do vendedor (1 por $2.000 até 10 por $20.000; arquivo 907 script 26 → L3165) só aparece enquanto a flag 106 estiver limpa, e a flag 106 é marcada quando você pega seu inicial e nunca é limpa, logo esse menu é código morto (achado na hack).
 
-See [Known issues](known-issues.md#radio-tower-ecruteak-city-and-olivine-city) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#radio-tower-ecruteak-city-e-olivine-city) para suspeitas de bugs da hack nesta área.

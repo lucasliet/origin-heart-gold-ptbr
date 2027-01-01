@@ -28,7 +28,7 @@ const isRedirect = (html) => /<meta http-equiv="refresh"/.test(html);
 export function scan(html) {
 	const out = [];
 	const body = bodyOf(html);
-	if (!/^<!DOCTYPE html><html lang="en"/i.test(html)) out.push('lang: <html lang="en"> missing');
+	if (!/^<!DOCTYPE html><html lang="pt-BR"/i.test(html)) out.push('lang: <html lang="pt-BR"> missing');
 	for (const img of body.match(/<img\b[^>]*>/g) ?? []) if (!/\salt(=|[\s>/])/.test(img)) out.push(`img-alt: ${img.slice(0, 80)}`);
 	// aria-label/labelledby are not allowed on elements without a role that supports a name (div, span, p, pre…).
 	for (const m of body.matchAll(/<(div|span|p|pre|code|b|i|em|strong|small)\b([^>]*)>/g)) {
@@ -61,7 +61,7 @@ export function scan(html) {
 }
 
 test('scan flags the problems it is meant to catch', () => {
-	const page = (body) => `<!DOCTYPE html><html lang="en"><head><title>x</title></head><body>${body}</body></html>`;
+	const page = (body) => `<!DOCTYPE html><html lang="pt-BR"><head><title>x</title></head><body>${body}</body></html>`;
 	assert.deepEqual(scan(page('<p>Origin HeartGold (<span lang="zh-Hans">起源心金</span>)</p><table aria-label="Moves"><tbody><tr><th scope="row">HP</th></tr></tbody></table><img src="a.png" alt="">')), []);
 	const bad = scan(page('<p>起源心金</p><div class="table-scroll" aria-label="x"></div><table><tbody><tr><th>HP</th></tr></tbody></table><img src="a.png"><i id="a"></i><i id="a"></i><a href="/save-editor/">Save editor ↗</a><a href="#list">Find ↗</a><label class="btn" for="file">Open</label><input type="file" id="file" hidden>'));
 	for (const check of ['cjk-lang', 'aria-prohibited', 'table-name', 'th-scope', 'img-alt', 'duplicate-id', 'internal-arrow', 'hidden-input-label']) {
@@ -104,7 +104,7 @@ test('every page has one h1, the main navigation and a way to open it on phones'
 		const html = readFileSync(join(dist, rel.endsWith('.html') ? rel : `${rel}index.html`), 'utf8');
 		assert.equal((html.match(/<h1\b/g) ?? []).length, 1, `${rel}: one h1`);
 		if (rel === 'save-editor/') continue;
-		assert.match(html, /<nav class="primary-nav primary-nav-bar[^"]*"[^>]*aria-label="Main"/, `${rel}: main navigation`);
+		assert.match(html, /<nav class="primary-nav primary-nav-bar[^"]*"[^>]*aria-label="Principal"/, `${rel}: main navigation`);
 		const sidebar = html.includes('id="starlight__sidebar"');
 		// Pages with a sidebar open it as the phone drawer (with the main links on top); the others get a Menu button.
 		if (sidebar) assert.match(html, /primary-nav-drawer/, `${rel}: main links in the drawer`);

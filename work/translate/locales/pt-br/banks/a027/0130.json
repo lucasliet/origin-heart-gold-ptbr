@@ -1,0 +1,2121 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 130,
+  "source_bank_sha256": "fee0dbfb25c587ad2092b9835003076f6dc62edc2c5eeadcb4c95901a0cbe423",
+  "strings": [
+    {
+      "ref": "a027/0130#0",
+      "source_sha256": "72f3dcf6ea76dd5c4c9f1aa99c5b8833582457fd8ce06d6414ef7bc4cb4d42c9",
+      "text": "Misty: O que eu faço, o que eu{NEWLINE}faço? Pokémon do tipo Inseto dão{CLEAR}medo demais...{SCROLL}Mas também não posso abandonar{NEWLINE}o Gyarados...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#1",
+      "source_sha256": "71fa87a48b558d7a6b8345cbcc0d7956065ee8bb9d78a233fd51ae3182253c2d",
+      "text": "Misty: Ah, {VAR:0103:0}! Topar com você de{NEWLINE}novo, logo agora! Rápido, me ajude!{SCROLL}Entrei em pânico quando dei de cara com{NEWLINE}uns Beedrill...{SCROLL}...e deixei cair naquele degrau ali a{NEWLINE}Poké Bola com o Gyarados que o meu pai{CLEAR}me deu.{SCROLL}Você não se importa de buscar o{NEWLINE}Gyarados para mim, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#2",
+      "source_sha256": "32eac8da06706ec8efe0904d2656e686a3e503b471cf011aefd5917ae95176db",
+      "text": "O enxame de Beedrill encara você com{NEWLINE}hostilidade. Parece perigoso.{SCROLL}Melhor não chegar perto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#3",
+      "source_sha256": "cc2814ae4a137af3fed0c93fc2a3c2b5259136a60c7b8c7cac737e0169164ce7",
+      "text": "O enxame de Beedrill encara você com{NEWLINE}hostilidade. Parece perigoso.{SCROLL}Tentar conversar com os Beedrill?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#4",
+      "source_sha256": "68f9c54906476c7adf868ad4e0360042a79bec79404a89136b8b760cc2d9af62",
+      "text": "{VAR:0103:0}: Então... Só vim buscar uma{NEWLINE}Poké Bola para uma pessoa.{SCROLL}Vocês podem me deixar passar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#5",
+      "source_sha256": "ae78c1a690d5060356f79a18b46d14110b229c0765d09857e4c7878a7980e796",
+      "text": "Cynthia: Olá. Posso saber o seu nome...{SCROLL}...{SCROLL}Cynthia: {VAR:0103:0}! Acabei de ter ótimas{NEWLINE}batalhas com os Caça-Insetos da{CLEAR}Floresta de Viridian.{SCROLL}Se não se importar, treine mais um{NEWLINE}pouco comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#6",
+      "source_sha256": "99fdec136e51ac8fcba259f966c6fe0f8ec280bbf398764f150528d6c73c0be7",
+      "text": "Cynthia: Ah, é você, {VAR:0103:0}! Que bom{NEWLINE}encontrar você aqui!{SCROLL}Cynthia: Aprendi várias coisas{NEWLINE}interessantes com os Caça-Insetos da{CLEAR}Floresta de Viridian.{SCROLL}Vou mostrar para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#7",
+      "source_sha256": "40969c44b3c221eb49e50b2a3abde4133f60eb149d3c40f119a8ac94dfb41526",
+      "text": "Vivo há muitos anos em retiro na{NEWLINE}Floresta de Viridian, e mesmo assim você{CLEAR}me achou.{SCROLL}Um encontro como este é obra do{NEWLINE}destino. Que tal uma bela batalha com{CLEAR}este velho?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#8",
+      "source_sha256": "d76275bcb2fb14b87461547ecf8e5b8ddb5734d906c2633986b0f9fd95b38791",
+      "text": "Cynthia: É verdade: quem se aprimora na{NEWLINE}estrada cresce bem mais rápido.{SCROLL}Este é um golpe novo que aprendi com{NEWLINE}os Caça-Insetos. Deve ser útil para{CLEAR}você também.{SCROLL}Tome, experimente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#9",
+      "source_sha256": "7cbbd2de3b040cd2ef964c162e0d22ca8092fbe9521bb8d52df089d6ca3d38a6",
+      "text": "Cynthia: Espero reencontrar você e{NEWLINE}batalhar de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#10",
+      "source_sha256": "8194d00e70b96804e70e584c74bea1f90f40d5b208870cba6db101342f4d3969",
+      "text": "Os Beedrill estão furiosos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#11",
+      "source_sha256": "4cb35f300e8c4e8414e881ac38f9f81b64dd3ac7a0e09474d167dd99e55276f2",
+      "text": "O enxame de Beedrill fugiu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#12",
+      "source_sha256": "f727d5c5a2d297107982806e7fe0ebf40d7acb51a94b3a8d7485aeb5efce8ab0",
+      "text": "{VAR:0103:0} pegou a Poké Bola.{SCROLL}Dentro dela há um Gyarados forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#13",
+      "source_sha256": "ce295a753053273191a5fd284c08422ddb48d8d4cb3b0aa8b124bb69392f409e",
+      "text": "Misty: Ei, {VAR:0103:0}! Aqui! Aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#14",
+      "source_sha256": "c8ebc64b14cd04541e3b69dee818589b0d30962bdcafb2676809f3ff66448530",
+      "text": "{VAR:0103:0}: Esta é a Poké Bola que você{NEWLINE}deixou cair, não é? Peguei para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#15",
+      "source_sha256": "c702a7dc3db7f701694a661e8d47e67fd38c357a3504891f4c88b51b9f9e16fd",
+      "text": "{VAR:0103:0} devolveu a Poké Bola à Misty.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#16",
+      "source_sha256": "1a4600ff637c0ba7db614f8b9263186d417b30a2f2092e2be50ba830ebcf70d2",
+      "text": "Misty: Valeu por pegar a minha Poké Bola{NEWLINE}de volta. Quem diria que dava para{CLEAR}confiar em você?{SCROLL}Fique com isto como agradecimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#17",
+      "source_sha256": "ad93904ccbcd4541936cc4f367db452a2209c6241002262b77cedd0e138c5914",
+      "text": "Misty: E este é o meu número de{NEWLINE}telefone. Anote aí!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#18",
+      "source_sha256": "1e3d0968728b5702d2b6727b41a3965c4ec52df34ba2cea9e1bc85f2b8e42d45",
+      "text": "Misty: Agora vou voltar para a Cidade{NEWLINE}de Cerulean.{SCROLL}Se um dia for até lá, venha me ver!{NEWLINE}Então... tchau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#19",
+      "source_sha256": "59d4b27e7b61dfd5e58c3c631082badf858a0d45ce0241345947dd469cdda47c",
+      "text": "Green: {VAR:0103:0}! Você também veio à{NEWLINE}Floresta de Viridian?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#20",
+      "source_sha256": "92eaa473b79956990ec8b52d112f02003b76c8ef3e1f087aab89d6342cc17388",
+      "text": "Red: {VAR:0103:0}! Está só de passagem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#21",
+      "source_sha256": "88def35ecbdc188a2ee4c85118f50af6a40db1d53f213c69df251620ec841bf5",
+      "text": "{VAR:0103:0}: Na Rota 2, topei com uns{NEWLINE}sujeitos de preto que se diziam da{CLEAR}Equipe Rocket.{SCROLL}Eles levaram um Eevee ferido. Vim atrás{NEWLINE}deles até aqui para salvá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#22",
+      "source_sha256": "88def35ecbdc188a2ee4c85118f50af6a40db1d53f213c69df251620ec841bf5",
+      "text": "{VAR:0103:0}: Na Rota 2, topei com uns{NEWLINE}sujeitos de preto que se diziam da{CLEAR}Equipe Rocket.{SCROLL}Eles levaram um Eevee ferido. Vim atrás{NEWLINE}deles até aqui para salvá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#23",
+      "source_sha256": "3f41556dadaed736ab662fb3f5042f738ca2812b12c250d5a1f92016101fc17a",
+      "text": "Green: Oh? Você também conhece a{NEWLINE}Equipe Rocket? Eles andam cada vez{CLEAR}mais ousados.{SCROLL}Na verdade, a Equipe Rocket também{NEWLINE}é o meu alvo. Escute só o meu plano{CLEAR}de ata...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#24",
+      "source_sha256": "e553166414c59562d2944028153c73944c531ed2595fa38ee8fce45b57a8d52d",
+      "text": "Red: Oh? Você também conhece a{NEWLINE}Equipe Rocket? Eles andam cada vez{CLEAR}mais ousados.{SCROLL}Na verdade, a Equipe Rocket também é o{NEWLINE}meu alvo. Por ora, vamos ficar de{CLEAR}tocaia aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#25",
+      "source_sha256": "f7792011e65db4f531a0e00a4a00d5cfc25d6208a696fc69e6a7a923bf150214",
+      "text": "{VAR:0103:0}: O Eevee está ferido. Não dá{NEWLINE}mais para esperar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#26",
+      "source_sha256": "b1b42ce036db2a96445f2530d9ed746fef4dfab73826264eaeadfbbfd30309e5",
+      "text": "{VAR:0103:0}: Não dá mais para esperar! O{NEWLINE}pequeno Eevee está muito ferido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#27",
+      "source_sha256": "86ea16ec82b7f9260724a8e5fa1728faa679b2f61e377b50bab3ffd7d6328e91",
+      "text": "{VAR:0103:0}: Equipe Rocket! Soltem o{NEWLINE}Eevee agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#28",
+      "source_sha256": "fdcfe67c0c582f0e750ee904a0d3b9a643e887e48d75eed794b9d89e78738ec7",
+      "text": "{VAR:0103:0}: Ei! Equipe Rocket! Soltem o{NEWLINE}Eevee agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#29",
+      "source_sha256": "5f74f674ea3eea8d8d120b994bc2531b9ac0bcb405896d6ad445deb2b8102cc6",
+      "text": "Jessie: E não é que o fedelho veio{NEWLINE}atrás da gente até aqui? Persistência{CLEAR}não falta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#30",
+      "source_sha256": "9f955c861089a5d22f54b972c6e96ca28f890002b8f121edf630f2bab27562e0",
+      "text": "James: Com essa garra toda, você leva{NEWLINE}jeito para a Equipe Rocket. Por que{CLEAR}não entra?{SCROLL}Tem plano de saúde, FGTS, vale-refeição{NEWLINE}e até bônus de fim de ano!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#31",
+      "source_sha256": "833cdba0b5e0d605f2ea1a0230a913c1b09909800b897d1cc370af38846dbe51",
+      "text": "{VAR:0103:0}: Vocês não me interessam.{NEWLINE}Entreguem logo o Eevee.{SCROLL}O que importa agora é cuidar dele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#32",
+      "source_sha256": "f115a4787ec72bf5618fc60668666b44f12d3e82fe139096293f57637d282c2f",
+      "text": "{VAR:0103:0}: Chega de papo furado,{NEWLINE}entreguem o Eevee. Vou levá-lo para{CLEAR}ser tratado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#33",
+      "source_sha256": "4c5feefd2f8ef2fb3f15160cbb24e99986aebb5090dedeaf41dd5beb4b6ccebb",
+      "text": "Jessie: Que piada. Você pede, e a{NEWLINE}gente entrega?{SCROLL}Quem você pensa que é a Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#34",
+      "source_sha256": "d284f5bbd446380985a0f32cffc2e8839fdbac9154a5d3afbd883520689eb3c9",
+      "text": "James: Isso mesmo. Este é o grande{NEWLINE}prêmio que vamos levar ao Chefe para{CLEAR}ganhar a nossa recompensa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#35",
+      "source_sha256": "140050f4d8ab6cec6d08e797baec0b7770db8c64154491bb15f1b5c76d8d8ad2",
+      "text": "Ei! Acabou de chegar uma ordem de cima.{NEWLINE}O Alvo n.º 1 foi visto no Monte Moon.{SCROLL}Todos ao Monte Moon, imediatamente!{SCROLL}Vamos logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#36",
+      "source_sha256": "1cb86e2b14121175836943281db57f89c2954797f6c65b23094a987bd296e68e",
+      "text": "{VAR:0103:0}: Ótimo! É agora que eu pego{NEWLINE}o Eevee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#37",
+      "source_sha256": "8606f95d2fe227be81d4a4a79c8cf32db4b3e0444e1a98f25346006a55e05d3d",
+      "text": "Jessie: Humpf. Vocês deram sorte hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#38",
+      "source_sha256": "d7de211ad998bb0a1ba83819b284f3edccc88b6cfc6b03cda5ddcc827e2ecc45",
+      "text": "James: Não dá para desobedecer a uma{NEWLINE}ordem de cima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#39",
+      "source_sha256": "0257a5c851cb86e2ea047b8fef3ac28472dea7c8e3e201c1e526ab50dde42117",
+      "text": "Meowth: Que a gente não cruze com{NEWLINE}vocês de novo, miau.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#40",
+      "source_sha256": "6dc7d9bd4dc0353cf13c8724000e8e3f0ec1c6ad9eeb9f0339bb320e1a0f2106",
+      "text": "Enfermeira Joy: Parece que aquela{NEWLINE}gente de preto foi embora.{SCROLL}Foram vocês que os expulsaram?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#41",
+      "source_sha256": "9a772dde25054ee8cf7b51cfa35ab9c163d5a9f3805e9f77e8eedcadf9c3de2e",
+      "text": "{VAR:0103:0}: Isso não importa. Enfermeira{NEWLINE}Joy, este Eevee está muito ferido.{SCROLL}Por favor, cuide dele agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#42",
+      "source_sha256": "3fcfcecd017a090f459d1c160f357ddbad14ef1b885e323f96a27c9715b15b0a",
+      "text": "Enfermeira Joy: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#43",
+      "source_sha256": "9a4153536e54139e817b7abf76318daab3a562504b818fbb5dbd221ac41fd019",
+      "text": "Enfermeira Joy: Está bem, deixe-me ver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#44",
+      "source_sha256": "252d29d0600245dfc5a8df558b74e8b2298db2776fe86076e073a0c9c4d6f587",
+      "text": "Enfermeira Joy: É bom defender os{NEWLINE}outros, mas é preciso conhecer os{CLEAR}próprios limites.{SCROLL}Às vezes, saber ler a situação também{NEWLINE}é importante.{SCROLL}Espero que, daqui para a frente,{NEWLINE}você pense um pouco mais em si{CLEAR}durante a viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#45",
+      "source_sha256": "31c7d33f914472f55a7427be3103627a9e61e277f64599102029cb1f2e07669d",
+      "text": "O Eevee recuperou a saúde!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#46",
+      "source_sha256": "49b0b9eb970ed7c9cc4d6d7a27f293525a5593d5ebd1de776cfbb265ee52d737",
+      "text": "Meowth: Tem um monte de parceiros{NEWLINE}nossos por perto. Você não vai se dar{CLEAR}bem, miau.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#47",
+      "source_sha256": "a91789686b3192e0b5ed9bcdf2cbb20e5195e40b7cf0811bd7288c578620c7c4",
+      "text": "Green: Mas a gente também não está só!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#48",
+      "source_sha256": "02b3db0d8c4e6b4a9ed8e13324659788e4d982ce95f55e2f1b501b41cbd93205",
+      "text": "Red: Nós também não estamos sós!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#49",
+      "source_sha256": "84697b56e2427604398630f01f489010b02575d95f7e99f2091f865514537db3",
+      "text": "Green: Vão vir todos para cima da{NEWLINE}gente? He-he, não vai ser tão fácil!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#50",
+      "source_sha256": "aaa85ece824cb82a0089dd4384b1689791132b8609b1c272c3e6a342be96de81",
+      "text": "Red: Nem pensem em vir todos para cima{NEWLINE}da gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#51",
+      "source_sha256": "edba05bb06a45ff219598d024f667d33c482e05c43ad12bce7e63094f190ebd4",
+      "text": "Jessie e James: São só dois pirralhos.{NEWLINE}Parem de se achar tanto.{SCROLL}Vamos mostrar do que somos capazes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#52",
+      "source_sha256": "4013033da3df96eddf19a0e6c27df9fb33c59b0ff7fb081082a2ae20edbc63d3",
+      "text": "Jessie: Aaaah!!!!! Roubaram a{NEWLINE}nossa glória!!!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#53",
+      "source_sha256": "0c4b7996c3931f2ce87e58b6474a45ad261b1a004d58f7f9bb87047227bb2a8e",
+      "text": "James: Bom, perdemos. Fazer o quê.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#54",
+      "source_sha256": "f08061b5d38c0add45d8182a4d9d554de2a7bbe83330347bbadcab08e39feb34",
+      "text": "Meowth: Sem problema. Vou chamar os{NEWLINE}nossos parceiros agora mesmo, miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#55",
+      "source_sha256": "f451e3214133884422d4507e187bc4e2d5f24f9cb59dac7c95aa4caaec02268f",
+      "text": "Enfermeira Joy: O Eevee já está fora{NEWLINE}de perigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#56",
+      "source_sha256": "141be9c4775feb58f26b700c9490adebde4bc250cc18e24275322efef5b6309f",
+      "text": "Green: Isso não importa. Mas{NEWLINE}você, hein? Foi logo mexer com a{CLEAR}Equipe Rocket?{SCROLL}É uma organização criminosa{NEWLINE}perigosíssima. Você está{CLEAR}procurando encrenca.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#57",
+      "source_sha256": "16eefd42caf0f8c7a169b2ee50fefb6516de099a13adaf97b77ba0d5a7b5abfd",
+      "text": "Red: Isso não importa. Mas você, hein?{NEWLINE}Foi logo mexer com a Equipe Rocket?{SCROLL}É uma organização criminosa{NEWLINE}perigosíssima. Se envolver com eles não{CLEAR}é nada bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#58",
+      "source_sha256": "e3ebd16a58257c899534938c79ce91d094d245b46b33ce0097147607b565bcf8",
+      "text": "{VAR:0103:0}: Treinador de Pallet não tem{NEWLINE}medo dessa gente ruim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#59",
+      "source_sha256": "eb8764584a5c64296afbe6c1a4206b794422b523093e39e080e87c4eb89bc00e",
+      "text": "{VAR:0103:0}: Treinador de Pallet não tem{NEWLINE}medo de gente ruim como eles!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#60",
+      "source_sha256": "be6a2f3e510f4b1d2c5dfd23ac04640367c8afe05dc897b536c12753cb361b41",
+      "text": "Green: De Pallet...{SCROLL}Green: Dá para ver que você tem um{NEWLINE}grande senso de justiça. Vamos{CLEAR}trocar telefones.{SCROLL}Quando eu topar com gente ruim, ligo{NEWLINE}pedindo socorro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#61",
+      "source_sha256": "aa0093f5020b0b209630080f7c9466944b5db05a27785f509305b944daa836ea",
+      "text": "Red: De Pallet...{SCROLL}Red: Dá para ver que você tem um{NEWLINE}grande senso de justiça. Se não se{CLEAR}importar, vamos trocar telefones.{SCROLL}Pense nisso como uma nova amizade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#62",
+      "source_sha256": "d07f2f827329908d6ba18838805a55acf19392652a3223a885d0bf65814b9d22",
+      "text": "Eevee: Eee-vee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#63",
+      "source_sha256": "6d26d18dc82ce549068555d9f6bd6368cabdab57f2c1622f97ab1143a489d1e1",
+      "text": "Parece que o Eevee gostou muito de{NEWLINE}você. Quer capturá-lo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#64",
+      "source_sha256": "c83c88f0b371e54ca2bb5e8ab32e945584ec505ca32d226dd99a3fd9f0b38f61",
+      "text": "{VAR:0103:0} registrou o número da Green{NEWLINE}no Pokégear.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#65",
+      "source_sha256": "d735458cb56177a608c4dd9078fa164a919a78a8de810dcd34099677b7fc85dc",
+      "text": "{VAR:0103:0} registrou o número do Red{NEWLINE}no Pokégear.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#66",
+      "source_sha256": "491ce35a945ecb90b31ad2358a33ee573b9d030ce2b411c332c64e294f08ee75",
+      "text": "Últimas informações: acharam o rastro{NEWLINE}do alvo no Monte Moon.{SCROLL}Todos para o Monte Moon, agora!{NEWLINE}Vamos logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#67",
+      "source_sha256": "ad90c2902f697da27a85eb3b60c2ddd5a8093067e48ed25ae3d888f84408d618",
+      "text": "Starmie: Staaa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#68",
+      "source_sha256": "1f2fba0ae1ef389184c4fe0de620ba8852e9767ea9240ab976a3a86aac3833c3",
+      "text": "Green: Quem é você? Está só{NEWLINE}de passagem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#69",
+      "source_sha256": "7ca2372410b4b61f054de5d007518910bf020bf5f62c28faceb45884b6664fe1",
+      "text": "Red: Quem está aí!? O que veio{NEWLINE}fazer aqui!?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#70",
+      "source_sha256": "ef3c2be73cd2bf7f5a2b1fae78f4ce83dcc1479d80ca683cd155631b77cf3feb",
+      "text": "Spearow: Spe-Spe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#71",
+      "source_sha256": "d18fa64dcca0fd421be291cf29178b258f947d4691e7621e5c570df21cda0298",
+      "text": "Chansey: Chaaan...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#72",
+      "source_sha256": "28c6671d203fb69db8ad47cad218340da92f1391fac7025881e41028199140a3",
+      "text": "Enfermeira Joy: Tem um grupo de preto{NEWLINE}mal-encarado ali na frente. Parece que{CLEAR}estão procurando algo.{SCROLL}É melhor não ir mexer com eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#73",
+      "source_sha256": "6bd10e938ec5d5af4f09e917594348b17c09e7d4acc363f5ebff7bb3aff0ba65",
+      "text": "{VAR:0103:0}: Enfermeira Joy, uns sujeitos{NEWLINE}de preto da tal Equipe Rocket levaram{CLEAR}um Eevee ferido.{SCROLL}Acho que estão logo ali. Por favor, me{NEWLINE}deixe passar para salvá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#74",
+      "source_sha256": "fb5e60866b7397bb504bd36f0c1cf99038df3f7332b2ee014df6303962bde212",
+      "text": "Enfermeira Joy: Essa Equipe Rocket{NEWLINE}parece bem perigosa.{SCROLL}Para a sua segurança, é melhor ficar{NEWLINE}longe deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#75",
+      "source_sha256": "d2b7058ddc5008fd0b7ae183bb914a85fa9916bfab58c03ad27cd21c9b732744",
+      "text": "{VAR:0103:0}: Isso não. Como eu ia ficar só{NEWLINE}olhando um Eevee ferido cair nas mãos{CLEAR}de gente ruim?{SCROLL}Por favor, me deixe passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#76",
+      "source_sha256": "2a54d8bea1c3c4f6791d2ed7a9f37d3832a6393c9e83ba329b59d741e8165a45",
+      "text": "Enfermeira Joy: Está bem. Se{NEWLINE}você insiste em ir, não tenho mais{CLEAR}o que dizer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#77",
+      "source_sha256": "8cc6d54145f34e001864f12d9194c78cbd1a6676f73e96243acef689b018e25c",
+      "text": "Enfermeira Joy: Se você insiste em ir,{NEWLINE}não tenho mais o que dizer.{SCROLL}Boa sorte no resgate do Eevee.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#78",
+      "source_sha256": "4e189293aaa396a92ce1008dc09c05b0d88652596f49d33ef2515ed3479b93fd",
+      "text": "Enfermeira Joy: Graças a você, que{NEWLINE}espantou aqueles Spearow, dá para{CLEAR}passar normalmente de novo.{SCROLL}Enfermeira Joy: Isso fez você{NEWLINE}sentir que nem sempre os Pokémon{CLEAR}são amigáveis?{SCROLL}Como devemos enxergar os Pokémon é{NEWLINE}algo em que todos precisamos pensar{CLEAR}com cuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#79",
+      "source_sha256": "2cb7f87fbb73e91bbc75f7c133daf45c98897a980d48b7253abf1d37666e67a1",
+      "text": "{VAR:0103:0}: ...{SCROLL}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#80",
+      "source_sha256": "6693c2efe16fd6d1f38985ae2f8ad423f01b1dff65b453550d733afe1f3d982c",
+      "text": "Enfermeira Joy: Hi-hi, acho que falei{NEWLINE}demais. Enfim, obrigada pela ajuda{CLEAR}de hoje.{SCROLL}Se o destino quiser, a gente se vê{NEWLINE}de novo. Vire um Treinador forte,{CLEAR}está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#81",
+      "source_sha256": "b6f2129cf0fc2a0caf46e480d40cc1a0084fd98b5fe4607804cf468b869d9f4a",
+      "text": "Gible: Gi-ble!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#82",
+      "source_sha256": "87d6eff446bc86bfd50322ece508c7011904ea9e6d94fd72208521ed24b88a42",
+      "text": "Bulbasaur: Bul-ba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#83",
+      "source_sha256": "88711713393e6c37c4b3ffd49cf2ab212f2e2197248a0a2156a3d99f2666f9a7",
+      "text": "Puxa vida, há quanto tempo eu{NEWLINE}não batalhava!{SCROLL}Obrigado, jovem. Aceite esta{NEWLINE}lembrancinha minha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#84",
+      "source_sha256": "1f1badc755c6a7aab2f9e6bf6ba94f34110722c9af752946e667165dbdc99782",
+      "text": "Red: {VAR:0103:0}, este é o meu novo amigo{NEWLINE}Bulbasaur. Bem bacana, não é?{SCROLL}Red: Aliás, os Spearow ali na frente{NEWLINE}estão bloqueando o caminho.{SCROLL}Se quiser espantá-los, é só derrotar o{NEWLINE}líder do bando.{SCROLL}Red: Eu? ...Quero brincar mais um pouco{NEWLINE}com o Bulbasaur.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#85",
+      "source_sha256": "e2db26d8f9bb0105bb44ff19e57eb901b09c324d93fb09559db64a202614dfb1",
+      "text": "Green: Que bom que você ajudou a{NEWLINE}espantar os Spearow, senão os meus{CLEAR}negócios iam atrasar.{SCROLL}Agradeço direito outra hora. Fui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#86",
+      "source_sha256": "4cc7b0e902478e6520a1110e13bea72c572ad7527746cdcbcd14473c1f160230",
+      "text": "Red: Espantar um bando inteiro sem{NEWLINE}ajuda de ninguém? Que admirável.{SCROLL}Eu queria agradecer direito, mas tenho{NEWLINE}coisas a resolver. A gente se vê.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#87",
+      "source_sha256": "de3fc5eb168988efc8d70ca36d2fa81701e7bf22f9eda614af73fb90b2ff4cf4",
+      "text": "Green: {VAR:0103:0}, este é o Bulbasaur que{NEWLINE}acabei de pegar. Bem bacana, não é?{SCROLL}Green: Aliás, os Spearow ali na frente{NEWLINE}estão bloqueando o caminho.{SCROLL}Se quiser espantá-los, é só derrotar o{NEWLINE}líder do bando.{SCROLL}Green: Eu? ...Vou ficar na torcida por{NEWLINE}você, claro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#88",
+      "source_sha256": "4feafd46279af62ae3614092796217c9b7a0648dfb72a53f55e940cb74f07c8d",
+      "text": "Green: Este é o meu número de telefone.{NEWLINE}Anote, está bem?{SCROLL}Me ligue quando tiver um tempinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#89",
+      "source_sha256": "702e723b18a12300f7cb7ef74b8d50eed0f0e012918888c87ecb12150b575be0",
+      "text": "Red: Vou deixar o meu número de{NEWLINE}telefone com você.{SCROLL}Assim fica fácil manter contato{NEWLINE}quando der!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#90",
+      "source_sha256": "b19462887cbd26ede1e0b0b8243c90c764efcb7676616197b77ef95a9c76034d",
+      "text": "Green: A Equipe Rocket acabou de dizer{NEWLINE}que o alvo deles está no Monte Moon.{SCROLL}Vou atrás deles para investigar.{NEWLINE}Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#91",
+      "source_sha256": "f63e66dd92ddd83ad7c861c05b95dc6f551aa5a6aedabd6082574101967882e6",
+      "text": "Red: A Equipe Rocket acabou de dizer{NEWLINE}que o alvo deles está no Monte Moon.{SCROLL}Vou atrás deles para investigar. A{NEWLINE}gente se vê.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#92",
+      "source_sha256": "2bae098dbd49503c83f1ba38dde1901ede21b2e5d7f53e9fd07e8a784e4ef049",
+      "text": "Finalmente encurralei você! Desta vez{NEWLINE}não tem onde se esconder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#93",
+      "source_sha256": "4c5fe026a015b9f1d45d4c9febba203bd4bcb2b6bde33b9f788baeafe35e67f3",
+      "text": "Yellow: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#94",
+      "source_sha256": "176f7ab78af7e9bc606de93c9d1e8f03e15134cd37e7e7e8b4cf69800ead1481",
+      "text": "Por que está fugindo? Eu não quero{NEWLINE}matar você.{SCROLL}É só vir quietinho comigo para o campo{NEWLINE}de treinamento da Equipe Rocket.{SCROLL}Com esse seu dom incrível, é só treinar{NEWLINE}a sério para virar o Treinador mais{CLEAR}forte do mundo.{SCROLL}Nem o novo Campeão da Liga, {VAR:0103:0},{NEWLINE}seria páreo para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#95",
+      "source_sha256": "d00a7f8233f3cf1657778ed05af651773d241dfec155d039cbd9954fe7816c45",
+      "text": "Yellow: A Equipe Rocket não{NEWLINE}tinha acabado?{SCROLL}Como ainda se atrevem a sair{NEWLINE}fazendo maldade?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#96",
+      "source_sha256": "9131fbda1b398a6f9e7c245e189ec1b1f12520b26171cda26ca28c8805ec36c4",
+      "text": "O Chefe Giovanni mandou mesmo a Equipe{NEWLINE}Rocket se dissolver...{SCROLL}...mas o Lorde Archer, líder da nossa{NEWLINE}filial de Johto, não vai aceitar que{CLEAR}acabe assim.{SCROLL}Só passamos a agir às escondidas por{NEWLINE}um tempo.{SCROLL}Um dia, a Equipe Rocket vai tomar o{NEWLINE}lugar da Liga Pokémon e governar{CLEAR}todo mundo.{SCROLL}Entre agora e você vai ser um dos{NEWLINE}heróis fundadores!{SCROLL}O que está esperando? Venha comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#97",
+      "source_sha256": "6f49ac1c6e627008142b141f97c7a706a02bb4a8fb51d275f0cc28dfa25d0133",
+      "text": "Yellow: Vocês fizeram tanta coisa ruim{NEWLINE}em Kanto e ainda querem que eu entre...{SCROLL}Nem pensar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#98",
+      "source_sha256": "a3d9ff943a7c758dd2ec6f59fdf494fa9d7f7cf613f3a630d7188695cdcca70a",
+      "text": "Um pirralho que nem sabe batalhar não{NEWLINE}tem o direito de me recusar.{SCROLL}Se não vier por bem, vai ter que ser{NEWLINE}por mal!{SCROLL}Vai, Toxicroak!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#99",
+      "source_sha256": "e00862d4705d04a539cef408b994c501bb49903ec70506ee5e904405b2299440",
+      "text": "{VAR:FF01:200}{VAR:0103:0}: Pare!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#100",
+      "source_sha256": "2cea499d274fdaea4d561f1df05752a83d5dca5448280ce91a93649953f910a8",
+      "text": "{VAR:0103:0}: Vocês da Equipe Rocket não{NEWLINE}largam mesmo do pé da gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#101",
+      "source_sha256": "4556a53ea5e4bb7f2a34ed24554753238634cb44276df8bcd7fc4efde27e4b96",
+      "text": "Você é... o Campeão da{NEWLINE}Liga, {VAR:0103:0}!!!???{SCROLL}Para mim, é você que não larga do pé da{NEWLINE}Equipe Rocket! Vem atrapalhar até o{CLEAR}nosso recrutamento!{SCROLL}Posso não vencer você, mas nunca vou{NEWLINE}obedecer! Vai, Toxicroak!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#102",
+      "source_sha256": "db877d11ba2e65cf93182c550876190d070027b9f436dfa01ae273a27be90502",
+      "text": "Que azar danado, topar logo com{NEWLINE}você aqui...{SCROLL}Um dia você vai pagar por atrapalhar a{NEWLINE}Equipe Rocket. Pode esperar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#103",
+      "source_sha256": "bade7150768d507667cf06e931f33abc62ce59466ce199dd2acd44548fda8176",
+      "text": "Yellow: Irmãozão {VAR:0103:0}! Eu nem{NEWLINE}imaginava que você viria aqui!{SCROLL}Valeu demais por me ajudar agora{NEWLINE}há pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#104",
+      "source_sha256": "61c6d73a1e1454a831672126b7183c8ea8d134dd365866c6b3cd7f5a3585f9d9",
+      "text": "Yellow: Irmãzona {VAR:0103:0}! Eu nem{NEWLINE}imaginava que você viria aqui!{SCROLL}Valeu demais por me ajudar agora{NEWLINE}há pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#105",
+      "source_sha256": "da342696409ff6456f8a2d7bd30cf8ccd2344953cc65d80dfd0fb9342736ea67",
+      "text": "{VAR:0103:0}: Encontrei o seu tio na Cidade{NEWLINE}de Viridian. Ele disse que você passou a{CLEAR}noite fora...{SCROLL}...e me pediu para procurar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#106",
+      "source_sha256": "9de2d074ab4646252f0b54349cc47ec3f7887861d66a460d85bc48431825917c",
+      "text": "Yellow: Ai, ai... Ontem vim desenhar na{NEWLINE}Floresta de Viridian e topei com a{CLEAR}Equipe Rocket.{SCROLL}Passei a noite inteira me escondendo na{NEWLINE}floresta, mas no fim ele me achou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#107",
+      "source_sha256": "d4b44cc2cabac5918ebfb22d79d9a6c7525100e488b0e75cfa696c75814a8c02",
+      "text": "{VAR:0103:0}: Os seus Pokémon parecem{NEWLINE}todos bem.{SCROLL}Por que não lutou com eles contra a{NEWLINE}Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#108",
+      "source_sha256": "d9f73c803bd8197b37f526722c6d10672b986042f26fa494914e011fa6f1ab2a",
+      "text": "Yellow: Os meus Pokémon são meus{NEWLINE}amigos. Não quero que se machuquem...{SCROLL}Foi por isso que não batalhei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#109",
+      "source_sha256": "619b4c5379549f9fb81d68a768b6991196c7a52b448550f5412ae4037d9e564d",
+      "text": "{VAR:0103:0}: Eu entendo que você queira{NEWLINE}proteger os seus Pokémon.{SCROLL}Mas no mundo também existe gente ruim,{NEWLINE}como a Equipe Rocket.{SCROLL}Por isso, para proteger os Pokémon que{NEWLINE}a gente ama, às vezes não dá para fugir{CLEAR}da batalha.{SCROLL}Desenvolver a força para proteger as{NEWLINE}pessoas e os Pokémon também faz parte{CLEAR}de ser Treinador.{SCROLL}{VAR:0103:0}: Ninguém vai ficar ao seu lado{NEWLINE}para sempre, como guarda-costas.{SCROLL}Então a gente também precisa aprender{NEWLINE}a ficar mais forte, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#110",
+      "source_sha256": "8796f9fa7c36b6bdaa75858f217b9fe26f7e54f85d1b501de49ab8199c3f46be",
+      "text": "Yellow: Hmm... Um Treinador que fica{NEWLINE}cada vez mais forte para proteger as{CLEAR}pessoas e os Pokémon...{SCROLL}Yellow: Entendi, irmãozão {VAR:0103:0}!{NEWLINE}Vou me esforçar para ser um{CLEAR}Treinador assim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#111",
+      "source_sha256": "6661960c82130376b3cd7e65588c6ebb457d1ebde448a37bd0f45e73f5909ea6",
+      "text": "Yellow: Hmm... Um Treinador que fica{NEWLINE}cada vez mais forte para proteger as{CLEAR}pessoas e os Pokémon...{SCROLL}Yellow: Entendi, irmãzona {VAR:0103:0}!{NEWLINE}Vou me esforçar para ser um{CLEAR}Treinador assim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#112",
+      "source_sha256": "aaa3236f1a84573acb1e844bb4ff78a79463d6c39393e9aa28d3ba52c9689e4f",
+      "text": "{VAR:0103:0}: Isso, eu acredito em você!{SCROLL}{VAR:0103:0}: O seu tio também deve estar{NEWLINE}aflito, esperando. Volte logo para a{CLEAR}Cidade de Viridian!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#113",
+      "source_sha256": "426ec189987291aa0dfe24238e7bae280fb212a37b26eb6b28e16bde5200a45f",
+      "text": "Yellow: Ah! É mesmo! Vou agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#114",
+      "source_sha256": "1768e086ae54aa275e58814b6d38f29725e7c9e38e635b177cc58f7d11b084d7",
+      "text": "Yellow: Vamos, Ratty, Dody, Kitty! De{NEWLINE}volta à Cidade de Viridian!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#115",
+      "source_sha256": "c58294bb7829fe75a503c9e2a54fb9ae0c10c3d47a173173cede2c09acec43b7",
+      "text": "Toxicroak: Toxiii-cro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#116",
+      "source_sha256": "64caaf4739379de367a7a3a5cb430735dc35a007615b7e9b6d52b1a9e44b3324",
+      "text": "{VAR:0103:0}: Aaah!{SCROLL}Tenho que correr para a prova no{NEWLINE}Ginásio de Viridian!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#117",
+      "source_sha256": "d44af744e008a5d41b456bd98adc9744f9803e14a4616a41e1a2c66e63961cec",
+      "text": "Green: Tem alguma coisa muito estranha{NEWLINE}nessa Enfermeira Joy...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#118",
+      "source_sha256": "d7a7c35124cbecffffe00273b902706558ac182262ad74b7922233b52f1b4a2c",
+      "text": "Red: Essa Enfermeira Joy é{NEWLINE}meio esquisita...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#119",
+      "source_sha256": "f04a20325afdf1382a3fcc3025741f7ac91c4e4e6cff17fa25ec25d7ec3f8f7c",
+      "text": "{VAR:0103:0}: Será...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#120",
+      "source_sha256": "b1d6782c064417d57cf2b7e96842e2b4aa73db0b57a8859514dd5ec5d491a161",
+      "text": "{VAR:0103:0}: Oh? Você acha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#121",
+      "source_sha256": "ad0a143f77ff90765ed3c79425eb4054e73cb4a2557e59b13a783f6930535034",
+      "text": "A sua equipe está cheia. Não há lugar{NEWLINE}para o Eevee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#122",
+      "source_sha256": "25099cae956d575a9e8e55e6aacbb0c65ea8fc4d7d68bbe69d60c1274ff62c2c",
+      "text": "Eevee entrou na equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#123",
+      "source_sha256": "dcfb70bacdc476754692a5bec21d7e9bea904cc2680c1017f8aa1efcf0b01b62",
+      "text": "Dar um apelido ao Eevee?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#124",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#125",
+      "source_sha256": "ac3819a96bfcf975456f0c2867b592f096c64aade6d2b5ff111fb1e5eceb695a",
+      "text": "Jovem, eu me dedico de corpo e alma às{NEWLINE}flores daqui.{SCROLL}Mas ultimamente os Spearow da floresta{NEWLINE}vivem vindo bagunçar tudo...{SCROLL}...e isso está prejudicando muito as{NEWLINE}minhas flores.{SCROLL}Você me ajuda a dar um susto nos{NEWLINE}Spearow, para que não se atrevam mais a{CLEAR}chegar aqui tão fácil?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#126",
+      "source_sha256": "c6693ca5321922fc58ad11fc5a229558161e6e364b3c46996187ee284147cda5",
+      "text": "Que maravilha! Obrigada por{NEWLINE}aceitar ajudar.{SCROLL}Fique no terreno alto ao norte. Quando{NEWLINE}os Spearow virem você, vão achar que é{CLEAR}uma provocação...{SCROLL}...e provavelmente vão atacar.{SCROLL}Basta derrotar o bando para{NEWLINE}espantá-los. Não precisa machucá-los{CLEAR}de verdade.{SCROLL}Conto com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#127",
+      "source_sha256": "218a992702f33fb8aeab4d39d605c5697563386b272b92d4b2ee0d1db61a081a",
+      "text": "Os Spearow estão atacando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#128",
+      "source_sha256": "cc92ba12f0235a928abb597aec96bd53bbba35418585ad39fcca44778ae6f54f",
+      "text": "Fearow: Feee-row!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#129",
+      "source_sha256": "74f3cc4cecde8bbdd964473179de16f1c3adde88421cd5314d9043a20c9dc4bf",
+      "text": "Fearow: Feee-row!{SCROLL}O Fearow está atacando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#130",
+      "source_sha256": "c664cb0902b938d96000f43b6eddd3cbb08aaac4f96b88ec3c91bba0a8da0b2c",
+      "text": "Você derrotou até o Fearow, o líder{NEWLINE}do bando de Spearow! Eu não{CLEAR}esperava. Incrível!{SCROLL}Assim os Spearow não devem mais ter{NEWLINE}coragem de estragar as flores.{SCROLL}Muito obrigada pela ajuda. Este é um{NEWLINE}néctar feito com o pólen da Floresta{CLEAR}de Viridian.{SCROLL}Fique com ele como agradecimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#131",
+      "source_sha256": "6354db9dd194b2da0630812427a47fa196b1f6a6ad3fcb8b795cab89ed50f0aa",
+      "text": "Desde que os Spearow foram espantados,{NEWLINE}finalmente posso plantar as minhas{CLEAR}flores em paz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#132",
+      "source_sha256": "a27fb475535bc5e579242bd7e627ee2a130dd2f54df7da3ab197b209bd6065d4",
+      "text": "Snubbull: S-nu-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#133",
+      "source_sha256": "8623ae7ec317a5f12148a7bcc10bbcd61c3cdeb6ad12f1ab42d26280d207a425",
+      "text": "Pidgey: Po-Pi-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#134",
+      "source_sha256": "9636919851c8a4041cf456a6718d17ab09b58a8df590259c07e91ad428746a50",
+      "text": "O Snubbull está se divertindo{NEWLINE}muito aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#135",
+      "source_sha256": "e0ed5de1e81f0963be330109f6ef9e57b7e99c7d26d9f27fafdae3ae24412675",
+      "text": "O Snubbull parece estar se divertindo{NEWLINE}muito. Quer levá-lo de volta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#136",
+      "source_sha256": "66c80b041694beff039e190737bc81231353e0d3b6748b1d0cd0520032919def",
+      "text": "Uau, o meu Snubbull voltou! No fim, o{NEWLINE}dinheiro que gastei nesse cachorro não{CLEAR}foi jogado fora.{SCROLL}Aqui está a recompensa que{NEWLINE}prometi. Tome.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#137",
+      "source_sha256": "bfefb6cdb8ae77bedd5cf86ce34313ced6062783de429f587718bfc9adf165cb",
+      "text": "{VAR:0103:0} recebeu $20000.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#138",
+      "source_sha256": "a205b9c5e9037813c536f6707d75183363f6b19d22d36d0db1f19356db9fc0fd",
+      "text": "Se eu deixar este cachorro solto, ele{NEWLINE}vai fugir de novo.{SCROLL}Para ensinar bons modos, será{NEWLINE}que o deixo sem comida ou dou{CLEAR}umas palmadas...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#139",
+      "source_sha256": "8623ae7ec317a5f12148a7bcc10bbcd61c3cdeb6ad12f1ab42d26280d207a425",
+      "text": "Pidgey: Po-Pi-!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#140",
+      "source_sha256": "0b53c55e2424bca98d0ee48c1d0d09b50f927d3e0100f23faaf3721ffa986537",
+      "text": "Pidgey: Po-Pi-!{SCROLL}O canto do Pidgey soa solitário...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#141",
+      "source_sha256": "1ed5e110d14bddd1b3c6003b8ac3e9b072b7664e2dc750948f247b0e7201d96f",
+      "text": "Dizem que, com um pouco de Mel, dá para{NEWLINE}atrair Pokémon raros do tipo Inseto na{CLEAR}Floresta de Viridian.{SCROLL}Mas como é que se faz{NEWLINE}isso, exatamente...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#142",
+      "source_sha256": "8123cd41e5dbd00a4a9af922ac783d18a757e5e0b3c163f492817073e37465a0",
+      "text": "A Floresta de Viridian é um enorme{NEWLINE}labirinto natural. Com tanto sobe e{CLEAR}desce, é fácil se perder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#143",
+      "source_sha256": "0f3956e3232b29716c302091f73c097907d058f794be175f32a5f8023d0a5856",
+      "text": "Há uma mancha brilhante no tronco{NEWLINE}da árvore...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#144",
+      "source_sha256": "5b85c9bb4a26ff1d1cb8c2298f9609da74dcfa69138656d7d55a0a17465d3a86",
+      "text": "Passar um pouco de Mel nela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#145",
+      "source_sha256": "4050712845fec3a2c2f534a2ed1153ebdb727b4e9d913536526ba0cd4a81820d",
+      "text": "Parece que vem vindo um Pokémon do{NEWLINE}tipo Inseto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#146",
+      "source_sha256": "c951da6dbc90b7699dc5212942f7005f3d3e749d8bc9b8391ffa53b002e835b1",
+      "text": "O meu amigo achou um Scyther que é{NEWLINE}praticamente o rei dos insetos da{CLEAR}Floresta de Viridian.{SCROLL}Ele foi atrás do bicho até a Rota 3.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#147",
+      "source_sha256": "3dc2d58438ee7d3857433e5bf6fba91375e572b19342e0088562cc725f9a1cf0",
+      "text": "A Floresta de Viridian é um tesouro de{NEWLINE}Pokémon do tipo Inseto. Explore{CLEAR}bastante e vai achar muita coisa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#148",
+      "source_sha256": "37559b962de45688f0944696702c36ef25117e656c5e66fc2c0c0c30f6a1bdd0",
+      "text": "Esta é a Floresta de Viridian.{SCROLL}Viajantes, cuidado com os Beedrill e{NEWLINE}os Spearow.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#149",
+      "source_sha256": "1542c0b8a8d39e967b9c619a1751f281f773c68bd08d79daf229cae6aac20f9b",
+      "text": "Os Spearow da Floresta de Viridian{NEWLINE}andam cada vez mais agitados.{SCROLL}Preciso muito de um Pidgeot que{NEWLINE}controle os Spearow e me ajude a{CLEAR}proteger as flores daqui.{SCROLL}Se você tiver um Pidgeot, pode me{NEWLINE}emprestar por um tempo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#150",
+      "source_sha256": "57676b1b8abf3bbb9dec43db93b9d02c2c8f2c0e5ad2b7a7ec0d903c91c10c8a",
+      "text": "Deu muito trabalho espantar os Spearow{NEWLINE}desta área.{SCROLL}Agora finalmente posso plantar as{NEWLINE}minhas flores em paz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#151",
+      "source_sha256": "43adfca78cafa86d3ba04bb56a03be75b59d0dc18cd7f569aaea42ae74340ec9",
+      "text": "Tudo bem. Vou pensar em outra coisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#152",
+      "source_sha256": "6da9a6fbcb80b06be20423da72252d4322380c186ebe7a5641ec80f34c297613",
+      "text": "Isso é um Ovo, não um Pidgeot.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#153",
+      "source_sha256": "ca4d5bab390e08ab1eea19bdda9bc4ee658168d8acd155c0312c25f6a7e033ef",
+      "text": "Esse Pokémon não é um Pidgeot.{SCROLL}Para controlar os Spearow, um Pidgeot é{NEWLINE}mesmo o ideal, não acha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#154",
+      "source_sha256": "6978b4f457c370627b835ac0b167119ec26b0d808516e9192cf18443f5d0eac3",
+      "text": "...Puxa, assim você ficaria sem{NEWLINE}nenhum Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#155",
+      "source_sha256": "c4a013a021c8536dee4b3dfbac7656fca3e73e5d7b51bf70c8bb001d1adb5fa5",
+      "text": "{VAR:0103:0} entregou o Pidgeot!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#156",
+      "source_sha256": "4b0781797f3e44d0fa69ccc36b6fc714278417c64fe427fc187ba11bb6819326",
+      "text": "Obrigada por me emprestar o seu{NEWLINE}Pidgeot. Assim que ele espantar todos{CLEAR}os Spearow perto do campo de flores...{SCROLL}...é só voltar aqui para buscá-lo.{SCROLL}Enquanto isso, vou cuidar muito bem do{NEWLINE}Pidgeot, não se preocupe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#157",
+      "source_sha256": "4cb4111f754ac36f3048859c64762b848d65f0fb2064d5e87e332728b718f61a",
+      "text": "Graças à ajuda do seu Pidgeot, os{NEWLINE}Spearow não têm mais coragem de fazer{CLEAR}bagunça por aqui.{SCROLL}Vocês dois ficaram tanto tempo longe.{NEWLINE}Devem estar com saudades.{SCROLL}Vou devolvê-lo a você agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#158",
+      "source_sha256": "80b71bbae69c0362254df7245c6e191734496d0f0fc26bcd510b3a4bdd494699",
+      "text": "Puxa vida, a sua equipe está cheia. Não{NEWLINE}dá para levar o Pidgeot de volta agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#159",
+      "source_sha256": "77abb32f478a148c2c64c710a7cf50abbfa883d229231bcf8ee32da1b29f04f0",
+      "text": "{VAR:0103:0} pegou o Pidgeot de volta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#160",
+      "source_sha256": "ac5895c0ec7f67c382f32069d1fc61349e9dd9c460fd39f8f4dba8a670c96b77",
+      "text": "Silver: Depois daquela grande batalha, o{NEWLINE}meu pai foi condenado à morte...{SCROLL}Fui buscar o corpo dele{NEWLINE}na Liga Pokémon...{SCROLL}...e o enterrei aqui, na floresta onde{NEWLINE}ele cresceu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#161",
+      "source_sha256": "f87a2a3fad3b3c649c3a51d3a0671fee509eefbbf2d6b088dc788495a3d2aa89",
+      "text": "Feraligatr: Feeee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#162",
+      "source_sha256": "8b364daf564c8592a5444432b1d19644585e501795aa4ac222ec1ea0766ef3a2",
+      "text": "A Floresta de Viridian é cheia de{NEWLINE}Pokémon do tipo Inseto, o que é ruim{CLEAR}para os do tipo Planta.{SCROLL}Por isso, os Pokémon do tipo Planta{NEWLINE}precisam estar sempre atentos para{CLEAR}recuperar PS.{SCROLL}E o golpe Megadreno, do tipo Planta,{NEWLINE}recupera PS enquanto causa dano.{SCROLL}Se você tiver um Pokémon que queira{NEWLINE}aprender Megadreno, é só me dar um Mel{CLEAR}que eu ensino.{SCROLL}E aí, quer aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#163",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#164",
+      "source_sha256": "fe76b2401d0799511aae949222107b5bc2c3dcf07cf4827b5e28f473f41f509b",
+      "text": "Sinto muito... Este Pokémon não{NEWLINE}consegue aprender Megadreno.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#165",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me ver{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#166",
+      "source_sha256": "6d7f671c4589596df1d28a1a1a6a9c46ae76ad0432e3b901735d2764229d5711",
+      "text": "Você não tem Mel. Volte quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#167",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#168",
+      "source_sha256": "be20b02ffab93248150aac5c15cb35d98bbc69f1428eceb8e6fc5fb21217ba25",
+      "text": "{VAR:0100:0} já sabe Megadreno!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#169",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#170",
+      "source_sha256": "3c981de03a2dc092c4514521d67bd0fa55f89f569715fb17328d12d7f9fc06a0",
+      "text": "{VAR:0101:0} aprendeu Megadreno!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#171",
+      "source_sha256": "6c7efd80e30d479ff3d557435a306b805c38ffb25dbfbbf28bccc540695561c3",
+      "text": "Pronto! {VAR:0100:0}{NEWLINE}aprendeu Megadreno!{SCROLL}Como combinado, vou ficar com 1 Mel.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#172",
+      "source_sha256": "3eb54b8c0b432faaf01c588d632191cc1dccc292a994b1afd722c9b7a13ebf0c",
+      "text": "{VAR:0101:0} quer aprender o{NEWLINE}golpe Megadreno...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Megadreno?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#173",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "O golpe {VAR:0106:1} será{NEWLINE}esquecido. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#174",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu completamente{NEWLINE}como usar {VAR:0106:1}!{SCROLL}E...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0130#175",
+      "source_sha256": "7d667f7124dffcd50fb8331a77720498a34719189777c555abfacd70b69ff0b7",
+      "text": "Desistir de ensinar Megadreno? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 368,
+  "source_bank_sha256": "7bfc8304f1b4fbede36c7aeeb3606675ac2790c442548db6e0b66619d909d6d7",
+  "strings": [
+    {
+      "ref": "a027/0368#0",
+      "source_sha256": "b6c8f6d901deec0a7ad1cb2a1b602a02906ccbb32fe267940fe9f5ac5bd1e1b7",
+      "text": "Green: {VAR:0103:0}?! O que faz aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#1",
+      "source_sha256": "b54580b506f48948dda4fac19654e8cfea7b2028d8572d4f43f57bde98961586",
+      "text": "Red: {VAR:0103:0}?! Você... também veio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#2",
+      "source_sha256": "cc98554d8f5995a465fc10a96072fa44e8fd71b1dd04d3cfe18cf61ad69f7fbb",
+      "text": "{VAR:0103:0}: Estou viajando por Johto e{NEWLINE}passei por aqui. Você está aí, com o{CLEAR}olhar perdido, sem ninguém por perto.{CLEAR}Aconteceu algo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#3",
+      "source_sha256": "5570d8f843a1ab399dc74d4af991cc258f7cb8998b4c3c4ef2f58c300b95651c",
+      "text": "Green: O Professor Carvalho acabou de{NEWLINE}falar comigo. Ele achou os meus pais!{CLEAR}Eles moram bem aqui, na Rota 30.{SCROLL}Green: Ele disse que, depois que eu{NEWLINE}sumi, minha mãe e meu pai se mudaram por{CLEAR}toda Kanto e Johto à minha procura.{CLEAR}Todos esses anos, e nunca desistiram...{SCROLL}Quando penso em todo o trabalho que dei{NEWLINE}a eles, me sinto tão culpada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#4",
+      "source_sha256": "b1f3df8d8e88163a1ef465bbf7dd27d88e6c43e9751d8f02fadd7a859957dbc4",
+      "text": "Red: O Professor Carvalho acabou de{NEWLINE}falar comigo. Ele achou os meus pais!{CLEAR}Eles moram bem aqui, na Rota 30.{SCROLL}Red: Ele disse que, depois que eu sumi,{NEWLINE}minha mãe e meu pai se mudaram por toda{CLEAR}Kanto e Johto à minha procura. Todos{CLEAR}esses anos, e nunca desistiram...{SCROLL}Quando penso em todo o trabalho que dei{NEWLINE}a eles, me sinto tão culpado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#5",
+      "source_sha256": "2a8e99b27f70311452441c220afe4a52e4652991e47acecf3ffaa0f01f2d3fef",
+      "text": "{VAR:0103:0}: Nada disso foi culpa sua. Foi a{NEWLINE}Equipe Rocket que causou essa dor a{CLEAR}todos vocês. Não precisa se culpar.{CLEAR}Entre lá e vá ver os seus pais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#6",
+      "source_sha256": "71e5f2bbe2002843386fb64ee12d54b77f8e12cd41e4c950719f70c29f3e995d",
+      "text": "Green: Faz tanto tempo que não vejo{NEWLINE}meus pais que nem me lembro do{CLEAR}rosto deles...{SCROLL}Se eu entrar assim, você acha que vão{NEWLINE}me aceitar como filha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#7",
+      "source_sha256": "a97e909c77e6a2a35c8d4d330658e857d34b6bb86201fc567e42754673315cdf",
+      "text": "Red: Faz tanto tempo que não vejo meus{NEWLINE}pais que nem me lembro do rosto deles...{SCROLL}Se eu entrar assim, você acha que vão{NEWLINE}me reconhecer como filho?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#8",
+      "source_sha256": "31e720d2e37ec73aa928e14f628452f86c4953309444562d1568a6e3c167f353",
+      "text": "{VAR:0103:0}: Acho que o tempo já provou{NEWLINE}isso. A lembrança do rosto pode{CLEAR}estar apagada, mas isso não{CLEAR}enfraqueceu o laço da família nem a{CLEAR}saudade. Vá com confiança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#9",
+      "source_sha256": "fbbec9d284b7585a0a317bbf2c80fb5018973b132728e2eefe227a9cc8d0c913",
+      "text": "Rota 30{NEWLINE}Sul: Cidade de Cherrygrove",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#10",
+      "source_sha256": "92aa4ca315528542bd04f98f5ef9e46b37f779e1dd6ac926062913c9936cdd53",
+      "text": "Casa do Sr. Pokémon{NEWLINE}Logo em Frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#11",
+      "source_sha256": "e4acccba17ad8bcb59c2eec0e26b0706ed93d77a12dc56efabf5679891c6d6de",
+      "text": "Casa do Sr. Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#12",
+      "source_sha256": "32ce1eb4c4a6c6eda0a193215998833df34ca0beeba1138740f3bad34d2d271e",
+      "text": "Dicas para Treinadores{SCROLL}Nada de roubar Pokémon alheios!{SCROLL}Poké Bolas só devem ser jogadas em{NEWLINE}Pokémon selvagens!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#13",
+      "source_sha256": "625168bb6f4b8f5e5165f7e2072946f3ba62f60ac59c4badf5d7bdd8dda948e3",
+      "text": "Oh! Isso que você está usando são{NEWLINE}Tênis de Corrida?{SCROLL}Correr com eles é tããão boooom!{SCROLL}Mas, quando você corre, os Pokémon{NEWLINE}selvagens e os Treinadores ouvem os{CLEAR}seus passos e se aproximam.{SCROLL}Cuidado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#14",
+      "source_sha256": "e43fcf6bc3538f91b0c68dd6164811d2a139e71f1e780f89b59ab6884e9b7f76",
+      "text": "Green: Tem razão, {VAR:0103:0}. Meus pais{NEWLINE}estão bem na minha frente, e eu aqui{CLEAR}hesitando. Não devia. Vou vê-los agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#15",
+      "source_sha256": "3942669898bfe7ef5fa4642c2e78ea773eda860dec8ca9790a446895794e79ec",
+      "text": "Red: Tem razão, {VAR:0103:0}. Meus pais{NEWLINE}estão bem na minha frente, e eu aqui{CLEAR}hesitando. Não devia. Vou vê-los agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#16",
+      "source_sha256": "24322d848bd6fda548f5ad219ef4ae8863737c15b21a50a621910f0c07d11231",
+      "text": "Venusaur: Venuuu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#17",
+      "source_sha256": "b38eea2788e7c8c629bf006805aa07a97b98be20873a0ad68fb553df371a5eae",
+      "text": "{VAR:0100:1}: Noc-tau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#18",
+      "source_sha256": "a877f7433e59a9d28aa8bdc8bc20e9223aa75b014f7590e2a32b5f4a6bd68878",
+      "text": "Noctowl parece ter notado algo. Usar{NEWLINE}Previsão nesta força misteriosa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#19",
+      "source_sha256": "58321debef9f63adfe223945f39ea9a37064d80108c71e98425d01ae3ec15795",
+      "text": "Um Stantler está escondido no{NEWLINE}canto, tremendo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#20",
+      "source_sha256": "79a45d3d256ea40926a19ef765fbe814800401999cfe7b735c2911a86111f103",
+      "text": "Stantler: Stan-ler!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#21",
+      "source_sha256": "d1383d4db90f5f100850ce0daeb0ec98d0db7a7280d527dd9935da5011d2f00d",
+      "text": "Um Stantler está escondido no canto,{NEWLINE}tremendo. Capturá-lo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#22",
+      "source_sha256": "212ce8cdac7310c257771ac12b115b0e08f643fa9699aa9cf89357ca285190bf",
+      "text": "Um bando de Stantler apareceu do nada{NEWLINE}ali adiante e bloqueou a estrada. Não{CLEAR}era para ter Stantler na Rota 30... De{CLEAR}onde será que vieram?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#23",
+      "source_sha256": "da6246619e79204386f563c4912f10794573a1d5c87f22a99c53af2b755c6c2f",
+      "text": "Esta é a Rota 30. Siga para o norte e{NEWLINE}você chega à Caverna Escura. É um ótimo{CLEAR}lugar para explorar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#24",
+      "source_sha256": "c83097022f7dc5e0d2c5bda15bdbc4673a4af66bf602b24ffa14f45f2780b5d0",
+      "text": "Perdi para um novato de{NEWLINE}Cherrygrove. Droga! Como um novato{CLEAR}pode ser tão forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#25",
+      "source_sha256": "ea51818122b6b8a096a00f79c7b73b707cc9202596224498432a2a03117c16ba",
+      "text": "Tem um monte de Pokémon Inseto aqui.{NEWLINE}Vou pegar de vários tipos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#26",
+      "source_sha256": "91c4bf586b789cc9ea5af622872a26d88355585735e06f1bb2a4fba6bf653c8f",
+      "text": "Tyrogue tem três evoluções: Hitmonlee,{NEWLINE}Hitmonchan e Hitmontop.{SCROLL}Se o IV de Ataque do Tyrogue for maior{NEWLINE}que o de Defesa, ele vira Hitmonlee. Se{CLEAR}for menor, vira Hitmonchan. Se forem{CLEAR}iguais, vira Hitmontop.{SCROLL}Então quer dizer que não existe{NEWLINE}Hitmonlee nem Hitmonchan com 6{CLEAR}IVs perfeitos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#27",
+      "source_sha256": "84a69cfbc6e62a3fc570b75f5819643aa9702d00cb8552183f04b4202870e4fe",
+      "text": "Tyrogue: Taaai-rog!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#28",
+      "source_sha256": "6b61c0b6e1b3ba7b45e9e1d952a6fc287223337d23d48c12665e389762b10405",
+      "text": "Você veio correndo e espantou{NEWLINE}os peixes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#29",
+      "source_sha256": "0aec047bb25da171d64353e4ff0f9e8fff5c12f35b124f65d023736b4511bda0",
+      "text": "Pescar exige silêncio. Não me perturbe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#30",
+      "source_sha256": "c2810dd5dc5f3724c03b49deb9746ebac81b3a278114f1e731af2b74c16a777e",
+      "text": "Há dois caminhos adiante. Os dois levam{NEWLINE}à Cidade de Violet.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#31",
+      "source_sha256": "c97be7fbd5326509143701a51572d4923f0a23dbe236758677e9cafda47de5ee",
+      "text": "Um velhinho mora na casa ali adiante.{NEWLINE}Ele vive ajudando Treinadores{CLEAR}novatos, então todos o chamam com{CLEAR}carinho de Sr. Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#32",
+      "source_sha256": "27e0a28a02f5f0f95724a948e36031a034e61bf9fbeb0e4f92ec581e3f583031",
+      "text": "O caminho de um Treinador é longo e{NEWLINE}cheio de espinhos... Vou batalhar com{CLEAR}todo tipo de Treinador e aprimorar as{CLEAR}minhas habilidades!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#33",
+      "source_sha256": "5fd93a36274d114c119bd9c7c34964c7f48f51f23a7a3db7df6051f9e47918e6",
+      "text": "Dizem que o Falkner, o Líder do Ginásio{NEWLINE}de Violet, é craque no tipo Voador. Mas{CLEAR}a minha pesquisa sobre o tipo Voador{CLEAR}não perde em nada para a dele. Quer{CLEAR}batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#34",
+      "source_sha256": "e6825bf1d5039cbb9b641e5612f3f367f90e7ce9218bb95140a0591e3215bf32",
+      "text": "Se quiser sentir o poder do tipo Voador,{NEWLINE}venha me procurar quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#35",
+      "source_sha256": "0daa6eb20dd499046df15e6e89a751bb69ba3341f90ca1a1665bed9da3ef4452",
+      "text": "Quer uma Batalha Individual ou em Dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#36",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#37",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#38",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#39",
+      "source_sha256": "c6ae8d12b59179339fc80ea8aa42c3a1b21eb1ec8ade5a469b9b2378568dfecf",
+      "text": "Contemple o meu voo majestoso{NEWLINE}cavalgando o vento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#40",
+      "source_sha256": "12a2a021bbceecee4fb6c326fae328d926e1e25e253921c92ab6ba634340d2cf",
+      "text": "Pelo visto, você sabe ainda mais de{NEWLINE}Pokémon do que eu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#41",
+      "source_sha256": "d95f8361c2fe6d332444c9df0581c554dfa5501b498a7c44960bbf8479c9af29",
+      "text": "Se quer uma Batalha em Dupla, traga{NEWLINE}pelo menos dois Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#42",
+      "source_sha256": "1140e49daadc22f862026b927ee90f7045a3dd3eb7c93d966e91c813c7970948",
+      "text": "Staraptor: Staaa-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#43",
+      "source_sha256": "a6ae5227ff53f371c41344fb057e091b6f4f5302d7fa10774737d958215c82db",
+      "text": "Chikorita: Chiii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#44",
+      "source_sha256": "0d057e274a189405a85c750ca8ac6db9a3f0ecac29ee583f4e42a173f5b6bfd8",
+      "text": "Oh? Quer me desafiar, Chikorita?{NEWLINE}Beleza! Então vou pegar você para ser{CLEAR}o meu segundo Pokémon. Vai, Rattata!{CLEAR}Use Ataque Rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#45",
+      "source_sha256": "931b1124008d273f5e7a8cc5d62e42ea1cc9fe39d6bba82b7efedaa7ff18c413",
+      "text": "Rattata: Raaa-tata!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#46",
+      "source_sha256": "a51ddf9b36ecadb1ca4b39cb4978ae5da7ec475f365358b9ccf969fe8c272624",
+      "text": "Rattata: Raaa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#47",
+      "source_sha256": "23a199cb869005c1e276c42ea790ef1c9bfc6de962783fbcbf28608b747eb8cc",
+      "text": "Ah! Rattata, você está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#48",
+      "source_sha256": "ce855bb0d7743ac15494581ab57ff5b1595a32e0cfa2ea8c9951ea5e98cfe241",
+      "text": "Esta Chikorita é muito forte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#49",
+      "source_sha256": "528a6c930a2a490ff99c32c37759e2a05832113a370e0208d796b54d9d715c89",
+      "text": "Rattata: Raaa...{SCROLL}Rattata está com paralisia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#50",
+      "source_sha256": "0c71a2738e8590389f251fe4b9fa1f474f54584ce6c5661a1b698dce5b2a4727",
+      "text": "Volte, Rattata. Não se force.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#51",
+      "source_sha256": "dbe7573be04ce63034f21c1cfaa4cb323be15979cb6e6412b01a306a4015fdf1",
+      "text": "Silver: O que você faz aqui?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#52",
+      "source_sha256": "802c931eaf4d743cdc93d2035bd625b802696f3d90f773984f4bf0bef1a1218b",
+      "text": "Silver: O que você faz aqui?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#53",
+      "source_sha256": "8435f4d1674ddacdfdb6994ab206b9b73ef0c5427652a944b362e3339d19ee4b",
+      "text": "Feraligatr: Feee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#54",
+      "source_sha256": "9807efa7f4f3ffa0dccbf59f74e42b7df6ecd186fc081a82372fada0861685fe",
+      "text": "{VAR:0103:0}: Vim investigar as três bestas{NEWLINE}lendárias. E você? Veio à Rota 30 para{CLEAR}ver a Green?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#55",
+      "source_sha256": "4fa2e67d1aea6fb92ec54ae7dc7412685154bb4c7de834f01c3c8e74f38cb25c",
+      "text": "{VAR:0103:0}: Vim investigar as três bestas{NEWLINE}lendárias. Você veio à Rota 30 atrás{CLEAR}do Red?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#56",
+      "source_sha256": "b0308426f2b2ae3258b23d775d72a4f045179d351c01c42c83e7344947312ad6",
+      "text": "Silver: N-nada disso! Eu... só estou de{NEWLINE}passagem. A mana está de volta com os{CLEAR}pais. Ver o sorriso dela pela janela já{CLEAR}me basta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#57",
+      "source_sha256": "c0cbd8bd2671febe0f68974b746d87e73d92830c974ac49b25279635170e3874",
+      "text": "Silver: Não, só estou de passagem.{NEWLINE}O Red voltou para os pais e vive a{CLEAR}vida que queria. Alguém com um{CLEAR}passado sujo como o meu não tem{CLEAR}nada que incomodá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#58",
+      "source_sha256": "4a87bc9ee1a8dc4dee1879849938ec17fc2fa154d7368ad7697cb976c2726914",
+      "text": "{VAR:0103:0}: Quando vê a família da{NEWLINE}Green reunida, você pensa no seu{CLEAR}pai, o Giovanni?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#59",
+      "source_sha256": "746b98681527e2b7b7d450e7952c36d6c1b4748e84bcfb75d756fa4068c379e6",
+      "text": "{VAR:0103:0}: Quando vê a família do{NEWLINE}Red reunida, você pensa no seu{CLEAR}pai, o Giovanni?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#60",
+      "source_sha256": "0a58dc617e5139820fbaad8efe313b0bf281d33870507ee343a36a9c8aa12ca0",
+      "text": "Silver: Tanto faz. Só penso em como ser{NEWLINE}o Treinador mais forte!{SCROLL}Silver: Batalhe comigo agora mesmo.{NEWLINE}Vou tomar o seu título de Treinador{CLEAR}mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#61",
+      "source_sha256": "55250e85215d77ff1462c5e75b1557255766f76c011885992b4463295fee2522",
+      "text": "Silver: Ainda não consigo vencer você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#62",
+      "source_sha256": "c987b3212ba516979fc9bf36c2deae1e95ce83f427bacb0d8fdcdd2e2f7d1dc1",
+      "text": "{VAR:0103:0}: Não ligue tanto para o título{NEWLINE}de mais forte. Viver feliz com os seus{CLEAR}Pokémon já basta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#63",
+      "source_sha256": "908ce71c27cac5ccf6f95484b4e9555ea195c9f1274954d094ead1c2d574e7f4",
+      "text": "Silver: Feliz...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#64",
+      "source_sha256": "7288b53febb34a118e38965be8318bed199c3859f60e94a1bf7419c09ea7f0a5",
+      "text": "Entei: Eeeen-tei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#65",
+      "source_sha256": "912539ba9c25ef5f87a2ce3e1c477f11e4ae47e2be3e9ef5642c0f5729bbfa1d",
+      "text": "Silver: Entei!{NEWLINE}{VAR:0103:0}: Entei!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#66",
+      "source_sha256": "3f998404e5ddd0d7e460ae17b6925dde343e4d7dfd4cecfa8df4df1c10dd5a3a",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei está olhando firme para Silver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#67",
+      "source_sha256": "960ef9951fffe86ae5c56807bf1824e9d872d8d2e5324cf518d0819e6322face",
+      "text": "Silver: Que olhar é esse?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#68",
+      "source_sha256": "3e1a87f7307718e96e1ce0bb40b6bfc87f796c66b7b9cf2895c6c6d65b47bde4",
+      "text": "Entei: Eeeen-tei!{SCROLL}Entei dobrou as patas da frente e{NEWLINE}baixou a cabeça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#69",
+      "source_sha256": "964647fae0a006efabd9b0c9200d8c6fee5aaecf95442a6447913dfe40a9a91c",
+      "text": "Silver: Você quer ser meu Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#70",
+      "source_sha256": "8ea3d76bf43d8faa2ba6f525af4eca4e14c0a3adfa260ea638fe504a2207d35d",
+      "text": "Silver: He. Nunca pensei que você viria{NEWLINE}até mim assim. Então não vou me fazer{CLEAR}de rogado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#71",
+      "source_sha256": "767deaed7d266ca2d044ffac0e594ddac321caddfcde469d0a6881d1f8ab662a",
+      "text": "Silver: Ele nem resistiu. Eu o peguei{NEWLINE}mesmo, assim, sem mais nem menos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#72",
+      "source_sha256": "ba308d9b3f529e029ad5ed97ba15a4dd7e10715ac336ef80b3ca0d79a6395745",
+      "text": "{VAR:0103:0}: O Entei já fez o papel de pai{NEWLINE}da Molly. Acho que ele também sentiu{CLEAR}com que sinceridade você deseja o{CLEAR}calor de uma família. Por isso escolheu{CLEAR}ser seu parceiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#73",
+      "source_sha256": "c55b83b272c051762b85db7f9962e144c7380a86ad829bf4556a2ff9a85d63b2",
+      "text": "Silver: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0368#74",
+      "source_sha256": "770918e13cd515da41346d1e15107d224babab888fe9d2bc4d2937a65991acb4",
+      "text": "Silver: De todo jeito, vou treinar muito{NEWLINE}o Entei e fazer dele o Pokémon lendário{CLEAR}mais forte. Espere só!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

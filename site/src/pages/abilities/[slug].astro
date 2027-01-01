@@ -10,26 +10,26 @@ import { abilities, abilityAlias, abilityHolders, moves, moveById, moveUrl, url,
 export function getStaticPaths() { return abilities.map(a => ({ params: { slug: a.slug }, props: { a } })); }
 const { a } = Astro.props as { a: Ability };
 const holders = abilityHolders.get(a.id) ?? [];
-const regular = holders.filter(h => h.regularSlots.length).map(h => ({ speciesId: h.speciesId, detail: 'Regular ability' }));
-const hidden = holders.filter(h => h.hidden).map(h => ({ speciesId: h.speciesId, detail: 'Hidden ability' }));
+const regular = holders.filter(h => h.regularSlots.length).map(h => ({ speciesId: h.speciesId, detail: 'Habilidade normal' }));
+const hidden = holders.filter(h => h.hidden).map(h => ({ speciesId: h.speciesId, detail: 'Habilidade oculta' }));
 const listed = new Set(a.applicability.map(n => n.moveId));
 const extraSlicing = a.id === 292 ? moves.filter(m => m.flags.includes('slicing') && !listed.has(m.id)) : [];
-const headings = [{ depth: 2, slug: 'effect', text: 'Effect' }, { depth: 2, slug: 'changes', text: 'Changes in Origin HeartGold' }, ...(a.applicability.length ? [{ depth: 2, slug: 'applicability', text: 'Moves affected' }] : []), { depth: 2, slug: 'holders', text: 'Pokémon with this ability' }];
+const headings = [{ depth: 2, slug: 'effect', text: 'Efeito' }, { depth: 2, slug: 'changes', text: 'Mudanças em Origin HeartGold' }, ...(a.applicability.length ? [{ depth: 2, slug: 'applicability', text: 'Golpes afetados' }] : []), { depth: 2, slug: 'holders', text: 'Pokémon com esta habilidade' }];
 ---
 <StarlightPage frontmatter={{ title: a.name, description: abilitySeo(a).description, seo: { title: abilitySeo(a).title } }} headings={headings}>
-{a.unnamed && <p>This ability has no in-game name. It is also known as <strong>{abilityAlias(a)}</strong>.</p>}
-<h2 id="effect">Effect</h2><p>{playerAbilityDescription(a) || 'No effect description is available.'}</p>
-{a.id === 53 && <p>Pickup has a 10% activation chance per eligible check; item selection then depends on the Pokémon’s level. <a href={url('/mechanics/#pickup')}>Pickup items and rates by level</a>.</p>}
-{a.id === 41 && <p class="small">The additional Aqua Ring healing is not confirmed.</p>}
-<h2 id="changes">Changes in Origin HeartGold</h2>
-{a.id === 53 ? <p>Uses a revised item table and sends items straight into the Bag, even if the Pokémon already holds an item.</p> : a.applicability.some(n => n.addedInHack) ? <p>Additional moves are marked below.</p> : a.authorNotes.length ? <p>{a.id === 41 ? 'Aqua Ring healing is listed as an addition.' : a.authorNotes.some(n => ['custom','added'].includes(n.changeKind ?? '')) ? 'The effect above is an addition in this hack.' : 'Uses the effect described above.'}</p> : <p>No changes listed.</p>}
-{a.applicability.length > 0 && <><h2 id="applicability">Moves affected</h2><p>{a.applicability.length} moves. “Added in this hack” marks additions to the usual move list.</p>
-<table class="compact"><caption class="sr-only">Moves affected by {a.name}</caption><thead><tr><th>Move</th><th>Type</th><th>Changes in this hack</th></tr></thead><tbody>{a.applicability.map(n => { const m = n.moveId == null ? undefined : moveById.get(n.moveId); return <tr><td><a href={moveUrl(m)}>{m?.name ?? n.sourceAlias}</a></td><td>{m && <Type type={m.type} />}</td><td>{n.addedInHack ? <strong>Added in this hack</strong> : '—'}</td></tr>; })}</tbody></table>
-{extraSlicing.length > 0 && <><h3>Other cutting moves</h3><p>Sharpness may also affect these {extraSlicing.length} moves. Do not count on the boost when planning your team.</p><ul>{extraSlicing.map(m => <li><a href={moveUrl(m)}>{m.name}</a></li>)}</ul></>}
+{a.unnamed && <p>Esta habilidade não tem nome no jogo. Também é conhecida como <strong>{abilityAlias(a)}</strong>.</p>}
+<h2 id="effect">Efeito</h2><p>{playerAbilityDescription(a) || 'Nenhuma descrição de efeito disponível.'}</p>
+{a.id === 53 && <p>Pickup tem 10% de chance de ativação por verificação elegível; a escolha do item depende então do nível do Pokémon. <a href={url('/mechanics/#pickup')}>Itens e chances de Pickup por nível</a>.</p>}
+{a.id === 41 && <p class="small">A cura adicional de Aqua Ring não está confirmada.</p>}
+<h2 id="changes">Mudanças em Origin HeartGold</h2>
+{a.id === 53 ? <p>Usa uma tabela revisada de itens e os envia direto para a Bag, mesmo que o Pokémon já esteja segurando um item.</p> : a.applicability.some(n => n.addedInHack) ? <p>Golpes adicionados estão marcados abaixo.</p> : a.authorNotes.length ? <p>{a.id === 41 ? 'A cura de Aqua Ring é listada como adição.' : a.authorNotes.some(n => ['custom','added'].includes(n.changeKind ?? '')) ? 'O efeito acima é uma adição deste hack.' : 'Usa o efeito descrito acima.'}</p> : <p>Sem alterações listadas.</p>}
+{a.applicability.length > 0 && <><h2 id="applicability">Golpes afetados</h2><p>{a.applicability.length} golpes. “Adicionado neste hack” marca adições à lista habitual de golpes.</p>
+<table class="compact"><caption class="sr-only">Golpes afetados por {a.name}</caption><thead><tr><th>Golpe</th><th>Tipo</th><th>Mudanças neste hack</th></tr></thead><tbody>{a.applicability.map(n => { const m = n.moveId == null ? undefined : moveById.get(n.moveId); return <tr><td><a href={moveUrl(m)}>{m?.name ?? n.sourceAlias}</a></td><td>{m && <Type type={m.type} />}</td><td>{n.addedInHack ? <strong>Adicionado neste hack</strong> : '—'}</td></tr>; })}</tbody></table>
+{extraSlicing.length > 0 && <><h3>Outros golpes cortantes</h3><p>Sharpness também pode afetar estes {extraSlicing.length} golpes. Não conte com esse bônus ao planejar seu time.</p><ul>{extraSlicing.map(m => <li><a href={moveUrl(m)}>{m.name}</a></li>)}</ul></>}
 </>}
-<h2 id="holders">Pokémon with this ability</h2><p>Check availability to find Pokémon you can add to your team. Forms are listed separately.</p>
-{!holders.length && <p>No Pokémon are listed with this ability.</p>}
-{[{label:'Regular ability',key:'regular',rows:regular},{label:'Hidden ability',key:'hidden',rows:hidden}].filter(g => g.rows.length).map(g => <><h3>{g.label} ({g.rows.length})</h3><div class="table-filter" data-table={`holders-${g.key}`}><input type="search" placeholder="Search Pokémon…" aria-label={`Search ${g.label} holders`} /><select data-key="availability" aria-label={`${g.label} holder availability`}><option value="">All availability</option><option value="documented">Where to get it</option><option value="battle">Battle only</option><option value="unavailable">NOT AVAILABLE IN GAME</option><option value="unknown">No known way to get it</option></select><span class="filter-count" aria-live="polite"></span></div><PokemonReferenceTable id={`holders-${g.key}`} rows={g.rows} label="Ability" caption={`Pokémon with ${a.name} as ${g.label.toLowerCase()}`} /></>)}
+<h2 id="holders">Pokémon com esta habilidade</h2><p>Verifique a disponibilidade para encontrar Pokémon que você pode adicionar ao seu time. Formas são listadas separadamente.</p>
+{!holders.length && <p>Nenhum Pokémon listado com esta habilidade.</p>}
+{[{label:'Habilidade normal',key:'regular',rows:regular},{label:'Habilidade oculta',key:'hidden',rows:hidden}].filter(g => g.rows.length).map(g => <><h3>{g.label} ({g.rows.length})</h3><div class="table-filter" data-table={`holders-${g.key}`}><input type="search" placeholder="Buscar Pokémon…" aria-label={`Buscar portadores de ${g.label}`} /><select data-key="availability" aria-label={`Disponibilidade de portadores de ${g.label}`}><option value="">Todas as disponibilidades</option><option value="documented">Onde capturar</option><option value="battle">Apenas em batalha</option><option value="unavailable">INDISPONÍVEL NO JOGO</option><option value="unknown">Sem forma conhecida de obter</option></select><span class="filter-count" aria-live="polite"></span></div><PokemonReferenceTable id={`holders-${g.key}`} rows={g.rows} label="Habilidade" caption={`Pokémon com ${a.name} como ${g.label.toLowerCase()}`} /></>)}
 
-<p><a href={url('/abilities/')}>← All abilities</a></p>
+<p><a href={url('/abilities/')}>← Todas as habilidades</a></p>
 </StarlightPage>

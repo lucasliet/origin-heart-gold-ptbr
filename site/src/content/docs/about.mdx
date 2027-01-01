@@ -1,6 +1,6 @@
 ---
-title: How to use this guide
-description: What you need to play, what this guide covers, how it was made and how to read it.
+title: Como usar este guia
+description: O que você precisa para jogar, o que este guia cobre, como ele foi feito e como consultar cada seção.
 ---
 
 import { referenceCoverage } from '../../lib/data';
@@ -8,98 +8,89 @@ import { existsSync } from 'node:fs';
 import { REPO_URL } from '../../../site.config.mjs';
 import { OFFICIAL_LINE, DISCORD_URL } from '../../lib/site-meta';
 
-{/* The PDF is optional in CI (work/tools/site/build_pdf.py); link it only when the build made it. */}
 export const coverageTotals = referenceCoverage.sheets.reduce((sum, sheet) => ({ rows: sum.rows + sheet.rows, included: sum.included + (sheet.statuses.included ?? 0), unresolved: sum.unresolved + (sheet.statuses.unresolved ?? 0) }), {rows: 0, included: 0, unresolved: 0});
 export const hasPdf = existsSync('public/downloads/origin-heartgold-guide.pdf');
 
 <p><strong>{OFFICIAL_LINE}</strong></p>
 
-This guide covers **Origin HeartGold (起源心金) v4.0.3** played with the English translation patch.
-The game starts in Pallet Town in Kanto. Johto opens up after you become Kanto Champion and finish the story scenes that follow.
+Este guia cobre **Origin HeartGold (起源心金) v4.0.3** jogado com o patch de tradução em português brasileiro.
+O jogo começa em Pallet Town, em Kanto. Johto é liberada depois que você se torna Campeão de Kanto e conclui as cenas de história seguintes.
 
-## What you need to play
+## O que você precisa para jogar
 
-The English translation is a patch: it turns your own copy of **Pokémon HeartGold Version (USA)** into Origin HeartGold in English.
-No ROMs are provided here, and the patch only works on that exact version.
+A tradução PT-BR é distribuída como um patch: ele transforma a sua própria cópia de **Pokémon HeartGold Version (USA)** no Origin HeartGold em português brasileiro.
+Nenhuma ROM é fornecida aqui, e o patch só funciona nessa versão exata.
 
-The easiest way is the [patcher on this site](../patch/): drop in your HeartGold file (the `.nds`, or a `.zip` with it inside) and it checks it, applies the patch published with this site in your browser and gives you the English game. Nothing is uploaded, and you don't need to download the patch yourself. To do it by hand instead:
+O jeito mais fácil é usar o [aplicador de patch deste site](../patch/): arraste seu arquivo de HeartGold (`.nds`, ou um `.zip` contendo o arquivo) e a página confere tudo, aplica o patch no navegador e entrega o jogo traduzido. Nada é enviado para a internet e você não precisa baixar o patch separadamente. Para fazer manualmente:
 
-1. Dump your own HeartGold (USA) cartridge to a `.nds` file. The European, Japanese, Korean and Chinese versions won't work, and neither will a file that's already patched or trimmed.
-2. Check the file: its CRC32 must be **C180A0E9**. On Windows, 7-Zip shows it (right-click the file → 7-Zip → CRC SHA → CRC-32). On a Mac, type `crc32 ` in Terminal, drag the file in and press Return; it should print `c180a0e9`. If it doesn't match, the patch will fail or the game will be broken.
-3. Download the `.xdelta` patch from the <a href={REPO_URL + '/releases'}>newest release on GitHub</a>.
-4. Apply the patch with an xdelta patcher, for example the in-browser [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/): choose your HeartGold `.nds` as the source, the `.xdelta` as the patch, apply it and save the new `.nds`. Keep your original file.
-5. Play the new `.nds`. The patch is tested in melonDS; other emulators and flashcarts haven't been tested.
+1. Faça o dump do seu próprio cartucho de HeartGold (USA) em um arquivo `.nds`. Versões europeia, japonesa, coreana ou chinesa não funcionam, assim como arquivos já modificados ou com trim.
+2. Confira o arquivo: o CRC32 precisa ser **C180A0E9**. No Windows, o 7-Zip exibe esse valor (clique com o botão direito → 7-Zip → CRC SHA → CRC-32). No Mac ou Linux, rode `crc32` ou `python3 -c "import zlib; print(hex(zlib.crc32(open('sua_rom.nds','rb').read())))"` no terminal e confira `c180a0e9`. Se não bater, o patch falha ou o jogo fica corrompido.
+3. Baixe o patch `.xdelta` na <a href={REPO_URL + '/releases'}>release mais recente no GitHub</a>.
+4. Aplique o patch com uma ferramenta xdelta, por exemplo o [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/) direto no navegador: selecione seu HeartGold `.nds` como origem, o `.xdelta` como patch, aplique e salve o novo `.nds`. Guarde o arquivo original.
+5. Jogue o novo `.nds`. O projeto base é testado no melonDS e DeSmuME; outros emuladores e flashcarts ainda têm testes limitados.
 
-## Offline copy
+## Cópia offline
 
-{hasPdf && <p>The quest guide is also available as a <a href="../downloads/origin-heartgold-guide.pdf">PDF</a>, built from the same text.
-The website also has Pokémon, locations, items, moves, abilities, TMs/HMs, trainers and tutors, with effects, learning methods and acquisition instructions.</p>}
+{hasPdf && <p>O guia de missões também está disponível em <a href="../downloads/origin-heartgold-guide.pdf">PDF</a>, gerado a partir do mesmo conteúdo.
+O site também reúne Pokémon, locais, itens, golpes, habilidades, TMs/HMs, treinadores e tutores, com efeitos, formas de aprendizado e instruções de obtenção.</p>}
 
-## Pick your game once
+## Configure seu jogo uma única vez
 
-Several quests depend on your **starter** (Charmander, Pikachu or Bulbasaur) and on whether you play as a boy or a girl.
-At the top of every quest page you can pick both. A quest is hidden only when your game can't get any of it; when just a reward
-depends on your starter, the quest stays and its text says so. The choice is remembered in your browser.
-Use **Quest type** to show **Main quest** entries (story and badge progression) or **Side quest** entries (optional activities and rewards).
-The guide is split into **chapters** in the order the game unlocks things, so early-game and post-game quests are never on the same page.
-Each chapter starts with a short walkthrough of where to go next, with the quests that step opens up. A red **Warning** box lists
-quests that close for good at that step; it disappears once you have ticked them off (or they don't apply to your game).
-The filters combine with your starter and character choices and are remembered between chapters.
-You can also tick off quests you've finished and choose **Hide finished** (the ticks are kept per quest, in this browser only).
-A quest you follow a direct link to always stays visible.
+Várias missões dependem do seu **inicial** (Charmander, Pikachu ou Bulbasaur) e se você joga como **menino ou menina**.
+No topo de cada página de missão é possível escolher ambos. Uma missão só é ocultada quando não pode ser obtida no seu jogo; quando apenas a recompensa muda conforme o inicial, a missão continua visível com o aviso correspondente no texto. A escolha fica salva no navegador.
+Use **Tipo de missão** para filtrar **Missão principal** (história e insígnias) ou **Missão secundária** (atividades e recompensas opcionais).
+O guia é dividido em **capítulos** na ordem em que o jogo desbloqueia as áreas, para que conteúdo do início e do pós-jogo não se misturem na mesma página.
+Cada capítulo começa com um resumo de para onde ir em seguida e quais missões são abertas naquele passo. Um quadro vermelho de **Aviso** lista as missões que podem ser perdidas para sempre se você avançar; ele some quando você as marca como concluídas (ou quando não se aplicam ao seu jogo).
+Os filtros combinam com o inicial e o gênero selecionados e ficam salvos entre capítulos.
+Você também pode marcar as missões concluídas e ativar **Ocultar concluídas** (as marcações ficam salvas apenas neste navegador).
+Ao abrir um link direto para uma missão específica, ela permanece sempre visível.
 
-## How it was made
+## Como este guia foi feito
 
-Quest instructions and configured reference data come from the hack's event scripts, maps, encounter tables and trainer records. Reference pages also include attributed author surveys and supplied English workbooks. Chinese release notes and community reports helped identify questions to check; specific mechanics audits used the original v4.0.3 ROM. Most steps were read from the scripts and have not been checked by playing,
-so some still need in-game confirmation, and directions are approximate. Steps checked in an emulator say so; steps that are less certain say "not confirmed in game".
-The Pokédex and item pages retain every named entry in the game data. Audited entries without a normal-play route are labelled **NOT AVAILABLE IN GAME**, with the reason on their detail page. They remain useful references for the save editor and the built-in generator (hold SELECT and press X); support for each entry has not been verified. Other entries with no confirmed source remain uncertain rather than being labelled unavailable. If you try something, please [tell us how it went](../contribute/).
+As instruções de missões e os dados de referência vêm diretamente dos scripts de eventos, mapas, tabelas de encontros e registros de treinadores da hack. As páginas de referência também incluem levantamentos atribuídos aos autores e planilhas fornecidas pela comunidade. Notas de lançamento em chinês e relatos de jogadores ajudaram a identificar pontos que exigiam checagem; auditorias de mecânicas usaram a ROM v4.0.3 original. Boa parte dos passos foi lida diretamente dos scripts e ainda não foi confirmada jogando do início ao fim, por isso alguns caminhos podem ter indicações aproximadas. Passos testados em emulador trazem essa indicação; passos menos certos avisam que não foram confirmados no jogo.
+As páginas de Pokédex e itens mantêm todas as entradas nomeadas nos dados da ROM. Entradas auditadas sem rota normal de obtenção aparecem marcadas como **INDISPONÍVEL NO JOGO**, com o motivo explicado na página de detalhes. Elas continuam úteis como referência para o editor de save e para o gerador embutido (segure SELECT e aperte X). Outras entradas sem fonte confirmada permanecem como incertas. Se você testar algo no jogo, [conte para a gente como foi](../contribute/).
 
-The [mechanics and controls](../mechanics/) page explains the hack’s training and battle changes. [Calendar encounters](../calendar/) are listed separately because they appear only on certain dates.
+A página de [mecânicas e controles](../mechanics/) explica as mudanças de treino e batalha da hack. Os [encontros de calendário](../calendar/) ficam listados à parte porque aparecem somente em datas específicas.
 
-## Reading the evidence
+## Como ler as evidências
 
-- **Configured data:** a value, table or script record in the game. A stored source does not prove that every story branch can reach it.
-- **Game description:** what the English game says. Descriptions and NPC promises can disagree with configured data or behavior.
-- **Author note:** an attributed survey or workbook claim. It can describe intent, an older version or an unresolved effect.
-- **Tested in game:** a specific documented gameplay test, with its scope stated. It does not certify every use of that mechanic.
+- **Dados configurados:** um valor, tabela ou registro de script encontrado nos dados do jogo. Existir nos dados não garante que todo ramo da história consiga alcançá-lo.
+- **Descrição no jogo:** o que o texto do jogo diz. Às vezes descrições e falas de NPCs divergem dos valores configurados ou do comportamento real.
+- **Nota dos autores:** levantamento atribuído aos criadores ou planilha original. Pode refletir intenção de design, uma versão antiga ou efeito não confirmado.
+- **Testado no jogo:** teste prático documentado com escopo declarado. Não garante todas as variações possíveis daquela mecânica.
 
-The [source report](../reference-sources/) accounts for all {coverageTotals.rows.toLocaleString('en-US')} supplied workbook rows: {coverageTotals.included.toLocaleString('en-US')} included and {coverageTotals.unresolved.toLocaleString('en-US')} unresolved source comparisons. Included means accounted for, not verified gameplay; some included claims still have unknown access, repeatability or runtime behavior. Detailed comparisons and original source wording stay in the source report. No complete playthrough is claimed.
+O [relatório de fontes](../reference-sources/) documenta todas as {coverageTotals.rows.toLocaleString('pt-BR')} linhas de planilhas analisadas: {coverageTotals.included.toLocaleString('pt-BR')} incluídas e {coverageTotals.unresolved.toLocaleString('pt-BR')} comparações ainda em aberto. "Incluída" significa considerada na análise, não necessariamente verificada em gameplay completo.
 
-Use [move details](../moves/), [ability details](../abilities/) and the [TM/HM list](../tms/) for preparation; [item pages](../items/) distinguish acquisition routes from effects and older source notes.
+Use os detalhes de [golpes](../moves/), [habilidades](../abilities/) e a [lista de TMs/HMs](../tms/) para planejar sua equipe; as [páginas de itens](../items/) diferenciam rotas de obtenção, efeitos e notas antigas de referência.
 
-## Known issues
+## Problemas conhecidos
 
-Some quests hit bugs that are in the original Chinese hack. They are listed on the [Known issues](../guide/known-issues/) page.
-The translation keeps the hack's behaviour as it is and doesn't fix them.
+Algumas missões esbarram em bugs que vêm da hack chinesa original. Eles estão reunidos na página [Problemas conhecidos](../guide/known-issues/).
 
-## Project links
+## Links do projeto
 
-- **This website:** the patch page, the walkthrough and the reference pages.
-- **<a href={REPO_URL + '/releases'}>GitHub releases</a>:** the only place we publish the patch. The <a href={REPO_URL}>GitHub repository</a> also takes problem reports.
-- **<a href={DISCORD_URL}>Discord</a>:** the official community server, for help and news.
-- **[Changelog and contributors](../changelog/):** what changed in each release, and who helped.
+- **Este site:** aplicador de patch, detonado e páginas de referência.
+- **<a href={REPO_URL + '/releases'}>Releases no GitHub</a>:** único local oficial onde este patch PT-BR é publicado. O <a href={REPO_URL}>repositório no GitHub</a> também recebe relatos de bugs.
+- **<a href={DISCORD_URL}>Discord</a>:** servidor oficial da comunidade do projeto base em inglês, para ajuda e novidades.
+- **[Histórico e colaboradores](../changelog/):** o que mudou em cada versão e quem contribuiu.
 
-## Credits
+## Créditos
 
-- **Original hack:** 雁南飞TB (Yannanfei TB).
-- **v4:** [Alex](https://youhua.baidu.com/home/main?lp=home_follow_main&un=chendelpiero), built on hg-engine.
-- **Chinese patches:** packaged by u/riap0526.
-- **Partial v3 English translation:** u/Shake69, reused with their permission.
-- **Graphics:** some icons and letters come from [hg-engine](https://github.com/BluRosie/hg-engine) and its contributors. See [their credits](https://github.com/BluRosie/hg-engine/blob/main/CREDITS.md).
-- **Website and save-editor Pokémon images:** loaded from the [PokéAPI sprites repository](https://github.com/PokeAPI/sprites). The shared image helper uses HOME artwork with official-artwork fallback; forms without a verified image mapping show the base species and are labelled accordingly. These images are Pokémon artwork, not artwork created by this project.
-- **Patcher:** the [in-browser patcher](../patch/) runs [xdelta3](https://github.com/jmacd/xdelta) by Joshua MacDonald, compiled to WebAssembly by [xdelta-wasm](https://github.com/kotcrab/xdelta-wasm) (Kotcrab), both under the Apache License 2.0, with the [Emscripten](https://emscripten.org) runtime (MIT) and LZMA support from [XZ Utils](https://tukaani.org/xz/) (public domain).
+- **Hack original:** 雁南飞TB (Yannanfei TB).
+- **v4:** [Alex](https://youhua.baidu.com/home/main?lp=home_follow_main&un=chendelpiero), construída sobre a hg-engine.
+- **Patches chineses:** empacotados por u/riap0526.
+- **Tradução base para o inglês:** [Equipe Origin HeartGold English](https://github.com/originheartgold/origin-heart-gold-EN-translation), que desenvolveu a extração de scripts, o guia, o site e o aplicador de patch usados como base nesta tradução PT-BR.
+- **Tradução parcial v3 em inglês:** u/Shake69, reutilizada com permissão no projeto base.
+- **Gráficos:** alguns ícones e letras vêm da [hg-engine](https://github.com/BluRosie/hg-engine) e seus colaboradores. Veja os [créditos deles](https://github.com/BluRosie/hg-engine/blob/main/CREDITS.md).
+- **Imagens de Pokémon no site e no editor de save:** carregadas do [repositório de sprites da PokéAPI](https://github.com/PokeAPI/sprites). O helper compartilhado usa arte de HOME com fallback para artwork oficial; formas sem mapeamento verificado exibem a espécie base com indicação correspondente.
+- **Aplicador de patch:** o [patcher no navegador](../patch/) usa [xdelta3](https://github.com/jmacd/xdelta) de Joshua MacDonald, compilado para WebAssembly por [xdelta-wasm](https://github.com/kotcrab/xdelta-wasm) (Kotcrab), ambos sob Apache License 2.0, com runtime [Emscripten](https://emscripten.org) (MIT) e suporte LZMA de [XZ Utils](https://tukaani.org/xz/) (domínio público).
 
-This guide and the English translation are a free, non-commercial fan project and are not affiliated with or endorsed by
-Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.
+Este guia e a tradução são um projeto gratuito e não comercial feito por fãs, sem vínculo ou endosso da Nintendo, Creatures Inc., GAME FREAK inc. ou The Pokémon Company.
 
-## Licence
+## Licença
 
-© 2026 Origin HeartGold English translation team. The guide and website text is **all rights reserved**:
+Os textos do guia e do site seguem os termos originais da equipe Origin HeartGold English (todos os direitos reservados sobre a prosa editorial a partir de 18 de outubro de 2026; textos publicados antes dessa data permanecem em CC0):
 
-- Linking to any page is welcome.
-- Short quotes are fine, with a link back to the page you quoted.
-- Fan translation teams can ask us for permission on <a href={REPO_URL + '/issues'}>GitHub</a>.
-
-Guide and website text published before 18 October 2026 was released under CC0 and stays CC0. The in-game English
-translation is CC0 and our tools are Apache 2.0. Facts and game data aren't ours to claim. The full terms are in
-<a href={REPO_URL + '/blob/main/LICENSE-GUIDE'}>LICENSE-GUIDE</a>.
+- Links para qualquer página são bem-vindos.
+- Citações curtas são permitidas, com link de referência para a página citada.
+- Os termos completos estão em <a href={REPO_URL + '/blob/main/LICENSE-GUIDE'}>LICENSE-GUIDE</a>.

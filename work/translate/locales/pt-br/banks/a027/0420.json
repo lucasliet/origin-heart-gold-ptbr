@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 420,
+  "source_bank_sha256": "0d7bcdca7fe50a4534ba4b8d85a5e4f00091fb5c837891f65fd93ab8692d7c9e",
+  "strings": [
+    {
+      "ref": "a027/0420#0",
+      "source_sha256": "84e9d354d090b9eae302b3fc558e1ab81462341fceffd4727920f82448d7ae24",
+      "text": "Ding-dong!{SCROLL}Acabou o tempo! O Safári terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#1",
+      "source_sha256": "977ad61791f7122de78e8cfbff02cedf8af852122e391078711d124f884aaa11",
+      "text": "Ding-dong!{SCROLL}As suas Bolas Safári acabaram. O{NEWLINE}Safári terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#2",
+      "source_sha256": "5388d3920f621be70d951d31b27ec6f3891af65ab7a476a1c8e65fe18e3f0b82",
+      "text": "Ding-dong!{SCROLL}Você não pode pegar mais Pokémon. O{NEWLINE}Safári terminou.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#3",
+      "source_sha256": "22460b13065d5567ce36c6bcf8c3ff017ec32ec68273b595ced3d792052f4b80",
+      "text": "Quer terminar o Safári agora? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#4",
+      "source_sha256": "e10c38cb3bbf62aa2c57bd332491d83651ac7bab6bfbf6eb9db5d418dd4ba4aa",
+      "text": "Colocar um objeto aqui? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#5",
+      "source_sha256": "f6bd993153e73355d22cf251d72a8238978360f2016d8cf7051149a3ca1a7029",
+      "text": "Você colocou {VAR:0108:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#6",
+      "source_sha256": "b2d5ce7e003617a23cff8d863f57ab84594b9ecbece5da87ceb7f16d38f63d25",
+      "text": "Retirar {VAR:0108:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#7",
+      "source_sha256": "0b67b869a68deac424a44b6bdf965445b2c5023a3ebb4cc81481379ca8e49e39",
+      "text": "Você retirou {VAR:0108:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#8",
+      "source_sha256": "c38057af03d03f524a6a094cb39a71a6c383c2370b515348110a74b2bfa0b852",
+      "text": "Não dá para colocar mais objetos{NEWLINE}nesta área!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#9",
+      "source_sha256": "20f8c1034f64ff051aae79c1f902acde5b45b17ad711cefa12bfc06b0024a383",
+      "text": "Você não tem objetos para colocar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0420#10",
+      "source_sha256": "ef2ec2c7e758d6184e565ac566f64899fb7e8509e3e926e8620b91fd67fb4802",
+      "text": "Não há espaço para colocar um objeto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

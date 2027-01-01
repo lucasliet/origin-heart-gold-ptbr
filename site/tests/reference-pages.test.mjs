@@ -16,9 +16,9 @@ test('integrated reference pages retain item navigation, encounter filters and e
   const item = read('items/mystic-water');
   assert.ok(hasLink(item, '#wild-holder-118'));
   assert.ok(item.includes('data-table="wild-locations-118"'));
-  assert.ok(item.includes('aria-label="Filter Goldeen locations or encounter methods"'));
-  assert.ok(read('pokemon/gengar').includes('when leveled up'));
-  assert.ok(read('pokemon/togepi').includes('when leveled up'));
+  assert.ok(item.includes('aria-label="Filtrar locais ou métodos de encontro de Goldeen"'));
+  assert.ok(read('pokemon/gengar').includes('ao subir de nível'));
+  assert.ok(read('pokemon/togepi').includes('ao subir de nível'));
 });
 
 test('reference artwork uses national base IDs and labels every unmapped form', () => {
@@ -54,16 +54,16 @@ test('built complete references and legacy move anchors resolve', {skip: !built}
 
 test('player effects supersede stale descriptions and omit unknown targets', {skip: !built}, () => {
   const water=read('moves/water-gun'), luster=read('moves/luster-purge');
-  assert.ok(water.includes('Does not burn the target'));
-  assert.ok(luster.includes('30% chance to lower the target’s Sp. Def'));
+  assert.ok(water.includes('Não causa queimadura'));
+  assert.ok(luster.includes('30% de chance de reduzir a Def. Esp. do alvo'));
   for(const slug of ['water-gun','luster-purge']) {
     const m=moves.find(m=>m.slug===slug),html=read(`moves/${slug}`);
-    assert.ok(html.includes('The in-game description is outdated'));
+    assert.ok(html.includes('A descrição no jogo está desatualizada'));
     assert.ok(html.includes('id="description"'));
     assert.ok(!html.includes(m.description.text));
   }
   const unknown=moves.find(m=>m.target===null);
-  assert.ok(!read(`moves/${unknown.slug}`).includes('<th>Target</th>'));
+  assert.ok(!read(`moves/${unknown.slug}`).includes('<th>Alvo</th>'));
   const unnamed=abilities.find(a=>a.id===327),html=read(`abilities/${unnamed.slug}`);
   assert.ok(html.includes('Moonlight Guardian'));
   assert.ok(hasLink(html,'/pokemon/cresselia/'));
@@ -79,7 +79,7 @@ test('built learners retain unavailable forms, evolution levels and Mew all-TM c
     }
   }
   const evolved = species.find(s => s.levelup.some(([level]) => level === 0));
-  assert.ok(read(`pokemon/${evolved.slug}`).includes('On evolution'));
+  assert.ok(read(`pokemon/${evolved.slug}`).includes('Ao evoluir'));
   const mew = read('pokemon/mew');
   for (const tm of tms) {
     assert.ok(tmCompatibility.get(tm.itemId).includes(151));
@@ -90,18 +90,18 @@ test('built learners retain unavailable forms, evolution levels and Mew all-TM c
   const html = read(`pokemon/${form.slug}`);
   assert.ok(html.includes(`home/${form.baseSpeciesId}.png`));
   assert.ok(!html.includes(`home/${form.id}.png`));
-  assert.ok(html.includes('standard form'));
+  assert.ok(html.includes('forma padrão'));
 });
 
 test('Sharpness keeps supported and possible move lists distinct', {skip: !built}, () => {
   const sharpness=abilities.find(a=>a.id===292),html=read(`abilities/${sharpness.slug}`);
-  assert.ok(html.includes('23 moves'));
-  assert.ok(html.includes('these 9 moves'));
+  assert.ok(html.includes('23 golpes'));
+  assert.ok(html.includes('estes 9 golpes'));
   for(const m of moves.filter(m=>m.flags.includes('slicing'))) assert.ok(hasLink(html,`/moves/${m.slug}/`),m.name);
-  assert.ok(html.includes('Added in this hack'));
-  assert.ok(html.includes('may also affect'));
+  assert.ok(html.includes('Adicionado neste hack'));
+  assert.ok(html.includes('também pode afetar'));
   const sources=read('reference-sources');
-  assert.ok(sources.includes('13 Mega Launcher interactions remain author claims'));
+  assert.ok(sources.includes('As 13 interações de Mega Launcher permanecem como afirmações do autor'));
 });
 
 test('every stored equipment reference resolves to its exact trainer detail', {skip: !built}, () => {
@@ -111,11 +111,11 @@ test('every stored equipment reference resolves to its exact trainer detail', {s
   for (const t of trainers) {
     const html = read(`trainers/records/${t.id}`);
     assert.ok(html.includes(`id="trainer-${t.id}"`), `trainer ${t.id}`);
-    assert.ok(html.includes('Encounters and locations'));
+    assert.ok(html.includes('Encontros e locais'));
     const rendered = [...html.matchAll(/<details class="trainer"[^>]*id="trainer-(\d+)"/g)].map(m => Number(m[1])).sort((a, b) => a - b);
     assert.deepEqual(rendered, profiles.get(t.id).teams.map(team => team.id).sort((a, b) => a - b), `complete profile for trainer ${t.id}`);
     assert.ok(!html.includes('Stored party and script references'));
-    if (!t.places.length) assert.ok(html.includes('No battle location is known'));
+    if (!t.places.length) assert.ok(html.includes('Nenhum local de batalha é conhecido'));
   }
   for (const item of items.filter(i => i.trainerUses?.length)) {
     const html = read(`items/${item.slug}`);
@@ -132,9 +132,9 @@ test('move and ability details preserve explicit change sections with original c
   for(const m of moves) assert.ok(read(`moves/${m.slug}`).includes('id="changes"'),m.name);
   for(const a of abilities) assert.ok(read(`abilities/${a.slug}`).includes('id="changes"'),a.name);
   const blast=read('moves/blast-burn');
-  for(const text of ['Compared with Pokémon HeartGold.','Category: Special → Physical.','Power: 150 → 100.','Accuracy: 90% → 100%.','PP: 5 → 10.','Recharge turn removed.','Adds a 10% chance to burn the target.']) assert.ok(blast.includes(text),text);
-  assert.ok(!blast.includes('before:'));
-  assert.ok(read('abilities/sharpness').includes('Additional moves are marked below'));
+  for(const text of ['Comparado com Pokémon HeartGold.','Categoria: Especial → Físico.','Poder: 150 → 100.','Precisão: 90% → 100%.','PP: 5 → 10.','Não precisa mais recarregar.','Ganha 10% de chance de queimar o alvo.']) assert.ok(blast.includes(text),text);
+  assert.ok(!blast.includes('antes:'));
+  assert.ok(read('abilities/sharpness').includes('Golpes adicionados estão marcados abaixo'));
 });
 
 test('move changes filter exactly matches displayed comparisons, including uncertain claims', {skip: !built}, () => {
@@ -145,11 +145,11 @@ test('move changes filter exactly matches displayed comparisons, including uncer
   const html=read(`moves/${m.slug}`);
   for(const text of changes)assert.ok(html.includes(text.replaceAll('&','&amp;')),m.name+': '+text);
  }
- assert.ok(read('moves/dragon-claw').includes('Stats are unchanged.'));
- assert.ok(read('moves/dragon-claw').includes('advertised critical-hit boost is not confirmed'));
- assert.ok(read('moves/water-gun').includes('No changes listed.'));
- assert.ok(read('moves/play-rough').includes('Accuracy changed to 100%.'));
- assert.ok(!read('moves/play-rough').includes('Compared with Pokémon HeartGold.'));
+ assert.ok(read('moves/dragon-claw').includes('Atributos sem alterações.'));
+ assert.ok(read('moves/dragon-claw').includes('O aumento de acerto crítico anunciado não está confirmado'));
+ assert.ok(read('moves/water-gun').includes('Sem alterações listadas.'));
+ assert.ok(read('moves/play-rough').includes('Precisão: agora 100%.'));
+ assert.ok(!read('moves/play-rough').includes('Comparado com Pokémon HeartGold.'));
 });
 
 test('signed HP and uninterpreted zero chances remain honest across built learning tables', {skip: !built}, () => {
@@ -162,7 +162,7 @@ test('signed HP and uninterpreted zero chances remain honest across built learni
   }
   for (const family of ['moves','pokemon','items']) {
     for (const r of json(family === 'pokemon' ? 'species' : family)) {
-      assert.doesNotMatch(read(`${family}/${r.slug}`),/, 0% chance\.|Configured healing: (231|223|206)%/, `${family}/${r.slug}`);
+      assert.doesNotMatch(read(`${family}/${r.slug}`),/ 0% de chance\.|Configured healing: (231|223|206)%/, `${family}/${r.slug}`);
     }
   }
   assert.ok(hasLink(read('pokemon/kommo-o'), '/moves/clangorous-soul/'));
@@ -179,16 +179,16 @@ test('all restricted tutors survive detail rendering and index method tokens', {
   for (const t of restricted) {
     const m = moves.find(m => m.id === t.move), html = read(`moves/${m.slug}`);
     assert.ok(html.includes('tutor-details'),m.name);
-    assert.ok(html.includes('the full compatible list is not known'),m.name);
-    assert.ok(!html.includes('0 known learners'),m.name);
+    assert.ok(html.includes('a lista completa compatível não é conhecida'),m.name);
+    assert.ok(!html.includes('0 Pokémon e formas podem aprender'),m.name);
     for (const q of t.quests) assert.ok(hasLink(html,q.href),m.name);
     for (const p of t.places) if (p.area) assert.ok(hasLink(html,`/locations/${p.area}/`),m.name);
     const row = index.match(new RegExp(`<tr id="move-${m.id}"[^>]*>`))[0];
     assert.match(row,/data-method="[^"]*tutor/);
-    if (t.cost?.length === 0) assert.ok(html.includes('Cost: Free'),m.name);
+    if (t.cost?.length === 0) assert.ok(html.includes('Custo: Grátis'),m.name);
   }
   assert.ok(read('moves/volt-switch').includes('₽10000'));
-  assert.ok(read('moves/blast-burn').includes('Learn this move from the tutor below'));
+  assert.ok(read('moves/blast-burn').includes('Aprenda este golpe com o tutor abaixo'));
 });
 
 test('practical move effects retain full tests only in research', {skip: !built}, () => {
@@ -200,11 +200,11 @@ test('practical move effects retain full tests only in research', {skip: !built}
     assert.ok(sources.includes(m.testedNotes[0].limitation));
     assert.ok(hasLink(sources,m.testedNotes[0].href));
   }
-  assert.ok(read('moves/blast-burn').includes('no recharge needed'));
-  assert.ok(read('moves/volt-tackle').includes('No recoil when knocking out a wild Pokémon'));
-  assert.ok(read('moves/lunar-dance').includes('stays in battle without fainting'));
-  assert.ok(read('moves/bounce').includes('Attacks on the same turn'));
-  for(const slug of ['frenzy-plant','hydro-cannon','rock-wrecker']) assert.ok(!read(`moves/${slug}`).includes('may not work'));
+  assert.ok(read('moves/blast-burn').includes('sem precisar recarregar'));
+  assert.ok(read('moves/volt-tackle').includes('Sem dano de recuo ao nocautear um Pokémon selvagem'));
+  assert.ok(read('moves/lunar-dance').includes('permanece em batalha sem desmaiar'));
+  assert.ok(read('moves/bounce').includes('Ataca no mesmo turno'));
+  for(const slug of ['frenzy-plant','hydro-cannon','rock-wrecker']) assert.ok(!read(`moves/${slug}`).includes('pode não funcionar'));
   assert.ok(sources.includes('battle behavior needs an in-game test'));
 });
 
@@ -216,16 +216,16 @@ test('berry acquisition and Ursaring operation stay accurate without contradicto
     assert.ok(html.includes('keeps holding it after the battle'));
     assert.ok(!html.includes('No confirmed way to get it'));
   }
-  for(const slug of ['apicot-berry','lansat-berry']) assert.ok(read(`items/${slug}`).includes('No way to get it is known in v4'));
+  for(const slug of ['apicot-berry','lansat-berry']) assert.ok(read(`items/${slug}`).includes('Nenhuma forma conhecida de obter na v4'));
   const ursaring=read('pokemon/ursaring');
-  assert.match(ursaring,/holding <a[^>]*>Moon Stone<\/a>/);
+  assert.match(ursaring,/segurando <a[^>]*>Moon Stone<\/a>/);
   assert.ok(!ursaring.includes('Use a Moon Stone at Night'));
   assert.ok(read('reference-sources').includes('Use a Moon Stone at Night'));
   const note=species.find(s=>s.id===217).referenceNotes.find(n=>n.comparison?.evolution);
   assert.equal(note.comparison.evolution.equal,false);
   assert.ok(note.comparison.evolution.configured.some(e=>e.how==='level up holding Moon Stone (night)'));
   const included=json('reference_coverage').sheets.reduce((n,s)=>n+(s.statuses.included??0),0);
-  assert.ok(read('about').includes(`${included.toLocaleString('en-US')} included`));
+  assert.ok(read('about').includes(`${included.toLocaleString('pt-BR')} incluídas`));
 });
 
 test('all gameplay pages omit technical panels and audit copy even inside details', {skip: !built}, () => {
@@ -236,10 +236,10 @@ test('all gameplay pages omit technical panels and audit copy even inside detail
   }
   for(const route of ['tms','tutors','trainers','trainers/records/105']) assert.doesNotMatch(read(route),/reference-provenance|<pre|Stored party and script references/);
   const blast=read('moves/blast-burn');
-  assert.equal((blast.match(/10% chance to burn/g)??[]).length,2);
-  assert.ok(!blast.includes('Recharge in other situations is not confirmed'));
+  assert.equal((blast.match(/10% de chance de queimar/g)??[]).length,2);
+  assert.ok(!blast.includes('A recarga em outras situações não está confirmada'));
   const sources=read('reference-sources');
-  assert.ok(sources.includes('Detailed reference records'));
+  assert.ok(sources.includes('Registros detalhados de referência'));
   assert.ok(sources.includes('emu_harness.py'));
   assert.ok(sources.includes('configured theft source'));
 });

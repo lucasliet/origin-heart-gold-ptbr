@@ -19,7 +19,7 @@ export function setupArtwork(root: ParentNode = document) {
     const failed = () => {
       const fallback = nextArtwork(img);
       if (fallback) img.src = fallback;
-      else { const span = document.createElement('span'); span.className = 'art-placeholder'; span.textContent = '—'; if (img.alt) { span.setAttribute('role', 'img'); span.setAttribute('aria-label', `${img.alt}: image unavailable`); } else span.setAttribute('aria-hidden', 'true'); img.replaceWith(span); }
+      else { const span = document.createElement('span'); span.className = 'art-placeholder'; span.textContent = '—'; if (img.alt) { span.setAttribute('role', 'img'); span.setAttribute('aria-label', `${img.alt}: imagem indisponível`); } else span.setAttribute('aria-hidden', 'true'); img.replaceWith(span); }
     };
     img.addEventListener('error', failed);
     if (img.complete && img.naturalWidth === 0) failed();

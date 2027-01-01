@@ -1,0 +1,1245 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 111,
+  "source_bank_sha256": "5920356d3187772d559dcfd603bc837d58eeadae1507eb8e09cbc61b0b329a82",
+  "strings": [
+    {
+      "ref": "a027/0111#0",
+      "source_sha256": "5ca4a499401e5fec7efd54a2bee66dfa073ee550ff9c4b6e6f325fd86fe647a1",
+      "text": "Essa gente que invadiu é forte demais.{NEWLINE}Não consigo segurar ninguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#1",
+      "source_sha256": "09f8dd66b76fdc66e4e238cacf798e2703e57ec8c591e757eeb95046bf851060",
+      "text": "Green: {VAR:0103:0}, deixe o Will comigo.{NEWLINE}Desta vez, não vou perder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#2",
+      "source_sha256": "ed4e47c703984d1c3f779881d4f3e9d356f017c7efceaedf25f01df38369988b",
+      "text": "Red: {VAR:0103:0}, deixe o Will comigo. Desta{NEWLINE}vez, não vou perder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#3",
+      "source_sha256": "e76a9209d32f7a17fbea387060e87a1d8f7203704fcae344200bfe29d29df744",
+      "text": "Green: Venusaur, use Pó Sonífero.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#4",
+      "source_sha256": "42e808fcd39e63b70c40f472d3fb35ee035da6a1ff00d8e8b2cae1268eebc0f5",
+      "text": "Red: Venusaur, use Pó Sonífero.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#5",
+      "source_sha256": "c636ae0226b615b3219c598a1ca3681aa84aa308ee685b4323c43978d9400d32",
+      "text": "Venusaur: Veee-nu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#6",
+      "source_sha256": "0b9e742f1a1cfb606cd33bfd32412383bd403f9a05beac0b1136aeb29f7ddd2a",
+      "text": "Will: Bronzong, Proteger!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#7",
+      "source_sha256": "7db475d9f472b4fce93f1749dad4655380078aa822f016edded10cd58ebc2aea",
+      "text": "Pryce: Nunca imaginei que a senhorita{NEWLINE}Joy também fosse da Equipe Rocket. Pelo{CLEAR}visto, aquele moleque do Giovanni{CLEAR}comprou bastante gente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#8",
+      "source_sha256": "c9782d488a2341bf59f8b473546cfc82c46f81b2bd29eb880cc7baacaa6ef973",
+      "text": "Pryce: Mamoswine, use Nevasca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#9",
+      "source_sha256": "0f20acad3b5c0d32f9b8699c192c064361ff8ac6f8cd1b877cee471959e680f2",
+      "text": "Joy: Chansey, Minimizar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#10",
+      "source_sha256": "9e899479a96d1f0ce14ad51641ac6427b82a649d0f188c590d174f4490a8ddd4",
+      "text": "Pryce: Minimizar e Ovo Cozido... Que{NEWLINE}tática irritante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#11",
+      "source_sha256": "d8ce9a244cd39f135fe5d64a78c616dbe5e00905024718ae55915bf5c1cc35ce",
+      "text": "Joy: Obrigada por pegar leve comigo,{NEWLINE}Líder Pryce.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#12",
+      "source_sha256": "6d04e4966d1e0f6a4c3d7217963a16844fddd95e579ad5b98df8ebe9a4de5e59",
+      "text": "Pryce: Humpf, que menina atrevida.{NEWLINE}Mamoswine, continue atacando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#13",
+      "source_sha256": "543d5490ef80b724f19f7e1b301adcf7840633f8e02327d2f3ce8aa83c3bf61c",
+      "text": "Green: Já são dois Proteger seguidos.{NEWLINE}No próximo turno, não vai funcionar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#14",
+      "source_sha256": "b65be0c51654337caa988c1c316a28534eab1f1e0cd96149395793ea692a08b1",
+      "text": "Red: Já são dois Proteger seguidos. No{NEWLINE}próximo turno, não vai funcionar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#15",
+      "source_sha256": "f8aeba85c51adacd89a42d4a891a8d2120f451bf3a37b39dc0d1a0de47935f2a",
+      "text": "Will: É o que vamos ver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#16",
+      "source_sha256": "fd2cd3751cd4c90983aeffb9a29bfaa061f214a5fcc2c745cdddf9828d7a85ca",
+      "text": "{VAR:0103:0} recebeu a MO05 de Lance!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#17",
+      "source_sha256": "96c17a95be3e48bfcacd1efd13f2180a0a6357b29a18daad4afe5ddb22129ad7",
+      "text": "Green: Venusaur, Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#18",
+      "source_sha256": "ea9648c18183b4a815e6b1e1bff9feeca6a8088ec3d47ddf322c2c6da8806e49",
+      "text": "Red: Venusaur, Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#19",
+      "source_sha256": "e8e50bda10c3794b2b4ae239a9c9752bd613b6d54fc3a2beeae39e33762fa36c",
+      "text": "Will: Bronzong, Psíquico!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#20",
+      "source_sha256": "7e35876212ead53967d5cf248d7469a41612b34a3e3aaeffd29bd1b317af87e7",
+      "text": "“Transmissor de Rádio”{SCROLL}Parece que esta porta só se abre com a{NEWLINE}voz de quem diz a senha...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#21",
+      "source_sha256": "31ded82931e8fcd80f84f2e52155027383e5243182adc6c339347bf097f014ff",
+      "text": "A porta está fechada...{SCROLL}{VAR:0103:0} digitou a senha.{SCROLL}A porta se abriu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#22",
+      "source_sha256": "44c765e4be3ba70b2d22d4bbfda12c34635e15f45ee40a614b1dbf456d06a752",
+      "text": "O aparelho que produz as ondas de rádio{NEWLINE}estranhas não para de funcionar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#23",
+      "source_sha256": "556545ecd7297c651861bc840b1f9337f639c1565db66317f165db69c88af84e",
+      "text": "O aparelho que produz as ondas de rádio{NEWLINE}estranhas parece ter parado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#24",
+      "source_sha256": "330249118b5f373f4c655e6531920f02fe9df89b33f05b11e450196e3962f1eb",
+      "text": "Karen: Mestre Silver, nós é que somos{NEWLINE}seus amigos de verdade. O Chefe{CLEAR}Giovanni vai ficar bravo se você{CLEAR}continuar com isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#25",
+      "source_sha256": "8076c58cd71bed24b30a43dfee1157ebe888f95cc1261399f0051ab704aaecc3",
+      "text": "Silver: Vou ser o Treinador mais forte.{NEWLINE}Não vou me prender a uma organização{CLEAR}idiota. Vai, Feraligatr, Aqua Jato!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#26",
+      "source_sha256": "248c18fb25750ee69def39bc531e658a31d79eae1dfe22b16f40f549dc3fa44b",
+      "text": "Karen: Nem fez cócegas. Shiftry, use{NEWLINE}Projétil de Semente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#27",
+      "source_sha256": "fd018060a9c1a6d62ba088055e17e434026e5d8dd5b5e95b4c5cf5c63f544efa",
+      "text": "Feraligatr: Feeee-ra!{SCROLL}O Feraligatr não vai aguentar muito{NEWLINE}mais. Ajudar o Silver?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#28",
+      "source_sha256": "8c064692f31747324f8dbca203bd032435ce234b1d7ef9a956f5dd9e3d69c2ee",
+      "text": "{VAR:0103:0}: Silver, a Karen é muito forte.{NEWLINE}Deixe comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#29",
+      "source_sha256": "a7c140b2f24395291b5792afebe15be7b6b215537658fa5c64fdb695ede0290d",
+      "text": "Karen: Sua peste da Liga, como ousa{NEWLINE}entrar na nossa base? Desta vez, você{CLEAR}não sai daqui com vida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#30",
+      "source_sha256": "805c5c872e58750e60cba25882ba4580172e93d493e06cea03692ded7180b90e",
+      "text": "Karen: Eu... perdi de novo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#31",
+      "source_sha256": "0aa8e8fa98d3000701c906cb5d6cd5a45eca2000bad665c6b29ba1dd4ed46fea",
+      "text": "Silver: Tsc. Cuide da sua vida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#32",
+      "source_sha256": "52fb03976e6ad62c22b320a29267b9d9ae55d341c9e368120ad9fbbffda4af53",
+      "text": "Silver: O meu Feraligatr se machucou.{NEWLINE}Desta vez, deixo com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#33",
+      "source_sha256": "0f2ccf757f79c4bfb80e24bddb3304cb9b42c23f622c4e2c4ea92ffc98b72bd5",
+      "text": "Karen: E daí que você me venceu? O{NEWLINE}nosso “Projeto R” está para começar.{CLEAR}Aí você vai ver só!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#34",
+      "source_sha256": "9e60ee3f481977a31f8a94c3b747d71146c0dcc84a7853cc553bcbc8ff953172",
+      "text": "Shiftry: Shiii-ry!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#35",
+      "source_sha256": "f87a2a3fad3b3c649c3a51d3a0671fee509eefbbf2d6b088dc788495a3d2aa89",
+      "text": "Feraligatr: Feeee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#36",
+      "source_sha256": "74e6da5979f3dbdf653e0abf800d04273ffd8c48c770ff71311a79b6123b758f",
+      "text": "Silver: Não consigo vencer nem a Karen.{NEWLINE}Ainda tenho muito chão pela frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#37",
+      "source_sha256": "538604327fafe0e98d07af2dd916a0f36239582f693900c8bbf4eb6f9fc87fa1",
+      "text": "Cassidy: {VAR:0103:0}, da Liga, você não{NEWLINE}passa daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#38",
+      "source_sha256": "f12563cad8a2bb78b4762974d961f1353df65671a29f19aa99a597429190915a",
+      "text": "Butch: Esta é a nossa base. Não vamos{NEWLINE}deixar você fazer o que quiser!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#39",
+      "source_sha256": "e77b8ddf92aaf4bde86e07014746cc636a940562a18c6e95f5f95157e95a097d",
+      "text": "Cassidy: Dois contra um e perdemos{NEWLINE}mesmo assim? Parece que estamos{CLEAR}decolando de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#40",
+      "source_sha256": "8714573b4d6e8d0f429c0d1e6f7dd991e0fbd605ae2e3f5567f666c23f2c4fee",
+      "text": "Butch: Siga em frente, se tiver{NEWLINE}coragem. Desta vez, todos os{CLEAR}Executivos da Equipe Rocket estão aqui.{CLEAR}Você não sai com vida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#41",
+      "source_sha256": "4088c674c453fd3da6ec894051676ecdc5b341204d446831c488b06c15dfe8c7",
+      "text": "O que você quer neste canto?! Não tem{NEWLINE}nada aqui para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#42",
+      "source_sha256": "6c0c4ffbe07c88055f275d20f4576423184c00a84e4a09660d553741764afec5",
+      "text": "Ah... Não consegui proteger a{NEWLINE}chave importante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#43",
+      "source_sha256": "3b4cc789278cf479dd4f0354055b6aeac10c9568f2c3acc06f1fd964b7ea12c5",
+      "text": "A máquina está sugando a{NEWLINE}eletricidade do Electrode. Ele{CLEAR}parece estar sofrendo.{SCROLL}Desligar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#44",
+      "source_sha256": "bc81da7bf59c313ab9295108f8d4e11cdea0f8255f938f0a746e4f111d5f1b21",
+      "text": "Crystal: Me perdoe, Electrode.{NEWLINE}Megaree, use Bola de Energia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#45",
+      "source_sha256": "abad5fe79099adeaf4fd6123985700a57d85e71ece540abb23e4137dfb6c028f",
+      "text": "Green: A Equipe Rocket é cruel demais.{NEWLINE}Venusaur, acabe com o sofrimento do{CLEAR}Electrode. Use Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#46",
+      "source_sha256": "f5c2ad7c42bfaf9097757976e389511d8fd67c5821104c20319beae8d0c6ea16",
+      "text": "Red: A Equipe Rocket é cruel demais.{NEWLINE}Venusaur, acabe com o sofrimento do{CLEAR}Electrode. Use Planta Mortal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#47",
+      "source_sha256": "fc61faf97db36285920fcc7b5dc768aca8bfc31a0d3ec641271e6cead2cce3b9",
+      "text": "Green: {VAR:0103:0}, já cuidamos de todos os{NEWLINE}Electrode deste lado. Vamos ver como{CLEAR}estão as coisas do outro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#48",
+      "source_sha256": "82aab8ec2823bb57d5d4dbade1b7bd5d2a3f7b31201be45718fd4a6b855849d6",
+      "text": "Red: {VAR:0103:0}, já cuidamos de todos os{NEWLINE}Electrode deste lado. Vamos ver como{CLEAR}estão as coisas do outro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#49",
+      "source_sha256": "1ab9c582d55a1c1f7b789c74a5765f04fa20f02f90b3d5bed46de0034816d76a",
+      "text": "{VAR:0103:0}: Certo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#50",
+      "source_sha256": "c4912fd00af6d3f3b7d6390646706f38cc0396fccb89ef2a3a4c2f85b57702b5",
+      "text": "Lance: {VAR:0103:0}, não conseguimos{NEWLINE}soltar os Electrode do aparelho, então{CLEAR}tivemos que derrotar todos. E aí do{CLEAR}lado de vocês?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#51",
+      "source_sha256": "6c27f983ec1e7e09e229bfdca210469e42a5966d64a2ba6df744467c3c0fbf91",
+      "text": "{VAR:0103:0}: Aqui foi a mesma coisa.{NEWLINE}Derrotamos todos os Electrode.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#52",
+      "source_sha256": "401f6d1cc7a9dd64b3bd4011562f5fe076f60de97185df4d48bc974e395d1987",
+      "text": "Lance: Prof. Hale, então o aparelho de{NEWLINE}ondas de rádio parou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#53",
+      "source_sha256": "2cf7caf3dca819f04460cf19455873c5cba8160400575ca6dbf47d4ccd4f7a62",
+      "text": "Prof. Hale: Em teoria, sim. Se alguém{NEWLINE}tiver um rádio, pode ligar e escutar.{SCROLL}Se os programas tocarem normalmente,{NEWLINE}está tudo resolvido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#54",
+      "source_sha256": "33a69c88185e31742b03ec71be889f5e8029294d3aab6cf844f691fb2cac519c",
+      "text": "Pryce: Oh? Deixe-me ligar o meu rádio...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#55",
+      "source_sha256": "2a7e91d1aab81b09ac6c4d98a932a522124916218b10eef855c8239423e5dcc3",
+      "text": "Pryce: Ho! É isso! É a voz da Mary! A{NEWLINE}interferência no rádio de Mahogany{CLEAR}finalmente acabou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#56",
+      "source_sha256": "5dad9884a5dd6ca95cf09b95c2039a946da5237100ec33e545c279cf20b86a58",
+      "text": "Lance: Ufa... Tudo o que começou com o{NEWLINE}Gyarados vermelho finalmente chegou ao{CLEAR}fim, por ora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#57",
+      "source_sha256": "855ea0ca00198819ccd6f8518e3e5f9498079f94162cead310b15fbd30d13cbc",
+      "text": "Lance: Sr. Pryce, {VAR:0103:0}, preciso{NEWLINE}voltar à Liga Pokémon para contar ao{CLEAR}Presidente Goodshow tudo o que houve{CLEAR}aqui. Até a próxima.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#58",
+      "source_sha256": "77b15083b5da153e8d68b77dbc9fceed8cb480cf1199ea04fa3b8b9007875e03",
+      "text": "Pryce: {VAR:0103:0}, Gold... Nunca imaginei{NEWLINE}que a Cidade de Mahogany, bem debaixo{CLEAR}do meu nariz, tivesse virado esconderijo{CLEAR}da Equipe Rocket.{SCROLL}Enquanto ela não for derrotada de vez,{NEWLINE}eu teria vergonha de me aposentar.{SCROLL}Pryce: A partir de hoje, reassumo o meu{NEWLINE}dever de Líder de Ginásio. Se quiserem{CLEAR}um lugar para treinar, o Ginásio de{CLEAR}Mahogany está sempre aberto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#59",
+      "source_sha256": "f890556ab26fa6bd29a144235f97b6ec1b97e560a14feda71bae9d0054832f99",
+      "text": "Gold: Ídolo, eu sempre achei que a{NEWLINE}Equipe Rocket fosse um bando de{CLEAR}bandidos incompetentes.{SCROLL}Mas, depois de tudo isso, entendi de{NEWLINE}verdade. É uma organização perigosa,{CLEAR}com planos, ambição e muita força.{SCROLL}Agora eles fugiram e se esconderam,{NEWLINE}mas, quando recuperarem as forças, com{CLEAR}certeza voltam a aprontar.{SCROLL}Gold: Se eu quiser ajudar na luta{NEWLINE}contra a Equipe Rocket no futuro,{CLEAR}preciso levar o meu treino bem mais{CLEAR}a sério.{SCROLL}A minha próxima meta é conseguir logo as{NEWLINE}duas últimas Insígnias de Johto. Não{CLEAR}fique para trás, hein, Ídolo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#60",
+      "source_sha256": "7d6cf677301f42617fec09496a3818ac4b5b80b3254a684ce748afd05e3ae473",
+      "text": "Prof. Hale: Obrigado, {VAR:0103:0}. É a{NEWLINE}segunda vez que você me salva. Nem sei{CLEAR}como agradecer.{SCROLL}Se tiver alguma dúvida sobre como{NEWLINE}capturar Pokémon lendários, venha me{CLEAR}ver no Centro de Pesquisa das Ruínas de{CLEAR}Alph. Conto tudo o que sei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#61",
+      "source_sha256": "44c8e52c74b8277ff971c26ee11de803b4de391e7f7508cf600624d50b3d07c2",
+      "text": "Crystal: Senpai, sinto o mesmo que o{NEWLINE}Gold. Ao entrar nesta base da Equipe{CLEAR}Rocket, fiquei assustada com o{CLEAR}tamanho dela.{SCROLL}Eu achava que, com todo mundo junto,{NEWLINE}seria fácil vencê-los. Agora vejo que{CLEAR}não é tão simples.{SCROLL}Para que a Equipe Rocket não cause mais{NEWLINE}tragédias nesta terra, preciso estar{CLEAR}pronta para lutar até o fim.{SCROLL}Crystal: Ouvi dizer que na Trilha de{NEWLINE}Gelo, a leste de Mahogany, há Pokémon{CLEAR}raros do tipo Gelo e Treinadores{CLEAR}fortes treinando.{SCROLL}Vou lá capturar Pokémon e treinar. Até{NEWLINE}mais, Senpai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#62",
+      "source_sha256": "3d58cfa5aaaae81ea13a73db47139df0561930a86b43bcd7aae2e237e4bbfcf5",
+      "text": "Green: Silver, e agora, o que você{NEWLINE}pretende fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#63",
+      "source_sha256": "40cb10086499a3cfc27880dd3a1dccc05b70323b2cedfba5b944adcd13ce97c9",
+      "text": "Red: Silver, e agora, o que você{NEWLINE}pretende fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#64",
+      "source_sha256": "0e3c6430ad1e4c3f0d6a5f50c5fb57561d11e91876797cf044e7c8f59e3c0358",
+      "text": "Silver: Também vou juntar Insígnias e{NEWLINE}participar da Liga Índigo deste ano.{SCROLL}Lá vou vencer o número um da Liga e{NEWLINE}virar o Treinador mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#65",
+      "source_sha256": "4ce78c96243e2530b8c70a4c9702966b9b81c1441a4dc3293facf39e8c40d6a2",
+      "text": "Green: Ha-ha, quanta vontade! Então se{NEWLINE}esforce bastante, que eu vou torcer{CLEAR}por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#66",
+      "source_sha256": "c57fb5441b422d80a77972ed3dfde820c0e0567b21cfd9bb32f88b06ba83462d",
+      "text": "Red: É isso aí. Então trate de se{NEWLINE}esforçar. Quero ver o dia em que você{CLEAR}for o mais forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#67",
+      "source_sha256": "e2a14083cdab27ed965e6ce8fac3246223b13ac90120bc2309d591fc89cf44c4",
+      "text": "Silver: Obrigado, mana.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#68",
+      "source_sha256": "5c8fae24ef88ea6b815487e61317e8f64f0540a856a3c2debf820f74194b8042",
+      "text": "Silver: Não vou decepcionar você, Red.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#69",
+      "source_sha256": "e52e7cc6f944275b1427445449a3564b9c54ff57bb0a2ee2f42f0bd9e9c384f6",
+      "text": "Silver: Pode esperar. A gente se vê na{NEWLINE}Liga Índigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#70",
+      "source_sha256": "dbbdf96a5dec5142b66c5e99b25d5fcd783221695539b649f5ec2e229cb54bba",
+      "text": "Silver: A gente se vê na Liga Índigo,{NEWLINE}senhorita da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#71",
+      "source_sha256": "39258d53aebe2567c8929c236cd3311d4209de4f749c9e18b8b784626a33759e",
+      "text": "Green: {VAR:0103:0}, foi igual às outras{NEWLINE}vezes. Acabamos com uma base da Equipe{CLEAR}Rocket, mas não pegamos os chefes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#72",
+      "source_sha256": "fea470552eb40978aa4968932b7ae91a93376c6a6e001a4cc38fd0dddcc2ef46",
+      "text": "Red: {VAR:0103:0}, foi igual às outras vezes.{NEWLINE}Acabamos com uma base da Equipe{CLEAR}Rocket, mas não pegamos os chefes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#73",
+      "source_sha256": "bd3a6898edc81b35a5fc075162016ae7d51968c1bc3464bd9ea45075337cd1f3",
+      "text": "{VAR:0103:0}: Pois é. Agora que fugiu, a{NEWLINE}Equipe Rocket vai se esconder de novo{CLEAR}e planejar a volta. Não podemos baixar{CLEAR}a guarda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#74",
+      "source_sha256": "dd7d9a1686e7a51c54c27713d5435c8c4352347758cad87b7c000b508e8e90aa",
+      "text": "Green: Hi-hi, se quer saber, com você{NEWLINE}por perto não há nada a temer. Afinal,{CLEAR}quem salva a Liga é sempre você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#75",
+      "source_sha256": "e86f26fb9f1418ca64cba6a70b746436841d144e98ea256b30d74a7d5b1b2dcf",
+      "text": "Red: Hmm... Ainda falta muito para Kanto{NEWLINE}e Johto ficarem em paz de verdade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#76",
+      "source_sha256": "2d4c0d224a4b265b1bdc01e560cdd0ca9f66db6c8497c26ea496a030d1dbb8c5",
+      "text": "{VAR:0103:0}: Não é bem assim. A Equipe{NEWLINE}Rocket ainda é muito forte. Vamos{CLEAR}precisar da ajuda de todo mundo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#77",
+      "source_sha256": "df9d5e8acf4771e0da04a0f1e47ce649b3c37c52efb77afd0c16cb72cb94abd8",
+      "text": "{VAR:0103:0}: Ah, não se preocupe tanto. O{NEWLINE}bem sempre vence o mal. No fim, a vitória{CLEAR}vai ser nossa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#78",
+      "source_sha256": "41fb605584772393ec5c95ba0b19acc7e3d20e79fa3b7a76e4ac7231c887bcd6",
+      "text": "Green: Tá bom, tá bom, já conheço esse{NEWLINE}discurso. Mas você vai me proteger,{CLEAR}não vai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#79",
+      "source_sha256": "7a4fdd16c5fb9167b2c69827db236d3ebaf9765f256ed55272a39d31b195fe67",
+      "text": "Red: Tem razão. Gente da região inteira{NEWLINE}vai enfrentar conosco a violência da{CLEAR}Equipe Rocket. Não temos como perder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#80",
+      "source_sha256": "cfcc44ea035b05441d18cb6fd53c21bcebcdb409971b657de34efc443652d74a",
+      "text": "{VAR:0103:0}: Claro. Nunca mais vou deixar a{NEWLINE}Equipe Rocket machucar ninguém.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#81",
+      "source_sha256": "4babdf549ab145a6ec8fc79102dcc8ce3abe20af453c0b1e2858dd64f8d0e113",
+      "text": "{VAR:0103:0}: He-he, é isso aí. É só viver em{NEWLINE}paz, treinar bastante e se preparar{CLEAR}para acabar com a Equipe Rocket de vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#82",
+      "source_sha256": "b16ad54c05fada5610b9f363970722da92f9280085a45cb044f39b3f89f0eb8d",
+      "text": "Green: Hum, hum, dá para confiar mesmo{NEWLINE}em você. Agora vou para casa. Quando{CLEAR}tiver tempo, venha me visitar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#83",
+      "source_sha256": "b8a4f0d3d3e02a1def8a87c8fcd89730799bc1729f38330c92d09a12ee739ef7",
+      "text": "Red: Ha-ha, falou bem. É por isso que{NEWLINE}você é o número um da Liga. Agora fiquei{CLEAR}mais tranquilo.{SCROLL}Red: Vou para casa. Quando tiver um{NEWLINE}tempinho, apareça lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#84",
+      "source_sha256": "aa15f030d8fda4e162bae6c70bbccf8eb5a75898b7ac30248ed14374475ce4cf",
+      "text": "Chatot: A Equipe Rocket ainda vai{NEWLINE}dominar o mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#85",
+      "source_sha256": "3fc0c1e381435383d4b427700964d2c04d968c6a2af06ddf2968a3d65f27ec4d",
+      "text": "Prof. Hale: Em teoria, se nenhum{NEWLINE}Pokémon fornecer energia, o gerador de{CLEAR}ondas de rádio vai parar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#86",
+      "source_sha256": "bb9dceafe35125165f7bee4c017794abe9e9e4038abd845c30bfa7537f3753c2",
+      "text": "A máquina está sugando a{NEWLINE}eletricidade do Electrode. Ele{CLEAR}parece estar sofrendo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#87",
+      "source_sha256": "cbc58d867c01c60536441b3fbdd28bfce8d109858a68b6e96416c2b471761359",
+      "text": "Exbo: Tyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#88",
+      "source_sha256": "83d54168abe01a1f1d7f54be859aba8f817f7e3496777c7f198fc1af5f5b7487",
+      "text": "Gold: Ídolo, deixe isto comigo. Vá ver os{NEWLINE}Pokémon do outro lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#89",
+      "source_sha256": "cace709e69b6748b9c49a1e762103edd137366e5056b0e7912906b9b5468dcf1",
+      "text": "Lance: {VAR:0103:0}, o aparelho prendeu os{NEWLINE}Electrode. Parece que o único jeito de{CLEAR}libertá-los é lutar contra eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#90",
+      "source_sha256": "cff5b12f2fa0f4d5670c887c989fdee95076426bf102c34a3e7486e908e50147",
+      "text": "Dragonite: Draaa-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#91",
+      "source_sha256": "c4f4ba8172c54443db70efde72f841f3d336ae02e00e361db9dd7bc2668b6079",
+      "text": "Pryce: A culpa não é dos Electrode, mas{NEWLINE}não podemos deixar que continuem dando{CLEAR}energia ao aparelho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#92",
+      "source_sha256": "36a06f773adc9f1dfa2348e93b41eae12b2eb11b5e8b3e6681addb5e089dfbdb",
+      "text": "Mamoswine: Maaaa-mo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#93",
+      "source_sha256": "8e9a4fdd9adfccc6126cecfbceafb06fe5a4f3f443dcd49f4c4260c6be9ce9fc",
+      "text": "Crystal: Senpai, nem com o Chicote de{NEWLINE}Vinha a Megaree consegue soltar os{CLEAR}Electrode do aparelho. Pelo jeito,{CLEAR}vamos ter que atacá-los.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#94",
+      "source_sha256": "561fbd38a4662c79337c7a04bd92bc93f6750cd63c24fe9c3af6526bcbfcffce",
+      "text": "Megaree: Meeeee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#95",
+      "source_sha256": "da8e320f4a71273e3d2f29eb7440553059e66f096d4c5cd0ca3abd2b3d20bb2f",
+      "text": "Green: Este aparelho... não para{NEWLINE}enquanto não sugar até a última gota de{CLEAR}força dos Electrode. Que projeto cruel.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#96",
+      "source_sha256": "f13e601d29ba00569e752273ebd47ff97e1c33339ae78a8d1d5ec297134275aa",
+      "text": "Red: Este aparelho... não para{NEWLINE}enquanto não sugar até a última gota de{CLEAR}força dos Electrode. Que projeto cruel.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#97",
+      "source_sha256": "e26248fd349b1feb70ebfc8b2d39441acbe4af1136a075d8598be8ed41980ae6",
+      "text": "Venusaur: Veeee-nu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#98",
+      "source_sha256": "f739abd34f8e1e0595a08a2f820ed8efd63ad3ffbd7ea730dada0f9125b6a889",
+      "text": "Silver: Se os meus Pokémon não{NEWLINE}estivessem feridos, eu cuidaria de todos{CLEAR}estes Electrode sem ajuda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#99",
+      "source_sha256": "2911542f84c96bbd431c7aafff90e9b81579e6bd2d6241a51e17ce3e5d4ddfa1",
+      "text": "O Chatot do Petrel. Ninguém mais o{NEWLINE}quer. Capturar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#100",
+      "source_sha256": "5eb9242dd81b1b6a57049481ef7c77465062052c247e094b7bae6fae7c5a59e8",
+      "text": "Bip! Aviso do sistema: para abrir a{NEWLINE}porta, diga a senha: “A Equipe Rocket{CLEAR}ainda vai dominar o mundo!”{SCROLL}Dizer a senha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#101",
+      "source_sha256": "b1b061c38909d90b7582ad386e7b4e0de0fb5128f1d0009825452eb37936efba",
+      "text": "{VAR:0103:0}: A Equipe Rocket ainda vai{NEWLINE}dominar o mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0111#102",
+      "source_sha256": "8c511f88451b285ae08ca879e0ed228fb7ed8952c7bcdb3bb78fb366785da005",
+      "text": "Bip! A voz não confere. A porta não{NEWLINE}pode ser aberta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

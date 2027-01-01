@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 84,
+  "source_bank_sha256": "a426593abec89f9fdc732a00c39dac1ea9d7fa797a0e481df772507f8b3f612d",
+  "strings": [
+    {
+      "ref": "a027/0084#0",
+      "source_sha256": "224a63715de35a6822d691510f7c9e4be95f6931e15c547788d2308ed0084e91",
+      "text": "Sou um estudioso de plantas. Pelas{NEWLINE}minhas pesquisas, o solo da Ilha Seis é{CLEAR}muito especial. Talvez seja o melhor{CLEAR}para o cultivo que já vi.{SCROLL}Mas as pessoas daqui não parecem{NEWLINE}gostar de plantar. É tão frustrante{CLEAR}ver uma terra tão boa parada, sem uso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#1",
+      "source_sha256": "eff3e6623b15383c7f9c84af9e9eafb7920db25e18cfe2aa937b1d11e13ef356",
+      "text": "Siga para o leste para sair da floresta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#2",
+      "source_sha256": "75cb794c17aa7c38ea50e3793b04b4f5d521a0dc3219635dae7ce6e18eb13223",
+      "text": "Você é turista, né? Tem que pagar{NEWLINE}entrada para passar por aqui. $3000{CLEAR}por cabeça. Passe para cá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#3",
+      "source_sha256": "5a3f1646148808cb091bcf27f4e6259ff317a0908a4e260499d3e0290355bc3a",
+      "text": "Pagar e passar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#4",
+      "source_sha256": "fe6bfeeca81432791da99b498b0b5c0b28f4e0eee58efff094ea1e7ce877cff5",
+      "text": "Passar à força",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#5",
+      "source_sha256": "efffa2f31f968be42d3bbc5dceb657b481f1b802c2a4bba68a4901a5ac3eadbf",
+      "text": "Voltar por onde veio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#6",
+      "source_sha256": "ab64437a75a560c652dcd080b5c32701ec6bc1ea3baff791f33519c3bc3ad279",
+      "text": "Tsc. Você está é sem dinheiro, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#7",
+      "source_sha256": "0ba28557d73e716687459c5a103af1164ff5cde2eded094b108a2447bfef4eaa",
+      "text": "São $3000 por cabeça! Aposto que esse{NEWLINE}dinheirinho aí não paga a entrada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#8",
+      "source_sha256": "944891d1fb70e488fc5c262f3ba76b6ca4a666e8d657317c5123b19b29641180",
+      "text": "Muito bem. Pode passar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#9",
+      "source_sha256": "0d1255e69b924ef5651e79c81a740db77a3f0cc1a8f9ee0b485d4d0e0dc673cf",
+      "text": "{VAR:0103:0}: A Ilha Seis deveria ser{NEWLINE}totalmente aberta ao público. Montar um{CLEAR}bloqueio e cobrar entrada aqui não pode{CLEAR}ser permitido, não é? Saia da frente,{CLEAR}por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#10",
+      "source_sha256": "7f12d81f23d5a127406aa2fba86ade4fa69af2d86d7bf66851ee58a0ae2b4005",
+      "text": "{VAR:0103:0}: A Ilha Seis deveria ser{NEWLINE}totalmente aberta ao público. Montar{CLEAR}um bloqueio e cobrar entrada aqui é{CLEAR}contra as regras, não é? Saia da minha{CLEAR}frente agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#11",
+      "source_sha256": "86b2afb4d2b2c025a6e91e96540429955e7c69c7d2f2927e72a13d5f27fdf476",
+      "text": "Não venha me assustar com as regras da{NEWLINE}Liga Pokémon. Nasci aqui, cresci aqui e{CLEAR}quem manda aqui sou eu. Sem dinheiro,{CLEAR}por mim ninguém passa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#12",
+      "source_sha256": "ce7cab5f32a73a7f7f529272b6326584e9fdc878c063658ff6c3585f31080a6c",
+      "text": "{VAR:0103:0}: Se não sair da frente, depois{NEWLINE}não reclame.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#13",
+      "source_sha256": "61ec3a6ec17f2cdcd91cbbfa07cac8a1a4fdf145ec9fdb714bffe00309be908a",
+      "text": "Ha-ha-ha! Você? Não se enxerga, não?{NEWLINE}Pelo visto, vou ter que ensinar{CLEAR}direitinho as regras desta ilha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#14",
+      "source_sha256": "ab9a4451ca660e114353a13d532431aa92178ecec322e437d00a30b1030f924e",
+      "text": "Que força... Aposto que nem a Vó Mae,{NEWLINE}da Ilha Dois, é páreo para você.{SCROLL}Eu me rendo. Não tenho moral para{NEWLINE}cobrar entrada de você. Pode passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#15",
+      "source_sha256": "f8ad763ea8d623d7dc4d27108610cc0843f6a01851ed758812d1dc40e60b92d7",
+      "text": "Você é forte demais. Não precisa de{NEWLINE}ingresso para passar por aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#16",
+      "source_sha256": "14ec0483e29c2a4d4525a013ddffbf2218f35f4f906d1b0c9a4179c8b49e72f0",
+      "text": "Por este caminho só se entra. Se quiser{NEWLINE}sair da floresta, procure outro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#17",
+      "source_sha256": "dbe9027502f6b932883e1f1c582eaedc49c553d382f2ea06a4060854c6d066e2",
+      "text": "{VAR:0103:0} entregou $3000.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#18",
+      "source_sha256": "182efe548b40dfcf54859909a7d595385c0c71e08d2660396e8d03f327d1317b",
+      "text": "Eu já deixei você passar. Ande logo. Não{NEWLINE}atrapalhe os meus negócios.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#19",
+      "source_sha256": "09298ed80581c28898ddb46cf7d26d8364f9006cd30533426325a1849cfc53b3",
+      "text": "Ursaring: Uuuu-sa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#20",
+      "source_sha256": "260545c0f8a39ac4685a61350812467795744c989595a5c02e119ccf5cebbdb0",
+      "text": "Zangoose: Zaaaa-go!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#21",
+      "source_sha256": "ecbe69d7208eb3892a903029befe8a7e4590dab3d6622a5666cc2fa76c38cd7b",
+      "text": "Os turistas de hoje não têm garra{NEWLINE}nenhuma. Nem uma batalha Pokémon{CLEAR}querem. Mas você tem jeito de saber o{CLEAR}que faz. Que tal uma batalha comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#22",
+      "source_sha256": "0d590249baa9a27d9f819a16cd5fa824d4ba71b6595f1aaa6bbb0f6e64985eaf",
+      "text": "Que juventude sem fogo nas veias!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#23",
+      "source_sha256": "5389566f1de6891a7931da84b8f6331a204eac41c7812dcd3002d7aeb6cf493a",
+      "text": "Muito bem! Vamos decidir isto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#24",
+      "source_sha256": "ab695269e10b46e097b6cc73e42a90b0268e2a10da164a1c31118beae1922b81",
+      "text": "Você é forte mesmo. Muito mais que um{NEWLINE}turista comum. Isto é um prêmio que{CLEAR}ganhei do último turista. Como você me{CLEAR}venceu, o prêmio é seu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#25",
+      "source_sha256": "731af19e2701361616331bae64a3cb890689259e13b42a844733b4aff2ada6cf",
+      "text": "Se todo turista lutasse com a{NEWLINE}sua coragem, isto aqui seria bem{CLEAR}mais divertido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#26",
+      "source_sha256": "b6b147e1f3e69cdd9d2edcfcdea315cfb7264af6facd816a57c3b40819fab486",
+      "text": "Assim que entrei na floresta, um{NEWLINE}grandalhão me parou e insistiu em uma{CLEAR}batalha Pokémon. Quando perdi, ele{CLEAR}tomou à força a minha boneca preferida{CLEAR}e disse que era o “prêmio” dele.{SCROLL}Quero pedir a boneca de volta, mas,{NEWLINE}só de ver aquela cara de bruto,{CLEAR}minhas pernas tremem. Tenho medo de{CLEAR}chegar perto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#27",
+      "source_sha256": "f30b9ebf7e2af93ee3192b1c166535735ca3e7fcea457651d16ef0b297d7e412",
+      "text": "Devolver a boneca para ela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#28",
+      "source_sha256": "a8bbaea9dedaeaa10aa7967c49e1f42224efa37494ec2f9e4abee3b62991aedc",
+      "text": "Hã? Você recuperou a minha boneca? Que{NEWLINE}maravilha! Muito, muito obrigada! Nunca{CLEAR}pensei que fosse vê-la de novo.{SCROLL}Achei este item no caminho para cá.{NEWLINE}Fique com ele como agradecimento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#29",
+      "source_sha256": "aaec79217f5a368b3d32f6fa494fc56c864b057e906a9240a96a1a24f426ef33",
+      "text": "As pessoas daqui não escutam ninguém.{NEWLINE}Agarram você e obrigam a fazer tudo{CLEAR}pelas regras delas. Que selvageria.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#30",
+      "source_sha256": "60fae60fd019500d33181db201452665964fae43032fa5d3847d60fe5f537b5c",
+      "text": "O Deus Meowth da Sorte diz que devemos{NEWLINE}receber com um sorriso quem vem de{CLEAR}toda parte. Não é bem a tradição da{CLEAR}ilha, mas, se foi ele quem mandou, não{CLEAR}tem como dar errado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#31",
+      "source_sha256": "d894c867442cd9d62c6409672c7e01e754fba6c212a7d1f1c407383f6f277abf",
+      "text": "Nos últimos tempos, os moradores{NEWLINE}mudaram muito com os turistas. Estão{CLEAR}bem mais educados do que antes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#32",
+      "source_sha256": "a039f725414eebff694e028288bd933ada85af28b62ab2d79b55a7ae207c2c24",
+      "text": "Apareceu na ilha um tal de Deus Meowth{NEWLINE}da Sorte. Além de falar como gente, ele{CLEAR}se importa muito com o plantio na ilha.{CLEAR}Trabalhando com ele, meus longos anos{CLEAR}de pesquisa sobre o solo da Ilha Seis{CLEAR}finalmente serviram para algo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#33",
+      "source_sha256": "546e9112528dd46b64e4f81d44384fc4ebb573cc68b1b975fe472d250e2950a8",
+      "text": "Devolver",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#34",
+      "source_sha256": "6b7589029582f8f7018b5d6c705225ec128ead23e65869fc315cda6bde27843d",
+      "text": "Deixar para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#35",
+      "source_sha256": "b9cd84353ffe4901d4ca88c9cf64543618fe05264c7ac9436a9a3529654a0bb7",
+      "text": "Soube que o povo da Ilha Seis é muito{NEWLINE}bom em batalhas Pokémon, então vim{CLEAR}treinar aqui. Quer fazer uma batalha de{CLEAR}treino comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#36",
+      "source_sha256": "bd7655668b3550bf4198fa015c4c82893486d4aabb783286674ec744a5b7e570",
+      "text": "Você é melhor em batalha individual ou{NEWLINE}em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#37",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#38",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#39",
+      "source_sha256": "f79c1f362aa510e12e3d8703eb3d836dd99e836287f409adaa0a8433c546e7f4",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#40",
+      "source_sha256": "29f858ca6e3bc0704f1290aec3b8dd605abe2407e7c23847abf82034ff14f721",
+      "text": "He-he, vou mostrar batalhas Pokémon{NEWLINE}que parecem mágica!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#41",
+      "source_sha256": "7e6cb9c5c1b4d8237d343914dcbb725076de4b43dbf7a4b19769699ba073f95e",
+      "text": "Uau, você é incrível. Acho que lutar com{NEWLINE}você me faz melhorar muito mais rápido{CLEAR}do que treinar por minha conta. Se tiver{CLEAR}tempo, venha lutar comigo de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#42",
+      "source_sha256": "c54b84d2f2cad23b23659af55d3a9e387d9dde358a5b629ed4298661bf1f7b2f",
+      "text": "Para uma Batalha em Dupla é preciso ter{NEWLINE}pelo menos dois Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#43",
+      "source_sha256": "dec54734eb677da2dc9c82e6b75a42999d335441a30bb36ff007cee402782adc",
+      "text": "Flygon: Flyyy-gon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#44",
+      "source_sha256": "cde489c0db4a882944862ea771f4773bfef3b1b9ad8218702ff718f003eaace2",
+      "text": "Dizem que, se você jogar uma Moeda{NEWLINE}Amuleto neste lago, seu desejo se{CLEAR}realiza. Se tiver uma, que tal me dar?{CLEAR}Tenho tantos desejos para realizar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#45",
+      "source_sha256": "b7ebb9b233b8764a09e5c0f4ea0bba5f44debaf0b36a901d94fc6d8e95ce98a8",
+      "text": "Dar a Moeda Amuleto a ela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#46",
+      "source_sha256": "09ff32bbdecd779618faef01fe8c22f5d74667dccd2345dba1f860d81dd9a8c9",
+      "text": "Oh? Vai mesmo me dar a sua Moeda{NEWLINE}Amuleto? Obrigada! Você tem um coração{CLEAR}tão bom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#47",
+      "source_sha256": "7e07f9e2f6e884ae5ac71ff72daa913d3481cc1ea0e0e5af9db3613df9b4ef78",
+      "text": "Ó Deus Meowth da Sorte, desça até a{NEWLINE}Ilha Seis e nos traga beleza e riqueza!{CLEAR}Por favor, mande muito, muito dinheiro{CLEAR}para nós!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#48",
+      "source_sha256": "b35eebfce211c301e584a37df0fea8837ba9e7c3a5b853f8a66f5a5088a023db",
+      "text": "Jogou...{SCROLL}Ploc!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#49",
+      "source_sha256": "b9c2ba918bd2d7e61d4fa78670abf6ad2db53ad1a911f065f4d9f625b2a93c59",
+      "text": "Tomara que esta moeda realize o{NEWLINE}meu desejo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#50",
+      "source_sha256": "0989d9b40d5f2a806ceef2482ebf8c8631980fbedd9fdb8f3cd632ebf632f18a",
+      "text": "Obrigada por me dar uma moeda para{NEWLINE}fazer meu pedido. Conte o seu desejo{CLEAR}também. Já que estou aqui, posso rezar{CLEAR}por você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#51",
+      "source_sha256": "0040325de6832c9d2b9d3cd0b1804118fae8131979b8b210202634e49e60cf29",
+      "text": "Quero ficar rico da noite pro dia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#52",
+      "source_sha256": "30b52e072329684367c5867d84f11c5c9fc86d6d96f0927d9fd41a41f6d3c0ca",
+      "text": "Quero ter mais charme",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#53",
+      "source_sha256": "82f30e6025901559927acf466e598c10e1b4d3ce07e738901cb3912f5c93c8fb",
+      "text": "Quero ficar mais forte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#54",
+      "source_sha256": "29c1bb45de7de3105187ed870151e5c36a3fd3a437e1ad44e15882a2033eb121",
+      "text": "Não tenho nenhum desejo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#55",
+      "source_sha256": "aafb3787981a7f42ee48f1659e6474be44b775c2c147992a0159b9d9b6dd2c44",
+      "text": "Nenhum desejo? Puxa, nunca pensei que{NEWLINE}existisse gente assim no mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#56",
+      "source_sha256": "aa9290ad61d8f3613f1795df731fb0eec5a79df626a422ec12fb876695c53cea",
+      "text": "He-he, mas é claro. Ficar rico é o sonho{NEWLINE}de todo mundo. Pode deixar, vou rezar{CLEAR}por você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#57",
+      "source_sha256": "b1262a5d3d606cd8ae8c1d732bba29898467d89a31a8ab55efad38eb4051d159",
+      "text": "Quem diria, com essa cara quietinha...{NEWLINE}Vou pedir ao Deus Meowth da Sorte que{CLEAR}mande muita sorte no amor para você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#58",
+      "source_sha256": "eaa48876a53b138be5a61368426182bf97cbc89b36dce58277635e34564e730b",
+      "text": "Você já me parece forte o bastante...{NEWLINE}Mas tudo bem, vou rezar por você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#59",
+      "source_sha256": "d2af7d6cd502341c6ba72637fc02aeb2f759c833027466063f03508684e0c8a4",
+      "text": "A mim só cabe rezar e fazer pedidos. O{NEWLINE}resto é com o Deus Meowth da Sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#60",
+      "source_sha256": "04834053194ae2b47c727f1774a27c2cbc6d16502f21d47cd0ee7bd4eee904a3",
+      "text": "Meu desejo se realizou! O Deus Meowth{NEWLINE}da Sorte desceu até a Ilha Seis! É tudo{CLEAR}graças a mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#61",
+      "source_sha256": "9e60ee3f481977a31f8a94c3b747d71146c0dcc84a7853cc553bcbc8ff953172",
+      "text": "Shiftry: Shiii-ry!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#62",
+      "source_sha256": "5dbdf24c75730cba66fc0c2341afea32e508cce4f601dd29e71fbf04d45ac80c",
+      "text": "Na base da estátua está escrito: Este é{NEWLINE}o Deus Persian da Sorte, um deus ainda{CLEAR}mais divino que o Deus Meowth da Sorte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#63",
+      "source_sha256": "daa8c7964bd6dd108f72774961b7bb4331d0e9c83a16b6c673fa41250c842dc2",
+      "text": "Logo adiante fica a famosa atração{NEWLINE}da Ilha Seis: a estátua que traz boa{CLEAR}sorte. São $500 por visita. Quer ir{CLEAR}lá ver?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#64",
+      "source_sha256": "1d8825912d0439812172166b7c32a70adafe1871fb966086847ad1bd5e3e785d",
+      "text": "Que engraçado. Sem um tostão e ainda{NEWLINE}quer viajar como todo mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#65",
+      "source_sha256": "f7eb574a06332cbdf77150827c179f9cb6ada012e5e5e6e446975b03a26d8c57",
+      "text": "São $500 por visita. O seu dinheiro{NEWLINE}não dá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#66",
+      "source_sha256": "5014ccde05ae10fab8e23de539dc87e501d3e7232b74edf48eb1327403baf76b",
+      "text": "O deus dos desejos da Ilha Seis{NEWLINE}nunca falha. Esses $500 foram muito{CLEAR}bem gastos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#67",
+      "source_sha256": "7b5d61ec419cab8fdfc8d6cca49f2bc65e4a8ca3f6a1db920a40e6152e4996e5",
+      "text": "Deu um trabalhão conseguir esta{NEWLINE}estátua de Persian no continente. Seria{CLEAR}uma pena vê-la destruída. Quando o{CLEAR}Deus Meowth evoluir para Deus Persian,{CLEAR}ela vai ser útil de novo, não vai?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#68",
+      "source_sha256": "eb4bca590dd6234838f165165d57de294a7b00b173c2d304e88c2399ca0b4b18",
+      "text": "Hã? Você é um Hypno? Só vi o Drowzee na{NEWLINE}Pokédex. É a primeira vez que vejo um{CLEAR}Hypno de verdade! Quer brincar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#69",
+      "source_sha256": "5d79ce70221904659c94fd18a207ae86f1412c1149e133b523eeeefcf54a65d1",
+      "text": "Hypno: Hyyyy-no!{SCROLL}Hypno parece desconfiado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#70",
+      "source_sha256": "cc47aecc3adf5b9d028b9129834941f2149f08f16505e8c7ce1b38ad0ee3181f",
+      "text": "Hypno: Hyyyy-no!{SCROLL}Hypno balançou o aro na mão e começou a{NEWLINE}usar Hipnose!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#71",
+      "source_sha256": "1dde7cc3aba2fc9d824892ad14f487c4584da48fae1813f2e13d4f9f180e5252",
+      "text": "Humm... Que sono...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#72",
+      "source_sha256": "10e1c1cab4475b23efe321701a9044100cd8dd1413d4b4bc00fd474389f45477",
+      "text": "{VAR:0103:0}: Hypno! Não machuque{NEWLINE}essa criança!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#73",
+      "source_sha256": "2a8ba5b72bd9d5f78df3b7a0ea53cceb18a42dae5fe358d22a197b522ef11234",
+      "text": "Ah... Minha cabeça estava girando agora{NEWLINE}há pouco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#74",
+      "source_sha256": "9f4a28fb6f05073f053093a4f96275443e89644704471ff97b7c404a1c64aa2b",
+      "text": "Oi, moço. Lembro que eu estava{NEWLINE}brincando com o Hypno. Por que você{CLEAR}apareceu aqui de repente? O Hypno se{CLEAR}transformou em você? Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#75",
+      "source_sha256": "646597a035dadc63b9ffb220fcbb09c21e05b88af712dfd79815bc64c750ae6c",
+      "text": "Oi, moça. Lembro que eu estava{NEWLINE}brincando com o Hypno. Por que você{CLEAR}apareceu aqui de repente? O Hypno se{CLEAR}transformou em você? Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#76",
+      "source_sha256": "06fc97134a00d4fb3aacdd935b06e80e9217229b166dcba1bbdba5db33a452ec",
+      "text": "{VAR:0103:0}: Eu só estava passando, vi o{NEWLINE}Hypno tentando usar Hipnose em você e{CLEAR}corri para impedir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#77",
+      "source_sha256": "5f709f8ccf11d6c224fa5087f8a10d584618762b77085a7ed64ff208cc7b463f",
+      "text": "Ah, então foi isso. Obrigada, moço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#78",
+      "source_sha256": "3edcbb6bbf2996e0aba04b8eadf1e61004275fe710cdd984da1feb06f2943e7d",
+      "text": "Ah, então foi isso. Obrigada, moça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#79",
+      "source_sha256": "340dd9f462c89e1f5b56cf46c8414b6d5c1dba7dc64a52e7a28155dc6388798c",
+      "text": "{VAR:0103:0}: Na Ilha Três, um senhor me{NEWLINE}pediu para achar a filha dele, que se{CLEAR}perdeu. Você está vestida do jeitinho{CLEAR}que ele descreveu. Você foi à Ilha Três{CLEAR}com o seu pai e depois veio parar aqui{CLEAR}por conta própria?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#80",
+      "source_sha256": "24144843ebc8862753c6a544d342da16f311324c68c3a148d7409c8fe4988c32",
+      "text": "Hi-hi, foi isso mesmo. Vi umas pessoas de{NEWLINE}uma agência de viagens vindo para a Ilha{CLEAR}Seis e vim junto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#81",
+      "source_sha256": "23080e0d726c7519f5c48192a0045dfe3c8a75cea00284c93e82b2761e9d341d",
+      "text": "{VAR:0103:0}: Então volte comigo para a Ilha{NEWLINE}Três agora. Seu pai está muito{CLEAR}preocupado porque não encontra você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#82",
+      "source_sha256": "d647cd0167487b15690272c0e750f23113bdaf8c887cc43cb6e61f9907c6d06f",
+      "text": "Deixei o papai preocupado? Humm...{NEWLINE}Desculpa. Me leva de volta para a Ilha{CLEAR}Três, moço. Quero ver o papai.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#83",
+      "source_sha256": "273d918ebc89f0898d4ccf93fac9137ff6dcdb18c7308109cc25261c955b2060",
+      "text": "Deixei o papai preocupado? Humm...{NEWLINE}Desculpa. Me leva de volta para a Ilha{CLEAR}Três, moça. Quero ver o papai.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#84",
+      "source_sha256": "3c8d375177c34825a39eb1e8dde419832632342418043826535e0b404ac92027",
+      "text": "{VAR:0103:0}: Está bem, vamos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#85",
+      "source_sha256": "3b935b06a88d3f1db3737341b8647ef009c97b8cf35c6e773246faed6424a0c7",
+      "text": "Não acredito que minha filha foi parar na{NEWLINE}Ilha Seis. Você foi tão longe para{CLEAR}trazê-la de volta. Deve ter sido uma{CLEAR}viagem difícil. Não tenho muito com que{CLEAR}agradecer, mas aceite esta Flauta{CLEAR}Vermelha, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#86",
+      "source_sha256": "d0c3eb84d935288d419bfcbff170c9c48ee50d5b5f7bb0ddb8a5f09e5c1253ec",
+      "text": "Você me mostrou como o povo das Ilhas{NEWLINE}de Alto Mare é caloroso e prestativo.{CLEAR}Que bom que vim passar as férias aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#87",
+      "source_sha256": "04f4b8620567182d44d0295f3f6633254e7dd2a1a0e56248b81f0d6405e465f9",
+      "text": "Hypno: Hyyyy-no!{SCROLL}Hypno atacou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#88",
+      "source_sha256": "46df283da1a8c5cdea5cf8a4e00c1f0e3bb23a0e03ac74a43a59dffa3d4cace6",
+      "text": "Valor: 13",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0084#89",
+      "source_sha256": "c5b8b0cd705055b35fb675f744c741fab6d0bf957e8ef43c3838b22d445496fd",
+      "text": "Por ordem do Deus Meowth da Sorte,{NEWLINE}todos os turistas da Ilha Seis podem{CLEAR}passar por aqui livremente. Vá em{CLEAR}frente, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

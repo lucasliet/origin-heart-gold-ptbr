@@ -92,9 +92,9 @@ test('Water Veil and Bounce conflicts remain separate from author claims and con
 });
 
 test('unknown tutor costs never become free',()=>{
- assert.equal(formatTutorCost(null),'Cost unknown');
- assert.equal(formatTutorCost(undefined),'Cost unknown');
- assert.equal(formatTutorCost([]),'Free');
+ assert.equal(formatTutorCost(null),'Custo desconhecido');
+ assert.equal(formatTutorCost(undefined),'Custo desconhecido');
+ assert.equal(formatTutorCost([]),'Grátis');
  assert.equal(formatTutorCost(['Moon Ball ×1']),'Moon Ball ×1');
 });
 

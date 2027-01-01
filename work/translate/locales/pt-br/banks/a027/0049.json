@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 49,
+  "source_bank_sha256": "a5ff98ec9f208570529b55fcf57a09eb8a7950c8cca16ab5362ba29715352e5f",
+  "strings": [
+    {
+      "ref": "a027/0049#0",
+      "source_sha256": "45ff8ea50d58b55f02e104b1a1cba027ab77f39a663deb6dffc14db9135dafbf",
+      "text": "Clefairy: Pi, pi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0049#1",
+      "source_sha256": "f8659fd78a97ed99b6d6af51011e15aba45a781120e118b8d3d24887af022345",
+      "text": "Esta é a Praça do Monte Moon.{SCROLL}Não jogue lixo no chão, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0049#2",
+      "source_sha256": "388b5cbda10297d6e28bf63dad444411e73ce3f1f54e7423407b86c832a75120",
+      "text": "{VAR:0103:0} encontrou {VAR:0108:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0049#3",
+      "source_sha256": "aa724e0b6fb1669d9baf695b5862e549eef6625b9ec2dfcec5853cc91d4325f5",
+      "text": "{VAR:0103:0} guardou no bolso{NEWLINE}{VAR:FF00:2}{VAR:011F:2}{VAR:FF00:0}: {VAR:0108:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0049#4",
+      "source_sha256": "cc625b69ebe845e24a74c26c49e56005408de9e3885b917e84e8f755d9746dce",
+      "text": "Você obteve: {VAR:0108:0}!{SCROLL}Que pena! A Mochila está cheia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0049#5",
+      "source_sha256": "287aa5808f82b362d1772ff30727904cbc64f22101be8ec58ea040681daffc77",
+      "text": "Fechado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

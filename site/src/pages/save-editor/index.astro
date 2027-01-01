@@ -12,27 +12,27 @@ import { organization, website } from '../../routeData';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const prodBase = PREVIEW ? base.replace(/preview\/$/, '') : base;
 const abs = (path: string) => new URL(path, SITE_URL).href;
-const title = composeTitle('Save editor');
-const description = 'Edit your Origin HeartGold v4.0.3 (English) save in your browser: party, PC boxes, trainer and bag. Nothing is uploaded; export an edited copy and keep your original.';
+const title = composeTitle('Editor de save');
+const description = 'Edite seu save de Origin HeartGold v4.0.3 direto no navegador: equipe, caixas do PC, treinador e mochila. Nada é enviado; exporte uma cópia editada e guarde a original.';
 const canonical = abs(`${prodBase}save-editor/`);
 const image = abs(`${prodBase}${SOCIAL_IMAGE.path}`);
 const escapeAttr = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const jsonLd = JSON.stringify({
 	'@context': 'https://schema.org',
 	'@graph': [organization, website, {
-		'@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: 'Save editor', description, inLanguage: 'en',
+		'@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: 'Editor de save', description, inLanguage: 'pt-BR',
 		isPartOf: { '@id': `${abs(prodBase)}#website` }, publisher: { '@id': `${abs(prodBase)}#organization` },
 		breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
-			{ '@type': 'ListItem', position: 1, name: 'Home', item: abs(prodBase) },
-			{ '@type': 'ListItem', position: 2, name: 'Save editor', item: canonical },
+			{ '@type': 'ListItem', position: 1, name: 'Início', item: abs(prodBase) },
+			{ '@type': 'ListItem', position: 2, name: 'Editor de save', item: canonical },
 		] },
 	}],
 }).replace(/</g, '\\u003c');
 const meta = [
 	`<link rel="canonical" href="${canonical}">`,
-	`<meta property="og:title" content="Save editor">`,
+	`<meta property="og:title" content="Editor de save">`,
 	`<meta property="og:description" content="${escapeAttr(description)}">`,
-	`<meta property="og:type" content="website">`, `<meta property="og:locale" content="en_US">`,
+	`<meta property="og:type" content="website">`, `<meta property="og:locale" content="pt_BR">`,
 	`<meta property="og:site_name" content="${escapeAttr(SITE_NAME)}">`, `<meta property="og:url" content="${canonical}">`,
 	`<meta property="og:image" content="${image}">`, `<meta property="og:image:width" content="${SOCIAL_IMAGE.width}">`,
 	`<meta property="og:image:height" content="${SOCIAL_IMAGE.height}">`, `<meta property="og:image:alt" content="${escapeAttr(SOCIAL_IMAGE.alt)}">`,
@@ -59,24 +59,24 @@ const brand = shell.match(/<div class="brand">[\s\S]*?<\/div>/)?.[0];
 const drop = shell.match(/<p class="drop-sub">[\s\S]*?<\/p>/)?.[0];
 const body = shell.match(/<body>([\s\S]*?)<\/body>/)?.[1]
 	.replace(/<script[^>]*>[\s\S]*?<\/script>/g, '')
-	.replace(brand ?? '\0', `<div class="brand"><a class="site-brand" href="${base}" aria-label="Origin HeartGold English home">ORIGIN <strong>HEARTGOLD</strong></a><h1 class="brand-title">Save editor</h1></div>`)
-	.replace(drop ?? '\0', `${drop}<p class="drop-note">Keep a copy of your original save, and load the edited one only after you have checked it. Questions? See the <a href="${base}faq/">FAQ</a>.</p>`)
-	.replace('<div class="bar-actions">', `<div class="bar-actions"><a class="btn ghost guide-link" href="${base}">Guide</a>`)
+	.replace(brand ?? '\0', `<div class="brand"><a class="site-brand" href="${base}" aria-label="Início de Origin HeartGold PT-BR">ORIGIN <strong>HEARTGOLD</strong></a><h1 class="brand-title">Editor de save</h1></div>`)
+	.replace(drop ?? '\0', `${drop}<p class="drop-note">Guarde uma cópia do seu save original e carregue o editado apenas depois de conferir. Dúvidas? Veja as <a href="${base}faq/">Perguntas frequentes</a>.</p>`)
+	.replace('<div class="bar-actions">', `<div class="bar-actions"><a class="btn ghost guide-link" href="${base}">Guia</a>`)
 	// The dock's Undo gives way to Import (the app's own [data-open-file] handler opens the file picker); the Undo
 	// button stays in the markup, hidden, because the app writes its disabled state.
-	.replace('<button type="button" id="dock-undo"', `<button type="button" class="dock-import" data-open-file aria-controls="file-input"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4m0 0 4 4m-4-4-4 4M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg><span>Import</span></button><button type="button" id="dock-undo"`)
+	.replace('<button type="button" id="dock-undo"', `<button type="button" class="dock-import" data-open-file aria-controls="file-input"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4m0 0 4 4m-4-4-4 4M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg><span>Importar</span></button><button type="button" id="dock-undo"`)
 	// On a phone the site's menu button sits at the end of the bar (site/public/ohg.js opens the menu sheet).
 	.replace(/<\/div>\s*<\/header>/, `<button type="button" class="primary-menu-button ohg-editor-menu" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div></header>`);
 if (!head || !body || !brand || !drop) throw new Error('Save editor HTML must contain head, body, the brand and the drop zone.');
 ---
 <!doctype html>
-<html lang="en" data-theme-key="starlight-theme">
+<html lang="pt-BR" data-theme-key="starlight-theme">
 	<head><Fragment set:html={head} /></head>
 	<body>
 		<Fragment set:html={body} />
 		<footer class="site-footer">
-			<p>Part of the <a href={base}>Origin HeartGold English</a> site · <a href={`${base}faq/`}>FAQ</a> · <a href={`${REPO_URL}/issues/new?template=guide-problem.yml&page=${encodeURIComponent(`${base}save-editor/`)}&title=${encodeURIComponent('[Save editor] ')}`} rel="noopener">Report a problem</a></p>
-			<p>A free, non-commercial fan project. Not affiliated with or endorsed by Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company.</p>
+			<p>Parte do site <a href={base}>Origin HeartGold PT-BR</a> · <a href={`${base}faq/`}>Perguntas frequentes</a> · <a href={`${REPO_URL}/issues/new?template=guide-problem.yml&page=${encodeURIComponent(`${base}save-editor/`)}&title=${encodeURIComponent('[Editor de save] ')}`} rel="noopener">Reportar um problema</a></p>
+			<p>Projeto gratuito e não comercial feito por fãs. Sem vínculo ou endosso da Nintendo, Creatures Inc., GAME FREAK inc. ou The Pokémon Company.</p>
 		</footer>
 		<script>
 			import '../../../../work/save-editor/src/ui/app.ts';

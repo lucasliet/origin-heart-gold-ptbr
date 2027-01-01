@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 330,
+  "source_bank_sha256": "54c8ea46a503978b507c2d348f7f290f0f19b86dbb1088ab55131f037344695a",
+  "strings": [
+    {
+      "ref": "a027/0330#0",
+      "source_sha256": "6c6d5410c1377daba9f6a971634cb0642aba546d0ea9eaab852a6e77bed5be81",
+      "text": "Sou um guarda dedicado. Por mim, nenhum{NEWLINE}suspeito passa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0330#1",
+      "source_sha256": "a23ecb734a00a8c5308c696f6724a439ac403996b038eab3f1f656b2ce8daed5",
+      "text": "Desculpe! A Cidade de Saffron está{NEWLINE}fechada para todo mundo.{SCROLL}Não sei das outras entradas, mas,{NEWLINE}enquanto a interdição durar, por aqui{CLEAR}ninguém passa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

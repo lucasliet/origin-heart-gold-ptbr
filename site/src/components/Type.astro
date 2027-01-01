@@ -1,4 +1,5 @@
 ---
+import { typeLabel } from '../lib/data';
 const { type } = Astro.props as { type: string };
 ---
-<span class={`type type-${type.toLowerCase()}`}>{type}</span>
+<span class={`type type-${type.toLowerCase()}`}>{typeLabel(type)}</span>

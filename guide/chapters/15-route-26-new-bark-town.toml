@@ -1,45 +1,45 @@
 id = "ch15-route-26-new-bark-town"
 order = 15
-title = "Chapter 15: Into Johto: Route 26, Route 27 and New Bark Town"
-summary = "Walk south from the Indigo Plateau gate to Route 27 and New Bark Town and deliver Prof. Oak's Pokédexes to Prof. Elm."
+title = "Capítulo 15: Rumo a Johto: Rota 26, Rota 27 e New Bark Town"
+summary = "Caminhe para o sul do portão do Indigo Plateau até a Rota 27 e New Bark Town e entregue as Pokédexes do Prof. Oak ao Prof. Elm."
 kind = "story"
-hidden_items = ["Route 26", "Route 27", "New Bark Town"]
+hidden_items = ["Rota 26", "Rota 27", "New Bark Town"]
 intro = """
-Johto begins. The guard at the north end of Route 26 no longer turns you back, and the road leads south and then east to New Bark Town, where Prof. Elm waits for the Pokédexes you carry.
+Johto começa. O guarda na ponta norte da Rota 26 não manda mais você voltar, e a estrada segue para o sul e depois para leste até New Bark Town, onde o Prof. Elm espera pelas Pokédexes que você carrega.
 
-**Main quest in this chapter:** follow Route 26 and Route 27 to New Bark Town and give the Pokédexes to Prof. Elm in his lab. Gold, the boy who is just setting out, challenges you to a race for the eight Johto Badges.
+**Missão principal neste capítulo:** siga pela Rota 26 e pela Rota 27 até New Bark Town e entregue as Pokédexes ao Prof. Elm no laboratório dele. Gold, o garoto que está começando a jornada, desafia você para uma corrida pelas oito Insígnias de Johto.
 
-**Before you go further:** Johto has its own Badge order (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier, Rising). Your eight Kanto Badges are enough for Surf, Cut, Strength, Fly, Whirlpool and Waterfall; Rock Climb needs the Rising Badge.
+**Antes de seguir adiante:** Johto tem sua própria ordem de Insígnias (Zéfiro, Colmeia, Planície, Névoa, Tempestade, Mineral, Geleira, Ascendente). Suas oito Insígnias de Kanto bastam para Surf, Cut, Strength, Fly, Whirlpool e Waterfall; Rock Climb exige a Insígnia Ascendente.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Route 26.** Walk out of the reception gate to the south. The guard at the north end of Route 26 ("Up ahead is the Johto region...") only stops you until Oak's errand has started. Two houses stand by the road: the **weekday siblings' house** (the item quiz) with a man and his Phanpy a little way south-east of its door, and the house at the **north end** of the route (the old man who sells rest).
+**Rota 26.** Saia do portão de recepção para o sul. O guarda na ponta norte da Rota 26 ("Adiante fica a região de Johto...") só barra você até o recado do Oak ter começado. Duas casas ficam junto à estrada: a **casa dos irmãos dos dias da semana** (o quiz de itens) com um homem e seu Phanpy um pouco a sudeste da porta, e a casa na **ponta norte** da rota (o senhor que vende descanso).
 """
 unlocks = ["q-0187", "q-0188", "q-0189"]
-evidence = "script file 218 (Route 26: coord script 5 at the north end needs var 0x408b = 1, Oak sets 2 @3591 in file 738); guide/07 q-0187, q-0188, q-0189 (files 218 script 7, 220 script 2, 219)."
+evidence = "arquivo de script 218 (Rota 26: script de coord 5 na ponta norte exige var 0x408b = 1, Oak define 2 @3591 no arquivo 738); guide/07 q-0187, q-0188, q-0189 (arquivos 218 script 7, 220 script 2, 219)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Route 27 and Tohjo Falls.** On Route 27 a short scene plays: a Mew nuzzles you, Goh barges in and fights you for it, and Eusine realises that the "Suicune" he was chasing was not the real one. Near the west end, the **guard post** just south of the two Tohjo Falls entrances registers you as the Champion; the guard there has a letter for a girl in Ecruteak. A **musician** stands about 40 steps east of the guard post. With the Earth Badge (Waterfall) and Surf you can also reach the **hidden room in Tohjo Falls**, where a Black Belt waits for a battle.
+**Rota 27 e Tohjo Falls.** Na Rota 27 uma cena curta acontece: um Mew se esfrega em você, Goh se intromete e batalha com você por ele, e Eusine percebe que o "Suicune" que estava perseguindo não era o verdadeiro. Perto da ponta oeste, o **posto de guarda** logo ao sul das duas entradas de Tohjo Falls registra você como Campeão; o guarda lá tem uma carta para uma garota em Ecruteak. Um **músico** fica cerca de 40 passos a leste do posto de guarda. Com a Insígnia da Terra (Waterfall) e Surf você também pode alcançar a **sala escondida em Tohjo Falls**, onde um Black Belt espera por uma batalha.
 """
 unlocks = ["q-0185", "q-0186", "q-0190"]
-evidence = "script file 221 (Route 27: coord script 2 at var 0x408b = 2, Mew/Goh/Eusine scene @1951-@2337, SetVar 0x408b = 3 @2337; guard registration @1564-@1630, musician script 7); file 114 (Tohjo Falls hidden room, script 5); file 146 L2402 (Waterfall needs CheckBadge 7 = Earth Badge)."
+evidence = "arquivo de script 221 (Rota 27: script de coord 2 em var 0x408b = 2, cena de Mew/Goh/Eusine @1951-@2337, SetVar 0x408b = 3 @2337; registro do guarda @1564-@1630, músico script 7); arquivo 114 (sala escondida de Tohjo Falls, script 5); arquivo 146 L2402 (Waterfall exige CheckBadge 7 = Insígnia da Terra)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**New Bark Town and Prof. Elm.** At the east end of Route 27 you reach New Bark Town. Gold is about to set out with his Cyndaquil. Go into **Prof. Elm's lab** and hand over the Pokédex: Elm is amazed that the Champion delivered it in person, gives Gold his Pokédex (the other two are kept for promising new Trainers), registers his phone number in your Pokégear and thanks you with a gift. Gold challenges you to see who collects all eight Johto Badges first.
+**New Bark Town e o Prof. Elm.** Na ponta leste da Rota 27 você chega a New Bark Town. Gold está prestes a partir com seu Cyndaquil. Entre no **laboratório do Prof. Elm** e entregue a Pokédex: Elm fica impressionado que o próprio Campeão a trouxe pessoalmente, entrega a Gold a Pokédex dele (as outras duas são guardadas para novos Treinadores promissores), registra o telefone dele na sua Pokégear e agradece com um presente. Gold desafia você para ver quem reúne todas as oito Insígnias de Johto primeiro.
 
-In the **New Bark Town Guesthouse**, a woman with a Luxray asks a three-question quiz about the Pokémon next to her.
+Na **Casa de Hóspedes de New Bark**, uma mulher com um Luxray faz um quiz de três perguntas sobre o Pokémon ao lado dela.
 """
 unlocks = ["q-0180"]
-evidence = "script files 839 (New Bark: coord scripts on var 0x408b = 3 and 4, SetVar 0x408b = 4 @273) and 840 (Elm's lab: script 18 @2002-@3391 delivers the Pokedex, Gold's race challenge @2222-@2273, phone number @2575, gift item 426 @2633, SetVar 0x408b = 5 @3391); guide/07 q-0180 (file 841 script 12)."
+evidence = "arquivos de script 839 (New Bark: scripts de coord em var 0x408b = 3 e 4, SetVar 0x408b = 4 @273) e 840 (laboratório do Elm: script 18 @2002-@3391 entrega a Pokédex, desafio da corrida de Gold @2222-@2273, número de telefone @2575, item de presente 426 @2633, SetVar 0x408b = 5 @3391); guide/07 q-0180 (arquivo 841 script 12)."
 
 [[quests]]
 id = "q-0187"
@@ -53,15 +53,15 @@ id = "q-0189"
 [[quests]]
 id = "q-0185"
 missable = true
-available_note = "Get the letter now and give it to Momo in Ecruteak before you win the Mineral Badge in Olivine City."
+available_note = "Pegue a carta agora e entregue a Momo em Ecruteak antes de conquistar a Insígnia Mineral em Olivine City."
 
 [[quests]]
 id = "q-0186"
 
 [[quests]]
 id = "q-0190"
-available_note = "Needs Surf and the Earth Badge (Waterfall)."
-level_note = "The Black Belt's team is Lv. 81-82."
+available_note = "Exige Surf e a Insígnia da Terra (Waterfall)."
+level_note = "O time do Black Belt está no Nv. 81-82."
 
 [[quests]]
 id = "q-0180"

@@ -7,24 +7,24 @@ const changed = speciesChanges.filter((c) => c.statsChanged);
 const shown = changed.filter((c) => c.availability === 'documented');
 const other = changed.filter((c) => c.availability !== 'documented');
 const groups = grouped(shown);
-const title = (name: string) => name === 'Official forms' || name === 'Custom forms' ? name : `${name} Pokémon`;
-const headings = [...groups.map((g) => ({ depth: 2, slug: slugOf(g.name), text: title(g.name) })), ...(other.length ? [{ depth: 2, slug: 'not-obtainable', text: 'Not obtainable in normal play' }] : [])];
+const title = (name: string) => name === 'Official forms' ? 'Formas oficiais' : name === 'Custom forms' ? 'Formas exclusivas' : `Pokémon de ${name}`;
+const headings = [...groups.map((g) => ({ depth: 2, slug: slugOf(g.name), text: title(g.name) })), ...(other.length ? [{ depth: 2, slug: 'not-obtainable', text: 'Indisponíveis no jogo normal' }] : [])];
 ---
-<StarlightPage frontmatter={{ title: 'Base stat changes', description: 'Every Pokémon and form whose base stats in Origin HeartGold differ from the official games.' }} headings={headings}>
-<p>Origin HeartGold changes the base stats of many Pokémon: some get a higher base stat total (BST), others keep the total but move points between stats. The tables list the {shown.length} species and forms you can get in the game whose base stats differ from the official games. This is how the original Chinese hack works; the English patch changes none of it.</p>
-<p>“Official” is the species’ latest official base stats, so changes made in later official games (for example Pikachu’s higher Defense) don’t count as Origin HeartGold changes. The <a href={url('/pokemon/')}>Pokémon pages</a> always show the stats you will actually meet. See also <a href={url('/type-changes/')}>Type changes</a>.</p>
+<StarlightPage frontmatter={{ title: 'Mudanças de atributos base', description: 'Todos os Pokémon e formas cujos atributos base em Origin HeartGold diferem dos jogos oficiais.' }} headings={headings}>
+<p>Origin HeartGold altera os atributos base de muitos Pokémon: alguns ganham um total de atributos base (BST) maior, outros mantêm o total mas redistribuem os pontos. As tabelas listam as {shown.length} espécies e formas que você pode obter no jogo cujos atributos base diferem dos jogos oficiais. É assim que o hack chinês original funciona; a tradução não altera nada disso.</p>
+<p>“Oficial” representa os atributos base oficiais mais recentes da espécie, então mudanças feitas em jogos oficiais posteriores (por exemplo, a Defense maior do Pikachu) não contam como mudanças de Origin HeartGold. As <a href={url('/pokemon/')}>páginas de Pokémon</a> sempre mostram os atributos que você encontrará no jogo. Veja também <a href={url('/type-changes/')}>Mudanças de tipo</a>.</p>
 {groups.map((g) => <>
 	<h2 id={slugOf(g.name)}>{title(g.name)} ({g.rows.length})</h2>
-	{g.name === 'Custom forms' && <p>These forms exist only in Origin HeartGold; each is compared with its ordinary species.</p>}
-	<table class="compact"><caption class="sr-only">Base stat changes: {title(g.name)}</caption><thead><tr><th>Pokémon</th><th>Official BST</th><th>Origin HeartGold</th><th>Change</th><th>Stats that differ</th></tr></thead>
+	{g.name === 'Custom forms' && <p>Estas formas existem apenas em Origin HeartGold; cada uma é comparada com sua espécie comum.</p>}
+	<table class="compact"><caption class="sr-only">Mudanças de atributos base: {title(g.name)}</caption><thead><tr><th>Pokémon</th><th>BST oficial</th><th>Origin HeartGold</th><th>Diferença</th><th>Atributos que mudam</th></tr></thead>
 	<tbody>{g.rows.map((c) => <tr>
 		<td><a href={url(`/pokemon/${c.s.slug}/`)}>{c.s.name}</a>{c.comparedWith && <span class="small muted"> (vs {c.comparedWith.name})</span>}</td>
 		<td>{c.officialTotal}</td><td><strong>{c.total}</strong></td><td>{signed(c.total - c.officialTotal)}</td>
 		<td class="small">{statDiffText(c)}</td></tr>)}</tbody></table>
 </>)}
 {other.length > 0 && <>
-	<h2 id="not-obtainable">Not obtainable in normal play ({other.length})</h2>
-	<p>These entries also differ, but the guide knows no way to get them in normal play.</p>
+	<h2 id="not-obtainable">Indisponíveis no jogo normal ({other.length})</h2>
+	<p>Estas entradas também diferem, mas o guia não conhece forma de obtê-las no jogo normal.</p>
 	<ul class="small">{other.map((c) => <li><a href={url(`/pokemon/${c.s.slug}/`)}>{c.s.name}</a> ({availabilityLabel(c.s)}): BST {c.officialTotal} → {c.total}; {statDiffText(c)}</li>)}</ul>
 </>}
 </StarlightPage>

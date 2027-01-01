@@ -1,0 +1,1977 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "battle_string",
+  "bank": 0,
+  "source_bank_sha256": "1c6d23d64dd90d1bfc18ae07f6e0e30ae7ebe4aeff4668ba484d072f023049c6",
+  "strings": [
+    {
+      "ref": "battle_string/0000#0",
+      "source_sha256": "34abbe4446180976438d35bf2e730b26add722e73e2f48c768a99b319b71d1f2",
+      "text": "Sol forte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#1",
+      "source_sha256": "5ac55caf450ad48545485b87fdae35a4d1ffa3ef2d35d9adac185c24580e0a02",
+      "text": "O sol está muito forte. Golpes do tipo{NEWLINE}Fogo ficam mais fortes, e os do tipo{CLEAR}Água, mais fracos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#2",
+      "source_sha256": "024b2708ed8e3ffc2b64f9ed416c06ecada0c8accb9b77f388e33e32d7301189",
+      "text": "Chuva",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#3",
+      "source_sha256": "ff27c890532eebb9532bfa47a148201252b8b81a856187ae7cda03493a4882a4",
+      "text": "Está chovendo. Golpes do tipo Água{NEWLINE}ficam mais fortes, e os do tipo Fogo,{CLEAR}mais fracos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#4",
+      "source_sha256": "c0bf4d82327475e49c66136e66fa46295df3cd86f74da47d2c17f20ecbc5c841",
+      "text": "Tempestade de Areia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#5",
+      "source_sha256": "bc34ba2ee3342768e8d99bdf290db61b178a13e1eab7527e77e03a102b553276",
+      "text": "Tempestade de areia. Quem não é Pedra,{NEWLINE}Terra ou Aço sofre dano todo turno.{CLEAR}Sobe a Def. Esp. do tipo Pedra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#6",
+      "source_sha256": "8f92983d8b1f7638dc5f9b81d7b98bc741dbf982a6bad2f00d174429f583ea16",
+      "text": "Neve",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#7",
+      "source_sha256": "3441e0e58fe429a5c8aa307a2b4f40e32698e9a347e0669052b48db38a25c9da",
+      "text": "Está nevando. Sobe a Defesa do{NEWLINE}tipo Gelo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#8",
+      "source_sha256": "7a7de160b90e7279a8b3bbc6fcd63639bac82f2135dbe852f6c1c41223119aa2",
+      "text": "Terreno Elétrico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#9",
+      "source_sha256": "b6f8fe565e5133107b9b2748f776de0e819310cd834a8c952ea725ce02c34d50",
+      "text": "Por 5 turnos, quem está no chão não{NEWLINE}dorme. Golpes do tipo Elétrico ficam{CLEAR}mais fortes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#10",
+      "source_sha256": "03a9cbfe48497f2645fc63ef8cf1c0fa6e564c1b3a35101c047abbbed26cf39a",
+      "text": "Terreno de Grama",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#11",
+      "source_sha256": "7a5551c5143360fef39633e6a5b19103e4b5de65e75b5ce821a2160bbbff586b",
+      "text": "Por 5 turnos, quem está no chão{NEWLINE}recupera PS aos poucos. Golpes do tipo{CLEAR}Planta ficam mais fortes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#12",
+      "source_sha256": "bc7c3da4bf862b4b32bab0d61985ffc97854016f990b9272824c28bb02c6fb8d",
+      "text": "Terreno de Névoa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#13",
+      "source_sha256": "7c697734a46296708b082e6364a336fcbe80e12ccbe3ee43b4d132e020b81b20",
+      "text": "Por 5 turnos, quem está no chão não{NEWLINE}sofre condições. Golpes do tipo Dragão{CLEAR}causam metade do dano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#14",
+      "source_sha256": "56869f0b06dfa162a62ea73b6d4fae2943a23bb3ca5c3597bf32e1d17b9937dc",
+      "text": "Sala de Truques",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#15",
+      "source_sha256": "3368c514dbbba422a1f28cb7374f94c10958fac12b9e1dd3faf3f374378db671",
+      "text": "Por 5 turnos, os mais lentos{NEWLINE}agem primeiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#16",
+      "source_sha256": "d7df4dfcafb8f5d027b8645454ded53cfe9db547c2daf6ac2251d7fc091abadc",
+      "text": "Sala Mágica",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#17",
+      "source_sha256": "d56e91b7bc0262daf67ccd7ea84d6a74f25d16fdc611b12c80e1210721f32865",
+      "text": "Por 5 turnos, não dá para usar os{NEWLINE}itens segurados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#18",
+      "source_sha256": "992a3b5032ba3e0e7b93a70b7bd6dacd8375979c15856801725d8c0726c3f5e3",
+      "text": "Sala Maravilha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#19",
+      "source_sha256": "c2fc309866bcc7ffac8202597357618eba5cad42cb482649e8ca7d18955298eb",
+      "text": "Por 5 turnos, Defesa e Def. Esp. dos{NEWLINE}Pokémon ficam trocadas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#20",
+      "source_sha256": "3b79faf10ab124b6ab28e174e0f672852168b8cf26b42820398c138c195b20a7",
+      "text": "Empolgado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#21",
+      "source_sha256": "d8a11d955d7daca466d88256bdfde641ce13b6c9dfdc1d81da9de101f109be93",
+      "text": "Mais chance de crítico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#22",
+      "source_sha256": "ff839e93c6e6212564517094f974b1cedc4dcc9cba3a08bc120da0f6db1e9437",
+      "text": "Confusão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#23",
+      "source_sha256": "abc2995fbae80453ef0e735e3a3fd295fb4ca5d42806579e0dd8871e516b203d",
+      "text": "Por 1 a 4 turnos, pode se ferir de{NEWLINE}tão confuso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#24",
+      "source_sha256": "922cc0a34e1105e1625fd2b14dcd6d39e98aec5d0270beff2872dd4c9a59b719",
+      "text": "Paixão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#25",
+      "source_sha256": "510bbb31467fd2eb250dd1cb4d126f648c2bbe8dacc33e9fd3b2f95c67411c36",
+      "text": "Apaixonado por um oponente do{NEWLINE}outro gênero, muitas vezes não{CLEAR}consegue atacar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#26",
+      "source_sha256": "699ef2c8d6c27bfc64d3d7f0a1d4d5c6ffd2ccb84a1561788724dd71607d3a3f",
+      "text": "Pesadelo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#27",
+      "source_sha256": "66774ecccca49ff1a2c32c84ddcf6f61a55097356d5b8e0001a0342a70c08dc5",
+      "text": "Enquanto dorme, perde PS todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#28",
+      "source_sha256": "8e061b8a2c4ee4ded37be003b36470d4badb0c116bd9bd1a526bed943dad5585",
+      "text": "Com Sono",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#29",
+      "source_sha256": "135e95d5d8c631d6ce8806ed2d2b870c7b7bb1886f3c9d94dcae9ae410efd75c",
+      "text": "Dorme no turno seguinte ao do golpe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#30",
+      "source_sha256": "50d9e179e3831217d9c05c674194d6e6d1d5590e94d85ce828e1b81f1ff2ab25",
+      "text": "Bis",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#31",
+      "source_sha256": "ac4a543bd53976a5fa4990edff1fd92fea0a89eed5af40cd84d924da8b7e48d9",
+      "text": "Por 3 turnos após Bis, só consegue{NEWLINE}usar {VAR:0107:0,0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#32",
+      "source_sha256": "b80b253f8dc8e0964b550da7fa74c1c1e2ef27094c3fbe72775e0ddb1dfc46a5",
+      "text": "Sem Habilidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#33",
+      "source_sha256": "12eb7c6249c42bf9b584e1c18de6ff09d9547a3ba6a03150cf5f5a0d902d7b7e",
+      "text": "A Habilidade não faz efeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#34",
+      "source_sha256": "b109d9bef1723572841ae35c22143c3fe22d0667f007be1ac3079560c76d866b",
+      "text": "Tormento",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#35",
+      "source_sha256": "8a08b97187ee9fd0b094e6099bf1c7cc37660d74eb0aeee6c908979c2ff2a3d8",
+      "text": "Não consegue repetir o mesmo golpe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#36",
+      "source_sha256": "0970963a0d502cfa8970b6475ee3d0a092004a5b9109629604e5809a891d8712",
+      "text": "Vento a Favor",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#37",
+      "source_sha256": "367942641f054762bbd0642e39e2bedbd7b2aa2aae0603f730c2890d4a3d3575",
+      "text": "Por 4 turnos, dobra a Velocidade{NEWLINE}da equipe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#38",
+      "source_sha256": "00fb913952ef8549ae9898a3268f0111a30d4fc0b45a877b4e2881e05aa429a5",
+      "text": "Canto da Sorte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#39",
+      "source_sha256": "e7a12b728b825a798307e75b8604411e846efd27cdcc3606834204bf3dae1fd5",
+      "text": "Evita golpes críticos dos oponentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#40",
+      "source_sha256": "7ca7ba27248d95d6970eb014b2d1e41452c944be98dc810b2469b55cd73105cd",
+      "text": "Rancor",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#41",
+      "source_sha256": "8018a3f7bdddd8206a6ebfcad737ddb15b672322bb5b78c1d38c828587356b84",
+      "text": "Se desmaiar por um golpe do oponente, o{NEWLINE}PP desse golpe cai para 0.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#42",
+      "source_sha256": "85102de0488064fe1bcb0eaaba6333d02ad4a7e9f0176c569120f5f38eb59afd",
+      "text": "Bloqueio Cura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#43",
+      "source_sha256": "a310ff85e3d633e306332234bc4bda011f49ab0b95b01e23116f31ce05cbc7e7",
+      "text": "Por 5 turnos, não recupera PS{NEWLINE}com golpes, Habilidades nem{CLEAR}itens segurados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#44",
+      "source_sha256": "14e303041ef8528bcbba3b7dd86bcf5b6a842eb09403d15eb577c5f86502cafc",
+      "text": "Identificado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#45",
+      "source_sha256": "bb6acf85fbcfddd8f57f038d6b849911bb0b8fa638e172f15daf949bf3b12cc1",
+      "text": "Pode ser atingido por golpes que não o{NEWLINE}afetariam. Os golpes acertam, sem{CLEAR}contar o aumento de evasão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#46",
+      "source_sha256": "dcdb68758753503bc6170cc6eec17e215b51af0337c18eaefbbbfb315675f704",
+      "text": "Desativar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#47",
+      "source_sha256": "09b6162b2b3b3265189ca71196f60ebbd3491bcc033759e50669f48dc7b42c36",
+      "text": "Por 4 turnos, não consegue{NEWLINE}usar {VAR:0107:0,0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#48",
+      "source_sha256": "0ac5d53f4ff9f4eac63a82056ceafe6079391cb17e0db910f2cff76bd43826df",
+      "text": "Sem Fuga",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#49",
+      "source_sha256": "6363b9e25cac31b97b0122af71976519c681e949f9956fbd5c47141e589c99ba",
+      "text": "Não consegue fugir nem trocar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#50",
+      "source_sha256": "ff9872a023e3a8aa17c1171e55fb0216944600aba9596902ce2585bf960fe564",
+      "text": "Mirar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#51",
+      "source_sha256": "636a01d01e9c734fcc30263a1c1ab02b5cb1aaeca31847576a5c6b432588b83b",
+      "text": "No turno após Mirar, o golpe acerta{NEWLINE}com certeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#52",
+      "source_sha256": "145f95b9b7a0688366d9050c6b87fa5f22d1ea236af85ca51113088becd2fd2d",
+      "text": "Embargo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#53",
+      "source_sha256": "6614fe17a2a9a11a91acd939409b41f1a09352c8784c077898ae25fc8df697f2",
+      "text": "Por 5 turnos, não dá para usar itens{NEWLINE}segurados nem da Mochila.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#54",
+      "source_sha256": "a5e408eaee013e640dfe34939d33774160c864c292ea13e1f47db2c20dd2f4f9",
+      "text": "Carregar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#55",
+      "source_sha256": "8c07a1771cd67c1faeab6cfdbba118da7a8e3aa15dcff5d57952eaed56c96dfa",
+      "text": "No turno após Carregar, dobra o poder{NEWLINE}dos golpes do tipo Elétrico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#56",
+      "source_sha256": "3367989f14e627c20c3cd9764dcc4271aec2b5041374a818c48997a58b46adb0",
+      "text": "Gravidade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#57",
+      "source_sha256": "509ecc283c1e711c00d5c63265577dc1655d8a69b4eec3ac94ba5588102fc0b4",
+      "text": "Por 5 turnos, os golpes acertam mais.{NEWLINE}Tipo Voador e Levitação sofrem golpes{CLEAR}do tipo Terra. Não dá para usar golpes{CLEAR}pelo ar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#58",
+      "source_sha256": "164cd68c2c275a32f43be327bc37f1c50eee581bc40c48358a21296b5f710622",
+      "text": "Névoa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#59",
+      "source_sha256": "565539aac399e090d17eec6f9881584d3768dbb71e8344d44253daa16691287a",
+      "text": "Por 5 turnos, os atributos não caem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#60",
+      "source_sha256": "2a41ae0876805e276a88db099eadaa26591829f5ed054b8b21e08b37fe0727e1",
+      "text": "Salvaguarda",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#61",
+      "source_sha256": "8e832676b9d01a118735b7018f1521be32a5a13b2ea0845ad52a7f82fcb3c17d",
+      "text": "Por 5 turnos, não sofre condições.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#62",
+      "source_sha256": "3d97e518c07f2aad99af05791a6e3c6db8de6a758c162339f05c6931e2802d4a",
+      "text": "Pedras Furtivas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#63",
+      "source_sha256": "275ae2af474abd75ffdb1a2fa843fbd9cab94eeafe1297df2efbc367664328fd",
+      "text": "Causa dano a quem entra na batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#64",
+      "source_sha256": "d7051102e956af395855bc47e6c44e1fd6d4072b2bf1d584d266a4edb011a751",
+      "text": "Estocar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#65",
+      "source_sha256": "7fc06b0ada45c8c5612902287c624ac649db014c1053d55fcd6f76fafddb1771",
+      "text": "Enquanto estoca energia, sobem a{NEWLINE}Defesa e a Def. Esp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#66",
+      "source_sha256": "b72bfe526c212a3e3b9c0349ac28692c55aef4275a9db2c8980b9c3afb767fb1",
+      "text": "Provocar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#67",
+      "source_sha256": "9fa3f4449f85c6eab74aebc2fe44b29671951d39b3c302db3c276c1dc301c2a8",
+      "text": "Só consegue usar golpes que{NEWLINE}causam dano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#68",
+      "source_sha256": "781bcf06a0a66c986b76384ab0bb4925849ac6dca1c44d3fd977d7452de43678",
+      "text": "Telecinese",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#69",
+      "source_sha256": "d5c2a33bc750dc7a9700306bfc482fba637ac7b98fe1e84a79b503ab0656129b",
+      "text": "Por 3 turnos, todo golpe acerta, menos{NEWLINE}nocaute direto. Golpes do tipo Terra{CLEAR}não acertam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#70",
+      "source_sha256": "a45542ccf466c5470851fca072f39677fdbc62bb2dbf90905c3c7693489845f1",
+      "text": "Levitação Ímã",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#71",
+      "source_sha256": "f8ec6c98676806f069dbcc04cfc46555ad687c443876e2a0c5ddd55d96132fec",
+      "text": "Por 5 turnos, golpes do tipo Terra não{NEWLINE}o atingem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#72",
+      "source_sha256": "df14230ec70613e62f56ca363b9d737b3c369a59072dca90a7b74ba64ac5f6cf",
+      "text": "Espinho Tóxico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#73",
+      "source_sha256": "07646144668f8617a22535079d9de82185584c2ecaa8b14b59bb8a0beed53e44",
+      "text": "Envenena quem entra na batalha. Não{NEWLINE}afeta tipo Voador nem Levitação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#74",
+      "source_sha256": "aaaa2508b8d18eb699d54cfacd15e6893a0ed6d1fce639bc19833c14b549b3c1",
+      "text": "Banho de Lama",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#75",
+      "source_sha256": "f16d34da868b08db8bd951f27693253ab252aaefaa71c8ca3b1c048278f4f763",
+      "text": "Por 5 turnos, cai pela metade o poder{NEWLINE}dos golpes do tipo Elétrico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#76",
+      "source_sha256": "c8b8f5fc7da8b91ddf407db5c3d868e74e0701c6a3b4f6b190e3c92d6cc6376b",
+      "text": "Desejo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#77",
+      "source_sha256": "7dfb770d6475ff563950250b9bc7b69fdd4f27a46e30bd6fc23140696dea24bd",
+      "text": "No turno após Desejo, recupera PS.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#78",
+      "source_sha256": "87c3581ec1c0f47ebb552f8d9c0ee40d15d05084be99a02b5ecf941d23574c0c",
+      "text": "Teia Grudenta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#79",
+      "source_sha256": "3c36d5eab5bbbee4061144f518667c9b50f061eba40458755afe68d2347a3dd4",
+      "text": "Reduz a Velocidade de quem entra{NEWLINE}na batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#80",
+      "source_sha256": "959c4aa8b30243b54f1eb71d3c0c74fcb863ffb6536a5dfc3e5fd217bf9b8186",
+      "text": "Enraizar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#81",
+      "source_sha256": "f0db8d79534ad6c702d1175d9b7e14bbb372533872dc9ed2fde8552dd3252931",
+      "text": "Recupera PS no fim de todo turno. Não{NEWLINE}dá para trocá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#82",
+      "source_sha256": "aec92a8e6830b8f79201709eb99bf58fc6bb7a9a4b475ddf1b71effcfec327bf",
+      "text": "Maldição",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#83",
+      "source_sha256": "4ebfb4d169486be11f88b58be45470176f8d3c0265847ad64cbbfa001fb513c9",
+      "text": "Perde PS no fim de todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#84",
+      "source_sha256": "6ffb31ad474fa89f95e040b2c942b5ea0b13e7533937c054ad8c565fe21a505a",
+      "text": "Doces ou Travessuras",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#85",
+      "source_sha256": "69d284b1074c45bbcc035c1eb7e9ba40195d4aacd9aed6e4f4c4a83ad2c70a1a",
+      "text": "Ganha também o tipo Fantasma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#86",
+      "source_sha256": "d91d12eafcf8feafa5f23541cd61443378a089ec7b2556ca862809a9fac2edf9",
+      "text": "Tela de Luz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#87",
+      "source_sha256": "5ea0e9782ad9058527b18667d9962e7a5c457a8beae97c3cdf6c2e1330b34b86",
+      "text": "Por 5 turnos, cai pela metade o dano de{NEWLINE}golpes especiais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#88",
+      "source_sha256": "7290dcf99c9d278cd73cfd6167b4013ec485914c909a6601ec3cf712084b93ab",
+      "text": "Reflexo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#89",
+      "source_sha256": "885b255a1fe0bd21638f875fad369b75d4c504a1777fdd06ac8157fd56477683",
+      "text": "Por 5 turnos, cai pela metade o dano de{NEWLINE}golpes físicos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#90",
+      "source_sha256": "8dce51857e2dc21ecf80ef98388092f0470326c4b0728a919e168af74dda7610",
+      "text": "Aprisionar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#91",
+      "source_sha256": "c4afa97229bcdd17f580902d619ac3d4cde1bae4c39abaf328c3b78c8c01b4c5",
+      "text": "Após Aprisionar, os oponentes não{NEWLINE}conseguem usar golpes que o usuário{CLEAR}também sabe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#92",
+      "source_sha256": "c8bfa4e2e078ec4006fa60aa1ae4011305d85c900396050a1d20d26411625a3e",
+      "text": "Canto Fúnebre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#93",
+      "source_sha256": "22c28309725b31606ae2e330d7b09cca872b38bc31628608b91e07f8f7457a4b",
+      "text": "Todo Pokémon que ouviu a canção desmaia{NEWLINE}em 3 turnos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#94",
+      "source_sha256": "19718b390394d0451a156c144a3e5057d1b1fdc58c6398d8971947ef2c9573a4",
+      "text": "Espinhos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#95",
+      "source_sha256": "65dbe382bee9f3516ea3509818a89b0dae08456a5e6260ed211c29ce162a47d6",
+      "text": "Causa dano a quem entra na batalha.{NEWLINE}Não afeta tipo Voador nem Levitação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#96",
+      "source_sha256": "d6c43fa6cc4156a8e820e24f6cefdf8b4cffc0d2e741ad5a15de777e218efb02",
+      "text": "Banho d’Água",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#97",
+      "source_sha256": "0dd94aa837e350422f4547a827cd53b95120879556c0c3d85705764e072c73d6",
+      "text": "Por 5 turnos, cai pela metade o poder{NEWLINE}dos golpes do tipo Fogo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#98",
+      "source_sha256": "e283b6b2a0d4b98fba3da8eaf7b84c5cedb0d00eccf2055e7005d4fcc0d898d0",
+      "text": "Laço do Destino",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#99",
+      "source_sha256": "41524bb9c75bbc3c76626d9287efd4b3308e88da0f062d56e527e26332cff09b",
+      "text": "Se desmaiar, quem o derrubou{NEWLINE}desmaia também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#100",
+      "source_sha256": "03694a2ccd75b7f42ca7263bf6e79cd9fa8b919ba2438be2d8c816f3b89680e6",
+      "text": "Maldição da Floresta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#101",
+      "source_sha256": "12a5bff09b3cedcbdfec512c6510d8d878ce00f1a7674987ac903795cdea5352",
+      "text": "Ganha também o tipo Planta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#102",
+      "source_sha256": "10ed9937c90a0be06277782b6e8210416da62ceb6b21bddf56b319d26cae2dca",
+      "text": "Semente Dreno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#103",
+      "source_sha256": "dff29c2d3322c3a673ed9d9d31b08cac6e72b181f246386782c4347be39012a3",
+      "text": "No fim de todo turno, Semente Dreno{NEWLINE}suga PS e recupera os do oponente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#104",
+      "source_sha256": "ff9872a023e3a8aa17c1171e55fb0216944600aba9596902ce2585bf960fe564",
+      "text": "Mirar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#105",
+      "source_sha256": "1ffec0b4a35ee1643c79c44d248b5bb7bf5e1c03ced14d911868fe6066ea4bf2",
+      "text": "Os golpes o acertam com certeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#106",
+      "source_sha256": "8b17d81cf52ef1dde10326bb3aad4186c10dde0833a702eb3077e017fe5195db",
+      "text": "Amarrar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#107",
+      "source_sha256": "6532552a5e0824ddf84cfa7997e24be052cea95c8e4b60786b36b3ec28298222",
+      "text": "Preso com força, sofre dano{NEWLINE}todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#108",
+      "source_sha256": "ab26f4710bd12f7c24d4a3a41910dac8263d292c1a4b35661c93c1098cbec3db",
+      "text": "Paciência",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#109",
+      "source_sha256": "ce178838288f60fde4a19bba0f8b80acd258f6e9a3ed43527d1925f779aa8358",
+      "text": "Aguenta os golpes por 2 turnos e{NEWLINE}devolve o dobro do dano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#110",
+      "source_sha256": "03bfece33947986e4ceb6927e1a5fb6073bf8c925ae85d00a5e333c206ffe2c2",
+      "text": "Ultraje",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#111",
+      "source_sha256": "7f49157d31aaf5e0d911e269a40bd34af65827711bb531fe15ecd8f2212f67f8",
+      "text": "Por 2 a 3 turnos, ataca com fúria e{NEWLINE}depois fica confuso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#112",
+      "source_sha256": "6e78b9edb412263efad403746faa032861bea8c08d7cd98c5297c414c8d91d4e",
+      "text": "Descontrole",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#113",
+      "source_sha256": "7f49157d31aaf5e0d911e269a40bd34af65827711bb531fe15ecd8f2212f67f8",
+      "text": "Por 2 a 3 turnos, ataca com fúria e{NEWLINE}depois fica confuso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#114",
+      "source_sha256": "07267b4ae15d655c398f2f2e8093d2ac841f92ac5acfa453e06d542b4236db87",
+      "text": "Dança Pétalas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#115",
+      "source_sha256": "7f49157d31aaf5e0d911e269a40bd34af65827711bb531fe15ecd8f2212f67f8",
+      "text": "Por 2 a 3 turnos, ataca com fúria e{NEWLINE}depois fica confuso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#116",
+      "source_sha256": "e198edea34566b57893524b8b252d0aaa45bf3c7f936b1bdf86be8eedfe5cd07",
+      "text": "Veneno Grave",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#117",
+      "source_sha256": "3e526f41fdd51b66cf1b330e469fb4940dfc6230c8eb0a00c34f4395fcfba0c8",
+      "text": "Envenenamento grave. O dano aumenta{NEWLINE}todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#118",
+      "source_sha256": "c63b77332849654aa839cf595cf596764179cd0c325cd7fb443b31c9774a3382",
+      "text": "Visão do Futuro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#119",
+      "source_sha256": "a6677af78abacbc8d930285b864f7c279f0270cfd7594060f7dfc1f781d5042f",
+      "text": "Sofre dano 2 turnos depois de virar{NEWLINE}alvo do golpe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#120",
+      "source_sha256": "88dffef4b48cf4bac40b6aeae96852f83749f724bef445942c90f3bc796e08bc",
+      "text": "Alvoroço",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#121",
+      "source_sha256": "53143c813c7f6eacade77a907fbaf57c1154236264611d088b442da4de677e90",
+      "text": "Faz alvoroço por 3 turnos. Nenhum{NEWLINE}Pokémon consegue dormir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#122",
+      "source_sha256": "3d61a03bbee07efbe6254af3cce04c4530a76aafdf6e392f0e51a0e05d3007a5",
+      "text": "Aqua Anel",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#123",
+      "source_sha256": "184445221fdfb538757e580df19486b05a0728f9782ed97d4cfec04a51b169e1",
+      "text": "Envolto em um véu de água, recupera PS{NEWLINE}todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#124",
+      "source_sha256": "f7d2c8278b9d553177d12015b1ce495788b314789e982eacb0a7652e6ea436ec",
+      "text": "Autotomia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#125",
+      "source_sha256": "dd3dfeadf385015d75dd900006c959a2f0b2ca59099cf86be703e0add1e7f911",
+      "text": "Sobe muito a Velocidade e fica mais leve.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#126",
+      "source_sha256": "653171f0cfb008609f5334e2046c9c3bdaabc9c75d0ee3e4c995f6dbe2930071",
+      "text": "Derrubada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#127",
+      "source_sha256": "18b56a2b966364ef69736afc473fbb7df6ae63b8b9a262394b46358a63b875b8",
+      "text": "Foi derrubado no chão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#128",
+      "source_sha256": "53e423216c3261f20bb93262addf43af4ef15757f979e2a40c90ad739e5ce771",
+      "text": "Tranca de Fada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#129",
+      "source_sha256": "13a5e222276658d17493e37d82a6aa0b36f092f470ebe05f7006bc76160a79d9",
+      "text": "No turno após o golpe, nenhum Pokémon{NEWLINE}consegue fugir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#130",
+      "source_sha256": "5f916af93041cdca9d1345d70e1023dd3ba40fc5fd84b5541d2652590556a585",
+      "text": "Arco-Íris",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#131",
+      "source_sha256": "d364d26ec5bc2ea947e97c790cc05d4a68e2590b18861e9e2191c8c43e38f287",
+      "text": "Os efeitos extras acontecem mais vezes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#132",
+      "source_sha256": "c06063869722a3de0bd3f5f5b4761ccb9f202e4247c683977b059416eeb62e71",
+      "text": "Pântano",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#133",
+      "source_sha256": "27529396841eff7c44ed0c30e96bf502c69eb0be008e46fd915eaf46c9abb141",
+      "text": "A Velocidade cai para 1/4.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#134",
+      "source_sha256": "d64f8b4c30c7f09cd958b0065570613222897ebff5f10809712936a0277061ad",
+      "text": "Mar de Fogo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#135",
+      "source_sha256": "d3eb5642970f7e1f19e715bff612c1ac8517254e05ecd108f1a69d98dfd904cc",
+      "text": "Quem não é do tipo Fogo sofre dano{NEWLINE}todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#136",
+      "source_sha256": "7ac7d2f66277360cb372e7711ca67ef10d7880c7739c947f3f92377134a9fc74",
+      "text": "Sol Extremo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#137",
+      "source_sha256": "3b4ba2566ae5223780160e39ecbbdfdaa4f836e43dc1746747d81579740e3384",
+      "text": "O sol está fortíssimo. Golpes do tipo{NEWLINE}Fogo ficam mais fortes, e os do tipo{CLEAR}Água falham.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#138",
+      "source_sha256": "698d7788a04905077f616998236339d4b276d541300b82e59035c263b5896c15",
+      "text": "Temporal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#139",
+      "source_sha256": "9ae80999321d6583f121bab61d38e51c547d5d9b191d2a74662c597b5e77ae7c",
+      "text": "Está caindo um temporal. Golpes do tipo{NEWLINE}Água ficam mais fortes, e os do tipo{CLEAR}Fogo falham.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#140",
+      "source_sha256": "d347a1e21395ee23ddc9fc509b374c2d4de3f0f078f344a272663ade7be88ad5",
+      "text": "Ventos Fortes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#141",
+      "source_sha256": "11c711eb9c00fb53d5e4778b5998027c367111a11a51d8bc4d8469f8567b775f",
+      "text": "Sopram ventos fortes. Golpes{NEWLINE}supereficazes contra o tipo Voador{CLEAR}ficam mais fracos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#142",
+      "source_sha256": "eae4a25dd13c18edd529e7a8b97a68d292e6baabb7d6b514068be4c33099e92e",
+      "text": "Terreno Psíquico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#143",
+      "source_sha256": "0a3fd20f2e7e9b1eb9b6dd914e7790aa68b78c50a736c5143943c20597e37c05",
+      "text": "Por 5 turnos, quem está no chão não{NEWLINE}sofre golpes de prioridade. Golpes do{CLEAR}tipo Psíquico ficam mais fortes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#144",
+      "source_sha256": "865ccfae86a61e625bf1964f23881dbfa310f42788f8624536081769c23f6360",
+      "text": "Golpe Garganta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#145",
+      "source_sha256": "34db4267fdd59af98d022b6b633a806b4ae3ef53ecf5cfd652dde49da4be35a5",
+      "text": "Por 2 turnos, não consegue usar golpes{NEWLINE}de som.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#146",
+      "source_sha256": "dbaa9a46101c8778992b07e8f23f0c7438554e6eb1ec71009e41f7159be094ef",
+      "text": "Véu Aurora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#147",
+      "source_sha256": "ecf0ee21dcbf2aa641677d3c01076be1e0385d21724316a5f2d8db0dc6c7b7bc",
+      "text": "Por 5 turnos, cai pela metade o dano de{NEWLINE}golpes físicos e especiais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#148",
+      "source_sha256": "37b52d0a46869113b9841329450436bb55293cc845940110637d021276c23395",
+      "text": "Foco Laser",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#149",
+      "source_sha256": "8a684965a3b43c43b3c2d5856695b11041ace672268cded0c175a606be655b9a",
+      "text": "No turno após Foco Laser, o golpe{NEWLINE}é crítico.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#150",
+      "source_sha256": "0decf1eacf61c7b91e62586ce6c026440455cba1826b34713e2e0569fbf63dac",
+      "text": "Tiro de Piche",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#151",
+      "source_sha256": "13cb968614394419e612b53abb39ae45834ab09e34302cd71ae3e4019c680e23",
+      "text": "Agora é fraco contra Fogo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#152",
+      "source_sha256": "77ee486799227b74f294d4cd313683c9d7682334a95a9bc0abd2901f50d9b30d",
+      "text": "Chave Octo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#153",
+      "source_sha256": "a7b0bd17c12f5c910c97fdf79b708c345da36643e6aeee65c10275d7afbf5512",
+      "text": "Defesa e Def. Esp. caem todo turno.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#154",
+      "source_sha256": "ec7c431dc681210179140cec822a312d4c073e9891b39fcc45986898367c07f7",
+      "text": "Fogo Selvagem",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#155",
+      "source_sha256": "5c614d5dcee8ab4c106c0f4a6bce315d050d393950b43741c9e270a208b69481",
+      "text": "Por 4 turnos, causa dano a quem não é{NEWLINE}do tipo Fogo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#156",
+      "source_sha256": "67160aeb296e845978b8cb3a153a8c8afe97cfceb864053326362a2178c5f561",
+      "text": "Rochedo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#157",
+      "source_sha256": "b3eff0865e1b62164440e8dd19aaea7822d32e1076e42810872f98116939f741",
+      "text": "Por 4 turnos, causa dano a quem não é{NEWLINE}do tipo Pedra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#158",
+      "source_sha256": "f2d0df3cf30680209c85b247d89675e0e48a3d99826048c91effb3aa7d466049",
+      "text": "Aço Cortante",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#159",
+      "source_sha256": "fc5f32399808cbb3dd3379f1f7580d4bf656fe47686a95b66e4a3fb071376880",
+      "text": "Causa dano a quem entra na batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#160",
+      "source_sha256": "d9f948be6ef68bc13e4a5da007ea99260dc51aa6725f3b13a8034bf08748fcd5",
+      "text": "Chicote Vinha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#161",
+      "source_sha256": "7279ff40b3f1c751d492c012613b4f33be6b85e62ebb60decec7a3e3f7bc5a8f",
+      "text": "Por 4 turnos, causa dano a quem não é{NEWLINE}do tipo Planta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#162",
+      "source_sha256": "20e49e35417c82bc55795e1759dc88d0d2782d72d855c73a9eadc694c20583ee",
+      "text": "Canhonaço",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0000#163",
+      "source_sha256": "eb51f26943400209cff06ec85350dabccbd813a169f69dfaec0e9238d7455d49",
+      "text": "Por 4 turnos, causa dano a quem não é{NEWLINE}do tipo Água.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

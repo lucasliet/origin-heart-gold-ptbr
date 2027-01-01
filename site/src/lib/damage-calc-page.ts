@@ -42,8 +42,8 @@ export function setupDamageCalc() {
     sets = sanitizeSets(sets, team);
     try { saveStoredState(localStorage, { team, sets, opponent }); storageAvailable = true; } catch { storageAvailable = false; }
     get('save-status').textContent = storageAvailable
-      ? '✓ Saved in this browser. The Team Builder shows the same team.'
-      : 'Browser storage is unavailable. Copy this page’s link to keep your team.';
+      ? '✓ Salvo neste navegador. O Montador de Equipe mostra o mesmo time.'
+      : 'O armazenamento do navegador está indisponível. Copie o link desta página para guardar seu time.';
     writeLink(push);
   }
   /** The link and the Team Builder link for the current state, without saving (see the storage listener). */
@@ -59,7 +59,7 @@ export function setupDamageCalc() {
   const body = get('battle-body');
   function open() {
     body.setAttribute('aria-busy', 'true');
-    body.innerHTML = '<p class="tb-help">Loading the damage calculator…</p>';
+    body.innerHTML = '<p class="tb-help">Carregando calculadora de dano…</p>';
     import('./battle-check').then(({ mountBattleCheck }) => mountBattleCheck({
       root, panel: body, url, escape, hues, wireImages,
       art: (id, size = 'sm') => { const row = byId.get(id); return row ? artHtml(row[1], row[2], row[3], ` tb-art-${size}`) : '<span class="tb-art"></span>'; },
@@ -72,7 +72,7 @@ export function setupDamageCalc() {
       replaceTeam: (ids, next) => { team = ids.filter(id => knownIds.has(id)).slice(0, TEAM_SIZE); sets = sanitizeSets(next, team); active = team[0] ?? null; persist(); },
       replaceMember: (oldId, newId) => {
         const next = replaceMember({ team, sets }, oldId, newId, knownIds);
-        if (!next.team) { status(next.reason === 'full' ? 'Your team is full. Remove or swap a Pokémon to add another.' : 'That Pokémon can’t join your team.'); return false; }
+        if (!next.team) { status(next.reason === 'full' ? 'Sua equipe está cheia. Remova ou troque um Pokémon para adicionar outro.' : 'Esse Pokémon não pode entrar na sua equipe.'); return false; }
         ({ team, sets, active } = next); persist(); return true;
       },
       removeMember: id => { ({ team, sets, active } = removeMember({ team, sets, active }, id)); persist(); },
@@ -81,7 +81,7 @@ export function setupDamageCalc() {
     })).then(view => { battle = view; body.setAttribute('aria-busy', 'false'); })
       .catch(() => {
         body.setAttribute('aria-busy', 'false');
-        body.innerHTML = '<p>Couldn’t load the damage calculator. Your team is still saved in the page.</p><button type="button" data-battle-retry>Try again</button>';
+        body.innerHTML = '<p>Não foi possível carregar a calculadora de dano. Sua equipe continua salva na página.</p><button type="button" data-battle-retry>Tentar novamente</button>';
       });
   }
   root.addEventListener('click', event => {

@@ -1,0 +1,981 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 534,
+  "source_bank_sha256": "23665dcc011bc235af6191a008619cc999a8808541d6892ae75c80fec0b88b4e",
+  "strings": [
+    {
+      "ref": "a027/0534#0",
+      "source_sha256": "8a3a567a547d8ba62cf953f0b70e33b951533bce0f157663bcf7c9a2880ae325",
+      "text": "O Gold foi escolhido pelo Professor Elm e{NEWLINE}está prestes a sair em jornada.{SCROLL}Que inveja!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#1",
+      "source_sha256": "ad31b04ebac4a8cdc4e5656a01946006f9576c52e02d413f4041751ae00ad07d",
+      "text": "O Professor Elm é a celebridade da{NEWLINE}Cidade de New Bark.{SCROLL}Ele é famoso entre os pesquisadores de{NEWLINE}Pokémon do país inteiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#2",
+      "source_sha256": "cc6260454aee4f63839b5fa7f14a42e72ea9f7b09e641911350c7104c12d8582",
+      "text": "Chamam a Cidade de New Bark de{NEWLINE}cidade onde sopram os ventos de um{CLEAR}novo começo.{SCROLL}Quem vem conhecer Johto começa a{NEWLINE}jornada aqui.{SCROLL}E quem vai disputar a Liga{NEWLINE}Índigo também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#3",
+      "source_sha256": "44b12dbdc75bf1394a7e0e8a0daf38df10d4c300f74c247c042e04e54581bb32",
+      "text": "O meu Furret não é tão forte, mas a{NEWLINE}especialidade dele, Passar o Bastão, é{CLEAR}um ótimo golpe para trabalho em equipe.{SCROLL}Se algum Pokémon seu quiser aprender,{NEWLINE}eu ensino por uma Bola Nível.{SCROLL}E aí, quer aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#4",
+      "source_sha256": "aff323431434a2ee48e18fdd9357c3691ef7f41f2ed230e491946bcae86f3622",
+      "text": "Você não tem uma Bola Nível. Volte{NEWLINE}quando tiver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#5",
+      "source_sha256": "e02cafe38560c77c060eb060c94c6eed4200865ea6d1be92ccf104e0ff0702ec",
+      "text": "Furret: Fuuu-ret!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#6",
+      "source_sha256": "c83c721da3a808aef8fcf61d4ab468edd6b5f47a77ccda41222365b440016e3c",
+      "text": "Marill: Maaa-ril!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#7",
+      "source_sha256": "3c4daf34c0cd2ac5c82626eabbeaf0228deca1237e918fd52a2ab6d3020a2bf7",
+      "text": "Oi, {VAR:0103:0}! Já vai sair de novo?{SCROLL}É bom avisar a sua mãe quando for sair.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#8",
+      "source_sha256": "57e4604d011adbd030e6d8b5abbf17817a33fa33d6c9b77380ab10e33142ef85",
+      "text": "Ligue para a sua mãe pelo Pokégear,{NEWLINE}para ela saber que você está bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#9",
+      "source_sha256": "37f0035faa126b0014db1dad355fe535138261bc12bcbe2760e03a828fccccb9",
+      "text": "Nossa, que Insígnias lindas! Não são{NEWLINE}Insígnias de Johto, são?{SCROLL}Então você veio de Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#10",
+      "source_sha256": "1285527ba5901789fa0e5e11989d14cffc85f227dd86d9b7e4046679b1c454b5",
+      "text": "Espere aí!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#11",
+      "source_sha256": "2c116821de839f18106ade2d893178a93b12530c07fd2d4c82ec11897e884c8c",
+      "text": "Esqueceu o Pokégear em casa?{SCROLL}Pergunte à sua mãe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#12",
+      "source_sha256": "465fcace078a0cfe8548d4663ac5b7f82e0085eec28cce998141d91fedfce766",
+      "text": "Opa, {VAR:0103:0}!{SCROLL}O Professor Elm descobriu um{NEWLINE}Pokémon novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#13",
+      "source_sha256": "b77a7426640e70a8417c87f76fc7f053d525d31bfd386e02a56f5c8d849a832a",
+      "text": "Silver: ...{SCROLL}Silver: Então este é o famoso{NEWLINE}Laboratório Pokémon do Elm...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#14",
+      "source_sha256": "3517a809af2c5726ae28bce2737ef5e230bee4373cbf85868a92da462f64cdf7",
+      "text": "Silver: ...O que foi? Pare de{NEWLINE}me encarar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#15",
+      "source_sha256": "04f2a4d7d8eab91b0592376f15f91780e0b1d5f7ce7d3ce5908a9ae5977cf882",
+      "text": "Gold: Iupi! É hoje que recebo o meu{NEWLINE}Pokémon e saio em jornada.{SCROLL}Não posso me atrasar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#16",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#17",
+      "source_sha256": "7ef21e68f6b9eb2060489a41154ec8adf9e36349846a86c11d66206d7e789289",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Passar o Bastão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#18",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#19",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#20",
+      "source_sha256": "fee8ea374da91aef6e041f5eb62e59dcf9e1eeb13c546ddfee884f9d94f84667",
+      "text": "{VAR:0100:0} já sabe Passar o Bastão!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#21",
+      "source_sha256": "f7c69799705c9085ca6177f16c76537e6e7a53588dc6704fb95343dc2852e67e",
+      "text": "{VAR:0101:0} quer aprender Passar{NEWLINE}o Bastão...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Passar o Bastão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#22",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#23",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#24",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#25",
+      "source_sha256": "70169a22aa9417785dcf89546ec396874bea37e0fa19bee384542ca466a606b9",
+      "text": "{VAR:0101:0} aprendeu Passar o Bastão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#26",
+      "source_sha256": "58f2f1fa400cf97b67cf19c47070e21866615d2b6fbd6449b7a36ba728ed297c",
+      "text": "E, com isso, {VAR:0100:0} aprendeu{NEWLINE}Passar o Bastão!{SCROLL}Como combinado, vou ficar com 1{NEWLINE}Bola Nível.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#27",
+      "source_sha256": "4c8330b44a17b1449db3215a5b040d95e0c237b50cd084ffcb0541ef0c786623",
+      "text": "Desistir de ensinar Passar{NEWLINE}o Bastão?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#28",
+      "source_sha256": "9544ed3f7d4e827429290ac67492c95b89d4b2b1b84a36de5d87666bc8162ac9",
+      "text": "Primeiro o mais importante: tenho que{NEWLINE}entregar a Pokédex ao Professor Elm!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#29",
+      "source_sha256": "28c32276dab7df3ebf38760cb188b2950c81f050556582d72ce5557792233019",
+      "text": "Aonde você pensa que vai, {VAR:0103:0}?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#30",
+      "source_sha256": "28c32276dab7df3ebf38760cb188b2950c81f050556582d72ce5557792233019",
+      "text": "Aonde você pensa que vai, {VAR:0103:0}?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#31",
+      "source_sha256": "2563e6ca79724df2f6faaa9d47295300582216378de938d8a2baf8b9ebd814b1",
+      "text": "Gold: Ídolo, estou dando um treino{NEWLINE}especial ao Exbo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#32",
+      "source_sha256": "8878446e114cf08cc25d5304bad833a5d4e4af1aa125e37823ad75515a628d6d",
+      "text": "Exbo: Tyyyy-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#33",
+      "source_sha256": "b82dc214eaca9406f63c50b099cbe986d82a1f08a8c6d3aa3580bf00400e0bdd",
+      "text": "Marill: Murfu.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#34",
+      "source_sha256": "98a7af2e3906cc486e944af07094c4aeb30e3f19fb23b67b41d42c6f337f9cce",
+      "text": "Cidade de New Bark{NEWLINE}Ventos de um Novo Começo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#35",
+      "source_sha256": "22e6edb0cb7b527816905dd32ac07b21d453c1bb5d16fc3f169760d21f80ef25",
+      "text": "Casa do Gold",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#36",
+      "source_sha256": "133d29cd09096a6aebb0c9426490e5f7666f22fc7dc0e724830d4a3a5ec0f7ab",
+      "text": "Laboratório Pokémon do Prof. Elm",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#37",
+      "source_sha256": "95cb855527e417f070be3c9bf77f80dc5e5a80de28235c10c8150c6619bfd4d3",
+      "text": "Pousada de New Bark{NEWLINE}Um porto acolhedor para quem viaja",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#38",
+      "source_sha256": "446bb80d72c78ba527ce54d8e79c834468ca4b61358e5470423c3817c9622f0b",
+      "text": "Gold: Ídolo, ouvi dizer que mudaram o{NEWLINE}nome da Liga Índigo deste ano.{SCROLL}Agora é Liga Prateada!{SCROLL}E não é mais preciso vencer a Elite{NEWLINE}dos Quatro em sequência para{CLEAR}desafiar você!{SCROLL}Gold: He-he, então ficou bem mais fácil{NEWLINE}conseguir a chance de desafiar você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#39",
+      "source_sha256": "8afc5cc55b398c5b332cd1eaa392b69495e394b7420b47453b9c5f54cd46ccad",
+      "text": "Gold: A Liga Prateada pode ter acabado,{NEWLINE}mas não posso parar de treinar.{SCROLL}Quero chegar cada vez mais perto de{NEWLINE}você, Ídolo, e estar pronto para{CLEAR}qualquer crise que apareça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#40",
+      "source_sha256": "d475f6d4e7498d6901f4eecd071006705eabfca6358fa0c5e6c4368c95343b2a",
+      "text": "Gold: Ídolo, com o fim da Equipe Rocket,{NEWLINE}a minha vida ficou bem parada.{SCROLL}Ainda bem que você veio hoje. Que tal{NEWLINE}uma batalha para movimentar as coisas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#41",
+      "source_sha256": "021e8c1d36f7aaf46a2971f27636538e389938a9c59c9e6f875b3932d0a24ed3",
+      "text": "Gold: Poxa, pelo jeito só eu tenho tempo{NEWLINE}de sobra.{SCROLL}Você continua com a agenda cheia,{NEWLINE}né, Ídolo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#42",
+      "source_sha256": "80e27e81d8c3fc2137b0bf8e33f2bda08fa6fa6261bdf05ddfc71e7cfb5799d6",
+      "text": "Gold: Como você quer batalhar, Ídolo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#43",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#44",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#45",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#46",
+      "source_sha256": "cfd969895e3f64ea58a7f8c4b3df0de8050ae5aa7b9371add1ea1917c96d50b8",
+      "text": "Gold: Ah, tudo bem... Ser o número um{NEWLINE}da Liga dá mesmo muito trabalho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#47",
+      "source_sha256": "31851942e47d876e2964ba9ac03737c0ec8edf38524690791f3eebac53e1c166",
+      "text": "Gold: He-he, então lá vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#48",
+      "source_sha256": "192ec2265fea872e280cee0f53a09f2111c2adb2eb04ed65eea3d740ee27f2b6",
+      "text": "Gold: Esse é o meu ídolo! Acho que ainda{NEWLINE}tenho muito chão pela frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#49",
+      "source_sha256": "721c74798f1b500ea9ed340fc047b104aa8c5677e84f90eec6f2e6b66b8acd7f",
+      "text": "Gold: Ídolo, não dá para fazer uma{NEWLINE}Batalha em Dupla com um Pokémon só.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#50",
+      "source_sha256": "122ecaf3c1e767348d49b88beca48fdf03f439c70d02e26150f1c2ff52194c42",
+      "text": "Gold: Ídolo, ouvi dizer que a{NEWLINE}Equipe Rocket voltou a agir nos{CLEAR}últimos tempos.{SCROLL}Se aparecerem na Cidade de New Bark...{NEWLINE}Humpf! Vão ver do que eu sou capaz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#51",
+      "source_sha256": "c3499f5a9af8cc5f1cb416b814baada023b4f73337ae9dade04b83a6e536f9c8",
+      "text": "{VAR:0103:0}: Na verdade, soube há pouco{NEWLINE}que as três bestas lendárias foram{CLEAR}vistas perto das cidades de New Bark{CLEAR}e Cherrygrove.{SCROLL}Notou alguma coisa estranha, Gold?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#52",
+      "source_sha256": "4806eeac4dbc3c85b0bc31d82b22030325342a8c4599297fd130317eb9ab225b",
+      "text": "Gold: Estranha? Hum...{SCROLL}Ultimamente, as luzes lá de casa vivem{NEWLINE}piscando, e o Professor Elm vive dizendo{CLEAR}que a voltagem está instável.{SCROLL}Eu não tinha dado muita bola.{SCROLL}Mas, agora que você falou, Ídolo...{NEWLINE}será que são as bestas lendárias aqui{CLEAR}por perto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#53",
+      "source_sha256": "6e067e5c94d659dd5c8f58924e7c327980a530a2223833d080d63d1c0def1c7b",
+      "text": "{VAR:0103:0}: Eletricidade... Será que o{NEWLINE}Raikou está por perto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#54",
+      "source_sha256": "847b2955c125662bcee055fa47194febb7e204f3428ff8c35e6ad9443e001714",
+      "text": "Raikou: Raiii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#55",
+      "source_sha256": "91a56a850c72a9180e00395d2f25cccc6a56c3f58dcf47f9030fcc89c29482de",
+      "text": "Gold: Uau! É mesmo o Raikou! Acertou em{NEWLINE}cheio, Ídolo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#56",
+      "source_sha256": "5d994fe287603d1ee153fe8a2a99d99e950204ba6486c080fc568ddaf86d3e3f",
+      "text": "Raikou: Raiii-ko! Raikou não tira os{NEWLINE}olhos do Gold.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#57",
+      "source_sha256": "b7f7f12bf6aa5c1c79feccde9c1f3ac81811aaaa4bee37a373a89a3aff0bf271",
+      "text": "Gold: Ei, ei, ei, Raikou. Que olhar é{NEWLINE}esse? Quer brigar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#58",
+      "source_sha256": "ac82e8f41790e7b29ca94b6505a5437fa7dda2aa3e5652802538e53bc89ea054",
+      "text": "Gold: Hã? O que está acontecendo ali?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#59",
+      "source_sha256": "47abdbcec6e38297e868f24f40e7e7ca5eb4c525fdbe28bec6f739996e94a9fa",
+      "text": "Cassidy: Raikou, seu maldito! Finalmente{NEWLINE}alcancei você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#60",
+      "source_sha256": "e41b05e95b97e49cfe9f02415ffaeae05fcc1bd6635de098d8a048fd5db898cf",
+      "text": "Butch: Isso é ruim, Cassidy. Aqui tem{NEWLINE}dois encrenqueiros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#61",
+      "source_sha256": "02a17fd2880b43ccfc4740a7c9a0757f3a62538e84e58363955389c8ed95ae5f",
+      "text": "Cassidy: {VAR:0103:0}, da Liga?!{SCROLL}E aquele moleque que ajudou a destruir{NEWLINE}a nossa base na Cidade de Mahogany!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#62",
+      "source_sha256": "8e1dd4f2b1346d64c1d0bbe711407eb4e0b499d1d90fedf6699f4a0642584a93",
+      "text": "Gold: Que ousadia, Equipe Rocket!{SCROLL}O esconderijo de vocês já era, e ainda{NEWLINE}têm coragem de entrar na Cidade de New{CLEAR}Bark assim, na cara dura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#63",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#64",
+      "source_sha256": "9d4cefba01ca9140bc8a9b40c0749bceea7fdbd83a63f3dd89637d4c49ac574d",
+      "text": "{VAR:0103:0}: Cuidado, Gold. Eles estão{NEWLINE}atrás do Raikou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#65",
+      "source_sha256": "a0d2889415ee2e97c6a866be64e3018a3530b12511c02cdc4ba472974b22af7a",
+      "text": "Butch: O que a gente faz? Recua?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#66",
+      "source_sha256": "6b3801ff5401e5dc11c78fa3c8a19371e40bf83b3c06fc86983ca42610e2bff1",
+      "text": "Cassidy: Na Equipe Rocket não há{NEWLINE}covardes que fogem sem lutar!{SCROLL}Vamos para cima deles!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#67",
+      "source_sha256": "97fbe44586373a12c51205bd8f182019f45cc9fec166f0201830e03c8d3d245b",
+      "text": "Butch: Eu sabia. Não somos páreo{NEWLINE}para eles...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#68",
+      "source_sha256": "6f237871d00e9c87f1811872a2c91db35cbf4fd1df75211572fb0c6aad03f9a2",
+      "text": "Cassidy: Não dá para fazer mais nada.{NEWLINE}Vamos embora, rápido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#69",
+      "source_sha256": "207ba11b0242e0cdc97955f36f43aeed43e88fcc72634c6340f9274a084c244e",
+      "text": "Gold: He-he, a Equipe Rocket está cada{NEWLINE}vez mais fraca.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#70",
+      "source_sha256": "36dcf76fc6604a8b35ccf2de7b6364c3c53efe6d0d200a4b9c86f0486c71233c",
+      "text": "{VAR:0103:0}: Não é bem assim, Gold.{SCROLL}A Equipe Rocket já capturou vários{NEWLINE}Pokémon lendários e está ficando mais{CLEAR}forte depressa.{SCROLL}Se topar com eles de novo, não baixe{NEWLINE}a guarda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#71",
+      "source_sha256": "5e961c5d9d977d38b7eecca4bae1bb45b3e3c979eba69095b6f2d13e23c3aace",
+      "text": "Gold: Nossa! Vários? Isso é bem ruim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#72",
+      "source_sha256": "8ecfcd48b103d23cb7ac47816dcac4f05519c10038abfd8cf45f5cb7911ec0f2",
+      "text": "{VAR:0103:0}: Pois é. Por isso, o Raikou{NEWLINE}precisa de proteção...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#73",
+      "source_sha256": "a67057c7d65c6a65b736347b740eec80bac162091f42fa5f8f2c3eb6680059e2",
+      "text": "{VAR:0103:0}: Raikou?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#74",
+      "source_sha256": "02bb4952e381562a706bcf4c24f956c9f2cdb295e6c2ec26eea4194d396f7736",
+      "text": "Gold: Você está...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#75",
+      "source_sha256": "0cbf69b93d4cc5b47e9404110b2f91b835b2b5a9db3fba7cd150642703f8d67b",
+      "text": "Gold: Quer lutar ao meu lado contra a{NEWLINE}Equipe Rocket?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#76",
+      "source_sha256": "8e5a267590fc3caa505309b498b56595b8c4137c4c7b96919cfaec71a4a0d796",
+      "text": "Gold: Beleza! Então entre nesta{NEWLINE}Poké Bola. De agora em diante,{CLEAR}somos parceiros!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#77",
+      "source_sha256": "626a31f60d503f84a7423aef986cb1adcd56e4d1662a87850d93019d16fecd97",
+      "text": "Gold: Eu... eu capturei o Raikou...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#78",
+      "source_sha256": "53352eec713cab56bc9da1e098c0c40fd368e4e8a168528518721bc5b6f3e6dd",
+      "text": "{VAR:0103:0}: Incrível, Gold. O Raikou{NEWLINE}aceitou você como Treinador.{SCROLL}Agora a Equipe Rocket nunca mais vai{NEWLINE}pôr as mãos nele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#79",
+      "source_sha256": "2240a5b6ecb2af0bc780d88b6c3ebc057ed925288de33ffc118e15f2532b613e",
+      "text": "Gold: He-he, é a primeira vez que viro{NEWLINE}parceiro de um Pokémon lendário.{SCROLL}Eu e o Raikou vamos proteger esta{NEWLINE}terra juntos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0534#80",
+      "source_sha256": "6b148eccd5b0196d1b4657b1fec52f3cd232c70b1c2b207a680bd66a78ee0d06",
+      "text": "Raikou: Raiii-ko! Raikou fez que sim com{NEWLINE}a cabeça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

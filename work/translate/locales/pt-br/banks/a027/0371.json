@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 371,
+  "source_bank_sha256": "4f2106cc3e6dbc460c6a6b47f90b3ecc58868e45328696178b8a518abd92d5d3",
+  "strings": [
+    {
+      "ref": "a027/0371#0",
+      "source_sha256": "a9bb6da4bc3e99814223c21ced27aa1cf067203f88b53f584a29e86a5a998fec",
+      "text": "Crystal: {VAR:0103:0}, você deve ter visto{NEWLINE}no caminho. Muitos Pokémon que vivem{CLEAR}lá perto da Caverna Escura{CLEAR}apareceram aqui.{SCROLL}Crystal: Acho que algo está{NEWLINE}acontecendo do outro lado da caverna,{CLEAR}então quero ir ver.{SCROLL}Mas, para atravessá-la, eu precisaria{NEWLINE}de Clarão para iluminar o caminho, e a{CLEAR}minha Chikorita ainda não aprendeu...{CLEAR}Ai, ai... O que eu faço?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#1",
+      "source_sha256": "9839c9baac694f566ab23deadaa3ac0077251a5b1cdeb6beb1a5fb08e69ca385",
+      "text": "Dar a MT de Clarão à Crystal?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#2",
+      "source_sha256": "9e13a19d72c996b97ebc1c6510a66d788087ecff9401b8d8ff0efa85b4582cd7",
+      "text": "{VAR:0103:0}: Aqui está a minha MT de Clarão.{NEWLINE}Leve e ensine à sua Chikorita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#3",
+      "source_sha256": "8955ab729beb01aebd3cf6d9b6473f15061c8940b7a56d4243c04b84ca1efe07",
+      "text": "Crystal: Uau! Vai me dar mesmo?{NEWLINE}Obrigada! Agora consigo atravessar a{CLEAR}Caverna Escura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#4",
+      "source_sha256": "9bd51b1e4324c32263a30f10905e437150725ce2cc0a62f5ea7b3df07ba5c88a",
+      "text": "Crystal: Venha cá, Chikoree. Aprenda a{NEWLINE}usar Clarão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#5",
+      "source_sha256": "6fa625f95a176aa1f2aeef3507987ff226fe27a2dc60205da37d51406ea6c24f",
+      "text": "Chikoree: Chiiii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#6",
+      "source_sha256": "51a62069a73fe1e5d9e9537f428e55872285280e21957f59746f854ed1b8e178",
+      "text": "Crystal: Graças à sua MT, {VAR:0103:0}, a{NEWLINE}Chikoree aprendeu Clarão. Vou entrar{CLEAR}na Caverna Escura para descobrir o que{CLEAR}está acontecendo. Venha também, se{CLEAR}tiver tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#7",
+      "source_sha256": "e90324e660e963526affd71f3079c1155b5ae879cbab2ec51832ae0799a9abb6",
+      "text": "É você! Lembra deste velho aqui? Lá no{NEWLINE}S.S. Anne, você nos deu uma mão, e este{CLEAR}velho e os outros saíram inteiros. Quem{CLEAR}diria que nos veríamos de novo aqui,{CLEAR}depois de tanto tempo?{SCROLL}Venha, venha, venha! Primeiro, uma bela{NEWLINE}batalha, de coração!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#8",
+      "source_sha256": "6bf1223b6a42bd386d9f478740147829a121da76dd27154806d5f6afd748fefc",
+      "text": "Ha-ha! Impressionante, impressionante!{NEWLINE}Bem o que eu esperava de quem enxotou{CLEAR}a Equipe Rocket naquele dia.{SCROLL}Desde que voltei a Johto, lamento nunca{NEWLINE}ter retribuído por você salvar a minha{CLEAR}vida. Aceite isto como agradecimento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#9",
+      "source_sha256": "1339337ad99e74274e7de62265c4984b755b13f5c35c4d892045a9eca13ac95a",
+      "text": "Aquele Ancião não tem a menor{NEWLINE}razão. Só tomei umas tigelas de{CLEAR}vinho a mais, e ele me pôs para fora{CLEAR}da torre para refletir.{SCROLL}Estou à toa mesmo. Tem tempo para{NEWLINE}esticar os braços comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#10",
+      "source_sha256": "6970bbee34bf12af7e4b5476cc0163ffc030233934244246345de50d6ae94240",
+      "text": "Individual ou em dupla, para este velho{NEWLINE}tanto faz. Qual você prefere?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#11",
+      "source_sha256": "4f39658670f04ac2602eb119e096c00d8abba5685f72f6e864c49878f470eed1",
+      "text": "Peguei um bom Pokémon na Caverna{NEWLINE}Escura! Vou treiná-lo e encarar o{CLEAR}Falkner, o Líder do Ginásio de Violet!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#12",
+      "source_sha256": "6dcb3b4735668a96adc75e1cc202335bbafcef0be23c2c3cfcc28f168f2913ab",
+      "text": "Se você usar Clarão em batalha, a{NEWLINE}precisão do inimigo cai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#13",
+      "source_sha256": "59fecb87f6e9fcfa8326ac71f9df1e5c9fd0b787e9def0370b58d0018826750a",
+      "text": "Rota 31{NEWLINE}Oeste: Cidade de Violet",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#14",
+      "source_sha256": "24939ecce42f086de07030c65059ad4cafcc3b6e7df165ede9994809875f7867",
+      "text": "Caverna Escura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#15",
+      "source_sha256": "7dfdf215a2c9358c96b1519ed23644b57b47ab2a7d705d278905cde9f6e506e1",
+      "text": "Hã? O que é isso? É um Ovo de Pokémon?{NEWLINE}Nunca vi um.{SCROLL}Hic...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#16",
+      "source_sha256": "60decc330f645bf7d0287f537827b311f20acc14593b82716c0a925b5e752b85",
+      "text": "Caverna Escura... Se os meus Pokémon{NEWLINE}aprendessem Clarão, eu poderia entrar{CLEAR}e dar uma olhada!{SCROLL}Dizem que em Kanto há um túnel, o Túnel{NEWLINE}de Pedra, tão escuro quanto a Caverna{CLEAR}Escura. Será que alguém por lá vende a{CLEAR}MT de Clarão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#17",
+      "source_sha256": "f96b4696b46b5e6c3d3e2fe74f2b9b5c176fbcd13fb40f917648d29d529ae350",
+      "text": "Ha-ha, então pode vir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#18",
+      "source_sha256": "3df2ea32f0b8c57bcc5b34f0af3a5139eb3a0f470a12384d520d9fa56893c0d9",
+      "text": "Que emoção! Uma grande batalha com{NEWLINE}você aqui vale mil vezes mais do que{CLEAR}receber os preceitos na Torre Sprout!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#19",
+      "source_sha256": "894bb20d73dd607507e8b9c7d45d9d55e599f47bcc3d627dd347ffe2c15c334d",
+      "text": "Você só tem um Pokémon aí. Este velho{NEWLINE}não ataca ninguém em bando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#20",
+      "source_sha256": "38071791a529d302bc72469021d58e24b222d999a2b02eb394a349f5463cfc09",
+      "text": "Gold: Ídolo, um monte de Pokémon{NEWLINE}da Caverna Escura anda fugindo de{CLEAR}lá. Alguma coisa deve ter{CLEAR}acontecido lá dentro.{SCROLL}Mas essa aí na frente, com jeito de{NEWLINE}representante de turma, fica dizendo{CLEAR}para não entrar correndo sem uma MT de{CLEAR}Clarão. Que perda de tempo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#21",
+      "source_sha256": "6f8a1efd844f13d8c0db57071439f2a5aa4bb355e82c6b902665fbd0bb88cfea",
+      "text": "Gold: Com você aqui, Ídolo, vai ser uma{NEWLINE}baita ajuda para investigar a caverna.{CLEAR}Mas a Representante conseguiu uma MT{CLEAR}de Clarão assim, do nada, e agora eu é{CLEAR}que pareço um idiota...{SCROLL}Gold: Droga! Tenho que achar um jeito{NEWLINE}irado de alcançá-las.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#22",
+      "source_sha256": "2fed44b9ae64db5b984948e1ccf46c2b21f3a7521bf16afc4e42b83399eb8d39",
+      "text": "Exbo: Saaaai-da!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#23",
+      "source_sha256": "15729c765269562238a7f264cc674529f1385fa827afe266a7ae3c75a0566281",
+      "text": "Zubat: Zuuuu-ba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#24",
+      "source_sha256": "531c295276c5265ee10969c298338dc9800ee8983fc2fd2a110619a46634ed9e",
+      "text": "Slugma: Slaaag-ma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#25",
+      "source_sha256": "408b3361b335fd55bd4b5ed3f4540a993648d03d28a629df0de2b259fbcb8d77",
+      "text": "Onix: Oooo-ni!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#26",
+      "source_sha256": "39f8dff313c7b3a99403acc8de66a96c45986bb679a4d7562ba49951614d3571",
+      "text": "Eu ia entrar na Caverna Escura para{NEWLINE}pegar uns Pokémon do tipo Pedra para o{CLEAR}Ginásio de Violet. Mas eles saíram{CLEAR}correndo da caverna sozinhos!{SCROLL}Já reservei todos os Pokémon daquela{NEWLINE}caverna, então nem tente pegá-los!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#27",
+      "source_sha256": "5345640a50c934f77f3a46165e3d710656163809db7c5de652d7555c35a5df4e",
+      "text": "Oddish: Ooooo-di!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#28",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#29",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#30",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#31",
+      "source_sha256": "58f0538698535c5beda3f576a726fb4ffa08f66d93c5651e48ac0eebd00e856d",
+      "text": "Gold: Ah, pare de se agitar feito uma{NEWLINE}velhinha! Com tantos Pokémon da{CLEAR}Caverna Escura por aqui, tem que estar{CLEAR}acontecendo algo lá dentro. Me deixe{CLEAR}entrar logo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#32",
+      "source_sha256": "bbfe90bfec1c8f27cd0788ceb6ce2648b7913e8f7b729ccef2a65fb3585a578b",
+      "text": "Crystal: Sei que você quer{NEWLINE}descobrir o que está acontecendo, e{CLEAR}é uma boa atitude. Mas a caverna é{CLEAR}um breu, e nenhum de nós tem uma MT{CLEAR}de Clarão. Se entrarmos correndo,{CLEAR}podemos nos perder.{SCROLL}Crystal: Por segurança, vamos{NEWLINE}primeiro dar um jeito de conseguir uma{CLEAR}MT de Clarão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#33",
+      "source_sha256": "8d4933e1d98aa0d621971386bb1fc146b73e4f5676605e8a10b3a9e197a0040c",
+      "text": "Gold: Não seja boba, como é que a gente{NEWLINE}vai achar uma MT de Clarão aqui no meio{CLEAR}do nada?!{SCROLL}Gold: Esquece. Gente certinha e{NEWLINE}cautelosa demais como você,{CLEAR}Representante, me dá dor de cabeça.{CLEAR}Faça o que quiser. Não estou nem aí.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#34",
+      "source_sha256": "136c2a7ad5093f8c6ab4483b4e40be100d7654ddaa4135e854bdc3f992a7c70d",
+      "text": "Crystal: Se pode ser perigoso, o que{NEWLINE}há de errado em ter cuidado e levar{CLEAR}a sério...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#35",
+      "source_sha256": "2c5c21f7f4bb9434273a436993d6b83e779d6234045765f7e8d6d95c2c96c285",
+      "text": "Gold: ...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#36",
+      "source_sha256": "d9778950fca625ba33a2e94371a5fde25729098f11b98d45186f5a5dc572ae18",
+      "text": "Todo mundo diz que a minha memória é{NEWLINE}ruim. Mas o que há de mau em poder{CLEAR}esquecer as preocupações quando{CLEAR}quiser? Se o seu Pokémon tem uma que{CLEAR}não consegue esquecer, posso ajudar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#37",
+      "source_sha256": "2707bf975aefd5cc6d89020f5ae6f8edb85a44d3d77d40f4cc421ff2e1dba103",
+      "text": "Fazer esquecer um golpe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#38",
+      "source_sha256": "491eb3740cbfd9b38b459240459e8e17bff383219891407e50cc96054a34debe",
+      "text": "Não, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#39",
+      "source_sha256": "4f2d8a1b78121dd2f99543698dc8b62465fbdce49d1df6fe709cd642e8c87b0c",
+      "text": "Qual Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#40",
+      "source_sha256": "1b7e49a8c2b14ed932bffa7c1d08d91d786822862fda4862b5d5bb75fbd0bd90",
+      "text": "Hmm... E qual golpe ele deve esquecer?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#41",
+      "source_sha256": "21deda1ba673aa15353b80c9a0c1b1ad42a4c559d1a6c64b59a246eea646a89b",
+      "text": "Esquecer {VAR:0106:0}, certo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#42",
+      "source_sha256": "f0cf4766ed7f2cf4b469811cd45ad38b9e30ad8026b9ce6bd2bbeb88763608ad",
+      "text": "Venha me ver sempre que quiser fazer{NEWLINE}esquecer um golpe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#43",
+      "source_sha256": "a44e130cefa624161164b5c77d73ebcf6e797d1880bb38f823275a845710c58c",
+      "text": "O quê? Isto é um Ovo! Ele não aprendeu{NEWLINE}nenhum golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#44",
+      "source_sha256": "158f5d1c0fbc91ac7d960b3e02df66727a6564043a34a9a7068b0bb7eab519f6",
+      "text": "O quê? Este Pokémon só sabe um golpe.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#45",
+      "source_sha256": "2d19f3a8ef9d6f8b803a0e4e5f8a784ec33e1d0a9e62b79c0997ec03c70982f0",
+      "text": "Prontinho!{SCROLL}Seu Pokémon esqueceu {VAR:0106:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#46",
+      "source_sha256": "8a1f5a2ce69a735c3cd55124c3dd86c41982e1f84b6b8bc64f14883ad085000e",
+      "text": "Chikorita: Chiiii-ko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#47",
+      "source_sha256": "7ee4ae09e078edb72e240bc80663aace640c89f315b90f062cc0a66c15f91f1a",
+      "text": "Chikorita está brava.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#48",
+      "source_sha256": "5449ceb615884d74f287d3d1a6152308dffa7af31dff4cacaa0b57ac5a945fc3",
+      "text": "Yanma, use Picada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#49",
+      "source_sha256": "faab7889d423763938dbe95b81b680d5cf5100f2c5f93131dfb330fd3d252a8d",
+      "text": "Chikorita: Chii......{SCROLL}Chikorita está muito ferida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#50",
+      "source_sha256": "30c7022756544d7acd3ad4837b12fd87acfea635c5c38693ca5d8940959bedd6",
+      "text": "Capturar Chikorita?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#51",
+      "source_sha256": "c37d237bb929293e278fece55b6f9c7962935cc687c3f7061113fea936bb363e",
+      "text": "Esta Chikorita pulou do mato, então{NEWLINE}aproveitei e a derrotei. Aí ela não me{CLEAR}largou mais. Está decidida a me vencer.{CLEAR}Que chatice.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#52",
+      "source_sha256": "760f85fa8abd47d5e72c342fe6b274456a0fd53955d7e814a1d5c7e2d58acd8b",
+      "text": "{VAR:0103:0}: Então por que não a captura?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#53",
+      "source_sha256": "5f0a1d6b976ce9b100c4f18c842a92eb2f82fb4aaa9f44d8cd10991270f6bd46",
+      "text": "Eu só gosto do tipo Inseto. Não tenho{NEWLINE}interesse em tipos Planta molengas{CLEAR}assim. Se gostou, pegue você e me dê um{CLEAR}pouco de paz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#54",
+      "source_sha256": "943bda45d72b287d43896dd5afcc3384f0b6fa6ac6d80127d4b785a585da5616",
+      "text": "Perdi para o Líder Falkner quando{NEWLINE}desafiei o Ginásio de Violet. Sei que o{CLEAR}tipo Inseto leva desvantagem num{CLEAR}Ginásio Voador, mas vou treinar muito os{CLEAR}meus Pokémon Inseto e vencer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#55",
+      "source_sha256": "2ed6d4c4ff0dc0d5abfaa3de85fe6748ae8bdc6e19463352c1ad2cc7491c711c",
+      "text": "Yanma: Iaaa-ma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#56",
+      "source_sha256": "c05a5c55da0521c9b0544c4ec244bec1a22a7c06b1d115e0f86e4706fdddd05c",
+      "text": "Meu Oddish adora brincar com Pokémon{NEWLINE}selvagens, então sempre o levo para{CLEAR}passear no mato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#57",
+      "source_sha256": "6a9a88ce6262219b0b38e2d5355f074d276250b7bc4dd4548e4861ff7f961c88",
+      "text": "Oh, que Chikorita fofa! Você veio{NEWLINE}brincar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#58",
+      "source_sha256": "8e30a8102a85e0a04c53cdbc1e7b824ae96f363079c5325bf4887f4869a1a58a",
+      "text": "Chikorita: Chiko-chiko!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#59",
+      "source_sha256": "14b8ea0f0b8dffe90f081ef3c6ac692d2ef68a7668ca3e8658f0055e257f7caa",
+      "text": "Hã? Essa carinha... Você quer{NEWLINE}me enfrentar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#60",
+      "source_sha256": "50b638da4c803c614a377bf245cda5c4f5f79b8f801474ed0851291832874513",
+      "text": "Tá bom, claro! Vamos batalhar. Se você{NEWLINE}perder, vai ter que ser meu Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#61",
+      "source_sha256": "0655dc7e9b861f04463929b7eb7774dbb7787d22832bed52965bb8abf9064112",
+      "text": "Oddish, é a sua vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#62",
+      "source_sha256": "855f1fd3e333dadb0f0301d83cfd9a5c66256f3b7745bfcfa1e20158741a4b45",
+      "text": "Beleza, Oddish, use o seu golpe{NEWLINE}especial, Investida!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#63",
+      "source_sha256": "2c8adcd85059b59bc53968a77981593dfe46bfcd3786b5d8c23a6423c12e0236",
+      "text": "Oddish: Ooo...{SCROLL}Oddish desmaiou com o impacto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#64",
+      "source_sha256": "66f8c0b7eb390c1f3b5d10e95c7cda532309b841e669c2a34069cad42b6dc515",
+      "text": "Acorde, Oddish!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#65",
+      "source_sha256": "b3f738affcc086f97e915bb6faa16dc6cff3758108808643c67bdf620bf5e8f9",
+      "text": "Oddish: Ooo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#66",
+      "source_sha256": "c2aed66d456a67447ebe2487a52d4be6c7cefdc019effc5443c4780a8db233e1",
+      "text": "Ufa... Oddish, que bom que você{NEWLINE}está bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#67",
+      "source_sha256": "ab48ecb3e3e03483b9562da0316b6b967b2c5d47fc88c28ed663ea54caa0baaa",
+      "text": "Chikorita, o meu Oddish está ferido. A{NEWLINE}gente desiste. Chega de batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#68",
+      "source_sha256": "cbe6478b075765c629456b522cfe2bbc6185c0b980dc73e49511bf442e75fa0f",
+      "text": "Com licença, você tem tempo para uma{NEWLINE}batalha? Me ajuda a treinar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#69",
+      "source_sha256": "9d35b82ab48943cf647054b179a5d21c4cfb952a4b127321ad6416f145dda4e4",
+      "text": "Obrigada por me ajudar a treinar! Lá{NEWLINE}vou eu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0371#70",
+      "source_sha256": "49b9fa41f217b8a35f6ca1419f664e4baac104f461c8e7ad9397b3415995ce6c",
+      "text": "Uau, você é incrível! Sinto que aprendi{NEWLINE}muito nesta batalha. Obrigada por{CLEAR}treinar comigo. Aceite isto, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

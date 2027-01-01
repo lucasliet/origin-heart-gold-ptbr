@@ -8,7 +8,7 @@ import { PRESET_NAMES } from '../lib/camera-codes.mjs';
 interface Props { kind: 'outdoor' | 'indoor' }
 const { kind } = Astro.props;
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/camera/presets/*.png', { eager: true });
-const place = kind === 'outdoor' ? 'Route 1' : 'a Poké Mart';
+const place = kind === 'outdoor' ? 'Route 1' : 'um Poké Mart';
 const hex2 = (i: number) => i.toString(16).toUpperCase().padStart(2, '0');
 const shots = PRESET_NAMES.map((name: string, i: number) => ({
 	id: hex2(i), name, src: files[`../assets/camera/presets/${kind}-${i.toString(16).padStart(2, '0')}.png`].default,
@@ -18,7 +18,7 @@ const shots = PRESET_NAMES.map((name: string, i: number) => ({
 	{shots.map((s) => (
 		<li>
 			<figure>
-				<Image src={s.src} alt={`${place} with camera preset ${s.id}`} width={256} widths={[256, 512]} sizes="(max-width: 40rem) 45vw, 11rem" />
+				<Image src={s.src} alt={`${place} com a predefinição de câmera ${s.id}`} width={256} widths={[256, 512]} sizes="(max-width: 40rem) 45vw, 11rem" />
 				<figcaption><code>{s.id}</code> {s.name}</figcaption>
 			</figure>
 		</li>

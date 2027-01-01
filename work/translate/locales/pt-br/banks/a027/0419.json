@@ -1,0 +1,981 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 419,
+  "source_bank_sha256": "05811fbd22d69e05db1b894af22ec720eca9480af73e0412d90fe21a716e0026",
+  "strings": [
+    {
+      "ref": "a027/0419#0",
+      "source_sha256": "ccfc73c9ef5fa3e080008bfec81a3eda25cae863daa5343ab3fbc281a1207f8b",
+      "text": "Primeiro, preciso guardar os itens que{NEWLINE}os seus Pokémon estão segurando!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#1",
+      "source_sha256": "95191dc38665d4ee64f3630bd2bd38de045c744543292f2842763edc233cca0e",
+      "text": "Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#2",
+      "source_sha256": "da4377b0d3b8ad79f40f9d6b472dfc6190d0686e2f096188737385194dbb4018",
+      "text": "Pode entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#3",
+      "source_sha256": "74b4be1ee2c6c9eed420275defffaad944f6949d63297fefdb854f7b9637d673",
+      "text": "Bom trabalho! Vamos recuperar os{NEWLINE}seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#4",
+      "source_sha256": "e782e99e804192360b267fa8e6f8aff38483f14a6b10efb833546c963518ca5e",
+      "text": "A seguir, a rodada nº {VAR:0135:0}!{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#5",
+      "source_sha256": "af57fb3f1fd4579c23f0318d9ce56e11b1a2a903fd90936a4e9c5c81ccd3f214",
+      "text": "Quer salvar a última batalha como Vídeo{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#6",
+      "source_sha256": "bc182aa9f140d87c33b4d62565c70ff4191dde99f9f8ecd63264ce0ee9d7fa47",
+      "text": "A batalha de {VAR:0103:0} foi salva como{NEWLINE}Vídeo de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#7",
+      "source_sha256": "cc3e519942a82f2a1bc930dd91fa63023e0a937efd28c1dfacfe45b03fb9ccb2",
+      "text": "Houve um erro. Não foi possível salvar{NEWLINE}o vídeo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#8",
+      "source_sha256": "fda6818592ce7e77a4cfe8999e7a2e6d814d03927f44042cf010e820db2bb00d",
+      "text": "Apagar o Vídeo de Batalha atual e{NEWLINE}salvar a última batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#9",
+      "source_sha256": "13fabfb7b877b1f515e3d59f466443f022567431d1d7464e43d39c6a04617e28",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#10",
+      "source_sha256": "10c39831197fb3685b6100d55c067b08149e04c2251ee9376467b8763540558e",
+      "text": "Quer salvar e fazer uma pausa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#11",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#12",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#13",
+      "source_sha256": "7095c9c1c881560d48282d0affced8b76dc889f7d8d411716538d876fb095c60",
+      "text": "Quer desistir deste desafio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#14",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#15",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#16",
+      "source_sha256": "22d5c6aced9c4480b603e7b75a816ea3f8e5e5629af30ed012455a2cdae0f700",
+      "text": "Espere a escolha de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#17",
+      "source_sha256": "b14eeaab633716b2476d84567857705d4fea675f908ee44ed5132d1437d905f9",
+      "text": "{VAR:0103:0} escolheu descansar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#18",
+      "source_sha256": "ce2090eea016dd4547b89f8785f58bfff2f19a596269a5836cf5956808b076d0",
+      "text": "{VAR:0103:0} escolheu desistir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#19",
+      "source_sha256": "5366a0a51378737ca96c0468768608104ed33b2570e83e90dea4f82c4997229a",
+      "text": "Boas-vindas à Roleta de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#20",
+      "source_sha256": "f0e9ce23c135541b5d696dcbf961f85423cc8bc7ff5d1c7d38ae05306e023c2a",
+      "text": "Rodada nº {VAR:0135:0}! É hora do desafio!{NEWLINE}Vamos lá!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#21",
+      "source_sha256": "9e465bb591db2e926f7841207056d8a706dc181f49f4fdffcb7c9d0e1f689dcc",
+      "text": "Rápido!! Gire a roleta e tente{NEWLINE}a sorte!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#22",
+      "source_sha256": "4a03a188ba135ec5feca4006e8fd21c55e66c14c83952f0b3f5e12b5d01e5f82",
+      "text": "E o evento desta vez é este!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#23",
+      "source_sha256": "99fab4ee0faa3e8871beb86ef148f99c05510ef99d91b2a251059f0e8c6379b8",
+      "text": "Os Pokémon de {VAR:0103:0} vão começar com{NEWLINE}menos PS!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#24",
+      "source_sha256": "1c5b766bf21bd5ffc3e527c2eda11a0ad190224e5aa277d3393a6872f62cab24",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar com menos PS!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#25",
+      "source_sha256": "67866fd8a2bbcb92ad3d9a259751a17add8cab3ca5d24892ff4a75a95e923ce2",
+      "text": "Os Pokémon de {VAR:0103:0} vão começar com{NEWLINE}a força aumentada!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#26",
+      "source_sha256": "94b208e721be3180c46ea81226e79f20b6c9c7407944b3b152504e15272102cf",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar com a força aumentada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#27",
+      "source_sha256": "a6337f203190283e9b952f8be1ed4e7cf88e6293cd8cca7243544cdc0e5f8947",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar envenenados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#28",
+      "source_sha256": "a3bb84c80ce12a20e736e595cf228f6e2852a035d4a24807471833a8bcf58042",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar envenenados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#29",
+      "source_sha256": "daf273b8cd6cb086a81ef0aa749d94835bb51a4ebb4f3b3cbf5847cdb381b519",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar paralisados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#30",
+      "source_sha256": "0ead746a80edab79bef542b34c4fe5f10e96dd8b4fd037c982566fbce2d2b932",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar paralisados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#31",
+      "source_sha256": "cdea5527d87c62fbb9b45ce93efa19325d9bbc33d557afbbd69fa40c0b5482aa",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar queimados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#32",
+      "source_sha256": "b40c0dd0597fedf411277063ab251aa3de6e6b00fb61b437da9965d397abde22",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar queimados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#33",
+      "source_sha256": "1ffd1e57fb84ec591646dca4b53a2265e8abb98ef5ca5e8e7b33e015c75c5d6d",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar adormecidos!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#34",
+      "source_sha256": "2db71e9af5f2df4ca53a1093b92750c3ca03e3214b940a123059ccdb2f6281a1",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar adormecidos!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#35",
+      "source_sha256": "f6751f4af2325a02615b191e822456d6bbbc171844ab7b73abd96b6b5dbbc488",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar congelados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#36",
+      "source_sha256": "ea9aa2fe9f5aec7954c872f6fdbe7a0b6da8be87f3fd531d3a0c70d89b45de51",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar congelados!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#37",
+      "source_sha256": "adcb42ffdcd2210011d0aedab0eeeaa1788854e38d14e90b661e78c8fbbf1c44",
+      "text": "Os Pokémon de {VAR:0103:0}{NEWLINE}ganharam {VAR:0108:2}!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#38",
+      "source_sha256": "08e389c5a6bd4a583f095fe46f351f2e866b9daa83b73b5ccc96c4e5d0756b9c",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1}{NEWLINE}ganharam {VAR:0108:2}!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#39",
+      "source_sha256": "cef6e458ce822a45042b73175fa05d26c39e1144d68b836717874a8bbcab8de7",
+      "text": "Por aqui, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#40",
+      "source_sha256": "a39a479cf88c30313a2bd987ea727f5b6efda7650d9fc83de36733de0a8edf06",
+      "text": "Esta batalha será sob sol forte!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#41",
+      "source_sha256": "45b958aa1098106a041b7eddd9fadbdbd8dc0a7043e9332135214f7a1e48e10b",
+      "text": "Esta batalha será debaixo de{NEWLINE}chuva forte!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#42",
+      "source_sha256": "fa4c780f4877cc22e6439a89760ea36cca1bea7b09d1c2ae203df27b9e5c2107",
+      "text": "Esta batalha será em plena tempestade{NEWLINE}de areia!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#43",
+      "source_sha256": "3c2d4f3e58f11b7fd50d9145bf442b2269e2d6d9a42a37261f3633a3530d2217",
+      "text": "Esta batalha será debaixo de granizo!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#44",
+      "source_sha256": "f3be563ee3ebd149c6b84e29db260100cdde827464e20e981cca6be938346846",
+      "text": "Esta batalha será no meio de uma{NEWLINE}névoa densa!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#45",
+      "source_sha256": "a6c2fb170bd36230ed37689dd645ca9ec320a165fbe24b220662772b9aed3caf",
+      "text": "Esta batalha será num lugar de espaço e{NEWLINE}tempo distorcidos!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#46",
+      "source_sha256": "e3118bf1c0da3c72c9c6b57d6b002e13f42caf402dcc2a151de247424a46375e",
+      "text": "Confiram os seus Pokémon e que comece{NEWLINE}a batalha!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#47",
+      "source_sha256": "93ff320a50f426f5fc1dffa0ff5e52a713c48c3765a2b37cd670ce2db289c5cc",
+      "text": "A partir da próxima rodada, a roleta vai{NEWLINE}girar mais rápido!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#48",
+      "source_sha256": "01d824321df02a77cbcc4669649c033c012a2620f137c84dee435070a3d945d1",
+      "text": "A partir da próxima rodada, a roleta vai{NEWLINE}girar mais devagar!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#49",
+      "source_sha256": "a9eb0311e08da1e0c27b1eb60bf10a9a51bf22b4afa6d723c69cf1527d651593",
+      "text": "A partir da próxima rodada, o giro da{NEWLINE}roleta vai ser aleatório!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#50",
+      "source_sha256": "3ea9deb38ab496e24bf247a21f0434c79ca4393a559aa947f158ffdad786a96b",
+      "text": "{VAR:0103:0} ganhou {VAR:0133:2} BP de presente!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#51",
+      "source_sha256": "41f3232a72babcd839c375f592c722a328a5812e418497a93faedc9783050361",
+      "text": "{VAR:0103:0} e {VAR:0103:1} ganharam {VAR:0133:2} BP{NEWLINE}de presente!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#52",
+      "source_sha256": "3e36fbccc1afd0f573cd3d8f897e3488e4336d872375cc4340fe31a60f44d59c",
+      "text": "Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#53",
+      "source_sha256": "32a4d30b55e403b1ddaf12a009bb4ba4b7100338303736b7ac0a63ac705a1dc7",
+      "text": "Oh! Que sorte!! Você pulou a batalha!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#54",
+      "source_sha256": "a0d65f210bad66399d93fad049e84802583a1317f5df33bfe5fb819986eededa",
+      "text": "Que pena!! Desta vez, não há evento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#55",
+      "source_sha256": "3fc9aaa757978251e6441908d1d9f8553a82f6721d5c31f2fda65a75a93040b3",
+      "text": "Então, que comece a batalha!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#56",
+      "source_sha256": "86337556c21d4594ce06040f280b9f081ee6fca9a9cfaf1691972a451525d4fc",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar envenenados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nada mudou nos Pokémon de {VAR:0103:0}!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#57",
+      "source_sha256": "7ca9f47b30581716bbd5b6fe974a810f1a19804ffaac6ce2e41f6760f6b974d0",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar envenenados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum dos Pokémon foi envenenado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#58",
+      "source_sha256": "02c21374815956959cca08eacba92eed8cf14c15bc5b57a52db858affb75c0a7",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar paralisados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum Pokémon de {VAR:0103:0}{NEWLINE}foi paralisado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#59",
+      "source_sha256": "3411b89555955a5c83425ec3f688587b219f33f2b5b3b7d582ee65d1d9c33c45",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar paralisados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum dos Pokémon foi paralisado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#60",
+      "source_sha256": "89ea021e1d0fa0c37ba25800768f0577a4e0c00caec32fbce62e070bd3852754",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar queimados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum Pokémon de {VAR:0103:0}{NEWLINE}foi queimado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#61",
+      "source_sha256": "eb33248512166fba9bbae040f08caf3eb393f1d8974ec872dbdc75ba4e42bfe6",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar queimados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum dos Pokémon foi queimado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#62",
+      "source_sha256": "2da8d3930a5780229aae8f18d1b9bdc9e27b13e8ee906a7a4501d9bbac0ac907",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar adormecidos...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum Pokémon de {VAR:0103:0} adormeceu!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#63",
+      "source_sha256": "3dae7ad7fc5acbced264911190b780f8057488fe9c21cd28ff449cd1ce10a7c7",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar adormecidos...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum dos Pokémon adormeceu!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#64",
+      "source_sha256": "b5b7e5cadc2ba3196da1926c3353c82b193afe9880d1743de85e52fcba264d11",
+      "text": "Os Pokémon de {VAR:0103:0} vão{NEWLINE}começar congelados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum Pokémon de {VAR:0103:0} pode{NEWLINE}ser congelado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#65",
+      "source_sha256": "db9757ae412ce42aba755580568d4ec1b23847cefe5fa2a5980e0fe21d0f45ed",
+      "text": "Os Pokémon de {VAR:0103:0} e {VAR:0103:1} vão{NEWLINE}começar congelados...{SCROLL}Oh!! Que sorte!!{SCROLL}Nenhum dos Pokémon foi congelado!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#66",
+      "source_sha256": "02e288d5cdedc8d61d1182896708d3133e6755cb4df157a679fe4a77d5709a19",
+      "text": "7 vitórias seguidas! Parabéns!{SCROLL}Aqui estão os seus Pontos de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#67",
+      "source_sha256": "97bd3ff43c3d9e89575562f0a6c6d56b8937b694155762c30fb5e9d502eeb84f",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#68",
+      "source_sha256": "daff9a0d87e685d77ff440c318226d55fd25629326b801359d027dd8409289ac",
+      "text": "Você não pode ter mais Pontos de{NEWLINE}Batalha do que isso.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#69",
+      "source_sha256": "17265f2fd4cf0c538bb6dcc6c3a1ee040c3b5526f75dd3d964c1aa57730e4482",
+      "text": "Vou devolver os itens que{NEWLINE}estavam guardados!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#70",
+      "source_sha256": "cea8de5769caf276f97c039b1801ee52594bafc524904ceba979c83aa233acae",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#71",
+      "source_sha256": "17265f2fd4cf0c538bb6dcc6c3a1ee040c3b5526f75dd3d964c1aa57730e4482",
+      "text": "Vou devolver os itens que{NEWLINE}estavam guardados!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#72",
+      "source_sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "text": "CONTINUAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#73",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "GRAVAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#74",
+      "source_sha256": "fff33732fc978a09a1bbdd36973dcd593ace255840e33b34b0996a436bfe4201",
+      "text": "DESCANSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#75",
+      "source_sha256": "498e1d59b4d787ee29cafe969574585589db49a4c02c093e8fca5e3b50600764",
+      "text": "DESISTIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#76",
+      "source_sha256": "3d9056481ade86a2e782f47b9b59031f715ce9ee1064c9095810c9489a2ed616",
+      "text": "Parabéns!{SCROLL}Você já provou a sua força de sobra. A{NEWLINE}nossa consultora mal pode esperar para{CLEAR}batalhar com você!{SCROLL}Enfrente a Estrela da Roleta! Já se{NEWLINE}preparou para isso?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#77",
+      "source_sha256": "e2fb77a18840670b38ac5c622d58ad4619d34b2ad3ac4112367411b350671616",
+      "text": "Dahlia: ♪ (cantarola, despreocupada,{NEWLINE}que a vida é uma grande aposta) ♪{SCROLL}Dahlia: Hehe, vivo cantarolando isso.{NEWLINE}Mas um Campeão que esmaga o azar com{CLEAR}pura habilidade não deve se identificar{CLEAR}muito com a letra.{SCROLL}Se hoje eu fizer você sentir como a{NEWLINE}sorte é importante, já saio ganhando!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#78",
+      "source_sha256": "b57ef42e6c913cfa191e216c959093fc92aeda25ffd9caf70b8d0bd7e6872b4f",
+      "text": "Dahlia: ♪ (cantarola, despreocupada,{NEWLINE}que a vida é uma grande aposta) ♪{SCROLL}Dahlia: Não foi só a sorte que trouxe{NEWLINE}você até aqui.{SCROLL}Eu, que sempre admirei você, sei disso{NEWLINE}melhor do que ninguém.{SCROLL}Dahlia: Mas ainda quero conferir: com a{NEWLINE}deusa da sorte do meu lado, será que{CLEAR}consigo alcançar você, nem que seja{CLEAR}um pouquinho?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#79",
+      "source_sha256": "277986cfb001ff9d684c082f54234772da9f68791a49b99f801ddd2df475a15e",
+      "text": "Dahlia: Que incrível! Você ama os seus{NEWLINE}Pokémon, e eles confiam em você.{SCROLL}Por isso, venha o que vier, você{NEWLINE}supera. Foi uma vitória perfeita!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0419#80",
+      "source_sha256": "a7bc5b63e2e3f47750d374ea2e0355e8dbd1b3f2e7973f10959b5c621ea37914",
+      "text": "Dahlia: Você é mesmo incrível!{NEWLINE}Transformar azar em sorte é coisa que{CLEAR}só um Campeão consegue!{SCROLL}Dahlia: A Dahlia está feliz da vida por{NEWLINE}ter batalhado com você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

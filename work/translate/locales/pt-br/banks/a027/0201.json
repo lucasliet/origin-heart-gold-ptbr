@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 201,
+  "source_bank_sha256": "f6786d7bb6f6ac3598ebd56c8d5aaee3df34cb309199068c27402ca7b7a61d03",
+  "strings": [
+    {
+      "ref": "a027/0201#0",
+      "source_sha256": "c15c345ef6929c6046413d0360ee2c6b012490087d46cf4caba35b9957a567ed",
+      "text": "{VAR:0100:0} desmaiou!{SCROLL}{VAR:0103:1} não tem mais Pokémon que{NEWLINE}possam lutar!{SCROLL}Derrota na batalha contra o{NEWLINE}Garoto {VAR:0103:2}...{SCROLL}{VAR:0103:1} pagou ${VAR:0137:3} de prêmio.{SCROLL}... ... ... ...{SCROLL}{VAR:0103:1} perdeu os sentidos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0201#1",
+      "source_sha256": "8a1d73afdcade0598317470d83c6effc5f65e247f2b2b3e5297befe63e7bc9fe",
+      "text": "{VAR:0100:0} desmaiou!{SCROLL}{VAR:0103:1} não tem mais Pokémon que{NEWLINE}possam lutar!{SCROLL}{VAR:0103:1} entrou em pânico e deixou{NEWLINE}cair ${VAR:0137:3}...{SCROLL}... ... ... ...{SCROLL}{VAR:0103:1} perdeu os sentidos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0201#2",
+      "source_sha256": "cc48c04b8adcc49d0e75b07d9ba281836431e21f1e43e5a3c230490ece88ba29",
+      "text": "{VAR:0100:0} desmaiou...{SCROLL}{VAR:0103:1} não tem mais Pokémon que{NEWLINE}possam lutar!{SCROLL}{VAR:0103:1} levou um susto e deixou{NEWLINE}cair ${VAR:0137:3}...{SCROLL}... ... ... ...{SCROLL}{VAR:0103:1} perdeu os sentidos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0201#3",
+      "source_sha256": "383d4c8bed26c6dc8099b3f7ee1af571855e60bb1af3c041ea58441613a158e2",
+      "text": "{VAR:0103:0} correu até{NEWLINE}um Centro Pokémon para{NEWLINE}proteger os Pokémon exaustos{NEWLINE}e desmaiados...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0201#4",
+      "source_sha256": "6e5bde921030b9fcd8d7b8b74f1bd026577a2614a00521048dcb65802dd9334d",
+      "text": "{VAR:0103:0} correu de volta{NEWLINE}para casa para proteger{NEWLINE}os Pokémon exaustos{NEWLINE}e desmaiados...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

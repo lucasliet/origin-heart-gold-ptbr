@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 9,
+  "source_bank_sha256": "3c898b7abaf3b5fd34fcfa905f73d75e3d6927e684786c9454eb74ae5a7d3bf3",
+  "strings": [
+    {
+      "ref": "a027/0009#0",
+      "source_sha256": "0fa513f8ae258db74ebe53e3f2d465c9e22c459b898f2a5cbe7559b0d77a5694",
+      "text": "Não foi possível salvar os{NEWLINE}dados.{NEWLINE}{NEWLINE}Desligue o console e coloque{NEWLINE}o cartão DS de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0009#1",
+      "source_sha256": "9e877a93caa53d864035757874e259a0cf6fb398f76b4f653e80249f6f8c053a",
+      "text": "Não foi possível salvar os dados.{NEWLINE}{NEWLINE}A memória de backup falhou ou{NEWLINE}o cartão DS está gasto.{NEWLINE}Você pode continuar jogando,{NEWLINE}mas não vai poder salvar.{NEWLINE}{NEWLINE}Desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

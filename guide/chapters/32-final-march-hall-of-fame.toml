@@ -1,93 +1,93 @@
 id = "ch32-final-march-hall-of-fame"
 order = 32
-title = "Chapter 32: The Final March and the Final Hall of Fame"
-summary = "Team Rocket's all-out war: the Radio Tower broadcast, Victory Road, Mewtwo, the Elite Four rooms and Giovanni in the Hall of Fame."
+title = "Capítulo 32: A Marcha Final e o Hall da Fama Final"
+summary = "A guerra total da Equipe Rocket: a transmissão da Torre de Rádio, Victory Road, Mewtwo, as salas da Elite dos Quatro e Giovanni no Hall da Fama."
 kind = "story"
 hidden_items = ["Goldenrod City", "Victory Road", "Victory Road 2F", "Victory Road 3F", "Indigo Plateau"]
 intro = """
-Goodshow sends you home to rest. While you rest, Team Rocket launches an all-out war: it attacks the Goldenrod Radio Tower and then Pokémon League HQ. As the Hero Champion you broadcast a call to arms from the Radio Tower and then march on the Indigo Plateau through Victory Road, the plateau slope and the Elite Four's rooms, now held by Team Rocket Executives, to Giovanni in the Hall of Fame. Your **final Hall of Fame entry** ends the story. Everything after it is postgame.
+Goodshow manda você para casa descansar. Enquanto você descansa, a Equipe Rocket inicia uma guerra total: ataca a Torre de Rádio de Goldenrod e depois o Quartel-General da Liga Pokémon. Como Campeão Herói, você transmite um chamado às armas pela Torre de Rádio e marcha sobre Indigo Plateau pela Victory Road, pela encosta do planalto e pelas salas da Elite dos Quatro, agora tomadas por Executivos da Equipe Rocket, até Giovanni no Hall da Fama. Sua **entrada final no Hall da Fama** encerra a história. Tudo depois dela é pós-jogo.
 
-**Main quest in this chapter:** broadcast from the Radio Tower, fight through Victory Road (Blue's fake, your companions), win the Multi Battle with Mewtwo's help, beat the four Elite Four rooms, Archer and Ariana, and then Giovanni's three battles in a row.
+**Missão principal neste capítulo:** transmitir da Torre de Rádio, abrir caminho pela Victory Road (o sósia de Blue, seus companheiros), vencer a Batalha Múltipla com a ajuda de Mewtwo, passar pelas quatro salas da Elite dos Quatro, Archer e Ariana, e vencer as três batalhas seguidas de Giovanni.
 
-**Things you can still lose here:** every romance confession (one per game), Mewtwo (take it before the Elite Four), and the Six Island chief's trial (Chapter 31). All of these close with the final Hall of Fame entry. **There is no healing inside the Elite Four's rooms.**
+**Coisas que você ainda pode perder aqui:** todas as declarações de romance (uma por jogo), Mewtwo (pegue antes da Elite dos Quatro) e a prova do chefe de Six Island (Capítulo 31). Tudo isso fecha com a entrada final no Hall da Fama. **Não há cura dentro das salas da Elite dos Quatro.**
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**Home and the Radio Tower.** Goodshow tells you to go home and rest while Team Rocket has not yet launched its all-out war. Rest at home in Pallet Town; then Team Rocket attacks the Radio Tower in Goldenrod City and League HQ. Go to the Observation Deck at the top of the Radio Tower: the director lets you broadcast live to the whole region, a call to arms that has the Gym Leaders ship supplies to Goldenrod and Saffron. The broadcast switches on the Victory Road scenes, and it also opens **Misty's confession** in the Cerulean Gym for male players (she asks why you are not at the Indigo Plateau).
+**Casa e a Torre de Rádio.** Goodshow diz para você ir para casa descansar enquanto a Equipe Rocket ainda não começou a guerra total. Descanse em casa em Pallet Town; então a Equipe Rocket ataca a Torre de Rádio em Goldenrod City e o QG da Liga. Vá ao Mirante no topo da Torre de Rádio: o diretor deixa você transmitir ao vivo para toda a região, um chamado às armas que faz os Líderes de Ginásio enviarem suprimentos a Goldenrod e Saffron. A transmissão ativa as cenas da Victory Road e também libera a **declaração de Misty** no Ginásio de Cerulean para jogadores meninos (ela pergunta por que você não está em Indigo Plateau).
 """
 unlocks = ["q-0042"]
-evidence = "script file 31 (script 29: @3322 and @3854 SetVar 0x40a2 = 20 after the pilgrimage report, 'go home and get some rest'), file 843 (script 4 @1025 SetVar 0x40a2 = 21), file 842 (script 15 @5078 SetVar 0x40a2 = 22, many flags set and cleared), file 34 (Radio Tower: the live broadcast, @3187 ClearFlag 2311, @3191 ClearFlag 2312; @6164 SetVar 0x40a2 = 23). guide/02 q-0042 (Misty's confession: after the live broadcast, before the final Hall of Fame; file 758 L6418 needs flag 2311 clear)."
+evidence = "arquivo de script 31 (script 29: @3322 e @3854 SetVar 0x40a2 = 20 após o relatório da peregrinação, 'vá para casa e descanse'), arquivo 843 (script 4 @1025 SetVar 0x40a2 = 21), arquivo 842 (script 15 @5078 SetVar 0x40a2 = 22, muitas flags marcadas e limpas), arquivo 34 (Torre de Rádio: a transmissão ao vivo, @3187 ClearFlag 2311, @3191 ClearFlag 2312; @6164 SetVar 0x40a2 = 23). guide/02 q-0042 (declaração de Misty: após a transmissão ao vivo, antes do Hall da Fama final; arquivo 758 L6418 exige flag 2311 limpa)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Victory Road.** On 1F **Blue** is stuck in a stalemate against a Team Rocket fake of himself, and you must say which Blue is real. **"The right one is the real Blue"** is correct; the wrong answer cannot be undone, makes you fight the real Blue as well and closes Blue's romance route for female players. Your companions fight Team Rocket on Victory Road and stay behind to heal: **talk again only to the partner you chose** to get a confession (one per game). On **3F**, after the barrier at the gate is broken, Silver and Crystal have two more scenes, and the side that lost the Vermilion construction-site dispute (Chapter 5) comes back there.
+**Victory Road.** No 1F **Blue** está preso em um impasse contra um sósia da Equipe Rocket, e você precisa dizer qual Blue é o verdadeiro. **"O da direita é o verdadeiro Blue"** é a certa; a resposta errada não pode ser desfeita, obriga você a enfrentar o verdadeiro Blue também e fecha a rota de romance de Blue para jogadoras meninas. Seus companheiros enfrentam a Equipe Rocket na Victory Road e ficam para trás para curar: **fale novamente apenas com o par que você escolheu** para ter uma declaração (uma por jogo). No **3F**, depois que a barreira no portão é quebrada, Silver e Crystal têm mais duas cenas, e o lado que perdeu a disputa da obra de Vermilion (Capítulo 5) volta lá.
 """
 unlocks = ["q-0019", "q-0021", "q-0173"]
-evidence = "guide/01 q-0019 (script file 109 script 12: the wrong answer sets flag 2153), q-0021 (file 109 scripts 14, 18, 21, 24: confession spots, one confession per game; flags 1618 and 1645), guide/06 q-0173 (Victory Road 3F; file 110), guide/03 q-0020 note (the fake ball, placed in Chapter 13). The Victory Road objects wait for flag 2311 to be cleared by the Radio Tower broadcast (guide/01 q-0021 Source)."
+evidence = "guide/01 q-0019 (arquivo de script 109 script 12: a resposta errada marca flag 2153), q-0021 (arquivo 109 scripts 14, 18, 21, 24: pontos de declaração, uma declaração por jogo; flags 1618 e 1645), guide/06 q-0173 (Victory Road 3F; arquivo 110), nota de guide/03 q-0020 (a Poké Ball falsa, colocada no Capítulo 13). Os objetos da Victory Road aguardam a limpeza da flag 2311 pela transmissão da Torre de Rádio (Fonte de guide/01 q-0021)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**The Indigo Plateau slope and Mewtwo.** At the top of Victory Road Cyrus and Charon raise a spatial barrier. **Mewtwo** breaks Palkia's barrier and you win a **Multi Battle** at its side. Afterwards Mewtwo waits in the middle of the path, about 28 steps north of the Victory Road exit, and says: "Once you have sorted out your team... come find me here." **Take it before you enter the Elite Four** (it closes for good). About nine steps north of Mewtwo, **Steven** (female players) and **Cynthia** (male players) rest by the path: talk to your chosen partner for a confession if the romance route is on and nobody else has been confessed to.
+**A encosta de Indigo Plateau e Mewtwo.** No alto da Victory Road, Cyrus e Charon erguem uma barreira espacial. **Mewtwo** quebra a barreira de Palkia e você vence uma **Batalha Múltipla** ao lado dele. Depois Mewtwo espera no meio do caminho, cerca de 28 passos ao norte da saída da Victory Road, e diz: "Quando tiver organizado sua equipe... venha me procurar aqui." **Pegue-o antes de entrar na Elite dos Quatro** (ele fecha para sempre). Cerca de nove passos ao norte de Mewtwo, **Steven** (jogadoras meninas) e **Cynthia** (jogadores meninos) descansam junto ao caminho: fale com o par escolhido para uma declaração se a rota do romance estiver ativa e ninguém mais tiver recebido declaração.
 """
 unlocks = ["q-0194", "q-0195"]
-evidence = "guide/07 q-0194 (final chapter, after Mewtwo breaks Palkia's barrier; 'The final Hall of Fame removes it for good, and once you walk into the Elite Four's rooms you can't come back out'; script file 923 script 31), q-0195 (file 923 scripts 29, 30; zone 85 in this hack)."
+evidence = "guide/07 q-0194 (capítulo final, depois que Mewtwo quebra a barreira de Palkia; 'O Hall da Fama final o remove para sempre, e quando você entra nas salas da Elite dos Quatro não dá mais para voltar'; arquivo de script 923 script 31), q-0195 (arquivo 923 scripts 29, 30; zona 85 nesta hack)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**The Elite Four's rooms under Team Rocket.** Once you go through the Elite Four door you cannot come back and the attendants cannot heal you; a Rocket nurse in the entrance hall heals your party for **$10,000** a time. In each of the four rooms two Executives wait (Archie and Charon in Lorelei's, Maxie and Cyrus in Agatha's, Proton and Petrel in Bruno's, the Marauder and Lawrence in Lance's): fight them one after the other or as a Double Battle. Then **Archer and Ariana** in a Double Battle.
+**As salas da Elite dos Quatro sob a Equipe Rocket.** Depois de atravessar a porta da Elite dos Quatro você não pode voltar e as atendentes não podem curar você; uma enfermeira Rocket no hall de entrada cura sua equipe por **$10.000** cada vez. Em cada uma das quatro salas esperam dois Executivos (Archie e Charon na de Lorelei, Maxie e Cyrus na de Agatha, Proton e Petrel na de Bruno, o Marauder e Lawrence na de Lance): enfrente-os um após o outro ou em Batalha em Dupla. Depois **Archer e Ariana** em uma Batalha em Dupla.
 """
 unlocks = ["q-0196"]
-evidence = "guide/07 q-0196 (script file 816 script 12 L1556-L1632 the $10,000 heal, script 9 the door; files 817-820 the four rooms; the pairings and choices in the quest table)."
+evidence = "guide/07 q-0196 (arquivo de script 816 script 12 L1556-L1632 a cura de $10.000, script 9 a porta; arquivos 817-820 as quatro salas; os pares e escolhas na tabela da missão)."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Giovanni and the final Hall of Fame.** In the Hall of Fame Giovanni waits with three battles in a row: a single battle (Arceus, Dialga, Nidoking, Empoleon and more), a Double Battle against Giovanni and his Cerulean Cave double (Mewtwo, Rhydon, Tyranitar, Arcanine and more), and finally a single battle against a lone **Lv. 100 Beedrill**. Your final entry into the Hall of Fame ends the story and **closes for good** the Six Island chief's trial, Mewtwo, and every confession scene (Victory Road, the plateau slope, Victory Road 3F and Misty's). Postgame starts at home in Pallet Town.
+**Giovanni e o Hall da Fama final.** No Hall da Fama, Giovanni espera com três batalhas seguidas: uma batalha simples (Arceus, Dialga, Nidoking, Empoleon e outros), uma Batalha em Dupla contra Giovanni e seu sósia de Cerulean Cave (Mewtwo, Rhydon, Tyranitar, Arcanine e outros) e, por fim, uma batalha simples contra um único **Beedrill Nv. 100**. Sua entrada final no Hall da Fama encerra a história e **fecha para sempre** a prova do chefe de Six Island, Mewtwo e todas as cenas de declaração (Victory Road, encosta do planalto, Victory Road 3F e a de Misty). O pós-jogo começa em casa em Pallet Town.
 """
 closes = ["q-0167", "q-0194", "q-0021", "q-0042", "q-0173", "q-0195"]
-evidence = "script file 822 (script 1: @2570 SetVar 0x40a2 = 25; the final entry L2450-L2582 sets flag 2261; first-entry path L20-L316 with flag 2404; L870 the final-chapter path var 0x409e = 18), file 815 (@3815 SetVar 0x40a2 = 24 on the Indigo Plateau). Closes: guide/06 q-0167 ('only before your final Hall of Fame entry'), guide/07 q-0194 ('missable ... the final Hall of Fame removes it for good'), guide/01 q-0021 ('Confession ... before your final Hall of Fame entry'), guide/02 q-0042 ('Missable: after the final Hall of Fame she only offers practice battles'), q-0173 and q-0195 (confession scenes before the final entry)."
+evidence = "arquivo de script 822 (script 1: @2570 SetVar 0x40a2 = 25; a entrada final L2450-L2582 marca flag 2261; caminho da primeira entrada L20-L316 com flag 2404; L870 o caminho do capítulo final var 0x409e = 18), arquivo 815 (@3815 SetVar 0x40a2 = 24 em Indigo Plateau). Fecha: guide/06 q-0167 ('apenas antes da sua entrada final no Hall da Fama'), guide/07 q-0194 ('perdível ... o Hall da Fama final o remove para sempre'), guide/01 q-0021 ('Declaração ... antes da sua entrada final no Hall da Fama'), guide/02 q-0042 ('Perdível: após o Hall da Fama final ela só oferece batalhas de treino'), q-0173 e q-0195 (cenas de declaração antes da entrada final)."
 
 [[quests]]
 id = "q-0042"
 missable = true
-available_note = "A mixed entry: the confession (male players, Cerulean Gym, after the broadcast) closes at the final Hall of Fame; Misty's dates are postgame."
+available_note = "Um tópico misto: a declaração (jogadores meninos, Ginásio de Cerulean, após a transmissão) fecha no Hall da Fama final; os encontros de Misty são pós-jogo."
 
 [[quests]]
 id = "q-0019"
-available_note = "One chance: the wrong answer cannot be undone."
-level_note = "The real Blue's team is Lv. 96-97."
+available_note = "Chance única: a resposta errada não pode ser desfeita."
+level_note = "A equipe do verdadeiro Blue é Nv. 96-97."
 
 [[quests]]
 id = "q-0021"
 missable = true
-available_note = "A mixed entry: confessions on Victory Road close at the final Hall of Fame; Yellow's dates and your house are postgame."
+available_note = "Um tópico misto: as declarações na Victory Road fecham no Hall da Fama final; os encontros de Yellow e sua casa são pós-jogo."
 
 [[quests]]
 id = "q-0173"
 missable = true
-available_note = "One confession per game: only talk to your chosen partner."
+available_note = "Uma declaração por jogo: fale apenas com o par escolhido."
 
 [[quests]]
 id = "q-0194"
 missable = true
-available_note = "Take it before you enter the Elite Four: the final Hall of Fame removes it for good."
+available_note = "Pegue-o antes de entrar na Elite dos Quatro: o Hall da Fama final o remove para sempre."
 
 [[quests]]
 id = "q-0195"
 missable = true
-available_note = "Needs the love reading from the Goldenrod fortune-teller, no earlier confession and an open partner route."
+available_note = "Exige a leitura amorosa da cartomante de Goldenrod, nenhuma declaração anterior e uma rota de par aberta."
 
 [[quests]]
 id = "q-0196"
-available_note = "There is no healing inside the Elite Four's rooms."
-level_note = "Giovanni's last Pokémon is a Lv. 100 Beedrill."
+available_note = "Não há cura dentro das salas da Elite dos Quatro."
+level_note = "O último Pokémon de Giovanni é um Beedrill Nv. 100."

@@ -1,669 +1,669 @@
-# Vermilion City to Celadon City
+# Vermilion City a Celadon City
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Vermilion City: the construction-site dispute (choose a side)](#vermilion-city-the-construction-site-dispute-choose-a-side)
-- [Vermilion City: the Good Rod (show Ryochi a Horsea)](#vermilion-city-the-good-rod-show-ryochi-a-horsea)
-- [Vermilion City: the Pokémon Fan Club (three members → Bike Voucher)](#vermilion-city-the-pokémon-fan-club-three-members--bike-voucher)
-- [Vermilion City: the seaside cook (Shoal Salt + Big Mushroom)](#vermilion-city-the-seaside-cook-shoal-salt--big-mushroom)
-- [S.S. Anne: Teddiursa's honey and the salt (starts the party)](#ss-anne-teddiursas-honey-and-the-salt-starts-the-party)
-- [S.S. Anne: the party battles and the missing Teddiursa](#ss-anne-the-party-battles-and-the-missing-teddiursa)
-- [S.S. Anne: defuse the bomb or the ship sinks (one chance)](#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance)
-- [Diglett's Cave: the warm stone in the statue (after the Silver Conference)](#digletts-cave-the-warm-stone-in-the-statue-after-the-silver-conference)
-- [Route 11: the Swablu from the shelter](#route-11-the-swablu-from-the-shelter)
-- [Route 11: cut the grass or save it (choose a side)](#route-11-cut-the-grass-or-save-it-choose-a-side)
-- [Route 9: the Squirtle Squad steals your Pokédex (Pikachu starters only)](#route-9-the-squirtle-squad-steals-your-pokédex-pikachu-starters-only)
-- [Route 9: the Butterfree girl (release it or keep it)](#route-9-the-butterfree-girl-release-it-or-keep-it)
-- [Route 9: the Paras mushroom picker (Repel → Zinc)](#route-9-the-paras-mushroom-picker-repel--zinc)
-- [Rock Tunnel: hide-and-seek (find four hidden kids)](#rock-tunnel-hide-and-seek-find-four-hidden-kids)
-- [Power Plant: Zapdos and the ecologist](#power-plant-zapdos-and-the-ecologist)
-- [Route 10 / Lavender Town: the girl who waits (the Lavender curse)](#route-10--lavender-town-the-girl-who-waits-the-lavender-curse)
-- [Pokémon Tower: side battles and extras](#pokémon-tower-side-battles-and-extras)
-- [Lavender Town: trade Big Pearls for Heart Scales](#lavender-town-trade-big-pearls-for-heart-scales)
-- [Lavender Town: Mr. Fuji's gifts (after the tower)](#lavender-town-mr-fujis-gifts-after-the-tower)
-- [Pokémon Tower: make Sabrina laugh (the Marsh Badge trial)](#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)
-- [Optional strong Trainers (Route 9, Route 10, Route 11)](#optional-strong-trainers-route-9-route-10-route-11)
-- [Rock Tunnel: Regirock, Regice and Registeel (League HQ investigation)](#rock-tunnel-regirock-regice-and-registeel-league-hq-investigation)
-- [Route 7: Misty's sparring match (what closes the Bicycle offer)](#route-7-mistys-sparring-match-what-closes-the-bicycle-offer)
-- [Route 8: Persian and Skitty (the quarrelling owners)](#route-8-persian-and-skitty-the-quarrelling-owners)
-- [Celadon Department Store 5F: Erika's perfume question (male players)](#celadon-department-store-5f-erikas-perfume-question-male-players)
-- [Celadon Gym: sneaking in dressed as a girl (if you insulted Erika)](#celadon-gym-sneaking-in-dressed-as-a-girl-if-you-insulted-erika)
-- [Celadon City: the stolen Gloom (story chain, easy to get stuck)](#celadon-city-the-stolen-gloom-story-chain-easy-to-get-stuck)
-- [Celadon Rocket warehouse: the secret passage and the Persian statue password](#celadon-rocket-warehouse-the-secret-passage-and-the-persian-statue-password)
-- [Celadon City: Fluffy Tail for the Skitty kid (unlocks Fake Out)](#celadon-city-fluffy-tail-for-the-skitty-kid-unlocks-fake-out)
-- [Celadon Department Store 3F: the S.S. Anne passenger's thanks](#celadon-department-store-3f-the-ss-anne-passengers-thanks)
+- [Vermilion City: a disputa do canteiro de obras (escolha um lado)](#vermilion-city-a-disputa-do-canteiro-de-obras-escolha-um-lado)
+- [Vermilion City: a Good Rod (mostre um Horsea ao Ryochi)](#vermilion-city-a-good-rod-mostre-um-horsea-ao-ryochi)
+- [Vermilion City: o Fã-Clube Pokémon (três membros → Bike Voucher)](#vermilion-city-o-fã-clube-pokémon-três-membros--bike-voucher)
+- [Vermilion City: a cozinheira litorânea (Shoal Salt + Big Mushroom)](#vermilion-city-a-cozinheira-litorânea-shoal-salt--big-mushroom)
+- [S.S. Anne: o mel da Teddiursa e o sal (inicia a festa)](#ss-anne-o-mel-da-teddiursa-e-o-sal-inicia-a-festa)
+- [S.S. Anne: as batalhas da festa e a Teddiursa desaparecida](#ss-anne-as-batalhas-da-festa-e-a-teddiursa-desaparecida)
+- [S.S. Anne: desarme a bomba ou o navio afunda (chance única)](#ss-anne-desarme-a-bomba-ou-o-navio-afunda-chance-única)
+- [Diglett's Cave: a pedra quente na estátua (após a Conferência Prata)](#digletts-cave-a-pedra-quente-na-estátua-após-a-conferência-prata)
+- [Rota 11: o Swablu do abrigo](#rota-11-o-swablu-do-abrigo)
+- [Rota 11: cortar a grama ou salvá-la (escolha um lado)](#rota-11-cortar-a-grama-ou-salvá-la-escolha-um-lado)
+- [Rota 9: o Esquadrão Squirtle rouba sua Pokédex (apenas iniciais de Pikachu)](#rota-9-o-esquadrão-squirtle-rouba-sua-pokédex-apenas-iniciais-de-pikachu)
+- [Rota 9: a garota do Butterfree (soltar ou ficar com ele)](#rota-9-a-garota-do-butterfree-soltar-ou-ficar-com-ele)
+- [Rota 9: o catador de cogumelos do Paras (Repel → Zinc)](#rota-9-o-catador-de-cogumelos-do-paras-repel--zinc)
+- [Rock Tunnel: esconde-esconde (encontre quatro crianças escondidas)](#rock-tunnel-esconde-esconde-encontre-quatro-crianças-escondidas)
+- [Power Plant: Zapdos e a ecologista](#power-plant-zapdos-e-a-ecologista)
+- [Rota 10 / Lavender Town: a garota que espera (a maldição de Lavender)](#rota-10--lavender-town-a-garota-que-espera-a-maldição-de-lavender)
+- [Torre Pokémon: batalhas secundárias e extras](#torre-pokémon-batalhas-secundárias-e-extras)
+- [Lavender Town: troque Big Pearls por Heart Scales](#lavender-town-troque-big-pearls-por-heart-scales)
+- [Lavender Town: os presentes do Sr. Fuji (após a torre)](#lavender-town-os-presentes-do-sr-fuji-após-a-torre)
+- [Torre Pokémon: faça Sabrina rir (a prova da Insígnia do Pântano)](#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)
+- [Treinadores fortes opcionais (Rota 9, Rota 10, Rota 11)](#treinadores-fortes-opcionais-rota-9-rota-10-rota-11)
+- [Rock Tunnel: Regirock, Regice e Registeel (investigação do QG da Liga)](#rock-tunnel-regirock-regice-e-registeel-investigação-do-qg-da-liga)
+- [Rota 7: a luta de treino da Misty (o que encerra a oferta da Bicicleta)](#rota-7-a-luta-de-treino-da-misty-o-que-encerra-a-oferta-da-bicicleta)
+- [Rota 8: Persian e Skitty (os donos brigando)](#rota-8-persian-e-skitty-os-donos-brigando)
+- [Loja de Departamentos de Celadon, 5F: a pergunta do perfume da Erika (jogadores meninos)](#loja-de-departamentos-de-celadon-5f-a-pergunta-do-perfume-da-erika-jogadores-meninos)
+- [Ginásio de Celadon: entrando escondido vestido de menina (se você insultou Erika)](#ginásio-de-celadon-entrando-escondido-vestido-de-menina-se-você-insultou-erika)
+- [Celadon City: o Gloom roubado (cadeia da história, fácil de travar)](#celadon-city-o-gloom-roubado-cadeia-da-história-fácil-de-travar)
+- [Depósito Rocket de Celadon: a passagem secreta e a senha da estátua de Persian](#depósito-rocket-de-celadon-a-passagem-secreta-e-a-senha-da-estátua-de-persian)
+- [Celadon City: Fluffy Tail para o garoto do Skitty (libera Fake Out)](#celadon-city-fluffy-tail-para-o-garoto-do-skitty-libera-fake-out)
+- [Loja de Departamentos de Celadon, 3F: o agradecimento do passageiro do S.S. Anne](#loja-de-departamentos-de-celadon-3f-o-agradecimento-do-passageiro-do-ss-anne)
 
 
-## Vermilion City: the construction-site dispute (choose a side)
+## Vermilion City: a disputa do canteiro de obras (escolha um lado)
 <!-- quest: kind=main; id=q-0046 -->
 
-Continues in [Vermilion City: after the construction-site clash](02-pewter-to-vermilion.md#vermilion-city-after-the-construction-site-clash).
+Continua em [Vermilion City: após o conflito do canteiro de obras](02-pewter-to-vermilion.md#vermilion-city-após-o-conflito-do-canteiro-de-obras).
 
-**Where:** the Vermilion Pokémon Center. From the street scene when you first arrive in Vermilion until the clash, Blue stands with his Wartortle in the middle of the room, about six steps up from the door. Green (male player) or Red (female player) stands with Ivysaur on the left (west) side.
+**Onde:** o Centro Pokémon de Vermilion. Da cena na rua quando você chega a Vermilion até o conflito, Blue fica com seu Wartortle no meio da sala, cerca de seis passos acima da porta. Green (jogador menino) ou Red (jogadora menina) fica com Ivysaur no lado esquerdo (oeste).
 
-**Who gets it / when:** everyone. It's story, but the answer changes gifts and your romance options.
+**Quem recebe / quando:** todo mundo. Faz parte da história, mas a resposta muda presentes e suas opções de romance.
 
-**How it works:**
+**Como funciona:**
 
-1. Talk to either partner. Blue was turned away at the Gym because the Leader has no time; both ask whether you know what's going on in town. Answering Yes before you've gathered the facts gets "Go ask around town some more".
-2. Hear out all six people in town (talking to them is enough):
+1. Fale com qualquer um dos dois companheiros. Blue foi barrado no Ginásio porque o Líder não tem tempo; ambos perguntam se você sabe o que está acontecendo na cidade. Responder Sim antes de reunir os fatos gera "Vá perguntar mais pela cidade".
+2. Ouça todas as seis pessoas na cidade (falar com elas basta):
 
-   | Who | Where |
+   | Quem | Onde |
    |---|---|
-   | Lt. Surge | at the fenced construction site east of the Pokémon Center |
-   | Granny Kin | right next to Surge, on his east side |
-   | Resident (Surge applied for a ban 30 days ago) | a few steps south-west of the Poké Mart door |
-   | Sailor (the city was built by sailors) | south, near the port: about eight steps north of the Harbor door |
-   | Man (Professor Birch warned about a Diglett disaster) | the south-east corner of town |
-   | Woman (grew up in Vermilion) | just west of the construction site |
+   | Lt. Surge | no canteiro de obras cercado a leste do Centro Pokémon |
+   | Vovó Kin | bem ao lado de Surge, a leste dele |
+   | Moradora (Surge pediu uma proibição há 30 dias) | alguns passos a sudoeste da porta da Loja Pokémon |
+   | Marinheiro (a cidade foi construída por marinheiros) | ao sul, perto do porto: cerca de oito passos ao norte da porta do Porto |
+   | Homem (Professor Birch alertou sobre um desastre de Diglett) | o canto sudeste da cidade |
+   | Mulher (cresceu em Vermilion) | logo a oeste do canteiro de obras |
 
-   **Warning:** the next Yes picks your side and locks one partner out of the romance route (see the table below). It can only be undone by the Six Island wish.
-3. Go back and answer Yes again. The partner you talk to decides your side:
-   - **Blue:** "Are you coming with me?" to help Lt. Surge hold the site entrance against the townsfolk. Yes = **law side**.
-   - **Green / Red:** "Will you help me?" to help the townsfolk stop the construction. Yes = **townsfolk side**.
-   - Answering No sets nothing; that partner goes it alone ("Tch. I can handle it without you." from Blue, "Looks like it's up to me" from Green/Red). You can ask again.
-4. Saying Yes heals your party, ends the day and starts the clash next morning (Lorelei then announces the League's ban). The law side fights two Multi Battles in a row; the townsfolk side fights one, against Lt. Surge and Blue.
+   **Aviso:** o próximo Sim escolhe seu lado e bloqueia um par da rota de romance (veja a tabela abaixo). Isso só pode ser desfeito pelo desejo de Six Island.
+3. Volte e responda Sim novamente. O companheiro com quem você falar decide o seu lado:
+   - **Blue:** "Você vem comigo?" para ajudar Lt. Surge a segurar a entrada da obra contra os moradores. Sim = **lado da lei**.
+   - **Green / Red:** "Você vai me ajudar?" para ajudar os moradores a parar a obra. Sim = **lado dos moradores**.
+   - Responder Não não define nada; esse companheiro vai sozinho ("Tsc. Dou conta sem você." do Blue, "Parece que sobrou para mim" de Green/Red). Você pode perguntar de novo.
+4. Dizer Sim cura sua equipe, encerra o dia e inicia o conflito na manhã seguinte (Lorelei então anuncia a proibição da Liga). O lado da lei trava duas Batalhas Múltiplas seguidas; o lado dos moradores trava uma, contra Lt. Surge e Blue.
 
-**What the choice changes:**
+**O que a escolha muda:**
 
-| | Law side (Blue) | Townsfolk side (Green/Red) |
+| | Lado da lei (Blue) | Lado dos moradores (Green/Red) |
 |---|---|---|
-| Romance | **Green/Red is locked out as your partner** | **Blue is locked out as your partner** |
-| Thank-you gifts | no King's Rock, no Big Mushrooms | **King's Rock** (the sailor near the port) and **2 Big Mushrooms** (the woman west of the site) |
+| Romance | **Green/Red é bloqueado(a) como par** | **Blue é bloqueado como par** |
+| Presentes de agradecimento | sem King's Rock, sem Big Mushrooms | **King's Rock** (o marinheiro perto do porto) e **2 Big Mushrooms** (a mulher a oeste da obra) |
 
-Gifts both sides get ([Vermilion City: after the construction-site clash](02-pewter-to-vermilion.md#vermilion-city-after-the-construction-site-clash)): 2 Cheri Berries, a Magnet, and Lt. Surge's Light Ball (a Thunder Stone for Pikachu starters).
+Presentes que ambos os lados ganham ([Vermilion City: após o conflito do canteiro de obras](02-pewter-to-vermilion.md#vermilion-city-após-o-conflito-do-canteiro-de-obras)): 2 Cheri Berries, um Magnet e a Light Ball de Lt. Surge (uma Thunder Stone para iniciais de Pikachu).
 
-**Notes:** this is the earliest romance lock in the game. If you want Blue later, side with Blue here; if you want Green (male player) or Red (female player), side with them. The lock is not quite final: the one-time Amulet Coin wish in the Island Forest on Six Island ("I want to be more attractive") lifts it again. Lt. Surge's line after the badge does **not** change with your side: everyone hears the townsfolk version. The King's Rock matters for [Cerulean's TM04 trade](02-pewter-to-vermilion.md#cerulean-city-kings-rock-for-tm04).
+**Observações:** este é o bloqueio de romance mais cedo do jogo. Se quiser o Blue depois, fique do lado do Blue aqui; se quiser a Green (jogador menino) ou o Red (jogadora menina), fique do lado deles. O bloqueio não é totalmente definitivo: o desejo único da Amulet Coin na Island Forest em Six Island ("Quero ficar mais atraente") o desfaz novamente. A fala de Lt. Surge após a insígnia **não** muda conforme o lado: todo mundo ouve a versão dos moradores. O King's Rock importa para [a troca de TM04 em Cerulean](02-pewter-to-vermilion.md#cerulean-city-kings-rock-por-tm04).
 
-**If you lose the clash:** you white out and the side choice is reset, so you choose again and can switch sides. The romance lock from your first choice stays, so switching locks out **both** partners (until the Six Island wish). Tested in an emulator up to the first battle: the clash clears your side choice before it starts, and siding with the other partner afterwards keeps the first lock and adds the second. The lost battle itself wasn't played; the white-out is read from the script.
+**Se você perder o conflito:** você desmaia e a escolha de lado é reiniciada, então você escolhe de novo e pode trocar de lado. O bloqueio de romance da sua primeira escolha continua, então trocar bloqueia **ambos** os pares (até o desejo de Six Island). Testado em emulador até a primeira batalha: o conflito limpa sua escolha de lado antes de começar, e apoiar o outro companheiro depois mantém o primeiro bloqueio e adiciona o segundo. A derrota na batalha em si não foi jogada; o desmaio é lido do script.
 
-*Source:* file 777 (scripts 2, 11; L376–L677: law side sets flags 1064 and 2141 and clears 1065 at L614; townsfolk side sets 1065 and 2153 and clears 1064 at L651; both set 1058 and var 0x40A4 = 1), file 774 (scripts 1, 12, 13, 21, 23, 24; L2345, L4014, L4089, L4135, L4040, L7768). Partner positions in the Pokémon Center ≈9,13 (Blue) and ≈3,15 (Green/Red), shown until the arrival scene (file 774 script 14, step trigger ≈1297,295 outside the Pokémon Center; first run at L2623 clears hide flag 1058). Town positions: Surge ≈1312,297, Granny Kin ≈1314,297, resident ≈1308,312, sailor ≈1308,332, man ≈1325,333, woman ≈1304,298. The clash clears both 1064 and 1065 (774 L2664/L2668 and L4909/L4913); only the end of the townsfolk route sets 1065 again (774 @9403). Law side battles: 141+145+967, then 141+968+969 (boys) / 141+971+969 (girls); townsfolk side: 968+142+970 (boys) / 971+142+970 (girls). Every clash loss whites out (L6321). Surge's post-badge line checks 1064 (file 776 @917), which is always clear by then, so the law line 478#18 is unreachable (hack finding). Six Island wish: file 55 (Island Forest) L3017–L3094 clears 2141–2145 and 2153–2157, once only (flag 2194), skipped if flag 2300 is set. Dialogue: Green/Red 479#23/24, Green/Red No 479#31/32, Blue No 479#7/#8. Emulator (`emu_harness.py guide0107 --case clash`): with the law side chosen (1064, 2141, 1058 set, 0x40A4 = 1) the trigger runs L2623 and at the first battle 1064 and 1065 are clear, 2141 set; from that state Green/Red's Yes sets 1065 and 2153 with 2141 still set. Not played: losing the clash's Multi Battle (an AI partner fights alongside).
+*Fonte:* arquivo 777 (scripts 2, 11; L376–L677: lado da lei ativa flags 1064 e 2141 e limpa 1065 em L614; lado dos moradores ativa 1065 e 2153 e limpa 1064 em L651; ambos ativam 1058 e var 0x40A4 = 1), arquivo 774 (scripts 1, 12, 13, 21, 23, 24; L2345, L4014, L4089, L4135, L4040, L7768). Posições dos parceiros no Centro Pokémon ≈9,13 (Blue) e ≈3,15 (Green/Red), mostrados até a cena de chegada (arquivo 774 script 14, gatilho por passo ≈1297,295 fora do Centro Pokémon; primeira execução em L2623 limpa flag de ocultação 1058). Posições na cidade: Surge ≈1312,297, Vovó Kin ≈1314,297, moradora ≈1308,312, marinheiro ≈1308,332, homem ≈1325,333, mulher ≈1304,298. O conflito limpa tanto 1064 quanto 1065 (774 L2664/L2668 e L4909/L4913); apenas o fim da rota dos moradores ativa 1065 novamente (774 @9403). Batalhas do lado da lei: 141+145+967, depois 141+968+969 (meninos) / 141+971+969 (meninas); lado dos moradores: 968+142+970 (meninos) / 971+142+970 (meninas). Toda derrota no conflito desmaia (L6321). A fala pós-insígnia de Surge verifica 1064 (arquivo 776 @917), que já está sempre limpa a essa altura, então a fala do lado da lei 478#18 é inalcançável (achado da hack). Desejo de Six Island: arquivo 55 (Island Forest) L3017–L3094 limpa 2141–2145 e 2153–2157, uma única vez (flag 2194), pulado se flag 2300 estiver ativada. Diálogo: Green/Red 479#23/24, Green/Red Não 479#31/32, Blue Não 479#7/#8. Emulador (`emu_harness.py guide0107 --case clash`): com o lado da lei escolhido (1064, 2141, 1058 ativadas, 0x40A4 = 1) o gatilho roda L2623 e na primeira batalha 1064 e 1065 estão limpas, 2141 ativada; a partir desse estado o Sim de Green/Red ativa 1065 e 2153 com 2141 ainda ativada. Não jogado: perder a Batalha Múltipla do conflito (um parceiro de IA luta junto).
 
-## Vermilion City: the Good Rod (show Ryochi a Horsea)
+## Vermilion City: a Good Rod (mostre um Horsea ao Ryochi)
 <!-- quest: kind=side; id=q-0047 -->
 
-**Where:** the Fishing Guru's house, the westernmost door on Vermilion's north row (five steps west of the Pokémon Center door). Ryochi, vice-president of the Kanto Fishing Association.
+**Onde:** a casa do Guru da Pesca, a porta mais a oeste da fileira norte de Vermilion (cinco passos a oeste da porta do Centro Pokémon). Ryochi, vice-presidente da Associação de Pesca de Kanto.
 
-**How it works:**
+**Como funciona:**
 
-1. Talk to Ryochi. He asks you to hook a **Horsea** and show it to him. Then "Do you have a Horsea with you?" → Yes → pick it from your party. He only looks; you keep it.
-2. Ways to get a Horsea:
-   - The wild Horsea in the water on the west side of town, five steps west of the central house's south-east door: feed it 5 Yache Berries and catch it (Lv. 25, [Vermilion City: feed the Wingull and the Horsea](02-pewter-to-vermilion.md#vermilion-city-feed-the-wingull-and-the-horsea)).
-   - **Easier (townsfolk side only, after the clash, before you get the Good Rod):** after talking to Ryochi, talk to the angler on the south shore, a few steps south-east of the central house's south-east door. He fishes the shore Horsea up for you, or, if it's already gone, just gives you one: **Horsea, Lv. 25** (needs a free party slot, one time). "Don't tell Ryochi I fished up that Horsea for you." He won't help while you're carrying **Oak's Parcel**.
-   - Fishing one up with the Old Rod doesn't work: Horsea never appears on the Old Rod.
-3. Show it to Ryochi.
+1. Fale com Ryochi. Ele pede que você pesque um **Horsea** e o mostre a ele. Então "Você tem um Horsea com você?" → Sim → escolha-o da sua equipe. Ele só olha; você fica com ele.
+2. Formas de conseguir um Horsea:
+   - O Horsea selvagem na água no lado oeste da cidade, cinco passos a oeste da porta sudeste da casa central: dê 5 Yache Berries e capture-o (Nv. 25, [Vermilion City: alimente os Wingull e o Horsea](02-pewter-to-vermilion.md#vermilion-city-alimente-os-wingull-e-o-horsea)).
+   - **Mais fácil (apenas lado dos moradores, após o conflito, antes de pegar a Good Rod):** depois de falar com Ryochi, fale com o pescador na praia sul, alguns passos a sudeste da porta sudeste da casa central. Ele pesca o Horsea da costa para você, ou, se ele já tiver sumido, simplesmente entrega um: **Horsea, Nv. 25** (precisa de espaço livre na equipe, uma única vez). "Não conte ao Ryochi que eu pesquei esse Horsea para você." Ele não ajuda enquanto você estiver carregando o **Oak's Parcel**.
+   - Pescar um com a Old Rod não funciona: Horsea nunca aparece na Old Rod.
+3. Mostre-o ao Ryochi.
 
-**Reward:** **Good Rod**. After that he only talks about the Lake of Rage angler.
+**Recompensa:** **Good Rod**. Depois disso ele só fala sobre o pescador do Lake of Rage.
 
-**Notes:** showing the wrong Pokémon gets "That's not a Horsea..."; you can retry freely. The angler only helps after you've spoken to Ryochi.
+**Observações:** mostrar o Pokémon errado resulta em "Isso não é um Horsea..."; você pode tentar de novo livremente. O pescador só ajuda depois que você tiver falado com Ryochi.
 
-*Source:* file 779 (script 1; Ryochi clears flag 1419 after the Good Rod, @222), file 774 (script 20; L3932, L7523, L7640). Fishing Guru door ≈1292,294; shore Horsea ≈1305,319; angler ≈1312,321. The angler (774 script 20) needs flag 1056 (clash over), 1065 (townsfolk side), 1419 (Ryochi's request active), no item 484 (Oak's Parcel) in the Bag, and 1867 clear (his one-time gift, set when he gives it). Horsea appears only in Surf, Good Rod and Super Rod slots across all encounter tables, never Old Rod.
+*Fonte:* arquivo 779 (script 1; Ryochi limpa flag 1419 após a Good Rod, @222), arquivo 774 (script 20; L3932, L7523, L7640). Porta do Guru da Pesca ≈1292,294; Horsea da costa ≈1305,319; pescador ≈1312,321. O pescador (774 script 20) exige flag 1056 (conflito encerrado), 1065 (lado dos moradores), 1419 (pedido de Ryochi ativo), nenhum item 484 (Oak's Parcel) na Mochila e 1867 limpa (presente único dele, ativada quando ele entrega). Horsea aparece apenas em Surf, Good Rod e Super Rod em todas as tabelas de encontro, nunca na Old Rod.
 
-## Vermilion City: the Pokémon Fan Club (three members → Bike Voucher)
+## Vermilion City: o Fã-Clube Pokémon (três membros → Bike Voucher)
 <!-- quest: kind=side; id=q-0048 -->
 
-**Where:** the Pokémon Fan Club, south-west of the Pokémon Center (the westernmost door on the middle row of houses).
+**Onde:** o Fã-Clube Pokémon, a sudoeste do Centro Pokémon (a porta mais a oeste na fileira do meio das casas).
 
-**How it works:** the chairman won't reward you until you've won over three members. Do them in any order:
+**Como funciona:** o presidente não recompensa você até que você conquiste três membros. Faça em qualquer ordem:
 
-1. **Pokéfan Roxy** (west side, next to her Bayleef): "Want to battle and see?" → Yes. **Bayleef, Delcatty, Nidorina, all Lv. 21.** Losing whites you out; you must win for it to count.
-2. **The Clefairy fan** (south-west): wants a Clefairy Poké Doll. Buy a **Poké Doll** (Vermilion Mart, $1,000) and give it to him. He gives you **Leftovers**.
-3. **The quiz lady** (north, beside the chairman): eight questions. One wrong answer ends the quiz ("Wrong! Think it over and come back.") and you restart from question 1. Unlimited retries.
+1. **Pokéfã Roxy** (lado oeste, ao lado do Bayleef dela): "Quer batalhar e ver?" → Sim. **Bayleef, Delcatty, Nidorina, todos Nv. 21.** Perder faz você desmaiar; é preciso vencer para contar.
+2. **O fã de Clefairy** (sudoeste): quer uma Poké Doll de Clefairy. Compre uma **Poké Doll** (Loja Pokémon de Vermilion, $1.000) e dê a ele. Ele entrega **Leftovers**.
+3. **A senhora do quiz** (norte, ao lado do presidente): oito perguntas. Uma resposta errada encerra o quiz ("Errado! Pense bem e volte.") e você recomeça da pergunta 1. Tentativas ilimitadas.
 
-   | # | Question | Answer | Position |
+   | # | Pergunta | Resposta | Posição |
    |---|---|---|---|
-   | 1 | Which is the smallest? | **Diglett** | 2nd |
-   | 2 | Which is the lightest? | **Chingling** | 4th |
-   | 3 | First round of a Super Contest judges... | **Condition and coat** | 3rd |
-   | 4 | How many rounds in a Super Contest? | **3** | 1st |
-   | 5 | Which can't learn Attract? | **Staryu** | 2nd |
-   | 6 | What does infatuation do? | **Can't attack 50%** | 4th |
-   | 7 | Which does NOT raise friendship? | **Winning battles** | 2nd |
-   | 8 | What kind of Pokémon do you like best? | any answer | |
+   | 1 | Qual é o menor? | **Diglett** | 2ª |
+   | 2 | Qual é o mais leve? | **Chingling** | 4ª |
+   | 3 | A primeira rodada de um Super Contest julga... | **Condição e pelagem** | 3ª |
+   | 4 | Quantas rodadas há em um Super Contest? | **3** | 1ª |
+   | 5 | Qual não consegue aprender Attract? | **Staryu** | 2ª |
+   | 6 | O que a paixão faz? | **Não consegue atacar 50%** | 4ª |
+   | 7 | O que NÃO aumenta amizade? | **Vencer batalhas** | 2ª |
+   | 8 | De que tipo de Pokémon você mais gosta? | qualquer resposta | |
 
-   Reward: **Shed Shell**.
+   Recompensa: **Shed Shell**.
 
-4. Talk to the chairman (north-east). He makes you an Honorary Member and gives you the **Bike Voucher**. Take it to the Cerulean Bike Shop for a **Bicycle**.
-5. Talk to him again and say Yes to his story for one more gift: **Thunder Stone** if you chose Charmander, **Rare Candy** otherwise. Needs Bag space.
+4. Fale com o presidente (nordeste). Ele torna você Membro Honorário e dá o **Bike Voucher**. Leve-o à Loja de Bicicletas de Cerulean para pegar uma **Bicycle**.
+5. Fale com ele de novo e diga Sim para a história dele para mais um presente: **Thunder Stone** se você escolheu Charmander, **Rare Candy** caso contrário. Precisa de espaço na Mochila.
 
-**Notes:** this is the only Bike Voucher source found in this page. The Bike Shop checks only for the voucher, with no badge check.
+**Observações:** esta é a única fonte de Bike Voucher encontrada nesta página. A Loja de Bicicletas verifica apenas o vale, sem checar insígnias.
 
-*Source:* file 780 (scripts 1–4, 8; flags 1075 Roxy, 1077 Clefairy fan, 1076 quiz, 1078 voucher, 248 extra gift), file 764 (Bike Shop), trainer 521. Fan Club door ≈1293,309.
+*Fonte:* arquivo 780 (scripts 1–4, 8; flags 1075 Roxy, 1077 fã de Clefairy, 1076 quiz, 1078 vale, 248 presente extra), arquivo 764 (Loja de Bicicletas), treinador 521. Porta do Fã-Clube ≈1293,309.
 
-## Vermilion City: the seaside cook (Shoal Salt + Big Mushroom)
+## Vermilion City: a cozinheira litorânea (Shoal Salt + Big Mushroom)
 <!-- quest: kind=side; id=q-0049 -->
 
-**Where:** the east half of the central house. Use the door directly south of the Poké Mart, across the street (the house's south-east door), not the west door.
+**Onde:** a metade leste da casa central. Use a porta diretamente ao sul da Loja Pokémon, atravessando a rua (a porta sudeste da casa), não a porta oeste.
 
-**How it works:** the cook wants seasonings for seafood. Bring **1 Shoal Salt** and **1 Big Mushroom** and talk to her; she takes both automatically. If you're missing either, she just repeats the request.
-- Shoal Salt: the old street merchant in Vermilion ($2,000; he stands about 16 steps east of the Poké Mart door and is always there; he also sells Deep Sea Tooth and Deep Sea Scale for $2,500 and Soft Sand for $3,000), S.S. Anne shops/gift.
-- Big Mushroom: the townsfolk-side gift above (2), Route 9 shop ($3,000), hidden items elsewhere.
+**Como funciona:** a cozinheira quer temperos para frutos do mar. Traga **1 Shoal Salt** e **1 Big Mushroom** e fale com ela; ela pega ambos automaticamente. Se faltar algum, ela apenas repete o pedido.
+- Shoal Salt: o velho mercador de rua em Vermilion ($2.000; ele fica cerca de 16 passos a leste da porta da Loja Pokémon e está sempre lá; também vende Deep Sea Tooth e Deep Sea Scale por $2.500 e Soft Sand por $3.000), lojas/presente do S.S. Anne.
+- Big Mushroom: o presente do lado dos moradores acima (2), loja da Rota 9 ($3.000), itens ocultos em outros lugares.
 
-**Reward:** **3 Sacred Ash** ("the soot from the bottom of my pot"). One time.
+**Recompensa:** **3 Sacred Ash** ("a fuligem do fundo da minha panela"). Uma única vez.
 
-*Source:* file 781 (script 3; flag 1074). Door ≈1310,318. Street merchant: file 774 script 27, ≈1326,310.
+*Fonte:* arquivo 781 (script 3; flag 1074). Porta ≈1310,318. Mercador de rua: arquivo 774 script 27, ≈1326,310.
 
-## S.S. Anne: Teddiursa's honey and the salt (starts the party)
+## S.S. Anne: o mel da Teddiursa e o sal (inicia a festa)
 <!-- quest: kind=main; id=q-0050 -->
 
-**Where:** on board the S.S. Anne, after the boarding speech. The girl with the Teddiursa and her grandfather are in the first north-west cabin (1F north-west rooms, the door at the top left of the hall). The cook is in the kitchen on B1F: take the stairs at the top middle of the hall down, and he's a few steps to the right, next to the fridge. The Captain is in the captain's cabin (1F, far east door).
+**Onde:** a bordo do S.S. Anne, após o discurso de embarque. A garota com a Teddiursa e seu avô estão na primeira cabine noroeste (salas noroeste 1F, a porta no canto superior esquerdo do salão). O cozinheiro está na cozinha no B1F: desça pela escada no topo central do salão e ele estará alguns passos à direita, ao lado da geladeira. O Capitão está na cabine do capitão (1F, porta no extremo leste).
 
-**Who gets it / when:** everyone. You need it to move the story on: the party (and the hijack after it) starts only when you give the girl Honey **after you've battled the old man in the main hall** (the "old boy", west side of the hall, near Blue). Tested in an emulator.
+**Quem recebe / quando:** todo mundo. Você precisa disso para avançar a história: a festa (e o sequestro depois dela) só começa quando você entrega Honey para a garota **depois de ter enfrentado o idoso no salão principal** (o "velhote", lado oeste do salão, perto do Blue). Testado em emulador.
 
-**Order matters: you can get stuck on the ship.** From the moment you board, the ship behaves as if the party had already started: the party guests stand in the main hall, the hall shop is open, the Captain only says the party has started, and Blue offers a battle. The party is announced only if you give the girl the Honey after the old man's battle. Two orders leave the story stuck for good, with no way off the ship (the sailor at the exit doesn't move, and losing a battle sends you back to the hall):
-- giving the girl the Honey **before** battling the old man;
-- talking to **Blue** in the hall before you've given the Honey (talking to him starts a battle, and after it the girl only thanks you for "the honey").
+**A ordem importa: você pode ficar preso no navio.** Desde o momento em que embarca, o navio age como se a festa já tivesse começado: os convidados ficam no salão principal, a loja do salão está aberta, o Capitão só diz que a festa começou e Blue oferece uma batalha. A festa só é anunciada se você der o Honey para a garota depois da batalha do idoso. Duas ordens travam a história para sempre, sem jeito de sair do navio (o marinheiro da saída não se move, e perder uma batalha manda você de volta ao salão):
+- dar o Honey para a garota **antes** de enfrentar o idoso;
+- falar com o **Blue** no salão antes de entregar o Honey (falar com ele inicia uma batalha e, depois dela, a garota só agradece pelo "mel").
 
-Save before you board, and follow the steps below in this order.
+Salve antes de embarcar e siga os passos abaixo nesta ordem.
 
-**How it works:**
+**Como funciona:**
 
-1. Battle the old man in the main hall ("Ha ha, here it comes! A Trainer who dares to challenge this old boy!"). Win or lose, it counts, but a loss whites you out to the top of the hall. Don't talk to Blue yet.
-2. Talk to the girl in the first north-west cabin. Her Teddiursa won't eat the ship's food, so she asks you to find **Honey**. What happens next depends on what you have in your Bag:
+1. Enfrente o idoso no salão principal ("Ha ha, lá vem! Um Treinador que ousa desafiar este velhote!"). Vencendo ou perdendo, conta, mas perder faz você desmaiar no topo do salão. Não fale com o Blue ainda.
+2. Fale com a garota na primeira cabine noroeste. A Teddiursa dela não come a comida do navio, então ela pede para você encontrar **Honey**. O que acontece depois depende do que você tem na Mochila:
 
-   **If you have Honey:** she offers the choice "Give away the Honey?". Choose Yes to give it to her. If you decline, she continues waiting for Honey; talk to her again when you're ready to give it.
+   **Se você tiver Honey:** ela oferece a escolha "Dar o Honey?". Escolha Sim para entregar. Se recusar, ela continua esperando por Honey; fale com ela novamente quando quiser entregar.
 
-   **If you don't have Honey:** visit the cook in the B1F kitchen. Once the girl has asked for Honey, he explains that he has Honey but needs salt, and offers an exchange. Before you've spoken to her, he only mutters about the missing salt.
+   **Se você não tiver Honey:** visite o cozinheiro na cozinha do B1F. Depois que a garota tiver pedido Honey, ele explica que tem Honey mas precisa de sal, e oferece uma troca. Antes de falar com ela, ele só resmunga sobre a falta de sal.
 
-   **If you already have Shoal Salt:** the cook asks to exchange it for Honey. Accept, then return to the girl and give her the Honey. If you decline the exchange, you can return to him later.
+   **Se você já tiver Shoal Salt:** o cozinheiro pede para trocar por Honey. Aceite, volte à garota e dê o Honey a ela. Se recusar a troca, pode voltar a ele depois.
 
-   **If you don't have Shoal Salt:** buy one from the merchant in the main hall for **$1500**, or from the merchant in the north-west rooms (lower-right cabin) for **$6000** after the cook has asked. You can also bring salt bought before boarding from Vermilion's old street merchant for **$2000**. Exchange one Shoal Salt with the cook for Honey, then return to the girl and choose Yes to give it to her.
+   **Se você não tiver Shoal Salt:** compre um do mercador no salão principal por **$1.500**, ou do mercador nas salas noroeste (cabine inferior direita) por **$6.000** depois que o cozinheiro tiver pedido. Você também pode trazer sal comprado antes do embarque com o velho mercador de rua de Vermilion por **$2.000**. Troque um Shoal Salt com o cozinheiro por Honey, depois volte à garota e escolha Sim para dar a ela.
 
-3. Both Honey branches lead to the same scene: Teddiursa eats, the girl thanks you, and the party is announced. Her grandfather gives you a **Water Stone** on the way to the hall. This sequence is the same for every starter.
-4. Return to the main hall for [the party battles and the missing Teddiursa](#ss-anne-the-party-battles-and-the-missing-teddiursa).
+3. Ambas as rotas de Honey levam à mesma cena: Teddiursa come, a garota agradece e a festa é anunciada. O avô dela entrega uma **Water Stone** no caminho para o salão. Essa sequência é igual para todo inicial.
+4. Volte ao salão principal para [as batalhas da festa e a Teddiursa desaparecida](#ss-anne-as-batalhas-da-festa-e-a-teddiursa-desaparecida).
 
-After the Honey delivery, the girl thanks you whenever you speak to her. The cook also changes to saying he can make delicious dishes with the Shoal Salt. He says this even if you gave the girl Honey you already carried and never exchanged salt with him: his dialogue follows the completed Honey request. This inconsistency is present in the original Chinese game and doesn't require another salt delivery.
+Após a entrega do Honey, a garota agradece sempre que você fala com ela. O cozinheiro também passa a dizer que pode fazer pratos deliciosos com o Shoal Salt. Ele diz isso mesmo se você deu à garota um Honey que já carregava e nunca trocou sal com ele: o diálogo segue o pedido de Honey concluído. Essa inconsistência vem do jogo chinês original e não exige outra entrega de sal.
 
-**Reward:** **Water Stone** from the grandfather.
+**Recompensa:** **Water Stone** do avô.
 
-**HM01 (Cut) is not given on this voyage.** The Captain in his cabin never hands it over in a normal game: he only says the party has already started. Tested in an emulator. You get HM01 later from the **new captain of the S.S. Anne**: after Sabrina gives you her Badge in Saffron City, board the ship at Vermilion Harbor and talk to him in the captain's cabin. He gives it to you as his "1000th visitor" if you don't have it. You don't need Cut before then: the game's only Cut trees (Route 10) can be cut with the Cascade Badge even if nobody in your party knows Cut (tested in an emulator).
+**HM01 (Cut) não é entregue nesta viagem.** O Capitão em sua cabine nunca o entrega em uma partida normal: ele apenas diz que a festa já começou. Testado em emulador. Você consegue o HM01 mais tarde com o **novo capitão do S.S. Anne**: depois que Sabrina entregar a Insígnia dela em Saffron City, embarque no navio no Porto de Vermilion e fale com ele na cabine do capitão. Ele entrega como "1000º visitante" se você ainda não tiver. Você não precisa de Cut antes disso: as únicas árvores de Cut do jogo (Rota 10) podem ser cortadas com a Insígnia da Cascata mesmo que ninguém na equipe conheça Cut (testado em emulador).
 
-*Source:* file 161 (scripts 1, 3, 4; L1235, L1323, L1436, L1845), file 162 (script 4, L1551, L2797), file 156 (script 22, L4502, L4568, L6651; script 23, L4604), file 157 (script 5, @124, L514; script 6, L606). Cook on B1F ≈30,4 (north side, middle; the B1F stairs arrive at ≈24,3). Flag 1440 ("before the party") is clear at new game and on boarding; only the hijack evacuation sets it (156 @6350, plus the hide flags of its 14 guest objects, @6362–@6430), and both party starts clear it (157 L550, 161 L1901); all script files scanned. With it clear, the Captain (157 script 5) shows 253#62 and gives no HM01, Blue (156 script 22) goes to his party battle L4502, which sets 1423 ("Honey given") before battling, and the old boy (script 23) to L4604, which sets 1424 ("met the Captain"). The girl's Honey script (161 L1436) sets 1423 and announces the party (L1535 → L1845: Water Stone, flags cleared, var 0x40A4 = 3, 0x40A5 = 0) only when 1424 is set; otherwise it ends (L1745). Nothing else announces the party, and the hall's party trigger (156 script 18, var 0x40A5 == 0) and the waiter (hide flag 1085, set on arriving in Vermilion) wait for it. The exit sailor (object 1) blocks the one-tile gangway; party-battle losses warp to the hall (L5022). After the hijack the Captain can't be reached: the cabin's Archie trigger covers the door (8–10,10–11) and he is hidden afterwards (157 @1496). New captain: zone 308 object 14, hide flag 1091 (set on arriving in Vermilion, file 774 @1255; cleared by Sabrina's HM02 scene, file 826 @936), `HasItem 420` → L606 HM01. Cut trees: Route 10 objects 3 and 8 (std 10000), the only ones in the game. Emulator (`emu_harness.py vqueue --case ssanne_story,new_captain,cut_yes`, CN ROM and EN build): from the Vermilion arrival state, real boarding, arrival scene and speech; a watch on flag 1440 saw no write. Old boy first, then Honey: announcement, Water Stone, var 0x40A4 = 3, Archie's party speech on the hall trigger; the Captain 253#62. Honey first: no announcement; the Captain, the old boy, the girl, the grandfather (Water Stone) and Blue (49) then change nothing, the hall trigger stays silent and the exit is blocked. Blue first: the girl only thanks you, nothing starts. The new captain gives HM01 without one in the Bag; Cut works with a Splash-only party and no HM01 (D-1549).
+*Fonte:* arquivo 161 (scripts 1, 3, 4; L1235, L1323, L1436, L1845), arquivo 162 (script 4, L1551, L2797), arquivo 156 (script 22, L4502, L4568, L6651; script 23, L4604), arquivo 157 (script 5, @124, L514; script 6, L606). Cozinheiro no B1F ≈30,4 (lado norte, meio; a escada do B1F chega em ≈24,3). Flag 1440 ("antes da festa") fica limpa em jogo novo e no embarque; apenas a evacuação do sequestro a ativa (156 @6350, além das flags de ocultação dos 14 objetos convidados, @6362–@6430), e ambos os inícios de festa a limpam (157 L550, 161 L1901); todos os arquivos de script verificados. Com ela limpa, o Capitão (157 script 5) mostra 253#62 e não dá HM01, Blue (156 script 22) vai para sua batalha da festa L4502, que ativa 1423 ("Honey entregue") antes de batalhar, e o velhote (script 23) vai para L4604, que ativa 1424 ("conheceu o Capitão"). O script do Honey da garota (161 L1436) ativa 1423 e anuncia a festa (L1535 → L1845: Water Stone, flags limpas, var 0x40A4 = 3, 0x40A5 = 0) apenas quando 1424 está ativada; caso contrário termina (L1745). Nada mais anuncia a festa, e o gatilho da festa do salão (156 script 18, var 0x40A5 == 0) e o garçom (flag de ocultação 1085, ativada ao chegar em Vermilion) esperam por ela. O marinheiro da saída (objeto 1) bloqueia a passarela de um bloco; derrotas nas batalhas da festa teleportam para o salão (L5022). Após o sequestro o Capitão fica inacessível: o gatilho de Archie na cabine cobre a porta (8–10,10–11) e ele é ocultado depois (157 @1496). Novo capitão: zona 308 objeto 14, flag de ocultação 1091 (ativada ao chegar em Vermilion, arquivo 774 @1255; limpa pela cena da HM02 de Sabrina, arquivo 826 @936), `HasItem 420` → L606 HM01. Árvores de Cut: Rota 10 objetos 3 e 8 (std 10000), as únicas do jogo. Emulador (`emu_harness.py vqueue --case ssanne_story,new_captain,cut_yes`, ROM CN e build EN): a partir do estado de chegada em Vermilion, embarque real, cena de chegada e discurso; um monitor na flag 1440 não viu escrita. Velhote primeiro, depois Honey: anúncio, Water Stone, var 0x40A4 = 3, discurso de festa de Archie no gatilho do salão; o Capitão 253#62. Honey primeiro: sem anúncio; o Capitão, o velhote, a garota, o avô (Water Stone) e Blue (49) depois não mudam nada, o gatilho do salão fica em silêncio e a saída permanece bloqueada. Blue primeiro: a garota apenas agradece, nada começa. O novo capitão dá HM01 sem ter um na Mochila; Cut funciona com equipe só de Splash e sem HM01 (D-1549).
 
-## S.S. Anne: the party battles and the missing Teddiursa
+## S.S. Anne: as batalhas da festa e a Teddiursa desaparecida
 <!-- quest: kind=main; id=q-0051 -->
 
-**When:** as soon as the party is announced (see above; the guests already stand in the 1F main hall, west side, from the moment you board).
+**Quando:** assim que a festa é anunciada (veja acima; os convidados já ficam no salão principal 1F, lado oeste, desde o momento em que você embarca).
 
-**How it works:**
-1. The waiter with the "special Pokémon food" (hall, far west) won't serve until you've had **all six party battles**:
-   - Blue (hall, north-west),
-   - the "old boy" (hall, west),
-   - the Raticate Gentleman (hall, west),
-   - the Trainer at the north of the hall. If you already battled this Trainer in the south-east cabins before the party, that battle counts,
-   - the Trainer on the west side who "had my eye on you",
-   - the Psychic student of Sabrina's (hall, north).
+**Como funciona:**
+1. O garçom com a "comida especial de Pokémon" (salão, extremo oeste) não serve até você ter tido **todas as seis batalhas da festa**:
+   - Blue (salão, noroeste),
+   - o "velhote" (salão, oeste),
+   - o Cavalheiro do Raticate (salão, oeste),
+   - o Treinador ao norte do salão. Se você já enfrentou esse Treinador nas cabines sudeste antes da festa, essa batalha conta,
+   - o Treinador no lado oeste que estava "de olho em você",
+   - o aluno Psíquico da Sabrina (salão, norte).
 
-   Blue, the old boy and the pre-party cabin battle count **whether you win or lose**. Losing to Blue or the cabin Trainer costs nothing, but losing to the old boy (or any other party Trainer) still whites you out.
-2. Then the waiter offers the food, but the girl runs up: her **Teddiursa has run off**.
-3. Go to the B1F kitchen. Teddiursa is eating honey from the fridge. Talk to it and it goes back to her.
-4. Walk back into the hall and the Team Rocket hijack begins (story).
+   Blue, o velhote e a batalha pré-festa da cabine contam **quer você vença ou perca**. Perder para Blue ou para o Treinador da cabine não custa nada, mas perder para o velhote (ou qualquer outro Treinador da festa) ainda faz você desmaiar.
+2. Então o garçom oferece a comida, mas a garota vem correndo: a **Teddiursa dela fugiu**.
+3. Vá até a cozinha no B1F. Teddiursa está comendo mel da geladeira. Fale com ela e ela volta para a garota.
+4. Volte para o salão e o sequestro da Equipe Rocket começa (história).
 
-**Reward:** none beyond the battles (the girl and grandfather only thank you afterwards). The Raticate Gentleman also offers his Raticate for a Butterfree once beaten (an in-game trade).
+**Recompensa:** nenhuma além das batalhas (a garota e o avô apenas agradecem depois). O Cavalheiro do Raticate também oferece o Raticate dele por um Butterfree após ser derrotado (uma troca dentro do jogo).
 
-**Notes:** your Pokémon didn't eat the food, so you and Green/Red fight Team Rocket in three Multi Battles in a row. Losing one whites you out to the top of the main hall, next to the stairs down to B1F, and you try again.
+**Observações:** seus Pokémon não comeram a comida, então você e Green/Red enfrentam a Equipe Rocket em três Batalhas Múltiplas seguidas. Perder uma faz você desmaiar no topo do salão principal, ao lado da escada para o B1F, e você tenta novamente.
 
-**Ship shop:** from the moment you board until the hijack, the merchant in the hall sells Shoal Salt $1500, TM21 Frustration $4000 (the menu calls it TM63; from rc8 the shop refuses you below $4,000, while rc7 and earlier let you buy with $400 or more and took everything you had left; see [Known issues](known-issues.md#ss-anne-tm-price)), Liechi Berry $800 and Ganlon Berry $800. This is the only time these berries are on sale here. Tested in an emulator: he stands in the hall right after boarding.
+**Loja do navio:** do momento em que você embarca até o sequestro, o mercador no salão vende Shoal Salt $1.500, TM21 Frustration $4.000 (o menu chama de TM63; a partir da rc8 a loja recusa abaixo de $4.000, enquanto na rc7 e anteriores deixava comprar com $400 ou mais e levava todo o dinheiro restante; veja [Problemas conhecidos](known-issues.md#preço-da-tm-no-ss-anne)), Liechi Berry $800 e Ganlon Berry $800. Esta é a única ocasião em que essas berries estão à venda aqui. Testado em emulador: ele fica no salão logo após o embarque.
 
-*Source:* file 156 (scripts 30–32, 34, 40; L4502, L4604, L4721, L4887; script 20 shop L4270–L4444), file 162 (script 5, script 6), file 158 (script 5). Blue (flag 1423, @4524), the old boy (1424, @4622) and the pre-party cabin battle (file 158, flag 1517) are set before the battle or without a result check. Hijack loss: L5829 whites out and warps to 1F ≈24,3.
+*Fonte:* arquivo 156 (scripts 30–32, 34, 40; L4502, L4604, L4721, L4887; script 20 loja L4270–L4444), arquivo 162 (script 5, script 6), arquivo 158 (script 5). Blue (flag 1423, @4524), o velhote (1424, @4622) e a batalha pré-festa da cabine (arquivo 158, flag 1517) são ativadas antes da batalha ou sem verificação de resultado. Derrota no sequestro: L5829 desmaia e teleporta para 1F ≈24,3.
 
-## S.S. Anne: defuse the bomb or the ship sinks (one chance)
+## S.S. Anne: desarme a bomba ou o navio afunda (chance única)
 <!-- quest: kind=main; id=q-0052; missable=yes -->
 
-**Where:** B1F engine room, at the far east end of B1F. Before the hijack, a crewman there mutters about "hitting the propeller shaft from the side" and claims to be doing maintenance.
+**Onde:** sala de máquinas no B1F, na ponta extremo leste do B1F. Antes do sequestro, um tripulante ali resmunga sobre "bater no eixo da hélice de lado" e diz estar fazendo manutenção.
 
-**When:** only between the hijack and your fight with Archie in the captain's cabin.
+**Quando:** apenas entre o sequestro e sua luta contra Archie na cabine do capitão.
 
-**How it works:**
-1. After the hijack, go down to B1F and talk to the "maintenance" man in the engine room. He admits he planted a bomb and battles you.
-2. Beat him and he removes the bomb.
-3. Then go up the engine-room ladder and fight Archie. His first battle (Crawdaunt Lv. 40) can be lost: you don't black out, and Blue and Green/Red arrive either way. The final battle is still you alone against Archie (**Walrein Lv. 44, Whiscash Lv. 43, Kingdra Lv. 45**); your friends only deal with his other Pokémon in the scene afterwards. The final battle must be won (see below).
+**Como funciona:**
+1. Após o sequestro, desça ao B1F e fale com o homem da "manutenção" na sala de máquinas. Ele admite que plantou uma bomba e batalha com você.
+2. Derrote-o e ele remove a bomba.
+3. Depois suba pela escada da sala de máquinas e enfrente Archie. A primeira batalha contra ele (Crawdaunt Nv. 40) pode ser perdida: você não desmaia, e Blue e Green/Red chegam de qualquer jeito. A batalha final ainda é você sozinho contra Archie (**Walrein Nv. 44, Whiscash Nv. 43, Kingdra Nv. 45**); seus amigos apenas lidam com os outros Pokémon dele na cena depois. A batalha final precisa ser vencida (veja abaixo).
 
-| Bomb | After Archie is beaten |
+| Bomba | Depois de derrotar Archie |
 |---|---|
-| **Defused** | Archie flees, the Captain retakes the ship and sails back to Vermilion. Outside, **Lt. Surge gives you a Magnet**. |
-| **Not defused** | Archie escapes and the engine blows. The ship sinks; you, Blue and Green/Red survive in life jackets and wake up in the Vermilion Pokémon Center. No Magnet. |
+| **Desarmada** | Archie foge, o Capitão retoma o navio e navega de volta a Vermilion. Lá fora, **Lt. Surge dá a você um Magnet**. |
+| **Não desarmada** | Archie escapa e o motor explode. O navio afunda; você, Blue e Green/Red sobrevivem de coletes salva-vidas e acordam no Centro Pokémon de Vermilion. Sem Magnet. |
 
-Losing the last Archie battle also sinks the ship, even with the bomb defused: there's no white-out, the game goes straight to the sinking. So: **defuse the bomb and win the last battle.**
+Perder a última batalha contra Archie também afunda o navio, mesmo com a bomba desarmada: não há desmaio, o jogo vai direto para o naufrágio. Portanto: **desarme a bomba e vença a última batalha.**
 
-**Why it matters:** the sinking lasts a long time. Later NPCs in Violet City, Olivine City, Ecruteak City (including the photo-album house) and on Victory Road 3F speak as if passengers died, for example a woman whose boyfriend "can never come back". There is no retry on the ship once you've fought Archie. The only way to undo it is the Celebi trip at the Ilex Forest shrine, after your final Hall of Fame entry. You must already have received both Shaymin and Celebi at the shrine. With Celebi as your first healthy Pokémon, pick "I can't watch innocents be killed" and beat Archie there. If Celebi or Shaymin was just shown at the shrine, leave Ilex Forest and come back first.
+**Por que importa:** o naufrágio dura muito tempo. NPCs posteriores em Violet City, Olivine City, Ecruteak City (incluindo a casa do álbum de fotos) e na Victory Road 3F falam como se passageiros tivessem morrido, por exemplo uma mulher cujo namorado "nunca mais pode voltar". Não há nova tentativa no navio depois de enfrentar Archie. O único jeito de desfazer isso é a viagem do Celebi no santuário de Ilex Forest, após sua entrada final no Hall da Fama. Você já precisa ter recebido tanto Shaymin quanto Celebi no santuário. Com Celebi como seu primeiro Pokémon saudável, escolha "Não posso ficar vendo inocentes serem mortos" e derrote Archie lá. Se Celebi ou Shaymin acabou de ser mostrado no santuário, saia de Ilex Forest e volte antes.
 
-*Source:* file 162 (script 9, L2090, L2103; only @2154 sets the "bomb defused" flag 1425), file 157 (script 4, L1710, L1834–L2134, L2197–L2852; final Archie battle is trainer 177 at @1542, a loss jumps to the sinking at L2154; the sinking sets flag 1093 at @2852); flag 1093 checked in files 52, 110, 854, 907, 916, 925. Engine-room man ≈55,7 on B1F. Undo: file 52 script 6 (Ilex Forest shrine), after the Hall of Fame (flag 2261), needs flags 2296 and 2297 set and 2298 clear and Celebi as the first non-fainted Pokémon; beating Archie (trainer 177) clears 1093 (@4858). 2298 is set whenever Celebi or Shaymin is shown at the shrine; only re-entering Ilex Forest (file 92) clears it.
+*Fonte:* arquivo 162 (script 9, L2090, L2103; apenas @2154 ativa a flag de "bomba desarmada" 1425), arquivo 157 (script 4, L1710, L1834–L2134, L2197–L2852; batalha final contra Archie é treinador 177 em @1542, derrota pula para o naufrágio em L2154; o naufrágio ativa a flag 1093 em @2852); flag 1093 verificada nos arquivos 52, 110, 854, 907, 916, 925. Homem da sala de máquinas ≈55,7 no B1F. Desfazer: arquivo 52 script 6 (santuário de Ilex Forest), após o Hall da Fama (flag 2261), exige flags 2296 e 2297 ativadas e 2298 limpa e Celebi como primeiro Pokémon não desmaiado; derrotar Archie (treinador 177) limpa 1093 (@4858). 2298 é ativada sempre que Celebi ou Shaymin é mostrado no santuário; apenas reentrar em Ilex Forest (arquivo 92) a limpa.
 
-## Diglett's Cave: the warm stone in the statue (after the Silver Conference)
+## Diglett's Cave: a pedra quente na estátua (após a Conferência Prata)
 <!-- quest: kind=side; id=q-0053 -->
 
-**Where:** the broken Pokémon statue deep in the cave, in the north-east part of the lower cave, about ten steps west of the hiker who says the cave is unusually hot.
+**Onde:** a estátua de Pokémon quebrada bem no fundo da caverna, na parte nordeste da caverna inferior, cerca de dez passos a oeste do montanhista que diz que a caverna está estranhamente quente.
 
-**When:** from the Silver Conference closing ceremony on (right after President Goodshow declares it closed). Before that the statue is only described. It opens at the start of the [League HQ investigation](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next) and stays open.
+**Quando:** a partir da cerimônia de encerramento da Conferência Prata em diante (logo depois que o Presidente Goodshow a declara encerrada). Antes disso a estátua é apenas descrita. Abre no início da [investigação do QG da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois) e continua aberta.
 
-**How it works:** examine the statue → "There seems to be a hole in the top. Reach in and feel around?" → **Yes**.
+**Como funciona:** examine a estátua → "Parece haver um buraco no topo. Colocar a mão e tatear?" → **Sim**.
 
-**Reward:** **[Magma Stone](/items/magma-stone/)** (key item, used for [Heatran in Union Cave](08-cherrygrove-to-azalea.md#union-cave-heatran-in-the-lava-pool-tuesdays-magma-stone)). Afterwards the hiker says the cave has cooled down.
+**Recompensa:** **[Magma Stone](/items/magma-stone/)** (item-chave, usado para [Heatran na Union Cave](08-cherrygrove-to-azalea.md#union-cave-heatran-na-poça-de-lava-terças-feiras-magma-stone)). Depois disso o montanhista diz que a caverna esfriou.
 
-**Also here (after the final Hall of Fame):** Brock is meant to stand in the north of the cave, near the Route 2 exit, and offer a souvenir photo after your final Hall of Fame entry between 5 and 8 pm. Because of a hack bug he **can never appear**: the time check asks for the hour to be 17, 18 and 19 at the same time.
+**Também aqui (após o Hall da Fama final):** Brock deveria ficar no norte da caverna, perto da saída da Rota 2, e oferecer uma foto de lembrança após sua entrada final no Hall da Fama entre 17h e 20h. Por causa de um bug da hack ele **nunca pode aparecer**: a verificação de horário exige que a hora seja 17, 18 e 19 ao mesmo tempo.
 
-*Source:* file 5 (script 4, L532, L749; script 1, L473, L608; script 8). Statue ≈23,75; Brock ≈36,4. The statue needs var 0x40A2 ≥ 13, set right after Goodshow's closing line at the Silver Conference closing ceremony (file 107 @9518); Goodshow's briefing (file 31 @1625) sets 14. Brock: file 5 L608 hides him (flag 610) unless the hour is 17 **and** 18 **and** 19 (same pattern as the Celadon street photographer; hack finding).
+*Fonte:* arquivo 5 (script 4, L532, L749; script 1, L473, L608; script 8). Estátua ≈23,75; Brock ≈36,4. A estátua exige var 0x40A2 ≥ 13, definida logo após a fala de encerramento de Goodshow na cerimônia de encerramento da Conferência Prata (arquivo 107 @9518); o briefing de Goodshow (arquivo 31 @1625) define 14. Brock: arquivo 5 L608 o oculta (flag 610) a menos que a hora seja 17 **e** 18 **e** 19 (mesmo padrão do fotógrafo de rua de Celadon; achado da hack).
 
-## Route 11: the Swablu from the shelter
+## Rota 11: o Swablu do abrigo
 <!-- quest: kind=side; id=q-0054; missable=yes -->
 
-Continues [Route 5: the Pokémon shelter raid](02-pewter-to-vermilion.md#route-5-the-pokémon-shelter-raid-after-the-cascade-badge).
+Continua [Rota 5: o ataque ao abrigo Pokémon](02-pewter-to-vermilion.md#rota-5-o-ataque-ao-abrigo-pokémon-após-a-insígnia-da-cascata).
 
-**Where:** the west end of Route 11, just south of the Diglett's Cave entrance. A little girl stands there with the Swablu right beside her.
+**Onde:** a ponta oeste da Rota 11, logo ao sul da entrada de Diglett's Cave. Uma garotinha fica lá com o Swablu bem ao lado dela.
 
-**Who gets it / when:** anyone who has finished the Route 5 raid, either by winning it or by refusing to help. (Losing the raid battle only whites you out and the raid replays.) Walking up to the girl, from the west or from the north-east, starts the scene.
+**Quem recebe / quando:** qualquer pessoa que tenha concluído o ataque da Rota 5, vencendo ou recusando ajudar. (Perder a batalha do ataque apenas faz você desmaiar e o ataque toca de novo.) Aproximar-se da garota, pelo oeste ou pelo nordeste, inicia a cena.
 
-**How it works:**
-1. A Shady Guy tries to catch the girl's (wild) Swablu so he can sell it. You're asked "Stop Swablu from being caught?".
-   - **Yes:** battle **Shady Guy Wayne** (Ariados, Swellow, Girafarig, Lv. 22). Win and the girl gives you **2 Leppa Berries**. A loss whites you out and the scene replays.
-   - **No:** he catches the Swablu and leaves. The girl cries, and the Swablu part of the quest is over.
-2. **Returning the Swablu needs two things:** you **won** the Route 5 raid, and you **took the Pokémon you saved** (Bulbasaur for Pikachu starters, Growlithe for everyone else) from the shelter house. Until then, talking to the Swablu only gets its cry.
-3. Talk to the Swablu: "Isn't this the Swablu that belongs to the girl in the house on Route 5? Take Swablu with you?" → Yes. The girl asks whether she can keep looking after it, then "Take Swablu with you?" again:
+**Como funciona:**
+1. Um Cara Suspeito tenta capturar o Swablu (selvagem) da garota para vendê-lo. Perguntam a você "Impedir que Swablu seja capturado?".
+   - **Sim:** enfrente o **Cara Suspeito Wayne** (Ariados, Swellow, Girafarig, Nv. 22). Vença e a garota dá **2 Leppa Berries**. Perder faz você desmaiar e a cena toca novamente.
+   - **Não:** ele captura o Swablu e vai embora. A garota chora, e a parte do Swablu na missão termina.
+2. **Devolver o Swablu exige duas coisas:** você **venceu** o ataque da Rota 5, e você **pegou o Pokémon que salvou** (Bulbasaur para iniciais de Pikachu, Growlithe para todos os outros) na casa do abrigo. Até lá, falar com o Swablu só reproduz o grito dele.
+3. Fale com o Swablu: "Não é esse o Swablu que pertence à garota da casa na Rota 5? Levar Swablu com você?" → Sim. A garota pergunta se pode continuar cuidando dele, depois "Levar Swablu com você?" de novo:
 
-| Choice | What happens | Reward |
+| Escolha | O que acontece | Recompensa |
 |---|---|---|
-| **Yes** (take it home) | You're taken straight to the Route 5 house. The owner thanks you and tells you to keep the Bulbasaur/Growlithe. | **3 PP Max** |
-| **No** (let the girl keep it) | Go to the Route 5 house yourself and tell the owner. She agrees. Then go back to the girl on Route 11. | **1 PP Max** from the owner, then **2 Chesto Berries** from the girl |
+| **Sim** (levá-lo para casa) | Você é levado direto para a casa da Rota 5. A dona agradece e manda você ficar com o Bulbasaur/Growlithe. | **3 PP Max** |
+| **Não** (deixar a garota ficar com ele) | Vá você mesmo à casa da Rota 5 e conte à dona. Ela concorda. Depois volte à garota na Rota 11. | **1 PP Max** da dona, depois **2 Chesto Berries** da garota |
 
-**Notes:** if you refused to help in the Route 5 raid, the Route 11 scene still plays, but the Swablu can't be returned. The stolen Pokémon doesn't come back anywhere on Route 11. **Missable:** if the raid never happened by the time Sabrina laughs in Pokémon Tower (the start of the Saffron takeover), the game closes it as lost. The Route 11 girl then says her Swablu "got taken away", although no scene played.
+**Observações:** se você recusou ajudar no ataque da Rota 5, a cena da Rota 11 ainda acontece, mas o Swablu não pode ser devolvido. O Pokémon roubado não reaparece em lugar nenhum da Rota 11. **Perdível:** se o ataque nunca tiver ocorrido até Sabrina rir na Torre Pokémon (o início da ocupação de Saffron), o jogo o encerra como perdido. A garota da Rota 11 então diz que o Swablu dela "foi levado embora", embora nenhuma cena tenha tocado.
 
-*Source:* file 197 (scripts 1, 7, 8; L899, L1627, L2739, L3493), file 183 (script 2, L669), file 179 (L2446/L2812 set flag 305 "raid won" and reset var 0x40BE to 0, which arms the Route 11 scene; refusing also resets it; a loss against trainer 966 only whites out at L2876), file 17 L12165 (takeover: sets 1043, clears 305). Return conditions: flag 305 set and flags 1046 and 1047 both set. Both are pre-set by file 9 L5538/L5542; the raid win clears only one (file 179 L2462 Bulbasaur or L2828 Growlithe), and taking that Pokémon sets it again (file 183 L232/L420). Girl ≈1359,311, Swablu ≈1358,311; trigger tiles ≈1356,312–314 and ≈1362–1363,310.
+*Fonte:* arquivo 197 (scripts 1, 7, 8; L899, L1627, L2739, L3493), arquivo 183 (script 2, L669), arquivo 179 (L2446/L2812 ativam flag 305 "ataque vencido" e reiniciam var 0x40BE para 0, o que arma a cena da Rota 11; recusar também reinicia; derrota para treinador 966 apenas desmaia em L2876), arquivo 17 L12165 (ocupação: ativa 1043, limpa 305). Condições de devolução: flag 305 ativada e flags 1046 e 1047 ambas ativadas. Ambas são pré-ativadas pelo arquivo 9 L5538/L5542; a vitória no ataque limpa apenas uma (arquivo 179 L2462 Bulbasaur ou L2828 Growlithe), e pegar esse Pokémon a ativa novamente (arquivo 183 L232/L420). Garota ≈1359,311, Swablu ≈1358,311; blocos de gatilho ≈1356,312–314 e ≈1362–1363,310.
 
-## Route 11: cut the grass or save it (choose a side)
+## Rota 11: cortar a grama ou salvá-la (escolha um lado)
 <!-- quest: kind=side; id=q-0055 -->
 
-**Where:** the middle of Route 11, about halfway between Diglett's Cave and the east gatehouse. A man with a Scyther wants to clear a path. A Guitarist with an Electabuzz defends the Pokémon's habitat.
+**Onde:** o meio da Rota 11, aproximadamente na metade do caminho entre Diglett's Cave e a guarita leste. Um homem com um Scyther quer abrir um caminho. Um Guitarrista com um Electabuzz defende o habitat dos Pokémon.
 
-**How it works:** talking to either one plays their argument. Then talk to the one you want to help and answer Yes.
+**Como funciona:** falar com qualquer um dos dois toca a discussão deles. Depois fale com aquele que você quer ajudar e responda Sim.
 
-**Warning:** you only get one choice, and it decides which reward you get and who turns up again on Victory Road 3F. You fight the other one. Your helper says they'll take three of the Pokémon, but the battle is an ordinary single battle.
+**Aviso:** você só tem uma escolha, e ela decide qual recompensa você ganha e quem reaparece na Victory Road 3F. Você luta contra o outro. Seu aliado diz que vai enfrentar três dos Pokémon, mas a batalha é uma batalha individual comum.
 
-| Side with | You battle | Reward |
+| Apoiar | Você enfrenta | Recompensa |
 |---|---|---|
-| The grass cutter (Scyther) | **Guitarist Gideon**: Electabuzz, Lunatone, Rotom (Lv. 22) | **Metal Coat** |
-| The environmentalist (Electabuzz) | **Ace Trainer Ulysses**: Scyther, Seviper, Diglett (Lv. 22) | **Electirizer** |
+| O cortador de grama (Scyther) | **Guitarrista Gideon**: Electabuzz, Lunatone, Rotom (Nv. 22) | **Metal Coat** |
+| O ambientalista (Electabuzz) | **Treinador Ás Ulysses**: Scyther, Seviper, Diglett (Nv. 22) | **Electirizer** |
 
-**Notes:** you only get one choice. The loser leaves. A loss whites you out and you can try again. Victory Road 3F checks which side lost, so the losing side comes back [on Victory Road 3F in the final chapter](06-sevii-islands-indigo.md#victory-road-the-indigo-conference-qualifiers-find-the-hidden-staff-member).
+**Observações:** você só tem uma escolha. O perdedor vai embora. Uma derrota faz você desmaiar e pode tentar de novo. Victory Road 3F verifica qual lado perdeu, então o lado perdedor volta [na Victory Road 3F no capítulo final](06-sevii-islands-indigo.md#victory-road-as-eliminatórias-da-conferência-de-indigo-encontre-o-membro-da-equipe-disfarçado).
 
-*Source:* file 197 (scripts 5, 6; L1335, L2239, L2489, L3415, L3466; the argument sets flag 1894 at @1570; the loser's hide flag is 1610 or 1895), file 110 (Victory Road 3F checks 1610/1895). Positions ≈1377–1380,305.
+*Fonte:* arquivo 197 (scripts 5, 6; L1335, L2239, L2489, L3415, L3466; a discussão ativa a flag 1894 em @1570; a flag de ocultação do perdedor é 1610 ou 1895), arquivo 110 (Victory Road 3F verifica 1610/1895). Posições ≈1377–1380,305.
 
-## Route 9: the Squirtle Squad steals your Pokédex (Pikachu starters only)
+## Rota 9: o Esquadrão Squirtle rouba sua Pokédex (apenas iniciais de Pikachu)
 <!-- quest: kind=side; id=q-0056; missable=yes -->
 
-**Where:** Route 9. The trap is a Poké Ball on the ground at the far west end of the route. The gang waits further east, on the north side of the route.
+**Onde:** Rota 9. A armadilha é uma Poké Ball no chão na ponta extremo oeste da rota. A gangue espera mais a leste, no lado norte da rota.
 
-**Who gets it:** Pikachu starters only. With other starters, the Poké Ball is a plain **Lum Berry** and none of the following happens.
+**Quem recebe:** apenas iniciais de Pikachu. Com outros iniciais, a Poké Ball é uma **Lum Berry** comum e nada do que segue acontece.
 
-**How it works:**
-1. Pick up the Poké Ball. It explodes, and **your Pokédex is stolen**: it's gone from your menu. The Squirtle gang appears.
-2. Walk east to them; the scene starts as you come up below them. Your lead Pokémon says you have to win it back: battle **Squirtle** (Lv. 5). A win returns the Pokédex. A loss whites you out and the scene fires again. The Pokédex stays missing until you win.
-3. Two Team Rocket grunts net the worn-out gang. Squirtle escapes, and a police officer appears who wants to arrest it.
-4. Walk further east. The grunts beat the officer, then set their Electrike on Squirtle. "Things look bad. Step in and help Squirtle?"
-   - **Yes:** Double Battle against the two grunts (Mightyena, Chingling, Spheal / Shuppet, Corphish, Flaaffy, Lv. 17–18). Win and the whole gang is freed. A loss whites you out and the scene fires again.
-   - **No:** Squirtle and its friends are taken "to Master Ariana". That branch isn't followed up on Route 9.
-5. If you saved them, talk to Squirtle: "Will you take Squirtle as a partner?" → Yes gives **Squirtle, Lv. 5**. The officer keeps the rest of the gang to train as a police squad.
+**Como funciona:**
+1. Pegue a Poké Ball. Ela explode, e **sua Pokédex é roubada**: some do seu menu. A gangue dos Squirtle aparece.
+2. Caminhe para leste até eles; a cena começa quando você se aproxima por baixo deles. Seu Pokémon líder diz que você precisa reconquistá-la: enfrente **Squirtle** (Nv. 5). Vencer devolve a Pokédex. Perder faz você desmaiar e a cena toca de novo. A Pokédex fica desaparecida até você vencer.
+3. Dois recrutas da Equipe Rocket prendem a gangue exausta com uma rede. Squirtle escapa, e um policial aparece querendo prendê-lo.
+4. Caminhe mais para leste. Os recrutas derrotam o policial e mandam seu Electrike atrás de Squirtle. "As coisas estão feias. Intervir e ajudar Squirtle?"
+   - **Sim:** Batalha em Dupla contra os dois recrutas (Mightyena, Chingling, Spheal / Shuppet, Corphish, Flaaffy, Nv. 17–18). Vença e toda a gangue é libertada. Perder faz você desmaiar e a cena toca de novo.
+   - **Não:** Squirtle e os amigos são levados "para a Mestra Ariana". Essa ramificação não tem continuação na Rota 9.
+5. Se você os salvou, fale com Squirtle: "Quer aceitar Squirtle como parceiro?" → Sim dá **Squirtle, Nv. 5**. O policial fica com o resto da gangue para treiná-los como esquadrão policial.
 
-**Notes:** **missable.** When Sabrina laughs in Pokémon Tower (the start of the Saffron takeover), the game closes this quest if you never picked up the Poké Ball, or if you've won the Pokédex back but haven't reached the grunt scene yet. The same step also marks the ball as picked up for **every** starter, so other starters lose the Lum Berry in it if they haven't taken it by then. If your party is full, Squirtle waits for you to make room.
+**Observações:** **perdível.** Quando Sabrina ri na Torre Pokémon (o início da ocupação de Saffron), o jogo encerra essa missão se você nunca tiver pego a Poké Ball, ou se já tiver recuperado a Pokédex mas ainda não tiver chegado à cena dos recrutas. O mesmo passo também marca a esfera como coletada para **todos** os iniciais, então outros iniciais perdem a Lum Berry que há nela se ainda não a tiverem pego até lá. Se a equipe estiver cheia, Squirtle espera você liberar espaço.
 
-*Source:* file 190 (scripts 3–6, L1483, L1634, L2781, L4060, L3254, L4686), file 17 L12442–12551. Pikachu starters: flag 1288. Stolen Pokédex: flag 107 cleared. Ball ≈1356,139; gang ≈1384–1386,134–135; first trigger ≈1383,138; second trigger ≈1389–1398,139–142. Line 333#12 is spoken by the species in party slot 0. Grunt Double Battle: trainers 972+973. Takeover fallback (file 17 L12442): closes the quest only if flag 1094 (ball picked up) is clear or var 0x40B0 == 0, jumping to L12539, and sets 1094 for everyone.
+*Fonte:* arquivo 190 (scripts 3–6, L1483, L1634, L2781, L4060, L3254, L4686), arquivo 17 L12442–12551. Iniciais de Pikachu: flag 1288. Pokédex roubada: flag 107 limpa. Esfera ≈1356,139; gangue ≈1384–1386,134–135; primeiro gatilho ≈1383,138; segundo gatilho ≈1389–1398,139–142. A linha 333#12 é falada pela espécie no slot 0 da equipe. Batalha em Dupla dos recrutas: treinadores 972+973. Contingência da ocupação (arquivo 17 L12442): encerra a missão apenas se flag 1094 (esfera coletada) estiver limpa ou var 0x40B0 == 0, pulando para L12539, e ativa 1094 para todos.
 
-## Route 9: the Butterfree girl (release it or keep it)
+## Rota 9: a garota do Butterfree (soltar ou ficar com ele)
 <!-- quest: kind=side; id=q-0057 -->
 
-**Where:** the east half of Route 9, a girl with her Butterfree a few steps south of Veteran Dawn.
+**Onde:** a metade leste da Rota 9, uma garota com seu Butterfree alguns passos ao sul da Veterana Dawn.
 
-**How it works:** she can't decide whether to release her Butterfree so it can breed. The talk can go up to five menus deep (Keep → Day Care → "oh well" → "keeping it is fine" → a last choice). What counts is your **last** answer:
-- **She releases it** after "True. Wild Pokémon are prettier.", "Yes, that would be selfish." or "Breeding is sacred. Let it go.".
-- **She keeps it** after "...They just say that for money." or "Look around. Shouldn't be hard.".
-- "Just passing by" ends the talk at any menu, and you can ask again.
+**Como funciona:** ela não consegue decidir se solta seu Butterfree para que ele possa procriar. A conversa pode ir até cinco menus de profundidade (Ficar → Day Care → "ah, tudo bem" → "ficar com ele é tranquilo" → uma última escolha). O que conta é sua **última** resposta:
+- **Ela o solta** após "Verdade. Pokémon selvagens são mais bonitos.", "Sim, seria egoísmo." ou "A reprodução é sagrada. Deixe-o ir.".
+- **Ela fica com ele** após "...Eles só dizem isso pelo dinheiro." ou "Olhe em volta. Não deve ser difícil.".
+- "Só de passagem" encerra a conversa em qualquer menu, e você pode perguntar de novo.
 
-**Reward:** none on Route 9. **Follow-up:** once she has released it, Route 12 has Bug Catcher Harlan, who has caught "Butterfree flying in from the north" (two Butterfree, Lv. 32). That follow-up is on the Route 12 page.
+**Recompensa:** nenhuma na Rota 9. **Continuação:** depois que ela o solta, a Rota 12 passa a ter o Caça-Insetos Harlan, que capturou "Butterfree voando do norte" (dois Butterfree, Nv. 32). Essa continuação está na página da Rota 12.
 
-*Source:* file 190 (scripts 13, 19; L3609–L6095; release sets flag 1103, keep sets 1882), file 199 script 21. Girl ≈1409,147.
+*Fonte:* arquivo 190 (scripts 13, 19; L3609–L6095; soltar ativa flag 1103, ficar ativa 1882), arquivo 199 script 21. Garota ≈1409,147.
 
-## Route 9: the Paras mushroom picker (Repel → Zinc)
+## Rota 9: o catador de cogumelos do Paras (Repel → Zinc)
 <!-- quest: kind=side; id=q-0058 -->
 
-**Where:** Route 9, a man with a Paras on the north edge of the route, about 17 steps east of the route sign in the west part. **Not for Pikachu starters:** they never meet him. Everyone else finds him there whenever they reach Route 9.
+**Onde:** Rota 9, um homem com um Paras na borda norte da rota, cerca de 17 passos a leste da placa da rota na parte oeste. **Não para iniciais de Pikachu:** eles nunca o encontram. Todos os outros o encontram lá sempre que chegam à Rota 9.
 
-**How it works:** he needs a Repel to numb his Paras before picking its mushrooms. Answer Yes while you have a **Repel** and he gives you a **Zinc** (one time). Afterwards he sells Big Mushrooms ($3,000) and TinyMushrooms ($1,000).
+**Como funciona:** ele precisa de um Repel para adormecer o Paras antes de colher os cogumelos. Responda Sim enquanto tiver um **Repel** e ele dá um **Zinc** (uma única vez). Depois ele vende Big Mushrooms ($3.000) e TinyMushrooms ($1.000).
 
-**Notes:** he actually takes an **Oak's Parcel** instead of the Repel (see [Known issues](known-issues.md#vermilion-city-to-celadon-city)), so in practice you keep your Repel.
+**Observações:** na verdade ele consome um **Oak's Parcel** em vez do Repel (veja [Problemas conhecidos](known-issues.md#vermilion-city-a-celadon-city)), então na prática você fica com seu Repel.
 
-*Source:* file 190 (script 17, L3875, L5310; Zinc flag 385). Position ≈1384,135. His hide flag 2274 is set by the Mt. Moon Rocket battles (file 7 @2056), cleared at the end of the roadblock (7 @2930), and set again for Pikachu starters only (file 9 @5969); nothing clears it after that.
+*Fonte:* arquivo 190 (script 17, L3875, L5310; flag do Zinc 385). Posição ≈1384,135. A flag de ocultação dele 2274 é ativada pelas batalhas Rocket de Mt. Moon (arquivo 7 @2056), limpa no fim do bloqueio (7 @2930) e ativada novamente apenas para iniciais de Pikachu (arquivo 9 @5969); nada a limpa depois disso.
 
-## Rock Tunnel: hide-and-seek (find four hidden kids)
+## Rock Tunnel: esconde-esconde (encontre quatro crianças escondidas)
 <!-- quest: kind=side; id=q-0059 -->
 
-**Where:** the schoolkid "seeker" stands on the east side of the lower level of Rock Tunnel. The four friends are hidden across the tunnel.
+**Onde:** o estudante "pegador" fica no lado leste do andar inferior de Rock Tunnel. Os quatro amigos estão escondidos pelo túnel.
 
-**How it works:** you don't need to talk to the seeker first. The friends can be found in any order, except that the fake archaeologist needs the corner kid first.
+**Como funciona:** você não precisa falar com o pegador primeiro. Os amigos podem ser encontrados em qualquer ordem, exceto que o falso arqueólogo exige o garoto do canto primeiro.
 
-| Friend | Where | How to expose them |
+| Amigo | Onde | Como desmascarar |
 |---|---|---|
-| Corner kid | the far south-east corner of the lower level | Talk to him. He battles you. |
-| Fake archaeologist | the middle of the lower level | Only after the corner kid: "Believe the schoolkid?" → **No**, then battle. |
-| "Pikachu" | the north part of the lower level | "Try to catch it?" → Yes. Then answer **Yes** to both questions (perfect disguise? Pikachu cutest?) to expose him with no battle; any No means a battle. |
-| Ninja "boulder" | a rock in the far north-west of the upper level | "Use Rock Smash?" → Yes, then battle. You don't need a Pokémon that knows Rock Smash. |
+| Garoto do canto | o extremo sudeste do andar inferior | Fale com ele. Ele batalha com você. |
+| Falso arqueólogo | o meio do andar inferior | Apenas após o garoto do canto: "Acreditar no estudante?" → **Não**, depois batalha. |
+| "Pikachu" | a parte norte do andar inferior | "Tentar capturá-lo?" → Sim. Depois responda **Sim** às duas perguntas (disfarce perfeito? Pikachu o mais fofo?) para desmascará-lo sem batalha; qualquer Não gera uma batalha. |
+| "Pedra" ninja | uma pedra no extremo noroeste do andar superior | "Usar Rock Smash?" → Sim, depois batalha. Você não precisa de um Pokémon que saiba Rock Smash. |
 
-**Reward:** back at the seeker: **TM80 Rock Slide** (once).
+**Recompensa:** de volta ao pegador: **TM80 Rock Slide** (uma única vez).
 
-**Warning: don't lose to the corner kid. Save before you talk to him.** His battle has no white-out: because of a hack bug, after a loss the game carries on with the "Pikachu" kid's dialogue before the field has come back, and freezes on a black screen (tested in an emulator).
+**Aviso: não perca para o garoto do canto. Salve antes de falar com ele.** A batalha dele não tem desmaio: por causa de um bug da hack, após uma derrota o jogo continua no diálogo do garoto do "Pikachu" antes de o mapa voltar, e congela em tela preta (testado em emulador).
 
-*Source:* file 129 (scripts 8, 10, 11, 12, 18; L2775, L2805, L3752, L3782, L4328, L4368). Seeker ≈47,77; corner kid ≈43,98; archaeologist ≈30,86; "Pikachu" ≈22,69; boulder ≈14,10. Corner kid is trainer 606 (`TrainerBattle 606 0 0 0` at L2879, third argument 0 = a loss is not allowed); a loss jumps to the "Pikachu" kid's dialogue at L3782 (looks like a wrong jump label; hack findings D-1395, D-1548); his battle is 194. Emulator (`emu_harness.py guide0107 --case corner_kid`): after a real loss the field never returns (black screen, CPU running in heap memory, msg 46 never printed). Controls with the same trainer: `TrainerBattle 606 0 1 0` (allowed loss, as Giovanni's L4818) returns to Rock Tunnel; with `WhiteOut` after it the player wakes in the Pokémon Center.
+*Fonte:* arquivo 129 (scripts 8, 10, 11, 12, 18; L2775, L2805, L3752, L3782, L4328, L4368). Pegador ≈47,77; garoto do canto ≈43,98; arqueólogo ≈30,86; "Pikachu" ≈22,69; pedra ≈14,10. Garoto do canto é treinador 606 (`TrainerBattle 606 0 0 0` em L2879, terceiro argumento 0 = derrota não permitida); uma derrota pula para o diálogo do garoto do "Pikachu" em L3782 (parece um rótulo de salto errado; achados da hack D-1395, D-1548); a batalha dele é 194. Emulador (`emu_harness.py guide0107 --case corner_kid`): após derrota real o campo nunca volta (tela preta, CPU rodando em memória heap, msg 46 nunca impressa). Controles com o mesmo treinador: `TrainerBattle 606 0 1 0` (derrota permitida, como L4818 de Giovanni) volta ao Rock Tunnel; com `WhiteOut` depois o jogador acorda no Centro Pokémon.
 
-## Power Plant: Zapdos and the ecologist
+## Power Plant: Zapdos e a ecologista
 <!-- quest: kind=main; id=q-0060 -->
 
-**Where:** the abandoned Power Plant on Route 10, about 20 steps south of the Route 10 Pokémon Center. The ecologist stands just inside the entrance, a few steps north of the door, with her Muk. Zapdos is in the north-west corner of the building.
+**Onde:** a Power Plant abandonada na Rota 10, cerca de 20 passos ao sul do Centro Pokémon da Rota 10. A ecologista fica logo após a entrada, alguns passos ao norte da porta, com seu Muk. Zapdos está no canto noroeste do prédio.
 
-**Before your final Hall of Fame entry:**
-1. Talk to Zapdos: "Try to catch it?" → Yes starts a **trainer-style battle against a Lv. 90 Zapdos** (Heat Wave, Thunderbolt, Hurricane, Thunder Wave). You can't catch it. A loss whites you out.
-2. Win and the ecologist runs up: "Stop trying to catch Zapdos?". No only makes her plead again. Answer Yes to get **TM25 (Thunder)**. After that, Zapdos only cries until after your final Hall of Fame entry.
+**Antes da sua entrada final no Hall da Fama:**
+1. Fale com Zapdos: "Tentar capturá-lo?" → Sim inicia uma **batalha estilo treinador contra um Zapdos Nv. 90** (Heat Wave, Thunderbolt, Hurricane, Thunder Wave). Não dá para capturá-lo. Perder faz você desmaiar.
+2. Vença e a ecologista vem correndo: "Parar de tentar capturar Zapdos?". Não apenas a faz implorar de novo. Responda Sim para ganhar **TM25 (Thunder)**. Depois disso, Zapdos apenas emite gritos até após sua entrada final no Hall da Fama.
 
-**After your final Hall of Fame entry** (the one after you beat Giovanni at League HQ): talk to Zapdos → a **wild Lv. 90 Zapdos** you can catch. If you knock it out, catch it or run, it's gone until your next Hall of Fame entry. There's no TM25 here after the Hall of Fame (another TM25 is on Route 43).
+**Após sua entrada final no Hall da Fama** (a que ocorre depois de derrotar Giovanni no QG da Liga): fale com Zapdos → um **Zapdos Nv. 90 selvagem** que você pode capturar. Se nocauteá-lo, capturá-lo ou fugir, ele desaparece até sua próxima entrada no Hall da Fama. Não há TM25 aqui depois do Hall da Fama (outra TM25 fica na Rota 43).
 
-**Team Rocket chain** ([League HQ investigation](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next), round 1, before your final Hall of Fame entry): after the intelligence briefing in the Pokémon League building (the one President Goodshow sends you to), the ecologist at the entrance warns you. Deeper in, Lawrence's grunts attack: a Double Battle against two Grunts (Lv. 63–65). Lawrence then catches Zapdos with a special Ball and leaves for **Moltres on Cinnabar Island**. After the chain ends, the ecologist says Zapdos flew back and asks you to catch it.
+**Cadeia da Equipe Rocket** ([investigação do QG da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois), rodada 1, antes da sua entrada final no Hall da Fama): após o briefing de inteligência no prédio da Liga Pokémon (aquele para onde o Presidente Goodshow envia você), a ecologista na entrada avisa você. Mais adentro, os recrutas de Lawrence atacam: uma Batalha em Dupla contra dois Recrutas (Nv. 63–65). Lawrence então captura Zapdos com uma Poké Ball especial e parte para **Moltres em Cinnabar Island**. Depois que a cadeia termina, a ecologista diz que Zapdos voltou voando e pede que você o capture.
 
-**Notes:** the first Zapdos fight is at Lv. 90. It's optional, and TM25 is the only reward. The ecologist herself gives no item.
+**Observações:** a primeira luta contra Zapdos é no Nv. 90. É opcional, e TM25 é a única recompensa. A ecologista em si não dá nenhum item.
 
-*Source:* file 196 (scripts 11–14; L774, L1668, L1813, L1877, L1044; TM25 is item 352, flag 1720, given only after the trainer battle 360; post-Hall of Fame checks flag 2261; the wild Zapdos sets 1786, which fleeing also triggers), file 822 L2478 (clears 1786 at the next Hall of Fame entry), file 31 L2273/L2283 (zone 187, the Pokémon League building: clears 1124 and sets var 0x4078 = 2; Lawrence leaves with 0x4078 = 4, file 812 next). Grunts are #620/#621. Door ≈1423,184; ecologist ≈5,58; Zapdos ≈12,9.
+*Fonte:* arquivo 196 (scripts 11–14; L774, L1668, L1813, L1877, L1044; TM25 é item 352, flag 1720, entregue apenas após a batalha de treinador 360; pós-Hall da Fama verifica flag 2261; o Zapdos selvagem ativa 1786, que fugir também aciona), arquivo 822 L2478 (limpa 1786 na próxima entrada no Hall da Fama), arquivo 31 L2273/L2283 (zona 187, o prédio da Liga Pokémon: limpa 1124 e define var 0x4078 = 2; Lawrence sai com 0x4078 = 4, arquivo 812 em seguida). Recrutas são #620/#621. Porta ≈1423,184; ecologista ≈5,58; Zapdos ≈12,9.
 
-## Route 10 / Lavender Town: the girl who waits (the Lavender curse)
+## Rota 10 / Lavender Town: a garota que espera (a maldição de Lavender)
 <!-- quest: kind=side; id=q-0061 -->
 
-**Where:** a girl on Route 10, a few steps south-east of Rock Tunnel's south exit. The fortune-teller's house is on Lavender's south side; the storyteller lives next door, five steps to the west.
+**Onde:** uma garota na Rota 10, alguns passos a sudeste da saída sul de Rock Tunnel. A casa da cartomante fica no lado sul de Lavender; o contador de histórias mora na porta ao lado, cinco passos a oeste.
 
-**How it works:**
-1. Talk to the girl on Route 10: "So you've finally come? ... Please don't go..." She vanishes. A man in the House of Memories mentions a beauty on Route 10 who vanished.
-2. In the fortune-teller's house, ask for a reading (Yes). Having met the girl, you're told you face "a bloody calamity" and offered **10 Cleanse Tags for $30,000**. If you're short, she takes **all your money** instead and still hands over the tags. **Both Yes and No** start the curse.
-3. **The curse:** every time you try to walk out of Lavender (north, west or south exit), you hear "I want to see you..." and "A mysterious force pulled you closer!". You can't leave on foot. Fly works.
-4. To end it, buy the tags. At an exit you're asked "Use 10 Cleanse Tags for protection?" → Yes. You're still pulled back, but the fortune-teller is now replaced by the girl. She appears even if you no longer have all 10 tags: the game just says "You don't have that many Cleanse Tags!".
-5. Go into the fortune-teller's house and talk to the girl (just entering doesn't start the scene). The girl turns out to be a Gastly (Lavender's husband). "Stay in Lavender Town?"
-   - **Yes:** the curse stays. Talk to her again to replay the scene.
-   - **No:** battle "Gastly" (Venusaur, Zangoose, Blastoise, Lv. 36). The ghost of Lavender herself calls it off, and the curse is lifted. Losing is fine: you're healed and Lavender still calls it off.
-6. Afterwards Gastly stays in the house and reads your fortune (badge-based flavour lines).
+**Como funciona:**
+1. Fale com a garota na Rota 10: "Então você finalmente veio? ... Por favor, não vá..." Ela desaparece. Um homem na Casa das Memórias menciona uma beldade na Rota 10 que desapareceu.
+2. Na casa da cartomante, peça uma leitura (Sim). Tendo encontrado a garota, você ouve que enfrentará "uma calamidade sangrenta" e recebe a oferta de **10 Cleanse Tags por $30.000**. Se faltar dinheiro, ela pega **todo o seu dinheiro** em vez disso e ainda entrega as tags. **Tanto Sim quanto Não** iniciam a maldição.
+3. **A maldição:** toda vez que você tentar sair de Lavender a pé (saída norte, oeste ou sul), ouve "Quero ver você..." e "Uma força misteriosa puxou você para mais perto!". Não dá para sair andando. Fly funciona.
+4. Para acabar com ela, compre as tags. Em uma saída perguntam "Usar 10 Cleanse Tags para proteção?" → Sim. Você ainda é puxado de volta, mas a cartomante agora foi substituída pela garota. Ela aparece mesmo que você não tenha mais todas as 10 tags: o jogo apenas diz "Você não tem tantas Cleanse Tags!".
+5. Entre na casa da cartomante e fale com a garota (apenas entrar não inicia a cena). A garota revela ser um Gastly (o marido de Lavender). "Ficar em Lavender Town?"
+   - **Sim:** a maldição continua. Fale com ela de novo para repetir a cena.
+   - **Não:** enfrente "Gastly" (Venusaur, Zangoose, Blastoise, Nv. 36). O próprio fantasma de Lavender encerra tudo, e a maldição é desfeita. Perder não tem problema: você é curado e Lavender encerra tudo mesmo assim.
+6. Depois disso, Gastly fica na casa e lê sua sorte (falas baseadas em insígnias).
 
-**Reward:** the storyteller next door has a new tale about Lavender and her Gastly husband. When he asks "Have you heard how Lavender Town got its name?", answer **No** (Yes ends the talk), hear the legend, then answer Yes to his next question for a **Heavy Ball**. The House of Memories tutor takes a Heavy Ball for **Night Slash**.
+**Recompensa:** o contador de histórias da casa ao lado tem um novo conto sobre Lavender e seu marido Gastly. Quando ele perguntar "Você já ouviu como Lavender Town ganhou esse nome?", responda **Não** (Sim encerra a conversa), ouça a lenda e responda Sim à próxima pergunta para ganhar uma **Heavy Ball**. O tutor da Casa das Memórias cobra uma Heavy Ball para ensinar **Night Slash**.
 
-**Notes:** if you never ask for a reading after meeting the girl, nothing happens. Buying the tags uses up the fortune-teller: afterwards she only asks "Have you tried my charms?".
+**Observações:** se você nunca pedir uma leitura depois de encontrar a garota, nada acontece. Comprar as tags esgota a cartomante: depois ela apenas pergunta "Você já experimentou meus amuletos?".
 
-*Source:* file 194 (script 2; the girl's hide flag 1999), file 771 (scripts 1–3; L1025, L772, L1122, L1201; the reading sets var 0x40BA to 0 on both answers; buying sets flag 2003; the Gastly battle `TrainerBattle 184 0 1 0` has no win check and lifts the curse with 0x40BA = 1), file 765 (script 10; L459, L547), file 770 (L73; storyteller script 1: Heavy Ball item 495, flag 1298, needs the curse beaten, flag 2002 clear), file 129 L1189 (Rock Tunnel sets 0x40BA = 1), file 772 script 1. Girl ≈1418,206; fortune-teller door ≈1419,249 (zone 437, file 771; in this hack it's the fortune-teller's house, not the Name Rater's); storyteller door ≈1414,249.
+*Fonte:* arquivo 194 (script 2; flag de ocultação da garota 1999), arquivo 771 (scripts 1–3; L1025, L772, L1122, L1201; a leitura define var 0x40BA como 0 em ambas as respostas; comprar ativa flag 2003; a batalha do Gastly `TrainerBattle 184 0 1 0` não tem verificação de vitória e remove a maldição com 0x40BA = 1), arquivo 765 (script 10; L459, L547), arquivo 770 (L73; contador de histórias script 1: Heavy Ball item 495, flag 1298, exige a maldição vencida, flag 2002 limpa), arquivo 129 L1189 (Rock Tunnel define 0x40BA = 1), arquivo 772 script 1. Garota ≈1418,206; porta da cartomante ≈1419,249 (zona 437, arquivo 771; nesta hack é a casa da cartomante, não do Name Rater); porta do contador de histórias ≈1414,249.
 
-## Pokémon Tower: side battles and extras
+## Torre Pokémon: batalhas secundárias e extras
 <!-- quest: kind=main; id=q-0062 -->
 
-The tower is part of the main story (Team Rocket, Maxie and Mr. Fuji). **You need to visit twice, with a return to Cubone in between.** This sequence is the same for all starters.
+A torre faz parte da história principal (Equipe Rocket, Maxie e Sr. Fuji). **Você precisa visitar duas vezes, voltando ao Cubone entre elas.** Essa sequência é a mesma para todos os iniciais.
 
-**How to open the way:**
-1. **First climb:** beat Blue at the stairs, then keep climbing. The illusion Trainers, including "Mom", are not there yet. You can optionally battle the lonely ghost girl along the way.
-2. At the upper staircase, a voice tells you to go away and forces you back. **There is no choice that lets you continue here yet.**
-3. Return to **Mr. Fuji's Volunteer Pokémon House** (the door about eight steps south of the Pokémon Center door) and **talk to Cubone**. If you visited earlier, it was hostile; now it sniffs you, warms up to you and cries, then runs out of the house. Let the scene finish, including the request to find it.
-4. **Return climb:** go back into Pokémon Tower. The tower's Trainers and illusions now appear, including "Mom". Battle your way up to continue the story.
+**Como abrir caminho:**
+1. **Primeira subida:** derrote Blue na escada e continue subindo. Os Treinadores de ilusão, incluindo "Mãe", ainda não estão lá. Você pode opcionalmente enfrentar a garotinha fantasma solitária no caminho.
+2. Na escada superior, uma voz manda você ir embora e o força a recuar. **Não há nenhuma escolha que deixe continuar aqui ainda.**
+3. Volte à **Casa de Pokémon Voluntários do Sr. Fuji** (a porta cerca de oito passos ao sul da porta do Centro Pokémon) e **fale com o Cubone**. Se você o visitou antes, ele era hostil; agora ele cheira você, se afeiçoa, chora e sai correndo da casa. Deixe a cena terminar, incluindo o pedido para encontrá-lo.
+4. **Subida de volta:** entre novamente na Torre Pokémon. Os Treinadores e ilusões da torre agora aparecem, incluindo "Mãe". Lute até o topo para continuar a história.
 
-These two fights are required along the way; they do **not** both happen on the first climb:
-- **Blue at the stairs:** he blocks the whole corridor a few steps west of where you come up from the ground floor. "Challenge Blue?" Yes → **Wartortle Lv. 30, Kadabra Lv. 28, Pidgeotto Lv. 29, Umbreon Lv. 28, Rhyhorn Lv. 28, Exeggutor Lv. 29**. There's no item. He stays there until you beat him, and you need that win much later: the scene in the east room of Team Rocket HQ B3F in Mahogany Town, where Ariana and Lawrence corner Crystal and the second password comes from, only plays after it ([Team Rocket HQ B3F](12-lake-of-rage-to-sinjoh.md#team-rocket-hq-b3f-the-two-passwords-and-the-secret-key-door-continues-battle-frontier-cianwood-city-and-mahogany-towns-mahogany-town--team-rocket-hq)).
-- **"Mom"**, on the return climb after Cubone runs out, is an illusion, and she stands on the only way on from the stairs on her floor. "Do as Mom says and go home?" Yes just walks you back and she stays there. You must answer No and win: battle "Mom" (Mr. Mime, Poliwrath, Raichu, Lv. 29–30). The battle also requires the Rock Tunnel scene with Prof. Hale.
+Estas duas lutas são obrigatórias no caminho; elas **não** acontecem ambas na primeira subida:
+- **Blue na escada:** ele bloqueia todo o corredor alguns passos a oeste de onde você sobe do térreo. "Desafiar Blue?" Sim → **Wartortle Nv. 30, Kadabra Nv. 28, Pidgeotto Nv. 29, Umbreon Nv. 28, Rhyhorn Nv. 28, Exeggutor Nv. 29**. Não há item. Ele fica lá até você derrotá-lo, e você precisa dessa vitória muito mais tarde: a cena na sala leste do QG da Equipe Rocket B3F em Mahogany Town, onde Ariana e Lawrence encurralam Crystal e de onde vem a segunda senha, só acontece depois dela ([QG da Equipe Rocket B3F](12-lake-of-rage-to-sinjoh.md#team-rocket-hq-b3f-as-duas-senhas-e-a-porta-da-secret-key-continua-mahogany-town--team-rocket-hq-de-battle-frontier-cianwood-city-e-mahogany-town)).
+- **"Mãe"**, na subida de volta após Cubone sair correndo, é uma ilusão, e fica no único caminho adiante a partir da escada do andar dela. "Fazer o que a Mãe diz e ir para casa?" Sim apenas faz você voltar andando e ela continua lá. Você precisa responder Não e vencer: enfrente "Mãe" (Mr. Mime, Poliwrath, Raichu, Nv. 29–30). A batalha também exige a cena do Rock Tunnel com o Prof. Hale.
 
-These parts are optional:
-- **The Magcargo behind the illusions:** in the far west corner of the floor where you fight the two illusion grunts. After you beat the two illusion grunts, "Magcargo can no longer create illusions. Catch it?" → **wild Magcargo, Lv. 40**. Catch it before you take any stairs: knocking it out, catching it or running away all make it disappear, and every staircase reloads the map, which also hides it. **Don't lose:** a loss freezes the game (black screen), so heal and save first (tested in an emulator; see [Known issues](known-issues.md#pokémon-tower-magcargo-loss)).
-- **Silph Scope:** after the grunt double battle, a **Silph Scope** appears as an item two steps north of the Magcargo.
-- **The lonely ghost girl** (along the north wall of one of the tower floors): "You can see me? ... Play with the little girl for a while?" → Yes: battle School Kid Coco (Raticate, Mightyena, Glameow, Lv. 29) for a **Spell Tag**. After that she teaches **Curse** free, as often as you like.
+Estas partes são opcionais:
+- **O Magcargo por trás das ilusões:** no extremo oeste do andar onde você enfrenta os dois recrutas das ilusões. Depois de derrotar os dois recrutas, "Magcargo não consegue mais criar ilusões. Capturá-lo?" → **Magcargo selvagem, Nv. 40**. Capture-o antes de usar qualquer escada: nocauteá-lo, capturá-lo ou fugir fazem ele sumir, e toda escada recarrega o mapa, o que também o oculta. **Não perca:** uma derrota congela o jogo (tela preta), então cure e salve antes (testado em emulador; veja [Problemas conhecidos](known-issues.md#derrota-para-o-magcargo-da-torre-pokémon)).
+- **Silph Scope:** após a batalha em dupla contra os recrutas, um **Silph Scope** aparece como item dois passos ao norte do Magcargo.
+- **A garotinha fantasma solitária** (junto à parede norte de um dos andares da torre): "Você consegue me ver? ... Brincar um pouco com a garotinha?" → Sim: enfrente a Estudante Coco (Raticate, Mightyena, Glameow, Nv. 29) por uma **Spell Tag**. Depois disso ela ensina **Curse** de graça, quantas vezes você quiser.
 
-**Battle the tower's Trainers as you go up on the return climb.** Once you've beaten the two illusion grunts, every tower Trainer you skipped (Medium Colette on Blue's floor, and the illusion "Prof. Oak", "Archie" and "Petrel") is gone the next time a floor loads, for example after a staircase. None of them has an item, so you only miss the battles. Tested in an emulator. The ghost girl stays.
+**Enfrente os Treinadores da torre enquanto sobe na viagem de volta.** Depois de derrotar os dois recrutas das ilusões, todo Treinador da torre que você tiver pulado (Médium Colette no andar do Blue, e as ilusões "Prof. Oak", "Archie" e "Petrel") desaparece na próxima vez que um andar carregar, por exemplo após uma escada. Nenhum deles tem item, então você só perde as batalhas. Testado em emulador. A garotinha fantasma continua lá.
 
-*Source:* first-climb/Cubone sequence checked against the untouched Chinese v4.0.3 scripts after a player report (2026-10-10). File 17 script 2 @128–167 shows messages 53#0–1 and sets flag 2276. File 769 script 6 checks story var 0x40B3 @205, prior Cubone interaction flag 2275 @218, and the tower voice flag 2276 @229 or @846; both the first-contact and repeat-contact paths after hearing the voice reach L2399. That block clears trainer hide flag 1155 and flag 1356, sets Cubone's hide flag 1152, and resets the tower scene vars 0x40B4/0x40B6/0x40B7 to 0. Neither path checks the starter. Messages: a027/0471#35–42. This is a script check; the reported first climb was played with Pikachu.
+*Fonte:* sequência primeira subida/Cubone verificada contra os scripts do chinês v4.0.3 intocado após relato de jogador (2026-10-10). Arquivo 17 script 2 @128–167 mostra mensagens 53#0–1 e ativa flag 2276. Arquivo 769 script 6 verifica var de história 0x40B3 @205, flag de interação prévia com Cubone 2275 @218, e a flag da voz da torre 2276 @229 ou @846; tanto o caminho do primeiro contato quanto o de contato repetido após ouvir a voz chegam a L2399. Esse bloco limpa a flag de ocultação dos treinadores 1155 e flag 1356, ativa a flag de ocultação do Cubone 1152 e reinicia as vars de cena da torre 0x40B4/0x40B6/0x40B7 para 0. Nenhum caminho verifica o inicial. Mensagens: a027/0471#35–42. Esta é uma verificação de script; a primeira subida relatada foi jogada com Pikachu.
 
-*Source:* file 17 (scripts 4, 7, 10, 12; L3736, L2077, L2519, L5063, L5033). Blue ≈14,2 (trainer 200; trigger x=14, z=2–5, replays until beaten; coord script 4 on var 0x40B5 = 0; the win sets var 0x40B5 = 1 at L3796, and the Rocket HQ B3F east-room scene, file 91 coord script 1 at ≈38,23, only runs at value 1 and sets 2 at L2562; values 3–8 come from the romance dates and the post-game Route 25 scene). "Mom" ≈35,17 (trainer 207; trigger 35–37,17, the only link from the stairs at 43,12; the battle needs flag 1567, set by the Rock Tunnel Prof. Hale scene, file 129 @1117). Magcargo ≈2,51 (a knockout, catch or flee sets hide flag 1155). Flag 1155 is also the hide flag of Colette (object 3, trainer 220), "Prof. Oak" (5, trainer 232), "Mom" (9), object 10, "Petrel" (13, trainer 230) and "Archie" (12, trainer 231); the grunts' scene sets it at L2493 (the Rock Tunnel rescue sets it too, file 129 @1109, and the Mr. Fuji's House Cubone scene clears it, file 769 @2399). Floors (collision flood fill): entrance floor (Colette, Blue) → stairs 4,13 → "Mom"/"Oak"/ghost-girl floor → stairs 50,3 → grunts' floor ("Archie", "Petrel", Magcargo) → stairs 18,51 → Sabrina's floor, so "Mom" is always beaten first. Emulator (guide review 2026-10-06, pass2-B `tower.py`, CN and EN): fresh map load with 1155 set shows none of objects 3, 5, 9, 10, 12, 13 (object 11, the ghost girl, stays); with it clear all are there. Silph Scope item 448 at ≈2,49 after grunts 992+993. Ghost girl ≈34,2.
+*Fonte:* arquivo 17 (scripts 4, 7, 10, 12; L3736, L2077, L2519, L5063, L5033). Blue ≈14,2 (treinador 200; gatilho x=14, z=2–5, repete até ser vencido; script de coordenada 4 em var 0x40B5 = 0; a vitória define var 0x40B5 = 1 em L3796, e a cena da sala leste do QG Rocket B3F, arquivo 91 script de coordenada 1 em ≈38,23, só roda no valor 1 e define 2 em L2562; valores 3–8 vêm dos encontros de romance e da cena pós-jogo da Rota 25). "Mãe" ≈35,17 (treinador 207; gatilho 35–37,17, único acesso da escada em 43,12; a batalha exige flag 1567, ativada pela cena do Prof. Hale no Rock Tunnel, arquivo 129 @1117). Magcargo ≈2,51 (nocaute, captura ou fuga ativa flag de ocultação 1155). Flag 1155 também é a flag de ocultação de Colette (objeto 3, treinador 220), "Prof. Oak" (5, treinador 232), "Mãe" (9), objeto 10, "Petrel" (13, treinador 230) e "Archie" (12, treinador 231); a cena dos recrutas a ativa em L2493 (o resgate do Rock Tunnel também a ativa, arquivo 129 @1109, e a cena do Cubone na Casa do Sr. Fuji a limpa, arquivo 769 @2399). Andares (preenchimento por colisão): andar de entrada (Colette, Blue) → escada 4,13 → andar "Mãe"/"Oak"/garota fantasma → escada 50,3 → andar dos recrutas ("Archie", "Petrel", Magcargo) → escada 18,51 → andar da Sabrina, então "Mãe" é sempre derrotada primeiro. Emulador (revisão do guia 2026-10-06, pass2-B `tower.py`, CN e EN): carregamento limpo do mapa com 1155 ativada não mostra nenhum dos objetos 3, 5, 9, 10, 12, 13 (objeto 11, a garota fantasma, permanece); com ela limpa todos estão lá. Silph Scope item 448 em ≈2,49 após os recrutas 992+993. Garota fantasma ≈34,2.
 
-## Lavender Town: trade Big Pearls for Heart Scales
+## Lavender Town: troque Big Pearls por Heart Scales
 <!-- quest: kind=side; id=q-0063 -->
 
-**Where:** the House of Memories in Lavender Town.
+**Onde:** a Casa das Memórias em Lavender Town.
 
-**How it works:** trade **one Big Pearl for one Heart Scale**. You can repeat this exchange; it is not a one-time reward.
+**Como funciona:** troque **uma Big Pearl por uma Heart Scale**. Você pode repetir essa troca; não é uma recompensa única.
 
-**Useful route:** after earning the Super Rod, the [Fishing Guru's apprentice on Route 12](04-celadon-fuchsia-saffron.md#route-12-the-fishing-gurus-super-rod) trades Net Balls for Big Pearls. Bring those pearls here, then spend the Heart Scales at [Saffron's move relearner](05-saffron-cinnabar.md#saffron-city-small-extras).
+**Rota útil:** depois de conseguir a Super Rod, o [aprendiz do Guru da Pesca na Rota 12](04-celadon-fuchsia-saffron.md#rota-12-a-super-rod-do-guru-da-pesca) troca Net Balls por Big Pearls. Traga essas pérolas para cá e depois gaste as Heart Scales no [reaprendiz de golpes de Saffron](05-saffron-cinnabar.md#saffron-city-pequenos-extras).
 
-*Source:* untouched Chinese v4.0.3, file 772 script 4 @296–391: checks Big Pearl 89 at @330, takes one at @358, awards Heart Scale 93 at @371–383; no one-time flag in the exchange routine. Route 12 is file 200, not the Heart Scale exchange.
+*Fonte:* chinês v4.0.3 intocado, arquivo 772 script 4 @296–391: verifica Big Pearl 89 em @330, consome uma em @358, entrega Heart Scale 93 em @371–383; sem flag de uso único na rotina de troca. Rota 12 é arquivo 200, não a troca de Heart Scale.
 
-## Lavender Town: Mr. Fuji's gifts (after the tower)
+## Lavender Town: os presentes do Sr. Fuji (após a torre)
 <!-- quest: kind=side; id=q-0064 -->
 
-**Where:** the Volunteer Pokémon House (the door about eight steps south of the Pokémon Center door), after Agatha breaks up Team Rocket in the tower.
-- **Cubone:** it has grown fond of you. Mr. Fuji asks whether you'll take it. Yes gives **Cubone, Lv. 5** (you need room in your party).
-- **Mr. Fuji:** the first talk gives the **Poké Flute**. Talk again for the **Mystery Stone**, the stone Team Rocket was after. It is needed for the Charizardite ([Cerulean Cave](07-league-to-cherrygrove.md#cerulean-cave-giovannis-duel-and-the-charizardite) and the [Dragon Shrine](12-lake-of-rage-to-sinjoh.md#dragon-shrine-the-mystery-stone-becomes-a-charizardite-and-the-dragon-rush-tutor)).
+**Onde:** a Casa de Pokémon Voluntários (a porta cerca de oito passos ao sul da porta do Centro Pokémon), depois que Agatha dispersa a Equipe Rocket na torre.
+- **Cubone:** ele se apegou a você. O Sr. Fuji pergunta se você o leva junto. Sim dá **Cubone, Nv. 5** (você precisa de espaço na equipe).
+- **Sr. Fuji:** a primeira conversa dá a **Poké Flute**. Fale de novo para ganhar a **Mystery Stone**, a pedra que a Equipe Rocket procurava. Ela é necessária para a Charizardite ([Cerulean Cave](07-league-to-cherrygrove.md#cerulean-cave-o-duelo-contra-giovanni-e-a-charizardite) e o [Dragon Shrine](12-lake-of-rage-to-sinjoh.md#santuário-do-dragão-a-mystery-stone-vira-uma-charizardite-e-o-tutor-de-dragon-rush)).
 
-*Source:* file 769 (scripts 7, 8; L1662), file 17 L8203 (shows the Cubone). Door ≈1419,242.
+*Fonte:* arquivo 769 (scripts 7, 8; L1662), arquivo 17 L8203 (mostra o Cubone). Porta ≈1419,242.
 
-## Pokémon Tower: make Sabrina laugh (the Marsh Badge trial)
+## Torre Pokémon: faça Sabrina rir (a prova da Insígnia do Pântano)
 <!-- quest: kind=main; id=q-0065 -->
 
-**Where:** Pokémon Tower, Sabrina with her Alakazam. She appears after [the scene in Saffron](05-saffron-cinnabar.md#saffron-gym-sabrinas-willpower-test-and-the-pocket-dimension-before-the-takeover).
+**Onde:** Torre Pokémon, Sabrina com seu Alakazam. Ela aparece após [a cena em Saffron](05-saffron-cinnabar.md#ginásio-de-saffron-o-teste-de-força-de-vontade-da-sabrina-e-a-dimensão-de-bolso-antes-da-invasão).
 
-**Who gets it / when:** she needs the **Cinnabar Gym badge** (before that: "You're still far too weak.") **and** the Mewtwo scene in the [Detrick lab on Cinnabar Island](05-saffron-cinnabar.md#cinnabar-island-the-detrick-lab-lockdown-door-puzzle-and-mewtwo). Until that scene has played she only says she's "deep in her training", so go to the lab first.
+**Quem recebe / quando:** ela exige a **insígnia do Ginásio de Cinnabar** (antes disso: "Você ainda é fraco demais.") **e** a cena de Mewtwo no [laboratório de Detrick em Cinnabar Island](05-saffron-cinnabar.md#cinnabar-island-o-bloqueio-do-laboratório-detrick-quebra-cabeça-das-portas-e-mewtwo). Até essa cena ter ocorrido, ela apenas diz estar "profunda em seu treinamento", então vá ao laboratório primeiro.
 
-**How it works:**
-1. Accept her willpower training (Yes): "Make me laugh."
-2. Her menu starts with only **Tell a joke**. Each ghost Pokémon in the tower gives you one more idea. Talk to it after Sabrina has set the task:
+**Como funciona:**
+1. Aceite o treinamento de força de vontade dela (Sim): "Faça-me rir."
+2. Seu menu começa com apenas **Contar uma piada**. Cada Pokémon fantasma na torre dá mais uma ideia. Fale com ele depois que Sabrina tiver passado a tarefa:
 
-| Ghost (where) | Unlocks |
+| Fantasma (onde) | Desbloqueia |
 |---|---|
-| Gastly (about 19 steps west of the staircase in the south-east that a Trainer stands next to) | Pull faces at Sabrina |
-| Haunter (12 steps straight north of Gastly) | Tickle Sabrina |
-| Gengar (about 8 steps north of that same staircase) | Imitate Sabrina |
+| Gastly (cerca de 19 passos a oeste da escada no sudeste ao lado da qual há um Treinador) | Fazer caretas para Sabrina |
+| Haunter (12 passos direto ao norte de Gastly) | Fazer cócegas em Sabrina |
+| Gengar (cerca de 8 passos ao norte da mesma escada) | Imitar Sabrina |
 
-3. **Try all four options once each.** Each one fails. After the fourth, you say you won't give up, and she laughs.
-4. She says you're strong enough to battle her right here, but a call comes in: Team Rocket has taken over Saffron City. That starts [the Saffron takeover](04-celadon-fuchsia-saffron.md#saffron-city-the-team-rocket-takeover-what-it-closes). Next, meet Sabrina again at Saffron's east gate on Route 8: [getting past the barrier](04-celadon-fuchsia-saffron.md#saffron-city-takeover-getting-past-the-barrier-into-the-city).
+3. **Tente todas as quatro opções uma vez cada.** Todas falham. Depois da quarta, você diz que não vai desistir, e ela ri.
+4. Ela diz que você é forte o bastante para enfrentá-la ali mesmo, mas chega uma ligação: a Equipe Rocket ocupou Saffron City. Isso inicia [a ocupação de Saffron](04-celadon-fuchsia-saffron.md#saffron-city-a-ocupação-da-equipe-rocket-o-que-ela-fecha). Em seguida, encontre Sabrina novamente no portão leste de Saffron na Rota 8: [passando pela barreira](04-celadon-fuchsia-saffron.md#saffron-city-ocupação-passando-pela-barreira-para-entrar-na-cidade).
 
-**Notes:** the order doesn't matter. The ghosts only react while Sabrina is here and the task is active. They appear in the tower again after the scene in the Silph Co. president's office in Saffron ([Silph Co. president's office](04-celadon-fuchsia-saffron.md#silph-co-presidents-office-the-goodshow-meeting-and-the-saffron-takeover-finale)). The takeover also **closes the [Route 5 raid](02-pewter-to-vermilion.md#route-5-the-pokémon-shelter-raid-after-the-cascade-badge), the [Cerulean burglary case](02-pewter-to-vermilion.md#route-24--cerulean-city-the-burglary-case--tm-case--tm28-dig) and the [Route 9 Squirtle Squad](#route-9-the-squirtle-squad-steals-your-pokédex-pikachu-starters-only)** if you haven't done them. Tested in an emulator: before the lab scene she only talks about her training; after it she makes her offer.
+**Observações:** a ordem não importa. Os fantasmas só reagem enquanto Sabrina está aqui e a tarefa está ativa. Eles reaparecem na torre após a cena no escritório do presidente da Silph Co. em Saffron ([Escritório do presidente da Silph Co.](04-celadon-fuchsia-saffron.md#escritório-do-presidente-da-silph-co-a-reunião-com-goodshow-e-o-desfecho-da-ocupação-de-saffron)). A ocupação também **encerra o [ataque da Rota 5](02-pewter-to-vermilion.md#rota-5-o-ataque-ao-abrigo-pokémon-após-a-insígnia-da-cascata), o [caso do roubo de Cerulean](02-pewter-to-vermilion.md#rota-24--cerulean-city-o-caso-do-roubo--tm-case--tm28-dig) e o [Esquadrão Squirtle da Rota 9](#rota-9-o-esquadrão-squirtle-rouba-sua-pokédex-apenas-iniciais-de-pikachu)** se você ainda não os tiver feito. Testado em emulador: antes da cena do laboratório ela só fala sobre seu treinamento; depois dela faz sua oferta.
 
-*Source:* file 17 (scripts 23, 26, 28, 29; L3144–L9286, L11987; the task sets flag 1504; the four options are flags 1505–1508; badge check is badge 6, see file 15; var 0x40AF must be non-zero, else line 53#210 at L3237; the S.S. Anne hijack ending sets it to 0, file 156 @6600, and the next write in story order is the Cinnabar lab Mewtwo scene, file 852 @2626 (= 1), whose trigger itself needs 0; see the ch05 lab entry for the full scan of the 22 writes), file 830 L927/L1254 (clears Sabrina's hide flag 1100). Ghosts' hide flag 1570 is cleared in the Silph Co. president's office (file 795). Sabrina ≈45,34; Gastly ≈36,58; Haunter ≈36,46; Gengar ≈52,50; the stairs used as the landmark are at ≈55,58. The only script that writes 0 to 0x40AF is 156 @6600 (all 22 writes scanned). Emulator (`emu_harness.py guide0107 --case sabrina`, badge 6, 1504 clear): 0x40AF = 0 → 53#210, 0x40AF = 5 → 53#149.
+*Fonte:* arquivo 17 (scripts 23, 26, 28, 29; L3144–L9286, L11987; a tarefa ativa flag 1504; as quatro opções são flags 1505–1508; verificação de insígnia é insígnia 6, veja arquivo 15; var 0x40AF precisa ser diferente de zero, senão linha 53#210 em L3237; o final do sequestro do S.S. Anne a define como 0, arquivo 156 @6600, e a próxima escrita na ordem da história é a cena de Mewtwo do laboratório de Cinnabar, arquivo 852 @2626 (= 1), cujo gatilho por si só exige 0; veja a entrada do laboratório no cap05 para a varredura completa das 22 escritas), arquivo 830 L927/L1254 (limpa flag de ocultação da Sabrina 1100). A flag de ocultação dos fantasmas 1570 é limpa no escritório do presidente da Silph Co. (arquivo 795). Sabrina ≈45,34; Gastly ≈36,58; Haunter ≈36,46; Gengar ≈52,50; a escada usada como referência fica em ≈55,58. O único script que escreve 0 em 0x40AF é 156 @6600 (todas as 22 escritas verificadas). Emulador (`emu_harness.py guide0107 --case sabrina`, insígnia 6, 1504 limpa): 0x40AF = 0 → 53#210, 0x40AF = 5 → 53#149.
 
-## Optional strong Trainers (Route 9, Route 10, Route 11)
+## Treinadores fortes opcionais (Rota 9, Rota 10, Rota 11)
 <!-- quest: kind=side; id=q-0066 -->
 
-- **Route 10 Pokémon Center:** Cynthia offers one battle (**Gabite Lv. 24, Lucario Lv. 19, Spiritomb Lv. 17, Scyther Lv. 18**). She's there from the festival on Route 25 until your fight with Archie in the S.S. Anne captain's cabin. There's no item. A loss whites you out and you can try again.
-- **Route 9, Veteran Dawn** (east half of the route, a few steps north of the Butterfree girl): needs the **Marsh Badge** (Saffron Gym, Sabrina). Singles or doubles, repeatable, **Lv. 81–82** team.
-- **Route 11, Ace Trainer Marisa** (a few steps east of the Diglett's Cave entrance, with her Jolteon): appears after the Radio Tower Observation Deck scene. She says you need seven Badges, but she only checks for the **Marsh Badge** (Saffron Gym, Sabrina). Singles or doubles, repeatable, Lv. 81–82.
+- **Centro Pokémon da Rota 10:** Cynthia oferece uma batalha (**Gabite Nv. 24, Lucario Nv. 19, Spiritomb Nv. 17, Scyther Nv. 18**). Ela fica lá do festival da Rota 25 até a sua luta contra Archie na cabine do capitão do S.S. Anne. Não há item. Derrota faz você desmaiar e pode tentar novamente.
+- **Rota 9, Veterana Dawn** (metade leste da rota, alguns passos ao norte da garota do Butterfree): exige a **Insígnia do Pântano** (Ginásio de Saffron, Sabrina). Individual ou em dupla, repetível, time **Nv. 81–82**.
+- **Rota 11, Treinadora Ás Marisa** (alguns passos a leste da entrada de Diglett's Cave, com seu Jolteon): aparece após a cena do Mirante da Torre de Rádio. Ela diz que você precisa de sete Insígnias, mas só verifica a **Insígnia do Pântano** (Ginásio de Saffron, Sabrina). Individual ou em dupla, repetível, Nv. 81–82.
 
-*Source:* file 192 (script 8; Cynthia is trainer 180, object 9 at ≈7,13; the battle needs flag 1540 clear; her hide flag 1102 is set early by file 9 @5574, cleared by the Route 25 festival scene, file 216 @11989, and set again by the Archie confrontation, file 157 @1492), file 190 (script 20, L5356; Dawn ≈1407,141; `CheckBadge 4` = Marsh Badge, which file 826, the Saffron Gym, gives (GiveBadge 4 @165); trainer 977), file 197 (script 13, L840/L3122; Marisa ≈1363,300; `CheckBadge 4`; trainer 978; she appears when file 34 clears flag 759).
+*Fonte:* arquivo 192 (script 8; Cynthia é treinadora 180, objeto 9 em ≈7,13; a batalha exige flag 1540 limpa; a flag de ocultação dela 1102 é ativada cedo pelo arquivo 9 @5574, limpa pela cena do festival da Rota 25, arquivo 216 @11989, e ativada novamente pelo confronto com Archie, arquivo 157 @1492), arquivo 190 (script 20, L5356; Dawn ≈1407,141; `CheckBadge 4` = Insígnia do Pântano, que o arquivo 826, o Ginásio de Saffron, entrega (GiveBadge 4 @165); treinadora 977), arquivo 197 (script 13, L840/L3122; Marisa ≈1363,300; `CheckBadge 4`; treinadora 978; ela aparece quando o arquivo 34 limpa flag 759).
 
-## Rock Tunnel: Regirock, Regice and Registeel (League HQ investigation)
+## Rock Tunnel: Regirock, Regice e Registeel (investigação do QG da Liga)
 <!-- quest: kind=main; id=q-0067 -->
 
-**When:** during the [League HQ investigation](07-league-to-cherrygrove.md#league-hq-the-trainer-affairs-departments-investigations-where-to-go-next) (round 1, before your final Hall of Fame entry). After the intelligence briefing in the Pokémon League building (the one President Goodshow sends you to), walking into the memorial chamber at the far south end of Rock Tunnel's lower level triggers a scene: Goh has joined Team Rocket and, with a Rocket "Joy", is reading the memorial stone.
+**Quando:** durante a [investigação do QG da Liga](07-league-to-cherrygrove.md#quartel-general-da-liga-as-investigações-do-departamento-de-assuntos-de-treinadores-para-onde-ir-depois) (rodada 1, antes de sua entrada final no Hall da Fama). Após o briefing de inteligência no prédio da Liga Pokémon (aquele para onde o Presidente Goodshow envia você), entrar na câmara memorial no extremo sul do andar inferior de Rock Tunnel aciona uma cena: Goh entrou para a Equipe Rocket e, com uma "Joy" da Rocket, está lendo a pedra memorial.
 
-**How it works:**
-1. Beat two Grunts (a Double Battle against both), then Goh and Joy (another Double Battle against both). Losing either one whites you out.
-2. The stone can now be read (it's the wall just north of the chamber entrance). Reading it offers a moment of silence.
-3. The silence only does anything if your **first party slot is a Wailord** and your **sixth slot is a Relicanth**. Otherwise "Nothing happened."
-4. A voice asks four questions:
+**Como funciona:**
+1. Derrote dois Recrutas (uma Batalha em Dupla contra ambos), depois Goh e Joy (outra Batalha em Dupla contra ambos). Perder qualquer uma faz você desmaiar.
+2. Agora a pedra pode ser lida (é a parede logo ao norte da entrada da câmara). Lê-la oferece um minuto de silêncio.
+3. O silêncio só faz algo se o **primeiro slot da equipe for um Wailord** e o **sexto slot for um Relicanth**. Caso contrário, "Nada aconteceu."
+4. Uma voz faz quatro perguntas:
 
-| # | Question | Answer |
+| # | Pergunta | Resposta |
 |---|---|---|
-| 1 | Do those who commit crimes deserve to be punished? | **Yes** |
-| 2 | Could foreign bandits treat the locals fairly and kindly? | **No** |
-| 3 | Is today's peace connected to the heroes' sacrifice? | **Yes** |
-| 4 | How to deal with criminals who never admit their crimes? | **Be ready to fight** (3rd option) |
+| 1 | Aqueles que cometem crimes merecem ser punidos? | **Sim** |
+| 2 | Bandidos estrangeiros tratariam os moradores locais com justiça e bondade? | **Não** |
+| 3 | A paz de hoje está ligada ao sacrifício dos heróis? | **Sim** |
+| 4 | Como lidar com criminosos que nunca admitem seus crimes? | **Estar pronto para lutar** (3ª opção) |
 
-5. After a wrong answer the voice still asks the remaining questions, then you get "There's no response..." with no penalty. Read the stone again to retry.
-6. With all four right, Regirock (centre), Regice (west) and Registeel (east) appear at the back of the chamber.
+5. Depois de uma resposta errada a voz ainda faz as perguntas restantes e depois dá "Não há resposta..." sem penalidade. Leia a pedra novamente para tentar de novo.
+6. Com todas as quatro certas, Regirock (centro), Regice (oeste) e Registeel (leste) aparecem no fundo da câmara.
 
-**Reward:** examine each one → "Invite it to join your party?" → Yes: **Regirock, Regice, Registeel, each Lv. 90**, as gifts (no battle). You need a free party slot for each. If you answer No, you can come back later.
+**Recompensa:** examine cada um → "Convidá-lo para se juntar à sua equipe?" → Sim: **Regirock, Regice, Registeel, cada um Nv. 90**, como presentes (sem batalha). Você precisa de um espaço livre na equipe para cada um. Se responder Não, pode voltar depois.
 
-*Source:* file 129 (scripts 19–24; L2935, L3542, L3855, L4520–L4663; battles are trainers 616+617, then 832+925, as two-Trainer Double Battles); file 31 L2267 (sets var 0x408C = 11). Chamber ≈26,113; Regirock ≈27,116, Regice ≈18,116, Registeel ≈35,116. Regice is given only once: script 23 (@2403) duplicates script 22 (@2262) but no map event uses it, and both check flag 1128. The stone is the bg event (script 20) at ≈26–27,105; the Regis are bg events (scripts 21, 22, 24) one tile north of each statue.
+*Fonte:* arquivo 129 (scripts 19–24; L2935, L3542, L3855, L4520–L4663; batalhas são treinadores 616+617, depois 832+925, como Batalhas em Dupla de dois Treinadores); arquivo 31 L2267 (define var 0x408C = 11). Câmara ≈26,113; Regirock ≈27,116, Regice ≈18,116, Registeel ≈35,116. Regice é entregue apenas uma vez: script 23 (@2403) duplica script 22 (@2262) mas nenhum evento de mapa o usa, e ambos verificam flag 1128. A pedra é o evento de fundo (script 20) em ≈26–27,105; os Regis são eventos de fundo (scripts 21, 22, 24) um bloco ao norte de cada estátua.
 
-## Route 7: Misty's sparring match (what closes the Bicycle offer)
+## Rota 7: a luta de treino da Misty (o que encerra a oferta da Bicicleta)
 <!-- quest: kind=main; id=q-0068 -->
 
-Not a quest, but this story scene closes the [Cerulean Bicycle-lending offer](02-pewter-to-vermilion.md#cerulean-city-lend-the-kid-your-bicycle--amulet-coin): stepping onto the spot just outside the Saffron gatehouse door (two steps north-west of it) starts Misty's battle with a Flareon trainer, then a **Multi Battle beside Misty** against two berserk Pokémon, **Aggron and Cacturne, Lv. 45 each**. They are fought as Trainer battles, so be ready for the level. Erika arrives, calms them with Gloom's Sweet Scent and takes Misty to her perfume shop. The end of the scene closes the bicycle offer and sets up the Celadon story. Losing the Multi Battle whites you out and the scene replays.
+Não é uma missão, mas esta cena da história encerra a [oferta de empréstimo da Bicicleta em Cerulean](02-pewter-to-vermilion.md#cerulean-city-empreste-sua-bicicleta-ao-garoto--amulet-coin): pisar no bloco logo fora da porta da guarita de Saffron (dois passos a noroeste dela) inicia a batalha da Misty com um treinador de Flareon, depois uma **Batalha Múltipla ao lado da Misty** contra dois Pokémon descontrolados, **Aggron e Cacturne, ambos Nv. 45**. Eles são enfrentados como batalhas de Treinador, então esteja preparado para o nível. Erika chega, os acalma com o Sweet Scent de Gloom e leva Misty para sua loja de perfumes. O fim da cena encerra a oferta da bicicleta e prepara a história de Celadon. Perder a Batalha Múltipla faz você desmaiar e a cena toca de novo.
 
-*Source:* script file 186 (script 3, L1735; step trigger ≈1271,238; the scene ends by setting flag 1626 and the Celadon story flags 1172/1174/1177/1179; battle is `MultiBattle 272 344 345`, trainers 344/345 at Lv. 45 with Misty 272 as partner), Cerulean check in file 756 (L1195).
+*Fonte:* arquivo de script 186 (script 3, L1735; gatilho por passo ≈1271,238; a cena termina ativando flag 1626 e as flags da história de Celadon 1172/1174/1177/1179; batalha é `MultiBattle 272 344 345`, treinadores 344/345 no Nv. 45 com Misty 272 como parceira), verificação em Cerulean no arquivo 756 (L1195).
 
-## Route 8: Persian and Skitty (the quarrelling owners)
+## Rota 8: Persian e Skitty (os donos brigando)
 <!-- quest: kind=side; id=q-0069 -->
 
-**Where:** Route 8, east of the Saffron gatehouse. A man with a Persian stands on the north side of the road about 11 steps east of the gatehouse door; a woman with a Skitty (she calls it Glameow at times) stands much further east along the same north edge, toward Lavender.
+**Onde:** Rota 8, a leste da guarita de Saffron. Um homem com um Persian fica no lado norte da estrada cerca de 11 passos a leste da porta da guarita; uma mulher com um Skitty (ela chama de Glameow às vezes) fica bem mais a leste ao longo da mesma borda norte, rumo a Lavender.
 
-**Who gets it / when:** anyone, once you can reach Route 8 east of the gatehouse. The owners are there from the start.
+**Quem recebe / quando:** qualquer um, assim que puder chegar à Rota 8 a leste da guarita. Os donos ficam lá desde o começo.
 
-**How it works:**
-1. Talk to the **man with the Persian** first (he praises mechanical Poké Balls). This is required: until you do, the woman only talks about Apricorn Balls.
-2. Talk to the **woman with the Skitty**. Her Skitty runs off south, and both owners move to the meadow on the south side of the route, roughly in the middle.
-3. Walk into the meadow (from the west or from the north-east). The owners argue while their Pokémon refuse to fight each other. Your character steps in.
-4. **Double Battle** against both owners: Guitarist Jon (Persian Lv. 29, Swellow, Girafarig) and Aroma Lady Bella (Skitty Lv. 28, Chansey, Mothim). Losing whites you out; the scene replays.
-5. Afterwards, talk to the man (now in the meadow).
+**Como funciona:**
+1. Fale primeiro com o **homem com o Persian** (ele elogia Poké Balls mecânicas). Isso é obrigatório: até você fazer isso, a mulher só fala de Apricorn Balls.
+2. Fale com a **mulher com o Skitty**. O Skitty dela foge para o sul, e ambos os donos vão para o prado no lado sul da rota, mais ou menos no meio.
+3. Entre no prado (pelo oeste ou pelo nordeste). Os donos discutem enquanto seus Pokémon se recusam a lutar um contra o outro. Seu personagem intervém.
+4. **Batalha em Dupla** contra ambos os donos: Guitarrista Jon (Persian Nv. 29, Swellow, Girafarig) e Dama do Aroma Bella (Skitty Nv. 28, Chansey, Mothim). Perder faz você desmaiar; a cena toca novamente.
+5. Depois, fale com o homem (agora no prado).
 
-**Reward:** **TM40 Aerial Ace** (one time).
+**Recompensa:** **TM40 Aerial Ace** (uma única vez).
 
-**Notes:** before the Rock Tunnel rescue of Prof. Hale, a second pair of owners is already standing in the meadow, with the meadow scene armed. The rescue removes that pair and disarms the meadow; talking to the woman after the man arms it again.
+**Observações:** antes do resgate do Prof. Hale no Rock Tunnel, um segundo par de donos já fica parado no prado, com a cena do prado armada. O resgate remove esse par e desarma o prado; falar com a mulher depois do homem a arma novamente.
 
-*Source:* script file 188 (scripts 3, 4, 5, 11; L980, L1208, L2076), file 129 L1195 (Rock Tunnel sets the starting state: hides the meadow copies with flag 1568 and sets var 0x40C0 = 1). The owners' hide flag 1163 is only set at the end of their own scene. Man ≈1365,233; woman ≈1397,232; meadow ≈1378–1381,246; meadow triggers ≈1375,246 and ≈1384,242; the man afterwards ≈1378,246.
+*Fonte:* arquivo de script 188 (scripts 3, 4, 5, 11; L980, L1208, L2076), arquivo 129 L1195 (Rock Tunnel define o estado inicial: oculta as cópias do prado com flag 1568 e define var 0x40C0 = 1). A flag de ocultação dos donos 1163 só é ativada no fim da própria cena deles. Homem ≈1365,233; mulher ≈1397,232; prado ≈1378–1381,246; gatilhos do prado ≈1375,246 e ≈1384,242; o homem depois ≈1378,246.
 
-## Celadon Department Store 5F: Erika's perfume question (male players)
+## Loja de Departamentos de Celadon, 5F: a pergunta do perfume da Erika (jogadores meninos)
 <!-- quest: kind=main; id=q-0070 -->
 
-**Where:** the perfume counter on 5F, story scene with Erika, Misty, Blue and Green/Red.
+**Onde:** o balcão de perfumes no 5F, cena de história com Erika, Misty, Blue e Green/Red.
 
-**Who gets it / when:** only **male** players get the choice. Female players automatically give the polite answer.
+**Quem recebe / quando:** apenas jogadores **meninos** recebem a escolha. Jogadoras meninas dão automaticamente a resposta educada.
 
-**Warning:** "Perfume is pointless" can't be taken back; it bans you from the Gym until you sneak in (table below).
+**Aviso:** "Perfume não serve para nada" não pode ser desfeito; bane você do Ginásio até que entre escondido (tabela abaixo).
 
-**The choice:** "What do you think of it?"
+**A escolha:** "O que você acha dele?"
 
-| Answer | Result |
+| Resposta | Resultado |
 |---|---|
-| **It smells wonderful** | Erika is pleased and goes back to her Gym. You can challenge the Gym normally. |
-| **Perfume is pointless** | Erika bans you from the Celadon Gym. The Gym guard turns you away and you must sneak in dressed as a girl (next entry). |
+| **Tem um cheiro maravilhoso** | Erika fica contente e volta ao Ginásio. Você pode desafiar o Ginásio normalmente. |
+| **Perfume não serve para nada** | Erika bane você do Ginásio de Celadon. O guarda do Ginásio barra sua entrada e você precisa entrar disfarçado de menina (próxima entrada). |
 
-Both routes end in the same Erika battle and the same Gloom theft.
+Ambas as rotas terminam na mesma batalha contra Erika e no mesmo roubo do Gloom.
 
-*Source:* script file 791 (script 7, L1124/L1137), not in this page's file list but it sets up file 783.
+*Fonte:* arquivo de script 791 (script 7, L1124/L1137), não está na lista de arquivos desta página mas prepara o arquivo 783.
 
-## Celadon Gym: sneaking in dressed as a girl (if you insulted Erika)
+## Ginásio de Celadon: entrando escondido vestido de menina (se você insultou Erika)
 <!-- quest: kind=main; id=q-0071 -->
 
-**Where:** after the "pointless" answer, your friend waits a few steps south-east of the Gym door. On the first attempt this is always **Misty**, Charmander starters included. Charmander starters get Green instead only after a failed attempt ("Bring it on!" or losing to Erika). Talk to your friend and they dress you up in a quiet corner.
+**Onde:** após a resposta "não serve para nada", sua companhia espera alguns passos a sudeste da porta do Ginásio. Na primeira tentativa é sempre **Misty**, inclusive para iniciais de Charmander. Iniciais de Charmander recebem Green em vez dela apenas após uma tentativa fracassada ("Pode vir!" ou perder para Erika). Fale com sua companhia e ela disfarça você em um canto discreto.
 
-**How it works (the Gym guide's questions):**
+**Como funciona (as perguntas do guia do Ginásio):**
 
-| Question | Answer that works | Wrong answer |
+| Pergunta | Resposta que funciona | Resposta errada |
 |---|---|---|
-| "Do you like perfume?" | **I like it** | "I don't like it" just repeats the question |
-| "The path splits here. Go straight or turn?" | either, no difference | — |
-| "I have to test your strength... Is that all right?" | **I'd like to save my strength...** | "Bring it on! I'm not scared!" gives you away: you're thrown out of the Gym and have to talk to your friend again |
+| "Você gosta de perfume?" | **Eu gosto** | "Eu não gosto" apenas repete a pergunta |
+| "O caminho se divide aqui. Seguir reto ou virar?" | qualquer uma, não faz diferença | — |
+| "Preciso testar sua força... Tudo bem?" | **Prefiro poupar minha força...** | "Pode vir! Não tenho medo!" entrega seu disfarce: você é expulso do Ginásio e precisa falar com sua companhia de novo |
 
-Then Goh exposes you anyway and you battle **Erika**. Losing whites you out and resets the disguise; talk to your friend again. Winning leads straight into the Gloom theft (next entry). The Rainbow Badge is not handed over yet.
+Depois Goh entrega você mesmo assim e você enfrenta **Erika**. Perder faz você desmaiar e reinicia o disfarce; fale com sua companhia de novo. Vencer leva direto ao roubo do Gloom (próxima entrada). A Insígnia do Arco-Íris ainda não é entregue.
 
-*Source:* script file 783 (scripts 22, 26; L2243, L3223, L4370–L6944, L7652; Erika is trainer #256; a failed attempt checks flag 1287 (Charmander) at L6885/L7359 and switches to Green by clearing 1423 at L7414), file 784 (normal-route Erika battle, script 1). Friend ≈1204,269. 5F (file 791) clears Misty's hide flag 1174 on both branches (L994, L1546), and Green's hide flag 1423 is still set from the S.S. Anne party battle with Blue (file 156 @4524).
+*Fonte:* arquivo de script 783 (scripts 22, 26; L2243, L3223, L4370–L6944, L7652; Erika é treinadora #256; uma tentativa fracassada verifica flag 1287 (Charmander) em L6885/L7359 e troca para Green limpando 1423 em L7414), arquivo 784 (batalha da Erika na rota normal, script 1). Companhia ≈1204,269. 5F (arquivo 791) limpa a flag de ocultação da Misty 1174 em ambas as ramificações (L994, L1546), e a flag de ocultação da Green 1423 ainda está ativada desde a batalha da festa do S.S. Anne com Blue (arquivo 156 @4524).
 
-## Celadon City: the stolen Gloom (story chain, easy to get stuck)
+## Celadon City: o Gloom roubado (cadeia da história, fácil de travar)
 <!-- quest: kind=main; id=q-0072 -->
 
-**When:** right after you beat Erika in the Celadon Gym. Someone steals her Gloom, and the story won't move on until you find out who has it. Nothing in the dialogue tells you where the thief's auction house is, which is why so many players get stuck here.
+**Quando:** logo depois que você derrota Erika no Ginásio de Celadon. Alguém rouba o Gloom dela, e a história não avança até você descobrir quem está com ele. Nada no diálogo diz onde fica a casa de leilões do ladrão, que é o motivo pelo qual tantos jogadores ficam travados aqui.
 
-**Before you start:** have **$50,000** for step 5. For step 4 you also need **one** of these:
-- a Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, Charizard, Squirtle or Wartortle **in your party** (Blastoise doesn't count, see [Known issues](known-issues.md#vermilion-city-to-celadon-city)). You don't lose it;
-- or **$65,535** on hand.
+**Antes de começar:** tenha **$50.000** para o passo 5. Para o passo 4 você também precisa de **um** destes:
+- um Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, Charizard, Squirtle ou Wartortle **na sua equipe** (Blastoise não conta, veja [Problemas conhecidos](known-issues.md#vermilion-city-a-celadon-city)). Você não o perde;
+- ou **$65.535** em mãos.
 
-If you use the money route, $65,535 covers both steps: the auction boss only checks your money and doesn't take any, so you still have enough to pay the $50,000 afterwards.
+Se usar a rota do dinheiro, $65.535 cobrem ambos os passos: o chefe do leilão só verifica quanto dinheiro você tem e não cobra nada, então você ainda fica com o suficiente para pagar os $50.000 depois.
 
-**Celadon at a glance:** the north row has three doors: the Department Store (west), the **Condominiums** (middle) and the Pokémon Center (east). The Game Corner and the Prize Corner are in the middle of town, the Restaurant is south of them, and the Gym is in the southwest corner.
+**Celadon de relance:** a fileira norte tem três portas: a Loja de Departamentos (oeste), os **Condomínios** (meio) e o Centro Pokémon (leste). O Cassino e o Balcão de Prêmios ficam no meio da cidade, o Restaurante fica ao sul deles e o Ginásio fica no canto sudoeste.
 
-**Step by step:**
+**Passo a passo:**
 
-1. **Erika** waits outside, a few steps east of the Pokémon Center door. Talking to her is optional; she comments on each lead you find.
-2. **Lead 1: the Restaurant.** Your friend (Green for male players, Red for female players) is standing right inside the entrance. Talk to them: they heard about a secret auction house for rare Pokémon.
-3. **Lead 2: the Department Store, 1F.** Cynthia is a few steps up and to the right of the entrance. She saw a man in black carrying a Pokémon across the road.
-   You need **both** leads before the next step. The order doesn't matter.
-4. **The auction house is on the roof of the Celadon Condominiums.** No one tells you this outright (a guest in the Condominiums lobby only hints that the thief may be hiding there).
-   - Enter the Condominiums (middle door of the north row) and go straight to the **elevator in the top-left corner** of the lobby. It says it's "for Game Freak only", but you can still use it. Choose **Roof**.
-   - On the roof, a waiter with a Granbull stands in front of the small rooftop room on the right. With both leads he battles you: **Waiter Grant** (Granbull Lv. 36, Gyarados Lv. 37, Manectric Lv. 37). With only one lead or none, he just turns you away. Losing whites you out; come back and try again.
-   - Go through the door. Talk to the boss at the back of the room and pick one of these answers:
+1. **Erika** espera do lado de fora, alguns passos a leste da porta do Centro Pokémon. Falar com ela é opcional; ela comenta sobre cada pista que você encontra.
+2. **Pista 1: o Restaurante.** Sua companhia (Green para jogadores meninos, Red para jogadoras meninas) está parada logo após a entrada. Fale com ela: ouviu falar de uma casa de leilões secreta para Pokémon raros.
+3. **Pista 2: a Loja de Departamentos, 1F.** Cynthia está alguns passos acima e à direita da entrada. Ela viu um homem de preto carregando um Pokémon atravessando a rua.
+   Você precisa das **duas** pistas antes do próximo passo. A ordem não importa.
+4. **A casa de leilões fica na cobertura dos Condomínios de Celadon.** Ninguém diz isso diretamente (um hóspede no saguão dos Condomínios apenas insinua que o ladrão pode estar escondido lá).
+   - Entre nos Condomínios (porta do meio na fileira norte) e vá direto para o **elevador no canto superior esquerdo** do saguão. Ele diz "apenas para a Game Freak", mas você pode usá-lo mesmo assim. Escolha **Cobertura** (Roof).
+   - Na cobertura, um garçom com um Granbull fica na frente da pequena sala da cobertura à direita. Com as duas pistas ele batalha com você: **Garçom Grant** (Granbull Nv. 36, Gyarados Nv. 37, Manectric Nv. 37). Com apenas uma pista ou nenhuma, ele apenas manda você embora. Perder faz você desmaiar; volte e tente de novo.
+   - Passe pela porta. Fale com o chefe no fundo da sala e escolha uma destas respostas:
 
-| Answer | What happens |
+| Resposta | O que acontece |
 |---|---|
-| "Someone brought a Gloom to sell?" | He plays dumb. Doesn't work. |
-| **"I'm here to buy Pokémon"** | Works if you carry **$65,535** or more (no money is taken). |
-| **"I have rare Pokémon to sell"** | Works if your party holds one of the Pokémon listed above. |
-| "Sorry to bother you" | Leave. |
+| "Alguém trouxe um Gloom para vender?" | Ele se faz de desentendido. Não funciona. |
+| **"Vim comprar Pokémon"** | Funciona se você estiver carregando **$65.535** ou mais (nenhum dinheiro é cobrado). |
+| **"Tenho Pokémon raros para vender"** | Funciona se a sua equipe tiver um dos Pokémon listados acima. |
+| "Desculpe incomodar" | Sair. |
 
-   You can talk to him again as often as you like. A working answer gets the boss to brag that the Gloom was bought by **"the Collector"**.
-5. **Lead 3: the ruined gambler.** He's on the street in the middle of town, about a dozen steps east of the Prize Corner door (below the Pokémon Center).
-   - If you don't have a Coin Case, he begs for **$50,000**. Pay him and he gives you his **Coin Case** (it's the only one in the game).
-   - Talk to him **again**: he tells you the Collector is **Lawrence, the owner of the Game Corner**.
-   - If you talk to him **before** the auction house, he only says "Have I seen Erika's Gloom? Isn't it in the Gym?". That doesn't mean he's the wrong person; come back after step 4.
-6. **Go back to Erika** (east of the Pokémon Center) and tell her. The search ends, and the story moves on to the Game Corner and the Team Rocket hideout below it.
+   Você pode falar com ele novamente quantas vezes quiser. Uma resposta que funcione faz o chefe se gabar de que o Gloom foi comprado pelo **"Colecionador"**.
+5. **Pista 3: o apostador arruinado.** Ele está na rua no meio da cidade, cerca de uma dúzia de passos a leste da porta do Balcão de Prêmios (abaixo do Centro Pokémon).
+   - Se você não tiver um Coin Case, ele implora por **$50.000**. Pague a ele e ele entrega o **Coin Case** dele (é o único do jogo).
+   - Fale com ele **novamente**: ele conta que o Colecionador é **Lawrence, o dono do Cassino**.
+   - Se você falar com ele **antes** da casa de leilões, ele só diz "Se vi o Gloom da Erika? Ele não está no Ginásio?". Isso não quer dizer que ele seja a pessoa errada; volte após o passo 4.
+6. **Volte à Erika** (a leste do Centro Pokémon) e conte a ela. A busca termina, e a história segue para o Cassino e o esconderijo da Equipe Rocket abaixo dele.
 
-**If you're stuck, check:**
-- The waiter on the roof only turns you away: you're missing one of the two leads (step 2 or 3).
-- The auction boss throws you out: you don't have one of the listed Pokémon in your **party** (the PC doesn't count) and you're carrying less than $65,535.
-- The gambler won't talk about the Collector: you haven't got a working answer from the auction boss yet, or you don't have the Coin Case.
-- Not enough money: win trainer battles or sell items. Without the money (or one of the listed Pokémon) the story can't continue.
+**Se estiver travado, verifique:**
+- O garçom na cobertura apenas manda você embora: está faltando uma das duas pistas (passo 2 ou 3).
+- O chefe do leilão expulsa você: você não tem um dos Pokémon listados na sua **equipe** (o PC não conta) e está com menos de $65.535.
+- O apostador não fala sobre o Colecionador: você ainda não conseguiu uma resposta válida com o chefe do leilão, ou não tem o Coin Case.
+- Dinheiro insuficiente: vença batalhas de treinadores ou venda itens. Sem o dinheiro (ou um dos Pokémon listados) a história não pode continuar.
 
-*Source:* script files 783 (scripts 24, 25; L2992, L3059, L3081, L3103, L3125, L4521, L4633, L6061), 787 (script 5), 803 (script 8), 794 (script 7, lobby hint), 797 (script 3, waiter), 798 (script 1, auction boss), 799 (left Condominiums elevator); gym win clears flag 1179 (file 784 L1392); the waiter and auction staff appear after the Route 7 scene (file 853 L1840 clears flag 1797). Positions read from the map events (Celadon events 52, 327, 333, 336, 337, 340).
+*Fonte:* arquivos de script 783 (scripts 24, 25; L2992, L3059, L3081, L3103, L3125, L4521, L4633, L6061), 787 (script 5), 803 (script 8), 794 (script 7, dica do saguão), 797 (script 3, garçom), 798 (script 1, chefe do leilão), 799 (elevador esquerdo dos Condomínios); vitória no ginásio limpa flag 1179 (arquivo 784 L1392); o garçom e a equipe do leilão aparecem após a cena da Rota 7 (arquivo 853 L1840 limpa flag 1797). Posições lidas dos eventos de mapa (eventos de Celadon 52, 327, 333, 336, 337, 340).
 
-## Celadon Rocket warehouse: the secret passage and the Persian statue password
+## Depósito Rocket de Celadon: a passagem secreta e a senha da estátua de Persian
 <!-- quest: kind=main; id=q-0073 -->
 
-**Where:** the Team Rocket base under the Celadon Game Corner. You go in with Misty.
+**Onde:** a base da Equipe Rocket sob o Cassino de Celadon. Você entra com a Misty.
 
-**How it works:**
-1. **Launcher program:** a computer on the first floor, about ten steps west of the stairs you come down from the Game Corner, runs the secret passage program; a cabinet slides away to reveal the stairs down (the Game Corner scene must have happened first).
-2. **The password:** a Persian statue at the far west side of a lower floor blocks the lab. The control computer, at the far east side next to where James stands, wants a five-digit password, each digit 1–6. Clues on the floor:
-   - a document on a computer next to a device that keeps going "Morse... Morse...": "Stored separately on five devices. Arrange them from bottom to top and from right to left";
-   - a device flashing six colours in order: red, orange, yellow, green, blue, purple (= 1–6);
-   - five devices blinking Morse for a colour: RED=1, ORA=2, YEL=3, GRE=4, BLU=5, PUR=6. The cryptographer in the Celadon Pokémon Center gives the Morse letters you need.
-   - The devices change with the **day of the week**, and the last one with the **hour**.
+**Como funciona:**
+1. **Programa lançador:** um computador no primeiro andar, cerca de dez passos a oeste da escada por onde você desce do Cassino, executa o programa da passagem secreta; um armário desliza revelando a escada para baixo (a cena do Cassino precisa ter acontecido primeiro).
+2. **A senha:** uma estátua de Persian no extremo oeste de um andar inferior bloqueia o laboratório. O computador de controle, no extremo leste ao lado de onde James fica, pede uma senha de cinco dígitos, cada dígito de 1 a 6. Pistas no andar:
+   - um documento em um computador ao lado de um aparelho que fica repetindo "Morse... Morse...": "Armazenados separadamente em cinco aparelhos. Organize-os de baixo para cima e da direita para a esquerda";
+   - um aparelho piscando seis cores em ordem: vermelho, laranja, amarelo, verde, azul, roxo (= 1–6);
+   - cinco aparelhos piscando código Morse para uma cor: VER=1, LAR=2, AMA=3, VERD=4, AZU=5, ROX=6. O criptógrafo no Centro Pokémon de Celadon fornece as letras em Morse de que você precisa.
+   - Os aparelhos mudam conforme o **dia da semana**, e o último conforme a **hora**.
 
-   Just enter the code for the in-game weekday (on the website, the calculator below the table works it out from the day and hour):
+   Basta inserir o código do dia da semana dentro do jogo (no site, a calculadora abaixo da tabela calcula a partir do dia e da hora):
 
-| Weekday | Password |
+| Dia da semana | Senha |
 |---|---|
-| Sunday | 1 6 5 4 **x** |
-| Monday, Tuesday | 2 4 3 1 **x** |
-| Wednesday | 4 3 6 5 **x** |
-| Thursday | 5 4 1 2 **x** |
-| Friday | 2 5 1 3 **x** |
-| Saturday | 3 4 6 5 **x** |
+| Domingo | 1 6 5 4 **x** |
+| Segunda-feira, Terça-feira | 2 4 3 1 **x** |
+| Quarta-feira | 4 3 6 5 **x** |
+| Quinta-feira | 5 4 1 2 **x** |
+| Sexta-feira | 2 5 1 3 **x** |
+| Sábado | 3 4 6 5 **x** |
 
-   **x** depends on the hour: 00–03 → 1, 04–07 → 2, 08–11 → 3, 12–15 → 4, 16–19 → 5, 20–23 → 6.
-   A wrong digit isn't flagged until the end ("Incorrect password"); retry as often as you like.
+   **x** depende da hora: 00–03 → 1, 04–07 → 2, 08–11 → 3, 12–15 → 4, 16–19 → 5, 20–23 → 6.
+   Um dígito errado não é apontado até o fim ("Senha incorreta"); tente novamente quantas vezes quiser.
 
 <!-- solver: celadon-password -->
 
-3. Beyond the statue: the lab trainers, Jessie & James, and the Executives on the floor below.
+3. Além da estátua: os treinadores do laboratório, Jessie & James e os Executivos no andar abaixo.
 
-**Misty's gifts (on the way down):** after Jessie's sneak attack wounds Misty's Starmie, Misty gives you **HM07 Waterfall**. **Male players who chose Bulbasaur** also get her **Gyarados** (Lv. 20, Intimidate, all IVs 31, OT Misty). With a full party she keeps it for you; talk to her again. She lets you keep it at the end of the Celadon arc.
+**Presentes da Misty (na descida):** depois que o ataque surpresa da Jessie fere o Starmie da Misty, Misty entrega **HM07 Waterfall**. **Jogadores meninos que escolheram Bulbasaur** também ganham o **Gyarados** dela (Nv. 20, Intimidate, todos os IVs 31, OT Misty). Com a equipe cheia ela o guarda para você; fale com ela novamente. Ela deixa você ficar com ele no fim do arco de Celadon.
 
-*Source:* script file 172 (scripts 7, 9–17, 28; L4529–L10848, L10419 hour check, L4412, L10996), file 785 (script 2, Morse hint), file 853 L3484 (Misty's goodbye). Positions in the base: launcher computer ≈20,2 (Game Corner stairs ≈30,3), Persian statue ≈2,47, control computer ≈62,41 (James ≈60,42), document ≈45,11 (Morse device ≈48,11).
+*Fonte:* arquivo de script 172 (scripts 7, 9–17, 28; L4529–L10848, L10419 verificação de hora, L4412, L10996), arquivo 785 (script 2, dica de Morse), arquivo 853 L3484 (despedida da Misty). Posições na base: computador lançador ≈20,2 (escada do Cassino ≈30,3), estátua de Persian ≈2,47, computador de controle ≈62,41 (James ≈60,42), documento ≈45,11 (aparelho de Morse ≈48,11).
 
-## Celadon City: Fluffy Tail for the Skitty kid (unlocks Fake Out)
+## Celadon City: Fluffy Tail para o garoto do Skitty (libera Fake Out)
 <!-- quest: kind=side; id=q-0074 -->
 
-**Where:** a child with a Skitty on the west side of town, about a dozen steps south of the Department Store door; his parent stands two steps north-west of him.
+**Onde:** uma criança com um Skitty no lado oeste da cidade, cerca de uma dúzia de passos ao sul da porta da Loja de Departamentos; o pai/mãe fica dois passos a noroeste dele.
 
-**How it works:** show up with a **Fluffy Tail** and say yes; he takes one.
-- The Fluffy Tails come from the prize quiz on the **Department Store roof** (the parent calls it the 6F prize quiz). Answer all five questions (a wrong answer lets you retry), then choose **"Doll Set"**: 2 Poké Dolls + 2 Fluffy Tails. ("Poké Ball Set" gives 10 Ultra Balls + 10 Great Balls instead.) The quiz prize is one time only.
-- Fluffy Tails are also sold for $1,000 at Union Cave and Mahogany Town.
+**Como funciona:** apareça com uma **Fluffy Tail** e diga sim; ele pega uma.
+- As Fluffy Tails vêm do quiz de prêmios na **cobertura da Loja de Departamentos** (o responsável chama de quiz de prêmios do 6F). Responda às cinco perguntas (errar permite tentar de novo) e escolha **"Conjunto de Bonecos"**: 2 Poké Dolls + 2 Fluffy Tails. ("Conjunto de Poké Balls" dá 10 Ultra Balls + 10 Great Balls em vez disso.) O prêmio do quiz é uma única vez.
+- Fluffy Tails também são vendidas por $1.000 em Union Cave e Mahogany Town.
 
-**Reward:** from then on the child teaches **Fake Out** for free, as often as you like (which species can learn it: see [Move tutors](/tutors/)).
+**Recompensa:** a partir daí a criança ensina **Fake Out** de graça, quantas vezes você quiser (quais espécies podem aprender: veja [Tutores de golpes](/tutors/)).
 
-*Source:* script file 783 (scripts 39, 40; L4176, L5791, L4027), file 792 (script 15, roof quiz; one-time flag 1883). Child ≈1203,249; parent ≈1202,247.
+*Fonte:* arquivo de script 783 (scripts 39, 40; L4176, L5791, L4027), arquivo 792 (script 15, quiz da cobertura; flag única 1883). Criança ≈1203,249; responsável ≈1202,247.
 
-## Celadon Department Store 3F: the S.S. Anne passenger's thanks
+## Loja de Departamentos de Celadon, 3F: o agradecimento do passageiro do S.S. Anne
 <!-- quest: kind=side; id=q-0075 -->
 
-**Where:** an old man and his granddaughter (with her Teddiursa) on 3F, about eight steps right of the elevator.
+**Onde:** um senhor idoso e sua neta (com a Teddiursa dela) no 3F, cerca de oito passos à direita do elevador.
 
-**When:** they are there **if the S.S. Anne didn't sink**. If it sank, they only come back after the Celebi trip at the Ilex Forest shrine, after your final Hall of Fame entry (see [S.S. Anne: defuse the bomb or the ship sinks](#ss-anne-defuse-the-bomb-or-the-ship-sinks-one-chance)). The game would also hide them if you rescued Prof. Hale in Rock Tunnel before the ship was saved, but that can't happen in normal play: a guard blocks Rock Tunnel's north entrance until your fight with Archie, and the south entrance lies beyond Lavender Town's exits, which pull you back until the rescue. Tested in an emulator: the guard blocks the door until that fight.
+**Quando:** eles estão lá **se o S.S. Anne não afundou**. Se afundou, eles só voltam após a viagem do Celebi no santuário de Ilex Forest, depois da sua entrada final no Hall da Fama (veja [S.S. Anne: desarme a bomba ou o navio afunda](#ss-anne-desarme-a-bomba-ou-o-navio-afunda-chance-única)). O jogo também os ocultaria se você resgatasse o Prof. Hale no Rock Tunnel antes de o navio ser salvo, mas isso não pode acontecer em jogo normal: um guarda bloqueia a entrada norte de Rock Tunnel até sua luta contra Archie, e a entrada sul fica além das saídas de Lavender Town, que puxam você de volta até o resgate. Testado em emulador: o guarda bloqueia a porta até essa luta.
 
-**Reward:** **Max Revive** (one time).
+**Recompensa:** **Max Revive** (uma única vez).
 
-*Source:* script file 789 (script 3). Old man ≈13,3. Their hide flag is 1093, which is clear at the start, is set when the S.S. Anne sinks (file 157 @2852) and is cleared only by the Ilex Forest Celebi event (file 52 @4858). The Rock Tunnel rescue (file 129 @1201–@1212) also sets 1093 if flag 1090 is set; 1090 is set on arriving in Vermilion (file 774 @1251) and cleared only by the defused-bomb ending (file 157 @1866). That branch is unreachable. The rescue is coord triggers inside Rock Tunnel (scripts 3–5, var 0x40B2 == 0). The north door (Route 10 warp ≈1419,163) can only be entered from ≈1419,164, where the guard stands (Route 10 object 2 / Route 9 object 34, script 8 "archaeologists are excavating", hide flag 1092). 1092 is set only by the Archie confrontation (file 157 @1496), which runs on without releasing control into the trainer 177 battle and then either the sinking (1093 set, @2852) or the defused ending (1090 cleared, @1866). The south door (≈1413,200) is only reachable from Lavender Town, whose three exit triggers (file 765 script 10, var 0x40BA == 0, its new-game value; set to 1 only by the rescue, file 129 @1189, or the Gastly battle, which needs the Route 10 girl) span the whole north, west and south exits; Route 10 north and south are not connected outside the tunnel (collision data). Emulator (scratch `guard.py`, EN build and CN ROM; out work/build/harness/guide-review-20261006/ch03/): with 1092 clear the guard stands at the door and walking up only plays his line; with 1092 set the same walk enters Rock Tunnel.
+*Fonte:* arquivo de script 789 (script 3). Senhor idoso ≈13,3. A flag de ocultação deles é 1093, que fica limpa no início, é ativada quando o S.S. Anne afunda (arquivo 157 @2852) e é limpa apenas pelo evento do Celebi em Ilex Forest (arquivo 52 @4858). O resgate de Rock Tunnel (arquivo 129 @1201–@1212) também ativa 1093 se flag 1090 estiver ativada; 1090 é ativada ao chegar em Vermilion (arquivo 774 @1251) e limpa apenas pelo final da bomba desarmada (arquivo 157 @1866). Essa ramificação é inalcançável. O resgate consiste em gatilhos por coordenada dentro de Rock Tunnel (scripts 3–5, var 0x40B2 == 0). A porta norte (warp da Rota 10 ≈1419,163) só pode ser acessada por ≈1419,164, onde fica o guarda (Rota 10 objeto 2 / Rota 9 objeto 34, script 8 "arqueólogos estão escavando", flag de ocultação 1092). 1092 é ativada apenas pelo confronto com Archie (arquivo 157 @1496), que segue sem devolver o controle para a batalha do treinador 177 e depois ou para o naufrágio (1093 ativada, @2852) ou para o final desarmado (1090 limpa, @1866). A porta sul (≈1413,200) só é alcançável por Lavender Town, cujos três gatilhos de saída (arquivo 765 script 10, var 0x40BA == 0, seu valor de jogo novo; definido como 1 apenas pelo resgate, arquivo 129 @1189, ou pela batalha do Gastly, que exige a garota da Rota 10) cobrem todas as saídas norte, oeste e sul; Rota 10 norte e sul não se conectam fora do túnel (dados de colisão). Emulador (rascunho `guard.py`, build EN e ROM CN; saída work/build/harness/guide-review-20261006/ch03/): com 1092 limpa o guarda fica na porta e andar até lá apenas toca sua fala; com 1092 ativada o mesmo passo entra em Rock Tunnel.
 
-See [Known issues](known-issues.md#vermilion-city-to-celadon-city) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#vermilion-city-a-celadon-city) para suspeitas de bugs da hack nesta área.

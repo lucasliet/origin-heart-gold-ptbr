@@ -1,0 +1,1389 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 133,
+  "source_bank_sha256": "f471d310492d6682584d31bd2825d7e862386b246eb7c8dffd64bdecab223a43",
+  "strings": [
+    {
+      "ref": "a027/0133#0",
+      "source_sha256": "2bf9723b7bb83164d13d8217589b60f653520e04b22febd8dc21ae969a26b572",
+      "text": "Boas-vindas à Zona do Safári!{SCROLL}Quer pagar ${VAR:0134:1} para se{NEWLINE}divertir capturando Pokémon na{CLEAR}Zona do Safári?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#1",
+      "source_sha256": "0669fdd1ba09ecf4dbca3b98f41f409068be88f7d58673a0df407131fddc8080",
+      "text": "Olá, Mestre! Boas-vindas à Zona{NEWLINE}do Safári!{SCROLL}Quer pagar ${VAR:0134:1} para se{NEWLINE}divertir capturando Pokémon na{CLEAR}Zona do Safári?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#2",
+      "source_sha256": "262a05a031a29892855f8f2fce2951b346084f95fe88a3f41dd1d989ee883971",
+      "text": "São ${VAR:0134:1}, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#3",
+      "source_sha256": "fbc4d47d81b69ed59f27b5bcec6faaccd45641f813441fa47417be326056e782",
+      "text": "Está bem. Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#4",
+      "source_sha256": "4fc786ca4b0aae375b01ad128d81d15205369b27871fbca841ce2e79b104aa71",
+      "text": "Aqui estão as suas Bolas Safári!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#5",
+      "source_sha256": "7607d919b8836b14a20b8a2e3206d6e712954e46b7bd91131b220cfccf1c9931",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} Bolas Safári.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#6",
+      "source_sha256": "0582eeabca3d8fe3bc5a997b636c4755ec9ba9a2b27d425c187829c16c855834",
+      "text": "Avisaremos quando as suas Bolas Safári{NEWLINE}acabarem. Esperamos que aproveite!{SCROLL}Agora vá se divertir!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#7",
+      "source_sha256": "24b7ab1199dd2bb484ed1a664d163462bd11a674f30e547e227eef634149d5a7",
+      "text": "Você ainda tem Bolas Safári. Quer{NEWLINE}sair da Zona do Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#8",
+      "source_sha256": "894a8e1d2c1118afd7ff88846bad935e6d726fa1a7c8e9702bbdb46200eae062",
+      "text": "Certo.{SCROLL}Vamos guardar as Bolas Safári{NEWLINE}que sobraram.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#9",
+      "source_sha256": "f54084259027f9abbf420aee2c0ab864e9871bcc481147db655e3a41fc2a3b04",
+      "text": "Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#10",
+      "source_sha256": "765a418f29a9f131b816f8069142935ea301467665e8f19865dfbff214c99c6e",
+      "text": "Sinto muito. O seu dinheiro não{NEWLINE}é suficiente.{SCROLL}Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#11",
+      "source_sha256": "de29b33a7e32f961d2bbdadfb6c523a496444f0f1affe030b8293f296226de9b",
+      "text": "Mestre! O seu dinheiro não é suficiente.{SCROLL}Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#12",
+      "source_sha256": "b9627025f4ee91399a140e99015b49ce05c992c70d13d0aaf7b542c8853737b4",
+      "text": "Sinto muito. Não há mais espaço no PC!{SCROLL}Volte depois de abrir espaço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#13",
+      "source_sha256": "76c807ddbc01c3be13a77b4432762b16732ee73c8abec821fd41aace86e0a72a",
+      "text": "Mestre! Não há mais espaço no PC!{SCROLL}Volte depois de abrir espaço.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#14",
+      "source_sha256": "4bb28388b25e464662799f17ba21aca431d16289ce2bb251a6e4c41bba3b9ce0",
+      "text": "Boas-vindas à Zona do Safári!{SCROLL}É a sua primeira vez aqui?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#15",
+      "source_sha256": "e8ee4b9eba6d30861801cef8a78cadde467eac6b2b2c1d1b72817a602a577617",
+      "text": "Boas-vindas, Mestre! Quer ouvir a{NEWLINE}explicação sobre a Zona do Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#16",
+      "source_sha256": "16fa229e22523d213e315aad9144fe538cee5282b051b6bb9eac4c63a5b8c963",
+      "text": "Na Zona do Safári, você participa do{NEWLINE}Jogo do Safári: recebe {VAR:0133:1} Bolas Safári{CLEAR}para tentar capturar Pokémon.{SCROLL}Quando as Bolas Safári acabam, o{NEWLINE}jogo termina.{SCROLL}Ao encontrar um Pokémon, você pode{NEWLINE}jogar Isca ou Lama.{SCROLL}Se a Isca acertar, o Pokémon tende a{NEWLINE}ficar, mas fica mais difícil de capturar.{SCROLL}Se a Lama acertar, fica mais fácil{NEWLINE}capturar o Pokémon, mas também é mais{CLEAR}provável que ele fuja.{SCROLL}Divirta-se na Zona do Safári!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#17",
+      "source_sha256": "00eb41e4d07be777dd0119d7e35ce5423278b9b45099a50aed6f89c47c3427cf",
+      "text": "Divirta-se na Zona do Safári!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#18",
+      "source_sha256": "4e301cc5369c2139d18fac942ef4dad27af22ebdb5d171ec626241f52fee8109",
+      "text": "O diretor Baoba quer falar com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#19",
+      "source_sha256": "068fb35c22d23d0193745c61026946f6eeaaf505f8bc4708482add3783b172b8",
+      "text": "Este é o Personalizador de Áreas. O{NEWLINE}que quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#20",
+      "source_sha256": "70023bfa95d9d2806aea87d0d2d0fdb4390edeb5ff09ce8417556d012cd897ed",
+      "text": "A Zona do Safári tem seis Áreas.{SCROLL}Há lugares bem variados, como a{NEWLINE}Planície e o Pico.{SCROLL}O Personalizador de Áreas permite{NEWLINE}trocar essas Áreas à vontade.{SCROLL}O que quer saber?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#21",
+      "source_sha256": "3587a51c089da6e5f24c66872a34e7516ff8bf63f0fefac124e1e5d31c82f5f2",
+      "text": "Examine a máquina para ver a tela do{NEWLINE}Personalizador de Áreas.{SCROLL}A tela inferior mostra como a Zona{NEWLINE}do Safári está agora.{SCROLL}Escolha uma Área com o Botão A para{NEWLINE}trocá-la por outra.{SCROLL}O que quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#22",
+      "source_sha256": "2e73fd48da0e606b4f6e2d1c8c109bf42c453a46083a12bd1cef7044f98b5167",
+      "text": "Escolha uma Área e depois Trocar{NEWLINE}para ver 12 Áreas novas.{SCROLL}Selecione a que quiser e aperte o{NEWLINE}Botão A.{SCROLL}O que quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#23",
+      "source_sha256": "7d8dbeaa40ace9376810aa2fda8b3fa194872abd6655d46524da4ab879c6898d",
+      "text": "Escolha uma Área e depois Ordem: o{NEWLINE}tipo de Área não muda, mas dá para{CLEAR}mudá-la de lugar.{SCROLL}O que quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#24",
+      "source_sha256": "3cbc58d7b5611751c9f3ae322eea73a6d0102abd32e0627be5d6a02e577e36cc",
+      "text": "Em cada Área da Zona do Safári vivem{NEWLINE}Pokémon diferentes.{SCROLL}Por isso, ao trocar as Áreas, os{NEWLINE}Pokémon que aparecem também mudam.{SCROLL}Para capturar mais Pokémon, troque{NEWLINE}as Áreas com frequência!{SCROLL}O que quer saber?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#25",
+      "source_sha256": "eb23784fc10b75031a5045d27ff918673708ea2a4a7694978da3bbb4c54819a8",
+      "text": "Sinto muitíssimo. Ainda estamos{NEWLINE}nos preparativos.{SCROLL}O diretor Baoba parece ter um grande{NEWLINE}plano para esta máquina. Nem nós{CLEAR}sabemos os detalhes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#26",
+      "source_sha256": "ebb64dc7a68b2b056b84506269df97c771f9d5c7b55b0b00ad6890d696445bec",
+      "text": "Aproveite o Personalizador de Áreas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#27",
+      "source_sha256": "b30c255fdf10ee8a5b003b86bc19dca78b5d5c03295ce2a71c2f41b88fc7f20b",
+      "text": "{VAR:0103:0} ligou o Personalizador{NEWLINE}de Áreas!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#28",
+      "source_sha256": "32fe788d7bc410bb6192f31cc509d9b2d89ab063f1185c243c4cc51317a9cdd9",
+      "text": "Ainda está em ajustes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#29",
+      "source_sha256": "fc1e9a16e8a26af3ed02b3ca55f8f6a8cbed0f7c5f363b8e2ff732e38ec7e4c3",
+      "text": "A nossa Zona do Safári acabou de{NEWLINE}renovar as instalações e está{CLEAR}se preparando para a{CLEAR}inauguração experimental.{SCROLL}Como agradecimento por ter trazido o{NEWLINE}remédio, quero que seja você a{CLEAR}estrear a prova de Mestre da Zona do{CLEAR}Safári, que inventei por capricho. Que{CLEAR}tal? Interessa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#30",
+      "source_sha256": "603d18a584663bb777a4a07cc8e1a0b8199b9ca6180c7daae53faed2e6ab564c",
+      "text": "Muito bem! Vou explicar como é a prova.{NEWLINE}Não tenha medo, não é tão difícil{CLEAR}quanto parece.{SCROLL}Basta capturar um Geodude na Zona do{NEWLINE}Safári e me mostrar para passar.{SCROLL}Lá dentro, você vai achar Geodude na{NEWLINE}grama perto da entrada.{SCROLL}Pode ir. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#31",
+      "source_sha256": "b3d37833ccce1d39cec55c6fc0f808db1396f473cf07e10b53fa499cf105296a",
+      "text": "Nunca pensei que você fosse{NEWLINE}recusar o meu pedido!{SCROLL}É a sua chance de virar Mestre da{NEWLINE}Zona do Safári, não percebe?{SCROLL}Mestre... Soa bem, não soa?{SCROLL}Faça a prova! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#32",
+      "source_sha256": "c14937872ff117900f442c03a853029176f2b4d21c054c9ddb08fecd4fe11f57",
+      "text": "Oh, que maravilha! Você capturou um{NEWLINE}Geodude! Passou na primeira prova.{SCROLL}..................{SCROLL}Hã? Eu não tinha dito que são{NEWLINE}duas provas?{SCROLL}Isso mesmo! Virar Mestre não é tão{NEWLINE}fácil assim.{SCROLL}A segunda prova é... Desculpe, ainda{NEWLINE}não está pronta.{SCROLL}Quando estiver, ligo para o seu{NEWLINE}Pokégear. É só esperar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#33",
+      "source_sha256": "2b556836d71240b065f820fd2acd25b033a5695d567b4a7447383bed29de45d3",
+      "text": "Vamos, capture logo um Geodude{NEWLINE}para mim!{SCROLL}Na Zona do Safári, você vai achar{NEWLINE}Geodude na grama perto da entrada.{SCROLL}Pode ir. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#34",
+      "source_sha256": "a91819cf14c4384b5d196bfbe57397f183beaae7d210ac0fc3b45e977d4df46f",
+      "text": "Desculpe a demora! Está tudo pronto.{SCROLL}Na próxima prova, capture um Sandshrew{NEWLINE}e me mostre.{SCROLL}Acha que é igual à primeira{NEWLINE}prova? Errado!{SCROLL}Do jeito que as coisas estão, nenhum{NEWLINE}Sandshrew vai aparecer!{SCROLL}E é aí que entra esta belezinha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#35",
+      "source_sha256": "f6a857c2633fe1650fa1c769273a8a341f41d66aa56000f3259cc0d2cc977d22",
+      "text": "Esta máquina de alta tecnologia{NEWLINE}permite mudar à vontade as Áreas da{CLEAR}Zona do Safári!{SCROLL}Eu a chamo de Personalizador de Áreas.{SCROLL}Quanto a como funciona... Isso eu não{NEWLINE}posso contar!{SCROLL}Não se preocupe, é muito simples. Você{NEWLINE}pega o jeito rapidinho.{SCROLL}Pergunte os detalhes à equipe aqui ao{NEWLINE}meu lado.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#36",
+      "source_sha256": "5345b8960201badbe44577740bda10b62f60efb2c5f734f613133bf131a36964",
+      "text": "Estou fugindo do assunto, fugindo{NEWLINE}do assunto!{SCROLL}Ainda não terminei de explicar a{NEWLINE}segunda prova.{SCROLL}Os Sandshrew não aparecem nas Áreas{NEWLINE}atuais da Zona do Safári.{SCROLL}Portanto!{SCROLL}Você precisa mudar as Áreas com o{NEWLINE}Personalizador de Áreas para achar um.{SCROLL}Os Sandshrew aparecem no... deserto!{SCROLL}Pode ir. Desejo boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#37",
+      "source_sha256": "912f3bd52819a170d6f9adf83cbb22fe9e3eae50fb78679d0ae1a28cd5f670a0",
+      "text": "Você conseguiu!{SCROLL}Capturou um Sandshrew! Eu sabia que{NEWLINE}daria conta.{SCROLL}Você passou na prova! A partir de{NEWLINE}agora, tem o título de Mestre da Zona{CLEAR}do Safári!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#38",
+      "source_sha256": "0c292f1da08f4ad3e02fde448b108348ed317977739f009cad28f2dc4f3adee9",
+      "text": "Sempre quis ver jovens que amam os{NEWLINE}Pokémon de verdade se divertindo na{CLEAR}Zona do Safári.{SCROLL}Talvez isso me inspire a criar algo novo.{SCROLL}Pode ajudar você a completar a{NEWLINE}Pokédex, e eu também posso aprender{CLEAR}alguma coisa.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#39",
+      "source_sha256": "e357213b844127806e9389f3a6e65c5f0d7b5e92b88fe670d07180245b279f2a",
+      "text": "Aliás, embora você já tenha o título de{NEWLINE}Mestre da Zona do Safári, poderia{CLEAR}continuar pagando a entrada?{SCROLL}É o nosso ganha-pão. E também{NEWLINE}precisamos pesquisar equipamentos{CLEAR}novos para ajudar você a completar{CLEAR}a Pokédex.{SCROLL}Aproveite a Zona do Safári com calma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#40",
+      "source_sha256": "0350889da1ab96825ba6c2c7462b44dc6186013adeec93a946104e67d79cd3fd",
+      "text": "Assim que eu tiver uma ideia nova, ligo{NEWLINE}para o seu Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#41",
+      "source_sha256": "aa1a9b28855c43a7ea4395ab3844d6f1d537bcc94f91e67e9a6a51b433529a7b",
+      "text": "Capture logo um Sandshrew para{NEWLINE}me mostrar!{SCROLL}Os Sandshrew vivem no... deserto!{SCROLL}Pode ir. Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#42",
+      "source_sha256": "f3bb4d3d2afc2a9567c20d7ceb8246d7d950858bbd3e4354cb0ca1e5e8c3c373",
+      "text": "Não precisa ter pressa.{SCROLL}Quando a próxima prova estiver pronta,{NEWLINE}ligo na hora para o seu Pokégear. Tenha{CLEAR}só mais um pouco de paciência.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#43",
+      "source_sha256": "513754de281f6fc84fb50662bee9d9cc3ecbc8166831f85cc84e5abd12158081",
+      "text": "Desculpe a demora!{SCROLL}Finalmente tive a inspiração para uma{NEWLINE}atração nova!{SCROLL}O nome é... Posicionamento de Objetos!{SCROLL}Aposto que surpreendi você! Enquanto{NEWLINE}se diverte na Zona do Safári, você pode{CLEAR}pôr objetos nas Áreas à vontade!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#44",
+      "source_sha256": "b32c537281846aaa140ec98912a2c547874fdad4b28816716caace4261e1e6e7",
+      "text": "E não é só isso: os tipos de Pokémon que{NEWLINE}aparecem em uma Área mudam conforme os{CLEAR}objetos que você põe nela.{SCROLL}Se eu tiver uma ideia nova, ligo para o{NEWLINE}seu Pokégear!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#45",
+      "source_sha256": "d1a24461736d3ee88255daca147330726efd55d8845b6078407fc49a6f764c4d",
+      "text": "Vou explicar o Posicionamento de{NEWLINE}Objetos. Quer saber alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#46",
+      "source_sha256": "cbd49abd14951b6239d8ebe9b289fbcbf0a9aefe22fa24645cf471957bbc1f66",
+      "text": "Sentimos muito! A Zona do Safári está{NEWLINE}fechada no momento e ainda não pode{CLEAR}ser usada.{SCROLL}Esperamos reabri-la em uma{NEWLINE}versão futura.{SCROLL}Agradecemos a compreensão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#47",
+      "source_sha256": "4e44b312ff08c6b6ca045c480590401f677dc63960597c433450561f0f3f8330",
+      "text": "Basicamente, você pode pôr objetos{NEWLINE}à vontade enquanto anda pela Zona{CLEAR}do Safári.{SCROLL}Mas não dá para colocá-los em{NEWLINE}escadas nem na grama onde{CLEAR}aparecem Pokémon!{SCROLL}Além disso, cada Área aceita até 30{NEWLINE}objetos, então planeje bem.{SCROLL}Quer saber mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#48",
+      "source_sha256": "ceb856d0a0f5ad458979195af325d12fb48730d570e18093708473be343adad0",
+      "text": "Pôr objetos é muito simples. Examine{NEWLINE}o espaço à sua frente.{SCROLL}Se estiver vazio, você pode{NEWLINE}escolher o objeto que quiser.{SCROLL}Os objetos têm tamanhos{NEWLINE}diferentes. Às vezes não há espaço{CLEAR}para um deles.{SCROLL}Quer saber mais alguma coisa?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#49",
+      "source_sha256": "22d1376e952e0830b081cbfe9bcba2b851c2d6b357a1b84b122c1e28dc36e0e7",
+      "text": "Examine um objeto que você pôs{NEWLINE}para retirá-lo.{SCROLL}Os seus objetos brilham, então é{NEWLINE}fácil reconhecê-los à noite.{SCROLL}Quer saber mais alguma coisa?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#50",
+      "source_sha256": "89f1932700e07cd034742840beefc559d24d7c88de39882de978bbb9ca9ab41a",
+      "text": "Há vários tipos de objetos.{NEWLINE}Grama... Árvores... Rochas...{CLEAR}Água... E outros...{SCROLL}Experimente vários. Na tela do{NEWLINE}Personalizador de Áreas, você vê{CLEAR}os tipos de objetos que pôs na{CLEAR}Zona do Safári.{SCROLL}Aos poucos, vão surgir mais tipos.{SCROLL}Quer saber mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#51",
+      "source_sha256": "7a2c1e0bd6269ac85b0371af88f635be21ee754eee81bc4da57c786bf020c1ff",
+      "text": "Os Pokémon que aparecem mudam{NEWLINE}conforme os tipos de objetos que{CLEAR}você põe.{SCROLL}A Zona do Safári começa a mudar no{NEWLINE}momento em que você os coloca.{SCROLL}Ponha mais objetos e teste{NEWLINE}mais combinações.{SCROLL}Quer saber mais alguma coisa?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#52",
+      "source_sha256": "08846f9c9bf822092eebd9a1c569fabc8ff80ad3157ac559c95303fcab6d3e4c",
+      "text": "Atenção!{SCROLL}Quando você troca as Áreas, todos{NEWLINE}os objetos que pôs nelas são{CLEAR}retirados, então tome cuidado.{SCROLL}Quer saber mais alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#53",
+      "source_sha256": "411ab77e34e28136705caa622085b9fd64507d03ce5d6520c7d45b8ab0b4443b",
+      "text": "Esperamos que aproveite! Vá{NEWLINE}se divertir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#54",
+      "source_sha256": "b53f363039fb0bcbadbf1ec6fad368501f949739dad8ca6b6ac5b7ef0f64dfdf",
+      "text": "Esta é a Zona do Safári de {VAR:0103:0}.{SCROLL}Quer pagar $500 para se{NEWLINE}divertir aqui?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#55",
+      "source_sha256": "262a05a031a29892855f8f2fce2951b346084f95fe88a3f41dd1d989ee883971",
+      "text": "São ${VAR:0134:1}, por favor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#56",
+      "source_sha256": "4112a0577eaa738d0ee7c9daa822e287e1db81f272864fb39dddb9c79a93b22b",
+      "text": "Está bem. Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#57",
+      "source_sha256": "812d2d6a42cbf36dae03fb847347c94e7ff90b522e1d1ed40c3445b4c32048d7",
+      "text": "Aqui estão as suas Bolas Safári.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#58",
+      "source_sha256": "1c52720b2fe9e801df514de3363593a929a5af0d7cca54c3321f784a41352e3e",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} Bolas Safári.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#59",
+      "source_sha256": "0582eeabca3d8fe3bc5a997b636c4755ec9ba9a2b27d425c187829c16c855834",
+      "text": "Avisaremos quando as suas Bolas{NEWLINE}Safári acabarem.{SCROLL}Divirta-se capturando Pokémon!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#60",
+      "source_sha256": "56346ec0dd9f7a45f959dba0caca34902a49f7be5dbc2bea5a942f6278f3c94b",
+      "text": "Você não tem a Zona do Safári de um{NEWLINE}amigo. Por isso, não pode entrar aqui.{SCROLL}Fale com a pessoa que atende ao{NEWLINE}meu lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#61",
+      "source_sha256": "064db1b5afb85e525b4824a66da25bc0a5f7f3cf396dc3051d7136792198ce34",
+      "text": "Você ainda tem Bolas Safári. Quer{NEWLINE}mesmo sair?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#62",
+      "source_sha256": "894a8e1d2c1118afd7ff88846bad935e6d726fa1a7c8e9702bbdb46200eae062",
+      "text": "Certo.{SCROLL}Vamos guardar as Bolas Safári{NEWLINE}que sobraram.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#63",
+      "source_sha256": "f54084259027f9abbf420aee2c0ab864e9871bcc481147db655e3a41fc2a3b04",
+      "text": "Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#64",
+      "source_sha256": "765a418f29a9f131b816f8069142935ea301467665e8f19865dfbff214c99c6e",
+      "text": "Sinto muito. O seu dinheiro não{NEWLINE}é suficiente.{SCROLL}Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#65",
+      "source_sha256": "0089d302a7e5a69be6b5e3f38d5cffdc6ebb7004fe409fb1c21f9378616757ea",
+      "text": "Mestre!{SCROLL}Este é o balcão da Conexão Safári.{SCROLL}Aqui você pode trocar Zonas{NEWLINE}do Safári.{SCROLL}Quer se conectar com amigos para{NEWLINE}trocar Zonas do Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#66",
+      "source_sha256": "49bb29b7b59d96587af464e51448eb2a2532fec1f3a7d45f0b43710d0828db0a",
+      "text": "Boas-vindas!{SCROLL}Este é o balcão da Conexão Safári.{SCROLL}Aqui você pode trocar Zonas{NEWLINE}do Safári.{SCROLL}Quer se conectar com amigos para{NEWLINE}trocar Zonas do Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#67",
+      "source_sha256": "7f87cc7a560060bb1764aee2ccd840cc494eec1861e6d6d9c5137f0327c8b60d",
+      "text": "Quer salvar o jogo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#68",
+      "source_sha256": "7a2c320b5214b6d530035c263559de7cfa8704193a5f79dfe51f660f56f11777",
+      "text": "Já existe um jogo salvo. Tudo{NEWLINE}bem substituir?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#69",
+      "source_sha256": "acc20df337fa6bbc089aa6403b3370c47a2742517787b25e33d36a1a0168f4c1",
+      "text": "Substituindo o jogo salvo... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#70",
+      "source_sha256": "626709d4930b2e4b355d4fc5c1bb83d40fda2a136e3444aef841b6a357e0d5a9",
+      "text": "{VAR:0103:0} salvou o jogo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#71",
+      "source_sha256": "31666af692cc375f40bd18bbbfc3a016ad05fefde55967e63911ba6de170f6a5",
+      "text": "Decidam qual dos dois será o líder{NEWLINE}do grupo.{SCROLL}O outro jogador deve escolher{NEWLINE}“ENTRAR NO GRUPO”. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#72",
+      "source_sha256": "a198a4ad8397bc2a16eada053006e50cbc146a98d03e14e76333d03804857898",
+      "text": "Escolha com quem trocar Zonas{NEWLINE}do Safári. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#73",
+      "source_sha256": "8b6bb1b3be502fc9cf5d58ae28783c2976c5cb83f94b8abd0d4bdc026271f952",
+      "text": "Aguardando a resposta de {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#74",
+      "source_sha256": "7a79c7be04828eb8b87c39909c5ec27aa784326ebb95b5d72aa5cc4267443bcc",
+      "text": "{VAR:0103:0} respondeu “OK”!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#75",
+      "source_sha256": "ea9bcf884a0a718d2aa768e48a9916e94cbf812a4c9ddd2ddc186f8c3ace849c",
+      "text": "{VAR:0103:0} respondeu “Não”...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#76",
+      "source_sha256": "1e850361b3f0a5e7d954d47d9f40f2058aad4ff1a2446ff5dc4587b67635bd5e",
+      "text": "Quer sair do grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#77",
+      "source_sha256": "ac06df21daa671fcfbd7aa094e9991c1c9ce7fdde938e934f49da9991b400537",
+      "text": "Você saiu do grupo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#78",
+      "source_sha256": "2ec50e847cd0a9ee01e641e991d556af8f10e2f87717f4609651740816e0c666",
+      "text": "Aguardando a resposta da{NEWLINE}outra pessoa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#79",
+      "source_sha256": "61fac430cb3198270490f3f114f7081653c82a6d74c2501d132472d45c1da0ae",
+      "text": "{VAR:0103:0} respondeu!{SCROLL}Quer trocar Zonas do Safári{NEWLINE}com {VAR:0103:0}?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#80",
+      "source_sha256": "e471774bf5596d55248701360112ac83be5e57cb5e3db53a514fa512e67b36f0",
+      "text": "O “OK” foi enviado para {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#81",
+      "source_sha256": "39271b1f98d06892ccfb53ce50550de07341da0de26d080966f3f4b334106ca2",
+      "text": "Recebendo uma Zona do Safári. Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#82",
+      "source_sha256": "118b5a6a75a1d34dc496836c8f5b921529d772f6bccf4c71b3b3f3eb01a6e5df",
+      "text": "Você recebeu a Zona do Safári{NEWLINE}de {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#83",
+      "source_sha256": "2835fa601985562e62daf1e176c3bbc00507de3888f346396da709a396c8a242",
+      "text": "A Conexão Safári foi concluída!{SCROLL}Entre pelo balcão ao lado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#84",
+      "source_sha256": "91d939987c77e7b715ab37fbaab3908e45c989b02c2f28a7c0f8f732cba12baa",
+      "text": "Sinto muito. Ainda estamos{NEWLINE}nos preparativos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#85",
+      "source_sha256": "f54084259027f9abbf420aee2c0ab864e9871bcc481147db655e3a41fc2a3b04",
+      "text": "Volte sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#86",
+      "source_sha256": "f61ef0a296f04a6a3e21ed697d6b9f012e3cfe039c218f57c6fe8ff29141fcf4",
+      "text": "A Comunicação Sem Fio DS{NEWLINE}será iniciada. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#87",
+      "source_sha256": "f0f202914f3723bb694456eb91bf7f73e2326f74a48f8090bda8baf701877343",
+      "text": "Erro de comunicação.{SCROLL}Comece de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#88",
+      "source_sha256": "acc20df337fa6bbc089aa6403b3370c47a2742517787b25e33d36a1a0168f4c1",
+      "text": "Substituindo o jogo salvo... Não{NEWLINE}desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#89",
+      "source_sha256": "3a340f2c58e5eb88a25e2f1c56f715caa899fac9f55fb306ba5bed1dd234ec1d",
+      "text": "O jogo salvo de {VAR:0103:0} foi substituído.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#90",
+      "source_sha256": "bd2644cbf26fc8905c01c40499c4649833d90fc98d5883caa0748b6c90ae4675",
+      "text": "O Personalizador de Áreas finalmente{NEWLINE}está pronto para usar!{SCROLL}Corra ao deserto e capture um{NEWLINE}Sandshrew para mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#91",
+      "source_sha256": "82b2eae5cc1b6d2e136b389390fc39253a08bbdb1755a2c3b30bdfb74aabe745",
+      "text": "As Áreas da Zona do Safári{NEWLINE}foram trocadas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#92",
+      "source_sha256": "780ebfa49ec118424ae50ce2260adfba8eebe4f50110d87f83564d347e8ed31b",
+      "text": "Este é o balcão da Conexão Safári.{SCROLL}...Ou melhor... vai ser.{SCROLL}Ainda não estamos prontos. Volte{NEWLINE}mais tarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#93",
+      "source_sha256": "55e28fc2531f996fbccbf44f5fe3726cfc20a98cbd2295802eab509a7072e810",
+      "text": "Mestre! Este é o balcão da{NEWLINE}Conexão Safári.{SCROLL}Quer saber como funciona a{NEWLINE}Conexão Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#94",
+      "source_sha256": "4f489d777e6b68b7dff41c2bf0b7bc10b7d2a099189a3c2730db3c8e3a6dc9c7",
+      "text": "Este é o balcão da Conexão Safári.{SCROLL}Quer saber como funciona a{NEWLINE}Conexão Safári? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#95",
+      "source_sha256": "fdf5daa731131fc216edaa313416d960ae27603e4406dc388b489dfe9f662043",
+      "text": "Com a Conexão Safári, você troca Zonas{NEWLINE}do Safári com os seus amigos.{SCROLL}Assim, pode jogar na Zona do{NEWLINE}Safári deles!{SCROLL}As Áreas e os Pokémon que aparecem{NEWLINE}variam de jogador para jogador. Fique{CLEAR}de olho!{SCROLL}A Zona do Safári recebida some depois de{NEWLINE}24 horas ou quando você recebe outra,{CLEAR}então aproveite logo!{SCROLL}À sua direita fica o balcão da{NEWLINE}Conexão Safári.{SCROLL}À sua esquerda, o balcão para jogar na{NEWLINE}Zona do Safári de um amigo.{SCROLL}Aproveite a Conexão Safári!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#96",
+      "source_sha256": "72299675bf750826ffa9d0bd6f1fd679268c597314b1076885686470f94e2f04",
+      "text": "Certo! Aproveite a Conexão Safári!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#97",
+      "source_sha256": "c9b189c1b3038cd6c664ead5b13698cdd76bd28fbc87e6ec2f56afed68fc8c7e",
+      "text": "Ah, é você! Graças ao remédio que{NEWLINE}você trouxe, o Dragonair se recuperou{CLEAR}por completo. Ainda nem perguntei o{CLEAR}seu nome...{SCROLL}...{SCROLL}Oh, {VAR:0103:0}! Sou Baoba, o diretor da{NEWLINE}Zona do Safári. Este é o meu número.{CLEAR}Não deixe de anotar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#98",
+      "source_sha256": "dc187df70b3c0d64c07d6bb1e59ad2cfab3c3345d0ba23cf06b8fba20bcaaca7",
+      "text": "{VAR:0103:0} registrou Baoba no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#99",
+      "source_sha256": "6d2e8b968edf0ead8214b4c3f4531813ab6d3a0197b13523fc0747e1d977647a",
+      "text": "A nossa Zona do Safári acabou de{NEWLINE}renovar as instalações e está{CLEAR}se preparando para a{CLEAR}inauguração experimental.{SCROLL}Você salvou a vida do Dragonair,{NEWLINE}então quero que seja você a{CLEAR}estrear a prova de Mestre da Zona{CLEAR}do Safári, que inventei por{CLEAR}capricho. Que tal? Interessa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#100",
+      "source_sha256": "3ecaa910affde339fb8ae661dceba2fe88bde8e80e165e5f5a564e44ef3b6c2e",
+      "text": "Ah, é você. Obrigado por trazer o{NEWLINE}remédio do Dragonair. Infelizmente, ele{CLEAR}já estava mal demais e acabou...{SCROLL}Ai, ai... Perder o meu parceiro partiu o{NEWLINE}meu coração, mas a Zona do Safári{CLEAR}precisa continuar.{SCROLL}Aliás, ainda nem perguntei o seu nome...{SCROLL}...{SCROLL}Oh, {VAR:0103:0}! Sou Baoba, o diretor da{NEWLINE}Zona do Safári. Este é o meu número.{CLEAR}Não deixe de anotar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#101",
+      "source_sha256": "8b0383b4a18740706d040f58116fc271a17b02a7fcc379dfecf38ab022a1fdaa",
+      "text": "O meu Dragonair teve há pouco um{NEWLINE}filhote de Dratini. Você tem jeito de{CLEAR}Treinador de verdade e salvou a vida do{CLEAR}Dragonair, então quero deixar este{CLEAR}pequeno Dratini aos seus cuidados. Que{CLEAR}vocês cresçam juntos.{SCROLL}Quer ficar com o Dratini?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#102",
+      "source_sha256": "0b194236661970d726c0dccf8f754bfca6c8588a50145000e05fc7e70e2d5c67",
+      "text": "Não quer? Achei que todo Treinador{NEWLINE}adorasse um Dratini.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#103",
+      "source_sha256": "1a42bae7e499265838c0c88c5aba17dd35b5432b65a222507c806a8ee13b3e59",
+      "text": "Você já está com seis Pokémon. Abra{NEWLINE}espaço e volte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#104",
+      "source_sha256": "f4ae1c576ffdc834b003e491df123ff2e6abf69ab42e97568dfe5b28a06349c0",
+      "text": "{VAR:0103:0} recebeu Dratini de Baoba!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#105",
+      "source_sha256": "32d069c3189254f2cb5e6d99d0534b60955b96b4c7f6fc9ee61fb7312bb5e98c",
+      "text": "Quer dar um apelido ao Dratini{NEWLINE}que recebeu?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#106",
+      "source_sha256": "28ff8cc2b3fffc6706224bb33c06b002ab4074ed9bca1cf0db8e9f02defdb4b5",
+      "text": "Cuide bem do Dratini!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#107",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#108",
+      "source_sha256": "8ad2c4f0f5be8ff9973161618bf42ed042b5173789fdf1b59827565ab513261d",
+      "text": "Dragonair: Dra-nair!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#109",
+      "source_sha256": "056189af61bbc5e93b037a3e491650a81b3725c55186f8fd68507852b7948951",
+      "text": "Metagross: Meta-gro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#110",
+      "source_sha256": "5409225ca6a0f6e05b99ebf0cc5d6a5b9b09a29cd04329d257519ec3dcad108f",
+      "text": "Steven: Quando fui capturar Pokémon na{NEWLINE}Zona do Safári, encontrei até alguns de{CLEAR}Hoenn. Pelo visto, muitos Pokémon{CLEAR}conseguem viver em outras regiões,{CLEAR}desde que o ambiente seja adequado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#111",
+      "source_sha256": "b0352279d47018e2ab76998db80435c1d04b5dd18dc91ac481d3eb665f494ec7",
+      "text": "Steven: {VAR:0103:0}, o meu Metagross{NEWLINE}acabou de evoluir, então vim à Zona do{CLEAR}Safári pegar uns Pokémon novos para{CLEAR}montar uma equipe em torno dele.{SCROLL}Steven: Tem tempo para uma batalha? Me{NEWLINE}ajude a entrosar a equipe nova!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#112",
+      "source_sha256": "bbafd7d626a5410f2b23a93c110bea2242a9cd64b404675f5e82885cdb3f7a5d",
+      "text": "Steven: Que pena. Pelo jeito, vou ter{NEWLINE}que ajustar tudo sem ajuda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#113",
+      "source_sha256": "4d53d320d58014ad012f8d40b8f38459f51dec750b97f2a533ab0f3f4829fd58",
+      "text": "Steven: Obrigado! Então vou atacar com{NEWLINE}tudo o que tenho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0133#114",
+      "source_sha256": "fdee09d38fe73a8975011a787477d5f2c82c58855e5195a7a459a4d688b0ea04",
+      "text": "Steven: Hmm, a composição da equipe{NEWLINE}ainda precisa de ajustes para eu{CLEAR}extrair todo o potencial do Metagross.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

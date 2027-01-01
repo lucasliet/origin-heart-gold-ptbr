@@ -21,7 +21,7 @@ LEDGER = os.path.join(HERE, 'quest_ledger.json')
 
 QUEST_ID = re.compile(r'^q-\d{4}$')
 # Player-facing fields must not carry technical references; those belong in `evidence`.
-TECH_RE = re.compile(r'\b(flags?|scripts?|vars?|file \d+|map \d+|zone \d+)\b|0x[0-9a-f]+|\b\d{3,4},\d{3,4}\b|@\d{3,}|\bL\d{3,}\b', re.I)
+TECH_RE = re.compile(r'\b(flags?|scripts?|vars?|file \d+|arquivo \d+|map \d+|mapa \d+|zone \d+|zona \d+)\b|0x[0-9a-f]+|\b\d{3,4},\d{3,4}\b|@\d{3,}|\bL\d{3,}\b', re.I)
 PLAYER_FIELDS = ('title', 'summary', 'intro')
 STEP_PLAYER_FIELDS = ('text',)
 QUEST_PLAYER_FIELDS = ('available_note', 'level_note')
@@ -118,7 +118,7 @@ def validate(chapters, ledger_ids, missable_ids=()):
 
 
 def short_label(ch):
-    return re.sub(r'^Chapter (\d+): ', r'\1. ', ch['title']) if ch['kind'] == 'story' else ch['title']
+    return re.sub(r'^(?:Capítulo|Chapter) (\d+): ', r'\1. ', ch['title']) if ch['kind'] == 'story' else ch['title']
 
 
 def _attrs(tags):
@@ -136,13 +136,13 @@ def _attrs(tags):
 def _chips(tags):
     out = []
     if 'starter' in tags:
-        out.append('<span class="tag tag-starter">%s only</span>' % ' / '.join(tags['starter']))
+        out.append('<span class="tag tag-starter">Apenas %s</span>' % ' / '.join(tags['starter']))
     if 'gender' in tags:
-        out.append('<span class="tag tag-gender">%s players only</span>' % ('Male' if tags['gender'] == ['male'] else 'Female'))
+        out.append('<span class="tag tag-gender">Apenas %s</span>' % ('menino' if tags['gender'] == ['male'] else 'menina'))
     if tags.get('missable'):
-        out.append('<span class="tag tag-missable">Missable</span>')
+        out.append('<span class="tag tag-missable">Perdível</span>')
     if tags.get('postgame'):
-        out.append('<span class="tag tag-postgame">Post-game</span>')
+        out.append('<span class="tag tag-postgame">Pós-jogo</span>')
     return ' '.join(out)
 
 
@@ -177,16 +177,16 @@ def render_step(step, info, chapter_of, here):
         attrs += ' data-title="%s"' % html.escape(title)
     out = ['<div class="chapter-step%s"%s>' % ('' if step.get('main') else ' chapter-optional', attrs), '', step['text'].strip(), '']
     if step.get('unlocks'):
-        out += ['<div class="chapter-unlocks">', '<strong>Opens up:</strong>', '<ul>']
+        out += ['<div class="chapter-unlocks">', '<strong>Desbloqueia:</strong>', '<ul>']
         out += [_item(q, info, chapter_of, here) for q in step['unlocks']]
         out += ['</ul>', '</div>', '']
     if step.get('closes'):
-        out += ['<aside class="chapter-warning" role="note">', '<strong>Warning:</strong> doing this closes these for good. Finish them first.', '<ul>']
+        out += ['<aside class="chapter-warning" role="note">', '<strong>Aviso:</strong> fazer isso encerra estas missões para sempre. Conclua-as antes.', '<ul>']
         out += [_item(q, info, chapter_of, here) for q in step['closes']]
         out += ['</ul>', '</aside>', '']
     ev = step.get('evidence', '').strip()
     if ev:
-        out += ['<details class="tech" data-pagefind-ignore="all"><summary>Technical source (script files and flags)</summary>', '', ev, '', '</details>', '']
+        out += ['<details class="tech" data-pagefind-ignore="all"><summary>Fonte técnica (arquivos de script e flags)</summary>', '', ev, '', '</details>', '']
     out += ['</div>', '']
     return out
 
@@ -197,12 +197,12 @@ def render_chapter(ch, info, chapter_of, sections, previous, following, hidden_i
     out = [ch['intro'].strip(), '']
     out += hidden_items
     if ch['steps']:
-        out += ['## Walkthrough', '']
+        out += ['## Detonado', '']
         for step in ch['steps']:
             out += render_step(step, info, chapter_of, here)
     qs = ch['quests']
-    out += ['## Quests in this chapter', '',
-            'Open the ones you want; tick **Done** to hide them. Filters at the top apply to this whole page.', '']
+    out += ['## Missões neste capítulo', '',
+            'Abra as que quiser; marque **Concluída** para ocultá-las. Os filtros no topo valem para toda a página.', '']
     for q in qs:
         out += sections[q['id']]
     return out

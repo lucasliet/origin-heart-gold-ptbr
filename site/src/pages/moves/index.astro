@@ -2,27 +2,27 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Type from '../../components/Type.astro';
 import { playerMoveChanges } from '../../lib/reference-format.mjs';
-import { moves, moveUrl, moveLearners, tutorsByMove, tms, itemById, itemUrl, url } from '../../lib/data';
+import { moves, moveUrl, moveLearners, tutorsByMove, tms, itemById, itemUrl, typeLabel, catLabel, url } from '../../lib/data';
 const types = [...new Set(moves.map(m => m.type))].sort();
-const methods = { level: 'Level-up / evolution', tm: 'TM / HM', tutor: 'Tutor', egg: 'Egg' };
+const methods = { level: 'Nível / evolução', tm: 'TM / HM', tutor: 'Tutor', egg: 'Ovo' };
 ---
-<StarlightPage frontmatter={{ title: 'Moves', description: 'Origin HeartGold moves: stats, effects, changes and Pokémon that can learn them.', tableOfContents: false }}>
-<p>Find a move by type, category or how it is learned. Open it for effects, changes in this hack and compatible Pokémon. The {moves.length} entries include unnamed moves; learner counts include forms, so check each Pokémon’s availability. Restricted tutors also appear under Tutor, even when their compatible Pokémon list is not known.</p>
-<p>“var.” power is calculated in battle. “—” accuracy is no accuracy check. <a href={url('/tms/')}>Browse TMs and HMs</a> · <a href={url('/abilities/')}>Browse abilities</a></p>
+<StarlightPage frontmatter={{ title: 'Golpes', description: 'Golpes de Origin HeartGold: atributos, efeitos, mudanças e quais Pokémon podem aprendê-los.', tableOfContents: false }}>
+<p>Encontre um golpe por tipo, categoria ou forma de aprendizado. Abra-o para ver efeitos, mudanças neste hack e Pokémon compatíveis. As {moves.length} entradas incluem golpes sem nome; as contagens de aprendizes incluem formas, então confira a disponibilidade de cada Pokémon. Tutores restritos também aparecem em Tutor, mesmo quando a lista completa de Pokémon compatíveis não é conhecida.</p>
+<p>Poder “var.” é calculado em batalha. Precisão “—” indica ausência de teste de precisão. <a href={url('/tms/')}>Ver TMs e HMs</a> · <a href={url('/abilities/')}>Ver habilidades</a></p>
 <div class="table-filter" data-table="move-table">
-<input type="search" placeholder="Search moves…" aria-label="Search moves" />
-<select data-key="type" aria-label="Move type"><option value="">All types</option>{types.map(t => <option>{t}</option>)}</select>
-<select data-key="category" aria-label="Move category"><option value="">All categories</option>{['Physical','Special','Status'].map(c => <option>{c}</option>)}</select>
-<select data-key="method" aria-label="Learning method"><option value="">All learning methods</option>{Object.entries(methods).map(([key, name]) => <option value={key}>{name}</option>)}</select>
-<select data-key="changed" aria-label="Changes in this hack"><option value="">All moves</option><option value="yes">Changes in this hack</option><option value="no">No change listed</option></select>
+<input type="search" placeholder="Buscar golpes…" aria-label="Buscar golpes" />
+<select data-key="type" aria-label="Tipo do golpe"><option value="">Todos os tipos</option>{types.map(t => <option value={t}>{typeLabel(t)}</option>)}</select>
+<select data-key="category" aria-label="Categoria do golpe"><option value="">Todas as categorias</option>{['Physical','Special','Status'].map(c => <option value={c}>{catLabel(c)}</option>)}</select>
+<select data-key="method" aria-label="Método de aprendizado"><option value="">Todos os métodos</option>{Object.entries(methods).map(([key, name]) => <option value={key}>{name}</option>)}</select>
+<select data-key="changed" aria-label="Mudanças neste hack"><option value="">Todos os golpes</option><option value="yes">Mudanças neste hack</option><option value="no">Sem mudança listada</option></select>
 <span class="filter-count" aria-live="polite"></span>
 </div>
-<table id="move-table" class="sortable compact"><caption class="sr-only">Moves</caption><thead><tr><th>Move</th><th>Type</th><th>Category</th><th data-sort-type="number">Power</th><th data-sort-type="number">Accuracy</th><th data-sort-type="number">PP</th><th data-sort-type="number">Priority</th><th>TM / HM</th><th data-sort-type="number">Learners</th><th>Notes</th></tr></thead><tbody>
+<table id="move-table" class="sortable compact"><caption class="sr-only">Golpes</caption><thead><tr><th>Golpe</th><th>Tipo</th><th>Categoria</th><th data-sort-type="number">Poder</th><th data-sort-type="number">Precisão</th><th data-sort-type="number">PP</th><th data-sort-type="number">Prioridade</th><th>TM / HM</th><th data-sort-type="number">Aprendizes</th><th>Notas</th></tr></thead><tbody>
 {moves.map(m => { const learners = moveLearners.get(m.id) ?? []; const tmRows = tms.filter(t => t.moveId === m.id); const changed = playerMoveChanges(m).length > 0; return <tr id={`move-${m.id}`} data-type={m.type} data-category={m.cat} data-method={[...new Set([...learners.flatMap(l => l.methods.map(x => x.method)), ...(tutorsByMove.has(m.id) ? ['tutor'] : [])])].join('|')} data-changed={changed ? 'yes' : 'no'}>
-<td><a href={moveUrl(m)}>{m.name}</a>{m.game && <span class="sr-only"> {m.game}</span>}</td><td><Type type={m.type} /></td><td>{m.cat}</td><td>{m.power}</td><td>{m.acc}</td><td>{m.pp}</td><td>{m.priority}</td>
-<td>{tmRows.map((t,i) => <>{i > 0 && ', '}<a href={itemUrl(itemById.get(t.itemId))}>{t.label}</a></>)}</td><td>{learners.length}</td><td>{m.unnamed ? 'Unnamed move' : ''}{changed && <span class="tag">Change notes</span>}</td>
+<td><a href={moveUrl(m)}>{m.name}</a>{m.game && <span class="sr-only"> {m.game}</span>}</td><td><Type type={m.type} /></td><td>{catLabel(m.cat)}</td><td>{m.power}</td><td>{m.acc}</td><td>{m.pp}</td><td>{m.priority}</td>
+<td>{tmRows.map((t,i) => <>{i > 0 && ', '}<a href={itemUrl(itemById.get(t.itemId))}>{t.label}</a></>)}</td><td>{learners.length}</td><td>{m.unnamed ? 'Golpe sem nome' : ''}{changed && <span class="tag">Notas de mudança</span>}</td>
 </tr>; })}
 </tbody></table>
-<h2 id="tm-list">TM and HM list</h2>
-<p>The dedicated <a href={url('/tms/')}>TM and HM reference</a> lists all 130 TMs and 8 HMs with acquisition, cost, conditions and compatibility.</p>
+<h2 id="tm-list">Lista de TMs e HMs</h2>
+<p>A referência dedicada de <a href={url('/tms/')}>TMs e HMs</a> lista todas as 130 TMs e 8 HMs com obtenção, custo, condições e compatibilidade.</p>
 </StarlightPage>

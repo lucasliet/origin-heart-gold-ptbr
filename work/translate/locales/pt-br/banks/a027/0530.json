@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 530,
+  "source_bank_sha256": "4b04f166db22ccf0369e92f955de71ec29cc0ae2b21b4c995c7a1ff48dccc1e9",
+  "strings": [
+    {
+      "ref": "a027/0530#0",
+      "source_sha256": "de9d13b2a92c736cf9cf98b3fdd0e6df9f6164ff9cb38a2febca337c9ed0bbf8",
+      "text": "{VAR:0100:0} entrou no motor.{SCROLL}{VAR:0100:0} está tentando{NEWLINE}aprender {VAR:0106:1}.{SCROLL}Mas {VAR:0100:0} não pode aprender{NEWLINE}mais de quatro golpes.{SCROLL}Apagar um golpe para abrir espaço{NEWLINE}para {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#1",
+      "source_sha256": "af3e435efdaef6d8b65ff9f3f4694ca35965a3192a37a07f3b148ab915328873",
+      "text": "Desistir de aprender o{NEWLINE}golpe {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#2",
+      "source_sha256": "25715a6e50d0379eb35aa9d83b70fc15c7fed484ba230c989defc611b78fc14d",
+      "text": "{VAR:0100:0} não aprendeu {VAR:0106:1}.{SCROLL}{VAR:0100:0} saiu do motor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#3",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "O golpe {VAR:0106:1} será{NEWLINE}esquecido. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#4",
+      "source_sha256": "928fad4a3f95de365aba5ee42a35394d37565e9bb36e8599c7f02919befe12aa",
+      "text": "1,{VAR:0201:20} 2,{VAR:0201:20} e...{VAR:0201:20} ...{VAR:0201:20} Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#5",
+      "source_sha256": "8ae5fa25098e22ab36f68ac1ae67156e58b1bc0132d3fc89eeb936b93425292d",
+      "text": "{VAR:0101:0} esqueceu como{NEWLINE}usar {VAR:0106:1}!{SCROLL}E...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#6",
+      "source_sha256": "f44c108a65ff9c121ac67afb59d3632e138da8272bedb7dd6bda936e71810c92",
+      "text": "{VAR:0101:0} aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#7",
+      "source_sha256": "db1f109be91777a37412f4fe4e38f113cc7f8fcf8428ea43546c765bf7470f47",
+      "text": "Qual Rotom você escolhe?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#8",
+      "source_sha256": "846589b68b87ec3ed5f7e32fb25a54a79e52d56d34e57b133a698ae74c08490f",
+      "text": "Um Ovo não pode entrar no motor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#9",
+      "source_sha256": "33ba3062327fbf1cf11b5fe7581acb18624b7fa1ee40eb832076113b67d4504d",
+      "text": "Esse Pokémon não pode entrar no motor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#10",
+      "source_sha256": "2ec656f7606b463403aa1d519f5cbef07ebac7cfae8cf2b578c39bc25989642f",
+      "text": "{VAR:0100:0} entrou no motor!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#11",
+      "source_sha256": "2caebb60d95887d00b4b815217f732399c7e029d912c3cad28c7e8b736e3df06",
+      "text": "{VAR:0100:0} saiu do motor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#12",
+      "source_sha256": "a1e73775f7b72843ca7ee59af2b66d6b0189981d066b8e1c703a394a4c23767f",
+      "text": "Qual Rotom vai voltar à{NEWLINE}forma original? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#13",
+      "source_sha256": "073dcfb30c786ad2bc116b56a8d1bfd82b0150e7cf5a27922f85ea358dc1d72c",
+      "text": "Oh? O Rotom parece querer voltar à{NEWLINE}forma original.{SCROLL}Quer chamá-lo de volta do motor? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#14",
+      "source_sha256": "ddde08946298195d6468e4bdbac940e38aacc5a0523885e0ed13a13ae64d8b35",
+      "text": "REVERTER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#15",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#16",
+      "source_sha256": "b02dfe2160c687c22f0762f388d6e2bca93d7bca18f55ca9b5ab9ae920de4f62",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#17",
+      "source_sha256": "a9cd213688e5db1e7920e2dc65177024b142f4293e4d2b217d546fda8444c64b",
+      "text": "Esse Rotom não pode entrar no motor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#18",
+      "source_sha256": "bebca4f7c8165c76241ca5c0122f657e8f1b62ad938c78d78067ea9fb87f39eb",
+      "text": "Há eletrodomésticos com motores{NEWLINE}misteriosos aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#19",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#20",
+      "source_sha256": "bdc699c73e6f10e99731401fee00c47eedc448b5d88c1e580f8e9991acfc1f85",
+      "text": "Um micro-ondas com um{NEWLINE}motor misterioso...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#21",
+      "source_sha256": "63fdc9107d45ce357036a88f938a52996403bb18ec3075ad640782c770a71128",
+      "text": "Um micro-ondas com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue{NEWLINE}entrar no motor...{SCROLL}Colocá-lo no motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#22",
+      "source_sha256": "fa6fc62575b748c9dafe17be3b1b82508f296de51058285a386f55c3f5163140",
+      "text": "O Rotom desistiu de entrar no motor{NEWLINE}do micro-ondas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#23",
+      "source_sha256": "acb4c9f713e3dca4a33352b7c2675e12b8f44df5f074ff3ca2536cbd4a32b88d",
+      "text": "Uma geladeira com um motor misterioso...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#24",
+      "source_sha256": "77c62220e7be7d855d86b9d8aff4c1708dfa6e8dbfc5dbbdaebf30d85512bb59",
+      "text": "Uma geladeira com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue{NEWLINE}entrar no motor...{SCROLL}Colocá-lo no motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#25",
+      "source_sha256": "63644bb35e3c4a87a27f37079ecfe0b03fc1380bef0a83911b1e3358a133fada",
+      "text": "O Rotom desistiu de entrar no motor{NEWLINE}da geladeira...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#26",
+      "source_sha256": "f3f1cabbb235b86eccd10937037502e82c05d7f6487fa018a1eb7a50c5531bcc",
+      "text": "Uma máquina de lavar com um{NEWLINE}motor misterioso...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#27",
+      "source_sha256": "66d6c2d848cddf6c5f5b5e116a68c403895ad28ac5962975b7de57251ca6c083",
+      "text": "Uma máquina de lavar com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue{NEWLINE}entrar no motor...{SCROLL}Colocá-lo no motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#28",
+      "source_sha256": "a551efb11c06f567576f99ccfb198626127767f7c53584b2a41df679932cf5d3",
+      "text": "O Rotom desistiu de entrar no motor da{NEWLINE}máquina de lavar...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#29",
+      "source_sha256": "0b3ccea71939134893f907bd01cadd7b726d491230886b8acd85c6d1768c577f",
+      "text": "Um ventilador com um motor misterioso...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#30",
+      "source_sha256": "d567f362aa04154505670b74a3bb6022c40967d1fa9362a6733e3de369048d8a",
+      "text": "Um ventilador com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue{NEWLINE}entrar no motor...{SCROLL}Colocá-lo no motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#31",
+      "source_sha256": "74987ee39c40a8a9c4a0f968574f4b644485dbd9a46c865b66ef38583b08f75a",
+      "text": "O Rotom desistiu de entrar no motor{NEWLINE}do ventilador...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#32",
+      "source_sha256": "359cd3d26b503427539f2e857abcb93634792997897fc6b6bd6bd8afe712d3a2",
+      "text": "Um cortador de grama com um{NEWLINE}motor misterioso...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#33",
+      "source_sha256": "91adbf7ff40480966757330312cc62cdc9964e5109c85924788a01df94b239b3",
+      "text": "Um cortador de grama com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue{NEWLINE}entrar no motor...{SCROLL}Colocá-lo no motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#34",
+      "source_sha256": "6d745ed63d65e2745087dff5c6cf4bb0510f42e7c4b9850be9737123b82ca53c",
+      "text": "O Rotom desistiu de entrar no motor do{NEWLINE}cortador de grama...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#35",
+      "source_sha256": "b27c968dfc892a395c0ad47e6a6cbc3a051d93701696a8e06a43bd4816e8ac0a",
+      "text": "Um bilhete suspeito. Não se sabe quando{NEWLINE}foi escrito...{SCROLL}Por acaso, consegui motores especiais{NEWLINE}em certo lugar{SCROLL}e inseri os dados do Pokémon Rotom.{SCROLL}Até agora, descobri que um Rotom que{NEWLINE}entrou em um motor{SCROLL}sai dele se for a uma sala de conexão ou{NEWLINE}ao Clube Wi-Fi,{SCROLL}ou se ficar na Creche. Também pode{NEWLINE}esquecer um golpe.{SCROLL}Um dia, vou estudar isto a fundo.{NEWLINE}Para que a descoberta seja só minha,{CLEAR}vou esconder tudo o que diz respeito{CLEAR}ao Rotom.{SCROLL}O resto está em branco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#36",
+      "source_sha256": "1a0619d54bb52985b53856f61e2319161d42c8d63400bb2df8198f60fc732a43",
+      "text": "Um micro-ondas com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue entrar{NEWLINE}no motor...{SCROLL}Colocá-lo no motor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#37",
+      "source_sha256": "08f1dea219a0c78833a1d6ab898996980a4e205e76be92786a14bc887cf521fb",
+      "text": "Um ventilador com um motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue entrar{NEWLINE}no motor...{SCROLL}Colocá-lo no motor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#38",
+      "source_sha256": "3dd80d252e1ab7e78f58c3224b0f79c2df2fda2d6df1bb73f22c19dde4e19a15",
+      "text": "Uma geladeira com um motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue entrar{NEWLINE}no motor...{SCROLL}Colocá-lo no motor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#39",
+      "source_sha256": "3d52866102a1d195e6dd4d9469ea959ca150266d5a43be6f242fbedb0101de7f",
+      "text": "Uma máquina de lavar com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue entrar{NEWLINE}no motor...{SCROLL}Colocá-lo no motor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#40",
+      "source_sha256": "6024573f17f8bd461b10cd8dae11f7c3e78a309eb1f07910889a5bb008f614d8",
+      "text": "Um cortador de grama com um{NEWLINE}motor misterioso...{SCROLL}Oh? Parece que o Rotom consegue entrar{NEWLINE}no motor...{SCROLL}Colocá-lo no motor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#41",
+      "source_sha256": "fa25568d3e75f2fad6e1425d235f6d0ebcc42da8ff5ed0f6ea277d635d4563d1",
+      "text": "O Rotom entrou no motor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#42",
+      "source_sha256": "073dcfb30c786ad2bc116b56a8d1bfd82b0150e7cf5a27922f85ea358dc1d72c",
+      "text": "Oh? O Rotom parece querer voltar à{NEWLINE}forma original. Tirá-lo do motor?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#43",
+      "source_sha256": "971cdb775a9fe4096e49d55b492f21a3ff86b3e4df70789af3b4d767bbb13bbe",
+      "text": "O Rotom saiu do motor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#44",
+      "source_sha256": "4b993c0c7564be3cdc469131d085d2266a8a1ba1963bfa8d9161dfad22fa401b",
+      "text": "Esta é a sala de servidores da Silph{NEWLINE}S.A. Estou conferindo se os{CLEAR}equipamentos de rede da empresa{CLEAR}funcionam direito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#45",
+      "source_sha256": "d0e9ff8c1c21eca9fe2f8ce24d92070b382fd2e258d8f93df00416bd70498b9b",
+      "text": "Nesta máquina à minha frente, dá{NEWLINE}para ver o estado atual do elevador{CLEAR}da empresa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#46",
+      "source_sha256": "957606fe45b472c5db40016449f466b1d52c2348982f17c37c0eafab8114e168",
+      "text": "O elevador está{NEWLINE}funcionando normalmente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#47",
+      "source_sha256": "1d9f57b290086837a59594eeccbafdefa07bfe4a56b0279e31a4027dba9b69d7",
+      "text": "A Equipe Rocket me obrigou a mudar o{NEWLINE}modo do elevador. Não tive escolha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#48",
+      "source_sha256": "6421858a6ff5e6274d4e7c68eedf5dd33d94d7eb5eb041e81c7a239dcacc75a6",
+      "text": "Enquanto a Equipe Rocket estiver aqui,{NEWLINE}esse covarde não vai ousar pôr o{CLEAR}elevador de volta ao normal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#49",
+      "source_sha256": "0f395155604cb93876a0b0005c94d8e09a4ed9d81788de1e14ad52408365477b",
+      "text": "Quer saber por que o elevador está{NEWLINE}estranho? Porque nós, da Equipe{CLEAR}Rocket, obrigamos esse covarde a mudar{CLEAR}o modo, é claro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#50",
+      "source_sha256": "aca831295a0935b998cc2470ad949d24c83119b7498ab93dc403c22fa803b268",
+      "text": "Se mexer em qualquer coisa na sala de{NEWLINE}servidores, todas as máquinas do prédio{CLEAR}podem parar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#51",
+      "source_sha256": "6423e1082f947ee80ac3e7d8eca6369e04b60dcccf49a458f02acaee47466cf4",
+      "text": "Quer lutar comigo mesmo que isso{NEWLINE}destrua a sala de servidores?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#52",
+      "source_sha256": "fdc16f326e2d1db26466f51d6147b814d98ccb776ac449b94588d41fcf7b4bf2",
+      "text": "Trouxemos muito mais gente nesta{NEWLINE}operação do que havia na base da Cidade{CLEAR}de Celadon. E o nosso chefe também está{CLEAR}aqui. Vir até aqui é suicídio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#53",
+      "source_sha256": "f6301ce3306a7d59bbc0fa0546b37723d9db1a397986db13664a5d75554d25b2",
+      "text": "Eu conheço você! Não foi você que{NEWLINE}invadiu a nossa base na Cidade de{CLEAR}Celadon com um bando de gente? Desta{CLEAR}vez, veio enfrentar a Equipe Rocket sem{CLEAR}ajuda. Não vai se dar bem, não!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#54",
+      "source_sha256": "b4c7edf7f13ccebe9e1fae339dd1034ccd45f8bee17655667766732645adedd7",
+      "text": "Eu já estava morrendo de tédio aqui de{NEWLINE}guarda, e aí você aparece pedindo{CLEAR}para morrer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#55",
+      "source_sha256": "dbea038ddf4d1ae4453c6d696063f504e6f48c17e34f461a9312c1491afa8777",
+      "text": "Tsc. Perder batalha é tão chato.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#56",
+      "source_sha256": "710ef15091f97290c7b02bcd7cb6ba96fdf1a0c9736155cc163c3e19b678ea9c",
+      "text": "O elevador está no modo de{NEWLINE}paradas restritas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#57",
+      "source_sha256": "0cf9145a3295fc7cb7fc2be28f52730611eece8ae5014f85db9c4ddd8d505ae5",
+      "text": "Graças a você, a Silph S.A. voltou{NEWLINE}ao normal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0530#58",
+      "source_sha256": "1cb8ad0419bb54130d42bd514314f69596f06dd32b659a5a386aefa9554614e8",
+      "text": "O piso aqui emite um brilho fraco. Parece{NEWLINE}que pode levar você a outro lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

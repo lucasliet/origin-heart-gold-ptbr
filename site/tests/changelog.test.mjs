@@ -45,12 +45,12 @@ const dist = new URL('../dist/', import.meta.url);
 test('built changelog, home release strip, llms files and 404 page', { skip: process.env.GUIDE_TEST_DIST !== '1' }, () => {
 	const page = readFileSync(new URL('changelog/index.html', dist), 'utf8');
 	for (const r of releases) assert.match(page, new RegExp(`id="v${r.version.replace(/\./g, '-')}"`));
-	assert.match(page, /Thanks to<\/strong> Touya, issacrojas15/);
+	assert.match(page, /Agradecimentos a<\/strong> Touya, issacrojas15/);
 	assert.doesNotMatch(page, /releases\/tag\/v1\.0\.0-rc[34]"/);
 	const home = readFileSync(new URL('index.html', dist), 'utf8');
-	assert.match(home, /<title>Pokémon Origin HeartGold English Patch &amp; Guide<\/title>/);
+	assert.match(home, /<title>Pokémon Origin HeartGold — Patch PT-BR e Guia<\/title>/);
 	assert.match(home, /class="home-hero/);
-	assert.match(home, /<h1 id="_top"[^>]*>[^]*?English translation<\/span><\/h1>/);
+	assert.match(home, /<h1 id="_top"[^>]*>[^]*?Tradução em Português<\/span><\/h1>/);
 	assert.ok(home.includes(`v${releases[0].version}`));
 	const llms = readFileSync(new URL('llms.txt', dist), 'utf8');
 	assert.match(llms, /^# /);

@@ -1,1928 +1,1928 @@
-# Hidden items
+# Itens ocultos
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-Every hidden item the game data places on a map: 204 spots, plus 6 where we have no screenshot yet. Hidden items are not shown on the map. Stand on the tile next to the spot, face it and press A: the text box appears and the item goes into your Bag. Each picture below is taken at that moment, with the player standing where A works. The player's name in the text box is the test save's; yours will show instead.
+Todos os itens ocultos colocados pelos dados do jogo em um mapa: 204 pontos, além de 6 para os quais ainda não temos captura de tela. Itens ocultos não aparecem no mapa. Fique no bloco ao lado do ponto, olhe para ele e aperte A: a caixa de texto aparece e o item vai para a sua Mochila. Cada imagem abaixo foi capturada exatamente nesse momento, com o jogador parado onde o botão A funciona. O nome do jogador na caixa de texto é o do save de teste; no seu jogo aparecerá o seu nome.
 
-How the pictures were made: the English patch (v1.0.0-rc7) was run in an emulator at midday, with an empty Bag, and the player was placed next to each spot with the game's own warp. Directions are counted in steps from the nearest door on the same map; if no door is near, only the picture shows the place. Spots are grouped by map, Kanto first, then Johto and the caves. Items marked **Missing screenshot** could not be photographed; the reason is given under each.
+Como as imagens foram feitas: o patch em inglês (v1.0.0-rc7) foi executado em um emulador ao meio-dia, com a Mochila vazia, e o jogador foi posicionado ao lado de cada ponto usando o teleporte do próprio jogo. As direções são contadas em passos a partir da porta mais próxima no mesmo mapa; quando não há nenhuma porta por perto, apenas a imagem mostra o local. Os pontos são agrupados por mapa: Kanto primeiro, depois Johto e as cavernas. Itens marcados com **Sem captura de tela** não puderam ser fotografados; o motivo está explicado abaixo de cada um.
 
-Some spots are listed twice by the game (the same tile belongs to two neighbouring maps, or to the Indigo Conference stage maps); they appear once here.
+Alguns pontos são listados duas vezes pelo jogo (o mesmo bloco pertence a dois mapas vizinhos ou aos mapas das fases da Conferência de Indigo); aqui eles aparecem apenas uma vez.
 
-## Missing screenshots
+## Capturas de tela ausentes
 
 - Celadon City: PP Up
-- Mt. Silver, hot-spring mountainside: Hyper Potion
+- Mt. Silver, encosta das águas termais: Hyper Potion
 - Mt. Silver Cave: Revive
-- Mt. Silver Cave Upper Mountainside: Hyper Potion
-- Route 40: Hyper Potion
+- Mt. Silver Cave (encosta superior): Hyper Potion
+- Rota 40: Hyper Potion
 - Frontier Access: Rare Candy
 
 ## Pewter City
 
-**Big Mushroom**: 4 steps north and 2 steps west of the door to Pewter Northeast house.
+**Big Mushroom**: 4 passos ao norte e 2 passos a oeste da porta da casa nordeste de Pewter.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Pewter City: Big Mushroom found, the text box open after pressing A](images/hidden-items/pewter-city-big-mushroom-0.png)
+![Pewter City: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/pewter-city-big-mushroom-0.png)
 
-*Source:* hidden-item event 8194, zone 51.
+*Fonte:* evento de item oculto 8194, zona 51.
 
 **PP Up**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Pewter City: PP Up found, the text box open after pressing A](images/hidden-items/pewter-city-pp-up-1.png)
+![Pewter City: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/pewter-city-pp-up-1.png)
 
-*Source:* hidden-item event 8198, zone 51.
+*Fonte:* evento de item oculto 8198, zona 51.
 
-**Nugget**: 8 steps south and 1 step east of the door to Pewter Northeast house.
+**Nugget**: 8 passos ao sul e 1 passo a leste da porta da casa nordeste de Pewter.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Pewter City: Nugget found, the text box open after pressing A](images/hidden-items/pewter-city-nugget-2.png)
+![Pewter City: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/pewter-city-nugget-2.png)
 
-*Source:* hidden-item event 8200, zone 51.
+*Fonte:* evento de item oculto 8200, zona 51.
 
-## Route 3
+## Rota 3
 
 **Ultra Ball**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 3: Ultra Ball found, the text box open after pressing A](images/hidden-items/route-3-ultra-ball-3.png)
+![Rota 3: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/route-3-ultra-ball-3.png)
 
-*Source:* hidden-item event 8113, zone 11.
+*Fonte:* evento de item oculto 8113, zona 11.
 
 ## Mt. Moon
 
 **Revive**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Moon: Revive found, the text box open after pressing A](images/hidden-items/mt-moon-revive-4.png)
+![Mt. Moon: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-moon-revive-4.png)
 
-*Source:* hidden-item event 8195, zone 107.
+*Fonte:* evento de item oculto 8195, zona 107.
 
 ## Mt. Moon Square
 
-**Max Revive**: 3 steps north and 7 steps west of the door to Mt. Moon, east building.
+**Max Revive**: 3 passos ao norte e 7 passos a oeste da porta de Mt. Moon, prédio leste.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![Mt. Moon Square: Max Revive found, the text box open after pressing A](images/hidden-items/mt-moon-square-max-revive-5.png)
+![Mt. Moon Square: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-moon-square-max-revive-5.png)
 
-*Source:* hidden-item event 8196, zone 449; blocking NPC hide flag(s) 1993.
+*Fonte:* evento de item oculto 8196, zona 449; flag(s) de ocultação do NPC bloqueador 1993.
 
-## Mt. Moon Square (Clefairy dance night)
+## Mt. Moon Square (noite da dança de Clefairy)
 
-**Max Revive**: 6 steps north and 8 steps east of the door to Mt. Moon Square Entrance.
+**Max Revive**: 6 passos ao norte e 8 passos a leste da porta da Entrada de Mt. Moon Square.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Moon Square (Clefairy dance night): Max Revive found, the text box open after pressing A](images/hidden-items/mt-moon-square-clefairy-dance-night-max-revive-6.png)
+![Mt. Moon Square (noite da dança de Clefairy): Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-moon-square-clefairy-dance-night-max-revive-6.png)
 
-*Source:* hidden-item event 8196, zone 513.
+*Fonte:* evento de item oculto 8196, zona 513.
 
-## Route 4
+## Rota 4
 
-**Star Piece**: 4 steps north and 9 steps east of the door to Mt. Moon, east building.
+**Star Piece**: 4 passos ao norte e 9 passos a leste da porta de Mt. Moon, prédio leste.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 4: Star Piece found, the text box open after pressing A](images/hidden-items/route-4-star-piece-7.png)
+![Rota 4: Star Piece obtido, caixa de texto aberta após apertar A](images/hidden-items/route-4-star-piece-7.png)
 
-*Source:* hidden-item event 8145, zone 12.
+*Fonte:* evento de item oculto 8145, zona 12.
 
 **Star Piece**
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Route 4: Star Piece found, the text box open after pressing A](images/hidden-items/route-4-star-piece-8.png)
+![Rota 4: Star Piece obtido, caixa de texto aberta após apertar A](images/hidden-items/route-4-star-piece-8.png)
 
-*Source:* hidden-item event 8138, zone 12.
+*Fonte:* evento de item oculto 8138, zona 12.
 
 ## Cerulean City
 
 **Nugget**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Cerulean City: Nugget found, the text box open after pressing A](images/hidden-items/cerulean-city-nugget-9.png)
+![Cerulean City: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-city-nugget-9.png)
 
-*Source:* hidden-item event 8106, zone 52.
+*Fonte:* evento de item oculto 8106, zona 52.
 
-## Route 25
+## Rota 25
 
 **Revive**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 25: Revive found, the text box open after pressing A](images/hidden-items/route-25-revive-10.png)
+![Rota 25: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/route-25-revive-10.png)
 
-*Source:* hidden-item event 8107, zone 29.
+*Fonte:* evento de item oculto 8107, zona 29.
 
-## Route 5 Underground Path
+## Rota 5 (Caminho Subterrâneo)
 
-**Full Restore**: 9 steps south and 1 step east of the door to Route 5, Underground Path gatehouse.
+**Full Restore**: 9 passos ao sul e 1 passo a leste da porta de Rota 5, portão do Caminho Subterrâneo.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 5 Underground Path: Full Restore found, the text box open after pressing A](images/hidden-items/route-5-underground-path-full-restore-11.png)
+![Rota 5 (Caminho Subterrâneo): Full Restore obtido, caixa de texto aberta após apertar A](images/hidden-items/route-5-underground-path-full-restore-11.png)
 
-*Source:* hidden-item event 8057, zone 532.
+*Fonte:* evento de item oculto 8057, zona 532.
 
 **X Sp. Atk**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 5 Underground Path: X Sp. Atk found, the text box open after pressing A](images/hidden-items/route-5-underground-path-x-sp-atk-12.png)
+![Rota 5 (Caminho Subterrâneo): X Sp. Atk obtido, caixa de texto aberta após apertar A](images/hidden-items/route-5-underground-path-x-sp-atk-12.png)
 
-*Source:* hidden-item event 8058, zone 532.
+*Fonte:* evento de item oculto 8058, zona 532.
 
 ## Vermilion City
 
-**Full Heal**: 3 steps north and 14 steps east of the door to Vermilion Poké Mart.
+**Full Heal**: 3 passos ao norte e 14 passos a leste da porta da Loja Pokémon de Vermilion.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Vermilion City: Full Heal found, the text box open after pressing A](images/hidden-items/vermilion-city-full-heal-13.png)
+![Vermilion City: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-city-full-heal-13.png)
 
-*Source:* hidden-item event 8103, zone 54.
+*Fonte:* evento de item oculto 8103, zona 54.
 
-**Heart Scale**: 5 steps south and 8 steps east of the door to Vermilion Central house.
+**Heart Scale**: 5 passos ao sul e 8 passos a leste da porta da casa central de Vermilion.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Vermilion City: Heart Scale found, the text box open after pressing A](images/hidden-items/vermilion-city-heart-scale-14.png)
+![Vermilion City: Heart Scale obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-city-heart-scale-14.png)
 
-*Source:* hidden-item event 8168, zone 54.
+*Fonte:* evento de item oculto 8168, zona 54.
 
-**Pearl**: 5 steps north and 4 steps east of the door to Vermilion Harbor.
+**Pearl**: 5 passos ao norte e 4 passos a leste da porta do Porto de Vermilion.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Vermilion City: Pearl found, the text box open after pressing A](images/hidden-items/vermilion-city-pearl-15.png)
+![Vermilion City: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-city-pearl-15.png)
 
-*Source:* hidden-item event 8163, zone 54.
+*Fonte:* evento de item oculto 8163, zona 54.
 
-**Big Pearl**: 5 steps north and 6 steps east of the door to Vermilion Harbor.
+**Big Pearl**: 5 passos ao norte e 6 passos a leste da porta do Porto de Vermilion.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Vermilion City: Big Pearl found, the text box open after pressing A](images/hidden-items/vermilion-city-big-pearl-16.png)
+![Vermilion City: Big Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-city-big-pearl-16.png)
 
-*Source:* hidden-item event 8164, zone 54.
+*Fonte:* evento de item oculto 8164, zona 54.
 
-**Pearl**: 4 steps north and 3 steps east of the door to Vermilion Harbor.
+**Pearl**: 4 passos ao norte e 3 passos a leste da porta do Porto de Vermilion.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Vermilion City: Pearl found, the text box open after pressing A](images/hidden-items/vermilion-city-pearl-17.png)
+![Vermilion City: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-city-pearl-17.png)
 
-*Source:* hidden-item event 8162, zone 54.
+*Fonte:* evento de item oculto 8162, zona 54.
 
-## Vermilion Harbor pier
+## Píer do Porto de Vermilion
 
-**Iron**: 3 steps south and 3 steps east of the door to S.S. Anne.
+**Iron**: 3 passos ao sul e 3 passos a leste da porta de S.S. Anne.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Vermilion Harbor pier: Iron found, the text box open after pressing A](images/hidden-items/vermilion-harbor-pier-iron-18.png)
+![Píer do Porto de Vermilion: Iron obtido, caixa de texto aberta após apertar A](images/hidden-items/vermilion-harbor-pier-iron-18.png)
 
-*Source:* hidden-item event 8084, zone 387.
+*Fonte:* evento de item oculto 8084, zona 387.
 
 ## Diglett’s Cave
 
-**Max Revive**: 6 steps south and 7 steps west of the door to Diglett’s Cave.
+**Max Revive**: 6 passos ao sul e 7 passos a oeste da porta de Diglett’s Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Diglett’s Cave: Max Revive found, the text box open after pressing A](images/hidden-items/diglett-s-cave-max-revive-19.png)
+![Diglett’s Cave: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/diglett-s-cave-max-revive-19.png)
 
-*Source:* hidden-item event 8056, zone 106.
+*Fonte:* evento de item oculto 8056, zona 106.
 
-## Route 11
+## Rota 11
 
 **Revive**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 11: Revive found, the text box open after pressing A](images/hidden-items/route-11-revive-20.png)
+![Rota 11: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/route-11-revive-20.png)
 
-*Source:* hidden-item event 8104, zone 19.
+*Fonte:* evento de item oculto 8104, zona 19.
 
-## Route 10
+## Rota 10
 
-**Carbos**: 1 step north and 5 steps west of the door to Power Plant.
+**Carbos**: 1 passo ao norte e 5 passos a oeste da porta de Power Plant.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 10: Carbos found, the text box open after pressing A](images/hidden-items/route-10-carbos-21.png)
+![Rota 10: Carbos obtido, caixa de texto aberta após apertar A](images/hidden-items/route-10-carbos-21.png)
 
-*Source:* hidden-item event 8197, zone 18.
+*Fonte:* evento de item oculto 8197, zona 18.
 
-## Route 10 South
+## Rota 10 Sul
 
-**PP Up**: 11 steps south of the door to Rock Tunnel.
+**PP Up**: 11 passos ao sul da porta de Rock Tunnel.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 10 South: PP Up found, the text box open after pressing A](images/hidden-items/route-10-south-pp-up-22.png)
+![Rota 10 Sul: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/route-10-south-pp-up-22.png)
 
-*Source:* hidden-item event 8198, zone 388.
+*Fonte:* evento de item oculto 8198, zona 388.
 
 ## Rock Tunnel
 
-**Ultra Ball**: 3 steps north and 2 steps west of the door to Rock Tunnel.
+**Ultra Ball**: 3 passos ao norte e 2 passos a oeste da porta de Rock Tunnel.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Rock Tunnel: Ultra Ball found, the text box open after pressing A](images/hidden-items/rock-tunnel-ultra-ball-23.png)
+![Rock Tunnel: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/rock-tunnel-ultra-ball-23.png)
 
-*Source:* hidden-item event 8226, zone 342.
+*Fonte:* evento de item oculto 8226, zona 342.
 
 ## Rock Tunnel B1F
 
-**HP Up**: 17 steps east of the door to Alto Mare Waters.
+**HP Up**: 17 passos a leste da porta de Alto Mare Waters.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Rock Tunnel B1F: HP Up found, the text box open after pressing A](images/hidden-items/rock-tunnel-b1f-hp-up-24.png)
+![Rock Tunnel B1F: HP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/rock-tunnel-b1f-hp-up-24.png)
 
-*Source:* hidden-item event 8169, zone 452.
+*Fonte:* evento de item oculto 8169, zona 452.
 
-**Max Potion**: 16 steps south and 1 step east of the door to Alto Mare Waters.
+**Max Potion**: 16 passos ao sul e 1 passo a leste da porta de Alto Mare Waters.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Rock Tunnel B1F: Max Potion found, the text box open after pressing A](images/hidden-items/rock-tunnel-b1f-max-potion-25.png)
+![Rock Tunnel B1F: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/rock-tunnel-b1f-max-potion-25.png)
 
-*Source:* hidden-item event 8061, zone 452.
+*Fonte:* evento de item oculto 8061, zona 452.
 
 ## Celadon City
 
-**PP Up**: 11 steps south and 5 steps east of the door to Celadon Restaurant.
+**PP Up**: 11 passos ao sul e 5 passos a leste da porta do Restaurante de Celadon.
 
-**Missing screenshot.** The spot lies in a part of the map that doesn't draw (black screen), so it couldn't be reached or photographed.
+**Sem captura de tela.** O ponto fica em uma parte do mapa que não é desenhada (tela preta), então não foi possível alcançá-lo nem fotografá-lo.
 
-*Source:* hidden-item event 8122, zone 55.
+*Fonte:* evento de item oculto 8122, zona 55.
 
-## Route 17
+## Rota 17
 
 **Max Ether**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 17: Max Ether found, the text box open after pressing A](images/hidden-items/route-17-max-ether-26.png)
+![Rota 17: Max Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/route-17-max-ether-26.png)
 
-*Source:* hidden-item event 8109, zone 25.
+*Fonte:* evento de item oculto 8109, zona 25.
 
 **Max Elixir**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 17: Max Elixir found, the text box open after pressing A](images/hidden-items/route-17-max-elixir-27.png)
+![Rota 17: Max Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/route-17-max-elixir-27.png)
 
-*Source:* hidden-item event 8110, zone 25.
+*Fonte:* evento de item oculto 8110, zona 25.
 
 ## Fuchsia City
 
-**Nugget**: 6 steps south and 3 steps east of the door to Fuchsia Southwest house.
+**Nugget**: 6 passos ao sul e 3 passos a leste da porta da casa sudoeste de Fuchsia.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Fuchsia City: Nugget found, the text box open after pressing A](images/hidden-items/fuchsia-city-nugget-28.png)
+![Fuchsia City: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/fuchsia-city-nugget-28.png)
 
-*Source:* hidden-item event 8134, zone 56.
+*Fonte:* evento de item oculto 8134, zona 56.
 
 ## Resort Zone
 
-**Tiny Mushroom**: 3 steps north and 7 steps east of the door to Resort Zone Pokémon Center.
+**Tiny Mushroom**: 3 passos ao norte e 7 passos a leste da porta do Centro Pokémon da Resort Zone.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Resort Zone: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/resort-zone-tiny-mushroom-29.png)
+![Resort Zone: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/resort-zone-tiny-mushroom-29.png)
 
-*Source:* hidden-item event 8131, zone 174.
+*Fonte:* evento de item oculto 8131, zona 174.
 
-**Tiny Mushroom**: 2 steps north and 4 steps east of the door to Resort Zone Pokémon Center.
+**Tiny Mushroom**: 2 passos ao norte e 4 passos a leste da porta do Centro Pokémon da Resort Zone.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Resort Zone: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/resort-zone-tiny-mushroom-30.png)
+![Resort Zone: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/resort-zone-tiny-mushroom-30.png)
 
-*Source:* hidden-item event 8130, zone 174.
+*Fonte:* evento de item oculto 8130, zona 174.
 
-**Tiny Mushroom**: 3 steps south and 4 steps west of the door to Resort Zone Pokémon Center.
+**Tiny Mushroom**: 3 passos ao sul e 4 passos a oeste da porta do Centro Pokémon da Resort Zone.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Resort Zone: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/resort-zone-tiny-mushroom-31.png)
+![Resort Zone: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/resort-zone-tiny-mushroom-31.png)
 
-*Source:* hidden-item event 8041, zone 174.
+*Fonte:* evento de item oculto 8041, zona 174.
 
-## Route 12
+## Rota 12
 
-**Elixir**: 3 steps north and 7 steps east of the door to Route 11 gatehouse.
+**Elixir**: 3 passos ao norte e 7 passos a leste da porta do portão da Rota 11.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Route 12: Elixir found, the text box open after pressing A](images/hidden-items/route-12-elixir-32.png)
+![Rota 12: Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/route-12-elixir-32.png)
 
-*Source:* hidden-item event 8112, zone 20.
+*Fonte:* evento de item oculto 8112, zona 20.
 
-## Route 13
+## Rota 13
 
 **Calcium**
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Route 13: Calcium found, the text box open after pressing A](images/hidden-items/route-13-calcium-33.png)
+![Rota 13: Calcium obtido, caixa de texto aberta após apertar A](images/hidden-items/route-13-calcium-33.png)
 
-*Source:* hidden-item event 8111, zone 21.
+*Fonte:* evento de item oculto 8111, zona 21.
 
-## Route 19
+## Rota 19
 
-**Revive**: 3 steps south and 6 steps east of the door to Route 19 gatehouse.
+**Revive**: 3 passos ao sul e 6 passos a leste da porta do portão da Rota 19.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 19: Revive found, the text box open after pressing A](images/hidden-items/route-19-revive-34.png)
+![Rota 19: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/route-19-revive-34.png)
 
-*Source:* hidden-item event 8207, zone 91.
+*Fonte:* evento de item oculto 8207, zona 91.
 
-**Max Elixir**: 7 steps south and 5 steps east of the door to Route 19 gatehouse.
+**Max Elixir**: 7 passos ao sul e 5 passos a leste da porta do portão da Rota 19.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 19: Max Elixir found, the text box open after pressing A](images/hidden-items/route-19-max-elixir-35.png)
+![Rota 19: Max Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/route-19-max-elixir-35.png)
 
-*Source:* hidden-item event 8208, zone 91.
+*Fonte:* evento de item oculto 8208, zona 91.
 
-**Pearl**: 14 steps south and 3 steps east of the door to Route 19 gatehouse.
+**Pearl**: 14 passos ao sul e 3 passos a leste da porta do portão da Rota 19.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 19: Pearl found, the text box open after pressing A](images/hidden-items/route-19-pearl-36.png)
+![Rota 19: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/route-19-pearl-36.png)
 
-*Source:* hidden-item event 8178, zone 91.
+*Fonte:* evento de item oculto 8178, zona 91.
 
-**Pearl**: 15 steps south and 5 steps west of the door to Route 19 gatehouse.
+**Pearl**: 15 passos ao sul e 5 passos a oeste da porta do portão da Rota 19.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 19: Pearl found, the text box open after pressing A](images/hidden-items/route-19-pearl-37.png)
+![Rota 19: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/route-19-pearl-37.png)
 
-*Source:* hidden-item event 8179, zone 91.
+*Fonte:* evento de item oculto 8179, zona 91.
 
 **Big Pearl**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![Route 19: Big Pearl found, the text box open after pressing A](images/hidden-items/route-19-big-pearl-38.png)
+![Rota 19: Big Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/route-19-big-pearl-38.png)
 
-*Source:* hidden-item event 8180, zone 91; blocking NPC hide flag(s) 1211,1212.
+*Fonte:* evento de item oculto 8180, zona 91; flag(s) de ocultação do NPC bloqueador 1211,1212.
 
-## Route 20
+## Rota 20
 
-**Deep Sea Tooth**: 10 steps north and 6 steps west of the door to Seafoam Islands.
+**Deep Sea Tooth**: 10 passos ao norte e 6 passos a oeste da porta de Seafoam Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 20: Deep Sea Tooth found, the text box open after pressing A](images/hidden-items/route-20-deep-sea-tooth-39.png)
+![Rota 20: Deep Sea Tooth obtido, caixa de texto aberta após apertar A](images/hidden-items/route-20-deep-sea-tooth-39.png)
 
-*Source:* hidden-item event 8038, zone 92.
+*Fonte:* evento de item oculto 8038, zona 92.
 
-**Stardust**: 3 steps south and 19 steps west of the door to Seafoam Islands.
+**Stardust**: 3 passos ao sul e 19 passos a oeste da porta de Seafoam Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 20: Stardust found, the text box open after pressing A](images/hidden-items/route-20-stardust-40.png)
+![Rota 20: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-20-stardust-40.png)
 
-*Source:* hidden-item event 8174, zone 92.
+*Fonte:* evento de item oculto 8174, zona 92.
 
 ## Seafoam Islands
 
-**Escape Rope**: 1 step north and 4 steps east of the door to Seafoam Islands B1F.
+**Escape Rope**: 1 passo ao norte e 4 passos a leste da porta de Seafoam Islands B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Seafoam Islands: Escape Rope found, the text box open after pressing A](images/hidden-items/seafoam-islands-escape-rope-41.png)
+![Seafoam Islands: Escape Rope obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-escape-rope-41.png)
 
-*Source:* hidden-item event 8088, zone 146.
+*Fonte:* evento de item oculto 8088, zona 146.
 
 ## Seafoam Islands B1F
 
-**Ice Heal**: 3 steps north and 3 steps west of the door to Seafoam Islands B2F.
+**Ice Heal**: 3 passos ao norte e 3 passos a oeste da porta de Seafoam Islands B2F.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Seafoam Islands B1F: Ice Heal found, the text box open after pressing A](images/hidden-items/seafoam-islands-b1f-ice-heal-42.png)
+![Seafoam Islands B1F: Ice Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-b1f-ice-heal-42.png)
 
-*Source:* hidden-item event 8089, zone 453.
+*Fonte:* evento de item oculto 8089, zona 453.
 
 ## Seafoam Islands B2F
 
-**Pearl**: 17 steps north of the door to Seafoam Islands B3F.
+**Pearl**: 17 passos ao norte da porta de Seafoam Islands B3F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Seafoam Islands B2F: Pearl found, the text box open after pressing A](images/hidden-items/seafoam-islands-b2f-pearl-43.png)
+![Seafoam Islands B2F: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-b2f-pearl-43.png)
 
-*Source:* hidden-item event 8090, zone 454.
+*Fonte:* evento de item oculto 8090, zona 454.
 
-**Pearl**: 5 steps north of the door to Seafoam Islands B3F.
+**Pearl**: 5 passos ao norte da porta de Seafoam Islands B3F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Seafoam Islands B2F: Pearl found, the text box open after pressing A](images/hidden-items/seafoam-islands-b2f-pearl-44.png)
+![Seafoam Islands B2F: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-b2f-pearl-44.png)
 
-*Source:* hidden-item event 8091, zone 454.
+*Fonte:* evento de item oculto 8091, zona 454.
 
 ## Seafoam Islands B3F
 
-**Max Revive**: 4 steps south and 1 step east of the door to Seafoam Islands B4F.
+**Max Revive**: 4 passos ao sul e 1 passo a leste da porta de Seafoam Islands B4F.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Seafoam Islands B3F: Max Revive found, the text box open after pressing A](images/hidden-items/seafoam-islands-b3f-max-revive-45.png)
+![Seafoam Islands B3F: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-b3f-max-revive-45.png)
 
-*Source:* hidden-item event 8092, zone 455.
+*Fonte:* evento de item oculto 8092, zona 455.
 
 ## Seafoam Islands B4F
 
-**Zinc**: 4 steps west of the door to Seafoam Islands, inner room.
+**Zinc**: 4 passos a oeste da porta de Seafoam Islands, sala interna.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Seafoam Islands B4F: Zinc found, the text box open after pressing A](images/hidden-items/seafoam-islands-b4f-zinc-46.png)
+![Seafoam Islands B4F: Zinc obtido, caixa de texto aberta após apertar A](images/hidden-items/seafoam-islands-b4f-zinc-46.png)
 
-*Source:* hidden-item event 8223, zone 456.
+*Fonte:* evento de item oculto 8223, zona 456.
 
-## Route 21
-
-**Stardust**
-
-Stand on the tile just south of the spot, facing north, and press A.
-
-![Route 21: Stardust found, the text box open after pressing A](images/hidden-items/route-21-stardust-47.png)
-
-*Source:* hidden-item event 8175, zone 93.
+## Rota 21
 
 **Stardust**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 21: Stardust found, the text box open after pressing A](images/hidden-items/route-21-stardust-48.png)
+![Rota 21: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-21-stardust-47.png)
 
-*Source:* hidden-item event 8176, zone 93.
+*Fonte:* evento de item oculto 8175, zona 93.
 
 **Stardust**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 21: Stardust found, the text box open after pressing A](images/hidden-items/route-21-stardust-49.png)
+![Rota 21: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-21-stardust-48.png)
 
-*Source:* hidden-item event 8177, zone 93.
+*Fonte:* evento de item oculto 8176, zona 93.
+
+**Stardust**
+
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
+
+![Rota 21: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-21-stardust-49.png)
+
+*Fonte:* evento de item oculto 8177, zona 93.
 
 **Rare Candy**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 21: Rare Candy found, the text box open after pressing A](images/hidden-items/route-21-rare-candy-50.png)
+![Rota 21: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/route-21-rare-candy-50.png)
 
-*Source:* hidden-item event 8114, zone 93.
+*Fonte:* evento de item oculto 8114, zona 93.
 
 ## Cinnabar Island
 
-**Iron**: 9 steps east of the door to Cinnabar Island, north house.
+**Iron**: 9 passos a leste da porta de Cinnabar Island, casa norte.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Cinnabar Island: Iron found, the text box open after pressing A](images/hidden-items/cinnabar-island-iron-51.png)
+![Cinnabar Island: Iron obtido, caixa de texto aberta após apertar A](images/hidden-items/cinnabar-island-iron-51.png)
 
-*Source:* hidden-item event 8166, zone 57.
+*Fonte:* evento de item oculto 8166, zona 57.
 
-**Rare Candy**: 1 step north and 3 steps east of the door to Cinnabar Island, central building.
+**Rare Candy**: 1 passo ao norte e 3 passos a leste da porta de Cinnabar Island, prédio central.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Cinnabar Island: Rare Candy found, the text box open after pressing A](images/hidden-items/cinnabar-island-rare-candy-52.png)
+![Cinnabar Island: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/cinnabar-island-rare-candy-52.png)
 
-*Source:* hidden-item event 8114, zone 57.
+*Fonte:* evento de item oculto 8114, zona 57.
 
-**Star Piece**: 2 steps south and 1 step west of the door to Cinnabar Island Pokémon Center.
+**Star Piece**: 2 passos ao sul e 1 passo a oeste da porta do Centro Pokémon de Cinnabar Island.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cinnabar Island: Star Piece found, the text box open after pressing A](images/hidden-items/cinnabar-island-star-piece-53.png)
+![Cinnabar Island: Star Piece obtido, caixa de texto aberta após apertar A](images/hidden-items/cinnabar-island-star-piece-53.png)
 
-*Source:* hidden-item event 8167, zone 57.
+*Fonte:* evento de item oculto 8167, zona 57.
 
 ## Victory Road
 
-**Full Heal**: 3 steps east of the door to Victory Road 2F.
+**Full Heal**: 3 passos a leste da porta de Victory Road 2F.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Victory Road: Full Heal found, the text box open after pressing A](images/hidden-items/victory-road-full-heal-54.png)
+![Victory Road: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-full-heal-54.png)
 
-*Source:* hidden-item event 8080, zone 124.
+*Fonte:* evento de item oculto 8080, zona 124.
 
 **Max Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Victory Road: Max Potion found, the text box open after pressing A](images/hidden-items/victory-road-max-potion-55.png)
+![Victory Road: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-max-potion-55.png)
 
-*Source:* hidden-item event 8079, zone 124.
+*Fonte:* evento de item oculto 8079, zona 124.
 
 ## Victory Road 2F
 
-**Max Revive**: 4 steps north and 8 steps east of the door to Victory Road.
+**Max Revive**: 4 passos ao norte e 8 passos a leste da porta de Victory Road.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Victory Road 2F: Max Revive found, the text box open after pressing A](images/hidden-items/victory-road-2f-max-revive-56.png)
+![Victory Road 2F: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-2f-max-revive-56.png)
 
-*Source:* hidden-item event 8185, zone 178.
+*Fonte:* evento de item oculto 8185, zona 178.
 
-**PP Up**: 6 steps north and 1 step east of the door to Victory Road 3F.
+**PP Up**: 6 passos ao norte e 1 passo a leste da porta de Victory Road 3F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Victory Road 2F: PP Up found, the text box open after pressing A](images/hidden-items/victory-road-2f-pp-up-57.png)
+![Victory Road 2F: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-2f-pp-up-57.png)
 
-*Source:* hidden-item event 8186, zone 178.
+*Fonte:* evento de item oculto 8186, zona 178.
 
-**Ultra Ball**: 3 steps south and 6 steps east of the door to Victory Road 3F.
+**Ultra Ball**: 3 passos ao sul e 6 passos a leste da porta de Victory Road 3F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Victory Road 2F: Ultra Ball found, the text box open after pressing A](images/hidden-items/victory-road-2f-ultra-ball-58.png)
+![Victory Road 2F: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-2f-ultra-ball-58.png)
 
-*Source:* hidden-item event 8189, zone 178.
+*Fonte:* evento de item oculto 8189, zona 178.
 
 ## Victory Road 3F
 
-**Hyper Potion**: 4 steps south and 5 steps east of the door to Indigo Plateau (Indigo Conference: finalists' arrival).
+**Hyper Potion**: 4 passos ao sul e 5 passos a leste da porta de Indigo Plateau (Conferência de Indigo: chegada dos finalistas).
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Victory Road 3F: Hyper Potion found, the text box open after pressing A](images/hidden-items/victory-road-3f-hyper-potion-59.png)
+![Victory Road 3F: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-3f-hyper-potion-59.png)
 
-*Source:* hidden-item event 8139, zone 179.
+*Fonte:* evento de item oculto 8139, zona 179.
 
-**Hyper Potion**: 1 step south and 10 steps east of the door to Victory Road 2F.
+**Hyper Potion**: 1 passo ao sul e 10 passos a leste da porta de Victory Road 2F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Victory Road 3F: Hyper Potion found, the text box open after pressing A](images/hidden-items/victory-road-3f-hyper-potion-60.png)
+![Victory Road 3F: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/victory-road-3f-hyper-potion-60.png)
 
-*Source:* hidden-item event 8187, zone 179.
+*Fonte:* evento de item oculto 8187, zona 179.
 
 ## Indigo Plateau
 
-**Rare Candy**: 3 steps south and 8 steps east of the door to Pokémon League Entrance.
+**Rare Candy**: 3 passos ao sul e 8 passos a leste da porta da Entrada da Liga Pokémon.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-This is the same spot that Indigo Plateau (Indigo Conference stage two) also lists.
+Este é o mesmo ponto que Indigo Plateau (2ª fase da Conferência de Indigo) também lista.
 
-![Indigo Plateau: Rare Candy found, the text box open after pressing A](images/hidden-items/indigo-plateau-rare-candy-61.png)
+![Indigo Plateau: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/indigo-plateau-rare-candy-61.png)
 
-*Source:* hidden-item event 8190, zone 58.
+*Fonte:* evento de item oculto 8190, zona 58.
 
-## Indigo Plateau (Indigo Conference stage one)
+## Indigo Plateau (1ª fase da Conferência de Indigo)
 
 **Rare Candy**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Indigo Plateau (Indigo Conference stage one): Rare Candy found, the text box open after pressing A](images/hidden-items/indigo-plateau-indigo-conference-stage-one-rare-candy-62.png)
+![Indigo Plateau (1ª fase da Conferência de Indigo): Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/indigo-plateau-indigo-conference-stage-one-rare-candy-62.png)
 
-*Source:* hidden-item event 8190, zone 195.
+*Fonte:* evento de item oculto 8190, zona 195.
 
-## Route 26
+## Rota 26
 
 **Tiny Mushroom**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 26: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/route-26-tiny-mushroom-63.png)
+![Rota 26: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/route-26-tiny-mushroom-63.png)
 
-*Source:* hidden-item event 8184, zone 30.
+*Fonte:* evento de item oculto 8184, zona 30.
 
 **Nugget**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-This is the same spot that Route 27 also lists.
+Este é o mesmo ponto que Rota 27 também lista.
 
-![Route 26: Nugget found, the text box open after pressing A](images/hidden-items/route-26-nugget-64.png)
+![Rota 26: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/route-26-nugget-64.png)
 
-*Source:* hidden-item event 8183, zone 30.
+*Fonte:* evento de item oculto 8183, zona 30.
 
-## Route 27
+## Rota 27
 
 **Revive**
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Route 27: Revive found, the text box open after pressing A](images/hidden-items/route-27-revive-65.png)
+![Rota 27: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/route-27-revive-65.png)
 
-*Source:* hidden-item event 8181, zone 31.
+*Fonte:* evento de item oculto 8181, zona 31.
 
 **Big Mushroom**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 27: Big Mushroom found, the text box open after pressing A](images/hidden-items/route-27-big-mushroom-66.png)
+![Rota 27: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/route-27-big-mushroom-66.png)
 
-*Source:* hidden-item event 8182, zone 31.
+*Fonte:* evento de item oculto 8182, zona 31.
 
-## Route 28
+## Rota 28
 
-**Rare Candy**: 4 steps north and 13 steps west of the door to Route 26 gatehouse.
+**Rare Candy**: 4 passos ao norte e 13 passos a oeste da porta do portão da Rota 26.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Route 28: Rare Candy found, the text box open after pressing A](images/hidden-items/route-28-rare-candy-67.png)
+![Rota 28: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/route-28-rare-candy-67.png)
 
-*Source:* hidden-item event 8115, zone 32.
+*Fonte:* evento de item oculto 8115, zona 32.
 
-**Full Restore**: 24 steps west of the door to Route 28 House.
+**Full Restore**: 24 passos a oeste da porta da Casa da Rota 28.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 28: Full Restore found, the text box open after pressing A](images/hidden-items/route-28-full-restore-68.png)
+![Rota 28: Full Restore obtido, caixa de texto aberta após apertar A](images/hidden-items/route-28-full-restore-68.png)
 
-*Source:* hidden-item event 8116, zone 32.
+*Fonte:* evento de item oculto 8116, zona 32.
 
-## Mt. Silver, hot-spring mountainside
+## Mt. Silver, encosta das águas termais
 
-**Max Ether**: 1 step west of the door to Mt. Silver Cave 2F.
+**Max Ether**: 1 passo a oeste da porta de Mt. Silver Cave 2F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Mt. Silver, hot-spring mountainside: Max Ether found, the text box open after pressing A](images/hidden-items/mt-silver-hot-spring-mountainside-max-ether-69.png)
+![Mt. Silver, encosta das águas termais: Max Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-hot-spring-mountainside-max-ether-69.png)
 
-*Source:* hidden-item event 8204, zone 65.
+*Fonte:* evento de item oculto 8204, zona 65.
 
-**Hyper Potion**: 1 step south and 6 steps east of the door to Mt. Silver Cave 3F.
+**Hyper Potion**: 1 passo ao sul e 6 passos a leste da porta de Mt. Silver Cave 3F.
 
-**Missing screenshot.** The spot is inside solid rock with no tile next to it to stand on.
+**Sem captura de tela.** O ponto fica dentro de uma rocha sólida, sem nenhum bloco ao lado para ficar em pé.
 
-*Source:* hidden-item event 8205, zone 65.
+*Fonte:* evento de item oculto 8205, zona 65.
 
-**Rare Candy**: 2 steps north and 11 steps west of the door to Mt. Silver Cave 2F.
+**Rare Candy**: 2 passos ao norte e 11 passos a oeste da porta de Mt. Silver Cave 2F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver, hot-spring mountainside: Rare Candy found, the text box open after pressing A](images/hidden-items/mt-silver-hot-spring-mountainside-rare-candy-70.png)
+![Mt. Silver, encosta das águas termais: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-hot-spring-mountainside-rare-candy-70.png)
 
-*Source:* hidden-item event 8165, zone 65.
+*Fonte:* evento de item oculto 8165, zona 65.
 
 ## Mt. Silver
 
-**Big Mushroom**: 2 steps north and 5 steps east of the door to Mt. Silver Pokémon Center.
+**Big Mushroom**: 2 passos ao norte e 5 passos a leste da porta do Centro Pokémon de Mt. Silver.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver: Big Mushroom found, the text box open after pressing A](images/hidden-items/mt-silver-big-mushroom-71.png)
+![Mt. Silver: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-big-mushroom-71.png)
 
-*Source:* hidden-item event 8213, zone 90.
+*Fonte:* evento de item oculto 8213, zona 90.
 
 ## Mt. Silver Cave
 
-**Revive**: 7 steps north and 10 steps west of the door to Mt. Silver Cave Lower Mountainside.
+**Revive**: 7 passos ao norte e 10 passos a oeste da porta de Mt. Silver Cave (encosta inferior).
 
-**Missing screenshot.** Facing the spot from every side did nothing, so no pickup message could be captured.
+**Sem captura de tela.** Olhar para o ponto de todos os lados não fez nada, então não foi possível capturar nenhuma mensagem de coleta.
 
-*Source:* hidden-item event 8201, zone 122.
+*Fonte:* evento de item oculto 8201, zona 122.
 
 **Ultra Ball**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave: Ultra Ball found, the text box open after pressing A](images/hidden-items/mt-silver-cave-ultra-ball-72.png)
+![Mt. Silver Cave: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-ultra-ball-72.png)
 
-*Source:* hidden-item event 8077, zone 122.
+*Fonte:* evento de item oculto 8077, zona 122.
 
-**Dire Hit**: 1 step north and 6 steps west of the door to Mt. Silver Cave Lower Mountainside.
+**Dire Hit**: 1 passo ao norte e 6 passos a oeste da porta de Mt. Silver Cave (encosta inferior).
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave: Dire Hit found, the text box open after pressing A](images/hidden-items/mt-silver-cave-dire-hit-73.png)
+![Mt. Silver Cave: Dire Hit obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-dire-hit-73.png)
 
-*Source:* hidden-item event 8076, zone 122.
+*Fonte:* evento de item oculto 8076, zona 122.
 
-## Mt. Silver Cave Upper Mountainside
+## Mt. Silver Cave (encosta superior)
 
-**Max Ether**: 1 step west of the door to Mt. Silver Cave 2F.
+**Max Ether**: 1 passo a oeste da porta de Mt. Silver Cave 2F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Mt. Silver Cave Upper Mountainside: Max Ether found, the text box open after pressing A](images/hidden-items/mt-silver-cave-upper-mountainside-max-ether-74.png)
+![Mt. Silver Cave (encosta superior): Max Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-upper-mountainside-max-ether-74.png)
 
-*Source:* hidden-item event 8204, zone 459.
+*Fonte:* evento de item oculto 8204, zona 459.
 
-**Hyper Potion**: 1 step south and 6 steps east of the door to Mt. Silver Cave 3F.
+**Hyper Potion**: 1 passo ao sul e 6 passos a leste da porta de Mt. Silver Cave 3F.
 
-**Missing screenshot.** The spot is inside solid rock with no tile next to it to stand on.
+**Sem captura de tela.** O ponto fica dentro de uma rocha sólida, sem nenhum bloco ao lado para ficar em pé.
 
-*Source:* hidden-item event 8205, zone 459.
+*Fonte:* evento de item oculto 8205, zona 459.
 
-**Rare Candy**: 2 steps north and 11 steps west of the door to Mt. Silver Cave 2F.
+**Rare Candy**: 2 passos ao norte e 11 passos a oeste da porta de Mt. Silver Cave 2F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave Upper Mountainside: Rare Candy found, the text box open after pressing A](images/hidden-items/mt-silver-cave-upper-mountainside-rare-candy-75.png)
+![Mt. Silver Cave (encosta superior): Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-upper-mountainside-rare-candy-75.png)
 
-*Source:* hidden-item event 8165, zone 459.
+*Fonte:* evento de item oculto 8165, zona 459.
 
 ## Mt. Silver Cave 2F
 
-**Iron**: 6 steps north of the door to Mt. Silver, hot-spring mountainside.
+**Iron**: 6 passos ao norte da porta de Mt. Silver, encosta das águas termais.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave 2F: Iron found, the text box open after pressing A](images/hidden-items/mt-silver-cave-2f-iron-76.png)
+![Mt. Silver Cave 2F: Iron obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-2f-iron-76.png)
 
-*Source:* hidden-item event 8222, zone 463.
+*Fonte:* evento de item oculto 8222, zona 463.
 
-**Max Potion**: 3 steps north and 18 steps west of the door to Mt. Silver Cave.
+**Max Potion**: 3 passos ao norte e 18 passos a oeste da porta de Mt. Silver Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave 2F: Max Potion found, the text box open after pressing A](images/hidden-items/mt-silver-cave-2f-max-potion-77.png)
+![Mt. Silver Cave 2F: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-2f-max-potion-77.png)
 
-*Source:* hidden-item event 8078, zone 463.
+*Fonte:* evento de item oculto 8078, zona 463.
 
 ## Mt. Silver Cave 3F
 
-**Max Revive**: 1 step south and 3 steps east of the door to Mt. Silver Cave Summit.
+**Max Revive**: 1 passo ao sul e 3 passos a leste da porta do Cume de Mt. Silver Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Silver Cave 3F: Max Revive found, the text box open after pressing A](images/hidden-items/mt-silver-cave-3f-max-revive-78.png)
+![Mt. Silver Cave 3F: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-silver-cave-3f-max-revive-78.png)
 
-*Source:* hidden-item event 8206, zone 464.
+*Fonte:* evento de item oculto 8206, zona 464.
 
 ## Cerulean Cave
 
-**Revive**: 5 steps south and 10 steps west of the door to Cerulean Cave 2F.
+**Revive**: 5 passos ao sul e 10 passos a oeste da porta de Cerulean Cave 2F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Cerulean Cave: Revive found, the text box open after pressing A](images/hidden-items/cerulean-cave-revive-79.png)
+![Cerulean Cave: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-revive-79.png)
 
-*Source:* hidden-item event 8095, zone 145.
+*Fonte:* evento de item oculto 8095, zona 145.
 
-**Hyper Potion**: 13 steps south and 3 steps west of the door to Cerulean Cave 2F.
+**Hyper Potion**: 13 passos ao sul e 3 passos a oeste da porta de Cerulean Cave 2F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Cerulean Cave: Hyper Potion found, the text box open after pressing A](images/hidden-items/cerulean-cave-hyper-potion-80.png)
+![Cerulean Cave: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-hyper-potion-80.png)
 
-*Source:* hidden-item event 8093, zone 145.
+*Fonte:* evento de item oculto 8093, zona 145.
 
-**Rare Candy**: 2 steps south and 11 steps east of the door to Cerulean City.
+**Rare Candy**: 2 passos ao sul e 11 passos a leste da porta de Cerulean City.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Cerulean Cave: Rare Candy found, the text box open after pressing A](images/hidden-items/cerulean-cave-rare-candy-81.png)
+![Cerulean Cave: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-rare-candy-81.png)
 
-*Source:* hidden-item event 8094, zone 145.
+*Fonte:* evento de item oculto 8094, zona 145.
 
 ## Cerulean Cave 2F
 
-**Ultra Ball**: 4 steps north and 2 steps west of the door to Cerulean Cave.
+**Ultra Ball**: 4 passos ao norte e 2 passos a oeste da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave 2F: Ultra Ball found, the text box open after pressing A](images/hidden-items/cerulean-cave-2f-ultra-ball-82.png)
+![Cerulean Cave 2F: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-2f-ultra-ball-82.png)
 
-*Source:* hidden-item event 8096, zone 450.
+*Fonte:* evento de item oculto 8096, zona 450.
 
-**Full Heal**: 11 steps south of the door to Cerulean Cave.
+**Full Heal**: 11 passos ao sul da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave 2F: Full Heal found, the text box open after pressing A](images/hidden-items/cerulean-cave-2f-full-heal-83.png)
+![Cerulean Cave 2F: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-2f-full-heal-83.png)
 
-*Source:* hidden-item event 8120, zone 450.
+*Fonte:* evento de item oculto 8120, zona 450.
 
-**Zinc**: 3 steps south and 7 steps east of the door to Cerulean Cave.
+**Zinc**: 3 passos ao sul e 7 passos a leste da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave 2F: Zinc found, the text box open after pressing A](images/hidden-items/cerulean-cave-2f-zinc-84.png)
+![Cerulean Cave 2F: Zinc obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-2f-zinc-84.png)
 
-*Source:* hidden-item event 8119, zone 450.
+*Fonte:* evento de item oculto 8119, zona 450.
 
-**Big Pearl**: 12 steps south and 1 step west of the door to Cerulean Cave.
+**Big Pearl**: 12 passos ao sul e 1 passo a oeste da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave 2F: Big Pearl found, the text box open after pressing A](images/hidden-items/cerulean-cave-2f-big-pearl-85.png)
+![Cerulean Cave 2F: Big Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-2f-big-pearl-85.png)
 
-*Source:* hidden-item event 8118, zone 450.
+*Fonte:* evento de item oculto 8118, zona 450.
 
 ## Cerulean Cave B1F
 
-**Nugget**: 5 steps south and 11 steps west of the door to Cerulean Cave, inner room.
+**Nugget**: 5 passos ao sul e 11 passos a oeste da porta de Cerulean Cave, sala interna.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave B1F: Nugget found, the text box open after pressing A](images/hidden-items/cerulean-cave-b1f-nugget-86.png)
+![Cerulean Cave B1F: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-b1f-nugget-86.png)
 
-*Source:* hidden-item event 8124, zone 451.
+*Fonte:* evento de item oculto 8124, zona 451.
 
-**Max Revive**: 4 steps north and 7 steps east of the door to Cerulean Cave.
+**Max Revive**: 4 passos ao norte e 7 passos a leste da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave B1F: Max Revive found, the text box open after pressing A](images/hidden-items/cerulean-cave-b1f-max-revive-87.png)
+![Cerulean Cave B1F: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-b1f-max-revive-87.png)
 
-*Source:* hidden-item event 8121, zone 451.
+*Fonte:* evento de item oculto 8121, zona 451.
 
-**Ultra Ball**: 2 steps south and 19 steps east of the door to Cerulean Cave.
+**Ultra Ball**: 2 passos ao sul e 19 passos a leste da porta de Cerulean Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cerulean Cave B1F: Ultra Ball found, the text box open after pressing A](images/hidden-items/cerulean-cave-b1f-ultra-ball-88.png)
+![Cerulean Cave B1F: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/cerulean-cave-b1f-ultra-ball-88.png)
 
-*Source:* hidden-item event 8123, zone 451.
+*Fonte:* evento de item oculto 8123, zona 451.
 
 ## New Bark Town
 
-**Potion**: 2 steps north and 2 steps west of the door to New Bark Elm's Lab 1F.
+**Potion**: 2 passos ao norte e 2 passos a oeste da porta do Laboratório do Prof. Elm em New Bark 1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![New Bark Town: Potion found, the text box open after pressing A](images/hidden-items/new-bark-town-potion-89.png)
+![New Bark Town: Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/new-bark-town-potion-89.png)
 
-*Source:* hidden-item event 8000, zone 60; blocking NPC hide flag(s) 400.
+*Fonte:* evento de item oculto 8000, zona 60; flag(s) de ocultação do NPC bloqueador 400.
 
-## Route 29
+## Rota 29
 
 **Nugget**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-This is the same spot that Cherrygrove City, Route 30 also lists.
+Este é o mesmo ponto que Cherrygrove City, Rota 30 também lista.
 
-![Route 29: Nugget found, the text box open after pressing A](images/hidden-items/route-29-nugget-90.png)
+![Rota 29: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/route-29-nugget-90.png)
 
-*Source:* hidden-item event 8001, zone 33.
+*Fonte:* evento de item oculto 8001, zona 33.
 
 ## Cherrygrove City
 
 **Nugget**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cherrygrove City: Nugget found, the text box open after pressing A](images/hidden-items/cherrygrove-city-nugget-91.png)
+![Cherrygrove City: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/cherrygrove-city-nugget-91.png)
 
-*Source:* hidden-item event 8225, zone 67.
+*Fonte:* evento de item oculto 8225, zona 67.
 
-## Route 30
+## Rota 30
 
 **Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 30: Potion found, the text box open after pressing A](images/hidden-items/route-30-potion-92.png)
+![Rota 30: Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/route-30-potion-92.png)
 
-*Source:* hidden-item event 8002, zone 34.
+*Fonte:* evento de item oculto 8002, zona 34.
 
 ## Dark Cave
 
-**Max Revive**: 2 steps south and 1 step west of the door to Dark Cave.
+**Max Revive**: 2 passos ao sul e 1 passo a oeste da porta de Dark Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dark Cave: Max Revive found, the text box open after pressing A](images/hidden-items/dark-cave-max-revive-93.png)
+![Dark Cave: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/dark-cave-max-revive-93.png)
 
-*Source:* hidden-item event 8016, zone 123.
+*Fonte:* evento de item oculto 8016, zona 123.
 
-**Elixir**: 12 steps south and 12 steps west of the door to Route 45.
+**Elixir**: 12 passos ao sul e 12 passos a oeste da porta de Rota 45.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Dark Cave: Elixir found, the text box open after pressing A](images/hidden-items/dark-cave-elixir-94.png)
+![Dark Cave: Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/dark-cave-elixir-94.png)
 
-*Source:* hidden-item event 8018, zone 123.
+*Fonte:* evento de item oculto 8018, zona 123.
 
-**Hyper Potion**: 5 steps north and 3 steps east of the door to Dark Cave.
+**Hyper Potion**: 5 passos ao norte e 3 passos a leste da porta de Dark Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dark Cave: Hyper Potion found, the text box open after pressing A](images/hidden-items/dark-cave-hyper-potion-95.png)
+![Dark Cave: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/dark-cave-hyper-potion-95.png)
 
-*Source:* hidden-item event 8017, zone 123.
+*Fonte:* evento de item oculto 8017, zona 123.
 
-## Dark Cave Route 31 Side
+## Dark Cave (lado da Rota 31)
 
-**Poké Ball**: 7 steps south and 14 steps west of the door to Dark Cave.
+**Poké Ball**: 7 passos ao sul e 14 passos a oeste da porta de Dark Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dark Cave Route 31 Side: Poké Ball found, the text box open after pressing A](images/hidden-items/dark-cave-route-31-side-pok-ball-96.png)
+![Dark Cave (lado da Rota 31): Poké Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/dark-cave-route-31-side-pok-ball-96.png)
 
-*Source:* hidden-item event 8014, zone 176.
+*Fonte:* evento de item oculto 8014, zona 176.
 
 **Max Ether**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dark Cave Route 31 Side: Max Ether found, the text box open after pressing A](images/hidden-items/dark-cave-route-31-side-max-ether-97.png)
+![Dark Cave (lado da Rota 31): Max Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/dark-cave-route-31-side-max-ether-97.png)
 
-*Source:* hidden-item event 8015, zone 176.
+*Fonte:* evento de item oculto 8015, zona 176.
 
 ## Violet City
 
-**Poké Ball**: 16 steps north and 2 steps east of the door to Violet Gym.
+**Poké Ball**: 16 passos ao norte e 2 passos a leste da porta do Ginásio de Violet.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Violet City: Poké Ball found, the text box open after pressing A](images/hidden-items/violet-city-pok-ball-98.png)
+![Violet City: Poké Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/violet-city-pok-ball-98.png)
 
-*Source:* hidden-item event 8108, zone 73.
+*Fonte:* evento de item oculto 8108, zona 73.
 
-**Hyper Potion**: 3 steps north and 10 steps east of the door to Violet City, east house.
+**Hyper Potion**: 3 passos ao norte e 10 passos a leste da porta de Violet City, casa leste.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![Violet City: Hyper Potion found, the text box open after pressing A](images/hidden-items/violet-city-hyper-potion-99.png)
+![Violet City: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/violet-city-hyper-potion-99.png)
 
-*Source:* hidden-item event 8003, zone 73; blocking NPC hide flag(s) 1824.
+*Fonte:* evento de item oculto 8003, zona 73; flag(s) de ocultação do NPC bloqueador 1824.
 
-## Route 32
+## Rota 32
 
-**Super Potion**: 15 steps south and 5 steps east of the door to Route 32 gatehouse.
+**Super Potion**: 15 passos ao sul e 5 passos a leste da porta do portão da Rota 32.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 32: Super Potion found, the text box open after pressing A](images/hidden-items/route-32-super-potion-100.png)
+![Rota 32: Super Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/route-32-super-potion-100.png)
 
-*Source:* hidden-item event 8097, zone 36.
+*Fonte:* evento de item oculto 8097, zona 36.
 
 **Heart Scale**
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Route 32: Heart Scale found, the text box open after pressing A](images/hidden-items/route-32-heart-scale-101.png)
+![Rota 32: Heart Scale obtido, caixa de texto aberta após apertar A](images/hidden-items/route-32-heart-scale-101.png)
 
-*Source:* hidden-item event 8004, zone 36.
+*Fonte:* evento de item oculto 8004, zona 36.
 
-**Great Ball**: 2 steps south and 2 steps west of the door to Union Cave.
+**Great Ball**: 2 passos ao sul e 2 passos a oeste da porta de Union Cave.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Route 32: Great Ball found, the text box open after pressing A](images/hidden-items/route-32-great-ball-102.png)
+![Rota 32: Great Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/route-32-great-ball-102.png)
 
-*Source:* hidden-item event 8005, zone 36.
+*Fonte:* evento de item oculto 8005, zona 36.
 
 ## Ruins of Alph
 
-**Rare Candy**: 2 steps south and 8 steps west of the door to Route 36, Violet City gatehouse.
+**Rare Candy**: 2 passos ao sul e 8 passos a oeste da porta de Rota 36, portão de Violet City.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ruins of Alph: Rare Candy found, the text box open after pressing A](images/hidden-items/ruins-of-alph-rare-candy-103.png)
+![Ruins of Alph: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/ruins-of-alph-rare-candy-103.png)
 
-*Source:* hidden-item event 8149, zone 113.
+*Fonte:* evento de item oculto 8149, zona 113.
 
-**Tiny Mushroom**: 11 steps north and 1 step west of the door to Ruins of Alph Northwest Entrance First room.
+**Tiny Mushroom**: 11 passos ao norte e 1 passo a oeste da porta de Ruins of Alph, Entrada Noroeste (primeira sala).
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ruins of Alph: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/ruins-of-alph-tiny-mushroom-104.png)
+![Ruins of Alph: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/ruins-of-alph-tiny-mushroom-104.png)
 
-*Source:* hidden-item event 8148, zone 113.
+*Fonte:* evento de item oculto 8148, zona 113.
 
-**Great Ball**: 2 steps south and 5 steps west of the door to Route 32 gatehouse.
+**Great Ball**: 2 passos ao sul e 5 passos a oeste da porta do portão da Rota 32.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ruins of Alph: Great Ball found, the text box open after pressing A](images/hidden-items/ruins-of-alph-great-ball-105.png)
+![Ruins of Alph: Great Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/ruins-of-alph-great-ball-105.png)
 
-*Source:* hidden-item event 8146, zone 113.
+*Fonte:* evento de item oculto 8146, zona 113.
 
-**Nugget**: 2 steps south and 2 steps west of the door to Ruins of Alph Southwest Entrance First room.
+**Nugget**: 2 passos ao sul e 2 passos a oeste da porta de Ruins of Alph, Entrada Sudoeste (primeira sala).
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ruins of Alph: Nugget found, the text box open after pressing A](images/hidden-items/ruins-of-alph-nugget-106.png)
+![Ruins of Alph: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/ruins-of-alph-nugget-106.png)
 
-*Source:* hidden-item event 8150, zone 113.
+*Fonte:* evento de item oculto 8150, zona 113.
 
-**Big Mushroom**: 6 steps south and 1 step west of the door to Union Cave.
+**Big Mushroom**: 6 passos ao sul e 1 passo a oeste da porta de Union Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ruins of Alph: Big Mushroom found, the text box open after pressing A](images/hidden-items/ruins-of-alph-big-mushroom-107.png)
+![Ruins of Alph: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/ruins-of-alph-big-mushroom-107.png)
 
-*Source:* hidden-item event 8147, zone 113.
+*Fonte:* evento de item oculto 8147, zona 113.
 
 ## Union Cave
 
-**Big Pearl**: 8 steps south of the door to Union Cave B1F.
+**Big Pearl**: 8 passos ao sul da porta de Union Cave B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Union Cave: Big Pearl found, the text box open after pressing A](images/hidden-items/union-cave-big-pearl-108.png)
+![Union Cave: Big Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/union-cave-big-pearl-108.png)
 
-*Source:* hidden-item event 8154, zone 99.
+*Fonte:* evento de item oculto 8154, zona 99.
 
 **Paralyze Heal**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Union Cave: Paralyze Heal found, the text box open after pressing A](images/hidden-items/union-cave-paralyze-heal-109.png)
+![Union Cave: Paralyze Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/union-cave-paralyze-heal-109.png)
 
-*Source:* hidden-item event 8152, zone 99.
+*Fonte:* evento de item oculto 8152, zona 99.
 
-**Great Ball**: 5 steps west of the door to Route 33.
+**Great Ball**: 5 passos a oeste da porta de Rota 33.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Union Cave: Great Ball found, the text box open after pressing A](images/hidden-items/union-cave-great-ball-110.png)
+![Union Cave: Great Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/union-cave-great-ball-110.png)
 
-*Source:* hidden-item event 8151, zone 99.
+*Fonte:* evento de item oculto 8151, zona 99.
 
 ## Union Cave B1F
 
-**Revive**: 3 steps south and 22 steps east of the door to Union Cave B1F.
+**Revive**: 3 passos ao sul e 22 passos a leste da porta de Union Cave B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Union Cave B1F: Revive found, the text box open after pressing A](images/hidden-items/union-cave-b1f-revive-111.png)
+![Union Cave B1F: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/union-cave-b1f-revive-111.png)
 
-*Source:* hidden-item event 8155, zone 153.
+*Fonte:* evento de item oculto 8155, zona 153.
 
-**X Speed**: 9 steps west of the door to Union Cave.
+**X Speed**: 9 passos a oeste da porta de Union Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Union Cave B1F: X Speed found, the text box open after pressing A](images/hidden-items/union-cave-b1f-x-speed-112.png)
+![Union Cave B1F: X Speed obtido, caixa de texto aberta após apertar A](images/hidden-items/union-cave-b1f-x-speed-112.png)
 
-*Source:* hidden-item event 8153, zone 153.
+*Fonte:* evento de item oculto 8153, zona 153.
 
 ## Azalea Town
 
-**Full Heal**: 1 step south and 2 steps east of the door to Azalea Kurt house.
+**Full Heal**: 1 passo ao sul e 2 passos a leste da porta da casa do Kurt em Azalea.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Azalea Town: Full Heal found, the text box open after pressing A](images/hidden-items/azalea-town-full-heal-113.png)
+![Azalea Town: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/azalea-town-full-heal-113.png)
 
-*Source:* hidden-item event 8006, zone 74.
+*Fonte:* evento de item oculto 8006, zona 74.
 
 ## Slowpoke Well
 
-**Great Ball**: 3 steps south of the door to Azalea Town.
+**Great Ball**: 3 passos ao sul da porta de Azalea Town.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![Slowpoke Well: Great Ball found, the text box open after pressing A](images/hidden-items/slowpoke-well-great-ball-114.png)
+![Slowpoke Well: Great Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/slowpoke-well-great-ball-114.png)
 
-*Source:* hidden-item event 8027, zone 114; blocking NPC hide flag(s) 415,638.
+*Fonte:* evento de item oculto 8027, zona 114; flag(s) de ocultação do NPC bloqueador 415,638.
 
 ## Slowpoke Well B1F
 
-**Full Heal**: 3 steps south and 8 steps west of the door to Slowpoke Well B1F.
+**Full Heal**: 3 passos ao sul e 8 passos a oeste da porta de Slowpoke Well B1F.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Slowpoke Well B1F: Full Heal found, the text box open after pressing A](images/hidden-items/slowpoke-well-b1f-full-heal-115.png)
+![Slowpoke Well B1F: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/slowpoke-well-b1f-full-heal-115.png)
 
-*Source:* hidden-item event 8029, zone 177.
+*Fonte:* evento de item oculto 8029, zona 177.
 
-**Super Potion**: 7 steps south and 7 steps west of the door to Slowpoke Well B1F.
+**Super Potion**: 7 passos ao sul e 7 passos a oeste da porta de Slowpoke Well B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Slowpoke Well B1F: Super Potion found, the text box open after pressing A](images/hidden-items/slowpoke-well-b1f-super-potion-116.png)
+![Slowpoke Well B1F: Super Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/slowpoke-well-b1f-super-potion-116.png)
 
-*Source:* hidden-item event 8028, zone 177.
+*Fonte:* evento de item oculto 8028, zona 177.
 
 ## Ilex Forest
 
 **Super Potion**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Ilex Forest: Super Potion found, the text box open after pressing A](images/hidden-items/ilex-forest-super-potion-117.png)
+![Ilex Forest: Super Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/ilex-forest-super-potion-117.png)
 
-*Source:* hidden-item event 8031, zone 117.
+*Fonte:* evento de item oculto 8031, zona 117.
 
 **Antidote**
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Ilex Forest: Antidote found, the text box open after pressing A](images/hidden-items/ilex-forest-antidote-118.png)
+![Ilex Forest: Antidote obtido, caixa de texto aberta após apertar A](images/hidden-items/ilex-forest-antidote-118.png)
 
-*Source:* hidden-item event 8030, zone 117.
+*Fonte:* evento de item oculto 8030, zona 117.
 
-## Route 34
+## Rota 34
 
 **Rare Candy**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 34: Rare Candy found, the text box open after pressing A](images/hidden-items/route-34-rare-candy-119.png)
+![Rota 34: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/route-34-rare-candy-119.png)
 
-*Source:* hidden-item event 8007, zone 38.
+*Fonte:* evento de item oculto 8007, zona 38.
 
 ## Goldenrod City
 
 **Super Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-**Note:** a character stands on this spot at first, so A talks to them. The screenshot was taken with that character removed; when in the story this happens was not checked.
+**Observação:** um personagem fica parado nesse ponto no início, então apertar A fala com ele. A captura foi feita com esse personagem removido; não foi verificado em que ponto da história isso acontece.
 
-![Goldenrod City: Super Potion found, the text box open after pressing A](images/hidden-items/goldenrod-city-super-potion-120.png)
+![Goldenrod City: Super Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/goldenrod-city-super-potion-120.png)
 
-*Source:* hidden-item event 8009, zone 76; blocking NPC hide flag(s) 439.
+*Fonte:* evento de item oculto 8009, zona 76; flag(s) de ocultação do NPC bloqueador 439.
 
-## Goldenrod Department Store
+## Loja de Departamentos de Goldenrod
 
-**Paralyze Heal**: 3 steps south and 17 steps west of the door to Goldenrod Department Store elevator.
+**Paralyze Heal**: 3 passos ao sul e 17 passos a oeste da porta do elevador da Loja de Departamentos de Goldenrod.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Goldenrod Department Store: Paralyze Heal found, the text box open after pressing A](images/hidden-items/goldenrod-department-store-paralyze-heal-121.png)
+![Loja de Departamentos de Goldenrod: Paralyze Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/goldenrod-department-store-paralyze-heal-121.png)
 
-*Source:* hidden-item event 8052, zone 200.
+*Fonte:* evento de item oculto 8052, zona 200.
 
-## Goldenrod Tunnel Warehouse
+## Depósito do Túnel de Goldenrod
 
-**Max Potion**: 6 steps north and 3 steps east of the door to Goldenrod Tunnel B2F.
+**Max Potion**: 6 passos ao norte e 3 passos a leste da porta de Goldenrod Tunnel B2F.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Goldenrod Tunnel Warehouse: Max Potion found, the text box open after pressing A](images/hidden-items/goldenrod-tunnel-warehouse-max-potion-122.png)
+![Depósito do Túnel de Goldenrod: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/goldenrod-tunnel-warehouse-max-potion-122.png)
 
-*Source:* hidden-item event 8068, zone 202.
+*Fonte:* evento de item oculto 8068, zona 202.
 
-**Revive**: 9 steps south and 1 step west of the door to Goldenrod Department Store.
+**Revive**: 9 passos ao sul e 1 passo a oeste da porta da Loja de Departamentos de Goldenrod.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Goldenrod Tunnel Warehouse: Revive found, the text box open after pressing A](images/hidden-items/goldenrod-tunnel-warehouse-revive-123.png)
+![Depósito do Túnel de Goldenrod: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/goldenrod-tunnel-warehouse-revive-123.png)
 
-*Source:* hidden-item event 8069, zone 202.
+*Fonte:* evento de item oculto 8069, zona 202.
 
-## Route 35
+## Rota 35
 
-**Nugget**: 12 steps south and 5 steps west of the door to Route 35, National Park gatehouse.
+**Nugget**: 12 passos ao sul e 5 passos a oeste da porta de Rota 35, portão do National Park.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 35: Nugget found, the text box open after pressing A](images/hidden-items/route-35-nugget-124.png)
+![Rota 35: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/route-35-nugget-124.png)
 
-*Source:* hidden-item event 8010, zone 39.
+*Fonte:* evento de item oculto 8010, zona 39.
 
 ## National Park
 
 **Full Heal**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![National Park: Full Heal found, the text box open after pressing A](images/hidden-items/national-park-full-heal-125.png)
+![National Park: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/national-park-full-heal-125.png)
 
-*Source:* hidden-item event 8034, zone 96.
+*Fonte:* evento de item oculto 8034, zona 96.
 
-**Full Heal**: 6 steps north and 2 steps east of the door to Route 36 gatehouse.
+**Full Heal**: 6 passos ao norte e 2 passos a leste da porta do portão da Rota 36.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![National Park: Full Heal found, the text box open after pressing A](images/hidden-items/national-park-full-heal-126.png)
+![National Park: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/national-park-full-heal-126.png)
 
-*Source:* hidden-item event 8035, zone 96.
+*Fonte:* evento de item oculto 8035, zona 96.
 
-## National Park Bug Catching Contest
+## National Park (Concurso de Captura de Insetos)
 
-**Full Heal**: 24 steps north of the door to Route 35, National Park gatehouse.
+**Full Heal**: 24 passos ao norte da porta de Rota 35, portão do National Park.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![National Park Bug Catching Contest: Full Heal found, the text box open after pressing A](images/hidden-items/national-park-bug-catching-contest-full-heal-127.png)
+![National Park (Concurso de Captura de Insetos): Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/national-park-bug-catching-contest-full-heal-127.png)
 
-*Source:* hidden-item event 8034, zone 487.
+*Fonte:* evento de item oculto 8034, zona 487.
 
-**Full Heal**: 8 steps north and 12 steps east of the door to Route 35, National Park gatehouse.
+**Full Heal**: 8 passos ao norte e 12 passos a leste da porta de Rota 35, portão do National Park.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![National Park Bug Catching Contest: Full Heal found, the text box open after pressing A](images/hidden-items/national-park-bug-catching-contest-full-heal-128.png)
+![National Park (Concurso de Captura de Insetos): Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/national-park-bug-catching-contest-full-heal-128.png)
 
-*Source:* hidden-item event 8035, zone 487.
+*Fonte:* evento de item oculto 8035, zona 487.
 
 ## Pokéathlon Dome
 
-**PP Up**: 6 steps north and 9 steps east of the door to Pokéathlon Dome 1F.
+**PP Up**: 6 passos ao norte e 9 passos a leste da porta de Pokéathlon Dome 1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Pokéathlon Dome: PP Up found, the text box open after pressing A](images/hidden-items/pok-athlon-dome-pp-up-129.png)
+![Pokéathlon Dome: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/pok-athlon-dome-pp-up-129.png)
 
-*Source:* hidden-item event 8159, zone 280.
+*Fonte:* evento de item oculto 8159, zona 280.
 
 **Protein**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Pokéathlon Dome: Protein found, the text box open after pressing A](images/hidden-items/pok-athlon-dome-protein-130.png)
+![Pokéathlon Dome: Protein obtido, caixa de texto aberta após apertar A](images/hidden-items/pok-athlon-dome-protein-130.png)
 
-*Source:* hidden-item event 8160, zone 280.
+*Fonte:* evento de item oculto 8160, zona 280.
 
-## Route 36
+## Rota 36
 
-**Awakening**: 5 steps south and 17 steps east of the door to Route 36 gatehouse.
+**Awakening**: 5 passos ao sul e 17 passos a leste da porta do portão da Rota 36.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 36: Awakening found, the text box open after pressing A](images/hidden-items/route-36-awakening-131.png)
+![Rota 36: Awakening obtido, caixa de texto aberta após apertar A](images/hidden-items/route-36-awakening-131.png)
 
-*Source:* hidden-item event 8011, zone 40.
+*Fonte:* evento de item oculto 8011, zona 40.
 
 ## Ecruteak City
 
-**Hyper Potion**: 6 steps north and 6 steps west of the door to Burned Tower.
+**Hyper Potion**: 6 passos ao norte e 6 passos a oeste da porta de Burned Tower.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ecruteak City: Hyper Potion found, the text box open after pressing A](images/hidden-items/ecruteak-city-hyper-potion-132.png)
+![Ecruteak City: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/ecruteak-city-hyper-potion-132.png)
 
-*Source:* hidden-item event 8012, zone 78.
+*Fonte:* evento de item oculto 8012, zona 78.
 
-**Rare Candy**: 2 steps north of the door to Route 38 gatehouse.
+**Rare Candy**: 2 passos ao norte da porta do portão da Rota 38.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ecruteak City: Rare Candy found, the text box open after pressing A](images/hidden-items/ecruteak-city-rare-candy-133.png)
+![Ecruteak City: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/ecruteak-city-rare-candy-133.png)
 
-*Source:* hidden-item event 8132, zone 78.
+*Fonte:* evento de item oculto 8132, zona 78.
 
-**Ether**: 5 steps south and 6 steps east of the door to Ecruteak Dowsing Machine house.
+**Ether**: 5 passos ao sul e 6 passos a leste da porta da casa do Dowsing Machine em Ecruteak.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Ecruteak City: Ether found, the text box open after pressing A](images/hidden-items/ecruteak-city-ether-134.png)
+![Ecruteak City: Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/ecruteak-city-ether-134.png)
 
-*Source:* hidden-item event 8013, zone 78.
+*Fonte:* evento de item oculto 8013, zona 78.
 
 ## Burned Tower
 
-**Antidote**: 8 steps north and 13 steps west of the door to Burned Tower.
+**Antidote**: 8 passos ao norte e 13 passos a oeste da porta de Burned Tower.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Burned Tower: Antidote found, the text box open after pressing A](images/hidden-items/burned-tower-antidote-135.png)
+![Burned Tower: Antidote obtido, caixa de texto aberta após apertar A](images/hidden-items/burned-tower-antidote-135.png)
 
-*Source:* hidden-item event 8065, zone 7.
+*Fonte:* evento de item oculto 8065, zona 7.
 
-**Revive**: 8 steps south and 8 steps west of the door to Burned Tower.
+**Revive**: 8 passos ao sul e 8 passos a oeste da porta de Burned Tower.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Burned Tower: Revive found, the text box open after pressing A](images/hidden-items/burned-tower-revive-136.png)
+![Burned Tower: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/burned-tower-revive-136.png)
 
-*Source:* hidden-item event 8021, zone 7.
+*Fonte:* evento de item oculto 8021, zona 7.
 
-**Ultra Ball**: 10 steps north and 11 steps west of the door to Burned Tower.
+**Ultra Ball**: 10 passos ao norte e 11 passos a oeste da porta de Burned Tower.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Burned Tower: Ultra Ball found, the text box open after pressing A](images/hidden-items/burned-tower-ultra-ball-137.png)
+![Burned Tower: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/burned-tower-ultra-ball-137.png)
 
-*Source:* hidden-item event 8020, zone 7.
+*Fonte:* evento de item oculto 8020, zona 7.
 
-**Ether**: 1 step north and 6 steps west of the door to Ecruteak City.
+**Ether**: 1 passo ao norte e 6 passos a oeste da porta de Ecruteak City.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Burned Tower: Ether found, the text box open after pressing A](images/hidden-items/burned-tower-ether-138.png)
+![Burned Tower: Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/burned-tower-ether-138.png)
 
-*Source:* hidden-item event 8019, zone 7.
+*Fonte:* evento de item oculto 8019, zona 7.
 
 ## Bell Tower 3F
 
-**Max Potion**: 8 steps west of the door to Bell Tower 4F.
+**Max Potion**: 8 passos a oeste da porta de Bell Tower 4F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Bell Tower 3F: Max Potion found, the text box open after pressing A](images/hidden-items/bell-tower-3f-max-potion-139.png)
+![Bell Tower 3F: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/bell-tower-3f-max-potion-139.png)
 
-*Source:* hidden-item event 8062, zone 333.
+*Fonte:* evento de item oculto 8062, zona 333.
 
 ## Bell Tower 5F
 
-**Full Restore**: 5 steps north of the door to Bell Tower 4F.
+**Full Restore**: 5 passos ao norte da porta de Bell Tower 4F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bell Tower 5F: Full Restore found, the text box open after pressing A](images/hidden-items/bell-tower-5f-full-restore-140.png)
+![Bell Tower 5F: Full Restore obtido, caixa de texto aberta após apertar A](images/hidden-items/bell-tower-5f-full-restore-140.png)
 
-*Source:* hidden-item event 8063, zone 335.
+*Fonte:* evento de item oculto 8063, zona 335.
 
 ## Bell Tower 8F
 
-**Carbos**: 3 steps north and 5 steps east of the door to Bell Tower 9F.
+**Carbos**: 3 passos ao norte e 5 passos a leste da porta de Bell Tower 9F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bell Tower 8F: Carbos found, the text box open after pressing A](images/hidden-items/bell-tower-8f-carbos-141.png)
+![Bell Tower 8F: Carbos obtido, caixa de texto aberta após apertar A](images/hidden-items/bell-tower-8f-carbos-141.png)
 
-*Source:* hidden-item event 8064, zone 338.
+*Fonte:* evento de item oculto 8064, zona 338.
 
 ## Bellchime Trail
 
-**Tiny Mushroom**: 2 steps north and 5 steps east of the door to Ecruteak Bell Tower Barrier Station Corridor.
+**Tiny Mushroom**: 2 passos ao norte e 5 passos a leste da porta do Corredor da Barreira da Bell Tower em Ecruteak.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bellchime Trail: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/bellchime-trail-tiny-mushroom-142.png)
+![Bellchime Trail: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/bellchime-trail-tiny-mushroom-142.png)
 
-*Source:* hidden-item event 8128, zone 6.
+*Fonte:* evento de item oculto 8128, zona 6.
 
-**Tiny Mushroom**: 2 steps north and 8 steps east of the door to Ecruteak Bell Tower Barrier Station Corridor.
+**Tiny Mushroom**: 2 passos ao norte e 8 passos a leste da porta do Corredor da Barreira da Bell Tower em Ecruteak.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bellchime Trail: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/bellchime-trail-tiny-mushroom-143.png)
+![Bellchime Trail: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/bellchime-trail-tiny-mushroom-143.png)
 
-*Source:* hidden-item event 8129, zone 6.
+*Fonte:* evento de item oculto 8129, zona 6.
 
-**Big Mushroom**: 2 steps north and 14 steps east of the door to Ecruteak Bell Tower Barrier Station Corridor.
+**Big Mushroom**: 2 passos ao norte e 14 passos a leste da porta do Corredor da Barreira da Bell Tower em Ecruteak.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bellchime Trail: Big Mushroom found, the text box open after pressing A](images/hidden-items/bellchime-trail-big-mushroom-144.png)
+![Bellchime Trail: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/bellchime-trail-big-mushroom-144.png)
 
-*Source:* hidden-item event 8127, zone 6.
+*Fonte:* evento de item oculto 8127, zona 6.
 
-**Tiny Mushroom**: 6 steps north and 4 steps west of the door to Bell Tower.
+**Tiny Mushroom**: 6 passos ao norte e 4 passos a oeste da porta de Bell Tower.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Bellchime Trail: Tiny Mushroom found, the text box open after pressing A](images/hidden-items/bellchime-trail-tiny-mushroom-145.png)
+![Bellchime Trail: Tiny Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/bellchime-trail-tiny-mushroom-145.png)
 
-*Source:* hidden-item event 8125, zone 6.
+*Fonte:* evento de item oculto 8125, zona 6.
 
-**Big Mushroom**: 4 steps south and 2 steps east of the door to Bell Tower.
+**Big Mushroom**: 4 passos ao sul e 2 passos a leste da porta de Bell Tower.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Bellchime Trail: Big Mushroom found, the text box open after pressing A](images/hidden-items/bellchime-trail-big-mushroom-146.png)
+![Bellchime Trail: Big Mushroom obtido, caixa de texto aberta após apertar A](images/hidden-items/bellchime-trail-big-mushroom-146.png)
 
-*Source:* hidden-item event 8126, zone 6.
+*Fonte:* evento de item oculto 8126, zona 6.
 
-## Route 38
+## Rota 38
 
 **HP Up**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 38: HP Up found, the text box open after pressing A](images/hidden-items/route-38-hp-up-147.png)
+![Rota 38: HP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/route-38-hp-up-147.png)
 
-*Source:* hidden-item event 8022, zone 42.
+*Fonte:* evento de item oculto 8022, zona 42.
 
-## Route 39
+## Rota 39
 
-**PP Up**: 12 steps south and 1 step west of the door to Route 39 MooMoo Farm Stable.
+**PP Up**: 12 passos ao sul e 1 passo a oeste da porta de Rota 39, Estábulo da Fazenda MooMoo.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 39: PP Up found, the text box open after pressing A](images/hidden-items/route-39-pp-up-148.png)
+![Rota 39: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/route-39-pp-up-148.png)
 
-*Source:* hidden-item event 8135, zone 43.
+*Fonte:* evento de item oculto 8135, zona 43.
 
-**X Attack**: 16 steps south and 6 steps east of the door to Route 39 MooMoo Farm Stable.
+**X Attack**: 16 passos ao sul e 6 passos a leste da porta de Rota 39, Estábulo da Fazenda MooMoo.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 39: X Attack found, the text box open after pressing A](images/hidden-items/route-39-x-attack-149.png)
+![Rota 39: X Attack obtido, caixa de texto aberta após apertar A](images/hidden-items/route-39-x-attack-149.png)
 
-*Source:* hidden-item event 8136, zone 43.
+*Fonte:* evento de item oculto 8136, zona 43.
 
 **Nugget**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 39: Nugget found, the text box open after pressing A](images/hidden-items/route-39-nugget-150.png)
+![Rota 39: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/route-39-nugget-150.png)
 
-*Source:* hidden-item event 8098, zone 43.
+*Fonte:* evento de item oculto 8098, zona 43.
 
 **Full Heal**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-This is the same spot that Olivine City also lists.
+Este é o mesmo ponto que Olivine City também lista.
 
-![Route 39: Full Heal found, the text box open after pressing A](images/hidden-items/route-39-full-heal-151.png)
+![Rota 39: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/route-39-full-heal-151.png)
 
-*Source:* hidden-item event 8137, zone 43.
+*Fonte:* evento de item oculto 8137, zona 43.
 
 ## Olivine City
 
-**Rare Candy**: 7 steps north and 8 steps east of the door to Lighthouse.
+**Rare Candy**: 7 passos ao norte e 8 passos a leste da porta do Farol de Olivine.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Olivine City: Rare Candy found, the text box open after pressing A](images/hidden-items/olivine-city-rare-candy-152.png)
+![Olivine City: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/olivine-city-rare-candy-152.png)
 
-*Source:* hidden-item event 8023, zone 77.
+*Fonte:* evento de item oculto 8023, zona 77.
 
-## Olivine City, south-east part
+## Olivine City, parte sudeste
 
-**Pearl**: 1 step south and 3 steps west of the door to Olivine City, south building.
+**Pearl**: 1 passo ao sul e 3 passos a oeste da porta de Olivine City, prédio sul.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Olivine City, south-east part: Pearl found, the text box open after pressing A](images/hidden-items/olivine-city-south-east-part-pearl-153.png)
+![Olivine City, parte sudeste: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/olivine-city-south-east-part-pearl-153.png)
 
-*Source:* hidden-item event 8158, zone 330.
+*Fonte:* evento de item oculto 8158, zona 330.
 
-**Protein**: 6 steps south and 4 steps west of the door to S.S. Anne.
+**Protein**: 6 passos ao sul e 4 passos a oeste da porta de S.S. Anne.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Olivine City, south-east part: Protein found, the text box open after pressing A](images/hidden-items/olivine-city-south-east-part-protein-154.png)
+![Olivine City, parte sudeste: Protein obtido, caixa de texto aberta após apertar A](images/hidden-items/olivine-city-south-east-part-protein-154.png)
 
-*Source:* hidden-item event 8086, zone 330.
+*Fonte:* evento de item oculto 8086, zona 330.
 
 ## Lighthouse 3F
 
-**Hyper Potion**: 4 steps north and 3 steps west of the door to Lighthouse outside.
+**Hyper Potion**: 4 passos ao norte e 3 passos a oeste da porta da parte externa do Farol de Olivine.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Lighthouse 3F: Hyper Potion found, the text box open after pressing A](images/hidden-items/lighthouse-3f-hyper-potion-155.png)
+![Lighthouse 3F: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/lighthouse-3f-hyper-potion-155.png)
 
-*Source:* hidden-item event 8066, zone 222.
+*Fonte:* evento de item oculto 8066, zona 222.
 
-## Route 40
+## Rota 40
 
 **Hyper Potion**
 
-**Missing screenshot.** A character stands on the spot all the time, so A talks to them instead.
+**Sem captura de tela.** Um personagem fica parado em cima do ponto o tempo todo, então apertar A fala com ele.
 
-*Source:* hidden-item event 8024, zone 94.
+*Fonte:* evento de item oculto 8024, zona 94.
 
 ## Frontier Access
 
-**Rare Candy**: 7 steps south and 5 steps east of the door to Frontier Access Poké Mart.
+**Rare Candy**: 7 passos ao sul e 5 passos a leste da porta da Loja Pokémon de Frontier Access.
 
-**Missing screenshot.** The spot is in the grassy area by the Battle Frontier gate; a scene starts as soon as the map loads and the pickup couldn't be tested.
+**Sem captura de tela.** O ponto fica na área gramada junto ao portão da Battle Frontier; uma cena começa assim que o mapa carrega e não foi possível testar a coleta.
 
-*Source:* hidden-item event 8161, zone 411.
+*Fonte:* evento de item oculto 8161, zona 411.
 
-## Route 41
+## Rota 41
 
-**Stardust**: 5 steps north and 5 steps west of the door to Whirl Islands.
+**Stardust**: 5 passos ao norte e 5 passos a oeste da porta de Whirl Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 41: Stardust found, the text box open after pressing A](images/hidden-items/route-41-stardust-156.png)
+![Rota 41: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-41-stardust-156.png)
 
-*Source:* hidden-item event 8170, zone 95.
+*Fonte:* evento de item oculto 8170, zona 95.
 
-**Stardust**: 4 steps north and 6 steps east of the door to Whirl Islands.
+**Stardust**: 4 passos ao norte e 6 passos a leste da porta de Whirl Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 41: Stardust found, the text box open after pressing A](images/hidden-items/route-41-stardust-157.png)
+![Rota 41: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-41-stardust-157.png)
 
-*Source:* hidden-item event 8173, zone 95.
+*Fonte:* evento de item oculto 8173, zona 95.
 
-**Stardust**: 2 steps south and 4 steps east of the door to Whirl Islands.
+**Stardust**: 2 passos ao sul e 4 passos a leste da porta de Whirl Islands.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Route 41: Stardust found, the text box open after pressing A](images/hidden-items/route-41-stardust-158.png)
+![Rota 41: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-41-stardust-158.png)
 
-*Source:* hidden-item event 8172, zone 95.
+*Fonte:* evento de item oculto 8172, zona 95.
 
-**Max Ether**: 2 steps north and 4 steps west of the door to Whirl Islands.
+**Max Ether**: 2 passos ao norte e 4 passos a oeste da porta de Whirl Islands.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Route 41: Max Ether found, the text box open after pressing A](images/hidden-items/route-41-max-ether-159.png)
+![Rota 41: Max Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/route-41-max-ether-159.png)
 
-*Source:* hidden-item event 8099, zone 95.
+*Fonte:* evento de item oculto 8099, zona 95.
 
-**Stardust**: 3 steps south and 1 step east of the door to Whirl Islands.
+**Stardust**: 3 passos ao sul e 1 passo a leste da porta de Whirl Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 41: Stardust found, the text box open after pressing A](images/hidden-items/route-41-stardust-160.png)
+![Rota 41: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-41-stardust-160.png)
 
-*Source:* hidden-item event 8171, zone 95.
+*Fonte:* evento de item oculto 8171, zona 95.
 
 ## Cianwood City
 
-**Stardust**: 3 steps south and 8 steps east of the door to Cianwood Kirks house.
+**Stardust**: 3 passos ao sul e 8 passos a leste da porta da casa do Kirk em Cianwood.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cianwood City: Stardust found, the text box open after pressing A](images/hidden-items/cianwood-city-stardust-161.png)
+![Cianwood City: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/cianwood-city-stardust-161.png)
 
-*Source:* hidden-item event 8026, zone 75.
+*Fonte:* evento de item oculto 8026, zona 75.
 
-**Revive**: 4 steps south and 6 steps west of the door to Cianwood Pharmacy.
+**Revive**: 4 passos ao sul e 6 passos a oeste da porta da Farmácia de Cianwood.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Cianwood City: Revive found, the text box open after pressing A](images/hidden-items/cianwood-city-revive-162.png)
+![Cianwood City: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/cianwood-city-revive-162.png)
 
-*Source:* hidden-item event 8025, zone 75.
+*Fonte:* evento de item oculto 8025, zona 75.
 
 ## Cianwood Cave
 
 **Big Pearl**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Cianwood Cave: Big Pearl found, the text box open after pressing A](images/hidden-items/cianwood-cave-big-pearl-163.png)
+![Cianwood Cave: Big Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/cianwood-cave-big-pearl-163.png)
 
-*Source:* hidden-item event 8209, zone 279.
+*Fonte:* evento de item oculto 8209, zona 279.
 
 ## Whirl Islands
 
-**Rare Candy**: 5 steps north and 5 steps west of the door to Whirl Islands B1F.
+**Rare Candy**: 5 passos ao norte e 5 passos a oeste da porta de Whirl Islands B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Whirl Islands: Rare Candy found, the text box open after pressing A](images/hidden-items/whirl-islands-rare-candy-164.png)
+![Whirl Islands: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-rare-candy-164.png)
 
-*Source:* hidden-item event 8073, zone 121.
+*Fonte:* evento de item oculto 8073, zona 121.
 
 ## Whirl Islands B1F
 
-**Super Repel**: 6 steps west of the door to Whirl Islands.
+**Super Repel**: 6 passos a oeste da porta de Whirl Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Whirl Islands B1F: Super Repel found, the text box open after pressing A](images/hidden-items/whirl-islands-b1f-super-repel-165.png)
+![Whirl Islands B1F: Super Repel obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-b1f-super-repel-165.png)
 
-*Source:* hidden-item event 8191, zone 242.
+*Fonte:* evento de item oculto 8191, zona 242.
 
-**Pearl**: 5 steps east of the door to Whirl Islands.
+**Pearl**: 5 passos a leste da porta de Whirl Islands.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Whirl Islands B1F: Pearl found, the text box open after pressing A](images/hidden-items/whirl-islands-b1f-pearl-166.png)
+![Whirl Islands B1F: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-b1f-pearl-166.png)
 
-*Source:* hidden-item event 8192, zone 242.
+*Fonte:* evento de item oculto 8192, zona 242.
 
-**Revive**: 4 steps south and 8 steps east of the door to Whirl Islands.
+**Revive**: 4 passos ao sul e 8 passos a leste da porta de Whirl Islands.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Whirl Islands B1F: Revive found, the text box open after pressing A](images/hidden-items/whirl-islands-b1f-revive-167.png)
+![Whirl Islands B1F: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-b1f-revive-167.png)
 
-*Source:* hidden-item event 8193, zone 242.
+*Fonte:* evento de item oculto 8193, zona 242.
 
-**Ultra Ball**: 5 steps north and 3 steps west of the door to Whirl Islands.
+**Ultra Ball**: 5 passos ao norte e 3 passos a oeste da porta de Whirl Islands.
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Whirl Islands B1F: Ultra Ball found, the text box open after pressing A](images/hidden-items/whirl-islands-b1f-ultra-ball-168.png)
+![Whirl Islands B1F: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-b1f-ultra-ball-168.png)
 
-*Source:* hidden-item event 8074, zone 242.
+*Fonte:* evento de item oculto 8074, zona 242.
 
 ## Whirl Islands B2F
 
-**Full Restore**: 2 steps north and 3 steps west of the door to Whirl Islands B1F.
+**Full Restore**: 2 passos ao norte e 3 passos a oeste da porta de Whirl Islands B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Whirl Islands B2F: Full Restore found, the text box open after pressing A](images/hidden-items/whirl-islands-b2f-full-restore-169.png)
+![Whirl Islands B2F: Full Restore obtido, caixa de texto aberta após apertar A](images/hidden-items/whirl-islands-b2f-full-restore-169.png)
 
-*Source:* hidden-item event 8075, zone 243.
+*Fonte:* evento de item oculto 8075, zona 243.
 
-## Route 42
+## Rota 42
 
-**Max Potion**: 7 steps south and 16 steps east of the door to Mt. Mortar.
+**Max Potion**: 7 passos ao sul e 16 passos a leste da porta de Mt. Mortar.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Route 42: Max Potion found, the text box open after pressing A](images/hidden-items/route-42-max-potion-170.png)
+![Rota 42: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/route-42-max-potion-170.png)
 
-*Source:* hidden-item event 8042, zone 44.
+*Fonte:* evento de item oculto 8042, zona 44.
 
 ## Mt. Mortar
 
-**Hyper Potion**: 4 steps north and 7 steps east of the door to Route 42.
+**Hyper Potion**: 4 passos ao norte e 7 passos a leste da porta de Rota 42.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar: Hyper Potion found, the text box open after pressing A](images/hidden-items/mt-mortar-hyper-potion-171.png)
+![Mt. Mortar: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-hyper-potion-171.png)
 
-*Source:* hidden-item event 8043, zone 119.
+*Fonte:* evento de item oculto 8043, zona 119.
 
-**Revive**: 7 steps north and 1 step west of the door to Route 42.
+**Revive**: 7 passos ao norte e 1 passo a oeste da porta de Rota 42.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar: Revive found, the text box open after pressing A](images/hidden-items/mt-mortar-revive-172.png)
+![Mt. Mortar: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-revive-172.png)
 
-*Source:* hidden-item event 8044, zone 119.
+*Fonte:* evento de item oculto 8044, zona 119.
 
-## Mt. Mortar 1F, back cave
+## Mt. Mortar 1F, caverna dos fundos
 
-**Ether**: 7 steps south and 15 steps east of the door to Mt. Mortar 2F.
+**Ether**: 7 passos ao sul e 15 passos a leste da porta de Mt. Mortar 2F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar 1F, back cave: Ether found, the text box open after pressing A](images/hidden-items/mt-mortar-1f-back-cave-ether-173.png)
+![Mt. Mortar 1F, caverna dos fundos: Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-1f-back-cave-ether-173.png)
 
-*Source:* hidden-item event 8046, zone 250.
+*Fonte:* evento de item oculto 8046, zona 250.
 
 **Ultra Ball**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Mt. Mortar 1F, back cave: Ultra Ball found, the text box open after pressing A](images/hidden-items/mt-mortar-1f-back-cave-ultra-ball-174.png)
+![Mt. Mortar 1F, caverna dos fundos: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-1f-back-cave-ultra-ball-174.png)
 
-*Source:* hidden-item event 8141, zone 250.
+*Fonte:* evento de item oculto 8141, zona 250.
 
-**Max Repel**: 13 steps north and 3 steps west of the door to Mt. Mortar.
+**Max Repel**: 13 passos ao norte e 3 passos a oeste da porta de Mt. Mortar.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar 1F, back cave: Max Repel found, the text box open after pressing A](images/hidden-items/mt-mortar-1f-back-cave-max-repel-175.png)
+![Mt. Mortar 1F, caverna dos fundos: Max Repel obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-1f-back-cave-max-repel-175.png)
 
-*Source:* hidden-item event 8045, zone 250.
+*Fonte:* evento de item oculto 8045, zona 250.
 
-**Nugget**: 10 steps north and 4 steps east of the door to Mt. Mortar.
+**Nugget**: 10 passos ao norte e 4 passos a leste da porta de Mt. Mortar.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Mt. Mortar 1F, back cave: Nugget found, the text box open after pressing A](images/hidden-items/mt-mortar-1f-back-cave-nugget-176.png)
+![Mt. Mortar 1F, caverna dos fundos: Nugget obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-1f-back-cave-nugget-176.png)
 
-*Source:* hidden-item event 8142, zone 250.
+*Fonte:* evento de item oculto 8142, zona 250.
 
-**Rare Candy**: 7 steps north and 1 step west of the door to Mt. Mortar.
+**Rare Candy**: 7 passos ao norte e 1 passo a oeste da porta de Mt. Mortar.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Mt. Mortar 1F, back cave: Rare Candy found, the text box open after pressing A](images/hidden-items/mt-mortar-1f-back-cave-rare-candy-177.png)
+![Mt. Mortar 1F, caverna dos fundos: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-1f-back-cave-rare-candy-177.png)
 
-*Source:* hidden-item event 8140, zone 250.
+*Fonte:* evento de item oculto 8140, zona 250.
 
 ## Mt. Mortar 2F
 
-**Full Heal**: 2 steps south and 7 steps east of the door to Mt. Mortar 1F, back cave.
+**Full Heal**: 2 passos ao sul e 7 passos a leste da porta de Mt. Mortar 1F, caverna dos fundos.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar 2F: Full Heal found, the text box open after pressing A](images/hidden-items/mt-mortar-2f-full-heal-178.png)
+![Mt. Mortar 2F: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-2f-full-heal-178.png)
 
-*Source:* hidden-item event 8144, zone 251.
+*Fonte:* evento de item oculto 8144, zona 251.
 
-**HP Up**: 17 steps north and 7 steps east of the door to Mt. Mortar.
+**HP Up**: 17 passos ao norte e 7 passos a leste da porta de Mt. Mortar.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Mt. Mortar 2F: HP Up found, the text box open after pressing A](images/hidden-items/mt-mortar-2f-hp-up-179.png)
+![Mt. Mortar 2F: HP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-2f-hp-up-179.png)
 
-*Source:* hidden-item event 8048, zone 251.
+*Fonte:* evento de item oculto 8048, zona 251.
 
-**Hyper Potion**: 7 steps north and 15 steps east of the door to Mt. Mortar.
+**Hyper Potion**: 7 passos ao norte e 15 passos a leste da porta de Mt. Mortar.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Mt. Mortar 2F: Hyper Potion found, the text box open after pressing A](images/hidden-items/mt-mortar-2f-hyper-potion-180.png)
+![Mt. Mortar 2F: Hyper Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-2f-hyper-potion-180.png)
 
-*Source:* hidden-item event 8143, zone 251.
+*Fonte:* evento de item oculto 8143, zona 251.
 
 ## Mt. Mortar B1F
 
-**Max Revive**: 1 step north and 18 steps west of the door to Mt. Mortar B1F.
+**Max Revive**: 1 passo ao norte e 18 passos a oeste da porta de Mt. Mortar B1F.
 
-Stand on the tile just east of the spot, facing west, and press A.
+Fique no bloco logo a leste do ponto, olhando para oeste, e aperte A.
 
-![Mt. Mortar B1F: Max Revive found, the text box open after pressing A](images/hidden-items/mt-mortar-b1f-max-revive-181.png)
+![Mt. Mortar B1F: Max Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-b1f-max-revive-181.png)
 
-*Source:* hidden-item event 8049, zone 252.
+*Fonte:* evento de item oculto 8049, zona 252.
 
-**Ultra Ball**: 2 steps south and 15 steps west of the door to Mt. Mortar.
+**Ultra Ball**: 2 passos ao sul e 15 passos a oeste da porta de Mt. Mortar.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Mt. Mortar B1F: Ultra Ball found, the text box open after pressing A](images/hidden-items/mt-mortar-b1f-ultra-ball-182.png)
+![Mt. Mortar B1F: Ultra Ball obtido, caixa de texto aberta após apertar A](images/hidden-items/mt-mortar-b1f-ultra-ball-182.png)
 
-*Source:* hidden-item event 8050, zone 252.
+*Fonte:* evento de item oculto 8050, zona 252.
 
 ## Team Rocket HQ
 
-**Revive**: 12 steps south and 2 steps east of the door to Mahogany Souvenir Shop.
+**Revive**: 12 passos ao sul e 2 passos a leste da porta da Loja de Lembranças de Mahogany.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Team Rocket HQ: Revive found, the text box open after pressing A](images/hidden-items/team-rocket-hq-revive-183.png)
+![Team Rocket HQ: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/team-rocket-hq-revive-183.png)
 
-*Source:* hidden-item event 8051, zone 247.
+*Fonte:* evento de item oculto 8051, zona 247.
 
 ## Team Rocket HQ B2F
 
-**Full Heal**: 8 steps south and 2 steps east of the door to Team Rocket HQ B3F.
+**Full Heal**: 8 passos ao sul e 2 passos a leste da porta de Team Rocket HQ B3F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Team Rocket HQ B2F: Full Heal found, the text box open after pressing A](images/hidden-items/team-rocket-hq-b2f-full-heal-184.png)
+![Team Rocket HQ B2F: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/team-rocket-hq-b2f-full-heal-184.png)
 
-*Source:* hidden-item event 8054, zone 248.
+*Fonte:* evento de item oculto 8054, zona 248.
 
-**X Sp. Def**: 8 steps east of the door to Team Rocket HQ.
+**X Sp. Def**: 8 passos a leste da porta de Team Rocket HQ.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Team Rocket HQ B2F: X Sp. Def found, the text box open after pressing A](images/hidden-items/team-rocket-hq-b2f-x-sp-def-185.png)
+![Team Rocket HQ B2F: X Sp. Def obtido, caixa de texto aberta após apertar A](images/hidden-items/team-rocket-hq-b2f-x-sp-def-185.png)
 
-*Source:* hidden-item event 8055, zone 248.
+*Fonte:* evento de item oculto 8055, zona 248.
 
 ## Lake of Rage
 
 **Max Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Lake of Rage: Max Potion found, the text box open after pressing A](images/hidden-items/lake-of-rage-max-potion-186.png)
+![Lake of Rage: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/lake-of-rage-max-potion-186.png)
 
-*Source:* hidden-item event 8102, zone 88.
+*Fonte:* evento de item oculto 8102, zona 88.
 
 **Rare Candy**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Lake of Rage: Rare Candy found, the text box open after pressing A](images/hidden-items/lake-of-rage-rare-candy-187.png)
+![Lake of Rage: Rare Candy obtido, caixa de texto aberta após apertar A](images/hidden-items/lake-of-rage-rare-candy-187.png)
 
-*Source:* hidden-item event 8037, zone 88.
+*Fonte:* evento de item oculto 8037, zona 88.
 
-## Route 44
+## Rota 44
 
-**Elixir**: 12 steps south and 7 steps west of the door to Ice Path.
+**Elixir**: 12 passos ao sul e 7 passos a oeste da porta de Ice Path.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 44: Elixir found, the text box open after pressing A](images/hidden-items/route-44-elixir-188.png)
+![Rota 44: Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/route-44-elixir-188.png)
 
-*Source:* hidden-item event 8100, zone 46.
+*Fonte:* evento de item oculto 8100, zona 46.
 
 ## Ice Path
 
-**Ice Heal**: 2 steps north and 7 steps west of the door to Ice Path B1F.
+**Ice Heal**: 2 passos ao norte e 7 passos a oeste da porta de Ice Path B1F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ice Path: Ice Heal found, the text box open after pressing A](images/hidden-items/ice-path-ice-heal-189.png)
+![Ice Path: Ice Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/ice-path-ice-heal-189.png)
 
-*Source:* hidden-item event 8072, zone 120.
+*Fonte:* evento de item oculto 8072, zona 120.
 
 **Max Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ice Path: Max Potion found, the text box open after pressing A](images/hidden-items/ice-path-max-potion-190.png)
+![Ice Path: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/ice-path-max-potion-190.png)
 
-*Source:* hidden-item event 8070, zone 120.
+*Fonte:* evento de item oculto 8070, zona 120.
 
 ## Ice Path B1F
 
 **Revive**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ice Path B1F: Revive found, the text box open after pressing A](images/hidden-items/ice-path-b1f-revive-191.png)
+![Ice Path B1F: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/ice-path-b1f-revive-191.png)
 
-*Source:* hidden-item event 8228, zone 237.
+*Fonte:* evento de item oculto 8228, zona 237.
 
 ## Ice Path B2F
 
-**Calcium**: 21 steps south of the door to Ice Path.
+**Calcium**: 21 passos ao sul da porta de Ice Path.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Ice Path B2F: Calcium found, the text box open after pressing A](images/hidden-items/ice-path-b2f-calcium-192.png)
+![Ice Path B2F: Calcium obtido, caixa de texto aberta após apertar A](images/hidden-items/ice-path-b2f-calcium-192.png)
 
-*Source:* hidden-item event 8157, zone 238.
+*Fonte:* evento de item oculto 8157, zona 238.
 
 ## Ice Path B3F
 
-**Carbos**: 9 steps north and 10 steps west of the door to Ice Path B2F.
+**Carbos**: 9 passos ao norte e 10 passos a oeste da porta de Ice Path B2F.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Ice Path B3F: Carbos found, the text box open after pressing A](images/hidden-items/ice-path-b3f-carbos-193.png)
+![Ice Path B3F: Carbos obtido, caixa de texto aberta após apertar A](images/hidden-items/ice-path-b3f-carbos-193.png)
 
-*Source:* hidden-item event 8071, zone 239.
+*Fonte:* evento de item oculto 8071, zona 239.
 
 ## Dragon’s Den
 
-**Revive**: 6 steps south and 14 steps west of the door to Dragon’s Den Entrance.
+**Revive**: 6 passos ao sul e 14 passos a oeste da porta da Entrada de Dragon’s Den.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dragon’s Den: Revive found, the text box open after pressing A](images/hidden-items/dragon-s-den-revive-194.png)
+![Dragon’s Den: Revive obtido, caixa de texto aberta após apertar A](images/hidden-items/dragon-s-den-revive-194.png)
 
-*Source:* hidden-item event 8081, zone 253.
+*Fonte:* evento de item oculto 8081, zona 253.
 
 **Max Potion**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Dragon’s Den: Max Potion found, the text box open after pressing A](images/hidden-items/dragon-s-den-max-potion-195.png)
+![Dragon’s Den: Max Potion obtido, caixa de texto aberta após apertar A](images/hidden-items/dragon-s-den-max-potion-195.png)
 
-*Source:* hidden-item event 8082, zone 253.
+*Fonte:* evento de item oculto 8082, zona 253.
 
-**Max Elixir**: 2 steps south and 21 steps east of the door to Dragon’s Den Shrine.
+**Max Elixir**: 2 passos ao sul e 21 passos a leste da porta do Santuário de Dragon’s Den.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Dragon’s Den: Max Elixir found, the text box open after pressing A](images/hidden-items/dragon-s-den-max-elixir-196.png)
+![Dragon’s Den: Max Elixir obtido, caixa de texto aberta após apertar A](images/hidden-items/dragon-s-den-max-elixir-196.png)
 
-*Source:* hidden-item event 8083, zone 253.
+*Fonte:* evento de item oculto 8083, zona 253.
 
-## Route 45
+## Rota 45
 
 **PP Up**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 45: PP Up found, the text box open after pressing A](images/hidden-items/route-45-pp-up-197.png)
+![Rota 45: PP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/route-45-pp-up-197.png)
 
-*Source:* hidden-item event 8101, zone 47.
+*Fonte:* evento de item oculto 8101, zona 47.
 
 **PP Max**
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-This is the same spot that Route 46 also lists.
+Este é o mesmo ponto que Rota 46 também lista.
 
-![Route 45: PP Max found, the text box open after pressing A](images/hidden-items/route-45-pp-max-198.png)
+![Rota 45: PP Max obtido, caixa de texto aberta após apertar A](images/hidden-items/route-45-pp-max-198.png)
 
-*Source:* hidden-item event 8230, zone 47.
+*Fonte:* evento de item oculto 8230, zona 47.
 
-## Route 47
+## Rota 47
 
-**Stardust**: 1 step north and 21 steps west of the door to Cliff Cave.
+**Stardust**: 1 passo ao norte e 21 passos a oeste da porta de Cliff Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 47: Stardust found, the text box open after pressing A](images/hidden-items/route-47-stardust-199.png)
+![Rota 47: Stardust obtido, caixa de texto aberta após apertar A](images/hidden-items/route-47-stardust-199.png)
 
-*Source:* hidden-item event 8039, zone 151.
+*Fonte:* evento de item oculto 8039, zona 151.
 
-**Pearl**: 10 steps south and 11 steps west of the door to Reversal Cave.
+**Pearl**: 10 passos ao sul e 11 passos a oeste da porta de Reversal Cave.
 
-Stand on the tile just south of the spot, facing north, and press A.
+Fique no bloco logo ao sul do ponto, olhando para o norte, e aperte A.
 
-![Route 47: Pearl found, the text box open after pressing A](images/hidden-items/route-47-pearl-200.png)
+![Rota 47: Pearl obtido, caixa de texto aberta após apertar A](images/hidden-items/route-47-pearl-200.png)
 
-*Source:* hidden-item event 8040, zone 151.
+*Fonte:* evento de item oculto 8040, zona 151.
 
 ## Alto Mare Waters
 
 **Ether**
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Alto Mare Waters: Ether found, the text box open after pressing A](images/hidden-items/alto-mare-waters-ether-201.png)
+![Alto Mare Waters: Ether obtido, caixa de texto aberta após apertar A](images/hidden-items/alto-mare-waters-ether-201.png)
 
-*Source:* hidden-item event 8033, zone 108.
+*Fonte:* evento de item oculto 8033, zona 108.
 
 **HP Up**
 
-Stand on the tile just west of the spot, facing east, and press A.
+Fique no bloco logo a oeste do ponto, olhando para leste, e aperte A.
 
-![Alto Mare Waters: HP Up found, the text box open after pressing A](images/hidden-items/alto-mare-waters-hp-up-202.png)
+![Alto Mare Waters: HP Up obtido, caixa de texto aberta após apertar A](images/hidden-items/alto-mare-waters-hp-up-202.png)
 
-*Source:* hidden-item event 1, zone 108.
+*Fonte:* evento de item oculto 1, zona 108.
 
 ## Island Cave
 
-**Full Heal**: 20 steps north and 4 steps east of the door to Four Island.
+**Full Heal**: 20 passos ao norte e 4 passos a leste da porta de Four Island.
 
-Stand on the tile just north of the spot, facing south, and press A.
+Fique no bloco logo ao norte do ponto, olhando para o sul, e aperte A.
 
-![Island Cave: Full Heal found, the text box open after pressing A](images/hidden-items/island-cave-full-heal-203.png)
+![Island Cave: Full Heal obtido, caixa de texto aberta após apertar A](images/hidden-items/island-cave-full-heal-203.png)
 
-*Source:* hidden-item event 8032, zone 217.
+*Fonte:* evento de item oculto 8032, zona 217.

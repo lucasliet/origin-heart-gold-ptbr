@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 14,
+  "source_bank_sha256": "7640dd2e79f9f7541d90b6931f096e5f16d287c030184d9064959e8d7ba64238",
+  "strings": [
+    {
+      "ref": "a027/0014#0",
+      "source_sha256": "edfc759b7f5bacfb75f304f921b207e9d927c887b9841d76f9706b54ba36eac5",
+      "text": "Vá para o seu lugar e comece a batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#1",
+      "source_sha256": "1041fab29e93f224a5a1e71632149dc2b5e61fee6f9b7eb6bbfdbbc19ee2082c",
+      "text": "Aguarde... Aperte B para cancelar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#2",
+      "source_sha256": "fbb5b4434323ba8bfe13fce5e59e1c600d16a857fd4730e779faa64205db7761",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Normal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#3",
+      "source_sha256": "f9078043e6eaf59c6337d05a2bec56c87cd3ec5fa15ca6cad2dcce8ea8e95e07",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Dourado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#4",
+      "source_sha256": "556053d7379c68a78dbed5494d70b0add0a08277ed4ff6176ef23fc3c76b8db5",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Oliva!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#5",
+      "source_sha256": "58a1e2abef6907d50182be70a6068a9842f4f67770560902371c203143e40895",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Violeta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#6",
+      "source_sha256": "43334b0cf015e119032ffb5cd863b1e260205265db59467144ec44be59570271",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Superior!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#7",
+      "source_sha256": "a215c1dd630c18fba5ad8d4cb7832124cb74a264509bbcaa918901da0b261902",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Preto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#8",
+      "source_sha256": "f7e18b15ae73d39abb7c6db36736fc37e2e21cdc596f0fe7d74966c937355e05",
+      "text": "Parece que é uma hora ruim...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#9",
+      "source_sha256": "b35bc1b09352da3c1be707b5dca84d37bc8cd527726c6332fab377b9123f7968",
+      "text": "A comunicação será encerrada.{NEWLINE}Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#10",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#11",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#12",
+      "source_sha256": "f239abee8b2b469a882fc32ea63dc9da2cb145a0cf67b12a242c178a0c5a1aad",
+      "text": "Encerrando a comunicação. Aguarde.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#13",
+      "source_sha256": "91aab86e4bb6357f29a9eab245e73b9cbcaef0a619ed48b0de52c594ee18b9fb",
+      "text": "Escolha os Pokémon que vão participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#14",
+      "source_sha256": "35ab21ceecedfed8b3a53709a11665504e6510a5d52eb2d1e2e9999b370b5af9",
+      "text": "Aguardando a escolha de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#15",
+      "source_sha256": "8f3eaf06588ecf4c1c20aaca45b312f5d3ed99f1f96daff90e42c179ed8471ec",
+      "text": "A batalha foi cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#16",
+      "source_sha256": "918a2edd0277de4a4414d0d9295e5a28e6e7373d88dff67b8d97df660b038213",
+      "text": "Volte quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#17",
+      "source_sha256": "54f340313775899804dac21343b03e6f2de6894a3c9b71e4d6d1069825779e6a",
+      "text": "Escolha um dos Pokémon do{NEWLINE}seu oponente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#18",
+      "source_sha256": "11317250ec74725ded64c85fa5bc64c3d9a7290fce826f7067dc2c34c61d7c2c",
+      "text": "{VAR:0100:1}, certo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#19",
+      "source_sha256": "0f59decb2dfbd68794ef80148ed7605fbd711b7697f93570040e727085659665",
+      "text": "Escolha os três Pokémon que{NEWLINE}vão participar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#20",
+      "source_sha256": "b7c41357bb421d1344010bad83ecfd167b8526324e554929c0a4c82f84ca2c0b",
+      "text": "Na Batalha Mista, cada um escolhe um{NEWLINE}Pokémon do outro.{SCROLL}Depois, vocês trocam os escolhidos{NEWLINE}e batalham.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#21",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#22",
+      "source_sha256": "f7381c80595fead92d68f0c613186d11fe10c2013d80684b452d2c69640bcb60",
+      "text": "RESUMO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#23",
+      "source_sha256": "f4aafaba3be7ad874ed2fc780a54b0d81c598a4b9546918dbec459f629e8c91e",
+      "text": "OK",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#24",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#25",
+      "source_sha256": "ef0675fd3b40b0222641f24021bd959ef6aa038c66798b13c91bbb824f29fc83",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Diamante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#26",
+      "source_sha256": "99a339fc2feb6bd50a94ba5b30d32812498399b14cf3ceef765cede5e91ea3d0",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Pérola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0014#27",
+      "source_sha256": "e519ee29940d65b321066a792e695625a13d5db3386817d7a099c93c50a44d10",
+      "text": "Cartão de Treinador de {VAR:0103:0}...{SCROLL}...É um Cartão Platina!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

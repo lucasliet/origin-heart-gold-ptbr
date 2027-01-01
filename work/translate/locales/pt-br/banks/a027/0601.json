@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 601,
+  "source_bank_sha256": "7ce9cb7bb61343234fe35951c7fb54775be6baa7465348968043a215cd90ae7e",
+  "strings": [
+    {
+      "ref": "a027/0601#0",
+      "source_sha256": "85c891797ae75a9cceac76027b73fa0d23aaf0097fcded968d11798263b06953",
+      "text": "Oh-ho, chegou o primeiro desafio de{NEWLINE}hoje! Que bom, que bom!{SCROLL}As regras da nossa Peregrinação da{NEWLINE}Ilha Quatro são simples: é partir para{CLEAR}cima. Se me vencer, a Peregrinação da{CLEAR}Ilha Quatro está completa. E aí, quer{CLEAR}começar agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#1",
+      "source_sha256": "39f90342178724403bfc64cca90e1c50efd017ef12d2775a89bf25c929f96fef",
+      "text": "Ha-ha! Agora vou mostrar o poder{NEWLINE}do homem mais forte das Ilhas de{CLEAR}Alto Mare.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#2",
+      "source_sha256": "f5841300cc69897f7ce3a391dbb64078d8464d73ee44ca877138a9b62fd7481a",
+      "text": "Agora que olhei bem... Você é {VAR:0103:0},{NEWLINE}número um da Liga, não é? Por isso eu{CLEAR}achava a luta cada vez mais estranha.{CLEAR}Como é que um turista seria tão forte?{SCROLL}Enfim, perdi de forma justa. Parabéns{NEWLINE}por completar a Peregrinação da Ilha{CLEAR}Quatro. Se ainda não terminou a{CLEAR}Peregrinação das Ilhas, pode visitar as{CLEAR}outras agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#3",
+      "source_sha256": "97dffd4fb505936fafe86960023de99bd69df1eb1a68e858c714761b58a90eb8",
+      "text": "Rampardos: Raaa-pa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#4",
+      "source_sha256": "57781ddb561544fd0a595b2f5f9acf876436001f1a91e8c42cc9f4d035194082",
+      "text": "Já reconheci que você passou na prova{NEWLINE}da Ilha Quatro. Se ainda não terminou a{CLEAR}Peregrinação das Ilhas, pode visitar as{CLEAR}outras agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#5",
+      "source_sha256": "d592319908b3c003b7fc72eecdddacf2bf6ffdaf5c1c133e7470c855a16522c1",
+      "text": "O Orbe de Jade que você carrega sentiu{NEWLINE}o ar do céu e emite um leve brilho{CLEAR}verde. Usar o Orbe de Jade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#6",
+      "source_sha256": "f63885eac3faa4d240c23f50850af510d11c3be64ab2026caaa6d70cb841e046",
+      "text": "{VAR:0103:0} usou o Orbe de Jade na direção{NEWLINE}do céu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#7",
+      "source_sha256": "ef357e2eb3898fd40180b32fc154a3cbfabf41427eaca0ac124805c805573121",
+      "text": "Rayquaza: Rayyy-qua!{SCROLL}Rayquaza apareceu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#8",
+      "source_sha256": "fc857ccffdbc0debf31aba38e53b7df0232dda35eedb735a81864e6180ae1112",
+      "text": "Rayquaza: Rayyy-qua!{SCROLL}Rayquaza levantou uma ventania!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#9",
+      "source_sha256": "b90fbcb6feeaaee6cabe6fbf4c677671af2f6c1376c06bab34bb49ae94dc2d7f",
+      "text": "Rayquaza: Rayyy-qua!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#10",
+      "source_sha256": "143e7c28f61010439a24f9ea51b7e6e01b5baa14a350643a6ac6c3a90b2bcde8",
+      "text": "A Ilha Quatro está realizando a{NEWLINE}Peregrinação das Ilhas. Se vocês não{CLEAR}vieram para o desafio, saiam do Topo do{CLEAR}Pilar Celeste, por favor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#11",
+      "source_sha256": "80d24d5706c81e1e96cc8189724ec1e166f5a7620f5c9b489eec8410c1e494ea",
+      "text": "Proton: Nós, da Equipe Rocket,{NEWLINE}estamos em missão aqui. Suma, se não{CLEAR}quiser morrer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#12",
+      "source_sha256": "a4d6a30f05415472df6fc274576e0d7aef88d0a9fdf0d352c84b646491320c26",
+      "text": "Equipe Rocket?!{SCROLL}Vocês são a Equipe Rocket,{NEWLINE}aquela famosa quadrilha de{CLEAR}criminosos do continente?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#13",
+      "source_sha256": "f77b1364889548d3594dfa73e768b1c246f4eb0ebc33c3867cef7f828c69135a",
+      "text": "Ora! Vieram até as Ilhas de Alto Mare{NEWLINE}para estragar a Peregrinação das{CLEAR}Ilhas? Que baixeza! Como chefe da Ilha{CLEAR}Quatro, não posso ficar só olhando!{SCROLL}Rampardos, use Cabeçada Brutal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#14",
+      "source_sha256": "80a3255febe84ee20cc041ddd5d651d4e4583a472f0805be91b4ec04bdd6f757",
+      "text": "Proton: Um louva-a-deus tentando{NEWLINE}parar uma carroça. Está pedindo{CLEAR}para ser esmagado. Rampardos,{CLEAR}mostre a ele o que é uma Cabeçada{CLEAR}Brutal de verdade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#15",
+      "source_sha256": "612c301463c5a3511b8083ea71db8a64294b021f36810d4835decd0a4f058e61",
+      "text": "Não... Rampardos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#16",
+      "source_sha256": "6446564b686e27b0e1a3bb9c99077f846c2fd01ab5ad19abbdaadcd56882bd1d",
+      "text": "Proton: O próximo é você, seu caipira{NEWLINE}velho e fedorento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#17",
+      "source_sha256": "08d80b33ec693536ca0c46aa5e7dfd884dedc9004acd483c0e39404b2165447b",
+      "text": "{VAR:0103:0}: Enquanto eu estiver aqui,{NEWLINE}vocês não vão machucar ninguém!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#18",
+      "source_sha256": "eabdb790b7429b3fd298207edc1b83e45c9e8f58088ae6144dfd6d6f4348a2bb",
+      "text": "Proton: {VAR:0103:0}, número um da Liga?{NEWLINE}Como nos achou aqui?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#19",
+      "source_sha256": "1e41da51ecb4e965716b81523d78588c5144dea40914efba3b67b191e3ecec2b",
+      "text": "Você é... o Campeão?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#20",
+      "source_sha256": "0a622b92b58dde78aa08dd5d4fb577674dea54f0197b6117110fdbdaa0ebf1fb",
+      "text": "{VAR:0103:0}: O Presidente Goodshow{NEWLINE}percebeu há muito tempo que o próximo{CLEAR}alvo de vocês eram as Ilhas de Alto{CLEAR}Mare. E, como esperado, peguei vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#21",
+      "source_sha256": "ab8823c849460f1d12426bf3c3b0e4a85b804c3b9248207bd3b55c584fe5423b",
+      "text": "Proton: Ei! Ariana! Aquele Campeão{NEWLINE}intrometido veio atrás de nós. É melhor{CLEAR}se apressar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#22",
+      "source_sha256": "d8b0ff7798bcededb6d62d671a6a58eed3e8c7028755864db8a286be8ce6320e",
+      "text": "Ariana: É mesmo aquele garoto. Isto é{NEWLINE}ruim. Vou invocar Rayquaza com o Orbe{CLEAR}de Jade agora mesmo. Segurem-no!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#23",
+      "source_sha256": "4faa2f98a6665f0295f7419add053a8e6834390c4947d032fd1defff021b3c8a",
+      "text": "Ariana: É mesmo aquela garota. Isto é{NEWLINE}ruim. Vou invocar Rayquaza com o Orbe{CLEAR}de Jade agora mesmo. Segurem-na!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#24",
+      "source_sha256": "53edf32ef1d7348bc098e178924a8eec23fd397e6580f59451bd38a4e6414647",
+      "text": "Proton: Vocês dois, cansem o garoto{NEWLINE}para mim primeiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#25",
+      "source_sha256": "c6c6214086141697f8f66cbaf9ed31524b5b82cce20a9ca8dae453ccc81e6539",
+      "text": "Proton: Vocês dois, cansem a garota{NEWLINE}para mim primeiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#26",
+      "source_sha256": "92c7c80d421e17e0e64227dc915153ae460be7213ab0bfafd9026602c2e67892",
+      "text": "Sim, senhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#27",
+      "source_sha256": "fdefce23ed48de1a194480f338d89619c657ff44050c19ddadc9934a0d41cf60",
+      "text": "{VAR:0103:0}: Saiam da frente. Não tenho{NEWLINE}tempo a perder com vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#28",
+      "source_sha256": "b55bfb564d27f22f3dd7298d1c5b14cb47438e51cfa7af9eb726e179166fe3d0",
+      "text": "{VAR:0103:0}: Agora é a sua vez, Proton!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#29",
+      "source_sha256": "7f982d6009e2f3307a5298541b53202793de33802703219794264ba79e096227",
+      "text": "Proton: Pff. Você só tem pose. Não{NEWLINE}tenho medo de você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#30",
+      "source_sha256": "3a225620518f8a26bc16dcff4ee6549ca36896f1e28e7773a47fe7d67298f36b",
+      "text": "Ariana: Em nome do Orbe de Jade, eu{NEWLINE}ordeno que desça. Apareça, Rayquaza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#31",
+      "source_sha256": "d6a27deb57894704ea473220951b87447dd3315dc6e77a768a68d4b38cac65f3",
+      "text": "Começa a batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#32",
+      "source_sha256": "d6fdb10a1a18104ebe875dd2ca9b3a80d02316082550c03e76b14a733e56093b",
+      "text": "Ariana: Ha, quer lutar comigo,{NEWLINE}Rayquaza? Sinto muito, não tenho tempo{CLEAR}para isso. Vai, Bola Especial!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#33",
+      "source_sha256": "839c1406ed0315798b27cfb41485cfdfcf1542f5ac10977401599ffdce1f6992",
+      "text": "{VAR:0103:0}: Não! Pare!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#34",
+      "source_sha256": "24b4ab32689d73034922f5b6bcb84b3e9d4f1f5248e172157281727c6ab38d06",
+      "text": "Ariana: Que pena. Desta vez foi por{NEWLINE}pouco. Mas devo dizer que, para um{CLEAR}cão do Goodshow, o seu faro está cada{CLEAR}vez melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#35",
+      "source_sha256": "124ac4fd03ba112869143f4370999e456bfcaf40d97eb465b6051a917f2db61e",
+      "text": "{VAR:0103:0}: Ainda não é tarde! Se eu{NEWLINE}conseguir recuperar aquela Poké{CLEAR}Bola aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#36",
+      "source_sha256": "aa990639ca0e88d525a2444819f1d23eb069288484a1e4cd9ac494dca6898260",
+      "text": "Ariana: Idiota. Quando foi que demos uma{NEWLINE}chance dessas a você? Todos, recuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#37",
+      "source_sha256": "89ae38e9f6a4ca84fd90f33cb9282d7335526e961baa5eadfc2c8ef41e17a533",
+      "text": "{VAR:0103:0}: Droga, de novo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#38",
+      "source_sha256": "4cc0094eb0a74b671b5fea3b7935c263b1cb8c23720165f5ec84eb516bcf1411",
+      "text": "Campeão...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#39",
+      "source_sha256": "8a68eb15d533f32c5dfa91a094992fd06814a1be51726aa1cfd64c6a5452192d",
+      "text": "{VAR:0103:0}: Sinto muito. Não consegui{NEWLINE}proteger o Rayquaza...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#40",
+      "source_sha256": "9264f8b930a460eaee5f0a447c8f50096ddb5988f1a55794fcd5672cbd28aeee",
+      "text": "O Rayquaza pode ter sido levado pela{NEWLINE}Equipe Rocket, mas sinto a confiança{CLEAR}firme como rocha entre você e os seus{CLEAR}Pokémon. Por mais Pokémon lendários que{CLEAR}a Equipe Rocket roube, ela jamais{CLEAR}venceria alguém como você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#41",
+      "source_sha256": "c402705e09f7b873f70cefb0a3d572b269f6060d056f63e1085adabb6465e561",
+      "text": "{VAR:0103:0}: Agradeço o apoio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#42",
+      "source_sha256": "5c80ccb2a36de7ffef6a232eb415c429acd9eaadb000ff71fb01e252b8df1198",
+      "text": "Agora que a Equipe Rocket se foi,{NEWLINE}preciso cumprir meu dever de chefe e{CLEAR}levar a Peregrinação da Ilha Quatro até{CLEAR}o fim. Então me perdoe por não{CLEAR}acompanhar você até a saída.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#43",
+      "source_sha256": "8b909860bf8d6de9fccdaa426ddcab46014f2d51fdf756bab5a4943c96f1048f",
+      "text": "{VAR:0103:0}: Falando na Peregrinação das{NEWLINE}Ilhas, eu me inscrevi nela na Ilha Sete.{CLEAR}Também vim ao Topo do Pilar Celeste para{CLEAR}completar a etapa da Ilha Quatro. Qual{CLEAR}é a sua prova?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#44",
+      "source_sha256": "5f0835d8e3e45fd3bae3c3601aade2ec1043b39b637ffaf670ed11a5c146f328",
+      "text": "Então o Campeão também está na{NEWLINE}Peregrinação das Ilhas?{SCROLL}Normalmente, para completar a prova da{NEWLINE}Ilha Quatro, é preciso atravessar a{CLEAR}Caverna da Ilha e me vencer no Topo do{CLEAR}Pilar Celeste. Mas acabei de ver a sua{CLEAR}força com os meus próprios olhos. Não{CLEAR}tenho a menor chance, então considere{CLEAR}cumprida a prova da Ilha Quatro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#45",
+      "source_sha256": "17818e0feab6316991cddf68dafe590e1e6093dd5505e168ac67a5949c52a43c",
+      "text": "{VAR:0103:0}: Entendi... Está bem. Então vou{NEWLINE}visitar as outras ilhas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#46",
+      "source_sha256": "ed6a4289435aeac7e8f7c98b242d32020f9c4be299335b5bdb4154e289d3820f",
+      "text": "Uhum. Boa viagem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0601#47",
+      "source_sha256": "4c91c9c8fe5ed26c4097649afd2f8178dc84a91e4302a82ddc48ce035f125c6e",
+      "text": "Proton: Tsc. Aquela raposa velha{NEWLINE}do Goodshow.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

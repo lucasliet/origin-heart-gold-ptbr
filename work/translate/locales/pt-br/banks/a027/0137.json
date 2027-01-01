@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 137,
+  "source_bank_sha256": "98a7bdc8911d1fabfa69915d26f6102e5f6aff0a9d0db4e288f3fdb565215dd6",
+  "strings": [
+    {
+      "ref": "a027/0137#0",
+      "source_sha256": "21cf0e06b3735ba715e024d8279721f21b4c789513230cff2c19ed66b8344e80",
+      "text": "Olááá, Pokéatleta exemplar!{SCROLL}... ... ...{SCROLL}O que foi? Está meio sem ânimo. De{NEWLINE}novo: olá!{SCROLL}Isso aí!{SCROLL}O irmãozão aqui se chama Maximo!{NEWLINE}Sou o apresentador do Pokéathlon.{CLEAR}Muito prazer!{SCROLL}Se tiver alguma dúvida sobre o{NEWLINE}Pokéathlon, explico tudo, do começo{CLEAR}ao fim!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#1",
+      "source_sha256": "971838d1f9aa6438d3c7befbdaeeaeb2a7f37d4b0cf8d7ef669b6b0d38a3dae9",
+      "text": "Maximo: Olá!{SCROLL}O irmãozão aqui vai contar tudo sobre o{NEWLINE}Pokéathlon, do começo ao fim!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#2",
+      "source_sha256": "8ff671b5467e857a9b990baec1c24bcce75cf57ddd127b596b5d904855cd6f2a",
+      "text": "Tem alguma pergunta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#3",
+      "source_sha256": "c99e02dcd7841491d1b2144a7be4a336841b57eba09da92bd15b5b72d0f76b63",
+      "text": "Quer saber sobre qual circuito? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#4",
+      "source_sha256": "8d9728ab8fcfb4987fd0c47df4faa52bf69bf989d7e3526cc2449fd084413445",
+      "text": "Quer saber sobre qual prova? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#5",
+      "source_sha256": "acf96f5ad05fd96060b767b0d236dae1148624752b17c9afc49c1d95547120f8",
+      "text": "Vou explicar o Pokéathlon!{SCROLL}O Pokéathlon é a amizade entre Pokémon{NEWLINE}e pessoas!{SCROLL}...Hum? Difícil de entender? Bom, em{NEWLINE}mais detalhes...{SCROLL}Três Pokémon formam uma equipe e{NEWLINE}competem em dez tipos de prova!{SCROLL}Eles superam todo tipo de obstáculo,{NEWLINE}e isso testa a amizade entre Pokémon{CLEAR}e pessoas!{SCROLL}Isso mesmo, é a própria amizade!{SCROLL}Deu para entender? Certo, tem mais{NEWLINE}alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#6",
+      "source_sha256": "e8871ed5d4957e28d0e067f1dbd65e9fd23d3d464fdf6982c84cb50a9ba8c047",
+      "text": "Vou explicar a prova “Barreiras”. Ela{NEWLINE}testa a velocidade.{SCROLL}O seu Pokémon precisa saltar quando a{NEWLINE}barreira chegar perto.{SCROLL}Se saltar na hora certa, passa por{NEWLINE}cima dela!{SCROLL}A soma dos tempos dos três Pokémon dá{NEWLINE}a pontuação da prova.{SCROLL}É uma prova para Pokémon velozes, que{NEWLINE}se movem depressa como o irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#7",
+      "source_sha256": "2e3b5d4e861ece77b37f68a71d38cd60c7d784ea22c37835a8d865b2499aa9df",
+      "text": "Vou explicar a prova “Pega-Bandeira”.{SCROLL}Os seus Pokémon trazem bandeiras da{NEWLINE}praia. Vence quem trouxer mais.{SCROLL}Só pegar as bandeiras não aumenta{NEWLINE}a pontuação.{SCROLL}É preciso voltar com elas.{SCROLL}É uma prova para Pokémon velozes e{NEWLINE}habilidosos, que se movem como o{CLEAR}irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#8",
+      "source_sha256": "48dddd2e98d7e1ce70ea09c21f26d3690607f864dbb3081533df9064ff9a8de2",
+      "text": "Vou explicar a prova{NEWLINE}“Empurra-Círculo”!{SCROLL}Nela, os seus Pokémon empurram os{NEWLINE}Pokémon dos oponentes.{SCROLL}Você ganha pontos enquanto os seus{NEWLINE}Pokémon ficarem dentro de um círculo.{SCROLL}A sua pontuação é a soma dos{NEWLINE}três Pokémon!{SCROLL}É uma prova para Pokémon fortes e{NEWLINE}resistentes, como o irmãozão aqui!{SCROLL}Deu para entender? Certo, tem mais{NEWLINE}alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#9",
+      "source_sha256": "2b008ff15cb074e8e4e524b8b967ad7ac2f3263ddb7574955591651ebdb90b5b",
+      "text": "Vou explicar a prova “Quebra-Blocos”. O{NEWLINE}nome já diz: é para quebrar blocos.{SCROLL}O número de blocos quebrados é a{NEWLINE}sua pontuação.{SCROLL}Bem simples, né?{SCROLL}É uma prova para Pokémon poderosos,{NEWLINE}fortes como o irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#10",
+      "source_sha256": "a6a5af64bc22811f648934e222efce40df905baa3dac0dbe3d5dcca4aaa9b8bd",
+      "text": "Vou explicar a prova “Pega-Disco”. Os{NEWLINE}seus Pokémon saltam e pegam os discos{CLEAR}que vêm voando.{SCROLL}Quanto mais atrás pegarem o disco, mais{NEWLINE}pontos você ganha. O total de pontos é{CLEAR}a sua pontuação.{SCROLL}É uma prova para Pokémon fortes, que{NEWLINE}saltam alto como o irmãozão aqui!{SCROLL}Deu para entender? Certo, tem mais{NEWLINE}alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#11",
+      "source_sha256": "d6060d17f8f98c8e1d3aba1f56d02fbe21653603fe8e0460e8a4d4abbddd563f",
+      "text": "Vou explicar a prova “Salto na{NEWLINE}Lâmpada”. Os seus Pokémon quicam em{CLEAR}trampolins e tentam tocar nas{CLEAR}lâmpadas acesas!{SCROLL}Quanto mais lâmpadas tocarem, mais{NEWLINE}pontos você ganha.{SCROLL}O total de pontos é a sua pontuação.{SCROLL}É uma prova para Pokémon saltadores,{NEWLINE}cheios de mola como o irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#12",
+      "source_sha256": "997134aac55d31ce3f9bc13b52550640349133015bbf42b40a7dbec26441b6de",
+      "text": "Vou explicar a prova “Revezamento”.{NEWLINE}Os seus três Pokémon se revezam{CLEAR}para correr o máximo que puderem em{CLEAR}90 segundos.{SCROLL}A distância percorrida é a pontuação.{SCROLL}É uma prova para Pokémon velozes e{NEWLINE}resistentes... Iguaizinhos ao{CLEAR}irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#13",
+      "source_sha256": "4f509cd98acb3f551eb3439dffb0e2e897e91d35994fad2e705667b99ef424ab",
+      "text": "Vou explicar a prova “Derruba-Ringue”.{NEWLINE}Os seus Pokémon tentam derrubar os{CLEAR}outros do ringue.{SCROLL}Bloquear com sucesso vale um ponto.{NEWLINE}Pular em cima do oponente e prendê-lo{CLEAR}vale dois.{SCROLL}Se derrubarem outro Pokémon do ringue,{NEWLINE}você ganha dez pontos.{SCROLL}É uma prova para Pokémon resistentes{NEWLINE}como o irmãozão aqui!{SCROLL}Deu para entender? Certo, tem mais{NEWLINE}alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#14",
+      "source_sha256": "b109f12d0147105fb9a204ada4009506f539765671703b1917d23755093d91ae",
+      "text": "Vou explicar a prova “Guerra de Neve”.{SCROLL}Guerra de Neve é... bem, talvez você{NEWLINE}não entenda... Ah, é ao pé da letra!{SCROLL}Quanto mais bolas de neve acertarem os{NEWLINE}outros Pokémon, maior a sua pontuação!{SCROLL}É uma prova para Pokémon fortes e{NEWLINE}habilidosos... Iguaizinhos ao{CLEAR}irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#15",
+      "source_sha256": "94b6133894532a84540473937ffcd8880a08ee142b3a8f275f4ca8b079d4aece",
+      "text": "Vou explicar a prova “Futebol”.{SCROLL}Os seus Pokémon mandam a bola para o{NEWLINE}gol das outras equipes.{SCROLL}Qualquer ponto do gol de outra{NEWLINE}equipe vale um ponto, e a bola{CLEAR}dourada vale dois.{SCROLL}O número de gols decide a colocação{NEWLINE}da equipe,{SCROLL}e a colocação decide a pontuação.{SCROLL}É uma prova para Pokémon fortes e{NEWLINE}habilidosos... Iguaizinhos ao{CLEAR}irmãozão aqui!{SCROLL}Deu para entender?{SCROLL}Certo, tem mais alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#16",
+      "source_sha256": "711ece4c891b3323280a9268dae1dd7e8b2cd022d96ea64cf5524f992b7b0ff6",
+      "text": "Jovem Pokéatleta!{SCROLL}Não se esqueça do alongamento do{NEWLINE}Pokéathlon antes do exercício!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#17",
+      "source_sha256": "132481fc919d49f8330b3f304cc10272d229e171a53ca71bb8515b6a15f0519a",
+      "text": "Eu? Quer saber do irmãozão? Oh, então{NEWLINE}você se interessa pelo irmãozão!{SCROLL}Ha-ha-ha! Não precisa ter vergonha!{SCROLL}O irmãozão aqui... ... ... ... ... ... ...{NEWLINE}...na verdade tem um gêmeo!{SCROLL}E sou o mais novo dos dois. Ou seja, o{NEWLINE}irmãozão também tem um irmãozão!{SCROLL}Deu para entender? Certo, tem mais{NEWLINE}alguma pergunta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#18",
+      "source_sha256": "6a7e3a71d6855af3c721bf289a1046b38e3485b27d66bb9f542349d7f1809eb1",
+      "text": "Rattata: Ratta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#19",
+      "source_sha256": "44b18600c1fbdc421aaad9832b3c58f20e25cb1b5df191751830c918f97a0456",
+      "text": "Rattata: Grrrr.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#20",
+      "source_sha256": "dd01cff89ac9e1d14a7e5f9af8564e124556d7ea093df75131993630d240cf10",
+      "text": "Machop: Auuur...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#21",
+      "source_sha256": "5b804182dff9b7530f73779869d9e50ab7dea8509b73874636c97b9efb45bd68",
+      "text": "Machop: Iaaaá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#22",
+      "source_sha256": "d02d1bcb634ee75a84fc682adab27efa4c5c68d8e1cb5479c4cdae6a6be774ab",
+      "text": "Butterfree: Flap, flap...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#23",
+      "source_sha256": "8cfe516ecbbab9fc0e42aa362f66397d4c0fc49112f7213dbe71f0841338b7ed",
+      "text": "Butterfree: Plim, plim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#24",
+      "source_sha256": "86155e577ba3b6fb3d1c92b6bb413e55b33f9465e45a83799fa03044b35eda30",
+      "text": "O Pokéathlon é decidido pela pontuação{NEWLINE}que você marca.{SCROLL}Dá para virar o jogo bem no finalzinho,{NEWLINE}então não dá para desgrudar os olhos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#25",
+      "source_sha256": "a3fb2831c3da354c477d6636921bb9797b8ac80b2e9ede22488c53d6907d69ee",
+      "text": "{VAR:0103:0} tem movimentos tão esplêndidos{NEWLINE}que não consigo desgrudar os olhos!{SCROLL}... ... ... Uau, é você mesmo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#26",
+      "source_sha256": "ab364466a7972d7cc4b649912b1cc95a0b58321ea2d35d27fe024719c3d72920",
+      "text": "Beba Suco de Bolota antes de competir!{SCROLL}Ele desperta ao máximo o Desempenho{NEWLINE}dos seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#27",
+      "source_sha256": "240bbb07c528e64708fc6cc5739ea4e9844d0f9b5f1bc471f2f2001aaafb6b7b",
+      "text": "Beba Suco de Bolota antes de competir!{SCROLL}O que você bebe, {VAR:0103:0}?{SCROLL}Se eu vir na loja de sucos, compro na{NEWLINE}hora! Sou seu fã!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#28",
+      "source_sha256": "8f48c48c04c61bfc9a512b826525db3a3eeb790690fb8d6d1ebad5c44ba2ad69",
+      "text": "A-a minha meta é usar{NEWLINE}Magikarp, Magikarp, para{CLEAR}vencer todos os circuitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#29",
+      "source_sha256": "c2bfc8732b937dddcdbf055b66e3f8938c0c336372e2b3cc996b33c55ce9d218",
+      "text": "{VAR:0103:0}!{SCROLL}A-a minha meta é vencer todos os{NEWLINE}circuitos com Magikarp!{SCROLL}O que devo fazer...{SCROLL}Como posso vencer com Magikarp?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#30",
+      "source_sha256": "4994a49aed30b9811aed4e6c0eeee2b81370b45c34def84018272bdad822bf5f",
+      "text": "Vou bater o meu recorde pessoal{NEWLINE}nas Barreiras!{SCROLL}Certo, qual Pokémon devo escolher...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#31",
+      "source_sha256": "2bec2cb03279d345744d088c908d7f39123064a1794acf91d75f2026b80a05f4",
+      "text": "Uau! Que surpresa! Você é {VAR:0103:0}, né?{SCROLL}Tento chegar ao seu nível, mas não{NEWLINE}consigo decidir com que Pokémon entrar!{CLEAR}Você é a cara do Pokéathlon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#32",
+      "source_sha256": "15505883c4529e1cc563ab3a405705920acad1909aa11d05a557eb76396892fd",
+      "text": "Uau! Aquele ali é o Magnus, o dono{NEWLINE}do Pokéathlon!{SCROLL}Ouvi dizer que uma vez ele venceu{NEWLINE}um Machamp na queda de braço.{CLEAR}Será verdade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#33",
+      "source_sha256": "49737a5218e33f292b8172846b4e8fe439f4d9b751951772ce44297e51d3c22b",
+      "text": "Uau! {VAR:0103:0}!{SCROLL}Sou muito fã! Que emoção! O que eu{NEWLINE}faço? Um autógrafo!! Me dê um{CLEAR}autógrafo, por favor!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#34",
+      "source_sha256": "c4accd1da2b6907bae3be5629df612b472ab2f747ed8671b2ad175105c39157b",
+      "text": "Aaargh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#35",
+      "source_sha256": "86405c64ebe42790538817ba06f6718ad1f98ffca83ab7202b31f65b3d21d1eb",
+      "text": "Aaargh! {VAR:0103:0}!{SCROLL}Você me faz rejuvenescer! Vou torcer{NEWLINE}por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#36",
+      "source_sha256": "7c5f5e2a0814df4577f2a40118b1bd48b5581fbcfc41d57c7d884a1c181516da",
+      "text": "Iiih!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#37",
+      "source_sha256": "02cd4bcb49d8e0acc39d66480b0e585527976bf35188eace0d31d4c8fac25eaf",
+      "text": "Minha nossa! É {VAR:0103:0}!{SCROLL}De perto, você é a cara do meu filho.{NEWLINE}Estou torcendo por você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#38",
+      "source_sha256": "2d49ed603ecf832c111ab26598bca3cf1a35d4ca559c14241a6f0be6c05e5a66",
+      "text": "Minha nossa! É {VAR:0103:0}!{SCROLL}De perto, você é a cara da minha filha.{NEWLINE}Estou torcendo por você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#39",
+      "source_sha256": "bd098052df174d3d27449132583f3f58d98a0aa679ebface98d4d074d2772ee4",
+      "text": "O meu namorado é Pokéatleta!{SCROLL}Mas é muito tímido,{SCROLL}então torço por vocês quietinha, à{NEWLINE}sombra deste pilar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#40",
+      "source_sha256": "59271e4def36d182d0765f0700b77765e3a48227c3529d9d230d0ee755ae6f1a",
+      "text": "Ele, suando com os seus Pokémon! Não{NEWLINE}acham que ele fica lindo?{SCROLL}Ah, mas talvez não brilhe tanto{NEWLINE}quanto {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#41",
+      "source_sha256": "444f63c51d061bb8205647d79863bc9585ede98e67b61badbf5da98815994f30",
+      "text": "Participar do Pokéathlon para aliviar o{NEWLINE}estresse. É assim que se faz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#42",
+      "source_sha256": "1f7f2863051c410110e54c3112d7fafb6fd03fd978cc15217eed799a19c6c560",
+      "text": "Não é verdade! Mãe que leva a coisa a{NEWLINE}sério é uma força da natureza!{SCROLL}A cara dela numa liquidação...{SCROLL}...Iiih! De dar medo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#43",
+      "source_sha256": "490ec5f56f399a8e84205579f48f61aba30be6305f839ffc6025ccc3f03f384e",
+      "text": "Todo pai sonha em ser o herói do filho.{SCROLL}O Pokéathlon... Vamos nessa!{SCROLL}Espere só para ver, filho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#44",
+      "source_sha256": "68f7d0130d177ab3ec3f0f62a7a2ff1b6c9ebe5035b75330d5036cf3714f47e7",
+      "text": "Oh, filho... O papai está tão sozinho!{SCROLL}Vamos, diga! Diga que quer ser como o{NEWLINE}seu pai!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#45",
+      "source_sha256": "d60ef7459ef2953149073677f056beadc304f0384bc1bcc2202f932ad1ff396a",
+      "text": "A mamãe vai competir!{SCROLL}Ela não mexe um músculo no dia a dia...{NEWLINE}Será que vai dar certo mesmo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#46",
+      "source_sha256": "8fe885866e8d9b94e10cba5a94c7b6311d35572e31c066666c9e287d2a6a7d79",
+      "text": "Quando eu crescer, quero ser tão forte{NEWLINE}quanto {VAR:0103:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#47",
+      "source_sha256": "d248e8efb77b6326c22e435ed1dec6fba77af3f841858e733d02566b28b9a16c",
+      "text": "Estou torcendo por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#48",
+      "source_sha256": "927c7693b8ed46fa7c3beaec2f934b4fd86e59c3c38981f128de840b7c96d957",
+      "text": "U-u-uau!! É {VAR:0103:0}!{SCROLL}Em carne e osso! Estou vendo em carne{NEWLINE}e osso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#49",
+      "source_sha256": "c28f7b25c0b6b2760d853d9d2681f9f64ce76f61ebffc220d58f0b01e6e3a16f",
+      "text": "Terminando agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#50",
+      "source_sha256": "66265bcf3dc6fda85a7f2359b794141a7b4ebec69dacdecddd22cd785583f9ac",
+      "text": "U-u-uau!! É {VAR:0103:0}!{SCROLL}Toca, toca, toca! Toquei em você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#51",
+      "source_sha256": "9b2eaa1204bda6e989c0bc711a736f5eae87c5c8fea9b8dcb94ea02d7e09a5f1",
+      "text": "Que surpresa, há outras senhoras{NEWLINE}como eu por aqui! Talvez eu também{CLEAR}devesse tentar!{SCROLL}Quero chegar perto do meu ídolo, o{NEWLINE}Pokéatleta Jet! Brincadeirinha, ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0137#52",
+      "source_sha256": "d83f2d42337014e7b9faad05abb6d2e2247ab0cb552c47ea8923010c07bd281c",
+      "text": "Iiih! {VAR:0103:0}!{SCROLL}Quando você compete, os olhos das{NEWLINE}garotas devem até brilhar!{SCROLL}Me dá um autógrafo...?{SCROLL}Ah, pare com isso! Não é para mim, viu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

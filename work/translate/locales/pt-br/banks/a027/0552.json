@@ -1,0 +1,2433 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 552,
+  "source_bank_sha256": "ab87b0af3f77d34bce6d9c0d50b184cf77842431e6d7273d6294c346d54829b5",
+  "strings": [
+    {
+      "ref": "a027/0552#0",
+      "source_sha256": "fe0d31f7e22c4c422972cd46a388bf521caa27a8d8f8e58df55e9c9edafb2102",
+      "text": "Eu sou o Earl! A Academia Pokémon é{NEWLINE}o máximo!{SCROLL}Não importa se você estuda aqui ou{NEWLINE}não, qualquer um pode aprender{CLEAR}muita coisa sobre Pokémon comigo.{SCROLL}E então, o que quer saber?{NEWLINE}Quer ouvir o segredo para ficar{CLEAR}mais forte? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#1",
+      "source_sha256": "6411f5fb036ec408e61b228cb9a7bfa8e3c8ee20e3c0fd7940365e67ed05d58e",
+      "text": "Então deixe que eu ensino!{SCROLL}O primeiro Pokémon da lista da{NEWLINE}equipe, no canto superior{CLEAR}esquerdo, é o que entra primeiro na{CLEAR}luta. Se você conhece a equipe do{CLEAR}oponente, troque o primeiro{CLEAR}conforme a situação!{SCROLL}Isso já dá uma enorme vantagem logo{NEWLINE}no começo da batalha!{SCROLL}O que mais quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#2",
+      "source_sha256": "fbbd008a52c10d6c8ed0454387c0d8868f41b97796d6c7863fefa8c0fc7a25ed",
+      "text": "Então, quer saber como criar bem{NEWLINE}os Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#3",
+      "source_sha256": "78dd371999e3718de7a977343b28aad20c1a3c3bd6b764471cda95083064a3cf",
+      "text": "Então deixe que eu ensino!{SCROLL}Todo Pokémon que entra na batalha{NEWLINE}recebe uma parte da experiência{CLEAR}da vitória.{SCROLL}Quem segura uma Partilha Exp. ganha{NEWLINE}experiência mesmo sem lutar.{SCROLL}Quem segura um Ovo da Sorte ganha{NEWLINE}muito mais experiência ao lutar!{SCROLL}Use tudo isso para subir o nível de{NEWLINE}mais Pokémon. É bem mais fácil{CLEAR}vencer assim do que com um só{CLEAR}Pokémon forte!{SCROLL}O que mais quer saber? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#4",
+      "source_sha256": "a617d77e1cf58df701777e1a2b0082fdeeca8bc72c3dde234cfebaabb47fac11",
+      "text": "Então, quer saber como{NEWLINE}batalhar bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#5",
+      "source_sha256": "48931143f740783e395a2e2051defcf6c84864cb1e094178cedeebc9c39cff57",
+      "text": "Então deixe que eu ensino!{SCROLL}Ninguém neste mundo consegue passar{NEWLINE}por cima da vantagem de tipo!{SCROLL}Ela é essencial em uma batalha de{NEWLINE}verdade! Ataque com golpes fortes{CLEAR}contra o oponente e troque na hora{CLEAR}certa para um Pokémon que resista bem.{CLEAR}Variar é lutar com inteligência!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#6",
+      "source_sha256": "5ee410de629cef032e4fcb787b77acea057a22523c83da01200c153f106c1fa5",
+      "text": "Se você usar na jornada tudo o que{NEWLINE}acabei de dizer, já vai ser bem forte.{SCROLL}E cuide bem dos Pokémon que{NEWLINE}capturar, viu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#7",
+      "source_sha256": "4057eb0c9c7181d86373b36ec682cbcbd9a33a42563012ae7442d87578389eb4",
+      "text": "Estou anotando a aula do professor.{SCROLL}É melhor copiar também o que está{NEWLINE}no quadro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#8",
+      "source_sha256": "99e19efb8e8fd29917f881ed26990573760c88dffb897f613c2398f1aa55401d",
+      "text": "Eu e a Cynthia somos melhores{NEWLINE}amigas. Não queria que ela fosse{CLEAR}embora... Buááá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#9",
+      "source_sha256": "e23fcf47a9d5b68a43354e291a80cb5de28242fbb2bd756cb9e321c21a42b2cb",
+      "text": "Nossa escola tem três alunos de{NEWLINE}intercâmbio: Silver, de Johto, Steven,{CLEAR}de Hoenn, e Cynthia, de Sinnoh.{SCROLL}Steven e Cynthia se formam hoje, e o{NEWLINE}Silver acabou de entrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#10",
+      "source_sha256": "e1adc3e336b1f78423532bf90cde7a123027c84ff00dc2b6a937bf028bd6f824",
+      "text": "Um Pokémon não usa remédio feito{NEWLINE}por pessoas, mesmo que esteja{CLEAR}segurando um.{SCROLL}Só quando segura uma fruta natural é{NEWLINE}que ele a come no momento certo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#11",
+      "source_sha256": "5d81da5b99fc8dab26ec8dc08f2ed9623ca1d4e357fe4bcc90386a7f6972839d",
+      "text": "Os Pokémon têm um poder{NEWLINE}chamado Habilidade!{SCROLL}Parece que é a espécie do Pokémon que{NEWLINE}define qual Habilidade ele tem.{SCROLL}Uma boa Habilidade pode deixar muito{NEWLINE}forte um Pokémon que parece comum!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#12",
+      "source_sha256": "7d2165d9504b4a7f003df92ed3725ccbabf6456be51029adc2e593ed2371ef33",
+      "text": "O quadro explica as condições de{NEWLINE}estado que os Pokémon podem sofrer{CLEAR}em batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#13",
+      "source_sha256": "90aed5c3cc9c0c266d05cc1f417227b098f50546c9edd0fedee4ccf1318cab75",
+      "text": "Ler sobre qual assunto? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#14",
+      "source_sha256": "c3b74ec5d54e5defd5c53b82023f0ca6a714b53e4f88f3cc7ecf1c66e066ca9e",
+      "text": "Um Pokémon envenenado perde PS{NEWLINE}aos poucos.{SCROLL}O veneno continua depois da batalha e{NEWLINE}tira PS enquanto você anda. Use um{CLEAR}Antídoto para curar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#15",
+      "source_sha256": "346543c0204afb877eb46872621d698daad6d56f6f07fa8782ce8a05b7433cda",
+      "text": "A paralisia reduz a Velocidade e às{NEWLINE}vezes impede o Pokémon de agir.{SCROLL}Ela continua depois da batalha. Use uma{NEWLINE}Cura Paralisia para curar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#16",
+      "source_sha256": "273e174f5094a9835bede6e60eb59662a623982fccb35e6ec89d88822cc82af5",
+      "text": "Um Pokémon dormindo só consegue usar{NEWLINE}dois golpes: Falar Dormindo e Ronco.{SCROLL}O sono continua depois da batalha. Use{NEWLINE}um Despertar para acordá-lo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#17",
+      "source_sha256": "375fec5e49365755accbb384b3c3dcc8fb46ccb86f86610cf42dccb4650d736d",
+      "text": "A queimadura tira PS aos poucos e{NEWLINE}também reduz o Ataque.{SCROLL}Ela continua depois da batalha. Use uma{NEWLINE}Cura Queimadura para curar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#18",
+      "source_sha256": "46ffe46dd028ce5d7868411e9fc524a791c1340bbf33ab97102e07133db28f99",
+      "text": "Um Pokémon congelado não consegue{NEWLINE}fazer nada.{SCROLL}Ele segue congelado depois da batalha.{NEWLINE}Use uma Cura Gelo para descongelar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#19",
+      "source_sha256": "ef9888e675a390cf48643c4db8bfea559ccd83283fbfad07034d17aeeab5605b",
+      "text": "É o caderno desta criança...{SCROLL}“Os ataques dos Pokémon são físicos{NEWLINE}ou especiais. A defesa também se{CLEAR}divide em física e especial.”{SCROLL}Continuar lendo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#20",
+      "source_sha256": "3edb4a852d27b8e061b0c1f378de8c8aaa7011eeb1ab6d53ea1655aa6e2d76e7",
+      "text": "“Cada Pokémon é bom em um tipo de{NEWLINE}ataque e de defesa. Use o seu forte{CLEAR}contra o ponto fraco do outro,{CLEAR}como na antiga história da corrida{CLEAR}de cavalos de Tian Ji!”{SCROLL}Continuar lendo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#21",
+      "source_sha256": "8a07569100cc6c691f06dc6f679f37c75e975961909aa5e591829db9cd9bbd56",
+      "text": "“Os Pokémon podem segurar itens, e{NEWLINE}às vezes um item muda muito o{CLEAR}desempenho na batalha.”{SCROLL}“Leia bem a descrição de cada um e{NEWLINE}dê o item certo ao seu Pokémon!”{SCROLL}Continuar lendo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#22",
+      "source_sha256": "2bcd5676c41e556af6a0c974d70274e55f73506b8f25f8f38acce054bbcc797b",
+      "text": "“Quem cria Pokémon e batalha com eles é{NEWLINE}chamado de Treinador Pokémon.”{SCROLL}“O objetivo de um Treinador é vencer os{NEWLINE}fortes Treinadores dos Ginásios Pokémon{CLEAR}de cada lugar!”{SCROLL}A próxima página está... em branco!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#23",
+      "source_sha256": "3931c39c2dad48a14f8a6571d146206df87007df191e00ac39efa7e1a8ce8557",
+      "text": "Garoto: Quero ficar bom em batalhas e{NEWLINE}virar um Treinador Sênior reconhecido{CLEAR}pela Liga Pokémon.{SCROLL}Aí recebo o auxílio de Treinador e levo{NEWLINE}uma vida digna e confortável.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#24",
+      "source_sha256": "3a5608f2697821a0126aa9ea52027ca53f762b81bf153bc029ad834045dc9c81",
+      "text": "VENENO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#25",
+      "source_sha256": "f6f37d69c0574cc03d9fec57e487c7bd77253f006ee12366399f3c0a1dbf18c5",
+      "text": "PARALISIA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#26",
+      "source_sha256": "01324e540d059cfc7acd971b6e2def26391371114fae2ab5a4b3c52c85684725",
+      "text": "SONO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#27",
+      "source_sha256": "1ad366f4b28037470c4db588b2ff93af12687f12b8763e3139576e28c410da20",
+      "text": "QUEIMADURA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#28",
+      "source_sha256": "e8399f36630b8da4c053de0c234582bf2c5eda5fc85b6a48ba40496686471146",
+      "text": "CONGELADO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#29",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#30",
+      "source_sha256": "06ef1a8c77de14bb3eaa5f3f6246d00ed107eb050f57aab616a7b75a3d024ad8",
+      "text": "Hum...{SCROLL}Pode me dizer qual é o tipo de Treinador{NEWLINE}de que você mais gosta?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#31",
+      "source_sha256": "c7f36cca372e931bbfe3f394947dddf4ddc75034bb2cebec8f0185036ad8318d",
+      "text": "Qual tipo de Treinador? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#32",
+      "source_sha256": "2b160907283cfb3747f3b243016d1fd880142c4d6e7865256aabd8bd8ae70a99",
+      "text": "{VAR:010E:0}, é? Legal, né? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#33",
+      "source_sha256": "3303aee61c49a593be3763575041ea5037eeb7a7259cb33b74744657bd5369cd",
+      "text": "Entendi. Se você gosta tanto assim{NEWLINE}de {VAR:010E:0}...{SCROLL}Vai ver que, para os outros, você{NEWLINE}também parece {VAR:010E:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#34",
+      "source_sha256": "7eb125fa4cb45dac6d7e73781873faacefbb180d68a5d97f1189429598d5d2d2",
+      "text": "Se um dia quiser me contar qual é o{NEWLINE}seu tipo de Treinador favorito, sou{CLEAR}todo ouvidos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#35",
+      "source_sha256": "9f341f3ee6555a4c351926908afc935363bfd9bfbf24d7a806d5b0c1c2d1f9ef",
+      "text": "Já aconteceu... de confundirem você{NEWLINE}com {VAR:010E:0}?{SCROLL}Se bem que eu também pareço outros{NEWLINE}tipos de Treinador.{SCROLL}Então...{SCROLL}Vou perguntar de novo. Pode me dizer{NEWLINE}qual é o seu tipo de Treinador favorito?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#36",
+      "source_sha256": "d28b04086d1e2e2430a38a8a503bb830c7ae039b97549b09ed4c31ac86606494",
+      "text": "Olá, estudante! Esta é a{NEWLINE}Academia Pokémon!{SCROLL}Pelo Cartão de Treinador, você é de{NEWLINE}Kanto, certo? Temos aqui dois alunos de{CLEAR}intercâmbio, vindos de outras regiões.{SCROLL}Se vencer os dois em nome dos{NEWLINE}Treinadores novatos de Kanto, eu lhe{CLEAR}dou uma bela recompensa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#37",
+      "source_sha256": "13bc0170570aa218d3149e86e31f417a5514d8ddaf295d1b6719027831edc6e0",
+      "text": "Depois que os alunos de intercâmbio se{NEWLINE}formaram, a Academia Pokémon ficou{CLEAR}tão quieta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#38",
+      "source_sha256": "2fdf9b5c45fa763afa40a4f12705c94a800e0ac815bcb46ece4b6f0180dce676",
+      "text": "Uau, você é incrível! E olha que esses{NEWLINE}dois são os nossos melhores alunos!{SCROLL}Como prometido, aceite isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#39",
+      "source_sha256": "35c977c92530b838f86f0093c2af4b9da7cc15a8a7b42624948655a8482be559",
+      "text": "Cynthia: Batalhar com um Treinador em{NEWLINE}viagem? Será a prova de formatura que{CLEAR}o professor preparou? Vou dar tudo{CLEAR}de mim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#40",
+      "source_sha256": "6ba68d5516f728abf9dd70305b78cb5156220428df264528dd1f92c952b24d7d",
+      "text": "Cynthia: Passei um tempo tão gostoso{NEWLINE}aqui. Sair em viagem para treinar ou{CLEAR}ficar na escola estudando? É tão{CLEAR}difícil escolher...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#41",
+      "source_sha256": "8ec84003f016a3361f18f695106a34d7d8cf5ae2a5b30fb1bae235ea8fd6d2d2",
+      "text": "Cynthia: Lutar com você me fez decidir.{NEWLINE}Vou sair em viagem para treinar.{CLEAR}Obrigada por me ajudar a escolher!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#42",
+      "source_sha256": "3828ef70f464916ee6a4ec38fefba74527c97d0141d4e7c41d08c691fb6adef5",
+      "text": "Steven: Uma batalha de verdade com um{NEWLINE}Treinador de Kanto, bem antes da{CLEAR}formatura. Com certeza vou aprender{CLEAR}algo novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#43",
+      "source_sha256": "91f93fd151bdbddbd8ceac65d655da6e33d51b76e6a516322d2dfc3ee14cc2fb",
+      "text": "Steven: Meu pai me mandou estudar em{NEWLINE}Kanto porque é a região com o melhor{CLEAR}nível em batalhas Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#44",
+      "source_sha256": "1aecc33feb2db1eb9508332f878eef971c82563e54a003b373b38c8dcb50d00f",
+      "text": "Steven: O sistema da Liga Pokémon, que{NEWLINE}nasceu aqui, tem muito a ensinar aos{CLEAR}Treinadores de Hoenn.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#45",
+      "source_sha256": "db50aac65f5ca07cab9c37f3d47e6ad77da35a9d5fc96c077f272e994470b1e3",
+      "text": "Silver: Eu e a minha mana nos{NEWLINE}conhecemos há muito tempo. Nem pense{CLEAR}em dar em cima dela!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#46",
+      "source_sha256": "49ca8b198dbe967bc9a9f9f94fae6decaec8eca2c60aa091a327ec39cfca0600",
+      "text": "Silver: O Red e eu somos velhos amigos.{NEWLINE}Somos bem mais próximos do que vocês{CLEAR}dois, com certeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#47",
+      "source_sha256": "9b13ed02029f52c799a8d31049ee07dfa962239a66cfba7a78728a1f50784583",
+      "text": "Silver: Humpf. Só porque deixei um{NEWLINE}cara do campo de treinamento fugir,{CLEAR}meu velho me chama aqui para dar{CLEAR}bronca. Precisava?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#48",
+      "source_sha256": "eaa69b758cab8959707700efdc4856e1e06fb3451bf0b2addbbc9d406260cf5f",
+      "text": "Gible: Gi...ooo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#49",
+      "source_sha256": "b3a0ad1aa052da347992f9a734d8ba06cfed61a6e78499e1689762cd2d26c20a",
+      "text": "Beldum: Be-Duuuuum!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#50",
+      "source_sha256": "a314ca7aacf91a2328260833ff7789c48422c41f394d5bdea11997d7ebfeafd4",
+      "text": "Green: Este é o Silver. Ele me{NEWLINE}ajudou em um momento difícil, quando{CLEAR}eu era criança.{SCROLL}Ele tem cara de mau, mas no fundo é{NEWLINE}bem bonzinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#51",
+      "source_sha256": "15de3ab11e16af818a9dae53e21dfea2a950717aed3a48f7ae5de8ab2f3bc358",
+      "text": "As Poké Bolas são o laço entre nós e os{NEWLINE}Pokémon. Use bem estas aqui e faça{CLEAR}muitos amigos!{SCROLL}Se quiser outro desafio de perguntas, é{NEWLINE}só falar com os nossos alunos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#52",
+      "source_sha256": "af76a8e1d01e3794deb77aec429e3aacd05351b690016e4f8e9b61710e7a1f2e",
+      "text": "Toda vez que olho para o lugar vazio da{NEWLINE}Cynthia, bate uma tristeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#53",
+      "source_sha256": "c1a0bf29d80f5e470caeff01f26f0ea27726e995c13cba33f80f98bad0cad4fb",
+      "text": "Todo Pokémon tem um tipo, e todo{NEWLINE}golpe também.{SCROLL}Quando os dois são do mesmo tipo, o{NEWLINE}poder do golpe aumenta em 50%.{SCROLL}É o chamado bônus de mesmo tipo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#54",
+      "source_sha256": "f78c6d934c7722ca918098ccd095648b148ca95cc489598286882b8d7079495b",
+      "text": "Aceitar o desafio de perguntas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#55",
+      "source_sha256": "14cf1c5a07d66dc2b1055921236d712009180cb0c9b886d0b7c28ab898cd2dba",
+      "text": "Ficou de queixo caído com o meu{NEWLINE}conhecimento, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#56",
+      "source_sha256": "dec057fc0f695dafc31b0fe5f37a8d70a517d5a8fcf47848cf582b765708f0ea",
+      "text": "Resposta errada! Pense bem e{NEWLINE}volte depois!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#57",
+      "source_sha256": "876c129c19f1c6deb5764d0e5a3b194d64f7d04c221e05b906f1583e56f5ce56",
+      "text": "Qual destes Pokémon tem o apelido{NEWLINE}de “Gorducho”?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#58",
+      "source_sha256": "667fc894525be1788d28bbc78b305eacece290b124f7e915870887a39ea43e09",
+      "text": "Dragonite",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#59",
+      "source_sha256": "ed9ef66f63e8a98a5e44e3270d57c3a3a9e4d27ed61435333bc20d7e59fd7aa8",
+      "text": "Snorlax",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#60",
+      "source_sha256": "34241e7d71514794f77cf6ed52500c4ab195933270254391eb2ea574deca574a",
+      "text": "Slowbro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#61",
+      "source_sha256": "ec22b2528ce72b047f8f09c87a1890a357cd236c27b82b535852b5b8a68ba5c6",
+      "text": "Slaking",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#62",
+      "source_sha256": "c78120ccc10407f71cd6b808d772070d864c9daca18a4cd75270831de2000544",
+      "text": "Qual destas Habilidades não tem efeito{NEWLINE}nenhum em batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#63",
+      "source_sha256": "988ca2a2c751fa586a1a80557871c068b82066575c4980158defcb5a582bc24c",
+      "text": "Magnetismo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#64",
+      "source_sha256": "30fe3f304c987528f0b76fd0ff6c01bc9263a4afc27f816808e4dc7973ca4c34",
+      "text": "Pressão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#65",
+      "source_sha256": "63bb2c21d7384a02fe54484066d213871f689d0f0f529f6c081c3afd62088c38",
+      "text": "Olhos Compostos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#66",
+      "source_sha256": "a9cdbb0c43394fc02fb0a2b4f0af279b60c7add467322641ef8d90fcad14252c",
+      "text": "Iluminação",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#67",
+      "source_sha256": "a07833c590f85176f80011960e6f197ff3621dc487509cf122f13fd011764041",
+      "text": "Qual destes Pokémon tem o maior{NEWLINE}Ataque base?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#68",
+      "source_sha256": "f86ad9eebf0e59fd77e2512276fdcba19f83064d20f5aa690d781585022bef59",
+      "text": "Leafeon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#69",
+      "source_sha256": "5d1596f8ea1de1fc68e7f1b6534508c920a0beddb388be30194476d5718b011d",
+      "text": "Vaporeon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#70",
+      "source_sha256": "882a639e99d2205a901b70f034132273d0b0bb77426afe99e2dc74ce15573a4d",
+      "text": "Flareon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#71",
+      "source_sha256": "19ab6b1cc8100206eef602e02fae7a256b8e67e8f6bb56c87625086fbba78bb8",
+      "text": "Jolteon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#72",
+      "source_sha256": "8b66c3945b9d558fa2aac906a678a23b40e9563a8e5b4f75c504b977d1a27b19",
+      "text": "Um Lickitung com Ritmo Próprio passa 5{NEWLINE}turnos sob um destes efeitos. Qual{CLEAR}deles tira mais PS?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#73",
+      "source_sha256": "ff839e93c6e6212564517094f974b1cedc4dcc9cba3a08bc120da0f6db1e9437",
+      "text": "Confusão",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#74",
+      "source_sha256": "e497bd274c724d9b4e17bdb4b1ef8b8651fdf769cdff5b3290dbf378a16edb75",
+      "text": "Veneno grave",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#75",
+      "source_sha256": "1ad366f4b28037470c4db588b2ff93af12687f12b8763e3139576e28c410da20",
+      "text": "Queimadura",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#76",
+      "source_sha256": "10ed9937c90a0be06277782b6e8210416da62ceb6b21bddf56b319d26cae2dca",
+      "text": "Semente Dreno",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#77",
+      "source_sha256": "2bd4f888ad8bc60279f57d1f9a44faaf601ad6bfd1e77a2b48bfa92b6ae044eb",
+      "text": "Última pergunta! Como a Liga Pokémon{NEWLINE}chama quem tem 4 Insígnias?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#78",
+      "source_sha256": "12ec24695e3ab2ef67e9643e9b4596f494b4be50b35bf2bf85d64a361a26ff1c",
+      "text": "Treinador Sênior",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#79",
+      "source_sha256": "d19ebf5b4f987173028312e6b02d58edcd7d3426db8fb2c67a3761e60f789809",
+      "text": "Treinador Novato",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#80",
+      "source_sha256": "4d28343c8665ec83512e7e4c3aa5d2412df0f2b1100b0cdc04a4ef16e0260db2",
+      "text": "Treinador Júnior",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#81",
+      "source_sha256": "e852a5d6450c5886483ec7d22c8b829c369f71ae3e53f36f920ba98a1f776a56",
+      "text": "Treinador Intermediário",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#82",
+      "source_sha256": "39c9f8114f1bce9d030459bc605156741a89badfe8151163890fd50371a90431",
+      "text": "Uau! Você acertou todas as minhas{NEWLINE}perguntas! Além de forte em batalha,{CLEAR}sabe muito!{SCROLL}Este é o item que uso quando estudo.{NEWLINE}Ele também funciona muito bem com{CLEAR}Pokémon. É seu!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#83",
+      "source_sha256": "46631148afd629b93a662a39e3ba212bd57e3b7159958e722c8e8771f237c710",
+      "text": "O Steven e a Cynthia se formaram e{NEWLINE}foram embora. Com a força que têm, com{CLEAR}certeza terão um futuro brilhante.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#84",
+      "source_sha256": "9461e021993c80c57191d3260f3ed0b4f2beb39e813eca4253783763887458c3",
+      "text": "O Silver foi embora antes de se{NEWLINE}formar... Será que foi para uma{CLEAR}escola melhor?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#85",
+      "source_sha256": "4558bef9b488eb33f7445832f0d6eccdee8322898e3022b270e2304d7bd9a52d",
+      "text": "Red: Este é o Silver. Ele me ajudou{NEWLINE}em um momento difícil, quando eu{CLEAR}era criança.{SCROLL}Ele tem cara de mau, mas no fundo é{NEWLINE}bem bonzinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#86",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#87",
+      "source_sha256": "e8398a40b01c3fc7a18305298282b45162f6555c9c2e53efacae908d4e00dd7b",
+      "text": "Que orgulho ver meus alunos Steven{NEWLINE}e Cynthia entre os 8 melhores da{CLEAR}Liga Índigo!{SCROLL}Mas hoje eles vieram se despedir, e isso{NEWLINE}me deixa tão triste... Ai, ai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#88",
+      "source_sha256": "3c8653501bc30d66c712ffede5f66fd23329ab068c0debb1ab7dafbc04a67a36",
+      "text": "Buááá... A Cynthia volta hoje para{NEWLINE}Sinnoh... Sabe-se lá quando vamos nos{CLEAR}ver de novo... Buááá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#89",
+      "source_sha256": "9d8d4f318fa10223bbf977b0dc3c713666eda707096918cbfaa0e09aff15c44e",
+      "text": "A gente tinha um colega muito metido, o{NEWLINE}Silver. Vivia se achando e desprezando{CLEAR}todo mundo.{SCROLL}Mas os nossos veteranos Steven e{NEWLINE}Cynthia, alunos desta escola, ficaram{CLEAR}entre os 8 melhores da Liga Índigo!{SCROLL}Isso prova como a nossa escola{NEWLINE}é incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#90",
+      "source_sha256": "5a2a420ab41d5818778aeb229ce779f1ce855ecd416be1f091b1738393a6218d",
+      "text": "Garchomp: Gar-chom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#91",
+      "source_sha256": "750cfc273c017db50775f88548f8163c2f912bf2ae84fd85a8b1924256643c49",
+      "text": "Cynthia: {VAR:0103:0}... Snif, snif... Já{NEWLINE}estou indo embora. Vou sentir tanta{CLEAR}saudade daqui... Snif...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#92",
+      "source_sha256": "61c107d3e8496a03795a20a2f276d91fc4b50201069bbcb71e0b7b9e15160050",
+      "text": "Cynthia: {VAR:0103:0}, é raro eu vir a{NEWLINE}Kanto, então quis passar na escola.{SCROLL}Está igualzinha a quatro anos atrás.{NEWLINE}Que sensação boa, tão familiar.{SCROLL}Cynthia: Pensando bem, foi aqui mesmo{NEWLINE}que nos conhecemos, em uma batalha.{SCROLL}O tempo passou, e nós dois ficamos{NEWLINE}mais fortes.{SCROLL}Que tal batalhar comigo de novo e{NEWLINE}relembrar o dia em que nos conhecemos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#93",
+      "source_sha256": "3a469982a0964c9c5e1ccefeb196de132f4f90750aff08e79eb128a7f028c7a9",
+      "text": "Cynthia: Hã? Você não quer{NEWLINE}batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#94",
+      "source_sha256": "afdb8642d8dbae21b9b771a4efdab25f97fe0117f9277b4b2a3c45a489605729",
+      "text": "Cynthia: Prefere batalha individual ou{NEWLINE}em dupla?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#95",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#96",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#97",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#98",
+      "source_sha256": "d99556de1402b4485b094ece8f9ed1ea18910f4b1dd55b4016740ded88ed408e",
+      "text": "Cynthia: Vou com tudo, viu? Tome{NEWLINE}cuidado, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#99",
+      "source_sha256": "feaf43b5cc7a461be264220dbb328fc5ce58332683e552daff299d2024248f23",
+      "text": "Cynthia: Uau, só podia ser {VAR:0103:0}! O{NEWLINE}título de Treinador mais forte é{CLEAR}mesmo seu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#100",
+      "source_sha256": "6383e8a2d5f43ef528e27c37b04288cd88bcf148948ed87d2971d95fff1f0ccc",
+      "text": "Cynthia: Para uma batalha em dupla é{NEWLINE}preciso ter pelo menos dois Pokémon.{CLEAR}Você não tem o bastante com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#101",
+      "source_sha256": "7cc7706b2c8b115844aa38d12b2af64df195885f9ff2a941eaf0abf08e4f94d9",
+      "text": "Ho-ho! Steven e Cynthia, dois alunos{NEWLINE}formados aqui, viraram Campeões da Liga{CLEAR}de Hoenn e de Sinnoh! Isso prova muito{CLEAR}bem que...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#102",
+      "source_sha256": "527798152299d0e2057f6fab0be323543011ce3401104d632af3ec430d2df413",
+      "text": "Eu sou o Earl! A Academia Pokémon é{NEWLINE}o máximo!{SCROLL}Estudando aqui ou não, qualquer um{NEWLINE}pode aprender muita coisa sobre{CLEAR}Pokémon comigo.{SCROLL}E então, o que quer saber?{NEWLINE}Quer ouvir o segredo para ficar{CLEAR}mais forte? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#103",
+      "source_sha256": "48bf55a8f6b953aa566f3c4475c99a2b7b4b4297faafa4666e087b989be6c6a4",
+      "text": "A Cynthia voltou para me ver!{NEWLINE}Buááá... Que alegria reencontrar{CLEAR}minha melhor amiga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#104",
+      "source_sha256": "d05265dc6d897b84fde7ec9ed3718c9935711806475cce8ccfdde86e00f184e7",
+      "text": "Ouvi dizer que a Cynthia{NEWLINE}está namorando.{SCROLL}Como será o namorado de uma garota{NEWLINE}tão incrível?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#105",
+      "source_sha256": "9ed0e0fad2c4b94ab321c76711bb23e46b3a6b3947a35bc0842368060deefe72",
+      "text": "Garchomp: Gaaar-chom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#106",
+      "source_sha256": "3b4904292d0347f6387933bbd573252fb228759f7e92a9edb78d0e1d33dabc4d",
+      "text": "Cynthia: Como você demora, {VAR:0103:0}!{NEWLINE}Estou esperando há um tempão. Não é{CLEAR}legal um namorado viver sumindo, sabia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#107",
+      "source_sha256": "b1c945c960aff52ea4c984e2690bca8026bf07f79e5593360ae8a062ec20b7eb",
+      "text": "Vamos dar uma volta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#108",
+      "source_sha256": "d4ea825677f90bec91da6d25ca2b1444afed821d5fce154715ae1dc1a4d13fb2",
+      "text": "Quero batalhar com você",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#109",
+      "source_sha256": "f12cd76253b321fe10b63155a7c6eb3f178193237fdf4430203e25057f980b58",
+      "text": "Estou ocupado. Até mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#110",
+      "source_sha256": "8073c8acf071488e1657a7de1dfced21242cc501502547e8108974c2eea690db",
+      "text": "Cynthia: Vou ficar mais um tempo por{NEWLINE}aqui. Se não estiver ocupado, venha me{CLEAR}fazer companhia mais vezes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#111",
+      "source_sha256": "f627a17b017ddbe602b485a6626601eabcc5b8aaa8f5d6069b3f47ecffcc75a9",
+      "text": "Cynthia: Este é o nosso primeiro{NEWLINE}encontro desde que começamos a{CLEAR}namorar? Que ansiedade! Aonde vamos?{SCROLL}Em Kanto, o Monte Moon e o Cabo de{NEWLINE}Cerulean são ótimos para um passeio{CLEAR}a dois...{SCROLL}Mas nunca viajei com você por Johto, e{NEWLINE}também adoraria passear por lá...{SCROLL}Ai, que difícil escolher!{SCROLL}Decida você, {VAR:0103:0}. Aonde vamos no{NEWLINE}nosso encontro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#112",
+      "source_sha256": "8a39b24a638b75f37f915defe65d5a7a99f720eb2fee0450dbd83cca58975645",
+      "text": "{VAR:0103:0}: A gente só viajou junto por{NEWLINE}Kanto e nunca foi a Johto. Que tal{CLEAR}conhecer Johto desta vez?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#113",
+      "source_sha256": "560838592d8b24765c94348f7a22a17e154f17896e5249e55a6e4986713b0b5b",
+      "text": "Cynthia: Adorei! E aonde exatamente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#114",
+      "source_sha256": "559999906e71b05d6f89ab3012bb60ea198197f3e4f2cefb259029641d2c60f7",
+      "text": "{VAR:0103:0}: Venha comigo. Você vai saber{NEWLINE}quando chegarmos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#115",
+      "source_sha256": "9f0abcadc19120d6253761786e2cd2ca0628ec7b817f7fcda083d2c9c58c259f",
+      "text": "Cynthia: Ho-ho, fazendo mistério? Até{NEWLINE}que isso dá um charme a mais.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#116",
+      "source_sha256": "566772cf0327025ba219eca5bd54aec5f1769ce0b54d86bd5fbb134e9ddd8965",
+      "text": "Boas-vindas a bordo do novo S.S. Anne!{NEWLINE}Qual é o seu destino?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#117",
+      "source_sha256": "63f2ba8527e1cf54d0524e119b7412241e498188dc64920ad274a695ffe25ab5",
+      "text": "{VAR:0103:0}: Minha namorada e eu{NEWLINE}queremos ir à Cidade de Olivine. Aqui{CLEAR}estão as passagens.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#118",
+      "source_sha256": "9818f4a3960ee0c52de5e00fb5ffe09642b021bc3c9f657936afff14b87c4ff0",
+      "text": "Certo. Destino: Cidade de Olivine.{NEWLINE}Podem embarcar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#119",
+      "source_sha256": "2e09e077469cf7f1ab9e064cd13abbcdf00cc8e58eda3f6590c494adc9177869",
+      "text": "{VAR:0103:0}: É a primeira vez que ando de{NEWLINE}navio com você, Cynthia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#120",
+      "source_sha256": "0dc301afc70d499445db8b35629a75c7ff6a6e156fdfec6c1207f31035b01b79",
+      "text": "Cynthia: Uhum. E é a primeira vez que{NEWLINE}fico assim, a sós com você, {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#121",
+      "source_sha256": "ca5cc17b7967a078f5237de8a7ab56102da31ad6feafe62506f5325552f60350",
+      "text": "{VAR:0103:0}: Cynthia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#122",
+      "source_sha256": "f82e89156779de71bcb3d66816edbca39e02673c7ba710bc860a57dedd023c07",
+      "text": "O cruzeiro de luxo S.S. Anne chegou ao{NEWLINE}Porto de Olivine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#123",
+      "source_sha256": "366d7cff31c7f9b5440d628692dc1359befd098f186295edf0762118292cc4ab",
+      "text": "{VAR:0103:0}: O navio atracou. Vamos...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#124",
+      "source_sha256": "d91508d74a72f9187acf2216dd94b681154e00d4fac317d8744b8da3bd179fd4",
+      "text": "Cynthia: Tá, vamos...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#125",
+      "source_sha256": "f309f1df21d3c15914aec841079d5c8b04962c2b4b06f0e1f3dd306698b17e2c",
+      "text": "{VAR:0103:0}: Este é o Farol de Olivine. Que{NEWLINE}vista bonita, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#126",
+      "source_sha256": "cd46c3590933847598be362c1c75cd6e0a8f73666d2294dc2dd2fd511a913240",
+      "text": "Cynthia: É mesmo! Dá para ver tão{NEWLINE}longe daqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#127",
+      "source_sha256": "f9919d70c64fbdd025f62a9352a14cf8803d6bb76913bee76abcc4afd07e548e",
+      "text": "{VAR:0103:0}: Olhe ali, a nordeste. Aquela é{NEWLINE}a Cidade de Ecruteak.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#128",
+      "source_sha256": "344f24aee7331a023190ed82907cc0441c0db8f8f0f34797835519be35ee7ad1",
+      "text": "Cynthia: Uau, daqui dá para ver até a{NEWLINE}Torre Queimada e a Torre dos Sinos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#129",
+      "source_sha256": "92d87165565cb9db3e32a92966244286e1006a238decf3173346a1fff3782e34",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#130",
+      "source_sha256": "d1287a92aa839be3a86d3eac6d6ff754c227786f8c7aaac9d720f75aebdb46c7",
+      "text": "{VAR:0103:0}: Quando viajei por Johto,{NEWLINE}lutei contra a Equipe Rocket na{CLEAR}Torre Queimada.{SCROLL}Depois, aqui mesmo no Farol de Olivine,{NEWLINE}enfrentei um bando deles para salvar o{CLEAR}Ampharos Amphy.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#131",
+      "source_sha256": "57f555cab9a9925ec26773993bd39a95b3005f3dc8776517038ae4378ab5caa7",
+      "text": "Cynthia: Vida de Campeão é mesmo{NEWLINE}corrida, hein, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#132",
+      "source_sha256": "5db87a42fb7caeb1292b472f6c6217398a6c4cb4039e5c08942bcb6a2585ed90",
+      "text": "{VAR:0103:0}: Faz parte da função, não tem{NEWLINE}jeito. Ainda bem que a Equipe Rocket{CLEAR}acabou. Agora as coisas devem ficar{CLEAR}mais tranquilas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#133",
+      "source_sha256": "a0d20e249cd179475d26638c28c6d5c0dd77cbb228280e861045fdcd5408ca3b",
+      "text": "Cynthia: Na verdade, faz pouco tempo{NEWLINE}que sou Campeã de Sinnoh, e ainda não{CLEAR}sei bem como ser uma boa Campeã.{SCROLL}Você é o maior Campeão da história da{NEWLINE}Liga. Pode me contar o que aprendeu?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#134",
+      "source_sha256": "1fa3dbef5ed4321904de44490b51e5cbbec51bbb9b5c559392bfa9173edec15b",
+      "text": "{VAR:0103:0}: Bom... Não sei dizer{NEWLINE}exatamente o que fazer.{SCROLL}Mas mantenha firme o senso de justiça{NEWLINE}que você tem no coração e ajude os{CLEAR}outros como puder. Acho que assim já dá{CLEAR}para ser uma boa Campeã, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#135",
+      "source_sha256": "906e4bac85b047840a8a334eb5e1832980d1ae10704cae0776d7ab12896a842e",
+      "text": "Cynthia: Parece simples, mas aposto que{NEWLINE}na prática não é nada fácil. Se um dia eu{CLEAR}tiver problemas, você tem que vir me{CLEAR}ajudar, hein, {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#136",
+      "source_sha256": "71b15d51c001e7833a5888d513e4bb9febebdb7843b8abcab20b3ef91d06b809",
+      "text": "{VAR:0103:0}: Claro que sim. Afinal, eu sou{NEWLINE}o seu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#137",
+      "source_sha256": "fff7d40bfc6e7d24d1753eced294b2a97c584352e7ec316496d748df08812a07",
+      "text": "Cynthia: Meu namorado, é claro!{SCROLL}Cynthia: Vem cá, me dá um beijo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#138",
+      "source_sha256": "b64d6a17dc3a5d40e45c9295a0e947b261a6586286ce064f9cd5f52e68c0d229",
+      "text": "{VAR:0103:0}: Está ficando tarde. Vamos{NEWLINE}voltar para a Cidade de Viridian?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#139",
+      "source_sha256": "013ca8b4870bf34a35a4537126c898518e04ebec240751de2e4c6bf99c787bb8",
+      "text": "Cynthia: Uhum, vamos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#140",
+      "source_sha256": "edda1723ae0182bf204d54e5dbe5c2e819454ee96484b71a06d5531344a53b84",
+      "text": "Cynthia: Passear com você é tão{NEWLINE}divertido, {VAR:0103:0}! Quando tiver tempo,{CLEAR}vamos sair de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#141",
+      "source_sha256": "63ae8bb3604660ce5a66a98213193326628bdd879fad3df598d28cd2af939542",
+      "text": "{VAR:0103:0}: Da última vez que viajei por{NEWLINE}Johto, a Zona de Lazer tinha acabado{CLEAR}de abrir.{SCROLL}Mas eu estava em missão e nem consegui{NEWLINE}relaxar direito. Agora finalmente{CLEAR}tenho tempo.{SCROLL}Cynthia, quer conhecer a Zona de{NEWLINE}Lazer comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#142",
+      "source_sha256": "556e1acce041177b4b298232c3da15d6d6996b1fecdbaa7b001a81d479d58886",
+      "text": "Cynthia: Zona de Lazer? Só de ouvir já{NEWLINE}parece relaxante e divertido! O que{CLEAR}estamos esperando? Vamos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#143",
+      "source_sha256": "a7dd4dd4f3944a9726c61006b48d44905981f3254765ea3a4d683a881275ee17",
+      "text": "Cynthia: Nossa, que animação! Nem sei{NEWLINE}para onde olhar. Por onde começamos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#144",
+      "source_sha256": "5c3ad008c2ac96641cf374cbb6cac3bed609454f0d04519e8e70b5a053303b46",
+      "text": "{VAR:0103:0}: Não precisamos de plano.{NEWLINE}Vamos só andar por aí.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#145",
+      "source_sha256": "e854cce8597c867282fbb9f95a70cf74b0eebd6584d9ea9730c99dbf072766a5",
+      "text": "Cynthia: Hum... Mas até para andar por{NEWLINE}aí é preciso escolher um lado. Para{CLEAR}onde vamos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#146",
+      "source_sha256": "d6d3241d67b9ff0c73c37ff7757b738ef4effc774b372cd7ca5adeec8807c955",
+      "text": "{VAR:0103:0}: Se não consegue decidir,{NEWLINE}Cynthia, é só vir comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#147",
+      "source_sha256": "c70a36f5f753deee23eec47d185ea8039af4a606fa07a7c9648a8f1100711a5e",
+      "text": "Cynthia: Está bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#148",
+      "source_sha256": "d4d6e47e6a31cb642c59ced06bdaf10433c588b59e94e00eb167ee4d185130ff",
+      "text": "Cynthia: Uau, quantas barraquinhas!{NEWLINE}Que animação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#149",
+      "source_sha256": "676eaa56e49dda26e483d91748b226b273caf576a34e767b0f2dd669647755f2",
+      "text": "Cynthia: Hã? Tem uma cerca ali{NEWLINE}na frente...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#150",
+      "source_sha256": "1353fdfd24dfc84743dbc91a5ff5184efb0d2aca070d6745cfaa5c778d92c995",
+      "text": "Cynthia: Com licença, não pode passar{NEWLINE}daqui? Por que tem uma cerca?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#151",
+      "source_sha256": "7a9ddf0d7d4ce9a26b935b0f867f71e429378b9b062ea351c6ede9cfb2805d98",
+      "text": "Ah, daqui em diante é a área de{NEWLINE}proteção dos Pokémon selvagens.{SCROLL}A construção da Zona de Lazer já tomou{NEWLINE}uma parte do habitat deles.{SCROLL}Por isso, o que restou precisa de{NEWLINE}proteção total, para que eles{CLEAR}possam se reproduzir de forma{CLEAR}natural e saudável.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#152",
+      "source_sha256": "efe3d48c7fcb4142a2e700950ca51689d95022da2824ea0eea4f4c0a3b5917e1",
+      "text": "Cynthia: Entendi. Fazer pessoas e{NEWLINE}Pokémon dividirem os recursos e{CLEAR}viverem em harmonia é mesmo uma{CLEAR}ciência complexa...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#153",
+      "source_sha256": "0a7de37b29f8da0f6cb02eb51f4468bbd943bf4ebff611b51c1ba47c88eb9287",
+      "text": "{VAR:0103:0}: Já que não dá para passar{NEWLINE}daqui, vamos dar uma olhada ali?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#154",
+      "source_sha256": "c70a36f5f753deee23eec47d185ea8039af4a606fa07a7c9648a8f1100711a5e",
+      "text": "Cynthia: Está bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#155",
+      "source_sha256": "3de7450ba695058551d3a860fcb13191e36d643040c54504d7100efdedc0b566",
+      "text": "Cynthia: Uau, quantas flores! Ficar com{NEWLINE}você bem no meio do canteiro, {VAR:0103:0},{CLEAR}seria tão romântico...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#156",
+      "source_sha256": "c89d53c75d30c498c7e13fc6c8f6f3bbd0674b3523b23bc43f7d2e1f198d3b86",
+      "text": "{VAR:0103:0}: Isso é fácil! Vamos lá!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#157",
+      "source_sha256": "63f0db3bbf93881198af8d1ca473baf18dff03442d161f687bb3a8f72241bec7",
+      "text": "{VAR:FF01:200}Esperem!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#158",
+      "source_sha256": "d5e93af8fbf19f6e094068fe6f3dbabaa37dee1654b9839109f5f15454f71c90",
+      "text": "O canteiro ali na frente é o palco{NEWLINE}da festa dos vencedores da Batalha{CLEAR}em Dupla de Casais. Agora ninguém{CLEAR}pode entrar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#159",
+      "source_sha256": "1e977a4c3fc8de56e0ca38380021fd4e36e8237be348dd48f7d654ca71541d1a",
+      "text": "Cynthia: Batalha em Dupla de Casais?{NEWLINE}Que competição é essa? A gente também{CLEAR}pode participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#160",
+      "source_sha256": "45873e21a2fbbc1adfa9f94b5e96635dec8b4b6061a4c94dd58d25375e535461",
+      "text": "A Batalha em Dupla de Casais é uma{NEWLINE}disputa Pokémon, só por diversão, que{CLEAR}a Zona de Lazer faz para os casais que{CLEAR}visitam o lugar. Qualquer casal pode{CLEAR}se inscrever.{SCROLL}Vai começar daqui a pouco. Se quiserem{NEWLINE}participar, corram até o campo de{CLEAR}batalha, ao sul, e façam a inscrição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#161",
+      "source_sha256": "18a0738ae05600080d5d01c9df95edfdb956d83f59cd7022e6a9eb6474f7f13f",
+      "text": "Cynthia: Parece divertido, {VAR:0103:0}.{NEWLINE}Vamos nos inscrever também?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#162",
+      "source_sha256": "f29c44aae429675768e7c8b8ece5febe9bdde42f2403a7cc283534fb34f9d6ad",
+      "text": "{VAR:0103:0}: Vamos! Assim posso lutar ao{NEWLINE}seu lado de novo, Cynthia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#163",
+      "source_sha256": "f8ecb75b9ed319b187c056f5a28c7d4e333116ae0881472fc92c377f0e2fb60d",
+      "text": "{VAR:0103:0}: Olá, senhor apresentador.{NEWLINE}Soubemos que há uma competição em{CLEAR}dupla aqui. Ainda dá para se inscrever?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#164",
+      "source_sha256": "b6cd9bfdd2113fa62ea6c8e3b518b3682210c605a66e727c0d3c0916809e42c3",
+      "text": "Ora, ora, a Batalha em Dupla de Casais{NEWLINE}de hoje está um sucesso!{SCROLL}Um casal apaixonado se inscrevendo bem{NEWLINE}na hora de começar!{SCROLL}Enfim, que bom ter vocês dois na{NEWLINE}competição! As batalhas em dupla já vão{CLEAR}começar. Tomem seus lugares ao lado do{CLEAR}campo de batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#165",
+      "source_sha256": "69387b83a8a478a1fc3c1516f5806ea7876b2b3154c99bef5060e036ad02b62b",
+      "text": "Olá a todos! Já vai começar a atração{NEWLINE}especial da Zona de Lazer: a Batalha em{CLEAR}Dupla de Casais!{SCROLL}Vou explicar rapidinho as regras. O{NEWLINE}casal que vencer a primeira luta fica{CLEAR}no palco.{SCROLL}Depois, ele enfrenta, um após o outro,{NEWLINE}cada casal que subir.{SCROLL}Quando todos os inscritos tiverem{NEWLINE}lutado ao menos uma vez, o casal com{CLEAR}mais vitórias será o campeão!{SCROLL}E o casal campeão vai receber os votos{NEWLINE}de felicidade de todos os visitantes da{CLEAR}Zona de Lazer.{SCROLL}Agora, neste lugar tão alegre,{NEWLINE}aproveitem batalhas Pokémon cheias de{CLEAR}amor e emoção!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#166",
+      "source_sha256": "911eb0489a041cba1d2649e05c81431f55c9b8b084d22251540c4667afb53f65",
+      "text": "E agora, recebam os dois casais da{NEWLINE}primeira batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#167",
+      "source_sha256": "984d9a100717032c5befa63ec51235ea091c798998fbf84b5bdd1e9b6a29bea5",
+      "text": "{VAR:0103:0}: Cynthia, eles são Treinadores{NEWLINE}comuns. Você vai lutar pra valer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#168",
+      "source_sha256": "fc6b97d9ec51729beea60e687f60f414f7df5af5838abddc1de676c3a51492fc",
+      "text": "Cynthia: É claro!{SCROLL}Sou a Campeã de Sinnoh e preciso levar{NEWLINE}qualquer batalha a sério!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#169",
+      "source_sha256": "6a9107ab38626a1346e092de59ed1ce8f0b0646718ab5cfdc835d4cf1ea1696c",
+      "text": "Muito bem! A primeira batalha em dupla{NEWLINE}de casais começa agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#170",
+      "source_sha256": "fb0a8ca4564f307f04b4221cf67db1b973020f31d60e8cea825054a7a1665724",
+      "text": "Uau! Que luta desigual! Nunca vi um{NEWLINE}casal tão forte aqui na Zona de Lazer!{SCROLL}Vamos à segunda batalha! Que suba o{NEWLINE}segundo casal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#171",
+      "source_sha256": "d2e17cc3dd8964071bc0432c0dd986e9d16a4eae2e00e27803c82464e0ce17c7",
+      "text": "Força! Estou torcendo por vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#172",
+      "source_sha256": "1e33312c1fff707074c6b8c181440ca92cd7bc711185b5679bc2850204c730b8",
+      "text": "Ninguém pode deter o nosso{NEWLINE}amor ardente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#173",
+      "source_sha256": "ef71b2de524b030412de003258425d49eee038da6f8c5b7ca7c466cd46deaf6b",
+      "text": "Nem um Campeão da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#174",
+      "source_sha256": "3f3146d5a309c729d1a29803d3391691193d189d8cb4f8319df0caeded5b4f90",
+      "text": "A parte mais doce do amor é aquele{NEWLINE}comecinho tímido, quando o casal acabou{CLEAR}de se juntar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#175",
+      "source_sha256": "00309ac6c73115e89a79d5a1ac6940c705cc0057ec5d0957b4f34b1bc5a150f2",
+      "text": "A gente pode ser tímido, mas{NEWLINE}fraco, nunca! Vamos mostrar do{CLEAR}que somos capazes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#176",
+      "source_sha256": "c8cdd889f997270cb22fefc3479df81ad87af15b7fd4857436071e73cc108be4",
+      "text": "Muito bem! Que comece a batalha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#177",
+      "source_sha256": "0631855737038044b9fedaf4376ad7684f0542fdd4b176632839248fed4d13c2",
+      "text": "Que vitória inacreditável e esmagadora!{NEWLINE}Parabéns ao nosso casal vencedor!{SCROLL}Que suba o próximo casal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#178",
+      "source_sha256": "001de74e86def094a65b25950237a46cf4ca2a3041e0832bd19e0696d925640e",
+      "text": "Vai, papai! Vai, mamãe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#179",
+      "source_sha256": "2c7466df65408a922615ac9954550be9c19d6f09781317c4c830e99e59fa2008",
+      "text": "Ter e criar filhos é uma{NEWLINE}pressão enorme...{SCROLL}mas também nos deu uma felicidade que{NEWLINE}nunca tínhamos conhecido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#180",
+      "source_sha256": "deac5bdeafd171d9a8393ff57692a6c474e202cb3cb553d616baab7241418e7d",
+      "text": "Tomara que um dia vocês também{NEWLINE}conheçam essa felicidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#181",
+      "source_sha256": "849983d8c91077c7caa06eb647ace6207ef7282ed50fbb44602d140177c5c93a",
+      "text": "Estar sempre ao lado é a declaração de{NEWLINE}amor mais longa que existe.{SCROLL}Envelhecer com alguém, amando a vida{NEWLINE}toda... Não há felicidade maior.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#182",
+      "source_sha256": "8b7221d40fedab6486d9f9de00020e006bd57093486d8fcb1582334991bd348a",
+      "text": "♪ (cantarola uma velha canção de amor{NEWLINE}sobre envelhecer a dois) ♪{SCROLL}Só depois de viver isso é que vocês vão{NEWLINE}entender o peso dessas palavras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#183",
+      "source_sha256": "9e939e7074988461f10407b1e35f0c913714bb4239fb97de1f72854bd9547b0c",
+      "text": "Que força! Que força incrível!{SCROLL}Este casal, que subiu ao palco pela{NEWLINE}primeira vez, venceu todos os casais{CLEAR}inscritos de hoje!{SCROLL}Parabéns! Vocês são os campeões{NEWLINE}desta competição!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#184",
+      "source_sha256": "54cad4fb1c2c014ae40195d349afaf4d4c2c28dcaf23cfb3449a595fea948916",
+      "text": "Agora, venham por aqui, por favor.{NEWLINE}Faremos a cerimônia de bênção de{CLEAR}vocês dois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#185",
+      "source_sha256": "ea6a454d07015a16ff2a77698cefa4c41be2554d2ddbfe342fe06924b54186a3",
+      "text": "Parabéns ao nosso maravilhoso casal de{NEWLINE}Treinadores! Depois de tantas{CLEAR}provações, vocês enfim chegaram a este{CLEAR}palco sagrado.{SCROLL}Todos os visitantes da Zona de{NEWLINE}Lazer são testemunhas do amor{CLEAR}profundo de vocês.{SCROLL}Há algo especial que queiram dizer um{NEWLINE}ao outro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#186",
+      "source_sha256": "72ed4e851d18c8be241b5b8b87f12c97bf1be4230fb86da79e01d0192fdb543b",
+      "text": "{VAR:0103:0}: Cynthia, nunca imaginei que{NEWLINE}teria a chance de estar com uma garota{CLEAR}tão radiante.{SCROLL}Eu achava que, quanto mais avançasse{NEWLINE}no caminho para ficar forte, mais{CLEAR}sozinho estaria.{SCROLL}Mas, quando você reapareceu na minha{NEWLINE}frente como Campeã, senti na hora que{CLEAR}eu não estava mais só.{SCROLL}A responsabilidade, a pressão, a solidão{NEWLINE}de ser Campeão da Liga... Muitos amigos{CLEAR}meus talvez não entendam, mas sei que{CLEAR}você me entende.{SCROLL}Quero você sempre ao meu lado. Vamos{NEWLINE}superar juntos cada desafio da vida e{CLEAR}aproveitar cada momento...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#187",
+      "source_sha256": "cfe8f72ce69a90234c385cb4d155b9fb2aa6a36d2d72dbca99f36afa3332ae27",
+      "text": "Cynthia: {VAR:0103:0}... Sem a sua{NEWLINE}inspiração, talvez eu nunca tivesse{CLEAR}saído em viagem por Kanto e Johto.{SCROLL}Sem você iluminando o caminho à minha{NEWLINE}frente, eu não teria me tornado{CLEAR}quem sou.{SCROLL}Segurar a mão de quem eu amo, como{NEWLINE}agora... parece até um sonho.{SCROLL}Espero que a gente possa ser sempre{NEWLINE}assim, feliz...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#188",
+      "source_sha256": "d47508f7460614ec2ddbe051b67abe8243f54b92e187c405ab017773e491aef7",
+      "text": "Snif, snif... Que emocionante! O casal{NEWLINE}trocou, na nossa cerimônia, a{CLEAR}promessa de passar a vida toda junto.{CLEAR}Agora, para encerrar com chave de{CLEAR}ouro a cerimônia de hoje, um abraço e{CLEAR}um beijo apaixonado!{SCROLL}Uma salva de palmas para eles, pessoal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#189",
+      "source_sha256": "ca5cc17b7967a078f5237de8a7ab56102da31ad6feafe62506f5325552f60350",
+      "text": "{VAR:0103:0}: Cynthia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#190",
+      "source_sha256": "33a4bbe87716ac9940d57f8a64dbbd4fa27404822c517fbda61d3e23b86b7e2e",
+      "text": "Cynthia: {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#191",
+      "source_sha256": "457d892c5e589a658aed58ea15dc428e1f0e3b61a4dfc2fe6ce2ec39053422eb",
+      "text": "{VAR:0103:0}: A cerimônia acabou, e todo{NEWLINE}mundo já foi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#192",
+      "source_sha256": "bd514c8c54178c7281483b0f330bf8847d1b913772f158416600c835d3e06f3a",
+      "text": "Cynthia: Mas as lembranças de hoje{NEWLINE}nunca vão sair do meu coração...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#193",
+      "source_sha256": "3a42b5783de6ed4b9e547e24f52567dde8172012319be4684ed0efe2233f6ccb",
+      "text": "{VAR:0103:0}: He-he, eu me diverti muito na{NEWLINE}Zona de Lazer.{SCROLL}Já faz um tempo que estamos viajando.{NEWLINE}Vamos voltar para a Cidade de Viridian?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#194",
+      "source_sha256": "013ca8b4870bf34a35a4537126c898518e04ebec240751de2e4c6bf99c787bb8",
+      "text": "Cynthia: Uhum, vamos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#195",
+      "source_sha256": "8a835f0e65cda9b5abe7118061fa7eea170170422cc28a29a493afb6526c11a6",
+      "text": "Cynthia: Estar com você me deixa{NEWLINE}tão feliz, {VAR:0103:0}! Estes dias{CLEAR}foram maravilhosos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#196",
+      "source_sha256": "706095ad55c9624494a2717d50a4c50cec1923e63af29982effc3cdc06134413",
+      "text": "Quero que você conheça a minha mãe",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#197",
+      "source_sha256": "9c2f9617191dee6361625e1e6615763aa33f6f9b447ea54f427cf431fe4ce752",
+      "text": "{VAR:0103:0}: Cynthia, desde a volta da Zona{NEWLINE}de Lazer ando pensando...{SCROLL}Acho que já é hora de você conhecer a{NEWLINE}minha mãe. Quer ir comigo até a Cidade{CLEAR}de Pallet?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#198",
+      "source_sha256": "6c5c2b82f0b82361893a5cd51aed8aed75f18af923bf23bfb019c5320f3fee64",
+      "text": "Cynthia: Uau! Você vai me apresentar à{NEWLINE}sua família? Fico muito feliz com o{CLEAR}convite, {VAR:0103:0}... mas também um{CLEAR}pouquinho nervosa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#199",
+      "source_sha256": "515c966c685fe27822ec78cbd352cc96dd74db7385b384bd26f326a3ee4c10f4",
+      "text": "{VAR:0103:0}: Você nem piscou quando{NEWLINE}enfrentou a Equipe Rocket, Cynthia.{CLEAR}Conhecer a minha mãe vai ser moleza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#200",
+      "source_sha256": "fd11cf3a4fa5823841ac0cbb5baa97586cd722c0aad667cfb99f1d2cfafdbc32",
+      "text": "Cynthia: Hum... Como eu explico? São{NEWLINE}duas coisas completamente diferentes.{SCROLL}Mas não sou de ficar com vergonha.{NEWLINE}Uma hora ou outra vou ter que{CLEAR}conhecer a sua mãe, {VAR:0103:0}, então{CLEAR}por que não agora?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0552#201",
+      "source_sha256": "7f37b3248e85eb95730903166602600bd2deb34ed8c030f22dba3c3a9bb54bd1",
+      "text": "{VAR:0103:0}: He-he, então vamos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

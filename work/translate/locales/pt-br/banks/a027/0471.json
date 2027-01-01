@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 471,
+  "source_bank_sha256": "92d08fefc129470e8f82d97ece056e9122bd4c60daeb14a703f92901103c7285",
+  "strings": [
+    {
+      "ref": "a027/0471#0",
+      "source_sha256": "e5efa10178b21c53e40738f68130fdc42f8769c2d27bc7ecd832b01223c1e311",
+      "text": "O Sr. Fuji mora aqui mesmo...{SCROLL}Mas saiu ontem à noite e não voltou.{SCROLL}Ninguém na cidade o viu também...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#1",
+      "source_sha256": "b5f30e2cf9d13b7319ed8fc4ffda90e31e5c0bb3c5cd4a2f4b3b457e1670f825",
+      "text": "Olá. Esta é a Casa Pokémon do Sr. Fuji,{NEWLINE}onde cuidamos de Pokémon abandonados.{SCROLL}Se está procurando o Sr. Fuji, vai ter{NEWLINE}que esperar. Ele saiu ontem e não{CLEAR}voltou desde então.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#2",
+      "source_sha256": "559561251a4cb60992852e36c777ad85e1bbbd7a956bbc36b05bfdc25b74245f",
+      "text": "Surskit: Surs!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#3",
+      "source_sha256": "7fe381c4d7a409e3e3b1711a62932de9959d4f94a1093180484b42562c12e74e",
+      "text": "Nidorina: Ni-do!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#4",
+      "source_sha256": "7f2a912f865eb0a6f49681f40a958d272bdb87caf74efc93ac7a245730a9bf61",
+      "text": "Pidgey: Piii-ge!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#5",
+      "source_sha256": "8a41fd74404a8231defae23ce82a2e044955df8a6c76cb8d39941dec270f0160",
+      "text": "Cubone: Cubo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#6",
+      "source_sha256": "3ab1aefb24756b2b841ad23f7564c8304929ec2238943c9ba66bf426c1502479",
+      "text": "O Cubone está tremendo dos pés{NEWLINE}à cabeça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#7",
+      "source_sha256": "c3ad24b4555cad8ff4990fceb7d39ee26651a48b7464fcbd64969c4e1ce72ffc",
+      "text": "O Cubone atacou {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#8",
+      "source_sha256": "88c3cd77a128d6089ba2753dcdda2a1528eb48f546744a88ff72918a316524ba",
+      "text": "Mil desculpas! Você não se{NEWLINE}machucou, né?{SCROLL}Este Cubone ainda é um bebê. A Equipe{NEWLINE}Rocket matou a mãe dele...{SCROLL}Por isso, ele não confia nas pessoas. Só{NEWLINE}é apegado ao Sr. Fuji, que o salvou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#9",
+      "source_sha256": "bb2df522b41ba524d92ddf39613a451492adbf8fd8de94af766ea99eef78e528",
+      "text": "{VAR:0103:0}: A Equipe Rocket a matou?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#10",
+      "source_sha256": "793e673123d445261e63bd9ed05959ed35abaae3e3eaea22922bc62979cb3917",
+      "text": "Há alguns dias, um bando de bandidos{NEWLINE}que se diz Equipe Rocket veio à Cidade{CLEAR}de Lavender. Eles reviraram tudo por{CLEAR}aqui atrás de alguma coisa.{SCROLL}Foi aí que a mãe do Cubone foi morta{NEWLINE}cruelmente pela Equipe Rocket enquanto{CLEAR}o protegia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#11",
+      "source_sha256": "c913d264883db21b3ff588b27d2bbc5e7f738379be9170cafe22fa21272f4c16",
+      "text": "{VAR:0103:0}: Nenhum respeito pela vida... É{NEWLINE}a cara da Equipe Rocket...{SCROLL}{VAR:0103:0}: Onde a Equipe Rocket{NEWLINE}está agora? Já foi embora da{CLEAR}Cidade de Lavender?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#12",
+      "source_sha256": "6752358d0434331a104cf1ca403cad057a2dc0c75dd7d671196a5652b7e98720",
+      "text": "{VAR:0103:0}: A Equipe Rocket perdeu todos{NEWLINE}os limites!{SCROLL}{VAR:0103:0}: Onde eles estão agora? Já{NEWLINE}foram embora da Cidade de Lavender?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#13",
+      "source_sha256": "8588d96327edb06b6db144486eb601fede941067579d1cfb25acd9304258aa45",
+      "text": "Quando a Equipe Rocket apareceu, o{NEWLINE}Sr. Fuji ligou para a Liga Pokémon.{SCROLL}A Liga ia mandar a Agatha, da Elite dos{NEWLINE}Quatro, para ajudar a expulsá-los.{SCROLL}Mas, antes mesmo de ela chegar,{NEWLINE}a Equipe Rocket sumiu da cidade{CLEAR}de repente.{SCROLL}Não havia sinal de que tivessem ido{NEWLINE}embora. Simplesmente desapareceram.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#14",
+      "source_sha256": "f086f4af3f2c39dfe0b60ad5bc1dcabf1888daf1348267540e16d8ec16bedcf2",
+      "text": "{VAR:0103:0}: Do jeito que você fala, parece{NEWLINE}história de fantasma...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#15",
+      "source_sha256": "0845c3808f724f1be789608dcda680c3f89b9c9e67af2644201e7dea9e6d1a40",
+      "text": "{VAR:0103:0}: Contando assim, parece mesmo{NEWLINE}história de fantasma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#16",
+      "source_sha256": "3a59e8be1c5b7c14799c33f3be726e46f2b3ea43ca1cddda770ba33bc86248da",
+      "text": "Ai, ai... Andam acontecendo coisas{NEWLINE}estranhas na cidade.{SCROLL}Desde que a Equipe Rocket{NEWLINE}sumiu, anteontem...{SCROLL}...há todo tipo de assombração na{NEWLINE}Torre Pokémon.{SCROLL}O povo diz que os fantasmas da torre{NEWLINE}comeram a Equipe Rocket.{SCROLL}E o Sr. Fuji não voltou desde que saiu{NEWLINE}ontem. Estou tão preocupada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#17",
+      "source_sha256": "e97f991ff3c5589dc13194976d3a717b27bbd9b62cbd16d4ba711ac116ace14f",
+      "text": "{VAR:0103:0}: Se está tão preocupada, eu{NEWLINE}vou dar uma olhada na Torre Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#18",
+      "source_sha256": "2440e9c898e034f4ffebe52ec1057825a7db2116e94c94d62835af5124f4314b",
+      "text": "{VAR:0103:0}: Será que o sumiço do Sr. Fuji{NEWLINE}tem a ver com a Torre Pokémon? Nesse{CLEAR}caso, eu vou lá dar uma olhada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#19",
+      "source_sha256": "0215aeb45bc1d96349e6990881f0ec9596d56d8ea6efe1e09206c96da6f3ef49",
+      "text": "Obrigada, é muita gentileza. Mas aquela{NEWLINE}torre parece perigosa. Não se arrisque{CLEAR}demais, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#20",
+      "source_sha256": "74f80021b6da1b1996f42efa7188f0e1e44303bbb335072b8b2bdaabeeddf0a0",
+      "text": "Cubone: Cubo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#21",
+      "source_sha256": "4ccb99b22aeb535a5cec144c2bac04673fba3f8e4bd318c8f294c114fab53058",
+      "text": "Tomara que o Sr. Fuji esteja bem...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#22",
+      "source_sha256": "fcc239704403bebb7556bfcff40b08db87aa23157f3f67039afe3097feaa093f",
+      "text": "{VAR:0103:0}: Aconteceu alguma coisa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#23",
+      "source_sha256": "74209741222b20bdf37d876982bd9894b0e3eee2365112967a1ce54df2ba6dfd",
+      "text": "Cubone: Cubo...{SCROLL}O Cubone parece chorar baixinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#24",
+      "source_sha256": "d59043d35a59e6858e0de8a3402454b135af1b48c4d7e7e18b14c22d8e3dde84",
+      "text": "O Sr. Fuji me contou tudo.{SCROLL}Vocês expulsaram a Equipe Rocket!{NEWLINE}Vocês são demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#25",
+      "source_sha256": "468d6a8b5313d744b56bce3b6852e0e85c8cd2483e8b29ba8617c4505ca823dc",
+      "text": "Cubone: Cubo!{SCROLL}O Cubone parece gostar muito de você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#26",
+      "source_sha256": "385a51ad3bb3da920d0c05c90febd777e48b5e6c98622fb69909ce99e2e3b5ae",
+      "text": "Sr. Fuji: Quando vi vocês três{NEWLINE}enfrentarem a Equipe Rocket no topo{CLEAR}da torre...{SCROLL}...senti que, dos três, é você quem tem{NEWLINE}um laço especial com os Pokémon.{SCROLL}Sr. Fuji: Por isso, quero lhe{NEWLINE}confiar isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#27",
+      "source_sha256": "66ceb41041b9dc9d97ea3d5378a5ebbae21abc36e09c9772998165849202f00d",
+      "text": "Sr. Fuji: Para dizer a verdade, esta{NEWLINE}pedra é o motivo de a Equipe Rocket ter{CLEAR}vindo aqui.{SCROLL}O meu irmão mais novo e eu a{NEWLINE}encontramos há muito tempo, quando{CLEAR}pesquisávamos juntos.{SCROLL}Talvez ela tenha um poder misterioso,{NEWLINE}capaz de despertar o potencial oculto{CLEAR}dos Pokémon. Mas ainda não se sabe{CLEAR}como usá-la.{SCROLL}Sr. Fuji: Pensei bem e acredito que,{NEWLINE}com o laço especial que você tem com{CLEAR}os Pokémon...{SCROLL}...talvez um dia você descubra o{NEWLINE}segredo dela.{SCROLL}Sr. Fuji: Então, por favor, leve-a nas{NEWLINE}suas viagens. Ela deve ajudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#28",
+      "source_sha256": "7900219212c513e3921c02ccf09d05d5a107ebaa8b95b20e05a96c3b908bc331",
+      "text": "Cubone: Cubo...{SCROLL}O Cubone parece ter se animado{NEWLINE}um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#29",
+      "source_sha256": "2c77bd5b9164340dc64f6a8ee74060cd1130a0bf31ebe6231d12199e2e6e4d54",
+      "text": "O Cubone acabou de voltar sozinho.{NEWLINE}Parece bem mais animado. Será que{CLEAR}aconteceu alguma coisa lá fora...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#30",
+      "source_sha256": "490cf7838df6a2b3bcc6273f153785d3dfc4beae06d2b8ec6789351f8c4868c4",
+      "text": "Sr. Fuji: O meu irmão mais novo e{NEWLINE}eu éramos especialistas em{CLEAR}genética Pokémon.{SCROLL}Ele tinha uma filha adorável chamada{NEWLINE}Amber. Infelizmente, ela morreu em um{CLEAR}acidente aos 5 anos.{SCROLL}Com tanta saudade, o meu irmão quis{NEWLINE}usar a tecnologia genética para trazer{CLEAR}a Amber de volta à vida.{SCROLL}Sr. Fuji: Trazer os mortos de volta...{NEWLINE}Era uma ideia insana.{SCROLL}Nenhum dos nossos colegas o apoiou. Ele{NEWLINE}foi embora com raiva, e nunca mais{CLEAR}tivemos notícias.{SCROLL}Sr. Fuji: Nunca imaginei que, depois de{NEWLINE}tantos anos, ele acabaria trabalhando{CLEAR}com a Equipe Rocket.{SCROLL}Só espero que não esteja fazendo{NEWLINE}nenhuma pesquisa terrível para eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#31",
+      "source_sha256": "1dc5dc86f4d8ba5a7b43d0c99d0eaa88a40b342bddcdd8aba27f530922faea97",
+      "text": "Sr. Fuji: Soube que você derrotou o{NEWLINE}Giovanni, o chefe da Equipe Rocket! O{CLEAR}heroísmo começa mesmo cedo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#32",
+      "source_sha256": "e773dcaf0e2b8f893566828e7d23c49395c869cd7b103eefa718f1864311b51e",
+      "text": "Para cuidar de Pokémon, não há{NEWLINE}ninguém como o Sr. Fuji. Os Pokémon{CLEAR}daqui estão bem mais comportados{CLEAR}desde que ele voltou.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#33",
+      "source_sha256": "0f34b9b517e9264ec7cebc0c6843bb200005f64f00ecc9258f875667fa736897",
+      "text": "Sr. Fuji: Obrigado a todos por virem{NEWLINE}me salvar.{SCROLL}Aceite esta pequena lembrança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#34",
+      "source_sha256": "21caa32d9a7e62c6273481d1344b9edcce956b1bceb0229fb3b0fc745d214e10",
+      "text": "Sr. Fuji: Fui eu que fiz à mão, mas{NEWLINE}também tem a sua utilidade.{SCROLL}Por exemplo, tocá-la acorda Pokémon{NEWLINE}que estão dormindo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#35",
+      "source_sha256": "a8ffd87d655d440b34d664f38c27e7cd2cdb01fe8c5ec12e98c3d43261e3ff9f",
+      "text": "Cubone: Cubo!{SCROLL}O Cubone farejou você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#36",
+      "source_sha256": "fa978a5c2c4ab64269eefb31aa487f9429f3ae595032272054c05a379504c6a2",
+      "text": "Cubone: Cubo!{SCROLL}O Cubone se agarrou a {VAR:0103:0} e{NEWLINE}chorou baixinho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#37",
+      "source_sha256": "ea02b2ac11efa14261eebe36f47cd659c7051837df6e9cb8e9e6a593e221e119",
+      "text": "É a primeira vez que vejo o Cubone se{NEWLINE}apegar a alguém além do Sr. Fuji.{SCROLL}Será que você tem o cheiro de alguém{NEWLINE}que ele conhece? Por onde você andou?{CLEAR}Você viu o Sr. Fuji?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#38",
+      "source_sha256": "d52b4cfff431ae655218abbb5b80d0cd6af60786a2d37f7fc4f3daf40337ce74",
+      "text": "{VAR:0103:0}: Fui à Torre Pokémon há pouco{NEWLINE}tempo, mas não vi nenhum Sr. Fuji.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#39",
+      "source_sha256": "bfadf38f28ab3c380bc741decaae2596d8fb6019c33935303fe4c649721e2992",
+      "text": "Entendi...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#40",
+      "source_sha256": "5b41cff966a2af75a825c5581104c24f1fc4001a66c716200dc49f9c7ff3760c",
+      "text": "Cubone... O que deu em você...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#41",
+      "source_sha256": "b00cef5a1f494fe15032ff37a8d96f3eb69e904c7b1b34f5108df4fb3ee983e9",
+      "text": "Hum... Desculpe pedir isto. O Cubone{NEWLINE}saiu correndo assim, e tenho medo de{CLEAR}que aconteça alguma coisa com ele.{SCROLL}Preciso cuidar dos Pokémon da Casa{NEWLINE}Pokémon, então não posso sair.{SCROLL}Por favor, você pode achar o Cubone e{NEWLINE}trazê-lo de volta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#42",
+      "source_sha256": "e56423b5da34046419636413e41d9d42f871546f92d52481093c9485ce9aa6e1",
+      "text": "Hã? O Cubone está agindo diferente com{NEWLINE}você. Será que você tem o cheiro de{CLEAR}alguém que ele conhece?{SCROLL}Por onde você andou? Você viu{NEWLINE}o Sr. Fuji?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#43",
+      "source_sha256": "ce0205154351bf4dd198e8659f876e4e7cd33ceea30bffd5232908dbcaadf649",
+      "text": "Sr. Fuji: Oh? Desde que perdeu a mãe, é{NEWLINE}a primeira vez que o Cubone se apega{CLEAR}tanto a alguém além de mim.{SCROLL}Ele parece gostar muito de você!{SCROLL}Sr. Fuji: Você viaja por toda parte,{NEWLINE}não é?{SCROLL}Gostaria de levá-lo com você?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#44",
+      "source_sha256": "94e81683c66d6fba8d8562fe3eaabbc33e381252541090291f5933c542869058",
+      "text": "A sua equipe está cheia! Não há espaço{NEWLINE}para o Cubone!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#45",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#46",
+      "source_sha256": "c5fbb81c1af97853f3d494247ebe7902c3230f1c96b50cbaf1b0471ac04ed13c",
+      "text": "O Cubone entrou na sua equipe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0471#47",
+      "source_sha256": "8f8861f3d6490eb714b667d294c2036dced70a93b2f5107a7d13841bba2d8090",
+      "text": "Dar um apelido ao Cubone?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

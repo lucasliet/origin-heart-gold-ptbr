@@ -89,8 +89,8 @@ test('ZIP extraction rejects oversized output before delivering it and reports d
   await assert.rejects(readEntry(blob, {...entry, size: 1}, () => assert.fail('oversized chunk delivered')), {kind: 'zip'});
   await assert.rejects(readEntry(blob, {...entry, localOffset: blob.size - 2}, () => {}), {kind: 'zip'});
   await assert.rejects(readEntry(blob, {...entry, csize: blob.size}, () => {}), {kind: 'zip'});
-  await assert.rejects(readEntry(blob, {...entry, encrypted: true}, () => {}), /password/);
-  await assert.rejects(readEntry(blob, {...entry, method: 99}, () => {}), /compression/);
+  await assert.rejects(readEntry(blob, {...entry, encrypted: true}, () => {}), /senha/);
+  await assert.rejects(readEntry(blob, {...entry, method: 99}, () => {}), /compressão/);
   assert.equal(await isZip(new Blob([new Uint8Array(2)])), false);
   assert.equal(await isZip(new Blob([Uint8Array.of(0x50, 0x4b, 3, 6)])), false);
   assert.deepEqual(ndsEntries([{name: '__MACOSX/game.nds'}, {name: '._game.nds'}, {name: 'folder/game.NDS'}]), [{name: 'folder/game.NDS'}]);

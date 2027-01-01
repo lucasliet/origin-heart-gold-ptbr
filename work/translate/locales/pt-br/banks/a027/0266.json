@@ -1,0 +1,1425 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 266,
+  "source_bank_sha256": "1da01ef5af1b259ebba6fa6ff6c43dd9377be6c0ce0846b025f063d9edee900b",
+  "strings": [
+    {
+      "ref": "a027/0266#0",
+      "source_sha256": "dc076fbbedfa0fd8a00413c7af4f239ae0ff44728aaeae5641b082fc3a139e9a",
+      "text": "Kanto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#1",
+      "source_sha256": "f1730e089f13aae5107d996c51dcefceeea8984be2da39519ad2d72a790ad5a7",
+      "text": "Johto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#2",
+      "source_sha256": "5289d5cdec468c374d2e0ef5a0d6827fbec2da64e0b0860623419d692fe24952",
+      "text": "{VAR:0104:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#3",
+      "source_sha256": "2795d0a8e4b185ae752dbbb273b742991d3c5f31d84557e655d5f2f47f9bd606",
+      "text": "{VAR:011C:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#4",
+      "source_sha256": "aaf9c7e4f990f076c429544741c9411c54cdeefe8d4c820d6468b9b0cafbcb4c",
+      "text": "Escolha o destino.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#5",
+      "source_sha256": "373b1b98da50d65f082d92747f80a0e5b1577f793edba7f8fba2c526ae8739b2",
+      "text": "Voar até {VAR:0104:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#6",
+      "source_sha256": "3fd47edce45b3603d4192f61dbf3e51162589b0951042a18d244132ac92e7bb7",
+      "text": "Fechar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#7",
+      "source_sha256": "ce7aa5bc93f2c2f92541441ae1e3109cb4fa49ecf4f2ff66bc8e2be245d76819",
+      "text": "Voar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#8",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "Sair",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#9",
+      "source_sha256": "8ca7f3030af3f9ed8dd926b730a58c54a33f4c2c372a48d4c5b84bec0f86630c",
+      "text": "Dummy info{NEWLINE}ABCDEFGabcdefg",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#10",
+      "source_sha256": "f643098d24044d967dc8f7cdec84791e5f01209984374b85028192a1c4570c96",
+      "text": "Uma cidadezinha pura,{NEWLINE}intocada pela poluição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#11",
+      "source_sha256": "d23ef516ea5a4724824f685d765f007540ae57c3defa9e5ac2bc8ef89a7d8208",
+      "text": "Uma bela cidade, coberta{NEWLINE}de verde o ano todo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#12",
+      "source_sha256": "1dc31e72d1cdb72e89448d35e4384b4a02f87e62d56f07c5b131c27afdc59154",
+      "text": "Uma cidade entre rochas{NEWLINE}e montanhas íngremes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#13",
+      "source_sha256": "1ee31909998e8d5bf23c224be09425897e8c71707eb6bef9fe149de7c7284403",
+      "text": "Uma bela cidade de{NEWLINE}águas e flores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#14",
+      "source_sha256": "84ad54dd32d01089d2e649adb6b55b5827a7f0aaebe83239171efd03bf0c8144",
+      "text": "Uma cidadezinha nobre,{NEWLINE}que combina com o roxo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#15",
+      "source_sha256": "78e4772379e4c9e310f9049f03cc160d2cea9092ce6145ba3c4deaa9306f0113",
+      "text": "Um porto tingido de{NEWLINE}laranja pelo pôr do sol.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#16",
+      "source_sha256": "e9f2262d385ca2819a605f6f71eb87cab536e519c58a915ee78766858212b64e",
+      "text": "Uma cidade das cores do{NEWLINE}arco-íris, para relaxar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#17",
+      "source_sha256": "8d6f92b106cc1275bee1652fbefb165c80f03438cf19ea6b65661499e4e4b6f0",
+      "text": "Onde o velho e o novo{NEWLINE}sempre se revezam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#18",
+      "source_sha256": "3072af80446cee8509971aa505a91459e9b22be0b01ff332a893f7ac83256ec7",
+      "text": "Uma erupção varreu a{NEWLINE}cidade que havia aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#19",
+      "source_sha256": "7fecba031a7b93640295e9d872d8b226941677c0c2132a9e346aa87b3eca4eae",
+      "text": "Aqui o destino testa quem{NEWLINE}quer ser o melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#20",
+      "source_sha256": "51556307cfc8934671966247810abe6b68ccfe4daf147144827f22bd86e7c3eb",
+      "text": "A maior cidade de Kanto,{NEWLINE}brilhando em dourado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#21",
+      "source_sha256": "990e0b1d23e143cf6f929ea74b7779c6545508e0104f864a9244844e4914f4b2",
+      "text": "Aqui sopra o vento que{NEWLINE}leva a novos começos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#22",
+      "source_sha256": "6bebb237c8f4573adc2d91d5c4863f2f240626bbd51a80df249f7713b4f85aa6",
+      "text": "Uma cidade com perfume{NEWLINE}de flores e de maresia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#23",
+      "source_sha256": "6b1d8b2a7d79a0a012710d37dd33a51707ea049b6fad2db06294c1adc1b76c26",
+      "text": "Uma cidade que guarda o{NEWLINE}ar de vila antiga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#24",
+      "source_sha256": "f36b8bd603aba1faf9b470076635452a6b21a2e7dca9579d4bde1a9fa357fbaf",
+      "text": "Aqui, pessoas e Pokémon{NEWLINE}vivem em harmonia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#25",
+      "source_sha256": "2d98cefd84ec54707875d3d527287b442002831fa00730d3d9e695557b4f60ed",
+      "text": "Uma cidade à beira-mar,{NEWLINE}rica pelos dons do mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#26",
+      "source_sha256": "a71cf13c91d6c00ac51531b28381b2f2a974faf1c72ec5d47ab8efc946aa8d47",
+      "text": "Uma metrópole onde pessoas{NEWLINE}e Pokémon crescem juntos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#27",
+      "source_sha256": "8924f728ad4234dcb01662d706961eaabb28cf6a699e2c31aceb715a8d673bef",
+      "text": "Uma cidade onde se ouve{NEWLINE}a melodia do mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#28",
+      "source_sha256": "6322728463fc0385871bac1b47944ac67faf78636a5a3186a26a23cffa408eaa",
+      "text": "Uma cidade que conta{NEWLINE}a sua história.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#29",
+      "source_sha256": "d4fadc9433d29d568e4117377658fa6f6dc26f2ebf759e52634970bcb272ab7a",
+      "text": "Uma vila isolada, com{NEWLINE}um ar de mistério.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#30",
+      "source_sha256": "ab4ac3a6a0c2f6e0f5f1903c0fe96403069fc7841342de3cfe587d28e9910161",
+      "text": "Um grande lago, famoso{NEWLINE}pela água cristalina.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#31",
+      "source_sha256": "e2ae51da2833c66116224e5284eabaa0e4d72be2005d50e959388dc0d99580d9",
+      "text": "Uma vila misteriosa,{NEWLINE}talhada na rocha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#32",
+      "source_sha256": "16ed32224f8cc91869925c0433822cda811bd4efb7497d5b81f09402d40bd900",
+      "text": "Montanha íngreme, onde{NEWLINE}algo está à espera.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#33",
+      "source_sha256": "e21f40e8bb38fd522f18f6d49b036160a9b684ca08a58d960315a73de7f70045",
+      "text": "Túnel dos Diglett entre as{NEWLINE}Cidades de Vermilion e Pewter.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#34",
+      "source_sha256": "f1ab94e8e0b8162e6d7fb736473ce0dbe88813022a3ab5ac2b9386ee65bba9d4",
+      "text": "Uma montanha de chuvas de{NEWLINE}meteoros, com um poder misterioso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#35",
+      "source_sha256": "60c243e3579329142b8fdc9f6552bfb96bd3fa15b5aefda94615263fcc78bc0b",
+      "text": "Uma caverna que reabre{NEWLINE}mesmo depois de desabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#36",
+      "source_sha256": "f047791a00b08b3dbfbe6f912beaacbfde48a92e60b5dcae5bd29ee53f984e59",
+      "text": "Um túnel escuro que liga as Cidades{NEWLINE}de Lavender e Cerulean.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#37",
+      "source_sha256": "36be4e54725d7948df47d3851338a49f92a2cb3db7cd02c7d42292c5a593732a",
+      "text": "Um lugar para viver emoções{NEWLINE}selvagens com toda a segurança.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#38",
+      "source_sha256": "4c64e428116c287c76c1ac5f66e763edc57caf1346dbdf12893d62a25b9857e8",
+      "text": "Duas ilhotas que flutuam de leve{NEWLINE}no oceano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#39",
+      "source_sha256": "231acfa62ac49bc632dc6647e344170a4fdfd255e245c592a04084a6600c463b",
+      "text": "Uma torre de treino lado{NEWLINE}a lado com os Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#40",
+      "source_sha256": "1f764daef7d13c05f070f9f89763f8fdedc9274dca335688d57562dc8ec34785",
+      "text": "Uma torre onde, dizem, pousa um{NEWLINE}Pokémon lendário.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#41",
+      "source_sha256": "606ed655dc753caf03a05537bae342dd8d03539794c90701a9d2552b9a9df74c",
+      "text": "Mesmo sem lendas, aqui as folhas têm{NEWLINE}a cor do pôr do sol.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#42",
+      "source_sha256": "4de13058ddf28d9f674cd3b8b0c62033c77d77ee55dcbe470abcc9a679b8a93a",
+      "text": "Uma torre destruída pelo{NEWLINE}incêndio de um raio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#43",
+      "source_sha256": "f7c1f811e627f2576119d33c715d0cfe0d2afac1a75114ad9f266c0bcf0dc4c4",
+      "text": "Um parque grande e bonito, ao{NEWLINE}lado do Domo Pokéathlon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#44",
+      "source_sha256": "e082a7ffb828396d766680592ddb7610bbc9d546b0d3d714cd9c3fd4198c3e72",
+      "text": "Um prédio antigo que virou torre de{NEWLINE}transmissão de rádio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#45",
+      "source_sha256": "a5a9667041286abf78e363de8e8ee5bde418cc96526967ce194d8dfa224f3bc3",
+      "text": "Um lugar com o romantismo{NEWLINE}dos tempos antigos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#46",
+      "source_sha256": "5a3450cc4fe3082b2812ca90b52bd5899577bf72e2d9e8239251a196bb4a50b0",
+      "text": "O fundo da caverna dá no mar, e a{NEWLINE}água salgada entra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#47",
+      "source_sha256": "45277b441f384fffbde6d329cc49d406a05cd1130f95043e481749f09835c000",
+      "text": "Um poço onde os Slowpoke com{NEWLINE}sede vêm beber.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#48",
+      "source_sha256": "ec272777a1902ffa6747ea33946711be81e581f8f7f526019d63c25543c77a9b",
+      "text": "Ilumina o mar com a força de{NEWLINE}Ampharos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#49",
+      "source_sha256": "d9a7fa0bbebc21e394cdeee771be332da10112f6a41b0f1be13d69746a3c6ad6",
+      "text": "Um estádio com cinco tipos de{NEWLINE}regras para batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#50",
+      "source_sha256": "060d116809433daf6c0b46fef9592dafe9ffe4d49248b03014f47e8b526fa8b8",
+      "text": "Onde se reúnem os mais{NEWLINE}fortes do país inteiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#51",
+      "source_sha256": "b833ec853b541ddfa59ece1764a7488f3e6a56c8951539fce2896eab22f53c33",
+      "text": "Dummy guide{NEWLINE}Team Rocket HQ",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#52",
+      "source_sha256": "c9f8ec92fbea4952a2380f33acda26fcc3ff20d9e35ad63d36f8d68f08c5216a",
+      "text": "Uma floresta com muitas árvores{NEWLINE}plantadas para fazer carvão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#53",
+      "source_sha256": "ffa10b336f09350a83e559bec9bcfdc044679aa105de933ccaeb4b7582a7c986",
+      "text": "Dummy guide{NEWLINE}Goldenrod Tunnel",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#54",
+      "source_sha256": "0d96f59cbefdcc8cd6b71759b86f404aac8c7808dd26e08fd3250945188ac34c",
+      "text": "Uma imensa caverna natural, que{NEWLINE}parece não ter fim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#55",
+      "source_sha256": "e67c578b801de8fcbe7412403e51274eb74dcebfb3270d9c70455cc709af6899",
+      "text": "Caverna de gelo entre a Rota 44{NEWLINE}e a Cidade de Blackthorn.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#56",
+      "source_sha256": "30e832a1e08cd1564ee1baac04889faad7dde3283f2b6b1a5b698f4530914d8f",
+      "text": "Quatro ilhas inacessíveis por{NEWLINE}causa dos redemoinhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#57",
+      "source_sha256": "85d8e9f4fb4352b4e099e91f25f9f5494fd8fff0cdf0df7db2a7d8e4a837782c",
+      "text": "Uma montanha sagrada entre as{NEWLINE}regiões de Johto e Kanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#58",
+      "source_sha256": "92ece22f97fe6f98eb5fb7c421a84974aa8c06eaa72b66a3075a9396fab441e3",
+      "text": "Um túnel escuro como breu por{NEWLINE}baixo da região de Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#59",
+      "source_sha256": "99cc03ae942d3687c162833a18c264296c160b4676356601d6fd09195c4f5668",
+      "text": "A provação de quem busca a{NEWLINE}Liga Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#60",
+      "source_sha256": "44885817f545d76e033244ddd10afdd610a217acefa041c401f219c69f21e268",
+      "text": "Dummy guide{NEWLINE}Dragon’s Den",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#61",
+      "source_sha256": "4884406aae01142dc7efc62d4baf183840829739e21d989c399889e0d3846b69",
+      "text": "A grande cachoeira que liga Kanto{NEWLINE}e Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#62",
+      "source_sha256": "97e4397789f1d102d5cc75e57e9f82b5952bae9c410008a81cb42ab1f569e334",
+      "text": "Uma floresta primitiva, cheia de{NEWLINE}Pokémon Inseto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#63",
+      "source_sha256": "be930db7e342af60ff20a64aea0dd2aa35946b44730216a417d2b42dc3b2ffa4",
+      "text": "Onde os Pokémon competem com{NEWLINE}todos os seus talentos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#64",
+      "source_sha256": "0159d9a2d59f9e0324423a51c252667fb843f3d69dd96e534428f7344bebf172",
+      "text": "Dummy guide{NEWLINE}Cliff Cave",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#65",
+      "source_sha256": "4975aa6c6b13eb20aeaaf4422d7ba747ed25e893a64845b554a412965dd70cfe",
+      "text": "Lendas antigas se cruzam nesta{NEWLINE}nevasca, atrás de muros de gelo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#66",
+      "source_sha256": "b0399a731a93775720e8e59d519ec825cadf501523f5586d39ec27399d33bea9",
+      "text": "Dummy guide{NEWLINE}KGR map",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#67",
+      "source_sha256": "b5e6d3860ea961b9fc7bf1420110ba2dc3610b0bb1018db5c6836da3e1f2c5e8",
+      "text": "Um lugar que não para de{NEWLINE}fornecer energia a Kanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#68",
+      "source_sha256": "d87c01aafe80fee677609ba7d716f5de0d98950938fb770776a3fb9a6be34416",
+      "text": "Um refúgio de férias num{NEWLINE}planalto natural.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#69",
+      "source_sha256": "cd198a7572a779d407948afe1b9b97f81a3e6fc320b7cafa4d0897124aedf281",
+      "text": "Um barco de linha movido a{NEWLINE}jato de água.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#70",
+      "source_sha256": "bce2c47ba18ebffbf857334d4e8af4853d22138eea19f1eb413b079927bd34db",
+      "text": "Uma estrada rural, cheia de verde e{NEWLINE}de altos e baixos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#71",
+      "source_sha256": "c2411d08a43cc2bcfc93279431241a1469309ff7acb8d67c55ca9f6822bd54f9",
+      "text": "Um caminho cheio de curvas que sai{NEWLINE}da entrada da floresta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#72",
+      "source_sha256": "c7dac6aab734f07cf012f91570409c9cf7f2051ca4be5dadc70448bb14ec4420",
+      "text": "Uma estrada esburacada por pedras{NEWLINE}que caíram do céu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#73",
+      "source_sha256": "b21b8149dd3ced5e687d57bc81d6ed515e0df1e812ad22230324c0d83a897e16",
+      "text": "Uma estrada de subidas e{NEWLINE}descidas suaves.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#74",
+      "source_sha256": "7191908e1cb9c879867cb28a915322577386eefe29108acbdc0ce2a227595bd0",
+      "text": "A estrada ao norte de Saffron. Aqui{NEWLINE}fica a Passagem Subterrânea.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#75",
+      "source_sha256": "18e7907a08c24bf2f39c1191dfc1092a3d1aa98b2a09ac2684b0cad8ddbec110",
+      "text": "A estrada ao sul de Saffron. Aqui{NEWLINE}fica a Passagem Subterrânea.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#76",
+      "source_sha256": "95af501a962805fa5992d16b980e89e42e58ab3afd79f0bc7c5d91d92abbcb65",
+      "text": "Estrada curta até a Passagem{NEWLINE}Subterrânea fechada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#77",
+      "source_sha256": "95af501a962805fa5992d16b980e89e42e58ab3afd79f0bc7c5d91d92abbcb65",
+      "text": "Estrada curta até a Passagem{NEWLINE}Subterrânea fechada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#78",
+      "source_sha256": "d97fd7ea7a4b5f561d3599db2e665a03de7e93b3f3880d66df1b8890b0649639",
+      "text": "Um labirinto de morrinhos de{NEWLINE}pedra e degraus.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#79",
+      "source_sha256": "edef3d94014a86449d461a321b4142fbc0833304086a18e8c9f5a85ad03e9606",
+      "text": "Uma estrada que, com sorte,{NEWLINE}leva à Usina Elétrica.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#80",
+      "source_sha256": "6d27bc08fd5da9131dbbd69eb677fa49db972c2fa2a2e6fc93c4bd06b814a4e8",
+      "text": "Um caminho de grama com uma{NEWLINE}brisa suave.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#81",
+      "source_sha256": "7695c648a900f0ad4806bbbf1140f2db1ad3e2489e7e1f85927121c55eb6b007",
+      "text": "Uma ponte boa de pesca, a “Ponte{NEWLINE}do Silêncio”.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#82",
+      "source_sha256": "87a70fbb52961472b87d818e01ed9126c6f2c75c506d79823da2b5502d9cb5dc",
+      "text": "Uma estrada estreita, boa{NEWLINE}para treinar Treinadores.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#83",
+      "source_sha256": "44811ec326f9d56bc2d312a03b00a77f8c4639f8189866bc698c2ff2dd3e9fdf",
+      "text": "Um agradável caminho à{NEWLINE}beira-mar, com brisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#84",
+      "source_sha256": "5e6dd5877ff70df8efb9241ddbba1133303e274a8aa1224b39ce73f625a34a79",
+      "text": "Um caminho que corta as árvores e{NEWLINE}chega ao litoral.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#85",
+      "source_sha256": "00b1d988a16567fd838e9f3706b586f0187da76f0c90f26381f634e245e6cf61",
+      "text": "O ponto de partida da Ciclovia,{NEWLINE}no lado norte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#86",
+      "source_sha256": "4225527c3686be6cacecedd64697fce06e06c4ae3171b272bc4fb59cd26c3a04",
+      "text": "A Ciclovia, uma ladeira por{NEWLINE}cima do mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#87",
+      "source_sha256": "06cd6b3487cb431ffcc5c6621f37ddc7acbcd718751d277db6ed83e5e24ecf30",
+      "text": "O ponto de chegada da{NEWLINE}Ciclovia, no lado sul.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#88",
+      "source_sha256": "d2d0241f99fc5005cef7ade919abcc00c3baa861ad45213019a49a72fdbac24a",
+      "text": "Uma estrada à beira-mar com pedras da{NEWLINE}erupção de Cinnabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#89",
+      "source_sha256": "0749afde5931c124eeb453593236eec7ba145f3653e9bf0d498f5fc1c67fcef1",
+      "text": "Uma rota querida dos nadadores.{NEWLINE}Aqui ficam as Ilhas Seafoam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#90",
+      "source_sha256": "93b41c8c1ca4fc97f5ef1ab448080b41f5c7b03779ff5cfd71bdbe11b391a45a",
+      "text": "Uma rota marítima onde só restou o{NEWLINE}vulcão, sob a força da natureza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#91",
+      "source_sha256": "09e8160cd22fb37f8b5ccef3dfcd479bae58b5529658eef01bbeee71e309a86f",
+      "text": "Uma estrada dura e perigosa{NEWLINE}até a Estrada da Vitória.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#92",
+      "source_sha256": "0065912887a330907798291ebb09a81cd5fc0f468c524c6066d47b1affa562a6",
+      "text": "Dummy guide{NEWLINE}Route 23",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#93",
+      "source_sha256": "410c9636c1ea7cfeb9be7f06a1e78556c6e1212f0b689ef11f46023737825544",
+      "text": "Uma linda ponte que atravessa um{NEWLINE}rio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#94",
+      "source_sha256": "a5fe262c7cd8ca81678360e9ab95e88e156908526d2b71a257572f4fc622bdbe",
+      "text": "Depois da trilha no bosque, há{NEWLINE}um mirante para o mar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#95",
+      "source_sha256": "162cce56f4c8e842625ee03749e7d48ea4c8f0e486fd72b68055d37d9b6cc572",
+      "text": "Uma estrada de serra sinuosa que{NEWLINE}parece uma provação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#96",
+      "source_sha256": "75ef27b7dcac83f25f4d8d19ac52b87891d6d29e3a71edb777d65ad2a95c614d",
+      "text": "A estrada de Johto a Kanto, como{NEWLINE}uma nova jornada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#97",
+      "source_sha256": "6333c90b19380b69d1b6b8daf3641b4693b183f3aff1c6ad553f28f0ec96176b",
+      "text": "Um caminho escondido e deserto{NEWLINE}até o sagrado Monte Silver.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#98",
+      "source_sha256": "b61ca3031ef32951cf133a586d4c3d5faaa1840899c3841c93ea19a940ea9c96",
+      "text": "Uma cidade tranquila, com{NEWLINE}cheirinho de grama.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#99",
+      "source_sha256": "a26f67768ece8d12d8cce68d3d0acc5852fd4e1a84f19ad0a9eeb80ada325762",
+      "text": "Cidade de sangue quente,{NEWLINE}de jovens em desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#100",
+      "source_sha256": "9ac10d24fc49376ed06ac4b96ed19bb60d684f4b9e01fd218bb3283246d587e1",
+      "text": "Um caminho curto e saudoso,{NEWLINE}cheio de altos e baixos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#101",
+      "source_sha256": "19833f302a258d85cc6ded3cc367127607aad29530a7475bfddaf5908bd650ae",
+      "text": "Pontes e píeres que se cruzam, entre{NEWLINE}a natureza e a civilização.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#102",
+      "source_sha256": "87a8ee802ef5dc89bdb7e0390ce2f1e3ad4e099100266766a2bde62bbf83e060",
+      "text": "Uma estrada onde sempre chove{NEWLINE}quando se sai da caverna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#103",
+      "source_sha256": "d5855291361cc6190bf5e571768a6573749e5d455746e57ee7c66a4f9946ccdf",
+      "text": "Uma cidade cheia de verde,{NEWLINE}vizinha da metrópole.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#104",
+      "source_sha256": "9bbbceafc1640c8f605b51bfa62435bd01955240387317044692f94f54f45afa",
+      "text": "Uma estrada clara e fácil, com a{NEWLINE}cor calmante dos lagos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#105",
+      "source_sha256": "1a89b52264101dbb89fabb03d99ac61b0cd62b15e09369efa0f4d810bbdb9fd2",
+      "text": "Uma estrada verde, cheia{NEWLINE}de árvores frondosas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#106",
+      "source_sha256": "86dd2d1cefcd88f7777a8372dc665a7d94264190b0a93d002f291c60b7fb6e33",
+      "text": "Estrada querida dos Treinadores{NEWLINE}e famosa pelas Bolotas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#107",
+      "source_sha256": "ee81cf57c9eeb4c8a2bdae89812c5f51738891b99dc5bac569980bd88e3b95f2",
+      "text": "Um caminho que atravessa a mata{NEWLINE}e chega à fazenda.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#108",
+      "source_sha256": "b01d3fef67307b59d74c4ef79519c5e9b95cb04f41094e66d21c30dc1f875b72",
+      "text": "Uma estrada que o vento do{NEWLINE}planalto esculpiu em degraus.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#109",
+      "source_sha256": "df93bb80310a93d897b1b4811f1254d9aebf20b0480ada42fe3880ab6e7ff224",
+      "text": "Uma cidade de maresia, a{NEWLINE}oeste de Olivine.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#110",
+      "source_sha256": "c5ce3ae6aeeb3d714f93383ff986e611312000eb1945e584c4bd03494d8c2a24",
+      "text": "Um mar perigoso, onde{NEWLINE}redemoinhos barram o caminho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#111",
+      "source_sha256": "b87a4cae9bddb791a97c60d07ebf1ed71509f278af63091c8ae6d72f66537b4f",
+      "text": "Um caminho de serra talhado{NEWLINE}nas montanhas íngremes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#112",
+      "source_sha256": "9d3726baec610ae29539db317d5d483151987abae10b70c79431c48c916eed25",
+      "text": "Um caminho pelo lago. Cuidado{NEWLINE}com o porteiro ganancioso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#113",
+      "source_sha256": "c1198200060858da1c2efa903ef367055ae9ba4fd7d9157b2e946e49f656ca68",
+      "text": "Um caminho de fontes calmas e verde{NEWLINE}sereno, que lava o coração.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#114",
+      "source_sha256": "4d4bb14d15ffb117bfd8cba7726cb1735f5460d017b574a234c06f1b60b74e5c",
+      "text": "Beira um rio cheio de curvas, mas se{NEWLINE}chama “Estrada da Montanha”.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#115",
+      "source_sha256": "5dab7d171d4876142bc2987eb190bcbc4cbb25f481f86046e2a191e7519ec48f",
+      "text": "A volta para casa dos moradores,{NEWLINE}do pé da serra ao campo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#116",
+      "source_sha256": "a1cfec7d254a6ec9424c67e2eb1d9a0d6c953a4535dbc88517463e4740ff2a84",
+      "text": "Uma serra íngreme, de quedas que{NEWLINE}fazem tremer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0266#117",
+      "source_sha256": "125c4162dc77fccaf0b9ce21016bc2ab0f367228946bd86336a7220857185751",
+      "text": "Uma trilha de ar puro pelas{NEWLINE}montanhas até a Zona de Lazer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

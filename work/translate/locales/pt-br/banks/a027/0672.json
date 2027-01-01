@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 672,
+  "source_bank_sha256": "df5fdde976239ee7618f2c6a46a9297c5b4f9255e97247b70e52b8a101b3b1ac",
+  "strings": [
+    {
+      "ref": "a027/0672#0",
+      "source_sha256": "c02b4226876e7c10fcddcc1aba00441c23f354e2245620d93a0945b7c6c33b58",
+      "text": "Rob",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#1",
+      "source_sha256": "61896e7c47923ddafca4761f1d23f4531a13834d38729bc81e2ba936662989c1",
+      "text": "Quer trocar telefones comigo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#2",
+      "source_sha256": "a8ee5ccfd31e59d524d0c31a008476ee3e7037f043c6179b02455ea5856d9773",
+      "text": "Quando eu quiser batalhar de novo, ligo{NEWLINE}para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#3",
+      "source_sha256": "1019232e0a728a6bf3591387e54a54e6d2b8d835a72594c6ac864cdf78855649",
+      "text": "E eu pensando em dividir com você o que{NEWLINE}achasse por aí...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#4",
+      "source_sha256": "6b441a2cb2eb504a8f79c7124112da224eeba869d275de17cd712a0ef6036d43",
+      "text": "No fundo, você quer muito trocar{NEWLINE}telefones comigo, não é? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#5",
+      "source_sha256": "5113bc64d53ea32502fa738e0143fc5e67c63f1221519e83516c86937ef3cc43",
+      "text": "Você veio!{SCROLL}Vou dar a você esta fruta que o meu{NEWLINE}Pokémon achou. Tome!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#6",
+      "source_sha256": "9d424829f28d9d0705a0cfce77bd08b910be3dbce008cd0ec6bacc40d73464f7",
+      "text": "Você está aqui perto, mas conversar{NEWLINE}por telefone até que é divertido.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#7",
+      "source_sha256": "76877b83a216e398653288fd5aa70d5ae76c4204b0268bd6d378c23a54dccb19",
+      "text": "O meu {VAR:0100:10} está{NEWLINE}sempre treinando!{SCROLL}É que não quero perder{NEWLINE}para {VAR:0100:11}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#8",
+      "source_sha256": "32c70935fd799dca00b3c36008a96a9eefe48c8d4a2c43df919f4df58a4826b2",
+      "text": "Ei, escute só! Outro dia, finalmente{NEWLINE}achei um {VAR:0100:11}, mas ele fugiu!{SCROLL}Que pena! Eu queria tanto capturá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#9",
+      "source_sha256": "e51d7dc5aa742fc35f119966fba8f917bef8a1a7caad577467fe5c28ee8a312f",
+      "text": "Já pegou um {VAR:0100:11}? Aqui por perto{NEWLINE}dá para achar um a toda hora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#10",
+      "source_sha256": "68bac2686740d1b0b1764d0dc51cffcbce8c97fdbad4079621261001a9c435df",
+      "text": "Que tal uma batalha contra os Pokémon{NEWLINE}que treinei?{SCROLL}Local: {VAR:0104:3}. Quando{NEWLINE}chegar, venha falar comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#11",
+      "source_sha256": "c48777325117868c8d350e2118f6b096702cee7929a835b32bbe1de61ada4ce3",
+      "text": "Onde você está agora? Local da{NEWLINE}batalha: {VAR:0104:3}! Não{CLEAR}vai me dizer que se esqueceu do{CLEAR}nosso combinado?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#12",
+      "source_sha256": "45ac6b37ecf3dd43ef8f4242690d75c6345c68e8739025c67abaa92a0574e2a1",
+      "text": "Eu estava na floresta procurando{NEWLINE}rastros de Pokémon e cortei o dedo{CLEAR}numa folha!{SCROLL}Saiu um pouco de sangue, mas não{NEWLINE}foi nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#13",
+      "source_sha256": "29db50b31ff4ab3470f3a35b097659eef9a4762b151cb9743ceec59e1fdb7da6",
+      "text": "Achei uma fruta que os Pokémon adoram!{SCROLL}Venha buscar! Local:{NEWLINE}{VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0672#14",
+      "source_sha256": "e70cb5bc96ec3cb72f204f621e68bfe7c8d449137c7ab8b085338276ba372c10",
+      "text": "Hum... Eu quero muito dar esta fruta{NEWLINE}a você...{SCROLL}Venha buscar! Local:{NEWLINE}{VAR:0104:3}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

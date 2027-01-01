@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 28,
+  "source_bank_sha256": "2319a1e0f83b074467dd73bee55a026a6b97f34ab9a1abe58a8bf0d0e63b2d57",
+  "strings": [
+    {
+      "ref": "a027/0028#0",
+      "source_sha256": "83c4b3dc94373a1709937a58fac9f744d930c91af4c52fc3fe9cb3369cf9357e",
+      "text": "Capturou {VAR:0100:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#1",
+      "source_sha256": "991e4b91a6dce16b82cd7aadb8e32d630c0f4d2205b4e7fba22ce2fb30ea23fe",
+      "text": "Trocar {VAR:0100:1} por{NEWLINE}{VAR:0100:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#2",
+      "source_sha256": "701d5f1339b66abbf6e64368aa68bde6b5937e5fc5fb4844e71398436dc13b2b",
+      "text": "Soltou {VAR:0100:1} e ficou com{NEWLINE}{VAR:0100:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#3",
+      "source_sha256": "804cbc656bdfc74b3201edc427c90bb7043d2c983b00e44a53c89c757da27448",
+      "text": "Soltou {VAR:0100:0} e ficou com{NEWLINE}{VAR:0100:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#4",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#5",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "♂",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#6",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "♀",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0028#7",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0028#8",
+      "source_sha256": "0afdb1db98320687746423f350715ccd70285a051705806ec01f635e77cd96f7",
+      "text": "{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

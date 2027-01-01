@@ -25,7 +25,8 @@ SOURCE = ROOT / "work/extract/v4"
 EN_BANKS = ROOT / "work/translate/banks"
 ES_EXTRACT = ROOT / "work/extract/es-rc42"
 STATUSES = ("todo", "imported", "draft", "reviewed")
-LOCALE_CODES = ("en", "fr", "it", "de", "es")
+LOCALE_CODES = ("en", "fr", "it", "de", "es", "pt-br")
+SOURCE_MODES = ("auto", "rom", "workspace")
 CN_NARC_PATHS = {"a027": "a/0/2/7", "battle_string": "battle/string/battle_string.narc"}
 
 
@@ -203,6 +204,60 @@ def source_entries(source_root: Path = SOURCE) -> dict[str, dict[str, Any]]:
     if not out:
         raise ValueError("source catalogue is empty")
     return out
+
+
+def workspace_source_entries(en_root: Path | None = None) -> SourceCatalogue:
+    """Load committed source entries from work/translate/banks when the CN ROM/extract is absent."""
+    en_root = EN_BANKS if en_root is None else en_root
+    out = SourceCatalogue()
+    if not en_root.is_dir():
+        raise ValueError(f"workspace source directory is missing: {en_root}")
+    for narc_dir in sorted(p for p in en_root.iterdir() if p.is_dir()):
+        for path in sorted(narc_dir.glob("[0-9]*.json")):
+            if not re.fullmatch(r"[0-9]{4}\.json", path.name):
+                raise ValueError(f"invalid workspace bank filename: {path.name}")
+            bank_no = int(path.stem)
+            bank_data = load(path)
+            if (not isinstance(bank_data, dict) or bank_data.get("narc") != narc_dir.name
+                    or bank_data.get("bank") != bank_no or not isinstance(bank_data.get("strings"), list)):
+                raise ValueError(f"invalid workspace bank identity: {narc_dir.name}/{bank_no:04d}")
+            rows = bank_data["strings"]
+            if any(not isinstance(r, dict) or type(r.get("id")) is not int
+                   or r["id"] != i or not isinstance(r.get("zh"), str) for i, r in enumerate(rows)):
+                raise ValueError(f"invalid or nonsequential workspace rows: {narc_dir.name}/{bank_no:04d}")
+            bank_ref = f"{narc_dir.name}/{bank_no:04d}"
+            bank_sha = file_sha256(path)
+            out.bank_inventory[bank_ref] = {"sha256": bank_sha, "strings": len(rows)}
+            for row in rows:
+                ref = ref_for(narc_dir.name, bank_no, row["id"])
+                if ref in out:
+                    raise ValueError(f"duplicate source ref: {ref}")
+                zh = row["zh"]
+                redacted = zh_redact.MARK_RE.match(zh)
+                source_sha = redacted.group(1) if redacted else sha256_text(zh)
+                out[ref] = {"text": zh, "source_sha256": source_sha,
+                            "source_bank_sha256": bank_sha,
+                            "source_path": str(path.relative_to(ROOT)) if path.is_relative_to(ROOT) else str(path)}
+    if not out:
+        raise ValueError("workspace source catalogue is empty")
+    return out
+
+
+def resolve_source_entries(source_mode: str = "auto", source_root: Path | None = None,
+                           en_root: Path | None = None) -> SourceCatalogue:
+    """Resolve source entries from ROM extract or workspace banks according to source_mode."""
+    source_root = SOURCE if source_root is None else source_root
+    en_root = EN_BANKS if en_root is None else en_root
+    if source_mode == "rom":
+        return source_entries(source_root)
+    if source_mode == "workspace":
+        return workspace_source_entries(en_root)
+    if source_mode == "auto":
+        cn_rom = ROOT / "work/rom/origin_v4.0.3_cn.nds"
+        if cn_rom.is_file() or source_root.exists() or source_root.resolve() != SOURCE.resolve():
+            return source_entries(source_root)
+        return workspace_source_entries(en_root)
+    raise ValueError(f"unsupported source mode: {source_mode}")
 
 
 def locale_file(locale: str) -> Path:
@@ -580,6 +635,11 @@ def coverage(locale: str, sources: dict[str, dict[str, Any]], *, en_root: Path =
     return dict(counts)
 
 
+def is_declared_blank(row: dict[str, Any]) -> bool:
+    """A reviewed blank mirrored from English (kana index slots, counters), declared with qa_ignore "empty"."""
+    return isinstance(row.get("text"), str) and not row["text"].strip() and "empty" in row.get("qa_ignore", [])
+
+
 def readiness(locale: str, sources: dict[str, dict[str, Any]], *, en_root: Path = EN_BANKS) -> dict[str, Any]:
     """Strict build-planning summary. Imported/draft rows are not build-ready."""
     checked_locale_base(locale)
@@ -660,7 +720,8 @@ def readiness(locale: str, sources: dict[str, dict[str, Any]], *, en_root: Path 
               or not isinstance(row.get("staleness", {}), dict)
               or row.get("staleness", {}).get("state") == "stale"):
             stale.append(ref)
-        elif row.get("status") != "reviewed" or not isinstance(row.get("text"), str) or not row.get("text").strip():
+        elif row.get("status") != "reviewed" or not isinstance(row.get("text"), str) or (
+                not row.get("text").strip() and not is_declared_blank(row)):
             missing.append(ref)
         elif (not isinstance(row.get("alignment"), dict) or row["alignment"].get("state") not in ("reviewed", "verified", "direct_source_ref")):
             catalogue_errors.append(f"unverified alignment for reviewed record: {ref}")
@@ -832,7 +893,8 @@ def context_package(ref: str, sources: dict[str, dict[str, Any]], locale: str = 
 
 
 def init_locales() -> None:
-    for code, name in (("en", "English"), ("fr", "French"), ("it", "Italian"), ("de", "German"), ("es", "Spanish")):
+    for code, name in (("en", "English"), ("fr", "French"), ("it", "Italian"),
+                       ("de", "German"), ("es", "Spanish"), ("pt-br", "Brazilian Portuguese")):
         directory = LOCALES / code
         directory.mkdir(parents=True, exist_ok=True)
         config_path = directory / "locale.json"
@@ -863,34 +925,40 @@ def init_locales() -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
+    target_locales = tuple(c for c in LOCALE_CODES if c != "en")
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("init-locales", help="create locale configs and empty locale resources")
     p_init = sub.add_parser("init-target", help="initialize target-localisation records from Chinese")
-    p_init.add_argument("locale", choices=("fr", "it", "de", "es"))
+    p_init.add_argument("locale", choices=target_locales)
+    p_init.add_argument("--source", default="auto", choices=SOURCE_MODES)
     p_import = sub.add_parser("import-es", help="conservatively import ES references and quarantine candidates")
     p_import.add_argument("--extract", type=Path, default=ES_EXTRACT)
+    p_import.add_argument("--source", default="auto", choices=SOURCE_MODES)
     p_stats = sub.add_parser("stats", help="show coverage and stale counts")
-    p_stats.add_argument("locale", choices=("en", "fr", "it", "de", "es"))
+    p_stats.add_argument("locale", choices=LOCALE_CODES)
+    p_stats.add_argument("--source", default="auto", choices=SOURCE_MODES)
     p_ready = sub.add_parser("readiness", help="strict readiness for build planning")
-    p_ready.add_argument("locale", choices=("en", "fr", "it", "de", "es"))
+    p_ready.add_argument("locale", choices=LOCALE_CODES)
+    p_ready.add_argument("--source", default="auto", choices=SOURCE_MODES)
     p_context = sub.add_parser("context", help="write one bounded context package under work/build")
     p_context.add_argument("ref")
-    p_context.add_argument("--locale", default="en", choices=("en", "fr", "it", "de", "es"))
+    p_context.add_argument("--locale", default="en", choices=LOCALE_CODES)
+    p_context.add_argument("--source", default="auto", choices=SOURCE_MODES)
     p_context.add_argument("--out", type=Path, required=True)
     p_context.add_argument("--neighbors", type=int, default=2)
     args = parser.parse_args(argv)
     if args.command == "init-locales":
         init_locales()
-        print("initialized locale configs: en, fr, it, de, es")
+        print("initialized locale configs: " + ", ".join(LOCALE_CODES))
     elif args.command == "init-target":
-        print(json.dumps(init_target(args.locale, source_entries()), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(init_target(args.locale, resolve_source_entries(args.source)), ensure_ascii=False, sort_keys=True))
     elif args.command == "import-es":
-        print(json.dumps(import_es(source_entries(), extract_root=args.extract), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(import_es(resolve_source_entries(args.source), extract_root=args.extract), ensure_ascii=False, sort_keys=True))
     elif args.command == "stats":
-        print(json.dumps(coverage(args.locale, source_entries()), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(coverage(args.locale, resolve_source_entries(args.source)), ensure_ascii=False, sort_keys=True))
     elif args.command == "readiness":
-        print(json.dumps(readiness(args.locale, source_entries()), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(readiness(args.locale, resolve_source_entries(args.source)), ensure_ascii=False, sort_keys=True))
     elif args.command == "context":
         output = args.out if args.out.is_absolute() else ROOT / args.out
         try:
@@ -899,7 +967,7 @@ def main(argv: list[str] | None = None) -> int:
             parser.error(str(exc))
         if args.neighbors < 0 or args.neighbors > 10:
             parser.error("--neighbors must be from 0 to 10")
-        atomic_json(output, context_package(args.ref, source_entries(), args.locale, neighbors=args.neighbors))
+        atomic_json(output, context_package(args.ref, resolve_source_entries(args.source), args.locale, neighbors=args.neighbors))
         print(output.relative_to(ROOT))
     return 0
 

@@ -43,9 +43,21 @@ export interface BattleHost {
   status(text: string): void;
 }
 
-const STATUS_NAMES: Record<string, string> = { brn: 'Burned', par: 'Paralyzed', psn: 'Poisoned', tox: 'Badly poisoned', slp: 'Asleep', frz: 'Frozen' };
+const STATUS_NAMES: Record<string, string> = { brn: 'Queimado', par: 'Paralisado', psn: 'Envenenado', tox: 'Grav. envenenado', slp: 'Dormindo', frz: 'Congelado' };
 const WEATHERS = ['Sun', 'Rain', 'Sand', 'Hail', 'Harsh Sunshine', 'Heavy Rain', 'Strong Winds'];
+const WEATHER_PT: Record<string, string> = { Sun: 'Sol', Rain: 'Chuva', Sand: 'Tempestade de Areia', Hail: 'Granizo (Hail)', 'Harsh Sunshine': 'Sol abrasador', 'Heavy Rain': 'Chuva intensa', 'Strong Winds': 'Ventos fortes' };
 const TERRAINS = ['Electric', 'Grassy', 'Psychic', 'Misty'];
+const TERRAIN_PT: Record<string, string> = { Electric: 'Terreno Elétrico', Grassy: 'Terreno Gramíneo', Psychic: 'Terreno Psíquico', Misty: 'Terreno Nebuloso' };
+const TYPE_PT: Record<string, string> = { Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra', Rock: 'Pedra', Bug: 'Inseto', Ghost: 'Fantasma', Steel: 'Aço', Fire: 'Fogo', Water: 'Água', Grass: 'Planta', Electric: 'Elétrico', Psychic: 'Psíquico', Ice: 'Gelo', Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada' };
+const CAT_PT: Record<string, string> = { Physical: 'Físico', Special: 'Especial', Status: 'Status' };
+const NATURE_PT: Record<string, string> = {
+  Hardy: 'Robusta', Lonely: 'Solitária', Brave: 'Brava', Adamant: 'Firme', Naughty: 'Travessa',
+  Bold: 'Ousada', Docile: 'Dócil', Relaxed: 'Tranquila', Impish: 'Arteira', Lax: 'Desleixada',
+  Timid: 'Tímida', Hasty: 'Apressada', Serious: 'Séria', Jolly: 'Alegre', Naive: 'Ingênua',
+  Modest: 'Modesta', Mild: 'Branda', Quiet: 'Quieta', Bashful: 'Acanhada', Rash: 'Imprudente',
+  Calm: 'Calma', Gentle: 'Gentil', Sassy: 'Atrevida', Careful: 'Cuidadosa', Quirky: 'Excêntrica',
+};
+const STAT_PT: Record<string, string> = { hp: 'PS', atk: 'Atq', def: 'Def', spa: 'AEsp', spd: 'DEsp', spe: 'Vel' };
 const SIDE_TOGGLES: Array<[string, string]> = [['reflect', 'Reflect'], ['lightScreen', 'Light Screen'], ['auroraVeil', 'Aurora Veil'], ['helpingHand', 'Helping Hand'], ['tailwind', 'Tailwind'], ['stealthRock', 'Stealth Rock']];
 const PAGE = 40;
 /** Base caveats that an edited field of a trainer's Pokémon makes obsolete. */
@@ -76,17 +88,17 @@ export async function mountBattleCheck(host: BattleHost) {
   const mainIds: Record<number, number> = battleData.mainIds ?? {};
   const trainers = (battleData.trainers as Any[]).map(([id, cls, name, double, flags, area, places, team], order) => {
     const mons = (team as Any[]).map(trainerMon);
-    const label = `${cls} ${name}`.trim() || 'Unnamed trainer';
+    const label = `${cls} ${name}`.trim() || 'Treinador sem nome';
     const levels = mons.map((m: Any) => m.level);
     const lo = Math.min(...levels), hi = Math.max(...levels);
     const search = normalizeSearch([label, areaNames[area] ?? '', ...places.flatMap((p: string[]) => [p[0]]), ...mons.map((m: Any) => dex.species.get(m.id)?.name ?? '')].join(' '));
-    return { id, cls, name, label, double: !!double, flags, area, places, mons, order, maxLevel: hi, levelText: lo === hi ? `Lv. ${hi}` : `Lv. ${lo}–${hi}`, search };
+    return { id, cls, name, label, double: !!double, flags, area, places, mons, order, maxLevel: hi, levelText: lo === hi ? `Nv. ${hi}` : `Nv. ${lo}-${hi}`, search };
   });
   const trainerById = new Map(trainers.map(t => [t.id, t]));
   const saved = host.opponent();
   if ((saved?.trainer != null && !trainerById.has(saved.trainer)) || (saved?.species && !dex.species.has(saved.species))) {
     host.setOpponent(null);
-    host.status('That opponent couldn’t be found. Pick one below.');
+    host.status('Esse oponente não foi encontrado. Escolha um abaixo.');
   }
   const { escape } = host;
   const panel = host.panel;
@@ -109,7 +121,7 @@ export async function mountBattleCheck(host: BattleHost) {
   panel.innerHTML = `
     <div class="tb-bc">
       <section class="tb-bc-opponent" aria-labelledby="tb-bc-opponent-heading">
-        <h3 id="tb-bc-opponent-heading" class="tb-bc-label">Opponent</h3>
+        <h3 id="tb-bc-opponent-heading" class="tb-bc-label">Oponente</h3>
         <div id="tb-bc-foe"></div>
         <div id="tb-bc-picker"></div>
       </section>
@@ -121,7 +133,7 @@ export async function mountBattleCheck(host: BattleHost) {
         <details class="tb-bc-disclosure" id="tb-bc-field"></details>
         <details class="tb-bc-disclosure" id="tb-bc-io"></details>
       </div>
-      <p class="tb-bc-note">Calculations follow this game’s battle code; flagged results (⚠) are estimates. Who moves first compares Speed only; move priority is listed per move.</p>
+      <p class="tb-bc-note">Os cálculos seguem o código de batalha deste jogo; resultados marcados (⚠) são estimativas. Quem age primeiro compara apenas a Velocidade; a prioridade de cada golpe é listada individualmente.</p>
     </div>`;
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => panel.querySelector<T>(`#tb-bc-${id}`)!;
 
@@ -145,19 +157,19 @@ export async function mountBattleCheck(host: BattleHost) {
     return [];
   }
   function monDetails(set: Any) {
-    return [`Lv. ${set.level}`, set.itemId ? dex.items.get(set.itemId)?.name : 'No item', set.abilityId ? dex.abilities.get(set.abilityId)?.name : '', set.nature ?? 'Hardy'].filter(Boolean) as string[];
+    return [`Nv. ${set.level}`, set.itemId ? dex.items.get(set.itemId)?.name : 'Sem item', set.abilityId ? dex.abilities.get(set.abilityId)?.name : '', NATURE_PT[set.nature ?? 'Hardy'] ?? set.nature ?? 'Robusta'].filter(Boolean) as string[];
   }
   function contextLevel() {
     const opp = host.opponent();
     if (opp?.trainer != null) {
       const t = trainerById.get(opp.trainer);
-      if (t) return { level: t.maxLevel, why: `matches ${t.label}’s highest level` };
+      if (t) return { level: t.maxLevel, why: `iguala o nível mais alto de ${t.label}` };
     }
     if (opp?.species) {
       const level = sanitizeSet(opp.set)?.level ?? DEFAULT_LEVEL;
-      return { level, why: 'matches your opponent’s level' };
+      return { level, why: 'iguala o nível do oponente' };
     }
-    return { level: DEFAULT_LEVEL, why: 'default until you pick an opponent' };
+    return { level: DEFAULT_LEVEL, why: 'padrão até você escolher um oponente' };
   }
   const mine = (id: number) => resolveSet(dex, id, host.sets()[id], { level: contextLevel().level });
   const teamIds = () => host.team().filter(id => dex.species.has(id));
@@ -216,8 +228,8 @@ export async function mountBattleCheck(host: BattleHost) {
   const pct = (n: number) => (Math.round(n * 10) / 10).toString();
   // Above 100 % only says "knocks out": the exact damage is in the move's details.
   const cap = (n: number) => n > 100 ? '>100' : pct(n);
-  const range = (m: Any) => m.minPercent > 100 ? '>100%' : `${pct(m.minPercent)}–${pct(Math.min(100, m.maxPercent))}%`;
-  const koText = (m: Any) => m.koChanceText || (m.maxDamage > 0 ? NO_KO_TEXT : 'no damage');
+  const range = (m: Any) => m.minPercent > 100 ? '>100%' : `${pct(m.minPercent)}-${pct(Math.min(100, m.maxPercent))}%`;
+  const koText = (m: Any) => m.koChanceText || (m.maxDamage > 0 ? NO_KO_TEXT : 'sem dano');
   function verdict(m: Any) {
     if (!m || !m.modelled || m.maxDamage <= 0) return '';
     if (!m.koHits) return NO_KO_TEXT;
@@ -237,8 +249,8 @@ export async function mountBattleCheck(host: BattleHost) {
   function safeSpeed(a: Any, b: Any, f: Any) {
     try { return calc.speedOrder(a, b, f); } catch { return null; }
   }
-  const EDITED = ' <span class="tb-bc-chip tb-bc-edited">Edited</span>';
-  const typeChip = (type: string) => `<span class="type type-${escape(type.toLowerCase())}">${escape(type)}</span>`;
+  const EDITED = ' <span class="tb-bc-chip tb-bc-edited">Editado</span>';
+  const typeChip = (type: string) => `<span class="type type-${escape(type.toLowerCase())}">${escape(TYPE_PT[type] ?? type)}</span>`;
 
   // ------------------------------------------------------------------ opponent
   function drawFoe() {
@@ -252,15 +264,15 @@ export async function mountBattleCheck(host: BattleHost) {
     if (t) {
       const place = t.places[0];
       heading = `<div class="tb-bc-foe-head"><div><strong class="tb-bc-foe-name">${escape(t.label)}</strong>
-        <span class="tb-bc-foe-meta">${escape([place?.[0], t.levelText].filter(Boolean).join(' · '))}${t.double ? ' · <span class="tb-bc-chip">Double battle</span>' : ''}</span>
-        ${place ? `<span class="tb-bc-foe-how">${escape(place[1])}${place[2] ? `, ${escape(place[2])}` : ''}${t.places.length > 1 ? ` · <a href="${escape(host.url(trainerProfilePath(mainIds[t.id] ?? t.id, t.id)))}">${t.places.length - 1} more ${t.places.length === 2 ? 'battle' : 'battles'}</a>` : ''}</span>` : ''}</div>
-        <button type="button" class="tb-bc-button" data-bc-change>Change</button></div>`;
+        <span class="tb-bc-foe-meta">${escape([place?.[0], t.levelText].filter(Boolean).join(' · '))}${t.double ? ' · <span class="tb-bc-chip">Batalha em Dupla</span>' : ''}</span>
+        ${place ? `<span class="tb-bc-foe-how">${escape(place[1])}${place[2] ? `, ${escape(place[2])}` : ''}${t.places.length > 1 ? ` · <a href="${escape(host.url(trainerProfilePath(mainIds[t.id] ?? t.id, t.id)))}">${t.places.length - 1} ${t.places.length === 2 ? 'batalha a mais' : 'batalhas a mais'}</a>` : ''}</span>` : ''}</div>
+        <button type="button" class="tb-bc-button" data-bc-change>Trocar</button></div>`;
     } else {
-      heading = `<div class="tb-bc-foe-head"><div><strong class="tb-bc-foe-name">Any Pokémon</strong><span class="tb-bc-foe-meta">A free calculation against one Pokémon you choose.</span></div><button type="button" class="tb-bc-button" data-bc-change>Change</button></div>`;
+      heading = `<div class="tb-bc-foe-head"><div><strong class="tb-bc-foe-name">Qualquer Pokémon</strong><span class="tb-bc-foe-meta">Cálculo livre contra um Pokémon escolhido por você.</span></div><button type="button" class="tb-bc-button" data-bc-change>Trocar</button></div>`;
     }
     foeIndex = Math.min(foeIndex, Math.max(0, sets.length - 1));
     box.innerHTML = `${heading}
-      <div class="tb-bc-foe-team" role="group" aria-label="Opponent's Pokémon">${sets.map((entry, i) => {
+      <div class="tb-bc-foe-team" role="group" aria-label="Pokémon do oponente">${sets.map((entry, i) => {
         const mon = dex.species.get(entry.speciesId);
         return `<button type="button" class="tb-bc-foe-mon" data-bc-foe="${i}" aria-pressed="${i === foeIndex}" style="--mon-hue:${hue(mon?.types?.[0])}">
           ${host.art(entry.speciesId, 'sm')}<span class="tb-bc-foe-text"><strong>${escape(entry.label)}${entry.edited ? EDITED : ''}</strong><small>${escape(entry.details.join(' · '))}</small></span></button>`;
@@ -273,35 +285,30 @@ export async function mountBattleCheck(host: BattleHost) {
 
   /** HP, status and stat stages of the custom opponent. */
   function conditionPanel(entry: Any, who: string) {
-    return `<details class="tb-bc-disclosure tb-bc-condition" data-bc-details="condition"><summary>${escape(entry.label)}’s condition <span>${escape(conditionSummary(entry.set))}</span></summary>
+    return `<details class="tb-bc-disclosure tb-bc-condition" data-bc-details="condition"><summary>Condição de ${escape(entry.label)} <span>${escape(conditionSummary(entry.set))}</span></summary>
       <div class="tb-bc-form">${conditionFields(who, entry.set)}</div></details>`;
   }
   function conditionSummary(s: Any) {
-    const stages = BOOST_STATS.filter((st: string) => s.boosts?.[st]).map((st: string) => `${STAT_LABELS[st]} ${s.boosts[st] > 0 ? '+' : ''}${s.boosts[st]}`);
-    return [s.curHPPercent < 100 ? `${s.curHPPercent}% HP` : 'Full HP', s.status ? STATUS_NAMES[s.status] : 'Healthy', stages.length ? stages.join(', ') : 'no stat changes'].join(' · ');
+    const stages = BOOST_STATS.filter((st: string) => s.boosts?.[st]).map((st: string) => `${STAT_PT[st]} ${s.boosts[st] > 0 ? '+' : ''}${s.boosts[st]}`);
+    return [s.curHPPercent < 100 ? `${s.curHPPercent}% PS` : 'PS cheio', s.status ? STATUS_NAMES[s.status] : 'Saudável', stages.length ? stages.join(', ') : 'sem estágios alterados'].join(' · ');
   }
-  /**
-   * A trainer's Pokémon: its whole set (level, nature, Ability, item, moves, IVs, EVs) and its condition, edited
-   * for this visit only. Trainers in this hack break the usual rules, so moves outside its learnset and EVs above
-   * the usual total are accepted with a note instead of refused.
-   */
   function trainerFoeEditor(entry: Any, teamEdited: boolean) {
     const mon = dex.species.get(entry.speciesId);
     const abilityChoices = [...new Set([entry.base.abilityId, ...(mon?.abilityIds ?? []), mon?.hiddenAbilityId].filter(id => id > 0))];
     const resolved = { calc: entry.set, autoLevel: false, suggestedMoves: false, abilityChoices };
-    return `<details class="tb-bc-disclosure tb-bc-condition" data-bc-details="tfoe-set"><summary>Edit ${escape(entry.label)}’s set${entry.edited ? EDITED : ''} <span>${escape([...entry.details, conditionSummary(entry.set)].join(' · '))}</span></summary>
+    return `<details class="tb-bc-disclosure tb-bc-condition" data-bc-details="tfoe-set"><summary>Editar set de ${escape(entry.label)}${entry.edited ? EDITED : ''} <span>${escape([...entry.details, conditionSummary(entry.set)].join(' · '))}</span></summary>
       <div class="tb-bc-form">${setFields('tfoe', entry.speciesId, resolved, '', false, entry.base)}</div>
-      <div class="tb-bc-form"><p class="tb-bc-label tb-bc-wide">Condition</p>${conditionFields('tfoe', entry.set)}</div>
-      <p class="tb-bc-hint">Changes last until you leave or reload this page. They aren’t saved or shared.</p>
+      <div class="tb-bc-form"><p class="tb-bc-label tb-bc-wide">Condição</p>${conditionFields('tfoe', entry.set)}</div>
+      <p class="tb-bc-hint">Alterações valem apenas até você sair ou recarregar esta página. Não são salvas nem compartilhadas.</p>
       <div class="tb-bc-row">
-        <button type="button" class="tb-bc-button" data-bc-reset-foe${entry.edited ? '' : ' disabled'}>Reset to game data</button>
-        ${teamEdited ? '<button type="button" class="tb-bc-button tb-bc-quiet" data-bc-reset-foes>Reset the whole team</button>' : ''}
+        <button type="button" class="tb-bc-button" data-bc-reset-foe${entry.edited ? '' : ' disabled'}>Restaurar dados do jogo</button>
+        ${teamEdited ? '<button type="button" class="tb-bc-button tb-bc-quiet" data-bc-reset-foes>Restaurar equipe inteira</button>' : ''}
       </div></details>`;
   }
   function conditionFields(who: string, s: Any) {
-    return `<label>Current HP %<input type="number" min="1" max="100" inputmode="numeric" data-bc-field="${who}:hp" value="${s.curHPPercent ?? 100}" /></label>
-      <label>Status<select data-bc-field="${who}:status">${options([['', 'Healthy'], ...STATUSES.map((st: string) => [st, STATUS_NAMES[st]] as [string, string])], s.status ?? '')}</select></label>
-      ${BOOST_STATS.map((st: string) => `<label>${STAT_LABELS[st]} stage<select data-bc-field="${who}:boost:${st}">${options(Array.from({ length: 13 }, (_, i) => [i - 6, i - 6 > 0 ? `+${i - 6}` : String(i - 6)] as [number, string]), s.boosts?.[st] ?? 0)}</select></label>`).join('')}`;
+    return `<label>PS atual %<input type="number" min="1" max="100" inputmode="numeric" data-bc-field="${who}:hp" value="${s.curHPPercent ?? 100}" /></label>
+      <label>Status<select data-bc-field="${who}:status">${options([['', 'Saudável'], ...STATUSES.map((st: string) => [st, STATUS_NAMES[st]] as [string, string])], s.status ?? '')}</select></label>
+      ${BOOST_STATS.map((st: string) => `<label>Estágio ${STAT_PT[st]}<select data-bc-field="${who}:boost:${st}">${options(Array.from({ length: 13 }, (_, i) => [i - 6, i - 6 > 0 ? `+${i - 6}` : String(i - 6)] as [number, string]), s.boosts?.[st] ?? 0)}</select></label>`).join('')}`;
   }
 
   function drawPicker() {
@@ -311,38 +318,35 @@ export async function mountBattleCheck(host: BattleHost) {
     let lastArea: string | null = null;
     const rows: string[] = [];
     for (const t of matches.slice(0, shown)) {
-      const group = t.flags & 3 ? 'Partners and scenes that never happen' : t.flags & LATER ? 'Rematches and later battles' : t.area ? areaNames[t.area] ?? 'Other places' : 'No known battle location';
+      const group = t.flags & 3 ? 'Parceiros e cenas que nunca acontecem' : t.flags & LATER ? 'Revanches e batalhas posteriores' : t.area ? areaNames[t.area] ?? 'Outros locais' : 'Local de batalha desconhecido';
       if (group !== lastArea) { rows.push(`<li class="tb-bc-group" role="presentation">${escape(group)}</li>`); lastArea = group; }
-      const tags = [t.double ? 'Double' : '', t.flags & 1 ? 'Partner' : '', t.flags & 2 ? 'Inactive scene' : ''].filter(Boolean);
+      const tags = [t.double ? 'Em dupla' : '', t.flags & 1 ? 'Parceiro' : '', t.flags & 2 ? 'Cena inativa' : ''].filter(Boolean);
       rows.push(`<li><button type="button" class="tb-bc-trainer" data-bc-trainer="${t.id}">
         <span class="tb-bc-trainer-team" aria-hidden="true">${t.mons.slice(0, 6).map((m: Any) => host.art(m.id, 'sm')).join('')}</span>
-        <span class="tb-bc-trainer-text"><strong>${escape(t.label)}</strong><small>${escape([t.places[0]?.[0] || 'Location unknown', t.levelText, ...tags].join(' · '))}</small></span></button></li>`);
+        <span class="tb-bc-trainer-text"><strong>${escape(t.label)}</strong><small>${escape([t.places[0]?.[0] || 'Local desconhecido', t.levelText, ...tags].join(' · '))}</small></span></button></li>`);
     }
     const opp = host.opponent();
     box.innerHTML = `<div class="tb-bc-search">
-        <label class="tb-search"><span class="sr-only">Search trainers</span><input type="search" id="tb-bc-query" placeholder="Search a trainer, place or Pokémon…" autocomplete="off" value="${escape(query)}" /></label>
-        <button type="button" class="tb-bc-button" data-bc-any>Any Pokémon</button>
-        ${opp?.trainer != null || opp?.species ? '<button type="button" class="tb-bc-button tb-bc-quiet" data-bc-cancel>Cancel</button>' : ''}
+        <label class="tb-search"><span class="sr-only">Buscar treinadores</span><input type="search" id="tb-bc-query" placeholder="Buscar treinador, local ou Pokémon…" autocomplete="off" value="${escape(query)}" /></label>
+        <button type="button" class="tb-bc-button" data-bc-any>Qualquer Pokémon</button>
+        ${opp?.trainer != null || opp?.species ? '<button type="button" class="tb-bc-button tb-bc-quiet" data-bc-cancel>Cancelar</button>' : ''}
       </div>
-      <p class="tb-bc-hint" id="tb-bc-count" role="status">${matches.length ? `${matches.length.toLocaleString()} ${matches.length === 1 ? 'team' : 'teams'} in route order` : 'No trainer matches. Try a name, place or Pokémon.'}</p>
-      <ul class="tb-bc-trainers" aria-label="Trainers">${rows.join('')}</ul>
-      ${matches.length > shown ? `<button type="button" class="tb-bc-button tb-bc-more" data-bc-more>Show more (${(matches.length - shown).toLocaleString()} left)</button>` : ''}`;
+      <p class="tb-bc-hint" id="tb-bc-count" role="status">${matches.length ? `${matches.length.toLocaleString('pt-BR')} ${matches.length === 1 ? 'equipe' : 'equipes'} na ordem da rota` : 'Nenhum treinador encontrado. Tente um nome, local ou Pokémon.'}</p>
+      <ul class="tb-bc-trainers" aria-label="Treinadores">${rows.join('')}</ul>
+      ${matches.length > shown ? `<button type="button" class="tb-bc-button tb-bc-more" data-bc-more>Mostrar mais (${(matches.length - shown).toLocaleString('pt-BR')} restantes)</button>` : ''}`;
     host.wireImages(box);
   }
   const renderPicker = () => keepFocus(drawPicker);
 
-  // ------------------------------------------------------------------ your team
-  // Swap, add and remove members here, so a fight never has to be reopened after a team change.
   const joinable = [...dex.species.values()].filter((mon: Any) => host.canJoin(mon.id))
     .map((mon: Any) => ({ id: mon.id, name: mon.name, types: mon.types as string[], search: normalizeSearch(`${mon.name} ${mon.types.join(' ')}`) }));
   function drawTeam() {
     const box = $('team');
     const team = teamIds();
-    // The member being swapped left the team elsewhere (the planner's ×, another tab): fill a free slot instead.
     if (memberPicking?.replace != null && !team.includes(memberPicking.replace)) memberPicking = team.length < TEAM_SIZE ? { replace: null } : null;
     if (host.teamStrip === false) {
       box.hidden = !memberPicking;
-      box.innerHTML = memberPicking ? `<h3 id="tb-bc-team-heading" class="tb-bc-label">Add a Pokémon</h3><div id="tb-bc-member-picker">${memberPicker()}</div>` : '';
+      box.innerHTML = memberPicking ? `<h3 id="tb-bc-team-heading" class="tb-bc-label">Adicionar Pokémon</h3><div id="tb-bc-member-picker">${memberPicker()}</div>` : '';
       host.wireImages(box);
       return;
     }
@@ -352,33 +356,33 @@ export async function mountBattleCheck(host: BattleHost) {
       const swapping = memberPicking?.replace === id;
       return `<div class="tb-bc-member" style="--mon-hue:${hue(mon.types?.[0])}">
         <button type="button" class="tb-bc-member-pick" data-bc-member="${id}" aria-pressed="${id === picked}">${host.art(id, 'sm')}<span class="tb-bc-foe-text"><strong>${escape(mon.name)}</strong><small>${escape(monDetails(mine(id).calc).slice(0, 2).join(' · '))}</small></span></button>
-        <span class="tb-bc-member-actions"><button type="button" class="tb-bc-icon" data-bc-swap="${id}" aria-expanded="${swapping}" aria-controls="tb-bc-member-picker" aria-label="Swap ${escape(mon.name)} for another Pokémon" title="Swap"><span aria-hidden="true">⇄</span></button>
-        <button type="button" class="tb-bc-icon" data-bc-remove="${id}" aria-label="Remove ${escape(mon.name)} from your team" title="Remove"><span aria-hidden="true">×</span></button></span></div>`;
+        <span class="tb-bc-member-actions"><button type="button" class="tb-bc-icon" data-bc-swap="${id}" aria-expanded="${swapping}" aria-controls="tb-bc-member-picker" aria-label="Trocar ${escape(mon.name)} por outro Pokémon" title="Trocar"><span aria-hidden="true">⇄</span></button>
+        <button type="button" class="tb-bc-icon" data-bc-remove="${id}" aria-label="Remover ${escape(mon.name)} da sua equipe" title="Remover"><span aria-hidden="true">×</span></button></span></div>`;
     });
-    if (team.length < TEAM_SIZE) cards.push(`<button type="button" class="tb-bc-member tb-bc-member-add" data-bc-add aria-expanded="${memberPicking?.replace === null}" aria-controls="tb-bc-member-picker"><span class="tb-plus" aria-hidden="true">+</span>Add Pokémon</button>`);
-    box.innerHTML = `<div class="tb-bc-team-head"><h3 id="tb-bc-team-heading" class="tb-bc-label">Your team <span>${team.length} / ${TEAM_SIZE}</span></h3>
-        <p class="tb-bc-hint">Swap, add or remove Pokémon here. The opponent stays.</p></div>
-      <div class="tb-bc-members" role="group" aria-label="Your Pokémon">${cards.join('')}</div>
+    if (team.length < TEAM_SIZE) cards.push(`<button type="button" class="tb-bc-member tb-bc-member-add" data-bc-add aria-expanded="${memberPicking?.replace === null}" aria-controls="tb-bc-member-picker"><span class="tb-plus" aria-hidden="true">+</span>Adicionar Pokémon</button>`);
+    box.innerHTML = `<div class="tb-bc-team-head"><h3 id="tb-bc-team-heading" class="tb-bc-label">Sua equipe <span>${team.length} / ${TEAM_SIZE}</span></h3>
+        <p class="tb-bc-hint">Troque, adicione ou remova Pokémon aqui. O oponente permanece.</p></div>
+      <div class="tb-bc-members" role="group" aria-label="Seus Pokémon">${cards.join('')}</div>
       <div id="tb-bc-member-picker">${memberPicking ? memberPicker() : ''}</div>`;
     host.wireImages(box);
   }
   const renderTeam = () => keepFocus(drawTeam);
-  const memberCountText = (n: number) => n ? `${n.toLocaleString()} Pokémon you can get in this game` : 'No Pokémon matches. Try a name or a type.';
+  const memberCountText = (n: number) => n ? `${n.toLocaleString('pt-BR')} Pokémon disponíveis neste jogo` : 'Nenhum Pokémon encontrado. Tente um nome ou tipo.';
   function memberPicker() {
     const replacing = memberPicking?.replace != null ? dex.species.get(memberPicking.replace)?.name : null;
     const terms = normalizeSearch(memberQuery).trim().split(/\s+/).filter(Boolean);
     const team = host.team();
     const matches = joinable.filter(mon => !team.includes(mon.id) && terms.every(term => mon.search.includes(term)));
-    const label = replacing ? `Swap ${replacing} for…` : 'Add a Pokémon…';
+    const label = replacing ? `Trocar ${replacing} por…` : 'Adicionar um Pokémon…';
     return `<div class="tb-bc-member-picker">
       <div class="tb-bc-search">
-        <label class="tb-search"><span class="sr-only">${escape(replacing ? `Search a Pokémon to swap ${replacing} for` : 'Search a Pokémon to add')}</span><input type="search" id="tb-bc-member-query" placeholder="${escape(label)}" autocomplete="off" value="${escape(memberQuery)}" /></label>
-        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-member-cancel>Cancel</button>
+        <label class="tb-search"><span class="sr-only">${escape(replacing ? `Buscar Pokémon para trocar por ${replacing}` : 'Buscar Pokémon para adicionar')}</span><input type="search" id="tb-bc-member-query" placeholder="${escape(label)}" autocomplete="off" value="${escape(memberQuery)}" /></label>
+        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-member-cancel>Cancelar</button>
       </div>
       <p class="tb-bc-hint" id="tb-bc-member-count">${escape(memberCountText(matches.length))}</p>
       <ul class="tb-bc-species" aria-label="Pokémon">${matches.slice(0, memberShown).map(mon => `<li><button type="button" class="tb-bc-join" data-bc-join="${mon.id}" style="--mon-hue:${hue(mon.types[0])}">
-        ${host.art(mon.id, 'sm')}<span class="tb-bc-foe-text"><strong>${escape(mon.name)}</strong><small>${escape(mon.types.join(' · '))}</small></span></button></li>`).join('')}</ul>
-      ${matches.length > memberShown ? `<button type="button" class="tb-bc-button tb-bc-more" data-bc-member-more>Show more (${(matches.length - memberShown).toLocaleString()} left)</button>` : ''}
+        ${host.art(mon.id, 'sm')}<span class="tb-bc-foe-text"><strong>${escape(mon.name)}</strong><small>${escape(mon.types.map(t => TYPE_PT[t] ?? t).join(' · '))}</small></span></button></li>`).join('')}</ul>
+      ${matches.length > memberShown ? `<button type="button" class="tb-bc-button tb-bc-more" data-bc-member-more>Mostrar mais (${(matches.length - memberShown).toLocaleString('pt-BR')} restantes)</button>` : ''}
     </div>`;
   }
   function openMemberPicker(replace: number | null) {
@@ -397,9 +401,9 @@ export async function mountBattleCheck(host: BattleHost) {
 
   function customEditor(opp: Any) {
     const resolved = resolveSet(dex, opp.species, opp.set, { level: DEFAULT_LEVEL });
-    return `<details class="tb-bc-disclosure tb-bc-custom" data-bc-details="custom"${opp.set ? '' : ' open'}><summary>Choose the Pokémon and its set <span>${escape(dex.species.get(opp.species)?.name ?? '')}</span></summary>
+    return `<details class="tb-bc-disclosure tb-bc-custom" data-bc-details="custom"${opp.set ? '' : ' open'}><summary>Escolher o Pokémon e seu set <span>${escape(dex.species.get(opp.species)?.name ?? '')}</span></summary>
       <div class="tb-bc-form"><label class="tb-bc-wide">Pokémon<input list="tb-bc-species" data-bc-foe-species value="${escape(dex.species.get(opp.species)?.name ?? '')}" autocomplete="off" /></label>
-      ${setFields('foe', opp.species, resolved, `default ${DEFAULT_LEVEL}`, false)}</div></details>`;
+      ${setFields('foe', opp.species, resolved, `padrão ${DEFAULT_LEVEL}`, false)}</div></details>`;
   }
 
   // ------------------------------------------------------------------ overview grid
@@ -409,7 +413,7 @@ export async function mountBattleCheck(host: BattleHost) {
     const foes = opponentSets();
     if (!foes.length) { box.innerHTML = ''; return; }
     if (!team.length) {
-      box.innerHTML = `<div class="tb-bc-empty"><strong>Add Pokémon to your team to compare.</strong><span>Their moves and stats are listed above.</span><button type="button" class="tb-bc-button" data-bc-add>Add a Pokémon</button></div>`;
+      box.innerHTML = `<div class="tb-bc-empty"><strong>Adicione Pokémon à sua equipe para comparar.</strong><span>Os golpes e atributos estão listados acima.</span><button type="button" class="tb-bc-button" data-bc-add>Adicionar Pokémon</button></div>`;
       return;
     }
     const f = calcField('out'), fBack = calcField('back');
@@ -425,18 +429,18 @@ export async function mountBattleCheck(host: BattleHost) {
         const ha = hits(a), hb = hits(b);
         const first = speed?.faster === 'a';
         const tone = ha >= 99 && hb >= 99 ? 'even' : ha < hb || (ha === hb && first) ? 'good' : ha > hb || (ha === hb && speed?.faster === 'b') ? 'bad' : 'even';
-        const word = { good: 'Favourable', even: 'Even', bad: 'Risky' }[tone];
-        const label = `${mon.name} against ${foe.label}: ${a ? `your ${a.name} ${range(a)}, ${koText(a)}` : 'no damaging move'}. ${b ? `Their ${b.name} ${range(b)}` : 'They have no damaging move'}. ${first ? 'You move first' : speed?.faster === 'b' ? 'They move first' : 'Speed tie'}. ${word}.`;
+        const word = { good: 'Favorável', even: 'Equilibrado', bad: 'Arriscado' }[tone];
+        const label = `${mon.name} contra ${foe.label}: ${a ? `seu ${a.name} ${range(a)}, ${koText(a)}` : 'sem golpe de dano'}. ${b ? `O ${b.name} deles ${range(b)}` : 'Sem golpe de dano do oponente'}. ${first ? 'Você age primeiro' : speed?.faster === 'b' ? 'Oponente age primeiro' : 'Empate de Velocidade'}. ${word}.`;
         const selected = id === pickedMine && j === foeIndex;
         return `<td><button type="button" class="tb-bc-cell tb-bc-${tone}" data-bc-cell="${id}:${j}" aria-pressed="${selected}" aria-label="${escape(label)}">
-          <strong>${a ? `${escape(cap(a.maxPercent))}%` : '—'}</strong><span>${escape(a ? verdict(a) : 'No damage')}</span>
+          <strong>${a ? `${escape(cap(a.maxPercent))}%` : '—'}</strong><span>${escape(a ? verdict(a) : 'Sem dano')}</span>
           <small><span aria-hidden="true">↩</span> ${b ? `${escape(cap(b.maxPercent))}%` : '—'}</small></button></td>`;
       }).join('');
       return `<tr><th scope="row"><button type="button" class="tb-bc-rowhead" data-bc-mine="${id}" aria-pressed="${id === pickedMine}">${host.art(id, 'sm')}<span>${escape(mon.name)}</span></button></th>${cells}</tr>`;
     }).join('');
-    box.innerHTML = `<div class="tb-bc-section-head"><h3 id="tb-bc-overview-heading">Team overview</h3>
-        <p class="tb-bc-hint">Your best hit (max %) and verdict · <span aria-hidden="true">↩</span> their best hit back. <span class="tb-bc-legend"><i class="tb-bc-good"></i>Favourable <i class="tb-bc-even"></i>Even <i class="tb-bc-bad"></i>Risky</span></p></div>
-      <div class="tb-bc-grid-scroll"><table class="tb-bc-grid"><caption class="sr-only">Team overview: your Pokémon against each opponent</caption><thead><tr><td></td>${foes.map((foe, j) => `<th scope="col"><button type="button" class="tb-bc-colhead" data-bc-foe="${j}" aria-pressed="${j === foeIndex}">${host.art(foe.speciesId, 'sm')}<span>${escape(foe.label)}</span>${foe.edited ? '<b class="tb-bc-chip tb-bc-edited">Edited</b>' : ''}</button></th>`).join('')}</tr></thead>
+    box.innerHTML = `<div class="tb-bc-section-head"><h3 id="tb-bc-overview-heading">Visão geral da equipe</h3>
+        <p class="tb-bc-hint">Seu melhor acerto (% máx.) e veredicto · <span aria-hidden="true">↩</span> melhor resposta deles. <span class="tb-bc-legend"><i class="tb-bc-good"></i>Favorável <i class="tb-bc-even"></i>Equilibrado <i class="tb-bc-bad"></i>Arriscado</span></p></div>
+      <div class="tb-bc-grid-scroll"><table class="tb-bc-grid"><caption class="sr-only">Visão geral da equipe: seus Pokémon contra cada oponente</caption><thead><tr><td></td>${foes.map((foe, j) => `<th scope="col"><button type="button" class="tb-bc-colhead" data-bc-foe="${j}" aria-pressed="${j === foeIndex}">${host.art(foe.speciesId, 'sm')}<span>${escape(foe.label)}</span>${foe.edited ? '<b class="tb-bc-chip tb-bc-edited">Editado</b>' : ''}</button></th>`).join('')}</tr></thead>
       <tbody>${rows}</tbody></table></div>`;
     host.wireImages(box);
   }
@@ -449,55 +453,55 @@ export async function mountBattleCheck(host: BattleHost) {
     const detailId = `tb-bc-detail-${side}-${m.moveId}`;
     const flags = m.caveats?.length ?? 0;
     if (!m.modelled) {
-      return `<li class="tb-bc-move is-unmodelled"><div class="tb-bc-move-main"><span class="tb-bc-move-name">${escape(m.name)}<small>${escape(m.type)} · not calculated</small></span>
-        <span class="tb-bc-reason">${escape(m.caveats?.[0] ?? 'This move’s damage can’t be calculated.')}</span></div></li>`;
+      return `<li class="tb-bc-move is-unmodelled"><div class="tb-bc-move-main"><span class="tb-bc-move-name">${escape(m.name)}<small>${escape(TYPE_PT[m.type] ?? m.type)} · não calculado</small></span>
+        <span class="tb-bc-reason">${escape(m.caveats?.[0] ?? 'O dano deste golpe não pode ser calculado.')}</span></div></li>`;
     }
     const lo = Math.min(100, m.minPercent), hi = Math.min(100, m.maxPercent);
     const rolls = m.rolls?.length ? m.rolls : [];
-    const prio = m.priority ? ` · priority ${m.priority > 0 ? '+' : ''}${m.priority}` : '';
+    const prio = m.priority ? ` · prioridade ${m.priority > 0 ? '+' : ''}${m.priority}` : '';
     return `<li class="tb-bc-move${isBest ? ' is-best' : ''}" style="--type-hue:${hue(m.type)}">
       <button type="button" class="tb-bc-move-main" data-bc-move="${escape(key)}" aria-expanded="${open}" aria-controls="${detailId}">
-        <span class="tb-bc-move-name">${escape(m.name)}${isBest ? '<em class="tb-bc-best">Best</em>' : ''}<small>${escape(m.type)} · ${escape(m.category)}${escape(prio)}</small></span>
+        <span class="tb-bc-move-name">${escape(m.name)}${isBest ? '<em class="tb-bc-best">Melhor</em>' : ''}<small>${escape(TYPE_PT[m.type] ?? m.type)} · ${escape(CAT_PT[m.category] ?? m.category)}${escape(prio)}</small></span>
         <span class="tb-bc-bar" aria-hidden="true"><i style="width:${lo}%"></i><b style="left:${lo}%;width:${Math.max(0, hi - lo)}%"></b></span>
         <span class="tb-bc-numbers"><strong>${escape(range(m))}</strong><span>${escape(koText(m))}</span></span>
-        ${flags ? `<span class="tb-bc-flag" title="${escape(m.caveats.join(' '))}"><span aria-hidden="true">⚠</span> ${flags}<span class="sr-only"> ${flags === 1 ? 'note' : 'notes'}, open for details</span></span>` : ''}
+        ${flags ? `<span class="tb-bc-flag" title="${escape(m.caveats.join(' '))}"><span aria-hidden="true">⚠</span> ${flags}<span class="sr-only"> ${flags === 1 ? 'nota' : 'notas'}, abra para detalhes</span></span>` : ''}
       </button>
       <div class="tb-bc-move-detail" id="${detailId}"${open ? '' : ' hidden'}>
         ${m.description ? `<p>${escape(m.description)}</p>` : ''}
         ${flags ? `<ul class="tb-bc-caveats">${m.caveats.map((c: string) => `<li><span aria-hidden="true">⚠</span> ${escape(c)}</li>`).join('')}</ul>` : ''}
         ${m.notes?.length ? `<ul class="tb-bc-notes">${m.notes.map((n: string) => `<li><span aria-hidden="true">✓</span> ${escape(n)}</li>`).join('')}</ul>` : ''}
-        ${m.maxDamage > 0 ? `<p class="tb-bc-hint">Damage: ${m.minDamage}–${m.maxDamage} HP of ${defenderHP} (${escape(pct(m.minPercent))}–${escape(pct(m.maxPercent))}%)</p>` : ''}
-        ${rolls.length ? `<p class="tb-bc-rolls"><span>Damage rolls (of ${defenderHP} HP)</span> ${escape(rolls.join(', '))}</p>` : ''}
-        <p class="tb-bc-hint">Critical hit chance: ${escape(critText(m.critChance))}</p>
+        ${m.maxDamage > 0 ? `<p class="tb-bc-hint">Dano: ${m.minDamage}-${m.maxDamage} PS de ${defenderHP} (${escape(pct(m.minPercent))}-${escape(pct(m.maxPercent))}%)</p>` : ''}
+        ${rolls.length ? `<p class="tb-bc-rolls"><span>Rolagens de dano (de ${defenderHP} PS)</span> ${escape(rolls.join(', '))}</p>` : ''}
+        <p class="tb-bc-hint">Chance de acerto crítico: ${escape(critText(m.critChance))}</p>
       </div></li>`;
   }
   function critText(chance: number) {
-    if (chance >= 1) return 'always';
-    if (chance <= 0) return 'none';
-    return `1 in ${Math.round(1 / chance)}`;
+    if (chance >= 1) return 'sempre';
+    if (chance <= 0) return 'nenhuma';
+    return `1 em ${Math.round(1 / chance)}`;
   }
   function moveList(result: Any, side: string) {
-    if (!result) return '<p class="tb-bc-hint">This matchup couldn’t be calculated.</p>';
+    if (!result) return '<p class="tb-bc-hint">Este confronto não pôde ser calculado.</p>';
     const top = best(result);
     const damaging = result.moves.filter((m: Any) => m.category !== 'Status');
     const status = result.moves.filter((m: Any) => m.category === 'Status');
-    return `<ul class="tb-bc-moves">${damaging.map((m: Any) => moveRow(m, side, m === top, result.defender.maxHP)).join('') || '<li class="tb-bc-hint">No damaging moves.</li>'}</ul>
-      ${status.length ? `<p class="tb-bc-status">Also: ${status.map((m: Any) => escape(m.name)).join(', ')} <span>(no direct damage)</span></p>` : ''}`;
+    return `<ul class="tb-bc-moves">${damaging.map((m: Any) => moveRow(m, side, m === top, result.defender.maxHP)).join('') || '<li class="tb-bc-hint">Sem golpes de dano.</li>'}</ul>
+      ${status.length ? `<p class="tb-bc-status">Também: ${status.map((m: Any) => escape(m.name)).join(', ')} <span>(sem dano direto)</span></p>` : ''}`;
   }
 
   function fieldSourceText(result: Any) {
     const out: string[] = [];
     const ability = (from: Any) => dex.abilities.get(dex.abilityByName.get(normalizeName(from.ability)))?.name ?? from.ability;
-    const whose = (from: Any) => `${from.side === 'attacker' ? 'your' : 'the opponent’s'} ${from.name}`;
-    if (result?.field?.weatherFrom) out.push(`${result.field.weather === 'Hail' ? 'Hail' : `${result.field.weather} weather`} from ${whose(result.field.weatherFrom)} (${ability(result.field.weatherFrom)}).`);
-    if (result?.field?.terrainFrom) out.push(`${result.field.terrain} Terrain from ${whose(result.field.terrainFrom)} (${ability(result.field.terrainFrom)}).`);
+    const whose = (from: Any) => `${from.name} (${from.side === 'attacker' ? 'seu' : 'do oponente'})`;
+    if (result?.field?.weatherFrom) out.push(`${WEATHER_PT[result.field.weather] ?? result.field.weather} por ${whose(result.field.weatherFrom)} (${ability(result.field.weatherFrom)}).`);
+    if (result?.field?.terrainFrom) out.push(`${TERRAIN_PT[result.field.terrain] ?? result.field.terrain} por ${whose(result.field.terrainFrom)} (${ability(result.field.terrainFrom)}).`);
     return out;
   }
   function noAttackText(id: number, moveIds: number[]) {
     const name = dex.species.get(id)!.name;
     const moveNames = moveIds.map(m => dex.moves.get(m)?.name).filter(Boolean);
-    if (moveNames.length === 1 && moveNames[0] === 'Transform') return `${name} only learns Transform, which copies the opponent; that can’t be calculated. Add moves in Edit set to compare.`;
-    return `${name} has no damaging move to suggest. Add moves in Edit set to compare.`;
+    if (moveNames.length === 1 && moveNames[0] === 'Transform') return `${name} aprende apenas Transform, que copia o oponente; isso não pode ser calculado. Adicione golpes em Editar set para comparar.`;
+    return `${name} não tem golpe de dano sugerido. Adicione golpes em Editar set para comparar.`;
   }
   function drawMatchup() {
     const box = $('matchup');
@@ -512,26 +516,25 @@ export async function mountBattleCheck(host: BattleHost) {
     const speed = safeSpeed(me.calc, foe.set, f);
     const myName = dex.species.get(id)!.name;
     const speedText = !speed ? '' : speed.faster === 'tie'
-      ? `Speed tie at ${speed.aSpeed}: either can move first`
-      : `${escape(speed.faster === 'a' ? myName : foe.label)} moves first · Speed ${speed.aSpeed} vs ${speed.bSpeed}${speed.trickRoom ? ' (Trick Room)' : ''}`;
+      ? `Empate de Velocidade em ${speed.aSpeed}: qualquer um pode agir primeiro`
+      : `${escape(speed.faster === 'a' ? myName : foe.label)} age primeiro · Velocidade ${speed.aSpeed} vs ${speed.bSpeed}${speed.trickRoom ? ' (Trick Room)' : ''}`;
     const speedFlags = [...(speed?.caveats ?? [])];
-    // Form changes stay here; "checked in game" facts are listed in each move's details.
-    const notes = [...new Set([...(out?.notes ?? []), ...(back?.notes ?? [])].filter((n: string) => !/\(checked in game\)\.$/.test(n)))];
+    const notes = [...new Set([...(out?.notes ?? []), ...(back?.notes ?? [])].filter((n: string) => !/ \((?:checked in game|verificado no jogo)\)\.$/.test(n)))];
     const auto = [...new Set([...fieldSourceText(out)])];
     const damaging = me.calc.moveIds.some((m: number) => dex.moves.get(m)?.cat !== 'Status');
     const team = teamIds();
-    box.innerHTML = `<div class="tb-bc-section-head"><h3 id="tb-bc-matchup-heading">Matchup</h3>
-        ${team.length > 1 ? `<div class="tb-bc-mine" role="group" aria-label="Your Pokémon">${team.map(m => `<button type="button" data-bc-mine="${m}" aria-pressed="${m === id}" aria-label="${escape(dex.species.get(m)!.name)}">${host.art(m, 'sm')}</button>`).join('')}</div>` : ''}</div>
+    box.innerHTML = `<div class="tb-bc-section-head"><h3 id="tb-bc-matchup-heading">Confronto</h3>
+        ${team.length > 1 ? `<div class="tb-bc-mine" role="group" aria-label="Seus Pokémon">${team.map(m => `<button type="button" data-bc-mine="${m}" aria-pressed="${m === id}" aria-label="${escape(dex.species.get(m)!.name)}">${host.art(m, 'sm')}</button>`).join('')}</div>` : ''}</div>
       <div class="tb-bc-versus">
-        <div>${host.art(id, 'md')}<span><strong>${escape(myName)}</strong><small>Lv. ${me.calc.level} · ${out ? `${out.attacker.maxHP} HP` : ''}</small></span></div>
+        <div>${host.art(id, 'md')}<span><strong>${escape(myName)}</strong><small>Nv. ${me.calc.level} · ${out ? `${out.attacker.maxHP} PS` : ''}</small></span></div>
         <span class="tb-bc-vs" aria-hidden="true">vs</span>
-        <div>${host.art(foe.speciesId, 'md')}<span><strong>${escape(foe.label)}</strong><small>Lv. ${foe.set.level} · ${out ? `${out.defender.maxHP} HP` : ''}</small></span></div>
+        <div>${host.art(foe.speciesId, 'md')}<span><strong>${escape(foe.label)}</strong><small>Nv. ${foe.set.level} · ${out ? `${out.defender.maxHP} PS` : ''}</small></span></div>
       </div>
-      ${speed ? `<p class="tb-bc-speed"><span aria-hidden="true">⚡</span> ${speedText}${speedFlags.length ? ` <span class="tb-bc-flag" title="${escape(speedFlags.join(' '))}"><span aria-hidden="true">⚠</span><span class="sr-only">Note: ${escape(speedFlags.join(' '))}</span></span>` : ''}</p>` : ''}
+      ${speed ? `<p class="tb-bc-speed"><span aria-hidden="true">⚡</span> ${speedText}${speedFlags.length ? ` <span class="tb-bc-flag" title="${escape(speedFlags.join(' '))}"><span aria-hidden="true">⚠</span><span class="sr-only">Nota: ${escape(speedFlags.join(' '))}</span></span>` : ''}</p>` : ''}
       ${auto.length || notes.length ? `<p class="tb-bc-hint">${[...auto, ...notes].map(n => escape(n)).join(' ')}</p>` : ''}
       <div class="tb-bc-columns">
-        <section aria-label="Your moves"><h4>Your moves <span>into ${escape(foe.label)}</span></h4>${me.suggestedMoves ? `<p class="tb-bc-suggested">${escape(damaging ? 'Suggested moves: its strongest attacks by this level, including moves learnt before evolving. Change them in Edit set.' : noAttackText(id, me.calc.moveIds))}</p>` : ''}${moveList(out, 'mine')}</section>
-        <section aria-label="Their moves"><h4>Their moves <span>into ${escape(myName)}</span></h4>${moveList(back, 'theirs')}</section>
+        <section aria-label="Seus golpes"><h4>Seus golpes <span>contra ${escape(foe.label)}</span></h4>${me.suggestedMoves ? `<p class="tb-bc-suggested">${escape(damaging ? 'Golpes sugeridos: os ataques mais fortes até este nível, incluindo golpes aprendidos antes de evoluir. Altere em Editar set.' : noAttackText(id, me.calc.moveIds))}</p>` : ''}${moveList(out, 'mine')}</section>
+        <section aria-label="Golpes do oponente"><h4>Golpes do oponente <span>contra ${escape(myName)}</span></h4>${moveList(back, 'theirs')}</section>
       </div>`;
     host.wireImages(box);
   }
@@ -544,49 +547,50 @@ export async function mountBattleCheck(host: BattleHost) {
   function evolutionNote(speciesId: number, level: number) {
     const evo = evolutionLevel(dex, speciesId);
     if (!evo || level >= evo.level) return '';
-    return `${dex.species.get(speciesId)!.name} usually evolves at Lv. ${evo.level}${evo.exact ? '' : ' or later'}.`;
+    return `${dex.species.get(speciesId)!.name} normalmente evolui no Nv. ${evo.level}${evo.exact ? '' : ' ou depois'}.`;
   }
   function formNote(set: Any) {
     const form = calc.battlesAs(set);
     if (!form.changed) return null;
-    return { text: `Holding ${dex.items.get(set.itemId)?.name}: battles as ${form.name}${form.abilityId ? ` with ${dex.abilities.get(form.abilityId)?.name}` : ''}.`, form };
+    return { text: `Segurando ${dex.items.get(set.itemId)?.name}: batalha como ${form.name}${form.abilityId ? ` com ${dex.abilities.get(form.abilityId)?.name}` : ''}.`, form };
   }
-  /** `foe`: the game's data of a trainer's Pokémon being edited (its fields are the reference, not the defaults). */
   function setFields(who: string, speciesId: number, resolved: Any, levelHint: string, condition = true, foe: Any = null) {
     const s = resolved.calc;
     const evo = foe ? '' : evolutionNote(speciesId, s.level);
     const form = formNote(s);
     const learnable = learnableMoves(dex, speciesId);
     const listId = `tb-bc-moves-${who}`;
-    const natureLabel = (n: Any[]) => n[1] ? `${n[0]} (+${STAT_LABELS[n[1]]} −${STAT_LABELS[n[2]]})` : `${n[0]} (neutral)`;
+    const natureLabel = (n: Any[]) => {
+      const pt = NATURE_PT[n[0]] ?? n[0];
+      return n[1] ? `${pt} (+${STAT_PT[n[1]]} −${STAT_PT[n[2]]})` : `${pt} (neutra)`;
+    };
     const natures: Array<[string, string]> = NATURES.map(n => [n[0], natureLabel(n)]);
-    // A nature the game generates when the battle starts: shown as its own (neutral) choice.
-    if (foe && !foe.nature) natures.unshift(['', 'Generated by the game (neutral)']);
-    const levelNote = foe ? s.level === foe.level ? 'From the game data' : `Game data: Lv. ${foe.level}` : resolved.autoLevel ? `Lv. ${s.level}: ${levelHint}` : 'Clear to match the opponent';
+    if (foe && !foe.nature) natures.unshift(['', 'Gerada pelo jogo (neutra)']);
+    const levelNote = foe ? s.level === foe.level ? 'Dos dados do jogo' : `Dados do jogo: Nv. ${foe.level}` : resolved.autoLevel ? `Nv. ${s.level}: ${levelHint}` : 'Limpe para igualar ao oponente';
     const movesLegend = foe
-      ? foe.moveIds.length === s.moveIds.length && foe.moveIds.every((m: number, i: number) => m === s.moveIds[i]) ? '<span class="tb-bc-chip">Game data</span>' : `<button type="button" class="tb-bc-link" data-bc-reset-moves="${who}">Use the game’s moves</button>`
-      : resolved.suggestedMoves ? '<span class="tb-bc-chip">Suggested moves</span>' : `<button type="button" class="tb-bc-link" data-bc-reset-moves="${who}">Use suggested moves</button>`;
+      ? foe.moveIds.length === s.moveIds.length && foe.moveIds.every((m: number, i: number) => m === s.moveIds[i]) ? '<span class="tb-bc-chip">Dados do jogo</span>' : `<button type="button" class="tb-bc-link" data-bc-reset-moves="${who}">Usar golpes do jogo</button>`
+      : resolved.suggestedMoves ? '<span class="tb-bc-chip">Golpes sugeridos</span>' : `<button type="button" class="tb-bc-link" data-bc-reset-moves="${who}">Usar golpes sugeridos</button>`;
     const unusual = foe && learnable.length ? s.moveIds.filter((m: number) => !learnable.includes(m)).map((m: number) => dex.moves.get(m)?.name).filter(Boolean) : [];
     const evTotal = STATS.reduce((sum: number, st: string) => sum + (s.evs[st] ?? 0), 0);
     const moveNote = foe
-      ? `${unusual.length ? `Outside its usual learnset: ${unusual.join(', ')}. ` : ''}A trainer’s Pokémon can know moves outside its learnset, so every move is accepted.`
-      : learnable.length ? `${learnable.length} moves it can learn in this game` : 'No learnset data: any move is accepted.';
+      ? `${unusual.length ? `Fora do learnset normal: ${unusual.join(', ')}. ` : ''}Pokémon de treinadores podem ter golpes fora do learnset normal, então qualquer golpe é aceito.`
+      : learnable.length ? `${learnable.length} golpes que pode aprender neste jogo` : 'Sem dados de learnset: qualquer golpe é aceito.';
     return `
-      <label>Level<input type="number" min="1" max="100" inputmode="numeric" data-bc-field="${who}:level" value="${resolved.autoLevel ? '' : s.level}" placeholder="${foe ? foe.level : s.level}" /><small>${escape(levelNote)}</small>${evo ? `<small class="tb-bc-evo">${escape(evo)}</small>` : ''}</label>
+      <label>Nível<input type="number" min="1" max="100" inputmode="numeric" data-bc-field="${who}:level" value="${resolved.autoLevel ? '' : s.level}" placeholder="${foe ? foe.level : s.level}" /><small>${escape(levelNote)}</small>${evo ? `<small class="tb-bc-evo">${escape(evo)}</small>` : ''}</label>
       <label>Nature<select data-bc-field="${who}:nature">${options(natures, s.nature ?? (foe ? '' : 'Hardy'))}</select></label>
-      <label>Ability<select data-bc-field="${who}:ability">${options(resolved.abilityChoices.map((a: number) => [a, `${dex.abilities.get(a)?.name ?? a}${a === dex.species.get(speciesId)?.hiddenAbilityId && !dex.species.get(speciesId)?.abilityIds.includes(a) ? ' (hidden)' : ''}`]), s.abilityId)}</select>${form ? `<small>${escape(form.text)}</small>` : ''}</label>
-      <label>Held item<input list="tb-bc-items" data-bc-field="${who}:item" value="${escape(s.itemId ? dex.items.get(s.itemId)?.name : '')}" placeholder="No item" autocomplete="off" /></label>
-      <fieldset class="tb-bc-wide tb-bc-moves-edit"><legend>Moves ${movesLegend}</legend>
-        ${[0, 1, 2, 3].map(i => `<input list="${listId}" data-bc-field="${who}:move${i}" aria-label="Move ${i + 1}" value="${escape(s.moveIds[i] ? dex.moves.get(s.moveIds[i])?.name : '')}" placeholder="—" autocomplete="off" />`).join('')}
+      <label>Habilidade<select data-bc-field="${who}:ability">${options(resolved.abilityChoices.map((a: number) => [a, `${dex.abilities.get(a)?.name ?? a}${a === dex.species.get(speciesId)?.hiddenAbilityId && !dex.species.get(speciesId)?.abilityIds.includes(a) ? ' (oculta)' : ''}`]), s.abilityId)}</select>${form ? `<small>${escape(form.text)}</small>` : ''}</label>
+      <label>Item segurado<input list="tb-bc-items" data-bc-field="${who}:item" value="${escape(s.itemId ? dex.items.get(s.itemId)?.name : '')}" placeholder="Sem item" autocomplete="off" /></label>
+      <fieldset class="tb-bc-wide tb-bc-moves-edit"><legend>Golpes ${movesLegend}</legend>
+        ${[0, 1, 2, 3].map(i => `<input list="${listId}" data-bc-field="${who}:move${i}" aria-label="Golpe ${i + 1}" value="${escape(s.moveIds[i] ? dex.moves.get(s.moveIds[i])?.name : '')}" placeholder="—" autocomplete="off" />`).join('')}
         <datalist id="${listId}">${learnable.map(m => `<option value="${escape(dex.moves.get(m)!.name)}"></option>`).join('')}</datalist>
         <small${unusual.length ? ' class="tb-bc-evo"' : ''}>${escape(moveNote)}</small></fieldset>
-      <details class="tb-bc-advanced tb-bc-wide" data-bc-details="${who}-advanced"><summary>Advanced <span>${condition ? 'IVs, EVs, HP, status, stat stages' : 'IVs, EVs'}</span></summary>
-        <div class="tb-bc-stats" role="group" aria-label="IVs and EVs">
-          <span></span>${STATS.map(st => `<span class="tb-bc-stat-label">${STAT_LABELS[st]}</span>`).join('')}
-          <span class="tb-bc-stat-label">IVs</span>${STATS.map(st => `<input type="number" min="0" max="31" inputmode="numeric" aria-label="${STAT_LABELS[st]} IV" data-bc-field="${who}:iv:${st}" value="${s.ivs[st]}" />`).join('')}
-          <span class="tb-bc-stat-label">EVs</span>${STATS.map(st => `<input type="number" min="0" max="255" step="4" inputmode="numeric" aria-label="${STAT_LABELS[st]} EV" data-bc-field="${who}:ev:${st}" value="${s.evs[st]}" />`).join('')}
+      <details class="tb-bc-advanced tb-bc-wide" data-bc-details="${who}-advanced"><summary>Avançado <span>${condition ? 'IVs, EVs, PS, status, estágios' : 'IVs, EVs'}</span></summary>
+        <div class="tb-bc-stats" role="group" aria-label="IVs e EVs">
+          <span></span>${STATS.map(st => `<span class="tb-bc-stat-label">${STAT_PT[st]}</span>`).join('')}
+          <span class="tb-bc-stat-label">IVs</span>${STATS.map(st => `<input type="number" min="0" max="31" inputmode="numeric" aria-label="IV de ${STAT_PT[st]}" data-bc-field="${who}:iv:${st}" value="${s.ivs[st]}" />`).join('')}
+          <span class="tb-bc-stat-label">EVs</span>${STATS.map(st => `<input type="number" min="0" max="255" step="4" inputmode="numeric" aria-label="EV de ${STAT_PT[st]}" data-bc-field="${who}:ev:${st}" value="${s.evs[st]}" />`).join('')}
         </div>
-        ${foe && evTotal > EV_TOTAL ? `<p class="tb-bc-hint tb-bc-evo">EVs add up to ${evTotal}, above the usual ${EV_TOTAL}. Trainers in this game can have more, so it’s accepted.</p>` : ''}
+        ${foe && evTotal > EV_TOTAL ? `<p class="tb-bc-hint tb-bc-evo">Os EVs somam ${evTotal}, acima do limite normal de ${EV_TOTAL}. Treinadores neste jogo podem ter mais, então o valor é aceito.</p>` : ''}
         ${condition ? `<div class="tb-bc-form">${conditionFields(who, s)}</div>` : ''}
       </details>`;
   }
@@ -594,9 +598,9 @@ export async function mountBattleCheck(host: BattleHost) {
   function setSummary(id: number, resolved: Any) {
     const s = resolved.calc;
     const form = formNote(s)?.form;
-    return [`Lv. ${s.level}${resolved.autoLevel ? ' (auto)' : ''}`, s.nature ?? 'Hardy',
-      form ? `battles as ${form.name}` : '', dex.abilities.get(form?.abilityId ?? s.abilityId)?.name,
-      s.itemId ? dex.items.get(s.itemId)?.name : 'no item', resolved.suggestedMoves ? 'suggested moves' : 'your moves',
+    return [`Nv. ${s.level}${resolved.autoLevel ? ' (auto)' : ''}`, NATURE_PT[s.nature ?? 'Hardy'] ?? s.nature ?? 'Robusta',
+      form ? `batalha como ${form.name}` : '', dex.abilities.get(form?.abilityId ?? s.abilityId)?.name,
+      s.itemId ? dex.items.get(s.itemId)?.name : 'sem item', resolved.suggestedMoves ? 'golpes sugeridos' : 'seus golpes',
       evolutionNote(id, s.level)].filter(Boolean).join(' · ');
   }
   function drawSetEditor() {
@@ -608,11 +612,11 @@ export async function mountBattleCheck(host: BattleHost) {
     const resolved = mine(id);
     const ctx = contextLevel();
     const open = box.open;
-    box.innerHTML = `<summary>Edit ${escape(mon.name)}’s set <span>${escape(setSummary(id, resolved))}</span></summary>
+    box.innerHTML = `<summary>Editar set de ${escape(mon.name)} <span>${escape(setSummary(id, resolved))}</span></summary>
       <div class="tb-bc-form">${setFields('mine', id, resolved, ctx.why)}</div>
       <div class="tb-bc-row">
-        <button type="button" class="tb-bc-button" data-bc-copy-set>Copy as Showdown text</button>
-        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-reset-set${host.sets()[id] ? '' : ' disabled'}>Reset to defaults</button>
+        <button type="button" class="tb-bc-button" data-bc-copy-set>Copiar como texto Showdown</button>
+        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-reset-set${host.sets()[id] ? '' : ' disabled'}>Restaurar padrão</button>
       </div>`;
     box.open = open;
   }
@@ -623,28 +627,29 @@ export async function mountBattleCheck(host: BattleHost) {
     if (!opponentSets().length) { box.hidden = true; return; }
     box.hidden = false;
     const f = calcField();
-    const sideBoxes = (side: 'mine' | 'theirs') => `<fieldset><legend>${side === 'mine' ? 'Your side' : 'Their side'}</legend>
+    const sideBoxes = (side: 'mine' | 'theirs') => `<fieldset><legend>${side === 'mine' ? 'Seu lado' : 'Lado do oponente'}</legend>
       ${SIDE_TOGGLES.map(([key, label]) => `<label class="tb-bc-check"><input type="checkbox" data-bc-side="${side}:${key}"${field[side][key] ? ' checked' : ''} />${label}</label>`).join('')}
-      <label>Spikes<select data-bc-side="${side}:spikes">${options([[0, 'None'], [1, '1 layer'], [2, '2 layers'], [3, '3 layers']], field[side].spikes ?? 0)}</select></label></fieldset>`;
-    const active = [f.gameType, field.weather && field.weather !== 'none' ? field.weather : '', field.terrain && field.terrain !== 'none' ? `${field.terrain} Terrain` : '',
-      f.gameType === 'Doubles' && field.spread ? (field.spread === '1' ? 'spread moves hit one' : 'spread moves hit two') : '',
-      field.trickRoom ? 'Trick Room' : '', field.gravity ? 'Gravity' : '', field.crit ? 'critical hits' : '',
-      ...['mine', 'theirs'].flatMap(side => SIDE_TOGGLES.filter(([key]) => field[side][key]).map(([, label]) => `${label} (${side === 'mine' ? 'you' : 'them'})`))].filter(Boolean);
+      <label>Spikes<select data-bc-side="${side}:spikes">${options([[0, 'Nenhum'], [1, '1 camada'], [2, '2 camadas'], [3, '3 camadas']], field[side].spikes ?? 0)}</select></label></fieldset>`;
+    const gameTypeLabel = f.gameType === 'Doubles' ? 'Em dupla' : 'Individual';
+    const active = [gameTypeLabel, field.weather && field.weather !== 'none' ? (WEATHER_PT[field.weather] ?? field.weather) : '', field.terrain && field.terrain !== 'none' ? (TERRAIN_PT[field.terrain] ?? field.terrain) : '',
+      f.gameType === 'Doubles' && field.spread ? (field.spread === '1' ? 'golpes em área acertam um' : 'golpes em área acertam dois') : '',
+      field.trickRoom ? 'Trick Room' : '', field.gravity ? 'Gravity' : '', field.crit ? 'acertos críticos' : '',
+      ...['mine', 'theirs'].flatMap(side => SIDE_TOGGLES.filter(([key]) => field[side][key]).map(([, label]) => `${label} (${side === 'mine' ? 'você' : 'oponente'})`))].filter(Boolean);
     const open = box.open;
-    box.innerHTML = `<summary>Field <span>${escape(active.join(' · '))}</span></summary>
+    box.innerHTML = `<summary>Campo <span>${escape(active.join(' · '))}</span></summary>
       <div class="tb-bc-form">
-        <label>Battle<select data-bc-global="format">${options([['', `Automatic (${f.gameType === 'Doubles' && !field.format ? 'double' : 'single'} battle)`], ['Singles', 'Single battle'], ['Doubles', 'Double battle']], field.format)}</select></label>
-        <label>Spread moves<select data-bc-global="spread"${f.gameType === 'Doubles' ? '' : ' disabled'}>${options([['', 'Automatic (by Pokémon left)'], ['2', 'Hit two Pokémon (×0.75)'], ['1', 'Hit one Pokémon (full damage)']], field.spread)}</select><small>Double battles: moves such as Earthquake or Surf hit for 75% when they hit more than one Pokémon. Automatic uses full damage against a side with one Pokémon.</small></label>
-        <label>Weather<select data-bc-global="weather">${options([['', 'Automatic (from Abilities)'], ['none', 'None (ignore Abilities)'], ...WEATHERS.map(w => [w, w] as [string, string])], field.weather)}</select></label>
-        <label>Terrain<select data-bc-global="terrain">${options([['', 'Automatic (from Abilities)'], ['none', 'None (ignore Abilities)'], ...TERRAINS.map(t => [t, `${t} Terrain`] as [string, string])], field.terrain)}</select></label>
+        <label>Batalha<select data-bc-global="format">${options([['', `Automático (${f.gameType === 'Doubles' && !field.format ? 'batalha em dupla' : 'batalha individual'})`], ['Singles', 'Batalha individual'], ['Doubles', 'Batalha em dupla']], field.format)}</select></label>
+        <label>Golpes em área<select data-bc-global="spread"${f.gameType === 'Doubles' ? '' : ' disabled'}>${options([['', 'Automático (por Pokémon restantes)'], ['2', 'Acertar dois Pokémon (×0,75)'], ['1', 'Acertar um Pokémon (dano total)']], field.spread)}</select><small>Batalhas em dupla: golpes como Earthquake ou Surf causam 75% de dano quando atingem mais de um Pokémon. No automático, causa dano total quando há apenas um Pokémon do lado.</small></label>
+        <label>Clima<select data-bc-global="weather">${options([['', 'Automático (por habilidades)'], ['none', 'Nenhum (ignorar habilidades)'], ...WEATHERS.map(w => [w, WEATHER_PT[w] ?? w] as [string, string])], field.weather)}</select></label>
+        <label>Terreno<select data-bc-global="terrain">${options([['', 'Automático (por habilidades)'], ['none', 'Nenhum (ignorar habilidades)'], ...TERRAINS.map(t => [t, TERRAIN_PT[t] ?? t] as [string, string])], field.terrain)}</select></label>
         <div class="tb-bc-checks">
-          <label class="tb-bc-check"><input type="checkbox" data-bc-global="crit"${field.crit ? ' checked' : ''} />Critical hits</label>
+          <label class="tb-bc-check"><input type="checkbox" data-bc-global="crit"${field.crit ? ' checked' : ''} />Acertos críticos</label>
           <label class="tb-bc-check"><input type="checkbox" data-bc-global="trickRoom"${field.trickRoom ? ' checked' : ''} />Trick Room</label>
           <label class="tb-bc-check"><input type="checkbox" data-bc-global="gravity"${field.gravity ? ' checked' : ''} />Gravity</label>
         </div>
         ${sideBoxes('mine')}${sideBoxes('theirs')}
       </div>
-      <p class="tb-bc-hint">Weather, terrain and Aurora Veil from Abilities such as Drought are applied automatically; the matchup says when. “None” also ignores entry Abilities. Stealth Rock and Spikes count toward the KO chance of the Pokémon on that side.</p>`;
+      <p class="tb-bc-hint">Clima, terreno e Aurora Veil de habilidades como Drought entram automaticamente; o confronto avisa quando isso ocorre. “Nenhum” também ignora habilidades de entrada. Stealth Rock e Spikes contam na chance de KO daquele lado.</p>`;
     box.open = open;
   }
   const renderField = () => keepFocus(drawField);
@@ -652,14 +657,14 @@ export async function mountBattleCheck(host: BattleHost) {
   function renderIO() {
     const box = $<HTMLDetailsElement>('io');
     const open = box.open;
-    box.innerHTML = `<summary>Import / export <span>Showdown text</span></summary>
-      <p class="tb-bc-hint">Paste one or more sets in Showdown format to replace your team. Names follow this guide (Showdown spellings such as “Raichu-Alola” also work). A set without “Level:” follows the opponent’s level.</p>
-      <label class="sr-only" for="tb-bc-import">Showdown text</label>
+    box.innerHTML = `<summary>Importar / exportar <span>texto Showdown</span></summary>
+      <p class="tb-bc-hint">Cole um ou mais sets no formato Showdown para substituir sua equipe. Os nomes seguem a Pokédex deste guia (grafias do Showdown como “Raichu-Alola” também funcionam). Um set sem “Level:” segue o nível do oponente.</p>
+      <label class="sr-only" for="tb-bc-import">Texto Showdown</label>
       <textarea id="tb-bc-import" rows="6" spellcheck="false" placeholder="Venusaur @ Miracle Seed&#10;Ability: Overgrow&#10;Level: 30&#10;Modest Nature&#10;- Giga Drain"></textarea>
       <div class="tb-bc-row">
-        <button type="button" class="tb-bc-button" data-bc-import>Import as my team</button>
-        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-import-member>Apply to selected Pokémon</button>
-        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-export>Copy my team as text</button>
+        <button type="button" class="tb-bc-button" data-bc-import>Importar como minha equipe</button>
+        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-import-member>Aplicar ao Pokémon selecionado</button>
+        <button type="button" class="tb-bc-button tb-bc-quiet" data-bc-export>Copiar minha equipe como texto</button>
       </div>
       <div id="tb-bc-io-result" role="alert"></div>`;
     box.open = open;
@@ -677,14 +682,14 @@ export async function mountBattleCheck(host: BattleHost) {
   function announceMatchup() {
     const id = selectedMine();
     const foe = opponentSets()[foeIndex];
-    if (id != null && foe) host.status(`Matchup: your ${dex.species.get(id)!.name} against ${foe.label}.`);
+    if (id != null && foe) host.status(`Confronto: seu ${dex.species.get(id)!.name} contra ${foe.label}.`);
   }
   function announceOpponent() {
     const opp = host.opponent();
     const t = opp?.trainer != null ? trainerById.get(opp.trainer) : null;
     const sets = opponentSets();
-    if (t) host.status(`Opponent: ${t.label}, ${t.levelText}, ${sets.length} Pokémon.`);
-    else if (opp?.species) host.status(`Opponent: ${dex.species.get(opp.species)?.name ?? 'a Pokémon'}.`);
+    if (t) host.status(`Oponente: ${t.label}, ${t.levelText}, ${sets.length} Pokémon.`);
+    else if (opp?.species) host.status(`Oponente: ${dex.species.get(opp.species)?.name ?? 'um Pokémon'}.`);
   }
 
   // ------------------------------------------------------------------ editing
@@ -697,12 +702,12 @@ export async function mountBattleCheck(host: BattleHost) {
     const [field1, stat] = key.split(':');
     const num = Number(raw);
     let error = '';
-    if (field1 === 'level') { if (raw === '') delete saved.level; else if (num >= 1 && num <= 100) saved.level = Math.round(num); else error = 'Level must be 1–100.'; }
+    if (field1 === 'level') { if (raw === '') delete saved.level; else if (num >= 1 && num <= 100) saved.level = Math.round(num); else error = 'O nível deve estar entre 1 e 100.'; }
     else if (field1 === 'nature') saved.nature = raw;
     else if (field1 === 'ability') saved.ability = num;
     else if (field1 === 'item') {
       if (!raw.trim()) delete saved.item;
-      else { const item = dex.itemByName.get(normalizeName(raw)); if (item) saved.item = item; else error = `“${raw}” isn’t an item in this game.`; }
+      else { const item = dex.itemByName.get(normalizeName(raw)); if (item) saved.item = item; else error = `“${raw}” não é um item deste jogo.`; }
     } else if (field1.startsWith('move')) {
       const index = Number(field1.slice(4));
       const moves = [...resolved.calc.moveIds];
@@ -710,21 +715,21 @@ export async function mountBattleCheck(host: BattleHost) {
       else {
         const move = dex.moveByName.get(normalizeName(raw));
         const learnable = learnableMoves(dex, speciesId);
-        if (!move) error = `“${raw}” isn’t a move in this game.`;
-        else if (learnable.length && !learnable.includes(move)) error = `${dex.species.get(speciesId)!.name} can’t learn ${dex.moves.get(move).name} in this game.`;
-        else if (moves.some((m, i) => m === move && i !== index)) error = `${dex.species.get(speciesId)!.name} already knows ${dex.moves.get(move).name}.`;
+        if (!move) error = `“${raw}” não é um golpe deste jogo.`;
+        else if (learnable.length && !learnable.includes(move)) error = `${dex.species.get(speciesId)!.name} não aprende ${dex.moves.get(move).name} neste jogo.`;
+        else if (moves.some((m, i) => m === move && i !== index)) error = `${dex.species.get(speciesId)!.name} já conhece ${dex.moves.get(move).name}.`;
         else moves[index] = move;
       }
       if (!error) saved.moves = [...new Set(moves.filter(Boolean))];
     } else if (field1 === 'iv' || field1 === 'ev') {
       const max = field1 === 'iv' ? 31 : 255;
-      if (!(num >= 0 && num <= max) || raw === '') error = `${field1 === 'iv' ? 'IVs' : 'EVs'} must be 0–${max}.`;
+      if (!(num >= 0 && num <= max) || raw === '') error = `${field1 === 'iv' ? 'IVs' : 'EVs'} devem estar entre 0 e ${max}.`;
       else {
         saved[`${field1}s`] = { ...(saved[`${field1}s`] ?? {}), [stat]: Math.round(num) };
         const total = STATS.reduce((sum: number, st: string) => sum + (saved.evs?.[st] ?? 0), 0);
-        if (field1 === 'ev' && who === 'mine' && total > EV_TOTAL) error = `EVs add up to ${total}; the most a Pokémon can have is ${EV_TOTAL}.`;
+        if (field1 === 'ev' && who === 'mine' && total > EV_TOTAL) error = `Os EVs somam ${total}; o máximo por Pokémon é ${EV_TOTAL}.`;
       }
-    } else if (field1 === 'hp') { if (num >= 1 && num <= 100) saved.hp = Math.round(num) === 100 ? undefined : Math.round(num); else error = 'HP must be 1–100%.'; }
+    } else if (field1 === 'hp') { if (num >= 1 && num <= 100) saved.hp = Math.round(num) === 100 ? undefined : Math.round(num); else error = 'PS deve estar entre 1 e 100%.'; }
     else if (field1 === 'status') saved.status = raw || undefined;
     else if (field1 === 'boost') saved.boosts = { ...(saved.boosts ?? {}), [stat]: num };
     input.setAttribute('aria-invalid', String(!!error));
@@ -734,14 +739,9 @@ export async function mountBattleCheck(host: BattleHost) {
     if (who === 'mine') host.setSet(speciesId, compact);
     else host.setOpponent({ species: speciesId, set: compact ?? undefined });
     renderResults();
-    // The custom opponent's level also sets your automatic level: both editors show level-dependent moves.
     if (who === 'foe') renderFoe();
     renderSetEditor();
   }
-  /**
-   * A field of a trainer's Pokémon (kept for this visit only). Checked like your own set, except that moves
-   * outside its learnset and EVs above the usual total are allowed: the hack's trainers have both.
-   */
   function updateTrainerFoe(key: string, raw: string, input: HTMLInputElement | HTMLSelectElement) {
     const opp = host.opponent();
     const t = opp?.trainer != null ? trainerById.get(opp.trainer) : null;
@@ -754,47 +754,45 @@ export async function mountBattleCheck(host: BattleHost) {
     const [field1, stat] = key.split(':');
     const num = Number(raw);
     let error = '';
-    if (field1 === 'level') { if (raw === '') delete edit.level; else if (num >= 1 && num <= 100) edit.level = Math.round(num); else error = 'Level must be 1–100.'; }
+    if (field1 === 'level') { if (raw === '') delete edit.level; else if (num >= 1 && num <= 100) edit.level = Math.round(num); else error = 'O nível deve estar entre 1 e 100.'; }
     else if (field1 === 'nature') edit.nature = raw || null;
     else if (field1 === 'ability') edit.ability = num;
     else if (field1 === 'item') {
       if (!raw.trim()) edit.item = 0;
-      else { const item = dex.itemByName.get(normalizeName(raw)); if (item) edit.item = item; else error = `“${raw}” isn’t an item in this game.`; }
+      else { const item = dex.itemByName.get(normalizeName(raw)); if (item) edit.item = item; else error = `“${raw}” não é um item deste jogo.`; }
     } else if (field1.startsWith('move')) {
       const index = Number(field1.slice(4));
       const moves = [...current.moveIds];
       if (!raw.trim()) moves.splice(index, 1);
       else {
         const move = dex.moveByName.get(normalizeName(raw));
-        if (!move) error = `“${raw}” isn’t a move in this game.`;
-        else if (moves.some((m: number, i: number) => m === move && i !== index)) error = `${dex.species.get(mon.id)?.name} already knows ${dex.moves.get(move).name}.`;
+        if (!move) error = `“${raw}” não é um golpe deste jogo.`;
+        else if (moves.some((m: number, i: number) => m === move && i !== index)) error = `${dex.species.get(mon.id)?.name} já conhece ${dex.moves.get(move).name}.`;
         else moves[index] = move;
       }
       if (!error) edit.moves = [...new Set(moves.filter(Boolean))];
     } else if (field1 === 'iv' || field1 === 'ev') {
       const max = field1 === 'iv' ? 31 : 255;
-      if (!(num >= 0 && num <= max) || raw === '') error = `${field1 === 'iv' ? 'IVs' : 'EVs'} must be 0–${max}.`;
+      if (!(num >= 0 && num <= max) || raw === '') error = `${field1 === 'iv' ? 'IVs' : 'EVs'} devem estar entre 0 e ${max}.`;
       else edit[`${field1}s`] = { ...(edit[`${field1}s`] ?? {}), [stat]: Math.round(num) };
-    } else if (field1 === 'hp') { if (num >= 1 && num <= 100) edit.hp = Math.round(num); else error = 'HP must be 1–100%.'; }
+    } else if (field1 === 'hp') { if (num >= 1 && num <= 100) edit.hp = Math.round(num); else error = 'PS deve estar entre 1 e 100%.'; }
     else if (field1 === 'status') edit.status = raw;
     else if (field1 === 'boost') edit.boosts = { ...(edit.boosts ?? {}), [stat]: num };
     input.setAttribute('aria-invalid', String(!!error));
     if (error) { host.status(error); input.title = error; return; }
     input.removeAttribute('title');
-    // A generated nature is `null` in the game data: choosing "Generated" again clears the edit.
     if (edit.nature === null) delete edit.nature;
     const clean = cleanFoeEdit(base, edit);
     if (clean) foeEdits[slot] = clean; else delete foeEdits[slot];
     renderFoe(); renderResults();
   }
-  /** Drops this visit's edits of the selected trainer Pokémon (`all`: of the whole team). */
   function resetTrainerFoe(all: boolean) {
     const opp = host.opponent();
     if (opp?.trainer == null) return;
     for (const slot of Object.keys(foeEdits)) if (all ? slot.startsWith(`${opp.trainer}:`) : slot === `${opp.trainer}:${foeIndex}`) delete foeEdits[slot];
     renderFoe(); renderResults();
     const name = opponentSets()[foeIndex]?.label;
-    host.status(all ? 'The whole team is back to the game data.' : `${name} is back to the game data.`);
+    host.status(all ? 'A equipe inteira voltou para os dados do jogo.' : `${name} voltou para os dados do jogo.`);
     $('foe').querySelector<HTMLElement>('[data-bc-details="tfoe-set"] > summary')?.focus();
   }
 
@@ -803,7 +801,7 @@ export async function mountBattleCheck(host: BattleHost) {
     catch {
       const area = $<HTMLTextAreaElement>('io').querySelector('textarea');
       if (area) { $<HTMLDetailsElement>('io').open = true; area.value = text; area.focus(); area.select(); }
-      host.status('Copy the selected text.');
+      host.status('Copie o texto selecionado.');
       return false;
     }
   }
@@ -849,7 +847,7 @@ export async function mountBattleCheck(host: BattleHost) {
       // The new member is selected and its set editor opened: change its set straight away.
       $<HTMLDetailsElement>('set').open = true;
       renderAll();
-      host.status(old != null ? `${dex.species.get(old)?.name} swapped for ${name}. The opponent is unchanged.` : `${name} added. ${teamIds().length} of ${TEAM_SIZE} slots filled.`);
+      host.status(old != null ? `${dex.species.get(old)?.name} trocado por ${name}. O oponente não mudou.` : `${name} adicionado. ${teamIds().length} de ${TEAM_SIZE} vagas preenchidas.`);
       (panel.querySelector<HTMLElement>(`[data-bc-member="${id}"]`) ?? panel.querySelector<HTMLElement>('#tb-bc-set > summary'))?.focus();
     } else if (d.bcRemove) {
       const id = Number(d.bcRemove);
@@ -857,7 +855,7 @@ export async function mountBattleCheck(host: BattleHost) {
       if (memberPicking?.replace === id) memberPicking = null;
       host.removeMember(id); expanded.clear();
       renderAll();
-      host.status(`${dex.species.get(id)?.name} removed from your team.`);
+      host.status(`${dex.species.get(id)?.name} removido da sua equipe.`);
       const team = teamIds();
       panel.querySelector<HTMLElement>(team.length ? `[data-bc-member="${team[Math.min(index, team.length - 1)]}"]` : '[data-bc-add]')?.focus();
     } else if (d.bcResetFoe !== undefined || d.bcResetFoes !== undefined) resetTrainerFoe(d.bcResetFoes !== undefined);
@@ -877,44 +875,44 @@ export async function mountBattleCheck(host: BattleHost) {
         const opp = host.opponent(); const slot = `${opp?.trainer}:${foeIndex}`;
         const edit = { ...(foeEdits[slot] ?? {}) }; delete edit.moves;
         if (Object.keys(edit).length) foeEdits[slot] = edit; else delete foeEdits[slot];
-        renderFoe(); renderResults(); host.status('The game’s moves restored.');
+        renderFoe(); renderResults(); host.status('Golpes do jogo restaurados.');
         panel.querySelector<HTMLElement>('[data-bc-field="tfoe:move0"]')?.focus();
         return;
       }
       if (d.bcResetMoves === 'mine') { const id = selectedMine(); if (id == null) return; const s = { ...(host.sets()[id] ?? {}) }; delete s.moves; host.setSet(id, compactSet(dex, id, s)); renderSetEditor(); panel.querySelector<HTMLElement>('[data-bc-field="mine:move0"]')?.focus(); }
       else { const opp = host.opponent(); const s = { ...(opp.set ?? {}) }; delete s.moves; host.setOpponent({ species: opp.species, set: compactSet(dex, opp.species, s) ?? undefined }); renderFoe(); }
-      renderResults(); host.status('Suggested moves restored.');
+      renderResults(); host.status('Golpes sugeridos restaurados.');
     } else if (d.bcResetSet !== undefined) {
       const id = selectedMine(); if (id == null) return;
-      host.setSet(id, null); renderSetEditor(); renderResults(); host.status(`${dex.species.get(id)!.name}’s set reset to defaults.`);
+      host.setSet(id, null); renderSetEditor(); renderResults(); host.status(`Set de ${dex.species.get(id)!.name} restaurado ao padrão.`);
       $('set').querySelector<HTMLElement>('summary')?.focus();
     } else if (d.bcCopySet !== undefined) {
       const id = selectedMine(); if (id == null) return;
-      void copy(exportShowdown(dex, id, mine(id)), `${dex.species.get(id)!.name}’s set copied as Showdown text.`);
+      void copy(exportShowdown(dex, id, mine(id)), `Set de ${dex.species.get(id)!.name} copiado como texto Showdown.`);
     } else if (d.bcExport !== undefined) {
       const text = teamIds().map(id => exportShowdown(dex, id, mine(id))).join('\n\n');
-      if (!text) { ioResult(['Your team is empty.'], []); return; }
-      void copy(text, 'Team copied as Showdown text.').then(ok => ioResult([], [], ok ? 'Team copied as Showdown text.' : 'Copy the selected text.'));
+      if (!text) { ioResult(['Sua equipe está vazia.'], []); return; }
+      void copy(text, 'Equipe copiada como texto Showdown.').then(ok => ioResult([], [], ok ? 'Equipe copiada como texto Showdown.' : 'Copie o texto selecionado.'));
     } else if (d.bcImport !== undefined || d.bcImportMember !== undefined) {
       const text = $<HTMLTextAreaElement>('import').value;
       const result = importShowdown(dex, text, { canUse: (id: number) => host.canJoin(id) });
       const errors = [...result.errors];
-      for (const entry of result.sets) if (!host.canJoin(entry.speciesId)) errors.push(`${entry.name} can’t join the planner: it has no documented way to obtain it in this game.`);
+      for (const entry of result.sets) if (!host.canJoin(entry.speciesId)) errors.push(`${entry.name} não pode entrar no montador: não há forma documentada de obtê-lo neste jogo.`);
       if (d.bcImportMember !== undefined) {
         const id = selectedMine();
-        if (id == null) errors.push('Add a Pokémon to your team first.');
-        else if (result.sets.length !== 1) errors.push('Paste exactly one set to apply it to the selected Pokémon.');
-        else if (result.sets[0].speciesId !== id) errors.push(`This set is for ${result.sets[0].name}, but ${dex.species.get(id)!.name} is selected.`);
+        if (id == null) errors.push('Adicione um Pokémon à sua equipe primeiro.');
+        else if (result.sets.length !== 1) errors.push('Cole exatamente um set para aplicar ao Pokémon selecionado.');
+        else if (result.sets[0].speciesId !== id) errors.push(`Este set é de ${result.sets[0].name}, mas ${dex.species.get(id)!.name} está selecionado.`);
         if (errors.length) { ioResult(errors, result.warnings); return; }
         host.setSet(id!, result.sets[0].set); renderSetEditor(); renderResults();
-        ioResult([], result.warnings, `Set applied to ${result.sets[0].name}.`); return;
+        ioResult([], result.warnings, `Set aplicado em ${result.sets[0].name}.`); return;
       }
-      if (result.sets.length > 6) errors.push('A team has at most six Pokémon.');
+      if (result.sets.length > 6) errors.push('Uma equipe pode ter no máximo seis Pokémon.');
       const ids = result.sets.map(entry => entry.speciesId);
-      if (new Set(ids).size !== ids.length) errors.push('Each Pokémon can appear only once in the planner.');
+      if (new Set(ids).size !== ids.length) errors.push('Cada Pokémon só pode aparecer uma vez no montador.');
       if (errors.length) { ioResult(errors, result.warnings); return; }
       host.replaceTeam(ids, Object.fromEntries(result.sets.map(entry => [entry.speciesId, entry.set])));
-      renderAll(); ioResult([], result.warnings, `Imported ${ids.length} Pokémon. Nothing was changed elsewhere.`);
+      renderAll(); ioResult([], result.warnings, `${ids.length} Pokémon importados. Nada fora da equipe foi alterado.`);
     }
   });
   panel.addEventListener('input', event => {
@@ -951,7 +949,7 @@ export async function mountBattleCheck(host: BattleHost) {
       renderResults(); refreshFieldSummary();
     } else if (input.hasAttribute('data-bc-foe-species')) {
       const ids = dex.speciesByName.get(normalizeName(input.value)) ?? [];
-      if (!ids.length) { input.setAttribute('aria-invalid', 'true'); host.status(`“${input.value}” isn’t a Pokémon in this game.`); return; }
+      if (!ids.length) { input.setAttribute('aria-invalid', 'true'); host.status(`“${input.value}” não é um Pokémon deste jogo.`); return; }
       input.setAttribute('aria-invalid', 'false');
       host.setOpponent({ species: ids[0] }, true); foeIndex = 0; renderFoe(); renderResults(); renderSetEditor(); announceOpponent();
     }
@@ -964,11 +962,11 @@ export async function mountBattleCheck(host: BattleHost) {
   return {
     /** The team, active member or opponent changed outside the calculator. */
     refresh() { renderAll(); },
-    /** Opens "Your team"'s species picker for a free slot (the Team Builder's empty slots use it). */
+    /** Opens "Sua equipe"'s species picker for a free slot (the Team Builder's empty slots use it). */
     openMemberPicker() { if (teamIds().length < TEAM_SIZE) openMemberPicker(null); },
     selectOpponent(opponent: Any) {
-      if (opponent?.trainer != null && !trainerById.has(opponent.trainer)) { host.status('That trainer’s team couldn’t be found. Pick an opponent below.'); host.setOpponent(null); picking = true; }
-      else if (opponent?.species && !dex.species.has(opponent.species)) { host.status('That Pokémon couldn’t be found. Pick an opponent below.'); host.setOpponent(null); picking = true; }
+      if (opponent?.trainer != null && !trainerById.has(opponent.trainer)) { host.status('A equipe desse treinador não foi encontrada. Escolha um oponente abaixo.'); host.setOpponent(null); picking = true; }
+      else if (opponent?.species && !dex.species.has(opponent.species)) { host.status('Esse Pokémon não foi encontrado. Escolha um oponente abaixo.'); host.setOpponent(null); picking = true; }
       else { host.setOpponent(opponent); picking = false; }
       foeIndex = 0; renderAll();
     },

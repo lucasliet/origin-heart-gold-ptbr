@@ -22,13 +22,14 @@ TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parents[1]
 WORK = ROOT / "work"
 BUILD_ROOT = WORK / "build" / "locales"
+CN_ROM = WORK / "rom" / "origin_v4.0.3_cn.nds"
 sys.path.insert(0, str(TOOLS))
 
 import localization as loc  # noqa: E402
 import qa  # noqa: E402
 import trainer_display  # noqa: E402
 
-LOCALE_CODES = ("en", "fr", "it", "de", "es")
+LOCALE_CODES = ("en", "fr", "it", "de", "es", "pt-br")
 BUILD_INPUTS = (
     "work/tools/localization_build.py", "work/tools/localization.py", "work/tools/ws.py",
     "work/tools/trainer_display.py", "work/tools/artifact_check.py", "work/tools/text_speed_patch.py", "work/tools/qa.py", "work/tools/textmetrics.py", "work/tools/msgtool.py",
@@ -126,9 +127,12 @@ def build_input_snapshot(locale: str, target: dict[str, Any], sources: dict[str,
     source = {ref: {"source_sha256": row["source_sha256"],
                     "source_bank_sha256": row.get("source_bank_sha256")}
               for ref, row in sorted(sources.items())}
-    return {"locale": locale, "source": source,
-            "source_bank_inventory": getattr(sources, "bank_inventory", {}),
-            "target": target, "inputs": inputs}
+    snapshot = {"locale": locale, "source": source,
+                "source_bank_inventory": getattr(sources, "bank_inventory", {}),
+                "target": target, "inputs": inputs}
+    if locale == "pt-br":
+        snapshot["cn_rom_present"] = CN_ROM.is_file()
+    return snapshot
 
 
 def structural_audit(locale: str, sources: dict[str, dict[str, Any]], records: dict[str, dict[str, Any]]) -> list[str]:
@@ -164,26 +168,36 @@ def blockers(locale: str, readiness: dict[str, Any], structural: list[str]) -> l
         for name, state in readiness.get("build_resources", {}).items():
             if state != "integrated":
                 out.append(f"{name} locale resource is {state}")
-        out.append("encoding/glyph/buffer/pixel-fit QA is not implemented for target locales")
-        out.append("locale compiler integration is not implemented")
+        if locale == "pt-br":
+            if not CN_ROM.is_file():
+                out.append("Chinese reference ROM work/rom/origin_v4.0.3_cn.nds is missing")
+        else:
+            out.append("encoding/glyph/buffer/pixel-fit QA is not implemented for target locales")
+            out.append("locale compiler integration is not implemented")
     return out
 
 
 def matrix(sources: dict[str, dict[str, Any]]) -> dict[str, Any]:
     rows = []
+    cn_rom_present = CN_ROM.is_file()
     for locale in LOCALE_CODES:
         readiness = loc.readiness(locale, sources)
         records = loc.english_adapter(sources) if locale == "en" else locale_records(locale)
         audit = structural_audit(locale, sources, records) if locale != "en" else []
         # The existing English build remains its own default path.
         is_english = locale == "en"
+        is_ptbr = locale == "pt-br"
+        build_ready = bool(is_ptbr and readiness.get("ready") and not audit and cn_rom_present)
         rows.append({"locale": locale, "coverage": loc.coverage(locale, sources),
                      "catalogue_ready": readiness.get("catalogue_ready", readiness["ready"]),
-                     "build_ready": False,
+                     "build_ready": build_ready,
                      "build_path": "legacy-default" if is_english else "locale-staging",
                      "build_resources": readiness.get("build_resources", {}),
-                     "qa_scope": {"control_tags": "legacy English pipeline" if is_english else "locale-neutral structural check",
-                                  "encoding_glyph_buffer_pixel_fit": "not evaluated by this matrix"},
+                     "qa_scope": {"control_tags": ("legacy English pipeline" if is_english
+                                                   else "checked against source" if is_ptbr
+                                                   else "locale-neutral structural check"),
+                                  "encoding_glyph_buffer_pixel_fit": ("qa.py --locale pt-br" if is_ptbr
+                                                                      else "not evaluated by this matrix")},
                      "blockers": (["matrix does not verify the English build output; existing build QA/release gates apply"]
                                   if is_english else blockers(locale, readiness, audit))})
     return {"schema_version": 1, "locales": rows}
@@ -213,18 +227,27 @@ def prepared_banks(locale: str, sources: dict[str, dict[str, Any]],
         row = records.get(ref)
         if required and (row is None or row.get("status") != "reviewed" or row.get("source_sha256") != src["source_sha256"]):
             raise LocaleBuildError(f"cannot stage {locale}: target is missing, unreviewed, or stale at {ref}")
-        text = row.get("text") if required else src["text"]
-        if not isinstance(text, str):
-            raise LocaleBuildError(f"cannot stage {locale}: target text is empty at {ref}")
-        if not required and text != src["text"]:
-            raise LocaleBuildError(f"cannot stage {locale}: nonlinguistic/passthrough row must be copied exactly at {ref}")
+        reviewed_nonreq = (
+            not passthrough and not required and row is not None
+            and row.get("status") == "reviewed"
+            and row.get("source_sha256") == src["source_sha256"]
+        )
+        if required or reviewed_nonreq:
+            text = row.get("text")
+            if not isinstance(text, str) or (src["text"] != "" and text == "" and not loc.is_declared_blank(row)):
+                raise LocaleBuildError(f"cannot stage {locale}: target text is empty at {ref}")
+            origin = row.get("provenance", {}).get("kind", "locale")
+        else:
+            text = src["text"]
+            if not isinstance(text, str):
+                raise LocaleBuildError(f"cannot stage {locale}: target text is empty at {ref}")
+            origin = "copy"
         findings = []
-        if required:
+        if required or reviewed_nonreq:
             qa.check_tags(src["text"], text, lambda severity, code, detail, **kw: findings.append((severity, code, detail)))
         errors = [x for x in findings if x[0] == "error"]
         if errors:
             raise LocaleBuildError(f"structural QA failed at {ref}: {errors[0][1]}: {errors[0][2]}")
-        origin = "copy" if not required else row.get("provenance", {}).get("kind", "locale")
         grouped.setdefault((narc, bank), []).append({"id": sid, "zh": src["text"], "en": text,
                                                        "status": "reviewed", "origin": origin,
                                                        "notes": ""})
@@ -233,8 +256,9 @@ def prepared_banks(locale: str, sources: dict[str, dict[str, Any]],
 
 
 def prepare(locale: str, sources: dict[str, dict[str, Any]]) -> dict[str, Any]:
-    if locale not in ("fr", "it", "de", "es"):
-        raise LocaleBuildError("prepare supports target locales fr, it, de, es")
+    target_locales = tuple(c for c in LOCALE_CODES if c != "en")
+    if locale not in target_locales:
+        raise LocaleBuildError("prepare supports target locales " + ", ".join(target_locales))
     readiness = loc.readiness(locale, sources)
     records = locale_records(locale)
     audit = structural_audit(locale, sources, records)
@@ -249,15 +273,18 @@ def prepare(locale: str, sources: dict[str, dict[str, Any]]) -> dict[str, Any]:
     stage = BUILD_ROOT / locale / fingerprint
     loc.safe_build_output(stage)
     build_blockers = blockers(locale, readiness, audit)
+    cn_rom_present = CN_ROM.is_file()
+    compile_ready = bool(locale == "pt-br" and readiness.get("ready") and not audit and cn_rom_present)
     manifest = {"schema_version": 1, "locale": locale, "fingerprint": fingerprint,
                 "workspace": "workspace", "catalogue_ready": True,
                 "trainer_display": {"state": "planned" if display_aliases else "unused",
                                     "aliases": display_aliases, "alias_sha256": trainer_display.digest(display_aliases),
                                     "runtime_required": bool(display_aliases)},
-                "compile_ready": False,
+                "compile_ready": compile_ready,
                 "compile_blockers": build_blockers,
                 "qa_scope": {"control_tags": "checked against source",
-                             "encoding_glyph_buffer_pixel_fit": "not evaluated; locale assets/tooling are not integrated"},
+                             "encoding_glyph_buffer_pixel_fit": ("qa.py --locale pt-br" if locale == "pt-br"
+                                                                 else "not evaluated; locale assets/tooling are not integrated")},
                 "prepared_banks": len(banks), "prepared_strings": sum(len(b["strings"]) for b in banks.values()),
                 "source_catalogue_sha256": canonical_hash({r: s["source_sha256"] for r, s in sorted(sources.items())}),
                 "target_catalogue_sha256": canonical_hash(target["records"]),
@@ -293,14 +320,17 @@ def prepare(locale: str, sources: dict[str, dict[str, Any]]) -> dict[str, Any]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    target_locales = tuple(c for c in LOCALE_CODES if c != "en")
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("matrix", help="show coverage, readiness and blockers for each locale")
+    p_matrix = sub.add_parser("matrix", help="show coverage, readiness and blockers for each locale")
+    p_matrix.add_argument("--source", default="auto", choices=loc.SOURCE_MODES)
     p_prepare = sub.add_parser("prepare", help="strictly stage a complete locale catalogue for review")
-    p_prepare.add_argument("locale", choices=("fr", "it", "de", "es"))
+    p_prepare.add_argument("locale", choices=target_locales)
+    p_prepare.add_argument("--source", default="auto", choices=loc.SOURCE_MODES)
     args = parser.parse_args(argv)
     try:
-        sources = loc.source_entries()
+        sources = loc.resolve_source_entries(args.source)
         result = matrix(sources) if args.command == "matrix" else prepare(args.locale, sources)
     except (LocaleBuildError, ValueError, OSError, json.JSONDecodeError) as exc:
         print(f"localization build: {exc}", file=sys.stderr)

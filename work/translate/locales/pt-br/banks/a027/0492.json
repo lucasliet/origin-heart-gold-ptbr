@@ -1,0 +1,1221 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 492,
+  "source_bank_sha256": "d0cac3fdc452dee8f91c3659da7cd0d21e82d4a6427addeddfce56199348d631",
+  "strings": [
+    {
+      "ref": "a027/0492#0",
+      "source_sha256": "16aabfecdf7d578fb2f56df3d4caccb692f9daddc161343bc6e62223841b1133",
+      "text": "Uma máquina de bebidas com sorteio...{SCROLL}Ganhar algo de graça deixa a gente{NEWLINE}feliz, mesmo que só valha $200.{SCROLL}A felicidade não depende do valor{NEWLINE}das coisas.{SCROLL}Quem decide é o coração de{NEWLINE}quem recebe...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#1",
+      "source_sha256": "1e6d41ca84b1c9fb03b8372b5cf358d1d703eabec7468207774c7fa5250b5111",
+      "text": "O jogo de perguntas deste andar é muito{NEWLINE}divertido. Mas ainda sou pequeno, e{CLEAR}algumas eu não consigo responder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#2",
+      "source_sha256": "5f3a629374bb54294e52b536a1b03d279acf7077f326704c5a014ac6c29db85a",
+      "text": "Descanse ao Lado das Máquinas{NEWLINE}6.º andar: Praça de Lazer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#3",
+      "source_sha256": "8dda785f8fb052645410583c0c6861ceb15de83c199a5ea8dcd2b6e04ef1dbb0",
+      "text": "É uma máquina de bebidas. Qual{NEWLINE}bebida você quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#4",
+      "source_sha256": "3e1055a9510c9d30176bf342184247befb7787228d4642c6b6f1f68f3771b4f4",
+      "text": "Clanc!{SCROLL}Caiu 1 lata de {VAR:0108:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#5",
+      "source_sha256": "cdc0faabb2a8a7589a631625db2231d268d4cdf7eaf5610aeeb2330e85df14bc",
+      "text": "Clanc!{SCROLL}Bônus! Caiu mais 1 lata{NEWLINE}de {VAR:0108:0}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#6",
+      "source_sha256": "3ead86443685618cb24f02103bf0553f8450bd7bc02423b2090f22903fdbea9d",
+      "text": "Falta dinheiro...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#7",
+      "source_sha256": "f0da32c926249e10ec501bfde89d59e31136ff77993a74350acb2dece13e7847",
+      "text": "Você decidiu não comprar nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#8",
+      "source_sha256": "7619f06d2742dff0de26f11dee81443609fcc1729a5cae41540b36b4f1faefac",
+      "text": "Tony: Estou dando um visual artístico a{NEWLINE}um Pokémon. Não me incomode!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#9",
+      "source_sha256": "97abc2f91b24daebc207128fa618d81f69982d91003821594d67ec7dcc07bbe5",
+      "text": "Kakuna: Ka-kun!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#10",
+      "source_sha256": "a17ac7efacb01c039d697fec46ab47a82b2027bced73c82713c8d7650385c965",
+      "text": "Esses dois aí na frente são os{NEWLINE}Criadores Pokémon Tony e Mary. São{CLEAR}gênios da beleza!{SCROLL}Vou pedir para ele pintar o meu Kakuna{NEWLINE}com uma estampa superultraluxuosa,{CLEAR}ofuscante e selvagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#11",
+      "source_sha256": "2bfce6ed97c02efd211db04a9104df2012fb9d0b0580ba4f271fee44ce2bc8a4",
+      "text": "Tentacool: Ten-ta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#12",
+      "source_sha256": "c9b15b537c325d077871e558be9aa1bc051c4c2018d63773da6ea24b5daf688f",
+      "text": "Mal posso esperar para ver como esses{NEWLINE}dois cuidam de um Tentacool, que é{CLEAR}água pura.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#13",
+      "source_sha256": "c14c4526ba45faf7966fcda7e6818043bb25ddb9ea6522c0207c3905e5c58644",
+      "text": "Quanta gente veio trazer os Pokémon{NEWLINE}para o salão. Quando será a minha vez?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#14",
+      "source_sha256": "9351b5be05bfff8181bc417e534d774befa64c43cddbdc89470515445814212b",
+      "text": "Manectric: Maaa-nec!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#15",
+      "source_sha256": "5596a71e68eaf880f1be922d8e2de480c98b1f4d718675466cc93f28fd03d66f",
+      "text": "A minha Kirlia ganhou massagem e escova{NEWLINE}da senhorita Suzie, no 1.º andar do{CLEAR}Condomínio Celadon.{SCROLL}Para ser sincera, acho a Suzie muito{NEWLINE}mais habilidosa do que esses tais “Tony”{CLEAR}e “Mary”. Não sei que moda é essa que{CLEAR}todo mundo segue, para aceitar um{CLEAR}visual assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#16",
+      "source_sha256": "a25498d524b230a0ce8cdb7c072a062ada3786609d260ec9214cf0babf22783a",
+      "text": "Kirlia: Kir-lia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#17",
+      "source_sha256": "220cf84278847a8dcc379360a1a1907e9979eed5559e7e7b3585fb4b7a039742",
+      "text": "Hã? Cadê o Tony e a Mary, os{NEWLINE}esteticistas que atendiam aqui? Trouxe{CLEAR}o meu Kadabra só para experimentar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#18",
+      "source_sha256": "46b6f56303f50f8387e841c50218f37b46ac8a59cd6c22f3bc5cc71525f8061b",
+      "text": "Kadabra: Ka-da!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#19",
+      "source_sha256": "5c3ec5f5469e21a8564848a3822995803c8bd35e58a4a863f2ca590853239ae0",
+      "text": "Olá, boas-vindas à Loja de{NEWLINE}Departamentos de Celadon!{SCROLL}Estamos com um jogo de perguntas que{NEWLINE}dá prêmios. Quer participar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#20",
+      "source_sha256": "24053de90c92c5d927c030bb67828752791a0b1039bb61414cc4b1c106d30351",
+      "text": "Mary: Sou a Mary, parceira do Tony. Se{NEWLINE}quer que eu cuide do seu Pokémon, vá{CLEAR}para a fila, como todo mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#21",
+      "source_sha256": "85590ad6429cddcbbc83b17828d0a0a12387a4bfe18220fb57341c6961162827",
+      "text": "Meowth: Negócio pequeno, dinheiro{NEWLINE}grande, miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#22",
+      "source_sha256": "44931ffe538958aa384500dfd83d5f97b6d7ccaff1163291862a37499204bed4",
+      "text": "Meowth: Miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#23",
+      "source_sha256": "6609daa2c4f25e6eff53f82a9a4c2fa25af01d7fb8764cf1bf814ef7fb1be61a",
+      "text": "É tão bom ter onde sentar quando a{NEWLINE}gente cansa das compras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#24",
+      "source_sha256": "16c4eaf214124ea5261e2f1572c6f2c4d88f1fb8e1ce1f19ed761d1465787e56",
+      "text": "O meu namorado não aguenta nada. Mal{NEWLINE}começamos as compras e ele já está{CLEAR}exausto, querendo descansar. Já eu{CLEAR}tenho energia de sobra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#25",
+      "source_sha256": "1f75d30fd86d273ff4dffae1c6fd736be2f73113697e24b7559f8b5826f90d31",
+      "text": "Tony: E agora, a melhor parte: as{NEWLINE}marcas de guerra. Venha, Kakuna,{CLEAR}deixe-me dar um toque colorido e{CLEAR}artístico a essa casca fria!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#26",
+      "source_sha256": "17b57d2b65704946cc60da2e287728570dd35587acb925f9937958eb2e45e595",
+      "text": "Tony: Só estou passando um pouco de{NEWLINE}tinta em você. Fique quieto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#27",
+      "source_sha256": "28d7a47490fc66df0009c38c8f093cc9948ef465010ada09eda59193baf64533",
+      "text": "Por favor, Kakuna, aguente só mais{NEWLINE}um pouquinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#28",
+      "source_sha256": "c00344fdfaae8b692c1a6601ba6d7594eb0b58936e92b37e022fee49b0033b34",
+      "text": "Tony: Controle o seu Pokémon!{NEWLINE}Vou continuar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#29",
+      "source_sha256": "38738a91f5453f1c6dc2db11333411fb6615b81e6a62e9d14147987a6978f563",
+      "text": "Uau! Tony, você é incrível! O seu{NEWLINE}tratamento fez o meu Kakuna evoluir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#30",
+      "source_sha256": "d9284acc28d108677f5ab94a5ec3596dbfc44082edba874f6d5ea0fa3a039236",
+      "text": "Beedrill: Beee-drill!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#31",
+      "source_sha256": "7f8711b76ec8cd36afd079bc39cfb823abad99ecddb2163239d9a6b99d81da1a",
+      "text": "Tony: He-he.{SCROLL}Parece que este material novo da equipe{NEWLINE}de pesquisa funciona muito bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#32",
+      "source_sha256": "17f9f66f4db9fe8016571717342ed44aa6c1bfa2f84bb4ecf5213ccb8d2ac59d",
+      "text": "O Beedrill está agitado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#33",
+      "source_sha256": "b11e0f5050a5df82a5c58b98085503c4216567c1773e5e9d40200a05ab3c7553",
+      "text": "Beedrill, o que foi? Por que está{NEWLINE}me atacando?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#34",
+      "source_sha256": "f23516e5e6c02f0a8e8dfa7ce602785607286ae01f0b893afad3d155cea0bccb",
+      "text": "O Beedrill ficou fora de controle!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#35",
+      "source_sha256": "289f68116186c9af5c26299e9f6260a8b349fbefc809af3cbae162f4c01d4100",
+      "text": "O Beedrill está atacando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#36",
+      "source_sha256": "3371b6d1a98475549a98d07c16ed0c2cb96a9609a384b01a8753caa5f7316af9",
+      "text": "O Beedrill não tem mais forças.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#37",
+      "source_sha256": "bca024b81f3f80a67022b47ed9300de29c4b1421e9eec498ff2a98aa9eae80a2",
+      "text": "Volte, Beedrill!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#38",
+      "source_sha256": "397bec588cd30e98aade3e8127dcbb5e0a263769304e6d36ff7f1b4d9273b64a",
+      "text": "Beedrill... Por que você perdeu{NEWLINE}o controle...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#39",
+      "source_sha256": "fed871d5e2b525f9aac4ad12fa37268c88f42638fb4d908f282e941caaf32b3e",
+      "text": "{VAR:0103:0}: Pessoal, parece que{NEWLINE}o tratamento daqui tem{CLEAR}efeitos colaterais.{SCROLL}Levem os seus Pokémon à senhorita{NEWLINE}Suzie, no 1.º andar do Condomínio{CLEAR}Celadon. O tratamento dela não tem{CLEAR}efeitos colaterais.{SCROLL}Os seus Pokémon vão ficar lindos, com{NEWLINE}certeza. Façam uma visita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#40",
+      "source_sha256": "6cb96e92e2ce02b16e6d4dda150c7d4d9b5ad4a47cb28444686a733bd3bcd05c",
+      "text": "...{SCROLL}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#41",
+      "source_sha256": "3abf5db84af335a84d7c85cdf886a5d44547ceac730887c521ec5622fc1063c4",
+      "text": "Este lugar não parece mesmo{NEWLINE}confiável... Vou dar uma olhada no{CLEAR}Condomínio Celadon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#42",
+      "source_sha256": "0a482dbf316c4f6fc439867d9be4f06d2016def5e6bbc00178e4cc8ec523250d",
+      "text": "Preciso achar alguém que examine{NEWLINE}o Beedrill!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#43",
+      "source_sha256": "c01cbd9e641ba79c28479777216d0d200e87237dd06ee5b362af438c81f67aa1",
+      "text": "É... Eu também vou embora...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#44",
+      "source_sha256": "c017108274236a336122f219eedf6998855d30a8f49c67c00236b7e20677f860",
+      "text": "Mary: Maldição! Finalmente conseguimos{NEWLINE}sair para ganhar um dinheirinho com o{CLEAR}novo produto da equipe de pesquisa, e{CLEAR}você estragou tudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#45",
+      "source_sha256": "c702385dd70169ec22c79e0d76a753cbf112c7c4cd74abe9e96fe203bfa9c094",
+      "text": "{VAR:0103:0}: O novo produto da equipe de{NEWLINE}pesquisa? Quem são vocês?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#46",
+      "source_sha256": "efe8a2ca94d4b362abadcb3cb96a94586b9b9159c898003c88f8b6c2e8df3043",
+      "text": "Mary: Preparem-se para encrenca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#47",
+      "source_sha256": "5ba80a6d49e5005a4a037161fdbc2d7bc9fea41b0ced9d5ba3125ec46b87b54e",
+      "text": "Tony: Encrenca em dobro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#48",
+      "source_sha256": "280430f6af6c1f7ae003736785d2f5b5f77ada36142311fee2e4684c07c34cde",
+      "text": "Mary: Para proteger o mundo{NEWLINE}da devastação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#49",
+      "source_sha256": "c8cce16491612c74ef2bfdb4e610540012010f78aa2f9ada8362c2a4c45a21d4",
+      "text": "Tony: Para unir as pessoas de{NEWLINE}nossa nação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#50",
+      "source_sha256": "2a745bc3c02cefc5a713268230f8d550b7d1d0298bb5977344dc44f86e52bd13",
+      "text": "Mary: Para denunciar os males da{NEWLINE}verdade e do amor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#51",
+      "source_sha256": "3274fdbfc477f020a526d9bb59ed5593b13868c605be870b324d4f6dd78667d4",
+      "text": "Tony: Para estender nosso poder{NEWLINE}às estrelas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#52",
+      "source_sha256": "d2a11e425f508a473bb67d94292ecca102b0c3ae936e8def8ca82c4ba29cc217",
+      "text": "Jessie: Jessie!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#53",
+      "source_sha256": "f1d9202dce4bb3001de3d4041fc78d2da7e6a0c5987484399a84aef7ad88b560",
+      "text": "James: James!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#54",
+      "source_sha256": "d3afe99a28be6c0f5e22fbd384680e0a2750e2249be11ab63eb9bc974e1a9951",
+      "text": "Jessie: Equipe Rocket decolando na{NEWLINE}velocidade da luz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#55",
+      "source_sha256": "b2b2277e7f706120d0cf983955ec71393bcf2e32ef7a28e6c539b8499d32964a",
+      "text": "James: Rendam-se agora ou preparem-se{NEWLINE}para lutar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#56",
+      "source_sha256": "20c3b9ba4f2941ee2a64cf04476d05546963c707a6893c13b5e9ed72df50be56",
+      "text": "Meowth: Meowth, é isso aí!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#57",
+      "source_sha256": "1046d2933ab303d446270354185aa765d3ed49178bb24117ffa3d31454d89be1",
+      "text": "Jessie: Que peste! A gente só{NEWLINE}quer tocar um negócio, e lá vem{CLEAR}você se meter!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#58",
+      "source_sha256": "626b71953229e862cdfd6d75ebfde6dac3073168295381f57fb606a777238e53",
+      "text": "James: Graças à sua intromissão no{NEWLINE}S.S. Anne, sabe quanto descontaram do{CLEAR}nosso bônus?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#59",
+      "source_sha256": "0dd6865b907a522ee51de3ff5642eee3ffe8cabf729264f2533f1667d105af38",
+      "text": "Meowth: Você dá azar para a{NEWLINE}gente, miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#60",
+      "source_sha256": "992530070781d134334a70465c8ec622cbe1caec784320558e8217eae48be794",
+      "text": "{VAR:0103:0}: Então são vocês três!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#61",
+      "source_sha256": "e020c0dda5c177be5496b239527656aad65fa88b53ccab1219f5da9e2ab2fbf5",
+      "text": "{VAR:0103:0}: O Beedrill perdeu o controle{NEWLINE}agora há pouco por culpa de vocês,{CLEAR}não foi?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#62",
+      "source_sha256": "5540112aa170d7a90c6bc5356a6c8933ff315533c73abeb27e74c0ec1e081610",
+      "text": "Jessie: Humpf! Quer saber? Então nos{NEWLINE}faça falar, se tiver força para isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#63",
+      "source_sha256": "2f8a2b6445270994e347403bba6742e2197c993ae1ce5a1f73a16937b0d6d58d",
+      "text": "{VAR:0103:0}: Pronto, vocês{NEWLINE}perderam. Falem! Por que o{CLEAR}Beedrill perdeu o controle?{SCROLL}Encontrei alguns Pokémon{NEWLINE}descontrolados na Rota 7. Vocês também{CLEAR}estão por trás disso?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#64",
+      "source_sha256": "d424a515725d84ade7be62a26b2619c89f96fafe145772078adfa506f22abd82",
+      "text": "Jessie: Você não é tão ingênuo a ponto{NEWLINE}de achar que basta nos vencer para{CLEAR}arrancar informações, é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#65",
+      "source_sha256": "57c4dc699e1242d828d694ff6926156f60dc32aab6eea4717b9ef3c270556090",
+      "text": "James: Não somos burros de{NEWLINE}deixar escapar alguma coisa{CLEAR}sobre o Potencializador.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#66",
+      "source_sha256": "e3b7601d30fe6b0e9a47b9ff1cc4ca76c259d17a3b5ab36534b51a2f273853f1",
+      "text": "Meowth: James, seu tonto! Você acabou{NEWLINE}de deixar escapar, miau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#67",
+      "source_sha256": "204e09a8707b1963affc91fdc442c6de439600bab28f2d6d9f694c1993a002fe",
+      "text": "James: É, acho que mencionei{NEWLINE}o Potencializador...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#68",
+      "source_sha256": "f9028978dcad0211773802af737f28fb7b0fcff97b24d42b3c5d9385cea5aa74",
+      "text": "Jessie: Chega! Cale essa boca!{SCROLL}Jessie: Vamos recuar por enquanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#69",
+      "source_sha256": "de9c56ad046ef2e99c831346475dbf394b20c8199100a10952a46db023f7904b",
+      "text": "Antes, havia aqui dois Criadores que{NEWLINE}embelezavam Pokémon. Mas o tratamento{CLEAR}não era bom, e aos poucos os clientes{CLEAR}foram para a senhorita Suzie, no{CLEAR}Condomínio Celadon.{SCROLL}Para durar, é preciso ter talento{NEWLINE}de verdade.{SCROLL}Criadores de araque e esquisitos como{NEWLINE}eles não duram muito.{SCROLL}No fim, todos reconhecem uma Criadora{NEWLINE}experiente como a senhorita Suzie.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#70",
+      "source_sha256": "f88ee694a029900f4ac8c60de6b887252ce648f85d6eb9bc325abfc5cba42ea8",
+      "text": "Não acredito que os Criadores que{NEWLINE}atendiam aqui eram uma fraude!{SCROLL}Ainda bem que eu já conhecia a senhorita{NEWLINE}Suzie e não caí na conversa deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#71",
+      "source_sha256": "4869ca5646999d5f59e5f289ffd61e90ee23962030f21b2b91313bca42b1d3da",
+      "text": "Primeira pergunta: qual destes golpes{NEWLINE}pode deixar o alvo confuso?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#72",
+      "source_sha256": "8dfa1edf1c4b483b74227c2e394a7cbc393cc406833e7bac99364e4dc7d02219",
+      "text": "Pancada Corporal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#73",
+      "source_sha256": "f4f37b4c5a9293fb0cbfc23824f674521371504125ab6bce01862c867886da6c",
+      "text": "Lambida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#74",
+      "source_sha256": "b13d2c2bd517a18d981461163af49a2d49375652c80d48b2c8dac9d6187a68ea",
+      "text": "Pulso Sombrio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#75",
+      "source_sha256": "f3699a477f4f8a1b1ec658dafd3fecea39a0ca02f362ac6e07f5338dc12c7683",
+      "text": "Soco Dinâmico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#76",
+      "source_sha256": "0d774cf0a19cba02bf3b4d4e530debb0c4c2dedf2aca58e349b8a56ddd2667df",
+      "text": "Segunda pergunta: qual tipo de golpe é{NEWLINE}supereficaz contra mais tipos?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#77",
+      "source_sha256": "01c1e66a10c0f0c5fa85535d2e99024cb863b3bf71a6784206125b4b3fae2ee1",
+      "text": "Tipo Voador",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#78",
+      "source_sha256": "eba8a5ce584d47bc5015f5a63b2d9791c761cfc7ec96cad308e5d5da4898bcda",
+      "text": "Tipo Pedra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#79",
+      "source_sha256": "d20e8587a65fecefd0d142a08e86e6b89f8a252d5214c7f437871f38ef7c6b1b",
+      "text": "Tipo Elétrico",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#80",
+      "source_sha256": "d6013fab5504dc017fa81c567c0f9a922206f5db9e2eddc8ab7caa718408157d",
+      "text": "Tipo Planta",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#81",
+      "source_sha256": "703678c9b181544f93de26b15cbf55f3c86c03c290d0a522c4a63f9b38f471eb",
+      "text": "Terceira pergunta: qual destes{NEWLINE}Pokémon tem a mesma aparência, seja{CLEAR}macho ou fêmea?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#82",
+      "source_sha256": "1f5e1c7e63d8401b8e4842980728eacb02a85f6d76aa1bf648169eef824f1215",
+      "text": "Magikarp",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#83",
+      "source_sha256": "241e6cad9afce57afc6657119de9ff85615ff18c73c8b82535b740019c53f70b",
+      "text": "Pikachu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#84",
+      "source_sha256": "68c2c43ea1514a7768c1004ac76c4240b7f26a311f227a0991773e214aab50c8",
+      "text": "Pidgeotto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#85",
+      "source_sha256": "f8e6dbbafba3da32f7c270e7c0b0e57a8efecfb06bcbe84d2767906eaf1450c7",
+      "text": "Kadabra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#86",
+      "source_sha256": "4579065a50371b57eaa8f97552e19b932334a253b7ea81ea26a8872a6540c789",
+      "text": "Quarta pergunta: qual destes golpes{NEWLINE}tem a maior prioridade?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#87",
+      "source_sha256": "17708801cb5d722f08c1a75d180dc4e94d4824c1f8cab957ec448929c8e6ec11",
+      "text": "Golpe Surpresa",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#88",
+      "source_sha256": "7693379b033186285ecda1e686103d9c05b73b39785f0b6c1f05b834ecbbd346",
+      "text": "Soco Projétil",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#89",
+      "source_sha256": "5813433a9071724998850b936fa1be038f52b3ed1c6ff6d3ce1e5d5f094e5bc3",
+      "text": "Extrema Rapidez",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#90",
+      "source_sha256": "d74403bd25376076d818f5b890a2fe52f55b94f40fc29ece2536c9eecbc558c6",
+      "text": "Ataque Rápido",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#91",
+      "source_sha256": "f9574b6867080a40416cd6bbd0a02c63861fbb54ae38af4013056dd30e62b17e",
+      "text": "Quinta pergunta: que forma tem a marca{NEWLINE}vermelha no peito do Zangoose?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#92",
+      "source_sha256": "51fa4c40e47cd495c16d1af809914c7b377d41f1293907a03b830ce1ed4b7d76",
+      "text": "Forma de V",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#93",
+      "source_sha256": "4ff4ddd8f5f5dbb081d7289e5816b6c474304d4ae3acfd7a84144d978f7d1ea5",
+      "text": "Forma de W",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#94",
+      "source_sha256": "b452d14acfcc65da5eadd91d42ab46ad5b05f1e35a4fc6ca574e54166387752a",
+      "text": "Forma de M",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#95",
+      "source_sha256": "a74ac3cb7f903e63a3c0b83f310bde937468d2f4bf8af3629783fb03e50a6430",
+      "text": "Forma de X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#96",
+      "source_sha256": "008f35683ec65414cc5ba92bbef6b49ad2a3ca2a0663598c225a15aae88f65f1",
+      "text": "Que pena, você não acertou todas.{NEWLINE}Volte outro dia e tente de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#97",
+      "source_sha256": "0d62f287989f0052f39015335b48293d5fbe1032cf19e8f901a9716416bd7d08",
+      "text": "Incrível! Você acertou todas. Escolha{NEWLINE}um destes dois prêmios!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#98",
+      "source_sha256": "51947cb67164837e22304a789a4150b8b2cb60109c2687c991e139975e302c21",
+      "text": "Kit de Bonecos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#99",
+      "source_sha256": "3716ae6de5bc9e8f7c0710f3afb6d057cdfeb15b5f150797718b0e7bed7e8ce7",
+      "text": "Kit de Poké Bolas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0492#100",
+      "source_sha256": "f942936697b93dd5dc72aac9c8ef59cc68a1d22018c64981739afafa81c352d9",
+      "text": "Olá, boas-vindas à Loja de{NEWLINE}Departamentos de Celadon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,101 +1,101 @@
 id = "ch09-fuchsia-soul-badge"
 order = 9
-title = "Chapter 9: Cycling Road, Fuchsia City and the Soul Badge"
-summary = "The Secret Potion run down Cycling Road, Koga's ninja trial in Fuchsia and the Soul Badge."
+title = "Capítulo 9: Rota de Ciclismo, Fuchsia City e a Insígnia da Alma"
+summary = "A corrida com a Secret Potion pela Rota de Ciclismo, a prova ninja de Koga em Fuchsia e a Insígnia da Alma."
 kind = "story"
-hidden_items = ["Route 17", "Fuchsia City", "Resort Zone"]
+hidden_items = ["Rota 17", "Fuchsia City", "Resort Zone"]
 intro = """
-With the Rainbow Badge in your pocket, the herbal shop on Route 16 has a job for you and Cycling Road leads south to Fuchsia City. You need a **Bicycle** for the road (the Bike Voucher from the Vermilion Fan Club gets you one in Cerulean).
+Com a Insígnia do Arco-Íris no bolso, a loja de ervas na Rota 16 tem uma tarefa para você e a Rota de Ciclismo leva ao sul até Fuchsia City. Você precisa de uma **Bicycle** para a estrada (o Bike Voucher do Fã-Clube de Vermilion consegue uma em Cerulean).
 
-**Main quest in this chapter:** deliver the Secret Potion to the Safari Zone Warden, then in Fuchsia City clear Koga's trial (the fake Kogas, the ninja bell in Fuchsia Forest, Blue and the Executives) and win the **Soul Badge**. The **Surf HM lies on the ground in Fuchsia Forest**, so you pick it up during Koga's trial. Winning the Soul Badge also reopens Route 19 (the sea road south) and puts Cynthia and Steven in Fuchsia.
+**Missão principal neste capítulo:** entregue a Secret Potion ao Guarda da Safari Zone, depois em Fuchsia City passe pela prova de Koga (os falsos Kogas, o sino ninja na Floresta de Fuchsia, Blue e os Executivos) e conquiste a **Insígnia da Alma**. O **HM de Surf fica no chão na Floresta de Fuchsia**, então você o pega durante a prova de Koga. Conquistar a Insígnia da Alma também reabre a Rota 19 (a estrada marítima ao sul) e coloca Cynthia e Steven em Fuchsia.
 
-Most side quests here are **optional, but several disappear for good when Sabrina laughs in Pokémon Tower (Chapter 11)**: the Battle Marathon and its White Flute, Cynthia's and Steven's Fuchsia battles and Goh at the Tropius display. Do them first. Two choices here cannot be redone: the potion's outcome decides whether Baoba's Dragonair lives, and the Taro rescue depends on a Yes.
+A maioria das missões secundárias aqui é **opcional, mas várias desaparecem para sempre quando Sabrina ri na Torre Pokémon (Capítulo 11)**: a Maratona de Batalha e sua White Flute, as batalhas de Cynthia e Steven em Fuchsia e Goh no estande do Tropius. Faça-as antes. Duas escolhas aqui não podem ser refeitas: o desfecho da poção decide se o Dragonair de Baoba vive, e o resgate de Taro depende de um Sim.
 """
 
 [[steps]]
 id = "s01"
 main = true
 text = """
-**The Secret Potion.** Walk out of Celadon by the west gate to Route 16. The old lady in the herbal shop's gatehouse is there only since the Rainbow Badge scene; she gives you a **Secret Potion** for a sick Pokémon at the Fuchsia Safari Zone. You get one chance: the potion has to reach the Safari Zone Warden before the Dragonair is lost, and **beating two or more of the road bikers on the way makes you too late.**
+**A Secret Potion.** Saia de Celadon pelo portão oeste até a Rota 16. A senhora na guarita da loja de ervas só está lá desde a cena da Insígnia do Arco-Íris; ela dá uma **Secret Potion** para um Pokémon doente na Safari Zone de Fuchsia. Você tem uma chance: a poção precisa chegar ao Guarda da Safari Zone antes que o Dragonair se perca, e **derrotar dois ou mais dos motoqueiros da estrada faz você chegar tarde demais.**
 """
 unlocks = ["q-0083"]
-evidence = "guide/04 q-0083 (script files 207 script 5, 209 script 3 L1708-L2104, 211 script 5 L501-L1468, 805 L82). The herbalist is hidden by flag 1800, which the Rainbow Badge scene clears (file 853 L3774 area); the outcome is flag 1801 (set = Dragonair dies), decided from the 12 biker trainer flags 1674-1682, 1687, 1692, 1693. The gatehouse guard on Cycling Road checks for the Bicycle."
+evidence = "guide/04 q-0083 (script files 207 script 5, 209 script 3 L1708-L2104, 211 script 5 L501-L1468, 805 L82). A herbalista é ocultada pela flag 1800, que a cena da Insígnia do Arco-Íris limpa (file 853 L3774 região); o desfecho é flag 1801 (ativada = Dragonair morre), decidido pelas 12 flags dos motoqueiros 1674-1682, 1687, 1692, 1693. O guarda da guarita na Rota de Ciclismo verifica a Bicycle."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Cycling Road.** At the top of the road a Kanto Speed Alliance biker blocks you; with the potion in your Bag choose to force your way through and beat **Biker Eddie**. Then ride south and **avoid the other bikers** (one win is fine, two ruin the delivery). At the bottom, on Route 18, the gang boss Paxton stops you and battles you, then you walk into the Route 18 gatehouse where Baoba takes the potion. Afterwards Paxton asks you to join the gang or take it on: joining makes all twelve road bikers count as beaten, refusing three times means you have to beat all twelve and then fight Paxton again as a Double Battle.
+**Rota de Ciclismo.** No topo da estrada um motoqueiro da Aliança da Velocidade de Kanto bloqueia você; com a poção na Mochila escolha forçar passagem e derrote o **Motoqueiro Eddie**. Depois desça para o sul e **evite os outros motoqueiros** (uma vitória tudo bem, duas estragam a entrega). Lá embaixo, na Rota 18, o chefe da gangue Paxton para você e batalha com você, então você entra na guarita da Rota 18 onde Baoba pega a poção. Depois Paxton pergunta se você quer entrar para a gangue ou enfrentá-la: entrar faz todos os doze motoqueiros contarem como derrotados, recusar três vezes exige derrotar todos os doze e depois enfrentar Paxton novamente em uma Batalha em Dupla.
 """
 unlocks = ["q-0084"]
-evidence = "guide/04 q-0083, q-0084 (script files 209, 210 script 4 L820-L1735, 211). q-0084 needs the potion handed over first (Paxton's offer is script 4 of file 210, available after the delivery)."
+evidence = "guide/04 q-0083, q-0084 (script files 209, 210 script 4 L820-L1735, 211). q-0084 exige que a poção seja entregue antes (a oferta de Paxton é script 4 do file 210, disponível após a entrega)."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Route 18, east of the gatehouse.** A Tauros grazes just south of the gatehouse and charges you; Lara and her Ponyta calm it and invite you to a **Battle Marathon on Route 15**. Say Yes (she keeps asking). Until you do, the Route 15 entrance from Fuchsia stays closed.
+**Rota 18, a leste da guarita.** Um Tauros pasta logo ao sul da guarita e investe contra você; Lara e sua Ponyta o acalmam e convidam você para uma **Maratona de Batalha na Rota 15**. Diga Sim (ela continua insistindo). Até você fazer isso, a entrada da Rota 15 vindo de Fuchsia fica fechada.
 """
 unlocks = ["q-0092"]
-evidence = "guide/04 q-0092 (script file 210 scripts 6, 9; available while var 0x40db = 0; leaving sets flag 1198 so the Dodrio and Electrode owners are away in Fuchsia)."
+evidence = "guide/04 q-0092 (script file 210 scripts 6, 9; disponível enquanto var 0x40db = 0; sair ativa flag 1198 então os donos do Dodrio e do Electrode ficam fora em Fuchsia)."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Fuchsia City and Koga's Gym.** Fuchsia City has several small things to do from the moment you arrive: the Rock-type fan in the Pokémon Center, the Shard trader, the Safari Ball seller, Baoba's family house and **Goh by the Tropius display**. The main business is Koga's Gym in the south-west corner. A cutscene by the Gym shows Granny Kin buying off Koga. Inside, four fake Kogas (one is Janine) lead to the real Koga, who wants Blue and Green/Red with you before he explains his challenge: bring back the **ninja bell** from Fuchsia Forest, the preserve in the north-east corner of town. The guard lets you in after Koga explains.
+**Fuchsia City e o Ginásio de Koga.** Fuchsia City tem várias coisas pequenas para fazer assim que você chega: o fã do tipo Pedra no Centro Pokémon, o trocador de Shards, o vendedor de Safari Balls, a casa da família de Baoba e **Goh junto à exposição do Tropius**. O assunto principal é o Ginásio de Koga no canto sudoeste. Uma cena perto do Ginásio mostra a Vovó Kin subornando Koga. Lá dentro, quatro falsos Kogas (um é Janine) levam ao Koga verdadeiro, que quer Blue e Green/Red com você antes de explicar o desafio: trazer de volta o **sino ninja** da Floresta de Fuchsia, a reserva no canto nordeste da cidade. O guarda deixa você entrar depois que Koga explica.
 """
 unlocks = ["q-0085", "q-0089", "q-0091"]
-evidence = "guide/04 q-0085, q-0089, q-0091 (script files 804, 806 scripts 2, 9, 14, 807, 810). Goh's hide flag 1683 is set only by the Saffron takeover (file 17 @12119), so he is there from the first visit; Koga's challenge is explained once Blue, Green/Red and you stand in the Gym (806 L1892-L1903 line 'two of your friends have also come to Fuchsia City for the Soul Badge')."
+evidence = "guide/04 q-0085, q-0089, q-0091 (script files 804, 806 scripts 2, 9, 14, 807, 810). Flag de ocultação de Goh 1683 só é ativada pela ocupação de Saffron (file 17 @12119), então ele fica lá desde a primeira visita; o desafio de Koga é explicado quando Blue, Green/Red e você estão no Ginásio (806 L1892-L1903 linha 'dois dos seus amigos também vieram a Fuchsia City pela Insígnia da Alma')."
 
 [[steps]]
 id = "s05"
 main = true
 text = """
-**Fuchsia Forest and the ninja bell.** Blue and your friend take two of the three paths; take the third. Beat the Fearow-mobbing "Mean Birds", then **Blue** for the bell, then **Koga's tired-out Venonat battle and the Executive Maxie fight** (losing to Maxie does not white you out). **HM03 Surf lies on the ground in the forest, a short way north-east of the entrance**: pick it up. Once the bell story is over, Koga's three disciples, the Kangaskhan and a Toxic Orb and Toxic Plate appear in the forest, and the rangers' house in the north-east of town has a ranger who wants to see a Golem.
+**Floresta de Fuchsia e o sino ninja.** Blue e seu amigo pegam dois dos três caminhos; pegue o terceiro. Derrote os "Pássaros Maus" que cercam de Fearow, depois **Blue** pelo sino, depois **a batalha com o Venonat cansado de Koga e a luta contra o Executivo Maxie** (perder para Maxie não faz você desmaiar). **HM03 Surf fica no chão na floresta, pouco a nordeste da entrada**: pegue-o. Assim que a história do sino termina, os três discípulos de Koga, o Kangaskhan e uma Toxic Orb e Toxic Plate aparecem na floresta, e a casa dos guardas florestais no nordeste da cidade tem um guarda que quer ver um Golem.
 """
 unlocks = ["q-0086", "q-0087", "q-0088"]
-evidence = "guide/04 q-0085 (script file 61 L2224-L7367 and the item list: HM03 Surf is an item ball in the Fuchsia preserve, site/src/data/items.json: the only source of HM03 in the game, no GiveItem 422 in any script), q-0086, q-0087, q-0088 (61 scripts 6, 8, 9, 15, 17, 19; 810 script 6). Koga is hidden during the Saffron takeover, so the Taro quest's Koga step has to wait if you have not done it by then."
+evidence = "guide/04 q-0085 (script file 61 L2224-L7367 e a lista de itens: HM03 Surf é uma esfera de item na reserva de Fuchsia, site/src/data/items.json: a única fonte de HM03 no jogo, nenhum GiveItem 422 em nenhum script), q-0086, q-0087, q-0088 (61 scripts 6, 8, 9, 15, 17, 19; 810 script 6). Koga fica oculto durante a ocupação de Saffron, então o passo do Koga na missão de Taro precisa esperar se você ainda não tiver feito até lá."
 
 [[steps]]
 id = "s06"
 main = true
 text = """
-**The Soul Badge.** Back in the Gym, battle **Koga** for the **Soul Badge**, **TM36 Sludge Bomb** and his number. The badge scene also **reopens Route 19** (the sea road to Cinnabar, shut by volcanic ash since the Rainbow Badge) and brings **Cynthia and Steven** out in Fuchsia for one battle each.
+**A Insígnia da Alma.** De volta ao Ginásio, enfrente **Koga** pela **Insígnia da Alma**, **TM36 Sludge Bomb** e o número dele. A cena da insígnia também **reabre a Rota 19** (a estrada marítima para Cinnabar, fechada por cinzas vulcânicas desde a Insígnia do Arco-Íris) e traz **Cynthia e Steven** para fora em Fuchsia para uma batalha cada.
 """
 unlocks = ["q-0090"]
-evidence = "script file 806 (GiveBadge 5 @407; L1977-L2011: SetFlag 1804, ClearFlag 1207 (Cynthia and Steven, q-0090), ClearFlag 1210 and SetVar 0x40ae = 1 (Route 19 kid, q-0121), SetFlag 1214/1222/1216/1590 (Cinnabar's restaurant and Blaine scene, next chapter)); file 853 L3174 closed Route 19 at the Rainbow Badge scene."
+evidence = "script file 806 (GiveBadge 5 @407; L1977-L2011: SetFlag 1804, ClearFlag 1207 (Cynthia e Steven, q-0090), ClearFlag 1210 e SetVar 0x40ae = 1 (garoto da Rota 19, q-0121), SetFlag 1214/1222/1216/1590 (restaurante de Cinnabar e cena de Blaine, próximo capítulo)); file 853 L3174 fechou a Rota 19 na cena da Insígnia do Arco-Íris."
 
 [[steps]]
 id = "s07"
 main = false
 text = """
-**The Battle Marathon (Routes 15 and 14).** After Lara's invitation, sign up with the receptionist just inside Route 15. Four stages (two wild Pokémon, four trainers in a row, Lass Kay, then Route 14 with Jessie and James and finally Bird Keeper Dudley). You win the Large Supplement Set by beating Dudley; losing to him is allowed and gives the smaller set. **If the marathon has not been run when Sabrina laughs in Pokémon Tower, it is cancelled and its prizes are gone.**
+**A Maratona de Batalha (Rotas 15 e 14).** Após o convite da Lara, inscreva-se com a recepcionista logo na entrada da Rota 15. Quatro estágios (dois Pokémon selvagens, quatro treinadores seguidos, Garota Kay, depois Rota 14 com Jessie e James e finalmente Ornitólogo Dudley). Você ganha o Conjunto Grande de Suplementos derrotando Dudley; perder para ele é permitido e dá o conjunto menor. **Se a maratona ainda não tiver sido feita quando Sabrina rir na Torre Pokémon, ela é cancelada e seus prêmios se perdem.**
 """
 unlocks = ["q-0093"]
-evidence = "guide/04 q-0093 (script files 203, 202, 201 script 28, 210 script 9; cancel in file 17 @12563-@12586 sets var 0x40db = 2)."
+evidence = "guide/04 q-0093 (script files 203, 202, 201 script 28, 210 script 9; cancelamento no file 17 @12563-@12586 define var 0x40db = 2)."
 
 [[steps]]
 id = "s08"
 main = false
 text = """
-**After the marathon.** The Dodrio owner in Fuchsia now gives the **White Flute**; Mack the magician and the man with the empty wallet turn up at the ends of Route 15; the woman at the north end of Route 14 wants to see a Chansey leading your party; and the League member who blocked Route 13 -> Route 14 steps aside.
+**Depois da maratona.** O dono do Dodrio em Fuchsia agora entrega a **White Flute**; Mack o mágico e o homem da carteira vazia aparecem nas pontas da Rota 15; a mulher na ponta norte da Rota 14 quer ver uma Chansey liderando sua equipe; e o membro da Liga que bloqueava Rota 13 -> Rota 14 sai da frente.
 """
 unlocks = ["q-0094", "q-0095", "q-0096"]
-evidence = "guide/04 q-0094 (file 804 scripts 20, 22; var 0x40db = 1 after the marathon, file 202 L3578), q-0095 (file 203 scripts 3, 18; hide flag 1823, cleared when the marathon ends, file 202 L974/L3446, or is cancelled, 17 @12590), q-0096 (file 202 script 6)."
+evidence = "guide/04 q-0094 (file 804 scripts 20, 22; var 0x40db = 1 após a maratona, file 202 L3578), q-0095 (file 203 scripts 3, 18; flag de ocultação 1823, limpa quando a maratona termina, file 202 L974/L3446, ou é cancelada, 17 @12590), q-0096 (file 202 script 6)."
 
 [[steps]]
 id = "s09"
 main = false
 text = """
-**With Surf in your Bag.** **Power Plant** on Route 10: the door lies across the water, so you need Surf (and the Rainbow Badge). Inside is Zapdos, a **Lv. 90 trainer-style fight** with TM25 Thunder as the only prize, and an ecologist. **Route 19**, now open: a kid with a Pikachu wants a Pidgeot to whip up waves on the south beach (needs a Pidgeot leading your party and Surf).
+**Com Surf na Mochila.** **Power Plant** na Rota 10: a porta fica do outro lado da água, então você precisa de Surf (e da Insígnia do Arco-Íris). Lá dentro há Zapdos, uma **luta estilo treinador no Nv. 90** com TM25 Thunder como único prêmio, e uma ecologista. **Rota 19**, agora aberta: um garoto com um Pikachu quer um Pidgeot para levantar ondas na praia sul (precisa de um Pidgeot liderando sua equipe e Surf).
 """
 unlocks = ["q-0060", "q-0121"]
-evidence = "guide/03 q-0060 (script file 196 scripts 11-14: Power Plant door ~20 steps south of the Route 10 Pokémon Center; collision grid of zone 18 with water blocked cuts the door off, per the chapter 7 handoff), guide/05 q-0121 (script file 954 scripts 4, 8; file 955). The Surf field-move check is Badge 3 (Rainbow), item HM03 only from the Fuchsia preserve."
+evidence = "guide/03 q-0060 (script file 196 scripts 11-14: porta da Power Plant ~20 passos ao sul do Centro Pokémon da Rota 10; grade de colisão da zona 18 com água bloqueada isola a porta, conforme handoff do capítulo 7), guide/05 q-0121 (script file 954 scripts 4, 8; file 955). A verificação do movimento de campo Surf é Insígnia 3 (Arco-Íris), item HM03 apenas na reserva de Fuchsia."
 
 [[quests]]
 id = "q-0083"
-available_note = "One chance: beating two or more of the Cycling Road bikers before the delivery dooms Baoba's Dragonair. Needs a Bicycle."
+available_note = "Chance única: derrotar dois ou mais motoqueiros da Rota de Ciclismo antes da entrega condena o Dragonair de Baoba. Precisa de uma Bicycle."
 
 [[quests]]
 id = "q-0084"
@@ -110,7 +110,7 @@ id = "q-0085"
 [[quests]]
 id = "q-0089"
 missable = true
-available_note = "Goh leaves Fuchsia for good when Team Rocket takes over Saffron (Chapter 11)."
+available_note = "Goh deixa Fuchsia para sempre quando a Equipe Rocket ocupa Saffron (Capítulo 11)."
 
 [[quests]]
 id = "q-0091"
@@ -122,7 +122,7 @@ needs = ["q-0085"]
 [[quests]]
 id = "q-0087"
 needs = ["q-0085"]
-available_note = "Answer Yes when asked to help drive off the poachers: No is permanent. Koga is away during the Saffron takeover, so finish it before then."
+available_note = "Responda Sim quando perguntarem se ajuda a espantar os caçadores: Não é permanente. Koga fica fora durante a ocupação de Saffron, então conclua antes disso."
 
 [[quests]]
 id = "q-0088"
@@ -132,33 +132,33 @@ needs = ["q-0085"]
 id = "q-0090"
 missable = true
 needs = ["q-0085"]
-available_note = "Opens with the Soul Badge and closes when Team Rocket takes over Saffron (Chapter 11)."
+available_note = "Abre com a Insígnia da Alma e fecha quando a Equipe Rocket ocupa Saffron (Capítulo 11)."
 
 [[quests]]
 id = "q-0093"
 missable = true
 needs = ["q-0092"]
-available_note = "Cancelled when Sabrina laughs in Pokémon Tower (Chapter 11)."
+available_note = "Cancelada quando Sabrina ri na Torre Pokémon (Capítulo 11)."
 
 [[quests]]
 id = "q-0094"
 missable = true
 needs = ["q-0093"]
-available_note = "Only after the marathon is finished (win or lose); lost if the marathon is cancelled."
+available_note = "Apenas após concluir a maratona (vencendo ou perdendo); perdida se a maratona for cancelada."
 
 [[quests]]
 id = "q-0095"
-available_note = "Appears once the marathon is over or cancelled. Talk to the man at the east end of Route 15 before watching the show."
+available_note = "Aparece depois que a maratona termina ou é cancelada. Fale com o homem na ponta leste da Rota 15 antes de assistir ao show."
 
 [[quests]]
 id = "q-0096"
-available_note = "Route 14 only opens after the marathon is over or cancelled. Needs a Chansey leading your party."
+available_note = "A Rota 14 só abre depois que a maratona termina ou é cancelada. Precisa de uma Chansey liderando sua equipe."
 
 [[quests]]
 id = "q-0060"
-available_note = "Needs Surf. The Zapdos fight and TM25 are optional; a Team Rocket chain here and the catch come much later."
-level_note = "Zapdos is Lv. 90."
+available_note = "Precisa de Surf. A luta com Zapdos e a TM25 são opcionais; uma cadeia da Equipe Rocket aqui e a captura vêm bem mais tarde."
+level_note = "Zapdos está no Nv. 90."
 
 [[quests]]
 id = "q-0121"
-available_note = "Needs the Soul Badge (Route 19 reopens), Surf and a Pidgeot leading your party."
+available_note = "Precisa da Insígnia da Alma (Rota 19 reabre), Surf e um Pidgeot liderando sua equipe."

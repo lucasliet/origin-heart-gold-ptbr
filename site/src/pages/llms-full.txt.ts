@@ -8,7 +8,7 @@ export const GET: APIRoute = async () => {
 	const { by, chapters } = await docs();
 	const page = (id: string, text: string) => {
 		const d = by.get(id)!;
-		return `## ${d.data.title}\n\nSource: ${pageUrl(id)}\n\n${text.replace(/^(#{1,5}) /gm, '#$1 ')}`;
+		return `## ${d.data.title}\n\nFonte: ${pageUrl(id)}\n\n${text.replace(/^(#{1,5}) /gm, '#$1 ')}`;
 	};
 	const parts = [
 		intro().join('\n'),

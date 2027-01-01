@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 663,
+  "source_bank_sha256": "421b3ea9e76570ae5ffbd98c7421c5b934a1d937342dd8fef22116a438868c73",
+  "strings": [
+    {
+      "ref": "a027/0663#0",
+      "source_sha256": "32fa32ed98dad7361fc5eac20acff4d26b60a7fa37caf7ee4d5b37582320b016",
+      "text": "Emmy",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#1",
+      "source_sha256": "11f744fd4d24a9bbe46342c1449c9fe11cdcc9d5bf91b1ed040ed06aaa412c18",
+      "text": "Perder para você dá uma raiva!{NEWLINE}A Emmy tem que se esforçar{CLEAR}ainda mais...{SCROLL}Dê o número do seu telefone para a{NEWLINE}Emmy! A Emmy quer batalhar com{CLEAR}você de novo!{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#2",
+      "source_sha256": "77de25730c3eff1cd0b9a1ce0af72244b002fa3d4acb0c4cd96530411bcdf559",
+      "text": "Quando a Emmy quiser batalhar, a Emmy{NEWLINE}liga para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#3",
+      "source_sha256": "7abe9df253c75c5b2a2aadb788d2bd3d7b2bed0609ab6f7333f394ec3ed1260a",
+      "text": "Hã? Ah, que chato! Tudo bem, quando{NEWLINE}ficar com vontade, procure a Emmy!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#4",
+      "source_sha256": "420acbedf6974e2227ac63c8bd0eb06d4bd44aef530dd330b483771e4e2b853e",
+      "text": "A Emmy quer tanto outra batalha!{NEWLINE}Quer registrar o telefone?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#5",
+      "source_sha256": "417553ea3e2de34a9cb5accbe963992c22539822f34e2431e73457df1d49ddab",
+      "text": "Ah... Perdi de novo! Quantas vezes{NEWLINE}já foram...?{SCROLL}Obrigada por vir! Isto é um presente{NEWLINE}para você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#6",
+      "source_sha256": "52bdf30a075ab62a353975f9ea861b9a33fc6d045ec226eb6425b0de7a49d984",
+      "text": "O que foi? Por que ligar se está aqui{NEWLINE}perto? A Emmy não tem medo!{SCROLL}Venha ver a Emmy pessoalmente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#7",
+      "source_sha256": "873fecf68ea221fd3cd7914261de9e69afedb4d09ab124a25981ad21520e7310",
+      "text": "O {VAR:0100:10} da Emmy está muito mais{NEWLINE}forte do que antes.{SCROLL}Tchauzinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#8",
+      "source_sha256": "f00a464296e7069138db066940fadd2f84aa5eb9926aa38f1b0a6092a7ffb2cf",
+      "text": "Ei, ei!{SCROLL}A Emmy acabou de batalhar com um{NEWLINE}{VAR:0100:11} e ganhou!{SCROLL}O treino da Emmy funciona mesmo!{SCROLL}Tchauzinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#9",
+      "source_sha256": "f643430af4d7be2e2bfc68cba0cee54fdd4415043787501745149ae103e00b50",
+      "text": "Hum, hum...{SCROLL}Um {VAR:0100:11} fugiu de novo...{NEWLINE}Que chato!{SCROLL}Tchauzinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#10",
+      "source_sha256": "6f029cb632fb5def423534ca73ce9d6afdada3caf002fe00b64d48c2e9920162",
+      "text": "Que tal outra batalha com a Emmy?{NEWLINE}Local: {VAR:0104:3}. A Emmy{CLEAR}está esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#11",
+      "source_sha256": "18188e9a285e1d5428916067ae847a9fe969036646b8f03c8095d290caff0e51",
+      "text": "Ah, {VAR:0103:0}, venha logo batalhar com{NEWLINE}a Emmy!{SCROLL}Local: {VAR:0104:3}. A Emmy{NEWLINE}está esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0663#12",
+      "source_sha256": "c6dc6f5359686e0d890ce1ff52c97a66391c936fcfb1d443c91df4cd5113ad66",
+      "text": "A Emmy vai deixar os Pokémon dela ainda{NEWLINE}mais fortes!{SCROLL}Da próxima vez, vamos batalhar de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

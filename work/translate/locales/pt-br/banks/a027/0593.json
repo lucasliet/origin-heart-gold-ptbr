@@ -1,0 +1,1437 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 593,
+  "source_bank_sha256": "d527f65fe3c3b82a043aaee400c139dd9b087211bca14bff1f7988fef0f60577",
+  "strings": [
+    {
+      "ref": "a027/0593#0",
+      "source_sha256": "251432b1077e7c70af877a9023b9e15a2dda8d57a5bb7c6de208972258f0904b",
+      "text": "Olá, jovem viajante. Sou o dono{NEWLINE}deste restaurante.{SCROLL}Por princípio, só atendemos quem mora{NEWLINE}na Ilha Cinnabar.{SCROLL}Visitantes que quiserem provar a nossa{NEWLINE}comida precisam vencer um cliente em{CLEAR}uma batalha Pokémon ou acertar uma das{CLEAR}minhas charadas.{SCROLL}Mas agora tenho encontro marcado{NEWLINE}com uma menina e estou sem tempo{CLEAR}para charadas.{SCROLL}Se quiser tentar uma, vai ter que{NEWLINE}esperar um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#1",
+      "source_sha256": "df3744f564f58ba850265d75c2eac3a3d47c30ecbfabb7ea714d355e1d868815",
+      "text": "Olá. Nosso restaurante só atende{NEWLINE}moradores da ilha. Sinto muito, não{CLEAR}servimos visitantes.{SCROLL}Claro que, se o nosso dono der a{NEWLINE}aprovação dele, a conversa é outra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#2",
+      "source_sha256": "1c4c7fe6fdc1148f7a03a6ad8d22eba330657a0d12847ca636b14e98dad608de",
+      "text": "Olá. Sou garçom daqui, não o dono.{SCROLL}Se quiser falar com ele, talvez{NEWLINE}precise esperar.{SCROLL}Deve ter ido brincar de charadas com a{NEWLINE}menina do laboratório da ilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#3",
+      "source_sha256": "4156a628942892f3399e933883a0d7621c34281c058a68e4aa3a64ad333713a4",
+      "text": "Blue: Oh, {VAR:0103:0}. Achei que a Ilha{NEWLINE}Cinnabar teria um Ginásio, mas é só uma{CLEAR}ilhazinha turística.{SCROLL}Blue: Então resolvi passear para{NEWLINE}relaxar e vim parar neste restaurante.{SCROLL}Só que o lugar é metido demais! Sem o{NEWLINE}aval do dono, não atendem gente de fora{CLEAR}como nós.{SCROLL}Blue: Humpf. Quem eles pensam que são?{NEWLINE}Hoje eu vou falar com esse dono, custe{CLEAR}o que custar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#4",
+      "source_sha256": "ba61f3352891e0c0abe553accd559700b6456d59401c2fb32ce3c61325db1099",
+      "text": "Green: Hi-hi, {VAR:0103:0}. Você também veio{NEWLINE}parar aqui, é?{SCROLL}Segundo o manual da Liga Pokémon,{NEWLINE}deveria haver um Ginásio na Ilha{CLEAR}Cinnabar. Mas já dei várias voltas e não{CLEAR}vi nenhum.{SCROLL}Green: Dizem que o dono deste{NEWLINE}restaurante nasceu e cresceu na ilha.{CLEAR}Talvez ele nos dê uma pista.{SCROLL}Mas ele saiu, e ninguém sabe{NEWLINE}quando volta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#5",
+      "source_sha256": "05fbab52877bc865136b10f185bb2191904541fa24f81645e794d178911885ec",
+      "text": "Red: Ah, é você, {VAR:0103:0}. Então também{NEWLINE}veio à Ilha Cinnabar.{SCROLL}Segundo o manual da Liga Pokémon,{NEWLINE}deveria haver um Ginásio na Ilha{CLEAR}Cinnabar. Mas já dei várias voltas e não{CLEAR}vi nenhum.{SCROLL}Red: Dizem que o dono deste{NEWLINE}restaurante nasceu e cresceu na ilha.{CLEAR}Talvez ele nos dê uma pista.{SCROLL}Mas ele saiu, e ninguém sabe{NEWLINE}quando volta.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#6",
+      "source_sha256": "ecb116f8a3ccd628e67f66c370a5cdf4e9cd82f4acb2ada5d873227eba0416a4",
+      "text": "Esse rapaz é fogo.{SCROLL}Quem o restaurante atende ou deixa de{NEWLINE}atender é problema nosso.{SCROLL}E ele ainda insiste em tirar satisfação{NEWLINE}com o dono.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#7",
+      "source_sha256": "a0b8a1da52b683cc93bdc2902246ac126fdf1f398ad918fd4eee151e3800a5ab",
+      "text": "Green: {VAR:0103:0}, vá acalmar o Blue! Se{NEWLINE}ele ficar discutindo com o dono, como{CLEAR}vamos perguntar onde fica o Ginásio{CLEAR}de Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#8",
+      "source_sha256": "7cbd80311583c09f7d939be6d44bf806f9e200c4516adc678997734b32b1e1b6",
+      "text": "Red: {VAR:0103:0}, vá acalmar o Blue. Se ele{NEWLINE}ficar discutindo com o dono, talvez não{CLEAR}consigamos descobrir onde fica o Ginásio{CLEAR}de Cinnabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#9",
+      "source_sha256": "5ca969580fe633d9cd6ef1a7e9cd3c738b6cf50a0bea1abb35fe2b682bdc408f",
+      "text": "Blue: Não me interessa quem você é! Por{NEWLINE}que gente de fora não pode comer aqui?!{SCROLL}Quer dizer que vocês desprezam quem{NEWLINE}vem de fora?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#10",
+      "source_sha256": "662973fb128134341cbf5cd1a3e41c4ddf04d35b23b18f813c7953fb14087377",
+      "text": "Ha-ha. O que é que faz a cabeça de{NEWLINE}alguém ferver?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#11",
+      "source_sha256": "d02a343d38896a72bb714e390874072bf8e2a754c6972aa744ccc3a0b7834049",
+      "text": "Blue: Não mude de assunto. Hoje{NEWLINE}você vai me explicar por que nos{CLEAR}trata diferente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#12",
+      "source_sha256": "8e7d4b061c8035e965f24c9fd3778920e9292d03ed616c1fc318d01ebdf0c4c3",
+      "text": "É a raiva, meu jovem. A raiva tira o{NEWLINE}juízo e não deixa ver a verdade que{CLEAR}está bem na sua frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#13",
+      "source_sha256": "edd609fabf7da57cf553f703a525daded40fa748a5fc40dd77c4913dd67d8ff6",
+      "text": "Blue: Verdade? Que verdade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#14",
+      "source_sha256": "3b7f4b7659e5d8921b07c7305ffd81905993f57ece95eab633fdc92e47cb4b7a",
+      "text": "Desde que o vulcão e as termas da Ilha{NEWLINE}Cinnabar viraram atração turística, o{CLEAR}número de visitantes se multiplicou.{SCROLL}E, com eles, também cresceu o número de{NEWLINE}desafiantes do Ginásio de Cinnabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#15",
+      "source_sha256": "5bc1709a28a06fbd2113e1316807cedd4a41357062ae0cf4629504586e1daefd",
+      "text": "Green: Mas a Ilha Cinnabar não era{NEWLINE}sem Ginásio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#16",
+      "source_sha256": "55ad35a7bbc531553201d829a6503714e935a6c75bca099bd730950b2542e435",
+      "text": "Red: Mas a Ilha Cinnabar não era{NEWLINE}sem Ginásio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#17",
+      "source_sha256": "da8ac7daefd1e2dea7b1da3305d10c5e9604668b7281cc94aa566db0931cfc8a",
+      "text": "Antes havia um Ginásio aqui.{SCROLL}Mas o Líder, o Sr. Blaine, não{NEWLINE}suportou tantos turistas que o{CLEAR}desafiavam só de brincadeira.{SCROLL}Então simplesmente fechou as portas.{SCROLL}Com saudade do Blaine e do Ginásio,{NEWLINE}os moradores passaram a rejeitar{CLEAR}os turistas que levam as batalhas{CLEAR}na brincadeira.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#18",
+      "source_sha256": "ac8f24d0858bf2fa8105227c2eb8ea7191d6558f0ce5f991b2fee7232e9017e6",
+      "text": "Blue: É assim, é... Até consigo entender{NEWLINE}um pouco o Blaine.{SCROLL}Mas barrar todo mundo que vem de fora{NEWLINE}já é demais.{SCROLL}Afinal, também vêm aqui Treinadores{NEWLINE}como nós, que amam Pokémon e querem{CLEAR}desafiar os Líderes a sério!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#19",
+      "source_sha256": "6892dd4480fd1b6dc1823c834864a5c1a28704765f4e9f0a0119f3117f1acf49",
+      "text": "He-he, falar é fácil. Se querem a minha{NEWLINE}aprovação, vão ter que mostrar do que{CLEAR}são capazes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#20",
+      "source_sha256": "42fa64b823f089c0ed5be5554c32866f939bf62e8da6602b39da481865f483e0",
+      "text": "Blue: Mostrar o quê?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#21",
+      "source_sha256": "38739b36da4133400a2d2a5930993c65f20c0bbb8e325fdd204e9c137e341d20",
+      "text": "Charadas, é claro! Se acertarem as{NEWLINE}minhas, eu os reconheço como{CLEAR}Treinadores de verdade. E aí podem{CLEAR}comer aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#22",
+      "source_sha256": "6d32a438e827e128ecb46e4538f7f5fcfc7cf81fe7b0ac1a6842b48ec35b2190",
+      "text": "Green: Se a gente acertar as{NEWLINE}charadas, você conta onde fica o{CLEAR}Ginásio de Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#23",
+      "source_sha256": "2f4a229b4f4a41d42d2f6e4ee432844f7cdda567ce8b8d11f3b45bb5796547ea",
+      "text": "Red: Se a gente acertar as{NEWLINE}charadas, você conta onde fica o{CLEAR}Ginásio de Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#24",
+      "source_sha256": "179f13f9869b52532c0f94352b4a66b71089b74d25a8c95f1c83b131082d1cad",
+      "text": "Oh? Desafiar o Ginásio é tão importante{NEWLINE}assim para vocês?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#25",
+      "source_sha256": "cfa747e2b0b6685a50ff9861d46c4f2eda1b6f24ffd146970f55e1f1127f05c1",
+      "text": "Blue: Mas é claro!{SCROLL}Viajamos por toda Kanto e passamos por{NEWLINE}muita coisa. Tudo para juntar as 8{CLEAR}Insígnias da região.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#26",
+      "source_sha256": "2b87f3d922627c8f7c35cc0326fdd5c1867ad7e2dd22a6058173b5e885b8105f",
+      "text": "{VAR:0103:0}: Não viemos à Ilha Cinnabar{NEWLINE}para fazer turismo.{SCROLL}Viemos desafiar o Ginásio de Cinnabar e{NEWLINE}ganhar a Insígnia do Vulcão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#27",
+      "source_sha256": "6cb78c5e52ff83cfe929fb7e1615287b5b4c43bf20098dd126df411c4a861a9a",
+      "text": "Green: Isso mesmo. Se sabe onde fica o{NEWLINE}Ginásio de Cinnabar, conte para nós,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#28",
+      "source_sha256": "37de0e078d15bb1593d38aba13b221648c7cc7be0c288f733178dcaa0fe5c1df",
+      "text": "Red: Isso mesmo. Se sabe onde fica o{NEWLINE}Ginásio de Cinnabar, conte para nós,{CLEAR}por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#29",
+      "source_sha256": "e48a00a523a78aae9d75daff7b97a87343e437baddcd13c9ee9dc2198616b9d7",
+      "text": "Nesse caso, ouçam a minha charada. O{NEWLINE}que é, o que é? Em cima, uma grande{CLEAR}enchente. Embaixo, um grande incêndio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#30",
+      "source_sha256": "8d56ca5e36ec8d4f732c48dca148f3c2fd0726bf3db03e0521f085f7624d3db5",
+      "text": "Panela de fondue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#31",
+      "source_sha256": "bf259856d4c3ba9e7f493c78b3378e3226d5151f4966d4332a85ccff864b9816",
+      "text": "Fonte termal",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#32",
+      "source_sha256": "19f69f68176de4920428bd0c2e43d21fc15ce735c668f265e48f8458a2a3c009",
+      "text": "Banheira",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#33",
+      "source_sha256": "be58b1173d78f2f61edbab7732de04f7364287c3257790b7e097eb827b992f3e",
+      "text": "Chaleira",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#34",
+      "source_sha256": "184c968c5ba5904a32498fd732b360e2d2b91b3b7cac1f441e3bbd8cc71f40c4",
+      "text": "{VAR:0103:0}: Acho que é a{NEWLINE}banheira. Acertei?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#35",
+      "source_sha256": "b64d20d4bb496c1c6dbb8f770aa0b32fb0b8fe789691dc7bbd0bc42e33c0d42b",
+      "text": "Excelente! Resposta certa.{SCROLL}As banheiras antigas tinham lenha{NEWLINE}queimando embaixo e água em cima.{SCROLL}Achei que vocês, jovens, não{NEWLINE}soubessem disso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#36",
+      "source_sha256": "61f995d4f18c33f149dd0f66f264e996afdbbb153f0ee53d7b88fc60971334cd",
+      "text": "Agora, a segunda charada. O que é que{NEWLINE}você pode dizer quando não sabe, mas{CLEAR}não pode dizer quando sabe?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#37",
+      "source_sha256": "5854a59d79e2b112ebf11c25740f77da43a91685055870d73636b88af4988a4f",
+      "text": "{VAR:0103:0}: Já sei, é a panela de fondue!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#38",
+      "source_sha256": "5d9eb47dfb7127761d54450ea3575a2553f90a6a7a53b9d922c6cb0275be693a",
+      "text": "Errado. A panela tem tão pouco líquido{NEWLINE}que não dá para chamar de enchente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#39",
+      "source_sha256": "6bdac55b636a6e4b16d722c9d4e4aa25a2f27020aa2ca30de1f104fabe16c785",
+      "text": "Green: Então é a banheira, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#40",
+      "source_sha256": "715d695d1df7a56278ef572896a81bcecb5966ab5da6c253d2e768a5f715e8ca",
+      "text": "Red: Então é a banheira, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#41",
+      "source_sha256": "7c8f17fd5e5ba127c7fe649af9f7509feca2142c21b7642a6329f610b22f659c",
+      "text": "Isso mesmo. As banheiras antigas tinham{NEWLINE}lenha queimando embaixo e água em cima.{SCROLL}Achei que vocês, jovens, não{NEWLINE}soubessem disso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#42",
+      "source_sha256": "e5bc72ef9fa62863435808c82f6786a621b0a39ca133e550e74337b852d7cf98",
+      "text": "{VAR:0103:0}: Já sei, é a fonte termal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#43",
+      "source_sha256": "471cc96a9a277426e7940980320a6912dfb637f5069d251b3d255f3738a1357e",
+      "text": "Não. Não se vê fogo embaixo de uma{NEWLINE}fonte termal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#44",
+      "source_sha256": "97d44f0945f78b37f13be0464a1447f486f84f27fbd385134d026d0565465171",
+      "text": "{VAR:0103:0}: Já sei, é a chaleira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#45",
+      "source_sha256": "c67f7a511a3ce2bfe4f8b20553a08880d22d3e3f4510aea4d438121f590f70a4",
+      "text": "Errado. A chaleira tem tão pouca água{NEWLINE}que não dá para chamar de enchente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#46",
+      "source_sha256": "b8e632832e3b80752af03a1d509533ff8b941e1986061601860f1326a2571ff0",
+      "text": "Resposta da prova",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#47",
+      "source_sha256": "1ed35b7b43e73de190f7a4c951d628bf4951943430a58aa720ba9a1836aa8c5e",
+      "text": "Segredo de Estado",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#48",
+      "source_sha256": "a25c49fb059e29b83e6a38df73ca82da4cbe24d282c4a98a2c8a01a1a7dd4c39",
+      "text": "Jeito de enriquecer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#49",
+      "source_sha256": "a8ce3e203b87eddd63a5850acc6887b7f75d474d130863b42525f17700ce7449",
+      "text": "Peruca dos outros",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#50",
+      "source_sha256": "a979033e527bea24069141cfa2056a23e81f5739314ff30eda701dfb219706b8",
+      "text": "{VAR:0103:0}: É a peruca dos outros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#51",
+      "source_sha256": "5598d766e21fd53efe4e8ff6c5a70a9f554b053ef197f60f881a6494f77e42eb",
+      "text": "Ha-ha, muito esperto! Acertaram{NEWLINE}de novo.{SCROLL}Quando não se sabe que alguém é{NEWLINE}careca, fala-se do assunto sem{CLEAR}problema. Mas, depois de saber, ninguém{CLEAR}mais tem coragem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#52",
+      "source_sha256": "c0901cafd1fc7832e625692739617e6881cf75a094569b8373f42d3d91ff9175",
+      "text": "{VAR:0103:0}: É a resposta da prova?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#53",
+      "source_sha256": "2aa378aaa53b34cf3053d0c28f809de55dca3377aaa14d048802b5f30ba4755d",
+      "text": "E o que é que impede alguém de dizer a{NEWLINE}resposta da prova?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#54",
+      "source_sha256": "f36b06e2fd8aa7276e4f9b0172563e365b3aa8f48e30d50c11da51e9a095eaed",
+      "text": "Blue: He-he, meu palpite é peruca!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#55",
+      "source_sha256": "bdef2593d60482d3db020dfed08dfd2bad95e68aef2386e0a8cecb763f32205d",
+      "text": "Nada mal, rapaz. Desta vez, quem{NEWLINE}acertou foi você.{SCROLL}Quando não se sabe que alguém é{NEWLINE}careca, fala-se do assunto sem{CLEAR}problema. Mas, depois de saber, ninguém{CLEAR}mais tem coragem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#56",
+      "source_sha256": "f4865a50370d43ec488b85b3252f5a0547b8bc096ae1769081a3657251822ac7",
+      "text": "{VAR:0103:0}: É segredo de Estado?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#57",
+      "source_sha256": "7b6047e31c91bf2afd95c41144d190ca23dcf878cf668474c8b84c0ec639ae54",
+      "text": "Se você não sabe o segredo de Estado,{NEWLINE}não tem como contar, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#58",
+      "source_sha256": "7ef762c26ace3dd472882fcb2b3a499a949f389b644b964096e0ad9ee93b28cd",
+      "text": "{VAR:0103:0}: Só pode ser o jeito{NEWLINE}de enriquecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#59",
+      "source_sha256": "c9b136f9da479bf98a88c3c11e37d5d8c11389afb819e69c87440bfdf38f873a",
+      "text": "Subir no barco e depois puxar a escada{NEWLINE}para ninguém mais subir?{SCROLL}Isso não se faz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#60",
+      "source_sha256": "fdb51f95726c63993407c4bffe147039f93a549cbd1fe014402e688207c9e501",
+      "text": "Como prêmio por acertarem as duas{NEWLINE}primeiras, vou mostrar a minha{CLEAR}outra cara!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#61",
+      "source_sha256": "58d9b1ed07fcf49f78a80610ce25a1382e55b8a4b065d1e61a89b0ea5eb97f22",
+      "text": "{VAR:0103:0}: Então aquilo tudo{NEWLINE}era disfarce?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#62",
+      "source_sha256": "5df7ef68560b5949651591d65d8d43b0a991a3a82ef64160c63751fbbc6ad890",
+      "text": "Blue: Então aquela história de peruca{NEWLINE}era sobre você mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#63",
+      "source_sha256": "984b870cacd8de03c402b62ec4183ba77caf950742e89cb9f4282986fd73e2d1",
+      "text": "Green: Quem é você, afinal...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#64",
+      "source_sha256": "5c5e1ded9c5596492bf6deb2bc9ad29fb67c2331942a2c40fcbeff6b711dd912",
+      "text": "Red: Quem é você, afinal...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#65",
+      "source_sha256": "80b3d51ecbe2bae863a25146727790ad2c142802d24e2c3c292553ba7a641919",
+      "text": "Ha-ha, minhas charadas ainda{NEWLINE}não acabaram. Não tentem{CLEAR}inverter os papéis.{SCROLL}Aqui tem comida, mas não é um{NEWLINE}restaurante. Que lugar é este?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#66",
+      "source_sha256": "9ff56faa25bf9d243fb867bc87362c464e77039a1e7c3e94126a8a8fe5f23140",
+      "text": "Pousada",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#67",
+      "source_sha256": "f99f6f60eeeea062a68c4217a9a9ad1681cf677d2ba3c4e3143913036e504407",
+      "text": "Ginásio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#68",
+      "source_sha256": "5c21eb3c470adac01a2ae8199fcb6e45a07d0217030551341a4fdf531f21e5fc",
+      "text": "Taverna",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#69",
+      "source_sha256": "5cbe9ed18fe59e058d9b3bf2862398736a1b80e55ff72e19d64143d7a45ce29a",
+      "text": "Casa de massas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#70",
+      "source_sha256": "929a31ae32279c00e3ee7def3dda697fa51658a4078c1c19863bc6cc42975a86",
+      "text": "{VAR:0103:0}: Não me diga que aqui é{NEWLINE}o Ginásio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#71",
+      "source_sha256": "853c0bf29d14c5fa0cc15701ba060c3b1f7c5c7cfc509d5294ea8e30a87aa3da",
+      "text": "Ha-ha! Não precisa duvidar.{SCROLL}Este é o Ginásio de Cinnabar, e eu sou o{NEWLINE}Líder, Blaine!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#72",
+      "source_sha256": "455f3deb536e2cd4ab6072a0b25de4a4871f16edfce3ce9943167e15fdaf20fa",
+      "text": "{VAR:0103:0}: Então é uma pousada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#73",
+      "source_sha256": "f0d236b9bce91e35556edb673f494a707f94f585fc01060bb7abffd440c7a7b8",
+      "text": "Não. Aqui não tem cama nenhuma, como{NEWLINE}poderia ser uma pousada?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#74",
+      "source_sha256": "cfd7f7b7c5170023cc769ae49b0facf062fdd7c7499b37d10bf6d7e0d437cb9b",
+      "text": "Green: Não me diga que aqui é o Ginásio{NEWLINE}de Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#75",
+      "source_sha256": "6039be7c7e95200073eacdec24baffe56c3a0aa5bd3c80f064ad08dc3f250349",
+      "text": "Red: Não me diga que aqui é o Ginásio{NEWLINE}de Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#76",
+      "source_sha256": "28caaaa4dc99c98fc3aef9f05b8222f01311453b5c6c44a1a5ffc899f5b5b994",
+      "text": "{VAR:0103:0}: Uma taverna, dessas de beber?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#77",
+      "source_sha256": "c4b08f7d2e4be15a5095012de86ca1b8f363564cdd0644c1b7a4e37a3c5cecb4",
+      "text": "Não, não. Isto não é uma taverna.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#78",
+      "source_sha256": "d623701a7cceacca5f4c3bf8368b9ed4390fd611d00225d2897336141feeb512",
+      "text": "{VAR:0103:0}: Uma casa de massas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#79",
+      "source_sha256": "fcc57c3ae96c69553dd8728d0aed1c450271018ce5b1eb7a9d411b11a4f8c9c4",
+      "text": "E massa não é comida também?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#80",
+      "source_sha256": "9d527fd926cdb8507a3730510a55a4e8838c782563899e81d3af8b7d1108b4b2",
+      "text": "Blaine: He-he, não se espantem.{SCROLL}Desde que os turistas fizeram do Ginásio{NEWLINE}um cenário para tirar foto e se exibir,{CLEAR}não recebo mais qualquer desafiante.{SCROLL}Agora só aceito o desafio de quem{NEWLINE}valoriza de verdade as batalhas de{CLEAR}Ginásio e quer viver de ser Treinador.{SCROLL}Blaine: Depois de ver como vocês{NEWLINE}levaram a sério até uma brincadeira de{CLEAR}charadas, vocês têm a minha aprovação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#81",
+      "source_sha256": "a965f1b3c1b4ed606c977ac53ee0fc77831708fa9e120a25ead2fedfab24de43",
+      "text": "Blaine: Pronto, pode ir abrir a porta{NEWLINE}secreta do Ginásio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#82",
+      "source_sha256": "b1734670076e941e59dfab6c17f60e8caad1190ac51e50d051ab17248f827cc4",
+      "text": "Sim, senhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#83",
+      "source_sha256": "f573089c23f0b6df604468b09ba19d64fe74a71ab07de4c7fda2c77789256184",
+      "text": "Clique!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#84",
+      "source_sha256": "2bf19cacb7e018ca076e980a0b83d4e04521b6c7f3f59527150b1e48cfd0a2c4",
+      "text": "Blaine: Jovens Treinadores, esta{NEWLINE}porta secreta é a entrada do Ginásio{CLEAR}de Cinnabar.{SCROLL}Quando estiverem prontos para tirar de{NEWLINE}mim a Insígnia do Vulcão, venham me ver{CLEAR}lá dentro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#85",
+      "source_sha256": "9e684865eb1a80a9849e480d06e48b0e5a0f219b4bdaeea1137d5592a00afc09",
+      "text": "Blue: {VAR:0103:0}, nunca imaginei que este{NEWLINE}restaurante fosse o Ginásio.{SCROLL}Mas tanto faz, comida ou batalha de{NEWLINE}Ginásio, eu dou conta das duas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#86",
+      "source_sha256": "56321f40380633b9caa3dda8aefbea0eb9287dc145a402e75824136ea11586d9",
+      "text": "Green: Não foi nada fácil conseguir a{NEWLINE}chance de desafiar o Ginásio de{CLEAR}Cinnabar, né? Vamos aproveitar bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#87",
+      "source_sha256": "f8886efcfcf2657bf3e494589e28bde4fa9ced7241e145c45a404b36806c7c50",
+      "text": "Red: Não foi nada fácil conseguir a{NEWLINE}chance de desafiar o Ginásio de{CLEAR}Cinnabar. Vamos aproveitar bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#88",
+      "source_sha256": "e6d89a6ee76ed4a80cd5ee527f40f2eb0e83dd06c726b0a111aeb7cbeaded258",
+      "text": "Blue: {VAR:0103:0}, seja o que for,{NEWLINE}fale depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#89",
+      "source_sha256": "e9fde6615671ad2cd39680ee0b2a315b5561ad9a2f134ab21147b331f33f5261",
+      "text": "Você sabia?{SCROLL}Dá para restaurar fósseis de Pokémon e{NEWLINE}fazê-los voltar ao que eram.{SCROLL}Se quiser restaurar algum,{NEWLINE}deixe comigo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#90",
+      "source_sha256": "4f5f1cdd076eae8725a690753da9f2c2eb91b3aa7d5977d94798fae934fc3f13",
+      "text": "Ué, você não tem nenhum fóssil.{SCROLL}Tente quebrar rochas no Monte Moon ou{NEWLINE}perto da Cidade de Pewter. Talvez{CLEAR}encontre algum.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#91",
+      "source_sha256": "42fd3a0da5aac15a38c499c5b2e150defa3ac3dfe1ff8a3a8a89d9f1218b9078",
+      "text": "Então vou restaurá-lo para você.{SCROLL}Volte daqui a pouco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#92",
+      "source_sha256": "bead1ce7635eecbbb85b9e60e0a428e03f9c4ce0070686c073ab6d003ddefcdb",
+      "text": "Olá!{SCROLL}Consegui restaurar um Pokémon do{NEWLINE}seu fóssil!{SCROLL}Ele se chama {VAR:0100:0}. Cuide{NEWLINE}bem dele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#93",
+      "source_sha256": "93e1742a301b16ea19eda6a207c8b329f1be1b7197d0b171fc683a8730c9691a",
+      "text": "Opa! Sua equipe está cheia.{SCROLL}Que tal ir ao PC abrir um espaço?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#94",
+      "source_sha256": "1155ec112df3510ca405a67b9474628ae13b1d93f0b048523281a8c8c80f880d",
+      "text": "{VAR:0103:0} recebeu {VAR:0100:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#95",
+      "source_sha256": "f34537819258f9cceab62fcf4d4b9cf037a6a6eaf53e6654ca73af8f02c92798",
+      "text": "Dar um apelido a {VAR:0100:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#96",
+      "source_sha256": "d8df71b678bf674af95d2967e99ae38fafc17e4864beae8ae0bd5cc80d47848c",
+      "text": "Quer restaurar um Pokémon deste{NEWLINE}item: {VAR:0108:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#97",
+      "source_sha256": "65aa7407a962b72a4e627130ec32fc2c1c2a351cc0a69e03ce5fdcff96c017ce",
+      "text": "Se quiser restaurar algum Pokémon,{NEWLINE}volte aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#98",
+      "source_sha256": "0994d4e15df7613ce53c45e86dd6b19c1ab5495e8039af33e1f5e97ab0f89107",
+      "text": "Meu marido e eu éramos pesquisadores do{NEWLINE}Laboratório Detrick.{SCROLL}Mas, depois que o Dr. Fuji comprou o{NEWLINE}laboratório, não aceitamos a filosofia{CLEAR}de pesquisa que ele impôs.{SCROLL}Então pedimos demissão e viemos fazer{NEWLINE}nossas próprias pesquisas em casa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#99",
+      "source_sha256": "d751b3628a4c3fc94596bbff6720c94fa8023152ae4b3ef395a0bbee2dc3a911",
+      "text": "Vocês conseguiram mesmo acertar as{NEWLINE}charadas malucas do Sr. Blaine? A{CLEAR}cabeça de vocês funciona bem, hein?{SCROLL}Só gente assim merece beber algo na{NEWLINE}nossa casa, ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#100",
+      "source_sha256": "bec635d3e38f9356dd84f16f46f2bd9856e22b15ead7ac19c1e57b1139ebba17",
+      "text": "Passe por esta porta e siga em frente{NEWLINE}para chegar ao Ginásio de Cinnabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#101",
+      "source_sha256": "ff1ae81309dd2faa3df2104744d8aa04f659c957ce37f04c70dce12c36fe00b8",
+      "text": "O peixe grelhado no sal marinho daqui é{NEWLINE}uma delícia.{SCROLL}Sempre que pesco um bom peixe, trago{NEWLINE}para prepararem assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#102",
+      "source_sha256": "1e4547048839da19959acd743f94155c65ba7d732d9a2c53f748027a8768f4b5",
+      "text": "Blastoise: Blas-toi!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#103",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#104",
+      "source_sha256": "16d5729bc859fd456860d0c6463b02a165199a49d8d9eb972ce7c992b958d35e",
+      "text": "Os clientes daqui são gente nascida e{NEWLINE}criada na Ilha Cinnabar, como eu.{SCROLL}Vocês, garotada de fora, escolheram o{NEWLINE}lugar errado para se divertir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#105",
+      "source_sha256": "9fed27a07952f90c9fcbd800de15ba0e2fc9de5ab95d89c0470af0311fb79507",
+      "text": "Se o Sr. Blaine aceitou vocês, então{NEWLINE}agora são dos nossos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#106",
+      "source_sha256": "d29c15ef01888d16e2c64b73366326eb99245dc39abd7856fd882c118a16dfe1",
+      "text": "A amiguinha do Sr. Blaine morreu no{NEWLINE}acidente do Laboratório Detrick. Ele{CLEAR}está arrasado com isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#107",
+      "source_sha256": "d64e27ae16f881704c211af7b26fadd1b3191f0f3b99b51346fa66c1b5a100bd",
+      "text": "Também veio procurar o dono, igual{NEWLINE}àquele garoto loiro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#108",
+      "source_sha256": "83989dc3062914a2ac3e93cb7d3096eaaf7c45d1c642fc443c8aff671e6d8822",
+      "text": "É por causa de gente arrogante como{NEWLINE}aquele loiro que o chefe não gosta de{CLEAR}atender quem vem de fora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#109",
+      "source_sha256": "0a0b1a1c008508941bb8a12a939d43f67602f32a233169ae57943beafd47209e",
+      "text": "Diz a lenda que o Moltres protege os{NEWLINE}mais fracos. É o pássaro sagrado que{CLEAR}guarda a Ilha Cinnabar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#110",
+      "source_sha256": "497a5eae3a2bddf411ff5ce967c6d3e07e0004491c1aa7d95091a3a6a3e14036",
+      "text": "Tenho sempre a impressão de que alguém{NEWLINE}está espiando aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#111",
+      "source_sha256": "f502894d4d7e3cdc28de730c38b95d112417922e765f549554c6097a7b1c0543",
+      "text": "Vi alguém espiando pela janela.{SCROLL}Será que descobriram o segredo{NEWLINE}deste lugar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#112",
+      "source_sha256": "a17d78ae0358c78d3b2a2502da1db241ceb17ddccd1279ce67a9be048f3056d7",
+      "text": "Ver vocês me lembra as dúvidas que tive{NEWLINE}quando cheguei aqui.{SCROLL}Espero que, como eu, vocês sejam{NEWLINE}aceitos depois de explorar um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#113",
+      "source_sha256": "b793e3c41c177749507504c138710db92aba75e38401adabc45306f33994058d",
+      "text": "O dono já voltou. Se precisar de algo,{NEWLINE}pode falar com ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#114",
+      "source_sha256": "b161d0df6b6126e1d709f1e491907bebc7a68a86bbfaa0fb8ec40f387eeb600a",
+      "text": "Quebrei muito a cabeça para acertar as{NEWLINE}charadas do Sr. Blaine, mas depois perdi{CLEAR}o desafio do Ginásio várias vezes.{SCROLL}Por isso me instalei aqui. Só vou embora{NEWLINE}quando ganhar a Insígnia do Vulcão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#115",
+      "source_sha256": "1d975c08a427e29a649418563ca4af7ff2cfd3bd41efaa88754c8701d974c0b8",
+      "text": "Já ouviu a história do Moltres da{NEWLINE}Ilha Cinnabar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#116",
+      "source_sha256": "7c5bf654a451a20464da96c71df5a17b18602727e27d5d28cac4bc98eadce97b",
+      "text": "Conta a lenda que, há muito tempo, o{NEWLINE}vulcão da ilha entrou em erupção, e as{CLEAR}pessoas e os Pokémon daqui estavam{CLEAR}prestes a ser engolidos pela lava.{SCROLL}Então o Moltres desceu do céu,{NEWLINE}envolveu todos em suas chamas mornas e{CLEAR}os salvou da lava.{SCROLL}Desde então, o povo da Ilha Cinnabar{NEWLINE}venera o Moltres como o pássaro{CLEAR}sagrado que protege a ilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#117",
+      "source_sha256": "36a3c07477d791e76a1b98856c3bcca7ebcd66c3ddeaaa6c822f398d11cda113",
+      "text": "Green: {VAR:0103:0}, a comida do{NEWLINE}restaurante do Blaine é uma delícia!{SCROLL}Se não tiver pressa, fique e passeie{NEWLINE}mais um pouco pela ilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0593#118",
+      "source_sha256": "15e4a147a690047915de8f9b53a2ea0a19533b0badae9c9a94ebb7d43aaf9f85",
+      "text": "Red: {VAR:0103:0}, a comida do restaurante{NEWLINE}do Blaine é muito boa!{SCROLL}Se não tiver pressa, fique e passeie{NEWLINE}mais um pouco pela ilha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

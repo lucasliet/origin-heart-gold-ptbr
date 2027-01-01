@@ -6,9 +6,9 @@ import { PREVIEW, SITE_URL } from '../../site.config.mjs';
 const productionHome = new URL(import.meta.env.BASE_URL.replace(/preview\/$/, ''), SITE_URL).href;
 ---
 {PREVIEW && <div class="preview-banner" role="note" data-pagefind-ignore>
-  <strong>Preview build — not the released guide.</strong>{' '}
-  Changes shown here are still being tested and may be wrong or change again.{' '}
-  <a href={productionHome}>Go to the released guide</a>
+  <strong>Versão de pré-visualização — não é o guia publicado.</strong>{' '}
+  As alterações mostradas aqui ainda estão em teste e podem estar erradas ou mudar novamente.{' '}
+  <a href={productionHome}>Ir para o guia publicado</a>
 </div>}
 <DefaultBanner />
 <style>

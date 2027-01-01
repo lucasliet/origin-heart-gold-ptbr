@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 736,
+  "source_bank_sha256": "9c40108c1ee4037f3acc7d9e76876ffd6fedca36502a42a41ffaeae2b6c651e4",
+  "strings": [
+    {
+      "ref": "a027/0736#0",
+      "source_sha256": "c7fb6a83914d54d23ccb0679f76364f57b08c661efb468b9852fa91deef0281f",
+      "text": "Ensinar qual golpe a{NEWLINE}{VAR:0101:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#1",
+      "source_sha256": "64b9bee8f18ee8feb9d8f60eb547ca1b746e8c15b60991a95183b6ccf9c675e3",
+      "text": "Ensinar o golpe{NEWLINE}{VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#2",
+      "source_sha256": "c0f56ecef6c6edd7df7f027d73ddf0b953a0396ef35c84d6c5ff83e5425f2df3",
+      "text": "Desistir de ensinar um golpe{NEWLINE}novo a {VAR:0101:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#3",
+      "source_sha256": "7536a2640249db87fbe407832e113409ba8a2ae093ba492a0e5c724d67235cbb",
+      "text": "{VAR:0101:0} aprendeu{NEWLINE}{VAR:0106:1}.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#4",
+      "source_sha256": "d3075c682b89123cf954e3cdf12ec7ea8f42311117601cce2e37aaf6210361df",
+      "text": "{VAR:0101:0} está tentando aprender{NEWLINE}{VAR:0106:1}.{VAR:0207}{NEWLINE}Mas {VAR:0101:0} não pode aprender{NEWLINE}mais de quatro golpes.{VAR:0207}{NEWLINE}Apagar um golpe para abrir{NEWLINE}espaço para {VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#5",
+      "source_sha256": "1dac29cd0860938e20ddbe814bc9e036a7290e4fc3f892aa3a1c1fc0e9426b17",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}... Puf!{VAR:0202:3}{VAR:0202:5}{VAR:0207}{NEWLINE}{VAR:0101:0} esqueceu{NEWLINE}{VAR:0106:1}.{VAR:0207}{NEWLINE}E...{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#6",
+      "source_sha256": "167ff4c591b6fc6f09e0999346daac3ccb1edb2b871a1c123fb9fd4d70258016",
+      "text": "{VAR:0101:0} aprendeu{NEWLINE}{VAR:0106:1}.{VAR:0202:4}{VAR:0202:2}{NEWLINE}{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#7",
+      "source_sha256": "a8bb51b1d6a995292f08b35c6dc98ecd71f57a5058c10369c51abf0deacfddca",
+      "text": "Parar de tentar ensinar{NEWLINE}{VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#8",
+      "source_sha256": "894809296504260970862b7379cb0d6ed26959710b077dca6ed71910894e95e5",
+      "text": "{VAR:0101:0} não aprendeu{NEWLINE}{VAR:0106:1}.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#9",
+      "source_sha256": "d8a3f48af55c842e00ab30e3a4a8f71e7a3bd8e8634878c0ba3932d2af8c5ce7",
+      "text": "{VAR:0103:2} entregou uma{NEWLINE}Escama de Coração em troca.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#10",
+      "source_sha256": "6093ad2bbf9c6a50ae560eabb593103a2ed335929c5fa99744f3483b0db644f5",
+      "text": "{VAR:0106:0} é o golpe que{NEWLINE}deve ser esquecido?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#11",
+      "source_sha256": "c67e869c68b35140840135e347f7c394b6683cd391f934c29334defb5b144d88",
+      "text": "Qual golpe {VAR:0101:0}{NEWLINE}deve lembrar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#12",
+      "source_sha256": "dc7ffc7f8963e34c390253b22d92e8c3ed2877ed90cff4b80dde73a69944b129",
+      "text": "Lembrar o golpe{NEWLINE}{VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#13",
+      "source_sha256": "436cb1bb201ccef923334d15129d538cad29aeec2a862325cb1b7b89c5fdd980",
+      "text": "Desistir de fazer {VAR:0101:0}{NEWLINE}lembrar um golpe?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#14",
+      "source_sha256": "a00b38c671b3394e6863cc2618b4ea96cdd2f914d7f3e2df54e67ecc419e3322",
+      "text": "{VAR:0101:0} lembrou o golpe{NEWLINE}{VAR:0106:1}, que tinha esquecido!{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#15",
+      "source_sha256": "1d58ceed9b012e761b024cc27269d005a298d623e1ebb674d950447f466a5e05",
+      "text": "{VAR:0101:0} quer lembrar{NEWLINE}o golpe {VAR:0106:1}.{VAR:0207}{NEWLINE}Mas {VAR:0101:0} não pode aprender{NEWLINE}mais de quatro golpes.{VAR:0207}{NEWLINE}Apagar um golpe para abrir{NEWLINE}espaço para {VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#16",
+      "source_sha256": "247c18022c19d82984d4ad4a2436ecb93c5395524582addd529d9fda52d900c5",
+      "text": "1{VAR:0201:20}, 2{VAR:0201:20} e{VAR:0201:20}... {VAR:0201:20}... Puf!{VAR:0202:3}{VAR:0202:5}{VAR:0207}{NEWLINE}{VAR:0101:0} esqueceu{NEWLINE}{VAR:0106:1}.{VAR:0207}{NEWLINE}E...{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#17",
+      "source_sha256": "70af8e1ccb842f44f2e2a015e90c0db56f83795ea61f02c79110c9f3b10aaa47",
+      "text": "{VAR:0101:0} lembrou{NEWLINE}{VAR:0106:1}.{VAR:0202:4}{VAR:0202:2}{NEWLINE}{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#18",
+      "source_sha256": "427ae31f8608edd1c05137fe5fc13c101623f045c77d3f954206892ce13b0877",
+      "text": "Desistir de fazer o Pokémon{NEWLINE}lembrar {VAR:0106:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#19",
+      "source_sha256": "18b667638de5f0cf9d3fecbb76a5a14d7372becad127ea1acc07aaca49219dbe",
+      "text": "{VAR:0101:0} não lembrou{NEWLINE}{VAR:0106:1}.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#20",
+      "source_sha256": "d8a3f48af55c842e00ab30e3a4a8f71e7a3bd8e8634878c0ba3932d2af8c5ce7",
+      "text": "{VAR:0103:2} entregou uma{NEWLINE}Escama de Coração em troca.{VAR:0207}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#21",
+      "source_sha256": "4361d8f72bf893cbb1e0462b327118dabaf6e1035b4bef056ed51ad7eb746b0c",
+      "text": "Fazer este Pokémon esquecer{NEWLINE}o golpe {VAR:0106:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#22",
+      "source_sha256": "86de52d178203799951d818b1d3af85f13288de66bf2b0373cc21f53b1e42ff4",
+      "text": "TIPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#23",
+      "source_sha256": "bc90551c0ef83900ca08d19f581b29bcd0b6a06185d7e2d51f7748c1a201c1e2",
+      "text": "PODER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#24",
+      "source_sha256": "393df9bb13ea4900352dc3e57d54ab4c734201384bfff92cbf4b9812a45bd5d5",
+      "text": "PRECISÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#25",
+      "source_sha256": "dab050bd1e921c5d679086d83e16bf512711adaf81234d91cd30e19b086cbb1d",
+      "text": "PP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#26",
+      "source_sha256": "84228f9cbe2d80d9f1d1242b69327a6799e60b16e15fc4a71449e2c983d05fde",
+      "text": "GOLPES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#27",
+      "source_sha256": "7c0e285d556f81a7ae5331635d9d656e72a47ab342738b2ad88ce41518b3d94b",
+      "text": "APELO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#28",
+      "source_sha256": "66a76fbc9dc6719a1bfc5ea0e4ec08ce6bdbdba16e5f0d71f90758f2115e5be4",
+      "text": "GOLPES DE CONCURSO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#29",
+      "source_sha256": "0afdb1db98320687746423f350715ccd70285a051705806ec01f635e77cd96f7",
+      "text": "{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#30",
+      "source_sha256": "0afdb1db98320687746423f350715ccd70285a051705806ec01f635e77cd96f7",
+      "text": "{VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#31",
+      "source_sha256": "0699ea6d078f5f6b75ce34ce9d59d4c42d02c71c9a2352204876f6916cf839da",
+      "text": "{VAR:0133:0}/{VAR:0133:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#32",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#33",
+      "source_sha256": "8d51d9e434880124cec116b1f64c8a735e24f61004b4f013de34f84f74de35f4",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#34",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#35",
+      "source_sha256": "b98f15ba3a59178e9f572d18460733eba1a4492ddd92e56a6a6e658645b56f1f",
+      "text": "ENSINAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#36",
+      "source_sha256": "d3869fedf5d3da31fa2db4dadc4a64161ac7314b8f5f5ac01d8080b8837122a1",
+      "text": "ENSINAR QUAL GOLPE?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#37",
+      "source_sha256": "046c5e4f68079979ade58bc7bc607245d7f1bb941ad1a9e85dc6a8f1d9016bf2",
+      "text": "{VAR:0101:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#38",
+      "source_sha256": "de5cb544743fe19e083b2be2a426c2eade48b2e618267b5b72cf1eb71ded33b2",
+      "text": "Nv. {VAR:0134:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0736#39",
+      "source_sha256": "48e57687b3fbb825ed91c2fcbed092c11c58378296e216619b59dbfae5938d4b",
+      "text": "GOLPES APRENDIDOS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

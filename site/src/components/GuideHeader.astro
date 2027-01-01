@@ -7,7 +7,7 @@ import '../styles/time-hints.css';
 const { hasSidebar } = Astro.locals.starlightRoute;
 ---
 <div class="guide-header">
-  {hasSidebar && <button class="guide-menu" type="button" aria-label="Collapse guide sidebar" aria-expanded="true" aria-controls="starlight__sidebar">
+  {hasSidebar && <button class="guide-menu" type="button" aria-label="Recolher barra lateral do guia" aria-expanded="true" aria-controls="starlight__sidebar">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" /></svg>
   </button>}
   <DefaultHeader><slot /></DefaultHeader>
@@ -33,7 +33,7 @@ const { hasSidebar } = Astro.locals.starlightRoute;
     const update = (collapsed: boolean) => {
       document.documentElement.toggleAttribute('data-sidebar-collapsed', collapsed);
       button.setAttribute('aria-expanded', String(!collapsed));
-      button.setAttribute('aria-label', `${collapsed ? 'Expand' : 'Collapse'} guide sidebar`);
+      button.setAttribute('aria-label', `${collapsed ? 'Expandir' : 'Recolher'} barra lateral do guia`);
     };
     let collapsed = false;
     try { collapsed = localStorage.getItem('ohg-sidebar-collapsed') === 'true'; } catch {}

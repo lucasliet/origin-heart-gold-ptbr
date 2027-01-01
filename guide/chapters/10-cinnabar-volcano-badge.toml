@@ -1,64 +1,64 @@
 id = "ch10-cinnabar-volcano-badge"
 order = 10
-title = "Chapter 10: Surf to Cinnabar Island and the Volcano Badge"
-summary = "Surf south past Seafoam Islands to Cinnabar Island, Blaine's hidden Gym and the Detrick lab where Mewtwo breaks loose."
+title = "Capítulo 10: Surf até Cinnabar Island e a Insígnia do Vulcão"
+summary = "Navegue para o sul passando pelas Seafoam Islands até Cinnabar Island, o Ginásio escondido de Blaine e o laboratório Detrick onde Mewtwo foge."
 kind = "story"
-hidden_items = ["Route 19", "Route 20", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Cinnabar Island", "Route 21"]
+hidden_items = ["Rota 19", "Rota 20", "Seafoam Islands", "Seafoam Islands B1F", "Seafoam Islands B2F", "Seafoam Islands B3F", "Seafoam Islands B4F", "Cinnabar Island", "Rota 21"]
 intro = """
-With Surf, the Soul Badge and Route 19 open again, the sea road leads south to **Cinnabar Island**. Its Gym is hidden in a restaurant and its lab is where the next story beat happens.
+Com Surf, a Insígnia da Alma e a Rota 19 abertas novamente, a rota marítima leva para o sul até **Cinnabar Island**. O Ginásio dela fica escondido em um restaurante e o laboratório é onde acontece o próximo trecho da história.
 
-**Main quest in this chapter:** find Blaine's Gym (the riddle restaurant), win the **Volcano Badge**, then go into the **Detrick lab** and watch Mewtwo break out. **Do not skip the lab:** until that scene has played, Sabrina in Pokémon Tower only says she is "deep in her training", so the next chapter cannot start.
+**Missão principal neste capítulo:** encontre o Ginásio de Blaine (o restaurante das charadas), conquiste a **Insígnia do Vulcão**, depois entre no **laboratório Detrick** e assista à fuga de Mewtwo. **Não pule o laboratório:** até essa cena acontecer, Sabrina na Pokémon Tower só diz que está "profundamente concentrada no treino", então o próximo capítulo não pode começar.
 
-The Volcano Badge also changes the Viridian Forest: the flower woman's Spearow errand ends (it closes for good), and for **Pikachu starters** the Pidgeot loan appears instead. That loan closes again at the Earth Badge.
+A Insígnia do Vulcão também altera a Viridian Forest: o recado dos Spearow da mulher das flores termina (fecha para sempre), e para **iniciais de Pikachu** aparece o empréstimo do Pidgeot no lugar. Esse empréstimo fecha novamente na Insígnia da Terra.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Surfing south.** Between Fuchsia and Cinnabar the sea road runs over Route 19 and Route 20 and past the **Seafoam Islands**. Their deepest chamber has a researcher, ice walls and **Articuno**: a Magcargo or Moltres leading your party melts the ice; Articuno is a Lv. 90 fight where no Balls can be thrown (a catch is only possible after the last Hall of Fame), and beating it makes the researcher give you **TM14 Blizzard**, the only one in the game. Route 21 runs north from Cinnabar to Pallet Town's shore: a Trainer with a Lairon and a wild Lv. 60 Mr. Mime are waiting there for the Iron Head tutor.
+**Navegando para o sul.** Entre Fuchsia e Cinnabar a rota marítima passa pela Rota 19 e pela Rota 20 e pelas **Seafoam Islands**. A câmara mais profunda delas tem um pesquisador, paredes de gelo e **Articuno**: um Magcargo ou Moltres na liderança da sua equipe derrete o gelo; Articuno é uma luta no Nv. 90 em que nenhuma Ball pode ser arremessada (capturá-lo só é possível após o último Hall da Fama), e derrotá-lo faz o pesquisador dar o **TM14 Blizzard**, o único do jogo. A Rota 21 segue para o norte de Cinnabar até o litoral de Pallet Town: um Treinador com um Lairon e um Mr. Mime selvagem Nv. 60 esperam lá para liberar o tutor de Iron Head.
 """
 unlocks = ["q-0128", "q-0122"]
-evidence = "guide/05 q-0128 (script file 195 scripts 2, 3, 10; flag 1500 ice, 1483 researcher), q-0122 (script file 957 scripts 4-6). Route 19 reopens at the Soul Badge scene (806 L1977-L1993) and is closed between the Rainbow and Soul Badge scenes (853 L3174, 806 L1977). UNVERIFIED: whether Route 21 from Pallet Town reaches Cinnabar before the Soul Badge (Surf only comes with the Soul Badge trial, and the Soul Badge scene sets the Cinnabar story flags, so the intended order is Soul Badge first)."
+evidence = "guide/05 q-0128 (arquivo de script 195 scripts 2, 3, 10; flag 1500 gelo, 1483 pesquisador), q-0122 (arquivo de script 957 scripts 4-6). A Rota 19 reabre na cena da Insígnia da Alma (806 L1977-L1993) e fica fechada entre as cenas da Insígnia do Arco-Íris e da Insígnia da Alma (853 L3174, 806 L1977). NÃO VERIFICADO: se a Rota 21 a partir de Pallet Town alcança Cinnabar antes da Insígnia da Alma (Surf só vem com o desafio da Insígnia da Alma, e a cena da Insígnia da Alma define as flags da história de Cinnabar, então a ordem pretendida é a Insígnia da Alma primeiro)."
 
 [[steps]]
 id = "s02"
 main = true
 text = """
-**Cinnabar Island: the hidden Gym.** There is no Gym building: the restaurant on the east side that refuses outsiders is the Gym. Blue is arguing with the staff inside; the owner is out playing riddles with Amber in front of the lab. Fetch him, then answer the owner's three riddles (any answer works; Blue or Green/Red covers wrong ones). The owner is **Blaine**, and the secret door in the back opens.
+**Cinnabar Island: o Ginásio escondido.** Não existe prédio de Ginásio: o restaurante no lado leste que recusa gente de fora é o Ginásio. Blue está discutindo com os funcionários lá dentro; o dono está lá fora brincando de charadas com Amber em frente ao laboratório. Busque-o e depois responda às três charadas do dono (qualquer resposta serve; Blue ou Green/Red cobre os erros). O dono é **Blaine**, e a porta secreta nos fundos se abre.
 """
 unlocks = ["q-0123", "q-0125", "q-0127", "q-0126"]
-evidence = "guide/05 q-0123 (script files 905 scripts 1, 3, 812 script 1, 15; the Soul Badge scene sets flags 1214/1216/1222/1590 and var 0x40ae, 806 L1993-L2011), q-0125 (812 script 19), q-0126 (812 scripts 20, 21; the man and the Egg are removed at the end of the League HQ round 1 Moltres scene, file 196 L1642-L1650), q-0127 (812 scripts 12-14)."
+evidence = "guide/05 q-0123 (arquivos de script 905 scripts 1, 3, 812 script 1, 15; a cena da Insígnia da Alma define flags 1214/1216/1222/1590 e var 0x40ae, 806 L1993-L2011), q-0125 (812 script 19), q-0126 (812 scripts 20, 21; o homem e o Ovo são removidos ao fim da cena do Moltres da rodada 1 do QG da Liga, arquivo 196 L1642-L1650), q-0127 (812 scripts 12-14)."
 
 [[steps]]
 id = "s03"
 main = true
 text = """
-**The Volcano Badge.** Battle Blaine. He gives you the **Volcano Badge**, **TM38 Fire Blast** and his number. From now on the Viridian Forest flower woman says the Spearow are already gone, so **her Spearow errand is closed for good**, and Pikachu starters can lend her a Pidgeot instead.
+**A Insígnia do Vulcão.** Enfrente Blaine. Ele entrega a **Insígnia do Vulcão**, o **TM38 Fire Blast** e o número dele. A partir de agora a mulher das flores da Viridian Forest diz que os Spearow já foram embora, então **o recado dos Spearow fecha para sempre**, e iniciais de Pikachu podem emprestar um Pidgeot a ela em vez disso.
 """
 unlocks = ["q-0015"]
 closes = ["q-0014"]
-evidence = "script file 15 (GiveBadge 6 @1387). File 115 script 11 L603: CheckBadge 6 (Volcano) set -> L2225, where a non-Pikachu starter (flag 1288 clear) or an Earth Badge (CheckBadge 7 @2247) or the game-clear flag 2404 sends her to 'the Spearow were chased off' (L2307); only Pikachu starters with the Volcano Badge, the Parcel/Blue flag 410, no Earth Badge and no 2404 get the loan request (L2277). Independently re-read in this pass."
+evidence = "arquivo de script 15 (GiveBadge 6 @1387). Arquivo 115 script 11 L603: CheckBadge 6 (Vulcão) definida -> L2225, onde um inicial que não é Pikachu (flag 1288 limpa) ou uma Insígnia da Terra (CheckBadge 7 @2247) ou a flag de jogo concluído 2404 manda ela para 'os Spearow foram expulsos' (L2307); apenas iniciais de Pikachu com a Insígnia do Vulcão, a flag da Encomenda/Blue 410, sem Insígnia da Terra e sem 2404 recebem o pedido de empréstimo (L2277). Relido de forma independente nesta etapa."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**The Detrick lab.** With the Volcano Badge the guard lets you into the lab in the north of the island. A researcher says the monster has gone berserk and Dr. Fuji sealed the building behind emergency shutters: the computers inside toggle the doors in a puzzle (the quest lists the working route). At the back of the lab Mewtwo breaks out, Dr. Fuji dies and Blaine's staff mourn Amber. **This scene is required before Sabrina's tower trial.**
+**O laboratório Detrick.** Com a Insígnia do Vulcão o guarda deixa você entrar no laboratório ao norte da ilha. Um pesquisador diz que o monstro enlouqueceu e o Dr. Fuji selou o prédio atrás de comportas de emergência: os computadores lá dentro alternam as portas em um quebra-cabeça (a missão lista a rota que funciona). Nos fundos do laboratório Mewtwo escapa, o Dr. Fuji morre e a equipe de Blaine lamenta por Amber. **Esta cena é obrigatória antes do desafio da torre da Sabrina.**
 """
 unlocks = ["q-0124"]
-evidence = "guide/05 q-0124 (script files 812 script 8, 852 scripts 3-9, 12; back-room trigger needs var 0x40AF = 0 and sets it to 1 @2626). File 17 L3237: Sabrina in Pokémon Tower sends you away while var 0x40AF = 0 ('deep in her training') and needs the Volcano Badge (file 17 L1383 CheckBadge 6)."
+evidence = "guide/05 q-0124 (arquivos de script 812 script 8, 852 scripts 3-9, 12; gatilho da sala dos fundos exige var 0x40AF = 0 e a define como 1 @2626). Arquivo 17 L3237: Sabrina na Pokémon Tower manda você embora enquanto var 0x40AF = 0 ('profundamente concentrada no treino') e exige a Insígnia do Vulcão (arquivo 17 L1383 CheckBadge 6)."
 
 [[quests]]
 id = "q-0128"
 missable = true
-available_note = "TM14 Blizzard is only available until the League HQ investigation's Team Rocket scene in the Seafoam Islands. The ice needs a Magcargo or Moltres leading your party."
-level_note = "Articuno is Lv. 90."
+available_note = "TM14 Blizzard só fica disponível até a cena da Equipe Rocket da investigação do QG da Liga nas Seafoam Islands. O gelo exige um Magcargo ou Moltres na liderança da equipe."
+level_note = "Articuno está no Nv. 90."
 
 [[quests]]
 id = "q-0122"
-available_note = "Needs Surf."
-level_note = "The wild Mr. Mime is Lv. 60."
+available_note = "Exige Surf."
+level_note = "O Mr. Mime selvagem está no Nv. 60."
 
 [[quests]]
 id = "q-0123"
@@ -73,13 +73,13 @@ id = "q-0127"
 [[quests]]
 id = "q-0126"
 missable = true
-available_note = "The man and the Egg disappear for good during the League HQ investigation's Power Plant and Moltres scenes, long after this chapter."
+available_note = "O homem e o Ovo desaparecem para sempre durante as cenas da Power Plant e do Moltres da investigação do QG da Liga, muito depois deste capítulo."
 
 [[quests]]
 id = "q-0015"
 missable = true
 needs = ["q-0123"]
-available_note = "Pikachu starters only. Closes at the Earth Badge (Chapter 12)."
+available_note = "Apenas iniciais de Pikachu. Fecha na Insígnia da Terra (Capítulo 12)."
 
 [[quests]]
 id = "q-0124"

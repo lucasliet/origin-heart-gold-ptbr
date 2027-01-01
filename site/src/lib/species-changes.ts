@@ -57,13 +57,15 @@ export function signed(n: number) {
 }
 
 /** Sections in Pokédex order: regions of the base species, then official forms, then the hack's own forms. */
-export const SECTIONS = ['Kanto', 'Johto', 'Hoenn', 'Sinnoh', 'Unova', 'Kalos', 'Alola', 'Galar and Hisui', 'Paldea'] as const;
+export const SECTIONS = ['Kanto', 'Johto', 'Hoenn', 'Sinnoh', 'Unova', 'Kalos', 'Alola', 'Galar e Hisui', 'Paldea'] as const;
+const REGION_TO_SECTION: Record<string, string> = { 'Galar and Hisui': 'Galar e Hisui' };
 export function sectionOf(c: SpeciesChange) {
-	if (c.comparedWith) return 'Custom forms';
-	return c.s.formId > 0 || !SECTIONS.includes(c.s.region as (typeof SECTIONS)[number]) ? 'Official forms' : c.s.region;
+	if (c.comparedWith) return 'Formas personalizadas';
+	const region = REGION_TO_SECTION[c.s.region] ?? c.s.region;
+	return c.s.formId > 0 || !SECTIONS.includes(region as (typeof SECTIONS)[number]) ? 'Formas oficiais' : region;
 }
 export function grouped(list: SpeciesChange[]) {
-	const order = [...SECTIONS, 'Official forms', 'Custom forms'];
+	const order = [...SECTIONS, 'Formas oficiais', 'Formas personalizadas'];
 	return order.map((name) => ({ name, rows: list.filter((c) => sectionOf(c) === name) })).filter((g) => g.rows.length);
 }
 export const slugOf = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-');

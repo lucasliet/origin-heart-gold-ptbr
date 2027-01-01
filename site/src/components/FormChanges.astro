@@ -6,6 +6,6 @@ const { entries } = Astro.props as { entries: FormChange[] };
 import { speciesById } from '../lib/data';
 ---
 <ul>{entries.map((f) => <li>
-	<Mon id={f.base} name={speciesById.get(f.base)?.name ?? 'Pokémon'} /> holding <a href={itemUrl(itemById.get(f.item))}>{itemById.get(f.item)?.name}</a> becomes <Mon id={f.result} name={speciesById.get(f.result)?.name ?? 'another form'} />. {f.condition.replace(' Tested in an emulator.', '')}
+	<Mon id={f.base} name={speciesById.get(f.base)?.name ?? 'Pokémon'} /> segurando <a href={itemUrl(itemById.get(f.item))}>{itemById.get(f.item)?.name}</a> se transforma em <Mon id={f.result} name={speciesById.get(f.result)?.name ?? 'outra forma'} />. {f.condition.replace(/ Testado em emulador\.?| Tested in an emulator\.?/, '')}
 </li>)}</ul>
-<p>These are held-item transformations, not permanent evolutions. Removing the required item returns the Pokémon to its base form.</p>
+<p>Essas transformações ocorrem por item segurado, não são evoluções permanentes. Remover o item exigido faz o Pokémon voltar à sua forma base.</p>

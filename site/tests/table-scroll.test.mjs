@@ -36,7 +36,7 @@ test('overflowing reference tables are keyboard-scrollable and retain their actu
   assert.equal(table.panel.child, table);
   assert.equal(table.panel.tabIndex, 0);
   assert.equal(table.panel.attrs.role, 'region');
-  assert.equal(table.panel.attrs['aria-label'], 'Trainer Pokémon (scrolls sideways)');
+  assert.equal(table.panel.attrs['aria-label'], 'Trainer Pokémon (rolagem horizontal)');
   assert.equal(table.panel.afterElement.hidden, false);
   // A wider viewport removes a redundant keyboard stop and the scroll hint.
   table.panel.clientWidth = 900;

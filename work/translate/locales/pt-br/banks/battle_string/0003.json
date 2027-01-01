@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "battle_string",
+  "bank": 3,
+  "source_bank_sha256": "c032d1d1155875d4928228046414614dfe9fdf1ac39d47322ccfb8a5d0fac2cd",
+  "strings": [
+    {
+      "ref": "battle_string/0003#0",
+      "source_sha256": "a642a31e11820a4e919881ad3462e6dafb388dcb00153cea8777e3a07822b7b0",
+      "text": "LUTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#1",
+      "source_sha256": "015845346aa9dc94f515bee8810b3a1dc4ed6f24fbbd434402ab8c8c0d59979f",
+      "text": "MOCHILA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#2",
+      "source_sha256": "ffc69a0482867d75d151d78e2db87b4d6f432c033605ce18cbe2f7177f387f93",
+      "text": "POKéMON",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#3",
+      "source_sha256": "2f6b0db7ddab870db198d22bf081f34dbd902d880d0c54a479628e3cb3d59764",
+      "text": "FUGIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#4",
+      "source_sha256": "e7028601e7da793d0c5f2f539c5654e24b2c1db4b0d20d08f8c5d952a748ebf8",
+      "text": "INFO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#5",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#6",
+      "source_sha256": "6e0dcf0f015a965d2cfb74bc1837354200b43498c60c68f85b39bdf33bbaace5",
+      "text": "PP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#7",
+      "source_sha256": "34eb9058789eab450c3a28998b250a42d1ea79e1476901e26c9e7dc499708b07",
+      "text": "{VAR:0133:0,0}/{VAR:0133:1,0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#8",
+      "source_sha256": "8dcfdf62731df04ecd1ce546fe8370e3d61b67b2448db2eab0a521724994ad2b",
+      "text": "Atq Def AtE DeE Vel Esv Pre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "battle_string/0003#9",
+      "source_sha256": "f5cd98fa27730b80c8904906c2e42380585c7dc6c87790fea69f27ab4a0c118f",
+      "text": "de {VAR:0102:0,0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#10",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#11",
+      "source_sha256": "e872aabcd73a726bf6ac5555300eae12b8dc81f151b06b60108a5d4de66b342b",
+      "text": "Hab.: {VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "battle_string/0003#12",
+      "source_sha256": "4525220badea1c855011434958eb0234eaeb6b73a60629c1d15b25bfad9e1bf1",
+      "text": "Item: {VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#13",
+      "source_sha256": "0efc5f7debedbe39c955bcb222ed576f963546cbc347da8051f686ad97ccb175",
+      "text": "{VAR:0100:0} rest.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#14",
+      "source_sha256": "56e0cc47b14962a746d6038ec043286947cffb0bb91fc2149362315730fc4389",
+      "text": "{VAR:0101:0} {VAR:FF00:1}♂{VAR:FF00:0} Nv.{VAR:0134:1}→{VAR:0134:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#15",
+      "source_sha256": "5a4b9ff8b30ee0b558e294dd71224c35246616312280ba783eb6d56f64741507",
+      "text": "{VAR:0101:0} {VAR:FF00:2}♀{VAR:FF00:0} Nv.{VAR:0134:1}→{VAR:0134:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#16",
+      "source_sha256": "8fb6741467a70997bb0ebe60c3097bbe47540c9e69bfd0a9a6974ed4f27920e2",
+      "text": "{VAR:0101:0} Nv.{VAR:0134:1}→{VAR:0134:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#17",
+      "source_sha256": "6c458d3ca483c3a78a0f33b0a7816f9a15ebb52c92b4cd7e9a12e16d51ba3137",
+      "text": "{VAR:0205}Esquecer",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#18",
+      "source_sha256": "bcc70d134dbbe71b78d59bdaea22b8fe5715eb2f811853a06c17584a5141b7cc",
+      "text": "{VAR:0205}Manter",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#19",
+      "source_sha256": "ec68c63511bc9636f7a37571dfbd54cb9c0a65aecc0f5dd3f170d34a256769e8",
+      "text": "{VAR:0205}Sim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#20",
+      "source_sha256": "165a82cf1234052e1a2011c466cb6c3fa4c975c46fb9cfce0520dcfbffc31522",
+      "text": "{VAR:0205}Não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#21",
+      "source_sha256": "6ebf0d6fbc6182c805ecad46931c7013dcb62016526330fd083ffdc5240d2071",
+      "text": "{VAR:0205}Trocar Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "battle_string/0003#22",
+      "source_sha256": "bba4703eab796dee3dfe8afa0e9dd6d496ad7bc96fb873f4ccb11fbcdf75488a",
+      "text": "{VAR:0205}Continuar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    }
+  ]
+}

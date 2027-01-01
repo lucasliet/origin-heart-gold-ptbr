@@ -6,7 +6,7 @@ const { variant = 'bar' } = Astro.props as { variant?: 'bar' | 'panel' | 'drawer
 const base = import.meta.env.BASE_URL;
 const href = (h: string) => base.replace(/\/?$/, '') + h;
 ---
-<nav class:list={['primary-nav', `primary-nav-${variant}`]} aria-label={variant === 'drawer' ? 'Main sections' : 'Main'}>
+<nav class:list={['primary-nav', `primary-nav-${variant}`]} aria-label={variant === 'drawer' ? 'Seções principais' : 'Principal'}>
 	<ul>
 		{PRIMARY_NAV.map((item) => (
 			<li><a href={href(item.href)} class:list={[{ 'primary-nav-cta': item.cta }]} aria-current={navCurrent(Astro.url.pathname, base, item.href)}>{item.label}</a></li>

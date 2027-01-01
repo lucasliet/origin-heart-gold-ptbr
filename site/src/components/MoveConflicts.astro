@@ -6,11 +6,11 @@ const stale = m.conflicts.some(c => c.kind === 'stale-description');
 const uncertain = m.conflicts.some(c => c.kind === 'unresolved-behavior');
 const showConflict = (stale && !m.testedNotes.length) || (uncertain && !m.testedNotes.length) || m.id === 55 || m.id === 295;
 ---
-{m.testedNotes.length > 0 && <aside class="tested-move-notes"><strong>How it works in Origin HeartGold</strong>{m.testedNotes.map(n => <><p>{n.playerSummary}{m.id === 340 && " Its in-game description still says two turns."}</p><p class="small">{n.limitation}</p><details class="reference-provenance"><summary>Battle test details</summary><p><Evidence evidence={n.evidence} /> {n.text}</p><p>{n.evidence.source}</p><a href={url(n.href)}>Full test method and scope</a></details></>)}</aside>}
-{showConflict && <aside class="reference-conflict"><strong>{stale ? 'The in-game description may be wrong' : 'Special effect not confirmed'}</strong>
-{m.id === 55 ? <p>The description belongs to <a href={moveUrl(moveById.get(503))}>Scald</a>. Water Gun has {m.power} power, {m.acc} accuracy and {m.pp} PP; its move data lists no burn chance.</p> : m.id === 295 ? <p>The description belongs to <a href={moveUrl(moveById.get(585))}>Moonblast</a>. Luster Purge's move data lists a 30% chance to lower Sp. Def by one stage.</p> : <>
-{stale && <p>The description below does not match this move's current information.</p>}
-{uncertain && !m.testedNotes.length && <p>The description and move information disagree about its special effect. Its behavior in battle is not confirmed.</p>}
+{m.testedNotes.length > 0 && <aside class="tested-move-notes"><strong>Como funciona em Origin HeartGold</strong>{m.testedNotes.map(n => <><p>{n.playerSummary}{m.id === 340 && ' A descrição no jogo ainda diz dois turnos.'}</p><p class="small">{n.limitation}</p><details class="reference-provenance"><summary>Detalhes do teste em batalha</summary><p><Evidence evidence={n.evidence} /> {n.text}</p><p>{n.evidence.source}</p><a href={url(n.href)}>Método e escopo completo do teste</a></details></>)}</aside>}
+{showConflict && <aside class="reference-conflict"><strong>{stale ? 'A descrição no jogo pode estar errada' : 'Efeito especial não confirmado'}</strong>
+{m.id === 55 ? <p>A descrição pertence a <a href={moveUrl(moveById.get(503))}>Scald</a>. Water Gun tem poder {m.power}, precisão {m.acc} e {m.pp} PP; os dados do golpe não listam chance de queimadura.</p> : m.id === 295 ? <p>A descrição pertence a <a href={moveUrl(moveById.get(585))}>Moonblast</a>. Os dados de Luster Purge listam 30% de chance de reduzir a Sp. Def em um estágio.</p> : <>
+{stale && <p>A descrição abaixo não corresponde às informações atuais deste golpe.</p>}
+{uncertain && !m.testedNotes.length && <p>A descrição e os dados do golpe divergem sobre o efeito especial. O comportamento em batalha não foi confirmado.</p>}
 
 </>}
 </aside>}

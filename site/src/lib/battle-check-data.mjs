@@ -38,26 +38,26 @@ export function playOrder({ trainers, areas, guide = [] }) {
     return [area.slug, rank];
   }));
   const rank = slug => rankBySlug.get(slug) ?? 10000;
-  const challengeSections = guide.filter(section => /Gym challenges/.test(section.title));
+  const challengeSections = guide.filter(section => /(?:Gym challenges|Desafios de Ginásio)/.test(section.title));
   const gymChallenges = new Set(challengeSections.flatMap(section => section.entries.flatMap(entry => entry.ids)));
   const maxLevel = t => Math.max(0, ...(t.team ?? []).map(m => m.level ?? 0));
   const byId = new Map(trainers.map(t => [t.id, t]));
   // A leader's Gym challenge level ("Brock — Pewter Gym" → Brock); stronger teams of that leader are rematches.
-  const leaderName = title => title.split(' — ')[0].trim();
+  const leaderName = title => title.split(/\s+[—-]\s+/)[0].trim();
   const challengeLevel = new Map();
   for (const entry of challengeSections.flatMap(section => section.entries)) {
     const levels = entry.ids.map(id => byId.get(id)).filter(Boolean).map(maxLevel);
     if (levels.length) challengeLevel.set(leaderName(entry.title), Math.max(...levels));
   }
   const rematches = new Set();
-  for (const entry of guide.filter(section => /Other Gym Leader battles/.test(section.title)).flatMap(section => section.entries)) {
+  for (const entry of guide.filter(section => /(?:Other Gym Leader battles|Outras batalhas de Líderes de Ginásio)/.test(section.title)).flatMap(section => section.entries)) {
     const level = challengeLevel.get(leaderName(entry.title));
     if (level != null) for (const id of entry.ids) if (byId.get(id) && maxLevel(byId.get(id)) > level) rematches.add(id);
   }
-  const inactive = p => p.conds?.length > 0 && p.conds.every(c => c.startsWith('never '));
-  const partner = p => p.how?.startsWith('your partner');
+  const inactive = p => p.conds?.length > 0 && p.conds.every(c => c.startsWith('never ') || c.startsWith('nunca '));
+  const partner = p => p.how?.startsWith('your partner') || p.how?.startsWith('seu parceiro');
   const live = t => (t.places ?? []).filter(p => !inactive(p) && !partner(p));
-  const postGame = p => p.conds?.length > 0 && p.conds.every(c => /after the final Hall of Fame/.test(c));
+  const postGame = p => p.conds?.length > 0 && p.conds.every(c => /(?:after the final Hall of Fame|após o Hall da Fama final)/.test(c));
 
   // Typical level per place, from teams that battle only there.
   const samples = new Map();
@@ -104,7 +104,7 @@ export function playOrder({ trainers, areas, guide = [] }) {
   });
 }
 
-const LEVEL_STEP = /^Lv (\d+)/;
+const LEVEL_STEP = /^(?:Lv|Nv\.?) (\d+)/;
 
 export function buildBattleData({ trainers, areas, guide = [], species, tms = [] }) {
   const order = playOrder({ trainers, areas, guide }).filter(({ t }) => t.team?.some(m => m.id));
@@ -126,13 +126,13 @@ export function buildBattleData({ trainers, areas, guide = [], species, tms = []
   }
   return {
     v: BATTLE_DATA_VERSION,
-    areaNames: Object.fromEntries(areas.filter(area => used.has(area.slug)).map(area => [area.slug, area.name])),
+    areaNames: Object.fromEntries(areas.filter(area => used.has(area.slug)).map(area => [area.slug, area.name.replace(/^Route (\d+)\b/, 'Rota $1')])),
     mainIds: trainerMainIds(buildTrainerProfiles(trainers).profiles),
     trainers: order.map(({ t, f, area }) => {
       // The battle in the place it is listed under comes first (the picker shows the first place).
-      const live = p => !p.how?.startsWith('your partner') && !(p.conds?.length && p.conds.every(c => c.startsWith('never ')));
+      const live = p => !(p.how?.startsWith('your partner') || p.how?.startsWith('seu parceiro')) && !(p.conds?.length && p.conds.every(c => c.startsWith('never ') || c.startsWith('nunca ')));
       const sorted = [...(t.places ?? [])].sort((a, b) => (b.area === area && live(b) ? 1 : 0) - (a.area === area && live(a) ? 1 : 0) || (live(b) ? 1 : 0) - (live(a) ? 1 : 0));
-      const places = [...new Map(sorted.map(p => [`${p.map}|${p.how}|${p.conds.join('|')}`, [p.map ?? '', p.how ?? '', (p.conds ?? []).join(' or ')]])).values()];
+      const places = [...new Map(sorted.map(p => [`${p.map}|${p.how}|${p.conds.join('|')}`, [p.map ?? '', p.how ?? '', (p.conds ?? []).join(' ou ')]])).values()];
       return [t.id, t.cls ?? '', t.name ?? '', t.double ? 1 : 0, f, area, places,
         t.team.filter(m => m.id).map(m => [m.id, m.level, m.abilityId ?? null, m.itemId ?? null, m.moveIds ?? [], m.nature ?? null,
           m.ivs ?? 0, m.hpIvs ?? m.ivs ?? 0, m.evs ?? null, m.gender ?? null, m.friendship ?? null])];

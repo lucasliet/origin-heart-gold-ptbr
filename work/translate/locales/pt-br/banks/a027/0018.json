@@ -1,0 +1,1312 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 18,
+  "source_bank_sha256": "010b6ddebb6938e36b2e91aabfe3ae9725ebec6d39daf6bbfc50b421f61c46cf",
+  "strings": [
+    {
+      "ref": "a027/0018#0",
+      "source_sha256": "5ac9ffc2e30e8cd67b553f28e28d61a76018be102a3abd140ff6454cbc55b121",
+      "text": "Qual recorde quer ver? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#1",
+      "source_sha256": "be13aafa964652be85a69cbf324f309dfb19cdd81ca5382f31181d2d758c82a3",
+      "text": "INDIVIDUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#2",
+      "source_sha256": "3d2adf00457173fab0dab6b20fcc17f08c49d4ae11b25334147b0252d1d254db",
+      "text": "DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#3",
+      "source_sha256": "a692a02d38ae32134ce41e500d7bb5cdd6bea880942a49db93d0bb702a0f54d6",
+      "text": "MULTI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#4",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#5",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#6",
+      "source_sha256": "cdd7b758af2d3447672e1250f3e380ed43337ac15610147ab9d90052ac67f2b4",
+      "text": "Escolha o Pokémon cujo{NEWLINE}recorde você quer ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#7",
+      "source_sha256": "0d456e60423848881aa4040643956f43524a93fff5af0646a2e4e288182278ab",
+      "text": "{VAR:0100:0} está em um{NEWLINE}desafio agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#8",
+      "source_sha256": "f49423c7fc7144a91dbf2657894a522c6cdf678cb728bd57ffce04be3d414b40",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#9",
+      "source_sha256": "860f64c0e8859b0dfc26e717f56d726e6b950be5d78b59f12bdec65fbf818be1",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#10",
+      "source_sha256": "dcc564340d0d513f75267f59e0eff9df91280f4fd2cfc43ef665e70b446be706",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#11",
+      "source_sha256": "3f02a97fabc7e0303fa936fe4f9be71ee1b86c5f9aaf9c996cc9209cace6be94",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#12",
+      "source_sha256": "daeec56715f9dd0af099f945f6835cb55b5fd99a6e2a4ed6b996b958f4012323",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#13",
+      "source_sha256": "5a5eb8495e7e1ac0c27110b65f43139572793233f4ec2d3452d60c9c4e50498d",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#14",
+      "source_sha256": "f72ae52ce8ee6dbe71ed6d080d641be16f1db840f265ee3dc4a654d54786bbfe",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#15",
+      "source_sha256": "c916ed7c78e4c4def073ffad5544c08fb69e454c7fd61bbfd0affc261990aad3",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#16",
+      "source_sha256": "8fcf513a744912b19b685ecab93e99c4fc7d22e6751a4f39ce60201de5aada77",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#17",
+      "source_sha256": "9de21f408717795fcdbaf4eb2c964f9423eaaaed04d390ca954c1085ac2aed39",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#18",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#19",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#20",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#21",
+      "source_sha256": "2cb0023f5478a2dd4e43e2942a77e64953c9ca240c9465f5fa1c6779307bb5cb",
+      "text": "Torre de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#22",
+      "source_sha256": "360fb375f8bfbbe995d25ddf5c2e93f1e5c39342e85b8afe8a384a6fc8c2c8c9",
+      "text": "Fábrica de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#23",
+      "source_sha256": "587cac2bfb250b4cc60dcaf8e9aa3ff09cb356ff9ce3857799cb618f81314999",
+      "text": "Castelo de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#24",
+      "source_sha256": "ba0898df12ff02a09be935b3cc57bb7abb389a1d09cc698eaa01710aaecdb300",
+      "text": "Palco de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#25",
+      "source_sha256": "8fb8f5874018742dcc32babe6000c8cf118c281bd4296e42df51a4c43820db1f",
+      "text": "Roleta de Batalha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#26",
+      "source_sha256": "d39b72c38051ff8b621833ad80ec945ac0abe1258cf13a9e46897b04fbbfec79",
+      "text": "Recorde Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#27",
+      "source_sha256": "233973ffd0855c2694e7eb3d02c94277dc168d439e99cf95cb2b7b48a8e40436",
+      "text": "Recorde em Dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#28",
+      "source_sha256": "875cdcacc439c357aa86e52bc166426f60f9f366f7660c596a6dab3605219626",
+      "text": "Recorde Multi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#29",
+      "source_sha256": "f664edd9036b794e12914afdc60c717e2f3952dd4cd65cf8a498d8f52d77c9ab",
+      "text": "ANT.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#30",
+      "source_sha256": "43584f37c1f4932ff09f95daf231e5d3caa45e6e05dfa751f6b0b33a01c830c5",
+      "text": "ATUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#31",
+      "source_sha256": "e1533411ec7f910b109b649af98f6b856ba96e737ee0d9065e6e9cdea5049d1f",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#32",
+      "source_sha256": "fa0f8ce0161d3224811aad7af514cce2d969c89c974e97a014618bd5653d5b7e",
+      "text": "Sequência",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#33",
+      "source_sha256": "e1533411ec7f910b109b649af98f6b856ba96e737ee0d9065e6e9cdea5049d1f",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#34",
+      "source_sha256": "172fb7e67b9b09dd2a61ca0d8319ec9324fe206dedea52030769b709c0e6f6b5",
+      "text": "vezes",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#35",
+      "source_sha256": "fa0f8ce0161d3224811aad7af514cce2d969c89c974e97a014618bd5653d5b7e",
+      "text": "Sequência",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#36",
+      "source_sha256": "e1533411ec7f910b109b649af98f6b856ba96e737ee0d9065e6e9cdea5049d1f",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#37",
+      "source_sha256": "bda8225e34b7ef91d3a6c7aff8184d6994700a4f0192be91d8adafd813305c03",
+      "text": "CP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#38",
+      "source_sha256": "461ec705ada323967be7aa727a66e422bf47401b18e81e0bff2fceb6da49e0a2",
+      "text": "Vencidos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#39",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "Voltar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#40",
+      "source_sha256": "434b9ac3c7ead4e9d26ef42b0a625914bfd27cb979459069373fd273252c2e8f",
+      "text": "{VAR:0132:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "copy"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#41",
+      "source_sha256": "38630d5c12e1700059a941e0e743f5d4b2af63c66f379ec73103d9c0ae02297d",
+      "text": "/",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#42",
+      "source_sha256": "689aa1f7d2880d48280b520beee0f8c3e16eee3c0d2fadf8b11608ebec866b4a",
+      "text": "Ver Recordes{NEWLINE}Escolha um Pokémon. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#43",
+      "source_sha256": "041e0910b5cc4e44cbbf55e8c3787537158c4e10526297a26f8dece1cf21dd5a",
+      "text": "MELHOR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#44",
+      "source_sha256": "66fb1a6614566329c8f18c16a39543b677e8b464a154537829261762e313419a",
+      "text": "Multi com Treinador",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#45",
+      "source_sha256": "cd06fb0db9be701cd43421759e6827b54bf9365488b6a49886029b74cae6b412",
+      "text": "Multi com amigo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#46",
+      "source_sha256": "693663cf3b1d23da68596b702e465f7025f4d59bee9518fe1a89ce38495cad86",
+      "text": "Nível 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "glossary"
+      ]
+    },
+    {
+      "ref": "a027/0018#47",
+      "source_sha256": "9ee3c076a148a2972a7f42fc1f4a0506235540f11cc71dc4fa9ecd31297499cf",
+      "text": "Nível Livre",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#48",
+      "source_sha256": "bf7722fc30308420a270e4e6860bb3527dd9aa4a086064401ebca3a3fa34febe",
+      "text": "Aluguel/Troca",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#49",
+      "source_sha256": "63649c643ad4879157e8845a6ed1cb3b53ea1f183d8572fc6f0063d89800e3b4",
+      "text": "Pontos de Castelo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#50",
+      "source_sha256": "2eea7431eb192ec45b81e6c50f6b533a7c870b3d85333dd1437238dd1b7b97e5",
+      "text": "Vitórias seg.: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#51",
+      "source_sha256": "75815622cd732a651c7816c61a677f98916bf5f6d23680dd9a93d2abc9383e80",
+      "text": "Recorde de {VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#52",
+      "source_sha256": "a718f811827038ce7aab64f4e5d1b779d0e16332cb718f394463fcb1c1063601",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#53",
+      "source_sha256": "bcc191008c0be65df083cf9955a03d860cb6d69b61564336d7144c5c8c163ad3",
+      "text": "{VAR:0135:0} CP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#54",
+      "source_sha256": "2eea7431eb192ec45b81e6c50f6b533a7c870b3d85333dd1437238dd1b7b97e5",
+      "text": "Vitórias seg.: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#55",
+      "source_sha256": "90b6d556c4fc6ceaff42e88b16107c21c892c2cac5a6a9bc128a2cc375fc1115",
+      "text": "Jogos vencidos: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#56",
+      "source_sha256": "f49423c7fc7144a91dbf2657894a522c6cdf678cb728bd57ffce04be3d414b40",
+      "text": "A",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#57",
+      "source_sha256": "410fe1c0eea1ca99ffb50bf087853cf197f32b063d9b7ccd029323e4ab27b918",
+      "text": "B",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#58",
+      "source_sha256": "62fcdf6a847e7083267649148cb44a72249be4f249607e5381fa020108fafa3f",
+      "text": "C",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#59",
+      "source_sha256": "296ce152de092ca32b2b146787b8da0450f373d9b9629e5c9ccbf9010d26858a",
+      "text": "D",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#60",
+      "source_sha256": "19e6e37a2fdbab5ad418d4f726d6dc61458e4dd67ac5a51a4675554c0ccc272d",
+      "text": "E",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#61",
+      "source_sha256": "860f64c0e8859b0dfc26e717f56d726e6b950be5d78b59f12bdec65fbf818be1",
+      "text": "F",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#62",
+      "source_sha256": "b34b58bcd32af23fdc12aa6be91446c8fb02af6bceab80d6557144bc33c3f177",
+      "text": "G",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#63",
+      "source_sha256": "561eed1f508e742f01abe5f8ff985fb839b56577ab413f6ce9badbc103b4ae4f",
+      "text": "H",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#64",
+      "source_sha256": "02293f9797a521a304361803eaf5bf90b79fada495fe35af70edba1874a3d8bd",
+      "text": "I",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#65",
+      "source_sha256": "03a20a68499221ca2caf2d0ee7bc798db29fe5a8c6a2c874ff68872a70f83948",
+      "text": "J",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#66",
+      "source_sha256": "dcc564340d0d513f75267f59e0eff9df91280f4fd2cfc43ef665e70b446be706",
+      "text": "K",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#67",
+      "source_sha256": "f3666aa0d13b6c6a13c4073d1ad57572d6c45fc68832ea6b131dc5999531db0a",
+      "text": "L",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#68",
+      "source_sha256": "56f2b721baad46f8a3a9d4cbbcd0c62c5e3bc50fdec67310602ee6798baf86cd",
+      "text": "M",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#69",
+      "source_sha256": "c466ba88b1e978068755a9fd757490308210d4368cbe60a5ea9f4b77e2b27089",
+      "text": "N",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#70",
+      "source_sha256": "930142342b78962172a0f3820a70bc931d1a8199aebfdb77aa2b73c07c95e6fa",
+      "text": "O",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#71",
+      "source_sha256": "3f02a97fabc7e0303fa936fe4f9be71ee1b86c5f9aaf9c996cc9209cace6be94",
+      "text": "P",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#72",
+      "source_sha256": "2fa92c53b879e4d88d023dc3b37753ea383535e427f2a5dce10fce41bb69b3af",
+      "text": "Q",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#73",
+      "source_sha256": "3d21cd4a05abb31b3516dd3cfbb34ee526be05ed2184a4a71c96602b7626c636",
+      "text": "R",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#74",
+      "source_sha256": "a6ab7daf528e40f62ed51e5525e2eda11af0ea0230e7e585e497ae2f9d0b37d1",
+      "text": "S",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#75",
+      "source_sha256": "b26a2d796c27bc7ba97571cc02a62b7fab4c04c6c85c1d331e38d9f338a851d8",
+      "text": "T",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#76",
+      "source_sha256": "daeec56715f9dd0af099f945f6835cb55b5fd99a6e2a4ed6b996b958f4012323",
+      "text": "U",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#77",
+      "source_sha256": "944d02bc7499b38acb46edb0880efea8b73b94cfae96c748993e9a94e70544a1",
+      "text": "V",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#78",
+      "source_sha256": "57572a446c1d6fe7d387967eef407ff4c298410862b824b57046cead56dbc667",
+      "text": "W",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#79",
+      "source_sha256": "46a30d65ac6eda2ce40f383b19518599cadfe7c3b12dc79c3259f171a15256d8",
+      "text": "X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#80",
+      "source_sha256": "aa59218a318ee3ffd4436a581c4ee0d1eed2d5d1b77051c6bc5f846d4b614645",
+      "text": "Y",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#81",
+      "source_sha256": "5a5eb8495e7e1ac0c27110b65f43139572793233f4ec2d3452d60c9c4e50498d",
+      "text": "Z",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0018#82",
+      "source_sha256": "167cf0fe1ebe89ed3db8a8d9a8ac5fe552d08f83bafe020825edd922b0cdcad3",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#83",
+      "source_sha256": "9df8cbce8468e7905842167a319c4795aee342b995cff4cbdf63921d32cb9231",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#84",
+      "source_sha256": "959b5fb556dc3ca72066fa25c3ee1a00bd702f7310da0f6acde8090282cbbc1b",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#85",
+      "source_sha256": "58de2f238b974b80165caca3f85cd66f61475245d62f41b355719bd1f0691de6",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#86",
+      "source_sha256": "f72ae52ce8ee6dbe71ed6d080d641be16f1db840f265ee3dc4a654d54786bbfe",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#87",
+      "source_sha256": "41b6e06173acab721ac092f2bea78c9e79c4cd634e87ab2e166aebd4680de495",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#88",
+      "source_sha256": "f0717b7e4463a13b2a5ac1ac91d58e754922cb65c359bb99f401f953ee2291c0",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#89",
+      "source_sha256": "3a16c07c11a4d410a10ca04074af32b89ea510db42e2ac7b9dbaec4bb599406f",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#90",
+      "source_sha256": "d688b8063217484d24d9303357ccc6c49ea92688ac42f3e0ef8d24505f2cf0ed",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#91",
+      "source_sha256": "c916ed7c78e4c4def073ffad5544c08fb69e454c7fd61bbfd0affc261990aad3",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#92",
+      "source_sha256": "310b2a07f46e00fefbeff1265c8cf4fba61007573ee9f8e2f190ffbba6588b23",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#93",
+      "source_sha256": "b9dead0b43355e2415a7e5427cea7ce857c0074c309eab3d7ba0885e173d866d",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#94",
+      "source_sha256": "8fcf513a744912b19b685ecab93e99c4fc7d22e6751a4f39ce60201de5aada77",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#95",
+      "source_sha256": "14b9c3492157eccbcf1b29b7377a7338ba6eae10fe8ebf11c8508cc89aedc1fd",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#96",
+      "source_sha256": "74322165253f3b17c4d9be8ef0b52a5e317bed43203a443e506971f7f7d89a5f",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#97",
+      "source_sha256": "7ca522a92e77cc2f50744f4e5d1415d1ed31de930c5d4de5d2932d4ce426e2cb",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#98",
+      "source_sha256": "413fcd407e2aa8e30ffb35323a07e9fcf718188dd4d4c06db4d76bea3a65c6ff",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#99",
+      "source_sha256": "9de21f408717795fcdbaf4eb2c964f9423eaaaed04d390ca954c1085ac2aed39",
+      "text": "",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty"
+      ]
+    },
+    {
+      "ref": "a027/0018#100",
+      "source_sha256": "1e1acf2ad9d955e41c3b62bc863c793bc86c8a00b21aa6cb5f2e4770caf0e07b",
+      "text": " ",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      },
+      "qa_ignore": [
+        "empty",
+        "whitespace"
+      ]
+    }
+  ]
+}

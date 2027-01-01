@@ -1,78 +1,78 @@
 id = "ch04-underground-path"
 order = 4
-title = "Chapter 4: Past the Cascade Badge"
-summary = "Mt. Moon Square revisited, Route 9 and 10, the Route 5 shelter and the Underground Path to Vermilion."
+title = "Capítulo 4: Depois da Insígnia da Cascata"
+summary = "Mt. Moon Square revisitada, Rotas 9 e 10, o abrigo da Rota 5 e o Caminho Subterrâneo até Vermilion."
 kind = "story"
-hidden_items = ["Mt. Moon Square", "Mt. Moon Square (Clefairy dance night)", "Route 10", "Route 5 Underground Path"]
+hidden_items = ["Mt. Moon Square", "Mt. Moon Square (noite da dança de Clefairy)", "Rota 10", "Rota 5 (Caminho Subterrâneo)"]
 intro = """
-With the Cascade Badge you can use Cut and the Route 5 raid is armed. Saffron City is on lockdown, so the only way on to Vermilion City is the **Underground Path** under Route 5 and Route 6.
+Com a Insígnia da Cascata você pode usar Cut e o ataque à Rota 5 está armado. Saffron City está fechada, então o único caminho para Vermilion City é o **Caminho Subterrâneo** sob a Rota 5 e a Rota 6.
 
-**Main quest in this chapter:** go down the Underground Path (it needs the Cascade Badge) and come out on Route 6, the road to Vermilion City.
+**Missão principal neste capítulo:** desça pelo Caminho Subterrâneo (exige a Insígnia da Cascata) e saia na Rota 6, a estrada para Vermilion City.
 
-Do the Route 5 shelter raid before you go down: the raid is a one-time chance (it is also on a story deadline) and the Route 11 Swablu quest in Vermilion depends on it.
+Faça o ataque ao abrigo da Rota 5 antes de descer: o ataque é uma chance única (também tem prazo na história) e a missão do Swablu da Rota 11 em Vermilion depende dele.
 """
 
 [[steps]]
 id = "s01"
 main = false
 text = """
-**Mt. Moon Square again.** The Square's visitors are back and Asher's gang blocks the spring (the shop stops selling Fresh Water meanwhile). Beat Asher and collect thank-you gifts: Destiny Knot, Everstone, and a Soothe Bell from the couple by the shop.
+**Mt. Moon Square novamente.** Os visitantes da praça voltaram e a gangue do Asher bloqueia a fonte (a loja para de vender Fresh Water enquanto isso). Derrote Asher e pegue os presentes de agradecimento: Destiny Knot, Everstone e uma Soothe Bell do casal perto da loja.
 """
 unlocks = ["q-0031"]
-evidence = "guide/02-pewter-to-vermilion.md q-0031; script files 9, 6, 758 @3895/@3899 (the Cascade Badge scene clears flags 1387 and 1994)"
+evidence = "guide/02-pewter-to-vermilion.md q-0031; script files 9, 6, 758 @3895/@3899 (a cena da Insígnia da Cascata limpa flags 1387 e 1994)"
 
 [[steps]]
 id = "s02"
 main = false
 text = """
-**East of Cerulean: Routes 9 and 10.** Route 9 has the Squirtle Squad trap (Pikachu starters), a girl deciding whether to release her Butterfree and a man with a Paras who wants a Repel. The Pokémon Center at the north end of Route 10 has Cynthia, who offers one battle between the Cape festival and the day you beat Archie on the S.S. Anne. The tunnel door beside it (Rock Tunnel) is guarded for now.
+**A leste de Cerulean: Rotas 9 e 10.** A Rota 9 tem a armadilha do Esquadrão Squirtle (iniciais de Pikachu), uma garota decidindo se solta seu Butterfree e um homem com um Paras que quer um Repel. O Centro Pokémon na ponta norte da Rota 10 tem Cynthia, que oferece uma batalha entre o festival do Cabo e o dia em que você derrota Archie no S.S. Anne. A porta do túnel ao lado dele (Rock Tunnel) está guardada por enquanto.
 """
 unlocks = ["q-0056", "q-0057", "q-0058", "q-0066"]
-evidence = "script files 190 (Route 9: scripts 4/5 Squirtle, 13/19 Butterfree girl), 192 (Route 10 Pokémon Center, Cynthia hide flag 1102 cleared at the festival 216 @11989, set again at the Archie fight 157 @1492). UNVERIFIED: the earliest moment Route 9 can be entered. The collision grid shows the corridor east of Cerulean ends in one-way ledges; walking it was not completed in the emulator. Placed here, after the festival, because Cynthia only stands in the Route 10 Pokémon Center from then on."
+evidence = "script files 190 (Rota 9: scripts 4/5 Squirtle, 13/19 garota do Butterfree), 192 (Centro Pokémon da Rota 10, flag de ocultação da Cynthia 1102 limpa no festival 216 @11989, ativada novamente na luta de Archie 157 @1492). NÃO VERIFICADO: o momento mais cedo em que a Rota 9 pode ser acessada. A grade de colisão mostra que o corredor a leste de Cerulean termina em degraus de mão única; percorrê-lo não foi concluído no emulador. Posicionado aqui, após o festival, porque Cynthia só fica no Centro Pokémon da Rota 10 a partir de então."
 
 [[steps]]
 id = "s03"
 main = false
 text = """
-**Route 5.** Walk south down the middle of the path to the Pokémon shelter: a Team Rocket grunt is stealing the shelter girl's Pokémon. **Step in and help** (the Pokémon at risk is Bulbasaur for Pikachu starters, Growlithe for everyone else). Refusing loses it for good. Winning gets you the Pokémon, a Cleanse Tag from the grandfather and the Magical Leaf tutor. Her Swablu escapes to Route 11.
+**Rota 5.** Caminhe para o sul pelo meio do caminho até o abrigo Pokémon: um recruta da Equipe Rocket está roubando o Pokémon da garota do abrigo. **Intervenha e ajude** (o Pokémon em perigo é Bulbasaur para iniciais de Pikachu, Growlithe para todos os outros). Recusar o perde para sempre. Vencer dá a você o Pokémon, uma Cleanse Tag do avô e o tutor de Magical Leaf. O Swablu dela foge para a Rota 11.
 """
 unlocks = ["q-0033"]
-evidence = "script files 179 (script 3 trigger x1297-1302 z160, var 0x409E = 0; the Cascade Badge scene resets it), 183 (shelter house); file 17 @12165 closes an unfinished raid at the Sabrina laugh."
+evidence = "script files 179 (script 3 gatilho x1297-1302 z160, var 0x409E = 0; a cena da Insígnia da Cascata o reinicia), 183 (casa do abrigo); file 17 @12165 encerra um ataque inacabado na risada da Sabrina."
 
 [[steps]]
 id = "s04"
 main = true
 text = """
-**Saffron's gates and the Underground Path.** The guards at the gatehouse refuse to let you into Saffron City ("lockdown"). Take the Underground Path from the Route 5 gatehouse instead. In the middle, a street fighting event runs: Blue's win streak, four challengers and then Green (Red for a girl). You don't have to win the last fight. Afterwards the MC hides on Route 6 and hands over your "prize money" (Fast Ball and Love Ball). **The Underground Path doorways close again when you rescue Prof. Hale in Rock Tunnel.**
+**Portões de Saffron e o Caminho Subterrâneo.** Os guardas na guarita recusam sua entrada em Saffron City ("bloqueio"). Pegue o Caminho Subterrâneo pela guarita da Rota 5 em vez disso. No meio dele acontece um evento de lutas de rua: a sequência de vitórias do Blue, quatro desafiantes e depois Green (Red para meninas). Você não precisa vencer a última luta. Depois o MC se esconde na Rota 6 e entrega seu "prêmio em dinheiro" (Fast Ball e Love Ball). **As portas do Caminho Subterrâneo fecham novamente quando você resgata o Prof. Hale no Rock Tunnel.**
 """
 unlocks = ["q-0034"]
-evidence = "script files 182 (Route 5 gatehouse script 2 triggers while var 0x409F = 0: 'Saffron City's gates are under lockdown'), 185, 187 (Route 6/7 gates); 181 (script 3 and the battle script check CheckBadge 1 = Cascade; script 8 L2293/L2389); 184 (MC, flag 1866). Doorway blockers: flag 1226 (set at the roadblock end 9 @5598, cleared by the Rock Tunnel rescue 129 @1141)."
+evidence = "script files 182 (guarita da Rota 5 script 2 dispara enquanto var 0x409F = 0: 'Os portões de Saffron City estão sob bloqueio'), 185, 187 (portões das Rotas 6/7); 181 (script 3 e o script de batalha verificam CheckBadge 1 = Cascata; script 8 L2293/L2389); 184 (MC, flag 1866). Bloqueadores de porta: flag 1226 (ativada no fim do bloqueio 9 @5598, limpa pelo resgate no Rock Tunnel 129 @1141)."
 
 [[quests]]
 id = "q-0031"
 needs = ["q-0029"]
-available_note = "Opens with the Cascade Badge. The Fresh Water shop is closed while Asher's gang holds the spring."
+available_note = "Abre com a Insígnia da Cascata. A loja de Fresh Water fecha enquanto a gangue do Asher ocupa a fonte."
 
 [[quests]]
 id = "q-0056"
 missable = true
-available_note = "Pikachu starters only. Closes when Sabrina laughs in Pokémon Tower (the start of the Saffron takeover)."
+available_note = "Apenas iniciais de Pikachu. Fecha quando Sabrina ri na Torre Pokémon (o início da ocupação de Saffron)."
 
 [[quests]]
 id = "q-0057"
 
 [[quests]]
 id = "q-0058"
-available_note = "Not for Pikachu starters."
+available_note = "Não para iniciais de Pikachu."
 
 [[quests]]
 id = "q-0066"
-available_note = "Cynthia's Route 10 battle is only here until you beat Archie on the S.S. Anne (Chapter 6). The Route 9 and Route 11 strong Trainers (Veteran Dawn, Ace Trainer Marisa) need the Marsh Badge, much later."
+available_note = "A batalha da Cynthia na Rota 10 só fica aqui até você derrotar Archie no S.S. Anne (Capítulo 6). As Treinadoras fortes da Rota 9 e Rota 11 (Veterana Dawn, Treinadora Ás Marisa) exigem a Insígnia do Pântano, bem mais tarde."
 
 [[quests]]
 id = "q-0033"
 missable = true
-available_note = "Closes when Sabrina laughs in Pokémon Tower. Choosing No loses the Pokémon, the Cleanse Tag, the Magical Leaf tutor and the Route 11 Swablu reward."
+available_note = "Fecha quando Sabrina ri na Torre Pokémon. Escolher Não perde o Pokémon, a Cleanse Tag, o tutor de Magical Leaf e a recompensa do Swablu na Rota 11."
 
 [[quests]]
 id = "q-0034"

@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 207,
+  "source_bank_sha256": "a9e1b3824104307fbbfc3fd197cc96435fedff9cf537f3e7fd2dd39006466c16",
+  "strings": [
+    {
+      "ref": "a027/0207#0",
+      "source_sha256": "c0f1b4c102f08adc98867f483991319f95aeb8ec1931b7e594d0819416ae0876",
+      "text": "Bom dia, {VAR:0103:0}!{SCROLL}Tenho um presente para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#1",
+      "source_sha256": "e8ef1ebf81ac514f064c336049c9760afa9032ad755c7d0b3c82528563fcc82e",
+      "text": "Boa tarde, {VAR:0103:0}!{SCROLL}Tenho um presente para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#2",
+      "source_sha256": "ace63dd6e80ebbee365bb0a449dda0a405aae4b728ada23407599e1f37c3e929",
+      "text": "Boa noite, {VAR:0103:0}!{SCROLL}Tenho um presente para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#3",
+      "source_sha256": "61d40dadb75e58079c535f005a8c40cc0ecb79088d9accbc438d4084f9f0a3a5",
+      "text": "Não tenho mais presentes para você.{SCROLL}Volte sempre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#4",
+      "source_sha256": "db0e1d67283e08e13b2108041f6f9c9fc9256cbdb082f4d84de1bad05db9cbca",
+      "text": "A sua equipe já está cheia, então não{NEWLINE}posso entregar isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#5",
+      "source_sha256": "eaf485b9a3b81001c874d735bb474607f21341ed21bc60b4733d99239a369095",
+      "text": "Você não pode carregar mais{NEWLINE}{VAR:0108:0}, então não posso{CLEAR}entregar isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#6",
+      "source_sha256": "6f4b17074812d25d0ccb8828d171ba39ef8ad8c5ec300e6b82628d0d6b525ce5",
+      "text": "A sua Mochila está cheia, então não{NEWLINE}posso entregar isto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#7",
+      "source_sha256": "1fb97ee466da188eb1949bf7b9b639510dbcc37590274419b75daf6cae852e70",
+      "text": "{VAR:0103:0} recebeu: {VAR:FF00:1}{VAR:0100:1}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#8",
+      "source_sha256": "064179c4b70e103342c522cc4e723c5780f7926c95b2ce682d536f3d3e37a1ad",
+      "text": "{VAR:0103:0} recebeu um {VAR:FF00:1}Ovo de Pokémon{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#9",
+      "source_sha256": "a733c8fdd2098905ef00ca0132a34717d9005fdec48a8bdb6e850088133ff400",
+      "text": "{VAR:0103:0} recebeu: {VAR:FF00:1}{VAR:0108:1}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#10",
+      "source_sha256": "e8450530ad22c1293ed6ac28896fcfb57167561ec0930a9433a001b4264b5cfd",
+      "text": "{VAR:0103:0} recebeu as{NEWLINE}{VAR:FF00:1}Regras {VAR:011A:1}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#11",
+      "source_sha256": "559f6e58f0b0efc376fe8d72d42e6aeb166935fb69111c6ade913912e95c751b",
+      "text": "{VAR:0103:0} recebeu: {VAR:FF00:1}{VAR:010A:1}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#12",
+      "source_sha256": "c8c9ef9a04a2b05f27c444494837c167d614ce14239f47000bbb05b631fb72ba",
+      "text": "{VAR:0103:0} recebeu: {VAR:FF00:1}{VAR:011F:1}{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#13",
+      "source_sha256": "45da5506d1b492433b008e8b60919fb988ec3a7b2a242173e6cd6b271bb1d97c",
+      "text": "{VAR:0103:0} recebeu o {VAR:FF00:1}Ovo de Manaphy{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#14",
+      "source_sha256": "8062054442d9833af21cf5c8f48924840be792ba1934ab3ec65f957cc1e5f806",
+      "text": "{VAR:0103:0} recebeu um {VAR:FF00:1}Cartão de Sócio{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#15",
+      "source_sha256": "28fa48d37b4d1adb2bb799a3a446274fd9d5ea4b68e254004deb24aec91366e3",
+      "text": "{VAR:0103:0} recebeu a {VAR:FF00:1}Carta do Carvalho{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#16",
+      "source_sha256": "78099c5898114d614f0923f9931510b256092e5d90b5575dfb94f849e632f835",
+      "text": "{VAR:0103:0} recebeu uma {VAR:FF00:1}Flauta Celeste{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#17",
+      "source_sha256": "22711a1670a9100779a79a3bf6b3f74b493fbdff1d137aa75b7b52d7b31896b3",
+      "text": "{VAR:0103:0} recebeu uma {VAR:FF00:1}Chave Secreta{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#18",
+      "source_sha256": "9b1e58079fd373f591f295ad4f08476d68c602eabaf591329a0e6c8f3b1e235a",
+      "text": "{VAR:0103:0} recebeu uma {VAR:FF00:1}Foto{NEWLINE}de Recordação{VAR:FF00:0}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#19",
+      "source_sha256": "7c665a945a2f16a35b4a0830fae6e3deb74cd2ab2803f32b5faca458ce7fec43",
+      "text": "{VAR:0103:0} recebeu um {VAR:FF00:1}Mapa de{NEWLINE}Rota{VAR:FF00:0}, {VAR:0104:1}!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#20",
+      "source_sha256": "383a9019d07acaefeef9c6a2ca9770421398fc422799f810ef9fc2ceca4a851e",
+      "text": "Esperamos a sua próxima visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#21",
+      "source_sha256": "25892b0264fcfa1326b5d2b222fc91e71ad83905b70cfde763d237345ce25924",
+      "text": "{VAR:0103:0} recebeu o aplicativo{NEWLINE}{VAR:FF00:1}{VAR:0118:1}{VAR:FF00:0} para o Pokétch!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#22",
+      "source_sha256": "78182c3b737e19fd5aa96f6fb3ca954d558ddc630edcf521aab49ddd2a320554",
+      "text": "...Epa. {VAR:0103:0}, você ainda não tem{NEWLINE}um Pokétch.{SCROLL}Sem ele, não posso entregar{NEWLINE}este aplicativo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#23",
+      "source_sha256": "11769a2d91b125846a623de33bc663b5988daa359e78c088c5daf0917bdc1580",
+      "text": "Você recebeu: {VAR:FF00:1}{VAR:0127:1}{VAR:FF00:0}!{SCROLL}{VAR:0103:0} prendeu {VAR:0127:1}{NEWLINE}em {VAR:0101:2}.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#24",
+      "source_sha256": "4cfdd5892658c4f4b376dc7241b15b1b91ce5e9c6216b801c0f08db28280e5be",
+      "text": "Ah, não, {VAR:0103:0}! O seu Álbum de Fotos{NEWLINE}está cheio.{SCROLL}Pode voltar depois de abrir espaço{NEWLINE}no Álbum?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#25",
+      "source_sha256": "4cfdd5892658c4f4b376dc7241b15b1b91ce5e9c6216b801c0f08db28280e5be",
+      "text": "Ah, não, {VAR:0103:0}! O seu Álbum de Fotos{NEWLINE}está cheio.{SCROLL}Pode voltar depois de abrir espaço{NEWLINE}no Álbum?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#26",
+      "source_sha256": "4eb34860101390ff65160e2f096e27ea5b3f3aa1fdfcd5353acdf28e616196c0",
+      "text": "Ah, não, {VAR:0103:0}! Você já tem{SCROLL}este Mapa de Rota, {VAR:0104:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#27",
+      "source_sha256": "ca0f4b50f31429ae8cbec7eb74b55ea4995ac4711a78a87f7eee80266d0ea6bc",
+      "text": "Bom dia. É {VAR:0103:0}, não é?{SCROLL}Tenho um pacote da sua mãe para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#28",
+      "source_sha256": "ff2ba14db9b0fb13b0678408454a90d687e6c3822dcae4ddc23c139302c7fd99",
+      "text": "Boa tarde. É {VAR:0103:0}, não é?{SCROLL}Tenho um pacote da sua mãe para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#29",
+      "source_sha256": "a2092613ffac46838e5f2fdb30836f8eea2d89b7247746170e33bdf9a9db4ea1",
+      "text": "Boa noite. É {VAR:0103:0}, não é?{SCROLL}Tenho um pacote da sua mãe para você.{NEWLINE}Aqui está!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#30",
+      "source_sha256": "95ca9c499043bb8aea1290021ea9241dca9aa909c5098fc9bbb64e31b5f1bf6a",
+      "text": "Não tenho mais pacotes para você.{SCROLL}Será um prazer atender você de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0207#31",
+      "source_sha256": "c57517788d59800b009ba35a8c68df9407ba68b107a14fb49eaf48085f5709a6",
+      "text": "Esta versão não pode{NEWLINE}receber presentes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

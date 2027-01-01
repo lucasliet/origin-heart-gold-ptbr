@@ -59,10 +59,10 @@ function socialCard() {
 	const x = 96;
 	const origin = textPath(extraBold, 'Origin ', x, 446, 104, -0.03);
 	const heartgold = textPath(extraBold, 'HeartGold', x + origin.width, 446, 104, -0.03);
-	const sub = textPath(semiBold, 'English translation · Patch & Guide', x, 522, 46, -0.01);
-	const url = textPath(medium, 'originheartgold.github.io', x, 580, 28, 0);
+	const sub = textPath(semiBold, 'Tradução PT-BR · Patch e Guia', x, 522, 46, -0.01);
+	const url = textPath(medium, 'lucasliet.github.io/origin-heart-gold-ptbr', x, 580, 28, 0);
 	return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-<!-- Social card (og:image): "Origin HeartGold — English translation · Patch & Guide". Text set in Inter (OFL 1.1), outlined.
+<!-- Social card (og:image): "Origin HeartGold — Tradução PT-BR · Patch e Guia". Text set in Inter (OFL 1.1), outlined.
      Plain typography in the site's colours, no game or Pokémon art. Made by site/brand/make-brand-images.mjs. -->
 <rect width="${W}" height="${H}" fill="${NAVY}"/>
 <rect x="0" y="0" width="${W}" height="10" fill="${GOLD}"/>

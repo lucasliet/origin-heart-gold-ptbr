@@ -10,27 +10,27 @@
 ---
 <div class="janine not-content">
 	<form class="janine-form" hidden onsubmit="return false">
-		<p class="janine-title">Find the disguised Janine in your game</p>
+		<p class="janine-title">Descubra a Janine disfarçada no seu jogo</p>
 		<div class="janine-inputs">
-			<label><span>Playing as</span><select class="janine-gender"></select></label>
-			<label><span>Starter</span><select class="janine-starter"></select></label>
+			<label><span>Jogando como</span><select class="janine-gender"></select></label>
+			<label><span>Inicial</span><select class="janine-starter"></select></label>
 			<label><span>Route 11</span><select class="janine-route"></select></label>
-			<label><span>The S.S. Anne</span>
+			<label><span>O S.S. Anne</span>
 				<select class="janine-ship">
-					<option value="afloat">Stayed afloat (bomb defused)</option>
-					<option value="sank">Sank</option>
+					<option value="afloat">Permaneceu à tona (bomba desarmada)</option>
+					<option value="sank">Afundou</option>
 				</select>
 			</label>
 		</div>
 		<p class="janine-links"></p>
 		<p class="sr-only janine-status" role="status" aria-live="polite" aria-atomic="true"></p>
 		<div class="janine-out">
-			<p class="janine-label">Talk to</p>
+			<p class="janine-label">Fale com</p>
 			<p class="janine-who"></p>
 			<p class="janine-where"></p>
 			<p class="janine-next">
-				Beat Janine on 2F first, or nobody on 3F reveals anything. Then talk to this Trainer and win the battle: Janine reveals
-				herself and gives you the real password, <strong>570819</strong>. The matching cell is marked in the table above.
+				Derrote Janine no 2F primeiro, ou ninguém no 3F revelará nada. Depois fale com esse Treinador e vença a batalha: Janine revela
+				seu disfarce e entrega a senha verdadeira, <strong>570819</strong>. A célula correspondente fica destacada na tabela acima.
 			</p>
 		</div>
 	</form>
@@ -79,11 +79,11 @@
 
 	// Read the guide's table; null when it doesn't have the expected shape.
 	function readTable(section: Element) {
-		const table = [...section.querySelectorAll('table')].find((t) => /Route 11/.test(text(t.querySelector('thead'))));
+		const table = [...section.querySelectorAll('table')].find((t) => /Route 11|Rota 11/.test(text(t.querySelector('thead'))));
 		if (!table) return null;
 		const head = [...table.querySelectorAll('thead th')].map(text);
-		if (head.length !== 5 || head[0] !== 'You' || head[1] !== 'Starter') return null;
-		const routes = head.slice(2).map((h) => h.replace(/^Route 11:\s*/, ''));
+		if (head.length !== 5 || !['You', 'Você'].includes(head[0]) || !['Starter', 'Inicial'].includes(head[1])) return null;
+		const routes = head.slice(2).map((h) => h.replace(/^(?:Route 11|Rota 11):\s*/, ''));
 		const notes = new Map<string, string>();
 		for (const p of section.querySelectorAll('p')) {
 			const t = text(p);
@@ -96,12 +96,13 @@
 			const cells: Cell[] = [];
 			for (const td of tds.slice(2)) {
 				const t = text(td);
-				let m = t.match(/^(.+?) \((.+?) if the S\.S\. Anne sank\)$/);
+				let m = t.match(/^(.+?) \((.+?) (?:if the S\.S\. Anne sank|se o S\.S\. Anne afundou)\)$/);
 				let cell: Cell | null = null;
 				if (m) cell = { td, afloat: [m[1]], sank: [m[2]] };
 				else if ((m = t.match(new RegExp(`^(.+?)([${SUP}])$`)))) {
-					const n = (notes.get(m[2]) || '').match(/^If the S\.S\. Anne sank\b.*?, (.+?) also works\.?$/);
-					if (n) cell = { td, afloat: [m[1]], sank: [m[1], n[1]] };
+					const n = (notes.get(m[2]) || '').match(/^(?:If the S\.S\. Anne sank\b.*?, (.+?) also works|Se o S\.S\. Anne afundou\b.*?, (.+?) também funciona)\.?$/);
+					const alt = n?.[1] || n?.[2];
+					if (alt) cell = { td, afloat: [m[1]], sank: [m[1], alt] };
 				} else cell = { td, afloat: [t], sank: [t] };
 				if (!cell || ![...cell.afloat, ...cell.sank].every((x) => NAME.test(x))) return null;
 				cells.push(cell);
@@ -133,13 +134,13 @@
 		// Where those choices happen: reuse the guide's own links in this section.
 		const links = $<HTMLElement>('.janine-links');
 		const pick = (re: RegExp) => [...section.querySelectorAll<HTMLAnchorElement>('a[href*="#"]')].find((a) => re.test(a.hash));
-		const parts = [[pick(/^#route-11/), 'Route 11 choice'], [pick(/^#ss-anne/), 'S.S. Anne bomb']] as const;
+		const parts = [[pick(/^#(?:route-11|rota-11)/), 'Escolha da Route 11'], [pick(/^#ss-anne/), 'Bomba do S.S. Anne']] as const;
 		for (const [a, label] of parts) {
 			if (!a) continue;
 			if (links.childNodes.length) links.append(' · ');
 			const l = document.createElement('a');
 			l.href = a.href;
-			l.textContent = `Where the ${label} happens`;
+			l.textContent = `Onde acontece: ${label}`;
 			links.append(l);
 		}
 		if (!links.childNodes.length) links.hidden = true;
@@ -147,7 +148,7 @@
 		// "Your game" panel (site/public/ohg.js) remembers starter and gender: start from those.
 		const fromSetup = () => {
 			const s = readSetup();
-			const g = data.genders.findIndex((x) => x.toLowerCase() === s.gender);
+			const g = data.genders.findIndex((x) => x.toLowerCase() === s.gender || (s.gender === 'boy' && x.toLowerCase() === 'garoto') || (s.gender === 'girl' && x.toLowerCase() === 'garota'));
 			const st = data.starters.indexOf(s.starter);
 			if (g >= 0) gender.value = String(g);
 			if (st >= 0) starter.value = String(st);
@@ -170,12 +171,12 @@
 			who.textContent = names[0];
 			if (names.length > 1) {
 				const s = document.createElement('small');
-				s.textContent = `${names.slice(1).join(', ')} also works.`;
+				s.textContent = `${names.slice(1).join(', ')} também funciona.`;
 				who.append(s);
 			}
 			const w = names.map((n) => [n, where(n)]).filter(([, x]) => x);
-			$<HTMLElement>('.janine-where').textContent = w.map(([n, x]) => (names.length > 1 ? `${n}: ${x}` : `Where: ${x}`)).join(' ');
-			$<HTMLElement>('.janine-status').textContent = `Talk to ${names.join(' or ')}.`;
+			$<HTMLElement>('.janine-where').textContent = w.map(([n, x]) => (names.length > 1 ? `${n}: ${x}` : `Onde: ${x}`)).join(' ');
+			$<HTMLElement>('.janine-status').textContent = `Fale com ${names.join(' ou ')}.`;
 		};
 
 		root.addEventListener('change', update);

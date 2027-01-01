@@ -1,589 +1,589 @@
-# Celadon City, Fuchsia City and Saffron City
+# Celadon City, Fuchsia City e Saffron City
 
-[← Guide index](README.md)
+[← Índice do guia](README.md)
 
-**Quests on this page:**
+**Missões nesta página:**
 
-- [Celadon Department Store roof: the prize quiz](#celadon-department-store-roof-the-prize-quiz)
-- [Celadon Department Store roof: Tony and Mary's grooming (missable)](#celadon-department-store-roof-tony-and-marys-grooming-missable)
-- [Celadon Condominiums → Silph Co. 5F: Grandma's treats for Shota (Master Ball; missable)](#celadon-condominiums--silph-co-5f-grandmas-treats-for-shota-master-ball-missable)
-- [Celadon Restaurant: the eating contest (repeatable)](#celadon-restaurant-the-eating-contest-repeatable)
-- [Celadon Condominiums roof: the insomniac and the Hypno (after the Rocket arc)](#celadon-condominiums-roof-the-insomniac-and-the-hypno-after-the-rocket-arc)
-- [Celadon Game Freak Club: GB Sounds and the diplomas](#celadon-game-freak-club-gb-sounds-and-the-diplomas)
-- [Celadon Game Corner: cheaper coins after the Rocket arc](#celadon-game-corner-cheaper-coins-after-the-rocket-arc)
-- [Route 16 → Cycling Road → Route 18: the Secret Potion for the Warden's Dragonair](#route-16--cycling-road--route-18-the-secret-potion-for-the-wardens-dragonair)
-- [Cycling Road: join the Kanto Speed Alliance or drive it out](#cycling-road-join-the-kanto-speed-alliance-or-drive-it-out)
-- [Fuchsia Gym: the fake Kogas and the ninja bell (the Soul Badge trial)](#fuchsia-gym-the-fake-kogas-and-the-ninja-bell-the-soul-badge-trial)
-- [Fuchsia Forest: Koga's disciples](#fuchsia-forest-kogas-disciples)
-- [Fuchsia City: the lost boy Taro (Kangaskhan and the poachers)](#fuchsia-city-the-lost-boy-taro-kangaskhan-and-the-poachers)
-- [Fuchsia City: show the ranger a Golem](#fuchsia-city-show-the-ranger-a-golem)
-- [Fuchsia City: Goh and the Tropius on display (choice, no reward)](#fuchsia-city-goh-and-the-tropius-on-display-choice-no-reward)
-- [Fuchsia City: Cynthia and Steven (after the Soul Badge, before the Saffron takeover)](#fuchsia-city-cynthia-and-steven-after-the-soul-badge-before-the-saffron-takeover)
-- [Fuchsia City: small extras](#fuchsia-city-small-extras)
-- [Route 18: Lara and the Tauros (unlocks the battle marathon)](#route-18-lara-and-the-tauros-unlocks-the-battle-marathon)
-- [Route 15 → Route 14: the Cape Battle Marathon (missable)](#route-15--route-14-the-cape-battle-marathon-missable)
-- [Fuchsia City: the Dodrio owner's White Flute (Battle Marathon; before the Saffron takeover)](#fuchsia-city-the-dodrio-owners-white-flute-battle-marathon-before-the-saffron-takeover)
-- [Route 15: Mack the magician's "show" (talk to the empty-wallet man first)](#route-15-mack-the-magicians-show-talk-to-the-empty-wallet-man-first)
-- [Route 14: show her a Chansey](#route-14-show-her-a-chansey)
-- [Route 13: the Southeast League (eight representatives and a Champion)](#route-13-the-southeast-league-eight-representatives-and-a-champion)
-- [Route 12: wake the Snorlax (Poké Flute)](#route-12-wake-the-snorlax-poké-flute)
-- [Route 12: Prof. Birch's Torchic (missable)](#route-12-prof-birchs-torchic-missable)
-- [Route 12: the fish-zapper and the shiny Milotic (choose how to stop him)](#route-12-the-fish-zapper-and-the-shiny-milotic-choose-how-to-stop-him)
-- [Route 12: the boyfriend who lost his Pokémon (you must lose)](#route-12-the-boyfriend-who-lost-his-pokémon-you-must-lose)
-- [Route 12: Bug Catcher Harlan's Butterfree](#route-12-bug-catcher-harlans-butterfree)
-- [Route 12: the Fishing Guru's Super Rod](#route-12-the-fishing-gurus-super-rod)
-- [Route 12: the TM salesman](#route-12-the-tm-salesman)
-- [Route 12: other optional battles](#route-12-other-optional-battles)
-- [Resort Zone (Johto): the broke backpacker](#resort-zone-johto-the-broke-backpacker)
-- [Resort Zone: Misty's date, the Pal Park and the Couples Double Battle](#resort-zone-mistys-date-the-pal-park-and-the-couples-double-battle)
-- [Resort Zone: the Pal Park's Fixed Catch mode (wild Pokémon by weekday)](#resort-zone-the-pal-parks-fixed-catch-mode-wild-pokémon-by-weekday)
-- [Silph Co. (Saffron takeover): the employee's Lapras (missable)](#silph-co-saffron-takeover-the-employees-lapras-missable)
-- [Saffron City: the Team Rocket takeover (what it closes)](#saffron-city-the-team-rocket-takeover-what-it-closes)
-- [Saffron City (takeover): getting past the barrier into the city](#saffron-city-takeover-getting-past-the-barrier-into-the-city)
-- [Silph Co. president's office: the Goodshow meeting and the Saffron takeover finale](#silph-co-presidents-office-the-goodshow-meeting-and-the-saffron-takeover-finale)
+- [Loja de Departamentos de Celadon (cobertura): o quiz de prêmios](#loja-de-departamentos-de-celadon-cobertura-o-quiz-de-prêmios)
+- [Loja de Departamentos de Celadon (cobertura): o tratamento de Tony e Mary (perdível)](#loja-de-departamentos-de-celadon-cobertura-o-tratamento-de-tony-e-mary-perdível)
+- [Condomínios de Celadon → Silph Co. 5F: os doces da vovó para Shota (Master Ball; perdível)](#condomínios-de-celadon--silph-co-5f-os-doces-da-vovó-para-shota-master-ball-perdível)
+- [Restaurante de Celadon: o concurso de comida (repetível)](#restaurante-de-celadon-o-concurso-de-comida-repetível)
+- [Condomínios de Celadon (cobertura): o homem com insônia e o Hypno (após o arco Rocket)](#condomínios-de-celadon-cobertura-o-homem-com-insônia-e-o-hypno-após-o-arco-rocket)
+- [Clube Game Freak de Celadon: GB Sounds e os diplomas](#clube-game-freak-de-celadon-gb-sounds-e-os-diplomas)
+- [Cassino de Celadon: moedas mais baratas após o arco Rocket](#cassino-de-celadon-moedas-mais-baratas-após-o-arco-rocket)
+- [Rota 16 → Rota de Ciclismo → Rota 18: a Secret Potion para o Dragonair do Guarda](#rota-16--rota-de-ciclismo--rota-18-a-secret-potion-para-o-dragonair-do-guarda)
+- [Rota de Ciclismo: entrar para a Aliança da Velocidade de Kanto ou expulsá-la](#rota-de-ciclismo-entrar-para-a-aliança-da-velocidade-de-kanto-ou-expulsá-la)
+- [Ginásio de Fuchsia: os falsos Kogas e o sino ninja (a prova da Insígnia da Alma)](#ginásio-de-fuchsia-os-falsos-kogas-e-o-sino-ninja-a-prova-da-insígnia-da-alma)
+- [Floresta de Fuchsia: os discípulos de Koga](#floresta-de-fuchsia-os-discípulos-de-koga)
+- [Fuchsia City: o garoto perdido Taro (Kangaskhan e os caçadores)](#fuchsia-city-o-garoto-perdido-taro-kangaskhan-e-os-caçadores)
+- [Fuchsia City: mostre um Golem ao guarda florestal](#fuchsia-city-mostre-um-golem-ao-guarda-florestal)
+- [Fuchsia City: Goh e o Tropius em exposição (escolha, sem recompensa)](#fuchsia-city-goh-e-o-tropius-em-exposição-escolha-sem-recompensa)
+- [Fuchsia City: Cynthia e Steven (após a Insígnia da Alma, antes da ocupação de Saffron)](#fuchsia-city-cynthia-e-steven-após-a-insígnia-da-alma-antes-da-ocupação-de-saffron)
+- [Fuchsia City: pequenos extras](#fuchsia-city-pequenos-extras)
+- [Rota 18: Lara e o Tauros (libera a maratona de batalhas)](#rota-18-lara-e-o-tauros-libera-a-maratona-de-batalhas)
+- [Rota 15 → Rota 14: a Maratona de Batalha do Cabo (perdível)](#rota-15--rota-14-a-maratona-de-batalha-do-cabo-perdível)
+- [Fuchsia City: a White Flute do dono do Dodrio (Maratona de Batalha; antes da ocupação de Saffron)](#fuchsia-city-a-white-flute-do-dono-do-dodrio-maratona-de-batalha-antes-da-ocupação-de-saffron)
+- [Rota 15: o "show" do mágico Mack (fale primeiro com o homem da carteira vazia)](#rota-15-o-show-do-mágico-mack-fale-primeiro-com-o-homem-da-carteira-vazia)
+- [Rota 14: mostre uma Chansey a ela](#rota-14-mostre-uma-chansey-a-ela)
+- [Rota 13: a Liga do Sudeste (oito representantes e um Campeão)](#rota-13-a-liga-do-sudeste-oito-representantes-e-um-campeão)
+- [Rota 12: acorde o Snorlax (Poké Flute)](#rota-12-acorde-o-snorlax-poké-flute)
+- [Rota 12: o Torchic do Prof. Birch (perdível)](#rota-12-o-torchic-do-prof-birch-perdível)
+- [Rota 12: o eletrocutador de peixes e o Milotic shiny (escolha como impedi-lo)](#rota-12-o-eletrocutador-de-peixes-e-o-milotic-shiny-escolha-como-impedi-lo)
+- [Rota 12: o namorado que perdeu seu Pokémon (você precisa perder)](#rota-12-o-namorado-que-perdeu-seu-pokémon-você-precisa-perder)
+- [Rota 12: os Butterfree do Caça-Insetos Harlan](#rota-12-os-butterfree-do-caça-insetos-harlan)
+- [Rota 12: a Super Rod do Guru da Pesca](#rota-12-a-super-rod-do-guru-da-pesca)
+- [Rota 12: o vendedor de TMs](#rota-12-o-vendedor-de-tms)
+- [Rota 12: outras batalhas opcionais](#rota-12-outras-batalhas-opcionais)
+- [Resort Zone (Johto): o mochileiro falido](#resort-zone-johto-o-mochileiro-falido)
+- [Resort Zone: o encontro da Misty, o Pal Park e a Batalha em Dupla de Casais](#resort-zone-o-encontro-da-misty-o-pal-park-e-a-batalha-em-dupla-de-casais)
+- [Resort Zone: o modo Captura Fixa do Pal Park (Pokémon selvagens por dia da semana)](#resort-zone-o-modo-captura-fixa-do-pal-park-pokémon-selvagens-por-dia-da-semana)
+- [Silph Co. (ocupação de Saffron): o Lapras do funcionário (perdível)](#silph-co-ocupação-de-saffron-o-lapras-do-funcionário-perdível)
+- [Saffron City: a ocupação da Equipe Rocket (o que ela fecha)](#saffron-city-a-ocupação-da-equipe-rocket-o-que-ela-fecha)
+- [Saffron City (ocupação): passando pela barreira para entrar na cidade](#saffron-city-ocupação-passando-pela-barreira-para-entrar-na-cidade)
+- [Escritório do presidente da Silph Co.: a reunião com Goodshow e o desfecho da ocupação de Saffron](#escritório-do-presidente-da-silph-co-a-reunião-com-goodshow-e-o-desfecho-da-ocupação-de-saffron)
 
-## Celadon Department Store roof: the prize quiz
+## Loja de Departamentos de Celadon (cobertura): o quiz de prêmios
 <!-- quest: kind=side; id=q-0076 -->
 
-**Where:** the Celadon Department Store roof. The quiz attendant stands by the top wall, three steps left of the vending machines.
+**Onde:** a cobertura da Loja de Departamentos de Celadon. A atendente do quiz fica junto à parede de cima, três passos à esquerda das máquinas de venda.
 
-**How it works:** five questions; you only learn at the end whether you got them all.
+**Como funciona:** cinco perguntas; você só descobre no final se acertou todas.
 
-| # | Question | Answer | Position |
+| # | Pergunta | Resposta | Posição |
 |---|---|---|---|
-| 1 | Which move can confuse the target? | **Dynamic Punch** | 4th |
-| 2 | Which type is super effective against the most types? | **Rock type** | 2nd |
-| 3 | Which Pokémon looks the same whether male or female? | **Pidgeotto** | 3rd |
-| 4 | Which move has the highest priority? | **Fake Out** | 1st |
-| 5 | What shape is the red marking on Zangoose's chest? | **M shape** | 3rd |
+| 1 | Qual golpe pode confundir o alvo? | **Dynamic Punch** | 4ª |
+| 2 | Qual tipo é super eficaz contra a maior quantidade de tipos? | **Tipo Pedra** | 2ª |
+| 3 | Qual Pokémon tem a mesma aparência seja macho ou fêmea? | **Pidgeotto** | 3ª |
+| 4 | Qual golpe tem a maior prioridade? | **Fake Out** | 1ª |
+| 5 | Qual o formato da marca vermelha no peito do Zangoose? | **Formato de M** | 3ª |
 
-**Reward (choose one, once):** **Doll Set** = 2 Poké Dolls + 2 Fluffy Tails (the Fluffy Tail is what the [Skitty kid](03-vermilion-to-celadon.md#celadon-city-fluffy-tail-for-the-skitty-kid-unlocks-fake-out) wants), or **Poké Ball Set** = 10 Ultra Balls + 10 Great Balls.
+**Recompensa (escolha uma, uma única vez):** **Conjunto de Bonecos** = 2 Poké Dolls + 2 Fluffy Tails (a Fluffy Tail é o que o [garoto do Skitty](03-vermilion-to-celadon.md#celadon-city-fluffy-tail-para-o-garoto-do-skitty-libera-fake-out) quer), ou **Conjunto de Poké Balls** = 10 Ultra Balls + 10 Great Balls.
 
-**Notes:** a wrong answer costs nothing; try again as often as you like until you win once.
+**Observações:** errar uma resposta não custa nada; tente novamente quantas vezes quiser até vencer uma vez.
 
-*Source:* script file 792 (script 15, L2295–L3166; flag 1883). Attendant at ≈12,3 on the roof map.
+*Fonte:* arquivo de script 792 (script 15, L2295–L3166; flag 1883). Atendente em ≈12,3 no mapa da cobertura.
 
-## Celadon Department Store roof: Tony and Mary's grooming (missable)
+## Loja de Departamentos de Celadon (cobertura): o tratamento de Tony e Mary (perdível)
 <!-- quest: kind=side; id=q-0077; missable=yes -->
 
-**Where:** Department Store roof (6F). Two "grooming genius" Breeders, Tony and Mary, work in the left-hand (west) corner of the roof with a queue of customers in front of them. A Kirlia owner standing just above the queue grumbles that Ms. Suzie in the Celadon Condominiums is far better. Suzie is in the Condominiums lobby (1F), in the upper right part of the room.
+**Onde:** cobertura da Loja de Departamentos (6F). Dois Criadores "gênios do cuidado estético", Tony e Mary, trabalham no canto esquerdo (oeste) da cobertura com uma fila de clientes na frente deles. Uma dona de Kirlia parada logo acima da fila resmunga que a Srta. Suzie nos Condomínios de Celadon é muito melhor. Suzie fica no saguão dos Condomínios (1F), na parte superior direita da sala.
 
-**Who gets it / when:** from the Route 7 scene with Misty and Erika (which empties Suzie's shop) until you tell Erika that Lawrence is the Collector (the end of the [Gloom search](03-vermilion-to-celadon.md#celadon-city-the-stolen-gloom-story-chain-easy-to-get-stuck)). After that Tony and Mary are gone for good.
+**Quem recebe / quando:** da cena da Rota 7 com Misty e Erika (que esvazia a loja da Suzie) até você contar à Erika que Lawrence é o Colecionador (o fim da [busca pelo Gloom](03-vermilion-to-celadon.md#celadon-city-o-gloom-roubado-cadeia-da-história-fácil-de-travar)). Depois disso Tony e Mary vão embora para sempre.
 
-**How it works:**
-1. Go to Suzie in the Condominiums lobby. She has no customers and offers a **free** massage: say yes and pick any Pokémon. This is the step that arms the roof scene.
-2. Go back to the roof and walk up to Tony's queue: step on the spot just right of the Kirlia owner's Kirlia. Tony "paints" a customer's Kakuna, it evolves into a Beedrill and goes berserk.
-3. Battle the berserk **Beedrill** (Lv. 20, single battle). You tell the crowd to go to Suzie instead.
-4. Mary and Tony reveal themselves as **Jessie and James**. Double battle: Jessie (Arbok 38, Lickilicky 37, Wobbuffet 36, Dustox 35) and James (Weezing 38, Victreebel 37, Gyarados 36, Meowth 20). James lets slip the "Pokémon Enhancer", the drug behind the berserk Pokémon on Route 7.
-**Reward:** Suzie's customers come back and from then on her massage is **free, forever**: it fully heals your party and gives the chosen Pokémon +10 friendship (plus Beauty and sheen). Outside the free window (before the Route 7 scene, and after the Gloom search if you skipped the quest) she charges **$2,000** a time.
+**Como funciona:**
+1. Vá até a Suzie no saguão dos Condomínios. Ela está sem clientes e oferece uma massagem **gratuita**: diga sim e escolha qualquer Pokémon. Esse é o passo que arma a cena da cobertura.
+2. Volte para a cobertura e aproxime-se da fila de Tony: pise no ponto logo à direita do Kirlia da dona do Kirlia. Tony "pinta" o Kakuna de um cliente, ele evolui para um Beedrill e fica furioso.
+3. Enfrente o **Beedrill** descontrolado (Nv. 20, batalha individual). Você diz à multidão para ir à Suzie em vez deles.
+4. Mary e Tony se revelam como **Jessie e James**. Batalha em dupla: Jessie (Arbok 38, Lickilicky 37, Wobbuffet 36, Dustox 35) e James (Weezing 38, Victreebel 37, Gyarados 36, Meowth 20). James deixa escapar o "Pokémon Enhancer", a droga por trás dos Pokémon descontrolados na Rota 7.
+**Recompensa:** os clientes da Suzie voltam e, a partir daí, a massagem dela é **gratuita para sempre**: cura totalmente sua equipe e dá ao Pokémon escolhido +10 de amizade (além de Beleza e brilho). Fora da janela gratuita (antes da cena da Rota 7, e após a busca pelo Gloom se você pulou a missão) ela cobra **$2.000** por vez.
 
-**Notes:** after the Route 7 scene, stepping in front of Tony does nothing until you've had Suzie's free massage. (Before the Route 7 scene the roof scene is armed from the start, so if you reach the roof that early it plays without the massage, and afterwards Suzie's massage is free too: tested in an emulator. In a normal playthrough that seems out of reach: the Underground Path, which comes out on Route 7 past the scene's spot, is closed from Prof. Hale's Rock Tunnel rescue until Team Rocket's Saffron takeover, and before the rescue you can't get to Route 8, where it starts. Other ways to the roof weren't checked; see [Known issues](known-issues.md#celadon-roof-scene-before-route-7).) Losing to the Beedrill whites you out and the scene replays, so you can retry until the Gloom search ends. Losing to Jessie & James also whites you out, but the quest already counts as done: the scene doesn't replay and Suzie's massage is free from then on.
+**Observações:** após a cena da Rota 7, pisar na frente de Tony não faz nada até que você tenha recebido a massagem gratuita da Suzie. (Antes da cena da Rota 7 a cena da cobertura já fica armada desde o começo, então se você chegar à cobertura tão cedo assim ela toca sem a massagem, e depois a massagem da Suzie também fica gratuita: testado em emulador. Em uma partida normal isso parece fora de alcance: o Caminho Subterrâneo, que sai na Rota 7 depois do ponto da cena, fica fechado do resgate do Prof. Hale no Rock Tunnel até a ocupação de Saffron pela Equipe Rocket, e antes do resgate não dá para chegar à Rota 8, onde ele começa. Outros caminhos até a cobertura não foram verificados; veja [Problemas conhecidos](known-issues.md#cena-do-telhado-de-celadon-antes-da-rota-7).) Perder para o Beedrill faz você desmaiar e a cena toca de novo, então você pode tentar novamente até o fim da busca pelo Gloom. Perder para Jessie & James também faz você desmaiar, mas a missão já conta como concluída: a cena não toca de novo e a massagem da Suzie fica gratuita a partir daí.
 
-*Source:* script files 792 (script 21, coord trigger at 4,5 on var 0x40d0 = 0, which is also the var's starting value; Tony/Mary hide flags 1544/1545 start clear; scripts 11, 15; the quest var is set to 2 at @1530, before the Jessie & James battle, and flags 1544/1545 set, 1535 cleared; Beedrill is trainer 462), 794 (script 1, L728/L1387/L758; $2,000 at L788 whenever flag 1535 is clear and 0x40d0 ≠ 2), 186 (Route 7 scene end, @1783/@1819, sets flag 1535 and 0x40d0 = 1, disarming the trigger; 794 @1402 sets it back to 0 after the free massage), 783 L4581–L4612 (closes it). Positions on the roof map: Tony ≈1,8, Mary ≈1,7, Kirlia owner ≈2,5; Suzie ≈10,5 on Condominiums 1F. Emulator (`emu_harness.py guide0107 --case tony`, both ROMs): with 0x40d0 = 0 and 1535 clear Suzie offers the paid massage (494#0); the roof trigger plays the scene, Beedrill 462 and then 460 + 461, and 0x40d0 is 2 (1544/1545 set, 1535 clear) when Jessie & James's battle starts; from that state Suzie offers the free massage (494#36).
+*Fonte:* arquivos de script 792 (script 21, gatilho por coordenada em 4,5 em var 0x40d0 = 0, que também é o valor inicial da var; flags de ocultação de Tony/Mary 1544/1545 começam limpas; scripts 11, 15; a var da missão é definida como 2 em @1530, antes da batalha contra Jessie & James, e flags 1544/1545 são ativadas, 1535 limpa; Beedrill é treinador 462), 794 (script 1, L728/L1387/L758; $2.000 em L788 sempre que flag 1535 está limpa e 0x40d0 ≠ 2), 186 (fim da cena da Rota 7, @1783/@1819, ativa flag 1535 e 0x40d0 = 1, desarmando o gatilho; 794 @1402 volta para 0 após a massagem gratuita), 783 L4581–L4612 (encerra). Posições no mapa da cobertura: Tony ≈1,8, Mary ≈1,7, dona do Kirlia ≈2,5; Suzie ≈10,5 em Condomínios 1F. Emulador (`emu_harness.py guide0107 --case tony`, ambas as ROMs): com 0x40d0 = 0 e 1535 limpa Suzie oferece a massagem paga (494#0); o gatilho da cobertura toca a cena, Beedrill 462 e depois 460 + 461, e 0x40d0 vale 2 (1544/1545 ativadas, 1535 limpa) quando a batalha contra Jessie & James começa; a partir desse estado Suzie oferece a massagem gratuita (494#36).
 
-## Celadon Condominiums → Silph Co. 5F: Grandma's treats for Shota (Master Ball; missable)
+## Condomínios de Celadon → Silph Co. 5F: os doces da vovó para Shota (Master Ball; perdível)
 <!-- quest: kind=side; id=q-0078; missable=yes -->
 
-**Where:** an old woman with a Pikachu on **Celadon Condominiums 2F**, and the head of R&D on **Silph Co. 5F** in Saffron. To reach 2F, take the stairs on the right-hand (east) side of the Condominiums lobby; Grandma stands a few steps up from where you arrive, next to a photo album. On Silph Co. 5F, the head of R&D is in the right-hand (east) half of the floor, near the bottom.
+**Onde:** uma senhora idosa com um Pikachu em **Condomínios de Celadon 2F**, e o chefe de P&D em **Silph Co. 5F** em Saffron. Para chegar ao 2F, suba a escada no lado direito (leste) do saguão dos Condomínios; a vovó fica alguns passos acima de onde você chega, ao lado de um álbum de fotos. Em Silph Co. 5F, o chefe de P&D fica na metade direita (leste) do andar, perto da parte inferior.
 
-**Who gets it / when:** start it any time in Celadon. The head of R&D is only there **after you rescue Prof. Hale in Rock Tunnel** ([Vermilion City to Celadon City](03-vermilion-to-celadon.md)) and **before Sabrina laughs in Pokémon Tower** (the Saffron takeover, [Pokémon Tower: make Sabrina laugh](03-vermilion-to-celadon.md#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)). The quest closes for good when Saffron is freed, so **report back to Grandma before Saffron is freed**.
+**Quem recebe / quando:** comece a qualquer momento em Celadon. O chefe de P&D só fica lá **depois que você resgatar o Prof. Hale no Rock Tunnel** ([Vermilion City a Celadon City](03-vermilion-to-celadon.md)) e **antes que Sabrina ria na Torre Pokémon** (a ocupação de Saffron, [Torre Pokémon: faça Sabrina rir](03-vermilion-to-celadon.md#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)). A missão fecha para sempre quando Saffron é libertada, então **volte à vovó antes de Saffron ser libertada**.
 
-**How it works:**
-1. She says her grandson Shota works in R&D at Silph Co. and hasn't come home. Say yes: you get **2 Lava Cookies** and **2 Old Gateaux** to deliver (you keep them).
-2. On Silph Co. 5F, ask the **head of R&D** about Shota. Shota worked himself to death at his desk.
-3. Go back to Grandma. She asks "Did he like the treats?":
+**Como funciona:**
+1. Ela conta que seu neto Shota trabalha em P&D na Silph Co. e não voltou para casa. Diga sim: você ganha **2 Lava Cookies** e **2 Old Gateaux** para entregar (você fica com eles).
+2. Em Silph Co. 5F, pergunte ao **chefe de P&D** sobre Shota. Shota trabalhou até morrer em sua mesa.
+3. Volte à vovó. Ela pergunta "Ele gostou dos doces?":
 
-| Answer | Result |
+| Resposta | Resultado |
 |---|---|
-| **"Shota died from overwork"** | she breaks down, then gives you the **Master Ball** Shota secretly made for her |
-| "Shota... loved them!" | **2 Rare Candies**; the Master Ball is lost |
+| **"Shota morreu de excesso de trabalho"** | ela desaba em lágrimas e depois entrega a **Master Ball** que Shota fez secretamente para ela |
+| "Shota... adorou!" | **2 Rare Candies**; a Master Ball se perde |
 
-**Notes:** one chance: the answer can't be changed, and nothing warns you about the deadline. If you miss the R&D head before the takeover, the building manager (also on 2F, at the left side of the room) later tells you Shota died and Grandma only has a sad line. Freeing Saffron ends the quest whatever you've done, so the Master Ball is gone if you haven't reported back by then. This is the Master Ball that Silph's president calls "the only one in the world".
+**Observações:** chance única: a resposta não pode ser mudada, e nada avisa sobre o prazo. Se você perder o chefe de P&D antes da ocupação, o síndico do prédio (também no 2F, no lado esquerdo da sala) conta mais tarde que Shota morreu e a vovó só tem uma fala triste. Libertar Saffron encerra a missão seja o que for que você já tenha feito, então a Master Ball se perde se você não tiver dado a resposta até lá. Esta é a Master Ball que o presidente da Silph chama de "a única do mundo".
 
-*Source:* script files 794 (scripts 12, 13, 14; L894, L948, L992, L1108; var 0x40cf; Master Ball only at value 2), 762 (script 7, L886; object 6 hidden by flag 1226), 129 L1141 (Rock Tunnel clears 1226), 17 L12023 (takeover sets 1226), 834 L5994 (liberation sets 0x40cf = 5). Grandma ≈14,37 and manager ≈6,42 are in the 2F part of the Condominiums 1F map (stairs ≈13,10 → ≈13,41; the manager's line 494#23 says "the old lady on the second floor"); head of R&D ≈44,13 on the Silph Co. 5F map.
+*Fonte:* arquivos de script 794 (scripts 12, 13, 14; L894, L948, L992, L1108; var 0x40cf; Master Ball apenas no valor 2), 762 (script 7, L886; objeto 6 ocultado pela flag 1226), 129 L1141 (Rock Tunnel limpa 1226), 17 L12023 (ocupação ativa 1226), 834 L5994 (libertação define 0x40cf = 5). Vovó ≈14,37 e síndico ≈6,42 ficam na parte do 2F do mapa de Condomínios 1F (escada ≈13,10 → ≈13,41; fala do síndico 494#23 diz "a senhora do segundo andar"); chefe de P&D ≈44,13 no mapa de Silph Co. 5F.
 
-## Celadon Restaurant: the eating contest (repeatable)
+## Restaurante de Celadon: o concurso de comida (repetível)
 <!-- quest: kind=side; id=q-0079 -->
 
-**Where:** the Celadon Restaurant. The receptionist stands at the right-hand side of the room; the five contestants sit at the tables.
+**Onde:** o Restaurante de Celadon. A recepcionista fica no lado direito da sala; os cinco competidores sentam-se às mesas.
 
-**How it works:**
-1. Pay the **$2,000** entry fee. You get **10 Sitrus Berries**.
-2. Each contestant battles you for Berries (one Pokémon each, singles). You need **at least 5 Sitrus Berries** in your Bag to challenge anyone. Win: they give you 5 Sitrus Berries. Lose: they take 5 (no white-out) and you can challenge them again.
+**Como funciona:**
+1. Pague a taxa de inscrição de **$2.000**. Você recebe **10 Sitrus Berries**.
+2. Cada competidor batalha com você valendo Berries (um Pokémon cada, individual). Você precisa de **pelo menos 5 Sitrus Berries** na Mochila para desafiar qualquer um. Vitória: dão 5 Sitrus Berries a você. Derrota: tomam 5 (sem desmaio) e você pode desafiá-los de novo.
 
-| Contestant | Seat | Pokémon |
+| Competidor | Lugar | Pokémon |
 |---|---|---|
-| Hiker Gunther | bottom row, right | Onix Lv. 37 |
-| Magician Shun | bottom row, left | Hypno Lv. 37 |
-| Firebreather Wick | far left, middle | Rapidash Lv. 40 |
-| Ace Trainer Ingrid | top row, right | Gallade Lv. 37 |
-| Ruin Maniac Zed | top row, left | Unown Lv. 40 (Hidden Power) |
+| Montanhista Gunther | fileira de baixo, direita | Onix Nv. 37 |
+| Mágico Shun | fileira de baixo, esquerda | Hypno Nv. 37 |
+| Cospe-Fogo Wick | extremo esquerdo, meio | Rapidash Nv. 40 |
+| Treinadora Ás Ingrid | fileira de cima, direita | Gallade Nv. 37 |
+| Maníaco das Ruínas Zed | fileira de cima, esquerda | Unown Nv. 40 (Hidden Power) |
 
-3. **The catch:** after beating all five you must have "eaten" your winnings. The receptionist only crowns you if you have **fewer than 10 Sitrus Berries in your Bag**. With 10 or more she just repeats the rules. Eat, toss or give them to your Pokémon to hold until you're down to 9 or fewer, then talk to her.
-**Reward:** a Berry Set: one each of Cheri, Chesto, Pecha, Rawst and Aspear, plus **10 Sitrus Berries**. The contest then resets and you can enter again (another $2,000).
+3. **O truque:** depois de derrotar todos os cinco, você precisa ter "comido" seus ganhos. A recepcionista só coroa você se tiver **menos de 10 Sitrus Berries na Mochila**. Com 10 ou mais ela apenas repete as regras. Coma, jogue fora ou dê para seus Pokémon segurarem até ficar com 9 ou menos, então fale com ela.
+**Recompensa:** um Conjunto de Berries: uma de cada entre Cheri, Chesto, Pecha, Rawst e Aspear, mais **10 Sitrus Berries**. O concurso então reinicia e você pode participar novamente (outros $2.000).
 
-**Notes:** if you drop below 5 Sitrus Berries mid-contest, you can't challenge anyone until you get more elsewhere.
+**Observações:** se você cair abaixo de 5 Sitrus Berries no meio do concurso, não poderá desafiar ninguém até conseguir mais em outro lugar.
 
-*Source:* script file 803 (script 1, L389–L660; scripts 2–6; flags 1527, 1815–1819). Positions on the Restaurant map: receptionist ≈13,7; Gunther ≈10,9, Shun ≈7,9, Wick ≈2,6, Ingrid ≈8,4, Zed ≈5,4.
+*Fonte:* arquivo de script 803 (script 1, L389–L660; scripts 2–6; flags 1527, 1815–1819). Posições no mapa do Restaurante: recepcionista ≈13,7; Gunther ≈10,9, Shun ≈7,9, Wick ≈2,6, Ingrid ≈8,4, Zed ≈5,4.
 
-## Celadon Condominiums roof: the insomniac and the Hypno (after the Rocket arc)
+## Condomínios de Celadon (cobertura): o homem com insônia e o Hypno (após o arco Rocket)
 <!-- quest: kind=side; id=q-0080 -->
 
-**Where:** a worried man on Department Store **4F** (towards the right of the floor, near the top wall) can't sleep. The rooftop room of the Celadon Condominiums (the old auction house) reopens as a leisure centre once the Celadon Rocket base is cleared.
+**Onde:** um homem preocupado no **4F** da Loja de Departamentos (para a direita do andar, perto da parede de cima) não consegue dormir. A sala da cobertura dos Condomínios de Celadon (a antiga casa de leilões) reabre como centro de lazer assim que a base Rocket de Celadon for limpa.
 
-**How it works:**
-1. After the Rocket base, go to the Condominiums roof room. Talk to the man with the Hypno near the top of the room: he offers it as an insomnia cure. From now on the **Hypno heals your party for free** whenever you talk to it.
-2. Go to 4F and talk to the insomniac again: he goes to try it.
-3. Back in the roof room, he thanks you and gives you **HP Up** (one time).
+**Como funciona:**
+1. Após a base Rocket, vá até a sala da cobertura dos Condomínios. Fale com o homem com o Hypno perto do topo da sala: ele oferece o Hypno como cura para insônia. A partir de agora o **Hypno cura sua equipe de graça** sempre que você falar com ele.
+2. Vá ao 4F e fale com o homem com insônia novamente: ele vai experimentar.
+3. De volta à sala da cobertura, ele agradece e dá **HP Up** (uma única vez).
 
-*Source:* script files 790 (script 7, L412; flags 1536–1538), 798 (scripts 5, 10, 12; flags 1537, 1891; room opens when 853 clears flag 1803). Insomniac ≈14,4 on 4F; Hypno man ≈6,4 in the roof room.
+*Fonte:* arquivos de script 790 (script 7, L412; flags 1536–1538), 798 (scripts 5, 10, 12; flags 1537, 1891; a sala abre quando 853 limpa flag 1803). Homem com insônia ≈14,4 no 4F; homem do Hypno ≈6,4 na sala da cobertura.
 
-## Celadon Game Freak Club: GB Sounds and the diplomas
+## Clube Game Freak de Celadon: GB Sounds e os diplomas
 <!-- quest: kind=side; id=q-0081 -->
 
-**Where:** Condominiums 3F (take the left elevator).
-- **Sound Designer** (right side of the room): gives **GB Sounds** once you have the **Earth Badge** (he says "all eight Kanto Badges", but only the Earth Badge is checked).
-- **Game Designer** (just below Alex): shows a diploma for a complete Johto Pokédex and another for a complete National Pokédex (no item).
-- Alex, the author of v4 (near the top wall, a few steps right of where the elevator lets you out), asks what you think of the new version. The answers are flavour only.
+**Onde:** Condomínios 3F (pegue o elevador da esquerda).
+- **Designer de Som** (lado direito da sala): dá **GB Sounds** assim que você tiver a **Insígnia da Terra** (ele diz "todas as oito Insígnias de Kanto", mas apenas a Insígnia da Terra é verificada).
+- **Game Designer** (logo abaixo de Alex): mostra um diploma para Pokédex de Johto completa e outro para Pokédex Nacional completa (sem item).
+- Alex, o autor da v4 (perto da parede de cima, alguns passos à direita de onde o elevador deixa você), pergunta o que você achou da nova versão. As respostas são apenas de ambientação.
 
-*Source:* script file 796 (scripts 1, 10, 15). Positions on 3F: Sound Designer ≈14,6, Game Designer ≈8,5, Alex ≈9,3.
+*Fonte:* arquivo de script 796 (scripts 1, 10, 15). Posições no 3F: Designer de Som ≈14,6, Game Designer ≈8,5, Alex ≈9,3.
 
-## Celadon Game Corner: cheaper coins after the Rocket arc
+## Cassino de Celadon: moedas mais baratas após o arco Rocket
 <!-- quest: kind=side; id=q-0082 -->
 
-Not a quest, but a money tip. Until the Gloom search ends, coins cost **$20** each (50 for $1,000, 500 for $10,000). From the end of the Gloom search until the Rocket base is cleared, the coin clerk and the free-coins man are gone (the people standing in for them only talk), so you can't buy coins at all. Once the League takes over the Game Corner, coins cost **$5** (50 for $250, 500 for $2,500). If you want Prize Corner items, buy coins afterwards. You still need the gambler's Coin Case ([Celadon City: the stolen Gloom](03-vermilion-to-celadon.md#celadon-city-the-stolen-gloom-story-chain-easy-to-get-stuck)). A laughing man at the slot machines on the left side gives **18 free coins** once, if you have a Coin Case.
+Não é uma missão, mas uma dica de economia. Até o fim da busca pelo Gloom, moedas custam **$20** cada (50 por $1.000, 500 por $10.000). Do fim da busca pelo Gloom até a base Rocket ser limpa, o vendedor de moedas e o homem das moedas grátis desaparecem (as pessoas no lugar deles apenas conversam), então você não consegue comprar moedas de jeito nenhum. Depois que a Liga assume o Cassino, moedas passam a custar **$5** (50 por $250, 500 por $2.500). Se quiser itens do Balcão de Prêmios, compre moedas depois. Você ainda precisa do Coin Case do apostador ([Celadon City: o Gloom roubado](03-vermilion-to-celadon.md#celadon-city-o-gloom-roubado-cadeia-da-história-fácil-de-travar)). Um homem rindo nos caça-níqueis do lado esquerdo dá **18 moedas grátis** uma vez, se você tiver um Coin Case.
 
-*Source:* script file 801 (script 1 L2614/L3041, script 6; $20 while flag 1803 is set, $5 after). The clerk and the 18-coin man (≈5,9) are hidden by flag 1704 from the end of the Gloom search (file 783 @4561) until the Rocket base scene (file 853 @3142).
+*Fonte:* arquivo de script 801 (script 1 L2614/L3041, script 6; $20 enquanto flag 1803 está ativada, $5 depois). O vendedor e o homem das 18 moedas (≈5,9) são ocultados pela flag 1704 do fim da busca pelo Gloom (arquivo 783 @4561) até a cena da base Rocket (arquivo 853 @3142).
 
-## Route 16 → Cycling Road → Route 18: the Secret Potion for the Warden's Dragonair
+## Rota 16 → Rota de Ciclismo → Rota 18: a Secret Potion para o Dragonair do Guarda
 <!-- quest: kind=main; id=q-0083 -->
 
-**Where:** the herbal shop's old lady in the Route 16 gatehouse (three steps left of its east door), the Cycling Road (Route 17), and the Route 18 gatehouse at the bottom, where Safari Zone Warden Baoba meets you.
+**Onde:** a senhora da loja de ervas na guarita da Rota 16 (três passos à esquerda da porta leste dela), a Rota de Ciclismo (Rota 17) e a guarita da Rota 18 lá embaixo, onde o Guarda da Safari Zone Baoba encontra você.
 
-**Who gets it / when:** from the Rainbow Badge ceremony on. Before that she isn't in the gatehouse. You need a **Bicycle**; the gatehouse guard stops you otherwise.
+**Quem recebe / quando:** a partir da cerimônia da Insígnia do Arco-Íris. Antes disso ela não fica na guarita. Você precisa de uma **Bicycle**; o guarda da guarita barra você sem ela.
 
-**How it works:**
-1. Talk to the old lady: she gives you the **Secret Potion** for a sick Pokémon at the Fuchsia Safari Zone and warns you about "some young people" hogging the road.
-2. **Top of Cycling Road:** a Kanto Speed Alliance biker blocks the road. Without the potion he just sends you back. With it: "Force your way through?" → **Yes** and beat **Biker Eddie** (Gastrodon Lv. 42, Piloswine Lv. 43, Skuntank Lv. 44). No pushes you back; ask again.
-3. **Riding down, avoid the bikers.** The 12 road bikers are ordinary sight trainers, but each win costs time: **beating two or more of them means the potion arrives too late.** Beating one is fine.
-4. **Route 18, at the bottom of Cycling Road (west of the gatehouse):** the gang boss, **Roughneck Paxton**, stops you and battles you whatever you answer. Beat him (losing whites you out and the scene replays).
-5. Walk into the Route 18 gatehouse: Baoba takes the potion and hurries back to his Dragonair.
+**Como funciona:**
+1. Fale com a senhora: ela entrega a **Secret Potion** para um Pokémon doente na Safari Zone de Fuchsia e avisa sobre "uns jovens" tomando conta da estrada.
+2. **Topo da Rota de Ciclismo:** um motoqueiro da Aliança da Velocidade de Kanto bloqueia a estrada. Sem a poção ele apenas manda você voltar. Com ela: "Forçar passagem?" → **Sim** e derrote o **Motoqueiro Eddie** (Gastrodon Nv. 42, Piloswine Nv. 43, Skuntank Nv. 44). Não empurra você para trás; pergunte de novo.
+3. **Descendo, evite os motoqueiros.** Os 12 motoqueiros da estrada são treinadores comuns de linha de visão, mas cada vitória consome tempo: **derrotar dois ou mais deles faz a poção chegar tarde demais.** Derrotar um não tem problema.
+4. **Rota 18, ao pé da Rota de Ciclismo (a oeste da guarita):** o chefe da gangue, **Valentão Paxton**, para você e batalha qualquer que seja sua resposta. Derrote-o (perder faz você desmaiar e a cena toca de novo).
+5. Entre na guarita da Rota 18: Baoba pega a poção e corre de volta para o Dragonair dele.
 
-**Outcome** (decided when Baoba takes the potion):
+**Desfecho** (decidido quando Baoba pega a poção):
 
-| | Dragonair saved | Dragonair dies |
+| | Dragonair salvo | Dragonair morre |
 |---|---|---|
-| Condition | you beat Paxton and **at most one** road biker | you beat 2+ road bikers (or somehow reach Baoba without beating Paxton) |
-| Baoba (Safari Zone entrance) | thanks you, registers his number, offers **Dratini, Lv. 15, with Extreme Speed** (needs party room; say No and ask again later) | grieves, registers his number; no gift |
-| Herbal shop (her house on Route 16 East) | Energy Powder $400, Energy Root $2,000, Heal Powder $400, Revival Herb $5,000 | $800, $3,500, $600, $10,000 |
+| Condição | você derrotou Paxton e **no máximo um** motoqueiro da estrada | você derrotou 2+ motoqueiros (ou de algum modo chegou ao Baoba sem derrotar Paxton) |
+| Baoba (entrada da Safari Zone) | agradece, registra o número dele, oferece **Dratini, Nv. 15, com Extreme Speed** (precisa de espaço na equipe; diga Não e peça de novo depois) | fica de luto, registra o número dele; sem presente |
+| Loja de ervas (casa dela na Rota 16 Leste) | Energy Powder $400, Energy Root $2.000, Heal Powder $400, Revival Herb $5.000 | $800, $3.500, $600, $10.000 |
 
-**Notes:** one chance: the herbalist is hidden after the delivery, so there's no second potion. Either way Baoba then starts the Safari Zone tests (catch a Geodude, then a Sandshrew with the Area Customizer) that make you Safari Zone Owner. The Fuchsia Poké Mart clerk comments on the outcome. Joining or clearing the bike gang is the next entry.
+**Observações:** chance única: a herbalista fica oculta após a entrega, então não há uma segunda poção. De qualquer jeito Baoba inicia depois os testes da Safari Zone (capturar um Geodude, depois um Sandshrew com o Customizador de Área) que tornam você Dono da Safari Zone. O atendente da Loja Pokémon de Fuchsia comenta sobre o desfecho. Entrar para a gangue de motoqueiros ou expulsá-la está na próxima entrada.
 
-*Source:* script files 207 (script 5), 209 (script 3, L1708–L2104), 210 (script 3, L733, L1368–L1397), 211 (script 5, L501–L1468), 119 (L294, L1583), 206 (script 1, L114), 805 (L82), 853 L3774. The herbalist (≈7,7 in the Route 16 gatehouse) is hidden by flag 1800, which the Rainbow Badge ceremony clears; the outcome is flag 1801 (set = Dragonair dies). File 211 L501–L1468 counts the 12 biker trainer flags 1674–1682, 1687, 1692, 1693 (trainers 314–322, 327, 332, 333); it also checks flag 1689 (trainer 329, Swimmer Marina on Route 41), so beating her before the delivery would also doom Dragonair (suspected hack slip, see known-issues).
+*Fonte:* arquivos de script 207 (script 5), 209 (script 3, L1708–L2104), 210 (script 3, L733, L1368–L1397), 211 (script 5, L501–L1468), 119 (L294, L1583), 206 (script 1, L114), 805 (L82), 853 L3774. A herbalista (≈7,7 na guarita da Rota 16) é ocultada pela flag 1800, que a cerimônia da Insígnia do Arco-Íris limpa; o desfecho é flag 1801 (ativada = Dragonair morre). Arquivo 211 L501–L1468 conta as 12 flags dos motoqueiros 1674–1682, 1687, 1692, 1693 (treinadores 314–322, 327, 332, 333); ele também verifica flag 1689 (treinador 329, Nadadora Marina na Rota 41), então derrotá-la antes da entrega também condenaria o Dragonair (suspeita de descuido da hack, veja known-issues).
 
-## Cycling Road: join the Kanto Speed Alliance or drive it out
+## Rota de Ciclismo: entrar para a Aliança da Velocidade de Kanto ou expulsá-la
 <!-- quest: kind=side; id=q-0084 -->
 
-**Where:** Roughneck Paxton on Route 18, at the bottom of Cycling Road west of the gatehouse, after you have handed over the Secret Potion.
+**Onde:** Valentão Paxton na Rota 18, ao pé da Rota de Ciclismo a oeste da guarita, depois que você tiver entregado a Secret Potion.
 
-**How it works:** he asks you to join. The menus:
+**Como funciona:** ele convida você para entrar. Os menus:
 
-| Menu | Join | Refuse |
+| Menu | Entrar | Recusar |
 |---|---|---|
-| 1 | "Sure! I've wanted to join!" | "Stop hogging Cycling Road!" |
-| 2 | "Long live freedom! I'm in!" | "Freedom isn't anything goes" |
-| 3 | "True, rules aren't freedom" | "Then I'm free to stop you!" |
+| 1 | "Claro! Eu queria mesmo entrar!" | "Parem de tomar conta da Rota de Ciclismo!" |
+| 2 | "Viva a liberdade! Tô dentro!" | "Liberdade não é fazer o que der na telha" |
+| 3 | "Verdade, regras não são liberdade" | "Então sou livre para parar vocês!" |
 
-- **Join** (any join option): all 12 Cycling Road bikers count as beaten and never battle you again. The gang stays on the road.
-- **Refuse three times:** "If you can beat every member of the Kanto Speed Alliance, we'll leave the Cycling Road for good." Beat all 12 bikers on Route 17 (Hugh, Ethan, Bert, Muramasa, Yancy, Lucky, Stu, Jim, Elliot, Ryder, Wilton, Ryuji), then talk to Paxton again. He battles you once more, this time as a **Double Battle** against his team, sent out two at a time (Magmar, Sandslash, Drapion, Rhyperior, all Lv. 45). Losing whites you out. Win and the gang leaves.
+- **Entrar** (qualquer opção de entrada): todos os 12 motoqueiros da Rota de Ciclismo passam a contar como derrotados e nunca mais batalham com você. A gangue fica na estrada.
+- **Recusar três vezes:** "Se você derrotar cada membro da Aliança da Velocidade de Kanto, nós deixamos a Rota de Ciclismo para sempre." Derrote todos os 12 motoqueiros na Rota 17 (Hugh, Ethan, Bert, Muramasa, Yancy, Lucky, Stu, Jim, Elliot, Ryder, Wilton, Ryuji), depois fale com Paxton novamente. Ele batalha com você mais uma vez, desta vez em uma **Batalha em Dupla** contra a equipe dele, mandando dois de cada vez (Magmar, Sandslash, Drapion, Rhyperior, todos Nv. 45). Perder faz você desmaiar. Vença e a gangue vai embora.
 
-**Reward for driving them out:**
-- A kid on **Route 16**, a few steps west of the Route 16 gatehouse's west door, gives **10 Quick Balls**.
-- A man on **Route 18**, a few steps west of the Route 18 gatehouse, teaches **Air Slash** for free (repeatable).
-- Cycling Road fills with ordinary cyclists.
+**Recompensa por expulsá-los:**
+- Um garoto na **Rota 16**, alguns passos a oeste da porta oeste da guarita da Rota 16, dá **10 Quick Balls**.
+- Um homem na **Rota 18**, alguns passos a oeste da guarita da Rota 18, ensina **Air Slash** de graça (repetível).
+- A Rota de Ciclismo enche de ciclistas comuns.
 
-**Notes:** joining isn't permanent. After the **Marsh Badge**, the Saffron Gym scene clears the gang out anyway, so the Quick Balls and the Air Slash tutor appear then. The **Shiny Stone** item ball near the bottom of Cycling Road (just above the bikers' roadblock) **can't be picked up**: it vanishes during the Mt. Moon roadblock scene early in the game and never comes back, whichever way you deal with the gang (suspected hack bug).
+**Observações:** entrar não é permanente. Após a **Insígnia do Pântano**, a cena do Ginásio de Saffron expulsa a gangue de qualquer forma, então as Quick Balls e o tutor de Air Slash aparecem na hora. A esfera de item **Shiny Stone** perto da parte de baixo da Rota de Ciclismo (logo acima do bloqueio dos motoqueiros) **não pode ser pega**: ela some durante a cena do bloqueio de Mt. Moon no início do jogo e nunca volta, qualquer que seja o jeito que você lide com a gangue (suspeita de bug da hack).
 
-*Source:* file 210 (script 4, L820–L1735; the win sets flag 1673 and clears 1580; final fight `TrainerBattle 313 313` at @1589), file 209 (gang objects, hide flag 1673), file 205 (script 3, Quick Balls, flag 1183), file 826 L987–L1003 (sets 1673, clears 1580). Paxton ≈1136,428, Quick Ball kid ≈1143,276 (Route 16), Air Slash man ≈1149,428. Shiny Stone ball: Route 17 object 21 at ≈1143,402, hidden by flag 1890, which the Mt. Moon roadblock scene sets (file 9 @5522); only its own pickup (file 209 @363) sets it again and nothing clears it.
+*Fonte:* arquivo 210 (script 4, L820–L1735; a vitória ativa flag 1673 e limpa 1580; luta final `TrainerBattle 313 313` em @1589), arquivo 209 (objetos da gangue, flag de ocultação 1673), arquivo 205 (script 3, Quick Balls, flag 1183), arquivo 826 L987–L1003 (ativa 1673, limpa 1580). Paxton ≈1136,428, garoto das Quick Balls ≈1143,276 (Rota 16), homem de Air Slash ≈1149,428. Esfera de Shiny Stone: Rota 17 objeto 21 em ≈1143,402, ocultada pela flag 1890, que a cena do bloqueio de Mt. Moon ativa (arquivo 9 @5522); apenas sua própria coleta (arquivo 209 @363) a ativa novamente e nada a limpa.
 
-## Fuchsia Gym: the fake Kogas and the ninja bell (the Soul Badge trial)
+## Ginásio de Fuchsia: os falsos Kogas e o sino ninja (a prova da Insígnia da Alma)
 <!-- quest: kind=main; id=q-0085 -->
 
-**Where:** Fuchsia Gym (south-west corner of town, left of the Pokémon Center), then the Fuchsia Forest preserve (the gate in the north-east corner of town, next to the "no entry without Gym Leader Koga's permission" sign).
+**Onde:** Ginásio de Fuchsia (canto sudoeste da cidade, à esquerda do Centro Pokémon), depois a reserva da Floresta de Fuchsia (o portão no canto nordeste da cidade, ao lado da placa "entrada proibida sem permissão do Líder de Ginásio Koga").
 
-**How it works:**
-1. On your way in, a cutscene by the Gym shows Granny Kin and a henchman talking about how she has bought off Koga, the Gym Leader and head of Kanto's ninja. Koga himself isn't in the scene, and the real Koga is hidden for now.
-2. Inside, four fake Kogas turn out to be disguised ninjas when you talk to them (optional battles). The "Koga" standing eight steps straight north of the entrance is Janine in disguise: beat her, and the real Koga appears.
-3. Koga won't explain the challenge until your two friends are there. Fetch them: **Green (male player) / Red (female player)** standing outside in the north-east part of town, five steps west of the Shard trader, and **Blue in the Pokémon Center**. Each heads to the Gym once you've talked to them.
-4. With all three in the Gym, step up to Koga: the challenge is to bring back the **ninja bell** from the forest northeast of town. The preserve guard now lets you in.
-5. In the forest Blue and your friend (Green, or Red for female players) each take a path. Those two paths are blocked for you ("…already took this path"), so take the remaining one. You find your friend being mobbed by Fearow and fight the **Mean Birds**. Your friend then leads you to the bell, which Blue has already picked up.
-6. Blue offers a battle for the bell. You can't refuse (No just repeats the question). Beat **Blue**.
-7. Koga appears and makes you battle him at once with your tired team: a single **Venonat, Lv. 80** (answering "No" changes his line, not the battle). A cutscene follows: Granny Kin reveals she paid Koga to get rid of you, and Rocket Executives Ariana, Archie and Maxie turn up. Koga refuses to hand you over and calls you to help. You then fight a **single battle against Executive Maxie** (Ninetales, Camerupt, Torkoal, Blaziken, Magmortar, Magcargo, all Lv. 50). Losing this one doesn't white you out; the story continues either way. Rangers arrive and you're taken back to town.
-8. Talk to Koga in the Gym: battle **Koga**.
+**Como funciona:**
+1. Ao entrar, uma cena perto do Ginásio mostra a Vovó Kin e um capanga conversando sobre como ela subornou Koga, o Líder de Ginásio e chefe dos ninjas de Kanto. O próprio Koga não está na cena, e o Koga real fica oculto por enquanto.
+2. Lá dentro, quatro falsos Kogas revelam ser ninjas disfarçados quando você fala com eles (batalhas opcionais). O "Koga" parado oito passos reto ao norte da entrada é Janine disfarçada: derrote-a e o Koga verdadeiro aparece.
+3. Koga não explica o desafio até que seus dois amigos estejam lá. Busque-os: **Green (jogador menino) / Red (jogadora menina)** parado(a) do lado de fora na parte nordeste da cidade, cinco passos a oeste do trocador de Shards, e **Blue no Centro Pokémon**. Cada um vai para o Ginásio assim que você falar com ele.
+4. Com os três no Ginásio, aproxime-se de Koga: o desafio é trazer de volta o **sino ninja** da floresta a nordeste da cidade. O guarda da reserva agora deixa você entrar.
+5. Na floresta, Blue e seu amigo (Green, ou Red para jogadoras meninas) pegam um caminho cada um. Esses dois caminhos ficam bloqueados para você ("…já pegou este caminho"), então pegue o restante. Você encontra seu amigo cercado por Fearow e enfrenta os **Pássaros Maus** (Mean Birds). Seu amigo então guia você até o sino, que Blue já pegou.
+6. Blue oferece uma batalha pelo sino. Não dá para recusar (Não apenas repete a pergunta). Derrote **Blue**.
+7. Koga aparece e faz você enfrentá-lo na hora com sua equipe cansada: um único **Venonat, Nv. 80** (responder "Não" muda a fala dele, não a batalha). Segue-se uma cena: a Vovó Kin revela que pagou Koga para se livrar de você, e os Executivos Rocket Ariana, Archie e Maxie aparecem. Koga se recusa a entregar você e pede ajuda. Você então trava uma **batalha individual contra o Executivo Maxie** (Ninetales, Camerupt, Torkoal, Blaziken, Magmortar, Magcargo, todos Nv. 50). Perder esta não faz você desmaiar; a história continua de qualquer jeito. Guardas florestais chegam e vocês voltam para a cidade.
+8. Fale com Koga no Ginásio: enfrente **Koga**.
 
-**Reward:** Soul Badge, **TM36 Sludge Bomb**, Koga's Pokégear number.
+**Recompensa:** Insígnia da Alma, **TM36 Sludge Bomb**, número de Pokégear de Koga.
 
-**Notes:** every loss except the one against Maxie whites you out. Each battle can be retried: walk back into the forest to the same spot and the scene replays from the start of that part. After the badge, Janine offers Attack EV training for a Rawst Berry (see [Gym sparring partners](02-pewter-to-vermilion.md#gym-sparring-partners-ev-training-for-a-berry)). **HM03 Surf** lies on the ground in the forest, about ten steps north of the forest entrance and a little to the east. Two other forest items, a Toxic Orb (west of the entrance area) and a Toxic Plate (in the north-west part of the forest), plus Koga's three disciples only appear once the bell story is over.
+**Observações:** toda derrota exceto a contra Maxie faz você desmaiar. Cada batalha pode ser tentada novamente: volte para o mesmo ponto na floresta e a cena toca desde o início daquela parte. Após a insígnia, Janine oferece treino de EVs de Ataque por uma Rawst Berry (veja [Parceiros de treino de Ginásio](02-pewter-to-vermilion.md#parceiros-de-treino-de-ginásio-treino-de-evs-por-uma-berry)). **HM03 Surf** fica no chão na floresta, cerca de dez passos ao norte da entrada da floresta e um pouco para leste. Outros dois itens da floresta, uma Toxic Orb (a oeste da área da entrada) e uma Toxic Plate (na parte noroeste da floresta), além dos três discípulos de Koga, só aparecem depois que a história do sino termina.
 
-*Source:* file 804 (script 11, script 12/L2075; opening cutscene lines 504#16–19), file 807 (script 5/L303), file 806 (scripts 2, 9, 14; L2097, L1931), file 61 (L2224–L7367; Mean Birds trainer 331 @2520, Blue 285 @3815, Koga 286 @4863, Maxie 981 @6373 as `TrainerBattle 981 0 1 0` with no win check). Final Gym battle: trainer 257. Positions: Gym door ≈1195,439, preserve gate ≈1234,403, Green/Red ≈1225,414, Janine-as-Koga ≈7,17 in the Gym; forest items Surf ≈60,53, Toxic Orb ≈41,50, Toxic Plate ≈33,25 (forest entrance ≈52,63). Retries: the forest scenes are step triggers that only switch off after a win (vars 0x40d8/0x40d9 for the Mean Birds and the Blue/Koga/Maxie scene, set at L2690 and L7345).
+*Fonte:* arquivo 804 (script 11, script 12/L2075; cena de abertura falas 504#16–19), arquivo 807 (script 5/L303), arquivo 806 (scripts 2, 9, 14; L2097, L1931), arquivo 61 (L2224–L7367; Pássaros Maus treinador 331 @2520, Blue 285 @3815, Koga 286 @4863, Maxie 981 @6373 como `TrainerBattle 981 0 1 0` sem verificação de vitória). Batalha final do Ginásio: treinador 257. Posições: porta do Ginásio ≈1195,439, portão da reserva ≈1234,403, Green/Red ≈1225,414, Janine-como-Koga ≈7,17 no Ginásio; itens da floresta Surf ≈60,53, Toxic Orb ≈41,50, Toxic Plate ≈33,25 (entrada da floresta ≈52,63). Novas tentativas: as cenas da floresta são gatilhos por passo que só desligam após uma vitória (vars 0x40d8/0x40d9 para os Pássaros Maus e a cena de Blue/Koga/Maxie, definidas em L2690 e L7345).
 
-## Fuchsia Forest: Koga's disciples
+## Floresta de Fuchsia: os discípulos de Koga
 <!-- quest: kind=side; id=q-0086 -->
 
-**Where:** Fuchsia Forest, in the north-east part near the bell clearing (after the bell story).
+**Onde:** Floresta de Fuchsia, na parte nordeste perto da clareira do sino (após a história do sino).
 
-| Disciple | What he offers |
+| Discípulo | O que oferece |
 |---|---|
-| Snake specialist (with a Seviper, northernmost of the three) | Single or Double Battle (Super Nerd Ulrich), any time |
-| Healer (with a Blissey, west of the other two) | Free full heal |
-| "Forbidden jutsu" disciple (with a Toxicroak, furthest east) | Offers "a forbidden jutsu made especially for attracting the opposite sex. Want to learn it?" Answer **Yes** for **TM45 Attract** (once). No: "You're not interested in the opposite sex at all?", and you can ask again. |
+| Especialista em cobras (com um Seviper, o mais ao norte dos três) | Batalha Individual ou em Dupla (Super Nerd Ulrich), a qualquer hora |
+| Curandeiro (com uma Blissey, a oeste dos outros dois) | Cura total gratuita |
+| Discípulo do "jutsu proibido" (com um Toxicroak, mais a leste) | Oferece "um jutsu proibido feito especialmente para atrair o sexo oposto. Quer aprender?" Responda **Sim** para **TM45 Attract** (uma vez). Não: "Você não tem interesse nenhum no sexo oposto?", e você pode perguntar de novo. |
 
-*Source:* file 61 (scripts 15, 17, 19; L3580, L3659, L3717; TM45 flag 1838; offer line 90#184). Ulrich is trainer 478. Positions: snake specialist ≈63,12, healer ≈55,17, jutsu disciple ≈71,18.
+*Fonte:* arquivo 61 (scripts 15, 17, 19; L3580, L3659, L3717; TM45 flag 1838; linha de oferta 90#184). Ulrich é treinador 478. Posições: especialista em cobras ≈63,12, curandeiro ≈55,17, discípulo do jutsu ≈71,18.
 
-## Fuchsia City: the lost boy Taro (Kangaskhan and the poachers)
+## Fuchsia City: o garoto perdido Taro (Kangaskhan e os caçadores)
 <!-- quest: kind=side; id=q-0087 -->
 
-**Where:** a couple in the north of Fuchsia, a few steps south of the Safari Zone entrance; the Fuchsia Forest (the Kangaskhan is in the north-west part); Koga in the Gym.
+**Onde:** um casal no norte de Fuchsia, alguns passos ao sul da entrada da Safari Zone; a Floresta de Fuchsia (o Kangaskhan fica na parte noroeste); Koga no Ginásio.
 
-**Who gets it / when:** the Kangaskhan only appears in the forest once the bell story is over (after the rangers send you back to town, step 7 of the Soul Badge trial).
+**Quem recebe / quando:** o Kangaskhan só aparece na floresta depois que a história do sino termina (depois que os guardas florestais mandam você de volta para a cidade, passo 7 da prova da Insígnia da Alma).
 
-**How it works:**
-1. In the forest, talk to the lone **Kangaskhan** in the north-west part: "Try to catch it?" → **Yes**. You fight it (Lv. 30, a trainer-style battle, so you can't catch it). It calls its herd, and a wild boy ("Dadadada!") appears and leads them away.
-2. Tell the **couple in Fuchsia** (they lost their son Taro years ago). They want to search the forest.
-3. Ask **Koga** in the Gym. He tells the guards to let them in.
-4. Tell the couple. They leave for the forest. Find them there, a couple of steps east of where the Kangaskhan stood, and talk to them: poachers are rounding up the Kangaskhan, with Taro among them. **"Help drive off the poachers?" → Yes**, then win the Double Battle (Roughneck Anthony + Shady Guy Bunta).
-5. The family is reunited. Talk to the parents again.
+**Como funciona:**
+1. Na floresta, fale com o **Kangaskhan** solitário na parte noroeste: "Tentar capturá-lo?" → **Sim**. Você o enfrenta (Nv. 30, batalha estilo treinador, então não dá para capturar). Ele chama sua manada, e um garoto selvagem ("Dadadada!") aparece e os leva embora.
+2. Conte ao **casal em Fuchsia** (eles perderam o filho Taro anos atrás). Eles querem procurar na floresta.
+3. Peça a **Koga** no Ginásio. Ele manda os guardas deixarem o casal entrar.
+4. Avise o casal. Eles vão para a floresta. Encontre-os lá, alguns passos a leste de onde o Kangaskhan ficava, e fale com eles: caçadores ilegais estão cercando os Kangaskhan, com Taro no meio. **"Ajudar a espantar os caçadores?" → Sim**, depois vença a Batalha em Dupla (Valentão Anthony + Cara Suspeito Bunta).
+5. A família se reencontra. Fale com os pais novamente.
 
-**Reward:** **PP Max ×3** from the parents. Then visit the **rangers' house** (north-east Fuchsia, a few steps south-west of the forest preserve gate): the ranger by the window gives **TM47 Steel Wing** for saving the Kangaskhan.
+**Recompensa:** **PP Max ×3** dos pais. Depois visite a **casa dos guardas florestais** (nordeste de Fuchsia, alguns passos a sudoeste do portão da reserva florestal): o guarda junto à janela dá **TM47 Steel Wing** por salvar os Kangaskhan.
 
-**Notes:** **answering No in step 4 is permanent.** The poachers take the herd, Taro runs off for good, the parents stay behind grieving, and the ranger later reports finding a little boy's body. No rewards. Losing the poacher battle only whites you out: talk to the parents again to retry. Koga is hidden during the Saffron takeover, so step 3 has to wait until Saffron is freed if you haven't done it by then.
+**Observações:** **responder Não no passo 4 é permanente.** Os caçadores levam a manada, Taro foge para sempre, os pais ficam para trás sofrendo, e o guarda depois relata ter encontrado o corpo de um garotinho. Sem recompensas. Perder a batalha contra os caçadores apenas faz você desmaiar: fale com os pais novamente para tentar de novo. Koga fica oculto durante a ocupação de Saffron, então o passo 3 precisa esperar Saffron ser libertada se você ainda não tiver feito até lá.
 
-*Source:* file 61 (scripts 6, 8, 9; L3094, L3389, L4170; poachers are trainers 334 + 335), file 804 (scripts 15, 16), file 806 (script 2/L1845), file 810 (script 5/L367). Positions: couple ≈1217,408; Kangaskhan ≈36,16 and couple ≈38,16 in the forest; rangers' house door ≈1229,407 (warp to the middle room of the shared house map, ranger script 5 at ≈40,5). The ≈1222,435 door leads to Baoba's family room.
+*Fonte:* arquivo 61 (scripts 6, 8, 9; L3094, L3389, L4170; caçadores são treinadores 334 + 335), arquivo 804 (scripts 15, 16), arquivo 806 (script 2/L1845), arquivo 810 (script 5/L367). Posições: casal ≈1217,408; Kangaskhan ≈36,16 e casal ≈38,16 na floresta; porta da casa dos guardas florestais ≈1229,407 (warp para a sala do meio do mapa compartilhado da casa, guarda script 5 em ≈40,5). A porta ≈1222,435 leva à casa da família de Baoba.
 
-## Fuchsia City: show the ranger a Golem
+## Fuchsia City: mostre um Golem ao guarda florestal
 <!-- quest: kind=side; id=q-0088 -->
 
-**Where:** the rangers' house in north-east Fuchsia (a few steps south-west of the forest preserve gate). The ranger stands just inside, two steps up and one to the right of the door.
+**Onde:** a casa dos guardas florestais no nordeste de Fuchsia (alguns passos a sudoeste do portão da reserva florestal). O guarda fica logo lá dentro, dois passos acima e um à direita da porta.
 
-**How it works:** "If you have a Golem, could you show it to me?" → Yes, and pick a **Golem** from your party.
+**Como funciona:** "Se você tiver um Golem, poderia me mostrar?" → Sim, e escolha um **Golem** da sua equipe.
 
-**Reward:** **TM64 Explosion** (once).
+**Recompensa:** **TM64 Explosion** (uma única vez).
 
-**Notes:** anything else gets "That's not a Golem...". You can ask again.
+**Observações:** qualquer outro Pokémon gera "Isso não é um Golem...". Você pode perguntar de novo.
 
-*Source:* file 810 (script 6, L420). Rangers' house door ≈1229,407 (not ≈1222,435, which is Baoba's family room); ranger ≈37,6.
+*Fonte:* arquivo 810 (script 6, L420). Porta da casa dos guardas florestais ≈1229,407 (não ≈1222,435, que é a casa da família de Baoba); guarda ≈37,6.
 
-## Fuchsia City: Goh and the Tropius on display (choice, no reward)
+## Fuchsia City: Goh e o Tropius em exposição (escolha, sem recompensa)
 <!-- quest: kind=side; id=q-0089; missable=yes -->
 
-**Where:** the Tropius exhibit a few steps south-west of the Safari Zone entrance. Goh stands next to it.
+**Onde:** o estande do Tropius alguns passos a sudoeste da entrada da Safari Zone. Goh fica parado ao lado dele.
 
-**How it works:** talk to Goh. He wants to throw one Ball at the display Tropius to register it. **"Stop Goh from catching the Tropius?"**
+**Como funciona:** fale com Goh. Ele quer jogar uma Poké Ball no Tropius em exposição para registrá-lo. **"Impedir Goh de capturar o Tropius?"**
 
-| Answer | Result |
+| Escolha | Resultado |
 |---|---|
-| Yes | You battle **Goh** (Lv. 45–46 team). Win: he storms off. Lose: he catches it anyway, releases it and mocks you (no white-out). |
-| No | He catches it, registers it and releases it. |
+| Sim | Você enfrenta **Goh** (equipe Nv. 45–46). Vitória: ele sai irritado. Derrota: ele captura mesmo assim, solta e zomba de você (sem desmaio). |
+| Não | Ele captura, registra e solta. |
 
-Either way Goh leaves and there is no item.
-**Notes:** Goh disappears for good when Team Rocket takes over Saffron.
+De qualquer maneira Goh vai embora e não há nenhum item.
+**Observações:** Goh desaparece para sempre quando a Equipe Rocket ocupa Saffron.
 
-*Source:* file 804 (script 14, L4293, L4759, L5503; Goh is trainer 323; hide flag 1683, set by the takeover, file 17 @12119). Exhibit ≈1207,408, Goh ≈1207,411.
+*Fonte:* arquivo 804 (script 14, L4293, L4759, L5503; Goh é treinador 323; flag de ocultação 1683, ativada pela ocupação, arquivo 17 @12119). Estande ≈1207,408, Goh ≈1207,411.
 
-## Fuchsia City: Cynthia and Steven (after the Soul Badge, before the Saffron takeover)
+## Fuchsia City: Cynthia e Steven (após a Insígnia da Alma, antes da ocupação de Saffron)
 <!-- quest: kind=side; id=q-0090; missable=yes -->
 
-**Where:** Cynthia with her Garchomp just below and left of the Gym door. Steven with his Metagross in the Safari Zone entrance building, on the left side.
+**Onde:** Cynthia com seu Garchomp logo abaixo e à esquerda da porta do Ginásio. Steven com seu Metagross no prédio de entrada da Safari Zone, no lado esquerdo.
 
-**Who gets it / when:** they appear when you get the Soul Badge.
+**Quem recebe / quando:** eles aparecem quando você conquista a Insígnia da Alma.
 
-**How it works:** each asks for a battle. Say Yes: **Cynthia** (Garchomp Lv. 55, Spiritomb Lv. 53, Scizor Lv. 53, Lucario Lv. 54, Roserade Lv. 54, Milotic Lv. 53) or **Steven** (Metagross Lv. 55, Aggron Lv. 54, Claydol Lv. 53, Armaldo Lv. 65, Cradily Lv. 54, Skarmory Lv. 53). One battle each.
+**Como funciona:** cada um pede uma batalha. Diga Sim: **Cynthia** (Garchomp Nv. 55, Spiritomb Nv. 53, Scizor Nv. 53, Lucario Nv. 54, Roserade Nv. 54, Milotic Nv. 53) ou **Steven** (Metagross Nv. 55, Aggron Nv. 54, Claydol Nv. 53, Armaldo Nv. 65, Cradily Nv. 54, Skarmory Nv. 53). Uma batalha cada.
 
-**Notes:** **missable.** When Team Rocket takes over Saffron (Sabrina laughs in Pokémon Tower), both disappear. If you already have the Soul Badge by then (the usual order), they never come back. If the takeover starts before you have the badge, Koga is away until Saffron is freed; earning the Soul Badge after that still brings them out. Losing to either whites you out; they stay and you can try again.
+**Observações:** **perdível.** Quando a Equipe Rocket ocupa Saffron (Sabrina ri na Torre Pokémon), ambos desaparecem. Se você já tiver a Insígnia da Alma até lá (a ordem normal), eles nunca voltam. Se a ocupação começar antes de você ter a insígnia, Koga fica fora até Saffron ser libertada; conquistar a Insígnia da Alma depois disso ainda os faz aparecer. Perder para qualquer um faz você desmaiar; eles continuam lá e você pode tentar de novo.
 
-*Source:* file 804 (script 32), file 119 (script 15, L3128; Steven's win flag 1864 is set only after a win), file 806 (L1981), file 17 (L12127). Cynthia is trainer 502, Steven 504. Both are hidden by flag 1207: cleared only by the Soul Badge scene (file 806 @1981), set by the takeover (file 17 @12127). Cynthia ≈1193,442; Steven ≈2,9 in the Safari Zone entrance building. Koga is hidden by flag 755 (takeover sets it, file 17 @12015; liberation clears it, file 834 @5968).
+*Fonte:* arquivo 804 (script 32), arquivo 119 (script 15, L3128; flag de vitória de Steven 1864 só é ativada após vencer), arquivo 806 (L1981), arquivo 17 (L12127). Cynthia é treinadora 502, Steven 504. Ambos são ocultados pela flag 1207: limpa apenas pela cena da Insígnia da Alma (arquivo 806 @1981), ativada pela ocupação (arquivo 17 @12127). Cynthia ≈1193,442; Steven ≈2,9 no prédio de entrada da Safari Zone. Koga é ocultado pela flag 755 (ocupação a ativa, arquivo 17 @12015; libertação a limpa, arquivo 834 @5968).
 
-## Fuchsia City: small extras
+## Fuchsia City: pequenos extras
 <!-- quest: kind=side; id=q-0091 -->
 
-- **Rock-type fan** (Pokémon Center, right-hand side): "Do you like Rock-type Pokémon?" → Yes for **TM71 Stone Edge** (once; No can be retried).
-- **Shard trader** (north-east part of town, a few steps below the rangers' house): one Shard for a set of three Berries: Red → Persim/Razz/Pomeg, Blue → Bluk/Kelpsy/Cornn, Yellow → Pinap/Grepa/Nomel, Green → Wepear/Hondew/Durin. Repeatable. He refuses if you can't carry the set.
-- **Safari Ball seller** (north-west corner of town): 1 for $1,500, 5 for $7,000, 10 for $13,500, as often as you like.
-- **Photographer** (by the Route 19 gate at the south edge of town) only on Tuesdays and Saturdays.
-- **Baoba's family house** (the door in the middle of the south part of town, just above the Dodrio owner): a man talks about Surf and hints at the Safari Zone. Once you carry **HM04 Strength** he asks instead: "You already have the Strength HM? Then have you found a way to use it to move this big boulder in my house?" Flavour only, no reward. (The Chinese says "Surf TM", but the item he checks is HM04, and moving boulders is Strength's job, so the English says Strength.)
+- **Fã do tipo Pedra** (Centro Pokémon, lado direito): "Você gosta de Pokémon do tipo Pedra?" → Sim para **TM71 Stone Edge** (uma vez; Não pode ser tentado de novo).
+- **Trocador de Shards** (parte nordeste da cidade, alguns passos abaixo da casa dos guardas florestais): um Shard por um trio de Berries: Red → Persim/Razz/Pomeg, Blue → Bluk/Kelpsy/Cornn, Yellow → Pinap/Grepa/Nomel, Green → Wepear/Hondew/Durin. Repetível. Ele recusa se você não puder carregar o conjunto.
+- **Vendedor de Safari Balls** (canto noroeste da cidade): 1 por $1.500, 5 por $7.000, 10 por $13.500, quantas vezes quiser.
+- **Fotógrafo** (junto ao portão da Rota 19 na borda sul da cidade) apenas às terças e aos sábados.
+- **Casa da família de Baoba** (a porta no meio da parte sul da cidade, logo acima do dono do Dodrio): um homem fala sobre Surf e dá uma dica sobre a Safari Zone. Assim que você carrega **HM04 Strength** ele pergunta: "Você já tem o HM de Strength? Então já descobriu como usá-lo para mover esta pedra grande na minha casa?" Apenas ambientação, sem recompensa. (O chinês diz "TM de Surf", mas o item que ele verifica é HM04, e mover pedras é trabalho de Strength, então o texto traduzido diz Strength.)
 
-*Source:* file 807 (script 2), file 804 (scripts 9, 24; L1445), file 810 (script 3: `HasItem 423` = HM04, line 509#6). Positions: Rock-type fan ≈13,13 in the Pokémon Center; Shard trader ≈1230,414; Safari Ball seller ≈1194,405; photographer ≈1201,445; Baoba family door ≈1222,435 (man ≈69,5 in its room).
+*Fonte:* arquivo 807 (script 2), arquivo 804 (scripts 9, 24; L1445), arquivo 810 (script 3: `HasItem 423` = HM04, linha 509#6). Posições: fã do tipo Pedra ≈13,13 no Centro Pokémon; trocador de Shards ≈1230,414; vendedor de Safari Balls ≈1194,405; fotógrafo ≈1201,445; porta da família de Baoba ≈1222,435 (homem ≈69,5 na sala dele).
 
-## Route 18: Lara and the Tauros (unlocks the battle marathon)
+## Rota 18: Lara e o Tauros (libera a maratona de batalhas)
 <!-- quest: kind=side; id=q-0092 -->
 
-**Where:** Route 18 east of the gatehouse, the Fuchsia side. Lara and her Ponyta stand a few steps south-east of the gatehouse's east door, and the Tauros graze nearby, just south of the gatehouse.
+**Onde:** Rota 18 a leste da guarita, o lado de Fuchsia. Lara e sua Ponyta ficam alguns passos a sudeste da porta leste da guarita, e os Tauros pastam por perto, logo ao sul da guarita.
 
-**Who gets it / when:** while the marathon hasn't been run or cancelled yet.
+**Quem recebe / quando:** enquanto a maratona ainda não tiver sido corrida nem cancelada.
 
-**How it works:**
-1. Talk to the grazing Tauros just south of the gatehouse. It charges: battle a **Tauros, Lv. 50**. Losing whites you out.
-2. Lara calms it and introduces herself. She invites you to the **battle marathon on Route 15**. Answer Yes. If you say No, she keeps asking until you do.
-3. She leaves for the venue. Until you do this, the Route 15 entrance from Fuchsia is closed ("getting ready for the Pokémon battle marathon").
+**Como funciona:**
+1. Fale com o Tauros pastando logo ao sul da guarita. Ele investe: enfrente um **Tauros, Nv. 50**. Perder faz você desmaiar.
+2. Lara o acalma e se apresenta. Ela convida você para a **maratona de batalhas na Rota 15**. Responda Sim. Se disser Não, ela continua perguntando até você aceitar.
+3. Ela parte para o local. Até você fazer isso, a entrada da Rota 15 vindo de Fuchsia fica fechada ("preparando-se para a maratona de batalhas Pokémon").
 
-*Source:* file 210 (scripts 6, 9; L1158–L3666; available while var 0x40db = 0; leaving sets flag 1198). Lara ≈1167,433–434, Tauros ≈1160,434.
+*Fonte:* arquivo 210 (scripts 6, 9; L1158–L3666; disponível enquanto var 0x40db = 0; sair ativa flag 1198). Lara ≈1167,433–434, Tauros ≈1160,434.
 
-## Route 15 → Route 14: the Cape Battle Marathon (missable)
+## Rota 15 → Rota 14: a Maratona de Batalha do Cabo (perdível)
 <!-- quest: kind=side; id=q-0093; missable=yes -->
 
-**Where:** Route 15, entered from the Fuchsia gatehouse. The receptionist stands a few steps east of the gatehouse exit.
+**Onde:** Rota 15, entrando pela guarita de Fuchsia. A recepcionista fica alguns passos a leste da saída da guarita.
 
-**Who gets it / when:** after Lara's invitation (previous entry). Sign up with the receptionist ("just one entry spot left").
+**Quem recebe / quando:** após o convite da Lara (entrada anterior). Inscreva-se com a recepcionista ("só resta uma vaga").
 
-**How it works:** four stages. There's a healer at the far east end of Route 15 between stages.
+**Como funciona:** quatro estágios. Há uma curandeira na ponta extremo leste da Rota 15 entre os estágios.
 
-| Stage | Where | What |
+| Estágio | Onde | O quê |
 |---|---|---|
-| 1 | Route 15 west | Beat two wild Pokémon: **Nidoqueen Lv. 55** and **Machamp Lv. 55**. Catching them or running away also counts; only a loss whites you out. |
-| 2 | Route 15 middle | Beat four trainers **in order**: Hiker Keith (Rock types), Firebreather Ollie, Black Belt Hal (the "every punch lands" fighter) and Aroma Lady Libby (with perfume). You can't walk past one you haven't beaten. Then a fifth, stronger trainer, Scientist Rom, offers an optional battle: **Yes** → battle; a win gives a full heal and **2 Heal Balls**. **No** → skip. |
-| 3 | Route 15 east | Single battle against **Lass Kay**, the contestant who arrived with you (Omastar Lv. 46, Clefable Lv. 47, Mismagius Lv. 46). |
-| 4 | Route 14 (go east down the steps) | Beat staff member **Ace Trainer Don** (Togekiss Lv. 48, Bronzong Lv. 49, Salamence Lv. 50, Butterfree Lv. 48). Then **Jessie** and **James** ambush the race and you fight them back to back (Lv. 47–48 teams; James also has Growlithe Lv. 45 and Meowth Lv. 20). Lara twists her ankle and sends you on. Near the finish, **Bird Keeper Dudley** (Dodrio Lv. 50, Crobat Lv. 49, Dugtrio Lv. 49) tries to stop you. |
+| 1 | Rota 15 oeste | Derrote dois Pokémon selvagens: **Nidoqueen Nv. 55** e **Machamp Nv. 55**. Capturá-los ou fugir também conta; apenas perder faz você desmaiar. |
+| 2 | Rota 15 meio | Derrote quatro treinadores **em ordem**: Montanhista Keith (tipos Pedra), Cospe-Fogo Ollie, Faixa-Preta Hal (o lutador de "todo soco acerta") e Dama do Aroma Libby (com perfume). Não dá para passar por um que você ainda não venceu. Depois, um quinto treinador mais forte, Cientista Rom, oferece uma batalha opcional: **Sim** → batalha; vencer dá cura total e **2 Heal Balls**. **Não** → pular. |
+| 3 | Rota 15 leste | Batalha individual contra **Garota Kay**, a competidora que chegou com você (Omastar Nv. 46, Clefable Nv. 47, Mismagius Nv. 46). |
+| 4 | Rota 14 (desça os degraus para leste) | Derrote o membro da equipe **Treinador Ás Don** (Togekiss Nv. 48, Bronzong Nv. 49, Salamence Nv. 50, Butterfree Nv. 48). Depois **Jessie** e **James** emboscam a corrida e você os enfrenta em seguida (equipes Nv. 47–48; James também tem Growlithe Nv. 45 e Meowth Nv. 20). Lara torce o tornozelo e manda você seguir em frente. Perto da chegada, **Ornitólogo Dudley** (Dodrio Nv. 50, Crobat Nv. 49, Dugtrio Nv. 49) tenta impedir você. |
 
-Losing any battle before Dudley whites you out. **Losing to Dudley is allowed:** he wins the race instead.
+Perder qualquer batalha antes de Dudley faz você desmaiar. **Perder para Dudley é permitido:** ele vence a corrida em seu lugar.
 
-**Reward:**
-- **Beat Dudley (you win the race):** Large Supplement Set = **2 Rare Candies, PP Max, HP Up, Protein, Iron, Carbos, Calcium, Zinc**.
-- **Lose to Dudley:** Small Supplement Set = **2 Rare Candies, PP Max**.
-- Either way Lara gives you a **Heart Scale**. Later she stands on Route 18 again and teaches **Yawn** for free (repeatable).
+**Recompensa:**
+- **Derrotar Dudley (você vence a corrida):** Conjunto Grande de Suplementos = **2 Rare Candies, PP Max, HP Up, Protein, Iron, Carbos, Calcium, Zinc**.
+- **Perder para Dudley:** Conjunto Pequeno de Suplementos = **2 Rare Candies, PP Max**.
+- De qualquer forma Lara dá a você uma **Heart Scale**. Mais tarde ela fica na Rota 18 novamente e ensina **Yawn** de graça (repetível).
 
-**Notes:**
-- **Missable:** if the marathon hasn't been run when Sabrina laughs in Pokémon Tower (the [Saffron takeover](#saffron-city-the-team-rocket-takeover-what-it-closes)), the game cancels it. Lara goes back to Route 18 but never offers Yawn, and the prizes are gone.
-- While the marathon is pending, the Route 13 → Route 14 path is blocked by a Southeast League member ("Route 14 is getting ready for the marathon"). The block lifts once the marathon is finished or cancelled.
+**Observações:**
+- **Perdível:** se a maratona ainda não tiver sido feita quando Sabrina rir na Torre Pokémon (a [ocupação de Saffron](#saffron-city-a-ocupação-da-equipe-rocket-o-que-ela-fecha)), o jogo a cancela. Lara volta à Rota 18 mas nunca oferece Yawn, e os prêmios somem.
+- Enquanto a maratona está pendente, a passagem Rota 13 → Rota 14 fica bloqueada por um membro da Liga do Sudeste ("A Rota 14 está se preparando para a maratona"). O bloqueio sai quando a maratona termina ou é cancelada.
 
-*Source:* file 203 (scripts 2, 4–9, 14; L1125–L4647; stage 2 trainers 375, 376, 372, 394, optional 353; stage 3 trainer 426 single), file 202 (script 3, L974–L3606; Don 463, Jessie 464, James 465, Dudley 466 as `TrainerBattle 466 0 1 0`), file 201 (script 28, coord gated by var 0x40db = 0), file 210 (script 9, L1322), file 17 L12563 (cancel sets var 0x40db = 2). Positions: receptionist ≈1253,423, healer ≈1334,431, stage 2 ≈1278–1292,433.
+*Fonte:* arquivo 203 (scripts 2, 4–9, 14; L1125–L4647; estágio 2 treinadores 375, 376, 372, 394, opcional 353; estágio 3 treinadora 426 individual), arquivo 202 (script 3, L974–L3606; Don 463, Jessie 464, James 465, Dudley 466 como `TrainerBattle 466 0 1 0`), arquivo 201 (script 28, coordenada controlada por var 0x40db = 0), arquivo 210 (script 9, L1322), arquivo 17 L12563 (cancelamento define var 0x40db = 2). Posições: recepcionista ≈1253,423, curandeira ≈1334,431, estágio 2 ≈1278–1292,433.
 
-## Fuchsia City: the Dodrio owner's White Flute (Battle Marathon; before the Saffron takeover)
+## Fuchsia City: a White Flute do dono do Dodrio (Maratona de Batalha; antes da ocupação de Saffron)
 <!-- quest: kind=side; id=q-0094; missable=yes -->
 
-**Where:** in Fuchsia, a man with a Dodrio (in the south part of town, a few steps below the door of Baoba's family house) and a woman with an Electrode (in the north, a few steps south-east of the Safari Zone entrance).
+**Onde:** em Fuchsia, um homem com um Dodrio (na parte sul da cidade, alguns passos abaixo da porta da casa da família de Baoba) e uma mulher com um Electrode (no norte, alguns passos a sudeste da entrada da Safari Zone).
 
-**Who gets it / when:** after you finish the Battle Marathon (win or lose against Dudley) that Lara invites you to on Route 18 (held on Route 15; see [Route 18: Lara and the Tauros](#route-18-lara-and-the-tauros-unlocks-the-battle-marathon) and [the Cape Battle Marathon](#route-15--route-14-the-cape-battle-marathon-missable)). While the marathon is running, both owners are away.
+**Quem recebe / quando:** depois que você terminar a Maratona de Batalha (vencendo ou perdendo contra Dudley) para a qual Lara convida você na Rota 18 (realizada na Rota 15; veja [Rota 18: Lara e o Tauros](#rota-18-lara-e-o-tauros-libera-a-maratona-de-batalhas) e [a Maratona de Batalha do Cabo](#rota-15--rota-14-a-maratona-de-batalha-do-cabo-perdível)). Enquanto a maratona estiver em andamento, ambos os donos ficam ausentes.
 
-**Reward:** the Dodrio owner gives the **White Flute** (once).
+**Recompensa:** o dono do Dodrio dá a **White Flute** (uma única vez).
 
-**Notes:** **missable.** If the marathon isn't finished when Team Rocket takes over Saffron, the game cancels it. The Dodrio owner then only mentions a speed contest in Johto, and the White Flute is lost.
+**Observações:** **perdível.** Se a maratona não for terminada quando a Equipe Rocket ocupar Saffron, o jogo a cancela. O dono do Dodrio então apenas menciona uma competição de velocidade em Johto, e a White Flute se perde.
 
-*Source:* file 804 (scripts 20, 22; L2499; gives the flute when var 0x40db = 1), file 202 (L3578: both the win and the loss path reach this SetVar 0x40db = 1), file 210 (L3666), file 17 (L12563–L12586; cancel sets 0x40db = 2). Dodrio owner ≈1220,438, Electrode owner ≈1220,406; both hidden by flag 1198 while the marathon is running.
+*Fonte:* arquivo 804 (scripts 20, 22; L2499; dá a flauta quando var 0x40db = 1), arquivo 202 (L3578: tanto o caminho da vitória quanto o da derrota alcançam este SetVar 0x40db = 1), arquivo 210 (L3666), arquivo 17 (L12563–L12586; cancelamento define 0x40db = 2). Dono do Dodrio ≈1220,438, dona do Electrode ≈1220,406; ambos ocultados pela flag 1198 enquanto a maratona está em andamento.
 
-## Route 15: Mack the magician's "show" (talk to the empty-wallet man first)
+## Rota 15: o "show" do mágico Mack (fale primeiro com o homem da carteira vazia)
 <!-- quest: kind=side; id=q-0095 -->
 
-**Where:** Route 15 west: Mack stands with his Exeggcute a few steps north-east of the Fuchsia gatehouse exit. A man at the far east end of Route 15 talks about feeling "empty" after a street magic show. Both appear once the marathon is over, or once the Saffron takeover has cancelled it.
+**Onde:** Rota 15 oeste: Mack fica com seu Exeggcute alguns passos a nordeste da saída da guarita de Fuchsia. Um homem na ponta extremo leste da Rota 15 fala sobre sentir-se "vazio" depois de um show de mágica de rua. Ambos aparecem quando a maratona termina, ou quando a ocupação de Saffron a cancela.
 
-**How it works:**
-1. **First talk to the man at the east end.**
-2. Watch Mack's show (Yes). He hypnotises you and **$10,000 disappears** from your wallet. There's no money check: with less than $10,000 you lose whatever you have.
-3. When he asks what you thought, choose **"There wasn't much of a show..."**. If you've done step 1, you work out what happened and battle Mack. Win: he returns **$10,000** (a full $10,000, even if you had less) and gives **TM85 Dream Eater**.
+**Como funciona:**
+1. **Fale primeiro com o homem na ponta leste.**
+2. Assista ao show de Mack (Sim). Ele hipnotiza você e **$10.000 somem** da sua carteira. Não há verificação de saldo: com menos de $10.000 você perde tudo o que tiver.
+3. Quando ele perguntar o que você achou, escolha **"Não teve muito show aí..."**. Se você fez o passo 1, descobre o golpe e enfrenta Mack. Vitória: ele devolve **$10.000** ($10.000 cheios, mesmo que você tivesse menos) e dá **TM85 Dream Eater**.
 
-**Notes:** "Great magic show! I loved it." or skipping step 1 ends the talk, and the $10,000 stays lost. Each show costs another $10,000, and he only ever refunds one. So talk to the man before the first show. The man later says his wallet was empty.
+**Observações:** "Ótimo show de mágica! Adorei." ou pular o passo 1 encerra a conversa, e os $10.000 continuam perdidos. Cada show custa outros $10.000, e ele só devolve uma vez. Então fale com o homem antes do primeiro show. O homem depois diz que a carteira dele ficou vazia.
 
-*Source:* file 203 (scripts 3, 18; L960–L2314, L3591; `SubMoneyImmediate 10000` at @1022 with no money check, `AddMoney 10000` at @2234/@3678; talking to the man sets flag 1205, the win sets 1206; both hidden by flag 1823 until the marathon ends, file 202 L974/L3446, or is cancelled, file 17 @12590). Mack is trainer 358. Positions: Mack ≈1255,420, the man ≈1333,431.
+*Fonte:* arquivo 203 (scripts 3, 18; L960–L2314, L3591; `SubMoneyImmediate 10000` em @1022 sem checar saldo, `AddMoney 10000` em @2234/@3678; falar com o homem ativa flag 1205, a vitória ativa 1206; ambos ocultados pela flag 1823 até a maratona terminar, arquivo 202 L974/L3446, ou ser cancelada, arquivo 17 @12590). Mack é treinador 358. Posições: Mack ≈1255,420, o homem ≈1333,431.
 
-## Route 14: show her a Chansey
+## Rota 14: mostre uma Chansey a ela
 <!-- quest: kind=side; id=q-0096 -->
 
-**Where:** the north end of Route 14, just south of Route 13: a woman who loves Chansey.
+**Onde:** a ponta norte da Rota 14, logo ao sul da Rota 13: uma mulher que ama Chansey.
 
-**How it works:** talk to her (not on the Bicycle) with a **Chansey leading your party** (first healthy Pokémon).
+**Como funciona:** fale com ela (sem estar na Bicicleta) com uma **Chansey liderando sua equipe** (primeiro Pokémon saudável).
 
-**Reward:** **Lucky Punch** (once; she checks you have bag space).
+**Recompensa:** **Lucky Punch** (uma única vez; ela verifica se você tem espaço na mochila).
 
-*Source:* file 202 (script 6: `PlayerOnBikeCheck`, `GetPartyLeadAlive`, species 113 → L2798; flag 348). Woman ≈1348,387.
+*Fonte:* arquivo 202 (script 6: `PlayerOnBikeCheck`, `GetPartyLeadAlive`, espécie 113 → L2798; flag 348). Mulher ≈1348,387.
 
-## Route 13: the Southeast League (eight representatives and a Champion)
+## Rota 13: a Liga do Sudeste (oito representantes e um Campeão)
 <!-- quest: kind=side; id=q-0097 -->
 
-**Where:** along Route 13. An amateur battle club. The guide stands at the east end (the Route 12 side) and a healer at the west end (the Route 14 side).
+**Onde:** ao longo da Rota 13. Um clube amador de batalhas. O guia fica na ponta leste (o lado da Rota 12) e uma curandeira na ponta oeste (o lado da Rota 14).
 
-**How it works:** each representative asks for a match. Answer Yes, win, and get a one-time gift. Losing whites you out.
+**Como funciona:** cada representante pede uma luta. Responda Sim, vença e ganhe um presente único. Perder faz você desmaiar.
 
-The representatives are listed from east to west, each standing next to their Pokémon:
+Os representantes estão listados de leste a oeste, cada um parado ao lado de seu Pokémon:
 
-| Trainer | Their question | Gift |
+| Treinador | Pergunta dele | Presente |
 |---|---|---|
-| Shady Guy Bob, Rhydon | "Want to have a match?" → Yes | Thick Club |
-| Hiker Grady, Aerodactyl | Yes | Rocky Helmet |
-| Beauty Cassie, Azumarill | Yes | TM55 Brine |
-| Firebreather Stellan, Torkoal | Yes | Heat Rock |
-| Pokéfan Chet, Swalot | Yes | Black Sludge |
-| Sailor Zeke, Pachirisu | Yes | teaches **Thunder Punch** afterwards (free, repeatable) |
-| Lass Eve, Victreebel | "Did you stop here because you caught the scent of my perfume?" → **No** (Yes ends the talk) | Miracle Seed |
-| Psychic Doug, Medicham | Yes | Twisted Spoon |
+| Cara Suspeito Bob, Rhydon | "Quer fazer uma partida?" → Sim | Thick Club |
+| Montanhista Grady, Aerodactyl | Sim | Rocky Helmet |
+| Beldade Cassie, Azumarill | Sim | TM55 Brine |
+| Cospe-Fogo Stellan, Torkoal | Sim | Heat Rock |
+| Pokéfã Chet, Swalot | Sim | Black Sludge |
+| Marinheiro Zeke, Pachirisu | Sim | ensina **Thunder Punch** depois (grátis, repetível) |
+| Garota Eve, Victreebel | "Você parou aqui porque sentiu o aroma do meu perfume?" → **Não** (Sim encerra a conversa) | Miracle Seed |
+| Psíquico Doug, Medicham | Sim | Twisted Spoon |
 
-After all eight, the **Champion, Ace Trainer Gus** (near the guide at the east end, with a Flygon) battles you: Magmar, Dragonair, Kingdra, Rampardos Lv. 35 and **Flygon Lv. 45**.
+Depois de todos os oito, o **Campeão, Treinador Ás Gus** (perto do guia na ponta leste, com um Flygon) enfrenta você: Magmar, Dragonair, Kingdra, Rampardos Nv. 35 e **Flygon Nv. 45**.
 
-**Reward:** **[Lucky Egg](/items/lucky-egg/)**, the title of Southeast League Champion, and two more tutors: the guide teaches **Snarl** and Firebreather Stellan teaches **Flame Wheel** (both free, repeatable). A man standing a few steps south-east of Beauty Cassie can make a Pokémon forget a move at any time.
+**Recompensa:** **[Lucky Egg](/items/lucky-egg/)**, o título de Campeão da Liga do Sudeste e mais dois tutores: o guia ensina **Snarl** e o Cospe-Fogo Stellan ensina **Flame Wheel** (ambos grátis, repetíveis). Um homem parado alguns passos a sudeste da Beldade Cassie pode fazer um Pokémon esquecer um golpe a qualquer momento.
 
-*Source:* file 201 (scripts 4–11, 22, 23; L1395–L2218, L1844; Champion title flag 2004). Route 13 spans ≈1345–1434, z 362–375. Positions: guide ≈1433,362, healer ≈1345,370, Bob ≈1412,370, Hiker Grady ≈1402,372, Cassie ≈1389,370, Stellan ≈1387,369, Chet ≈1381,370, Zeke ≈1370,373, Eve ≈1358,371, Doug ≈1349,372, Champion Gus ≈1424,368, move forgetter ≈1392,374.
+*Fonte:* arquivo 201 (scripts 4–11, 22, 23; L1395–L2218, L1844; flag do título de Campeão 2004). A Rota 13 abrange ≈1345–1434, z 362–375. Posições: guia ≈1433,362, curandeira ≈1345,370, Bob ≈1412,370, Montanhista Grady ≈1402,372, Cassie ≈1389,370, Stellan ≈1387,369, Chet ≈1381,370, Zeke ≈1370,373, Eve ≈1358,371, Doug ≈1349,372, Campeão Gus ≈1424,368, apagador de golpes ≈1392,374.
 
-## Route 12: wake the Snorlax (Poké Flute)
+## Rota 12: acorde o Snorlax (Poké Flute)
 <!-- quest: kind=side; id=q-0098 -->
 
-**Where:** Silence Bridge, Route 12. A Snorlax sleeps across the road east of the Route 11 gate (about 18 steps east of the gate's door). A Berry farmer stands just outside the Route 11 gate. The fighter he hired, Karate King Jet, is stuck right next to the Snorlax, on its east side.
+**Onde:** Silence Bridge, Rota 12. Um Snorlax dorme atravessado na estrada a leste do portão da Rota 11 (cerca de 18 passos a leste da porta do portão). Um cultivador de Berries fica logo do lado de fora do portão da Rota 11. O lutador contratado por ele, Rei do Caratê Jet, está preso bem ao lado do Snorlax, no lado leste dele.
 
-**How it works:** have the **Poké Flute** ([Lavender Town: Mr. Fuji's gifts](03-vermilion-to-celadon.md#lavender-town-mr-fujis-gifts-after-the-tower)). Check the Snorlax → "Play the Poké Flute?" → Yes → battle a wild **Snorlax, Lv. 35**. Knocking it out, catching it or running away all clear the road for good, so if you want it, catch it in this battle. Losing whites you out and the Snorlax stays.
+**Como funciona:** tenha a **Poké Flute** ([Lavender Town: os presentes do Sr. Fuji](03-vermilion-to-celadon.md#lavender-town-os-presentes-do-sr-fuji-após-a-torre)). Examine o Snorlax → "Tocar a Poké Flute?" → Sim → batalha contra um **Snorlax selvagem, Nv. 35**. Nocauteá-lo, capturá-lo ou fugir liberam a estrada para sempre, então se você o quiser, capture-o nesta batalha. Perder faz você desmaiar e o Snorlax continua lá.
 
-**Reward:**
-- The farmer gives **2 Oran, 2 Sitrus and 2 Rowap Berries** (once). After that he teaches **Body Slam** for free (repeatable).
-- Karate King Jet offers a Single or Double Battle, repeatable, no prize.
+**Recompensa:**
+- O cultivador dá **2 Oran, 2 Sitrus e 2 Rowap Berries** (uma única vez). Depois disso ele ensina **Body Slam** de graça (repetível).
+- Rei do Caratê Jet oferece uma Batalha Individual ou em Dupla, repetível, sem prêmio.
 
-*Source:* file 199 (scripts 6, 8, 14; L1384, L1728, L2686, L3119; `WildBattle 143` at @1440, then `CheckBattleWon`, which also counts a flee or a catch as a win, emulator-confirmed for the Victory Road Electrode; a win sets the hide flag 1158 at @1464, a loss goes to `WhiteOut` at L2493). Positions: Snorlax ≈1426–1427,305–306, Route 11 gate door ≈1408,305, farmer ≈1410,305, Jet ≈1428,306.
+*Fonte:* arquivo 199 (scripts 6, 8, 14; L1384, L1728, L2686, L3119; `WildBattle 143` em @1440, depois `CheckBattleWon`, que também conta fuga ou captura como vitória, confirmado em emulador para o Electrode da Victory Road; vitória ativa flag de ocultação 1158 em @1464, derrota vai para `WhiteOut` em L2493). Posições: Snorlax ≈1426–1427,305–306, porta do portão da Rota 11 ≈1408,305, cultivador ≈1410,305, Jet ≈1428,306.
 
-## Route 12: Prof. Birch's Torchic (missable)
+## Rota 12: o Torchic do Prof. Birch (perdível)
 <!-- quest: kind=side; id=q-0099; missable=yes -->
 
-**Where:** south part of Route 12, below the sleeping Snorlax. Prof. Birch stands five steps west of the Fishing Guru's house door. A wild Poochyena is chasing him.
+**Onde:** parte sul da Rota 12, abaixo do Snorlax adormecido. Prof. Birch fica cinco passos a oeste da porta da casa do Guru da Pesca. Um Poochyena selvagem o está perseguindo.
 
-**Who gets it / when:** only **before the Rainbow Badge ceremony**. That scene hides Birch for good.
+**Quem recebe / quando:** apenas **antes da cerimônia da Insígnia do Arco-Íris**. Essa cena oculta Birch para sempre.
 
-**How it works:**
-1. Talk to the Poochyena → "Stop it?" → Yes → battle a wild **Poochyena, Lv. 5**. Knocking it out, catching it or running away all count; losing whites you out.
-2. Birch thanks you and asks you to take his Torchic along. **Yes** → **Torchic, Lv. 5** (optional nickname). With a full party he asks you to make room. Answer No and he waits for you nearby.
+**Como funciona:**
+1. Fale com o Poochyena → "Impedi-lo?" → Sim → batalha contra um **Poochyena selvagem, Nv. 5**. Nocauteá-lo, capturá-lo ou fugir contam; perder faz você desmaiar.
+2. Birch agradece e pede que você leve o Torchic dele junto. **Sim** → **Torchic, Nv. 5** (apelido opcional). Com a equipe cheia ele pede para você abrir espaço. Responda Não e ele espera por você por perto.
 
-**Notes:** you can only reach Birch by waking the Snorlax first ([previous entry](#route-12-wake-the-snorlax-poké-flute)): the Route 11 gate side and the Lavender side both end at it, and Route 13 can't be reached from Fuchsia this early. So wake it before the Rainbow Badge ceremony.
+**Observações:** você só consegue chegar a Birch acordando o Snorlax primeiro ([entrada anterior](#rota-12-acorde-o-snorlax-poké-flute)): tanto o lado do portão da Rota 11 quanto o lado de Lavender terminam nele, e não dá para alcançar a Rota 13 vindo de Fuchsia tão cedo. Portanto, acorde-o antes da cerimônia da Insígnia do Arco-Íris.
 
-*Source:* file 199 (scripts 16, 17; L2249–L2414; `WildBattle 261` @2376, `CheckBattleWon` treats a flee as a win, a loss → L2493 `WhiteOut`), file 853 L3790–L3802 (sets flags 1447, 1448, 417). Reachability: the Snorlax (obj 2) and three invisible blockers (objs 3–5) share flag 1158, set only by waking it (@1464); the gate pocket and the Lavender boardwalk end at it; the south side connects only to Route 13/14, closed from Fuchsia until the marathon and the Cycling Road potion (209 L1708, herbalist hidden by 1800 until the ceremony). Birch ≈1424,318; Fishing Guru's door ≈1429,318.
+*Fonte:* arquivo 199 (scripts 16, 17; L2249–L2414; `WildBattle 261` @2376, `CheckBattleWon` trata fuga como vitória, derrota → L2493 `WhiteOut`), arquivo 853 L3790–L3802 (ativa flags 1447, 1448, 417). Alcance: o Snorlax (obj 2) e três bloqueadores invisíveis (objs 3–5) compartilham flag 1158, ativada apenas ao acordá-lo (@1464); o bolsão do portão e a passarela de Lavender terminam nele; o lado sul conecta apenas à Rota 13/14, fechada a partir de Fuchsia até a maratona e a poção da Rota de Ciclismo (209 L1708, herbalista ocultada por 1800 até a cerimônia). Birch ≈1424,318; porta do Guru da Pesca ≈1429,318.
 
-## Route 12: the fish-zapper and the shiny Milotic (choose how to stop him)
+## Rota 12: o eletrocutador de peixes e o Milotic shiny (escolha como impedi-lo)
 <!-- quest: kind=side; id=q-0100 -->
 
-**Where:** the north part of Route 12, above the Snorlax. A fisherman stands by the water; the blond Guitarist Hugo and his Voltorb are a few steps south-east of him.
+**Onde:** a parte norte da Rota 12, acima do Snorlax. Um pescador fica junto à água; o loiro Guitarrista Hugo e seu Voltorb ficam alguns passos a sudeste dele.
 
-**How it works:**
-1. Talk to the fisherman first. He complains about the fish-zapper.
-2. Talk to Hugo → "Try to talk him out of zapping fish?" → Yes. He laughs at you → "Teach him a lesson?"
+**Como funciona:**
+1. Fale primeiro com o pescador. Ele reclama do eletrocutador de peixes.
+2. Fale com Hugo → "Tentar convencê-lo a parar de dar choque nos peixes?" → Sim. Ele ri de você → "Dar uma lição nele?"
 
-| Choice | What happens | Fisherman's reward |
+| Escolha | O que acontece | Recompensa do pescador |
 |---|---|---|
-| **Yes** | Battle **Guitarist Hugo** (Voltorb Lv. 29, Electrode Lv. 30, Magneton Lv. 30). He promises to stop. | **Dragon Scale** |
-| **No** | A **shiny Milotic** rises from the lake and knocks out his Voltorb. "Milotic is about to attack. Stop it?" | see below |
-| → **Yes** (stop it) | You calm it down and battle the **shiny Milotic, Lv. 40** (catchable). Hugo promises to stop. | **Dragon Scale** |
-| → **No** | Milotic sends Hugo flying and leaves. | nothing (he just cheers) |
+| **Sim** | Enfrente o **Guitarrista Hugo** (Voltorb Nv. 29, Electrode Nv. 30, Magneton Nv. 30). Ele promete parar. | **Dragon Scale** |
+| **Não** | Um **Milotic shiny** emerge do lago e nocauteia o Voltorb dele. "Milotic está prestes a atacar. Impedi-lo?" | veja abaixo |
+| → **Sim** (impedir) | Você o acalma e enfrenta o **Milotic shiny, Nv. 40** (capturável). Hugo promete parar. | **Dragon Scale** |
+| → **Não** | Milotic manda Hugo pelos ares e vai embora. | nada (ele apenas comemora) |
 
-**Notes:** one chance at the Milotic. After either outcome it's gone. Losing any battle whites you out. Losing to the Milotic also ends the quest: Hugo and his Voltorb are gone and the fisherman gives no Dragon Scale. Catching the Milotic or running from it counts as success. Cynthia's line about "a shiny Milotic guards this lake" is the hint.
+**Observações:** uma chance para o Milotic. Após qualquer desfecho ele some. Perder qualquer batalha faz você desmaiar. Perder para o Milotic também encerra a missão: Hugo e seu Voltorb desaparecem e o pescador não dá a Dragon Scale. Capturar o Milotic ou fugir dele conta como sucesso. A fala de Cynthia sobre "um Milotic shiny guarda este lago" é a dica.
 
-*Source:* file 199 (scripts 10, 13; L1820, L2716–L3926, L4395), flag 1159 (Hugo's hide flag; set before the Milotic battle at @4441 and cleared only after a win/catch/flee at @4469; the fisherman's script 13 gives nothing while it's set). Talking to the fisherman sets var 0x40bc = 1. Positions: fisherman ≈1427,280, Hugo ≈1430,286–287.
+*Fonte:* arquivo 199 (scripts 10, 13; L1820, L2716–L3926, L4395), flag 1159 (flag de ocultação de Hugo; ativada antes da batalha do Milotic em @4441 e limpa apenas após vitória/captura/fuga em @4469; o script 13 do pescador não dá nada enquanto ela está ativada). Falar com o pescador define var 0x40bc = 1. Posições: pescador ≈1427,280, Hugo ≈1430,286–287.
 
-## Route 12: the boyfriend who lost his Pokémon (you must lose)
+## Rota 12: o namorado que perdeu seu Pokémon (você precisa perder)
 <!-- quest: kind=side; id=q-0101 -->
 
-**Where:** the north part of Route 12, a couple standing a few steps north-east of the fisherman who complains about the fish-zapper.
+**Onde:** a parte norte da Rota 12, um casal parado alguns passos a nordeste do pescador que reclama do eletrocutador de peixes.
 
-**How it works:**
-1. Talk to the girlfriend first. Team Rocket killed her boyfriend's Pokémon and she asks you to battle him.
-2. Talk to Ace Trainer Newt. He refuses, and a menu opens:
+**Como funciona:**
+1. Fale primeiro com a namorada. A Equipe Rocket matou o Pokémon do namorado dela e ela pede que você batalhe com ele.
+2. Fale com o Treinador Ás Newt. Ele recusa, e abre um menu:
 
-| Option | Result |
+| Opção | Resultado |
 |---|---|
-| "Don't you want revenge?" | he's still afraid, try again |
-| "Man up and snap out of it!" | fails |
-| "You're a useless coward!" | fails |
-| **"You've got a girlfriend!"** | he accepts a battle |
+| "Você não quer vingança?" | ele continua com medo, tente de novo |
+| "Vira homem e acorda!" | falha |
+| "Você é um covarde inútil!" | falha |
+| **"Você tem uma namorada!"** | ele aceita uma batalha |
 
-3. He has a single **Rattata, Lv. 13**. **Lose on purpose** (this battle doesn't white you out). If you win, he wails "I'm worthless!" and you have to try again. If he wins, he gets his confidence back.
+3. Ele tem um único **Rattata, Nv. 13**. **Perca de propósito** (essa batalha não faz você desmaiar). Se vencer, ele lamenta "Eu sou um inútil!" e você precisa tentar de novo. Se ele vencer, recupera a confiança.
 
-   **Watch out:** his Rattata knows only Normal-type moves (Tail Whip, Focus Energy, Quick Attack, Tackle), so a team of only Ghost types can't lose this battle. And a Pokémon with no PP left never uses Struggle, so once your moves run out the battle can't end at all and you have to reset ([known issue](known-issues.md#no-struggle-when-a-pokémon-runs-out-of-pp)). Bring a Pokémon that isn't a Ghost type.
-4. Talk to the girlfriend: **Zoom Lens**.
+   **Cuidado:** o Rattata dele só conhece golpes do tipo Normal (Tail Whip, Focus Energy, Quick Attack, Tackle), então um time só com tipos Fantasma não consegue perder essa batalha. E um Pokémon sem PP nunca usa Struggle, então quando seus golpes acabam a batalha não pode terminar nunca e você precisa reiniciar ([problema conhecido](known-issues.md#sem-struggle-quando-um-pokémon-fica-sem-pp)). Traga um Pokémon que não seja do tipo Fantasma.
+4. Fale com a namorada: **Zoom Lens**.
 
-*Source:* file 199 (scripts 11, 12; L1861–L3102, L2038; talking to her sets var 0x40bb = 1; `TrainerBattle 185, 0, 1, 0` at @1991, trainer 185's Rattata knows Tail Whip, Focus Energy, Quick Attack, Tackle). No Struggle at 0 PP: tested in an emulator on both ROMs (FACTS 2026-10-06, harness `bugreports-20261006/struggle`). Couple ≈1433–1434,273.
+*Fonte:* arquivo 199 (scripts 11, 12; L1861–L3102, L2038; falar com ela define var 0x40bb = 1; `TrainerBattle 185, 0, 1, 0` em @1991, o Rattata do treinador 185 conhece Tail Whip, Focus Energy, Quick Attack, Tackle). Sem Struggle com 0 PP: testado em emulador em ambas as ROMs (FACTS 2026-10-06, harness `bugreports-20261006/struggle`). Casal ≈1433–1434,273.
 
-## Route 12: Bug Catcher Harlan's Butterfree
+## Rota 12: os Butterfree do Caça-Insetos Harlan
 <!-- quest: kind=side; id=q-0102 -->
 
-Continues [Route 9: the Butterfree girl](03-vermilion-to-celadon.md#route-9-the-butterfree-girl-release-it-or-keep-it).
+Continua [Rota 9: a garota do Butterfree](03-vermilion-to-celadon.md#rota-9-a-garota-do-butterfree-soltar-ou-ficar-com-ele).
 
-**Where:** the south end of Route 12.
+**Onde:** a ponta sul da Rota 12.
 
-**Who gets it / when:** only if the Route 9 girl **released** her Butterfree. If she kept it, Harlan only says he's waiting for Butterfree to pass.
+**Quem recebe / quando:** apenas se a garota da Rota 9 **soltou** o Butterfree dela. Se ela ficou com ele, Harlan apenas diz que está esperando Butterfree passarem.
 
-**How it works:** accept his challenge and beat **Bug Catcher Harlan** (two Butterfree, Lv. 32). He says he'll look after these "abandoned" Butterfree:
-- **"Free them. They're off to mate"** → he refuses → **"They were let go to mate"** → he releases both Butterfree to fly south.
-- **"Then take good care of them"** (in either menu) → he keeps them.
+**Como funciona:** aceite o desafio dele e derrote o **Caça-Insetos Harlan** (dois Butterfree, Nv. 32). Ele diz que vai cuidar desses Butterfree "abandonados":
+- **"Solte-os. Eles estão indo procriar"** → ele recusa → **"Eles foram soltos para procriar"** → ele solta os dois Butterfree para voarem para o sul.
+- **"Então cuide bem deles"** (em qualquer menu) → ele fica com eles.
 
-**Reward:** none. If he releases them, the person watching the Butterfree on Two Island (west side of town, just south of the westernmost house) later says Butterfree still come to breed there every year, and Butterfree flutter next to them. Otherwise they say far fewer come.
+**Recompensa:** nenhuma. Se ele os soltar, a pessoa observando os Butterfree em Two Island (lado oeste da cidade, logo ao sul da casa mais a oeste) diz depois que Butterfree ainda vêm procriar lá todo ano, e Butterfree voam perto dela. Caso contrário, diz que vêm muito menos.
 
-*Source:* file 199 (script 21; L2460–L4240; gated by flag 1103, set at file 190 @6229; flag 1342 is cleared at @3547/@4226 and set by file 739 @3347), file 734 (script 1; reads flag 1342). Harlan ≈1428,341.
+*Fonte:* arquivo 199 (script 21; L2460–L4240; controlada pela flag 1103, ativada no arquivo 190 @6229; flag 1342 é limpa em @3547/@4226 e ativada pelo arquivo 739 @3347), arquivo 734 (script 1; lê flag 1342). Harlan ≈1428,341.
 
-## Route 12: the Fishing Guru's Super Rod
+## Rota 12: a Super Rod do Guru da Pesca
 <!-- quest: kind=side; id=q-0103 -->
 
-**Where:** the Fishing Guru's house in the south part of Route 12, below the Snorlax (Prof. Birch first meets you just west of its door).
+**Onde:** a casa do Guru da Pesca na parte sul da Rota 12, abaixo do Snorlax (Prof. Birch encontra você pela primeira vez logo a oeste da porta dela).
 
-**How it works:** he asks whether you love fishing. Answer **Yes** with the **Good Rod** in your bag ([Vermilion City: the Good Rod](03-vermilion-to-celadon.md#vermilion-city-the-good-rod-show-ryochi-a-horsea)). He tells you to beat the anglers on Silence Bridge. Beat all three: **Fisherman Mick** (at the north end of the route), **Sailor Graham** (just north of the Snorlax, on the east side) and **Fisherman Kent** (south of the Guru's house). Then talk to him again.
+**Como funciona:** ele pergunta se você ama pescar. Responda **Sim** com a **Good Rod** na mochila ([Vermilion City: a Good Rod](03-vermilion-to-celadon.md#vermilion-city-a-good-rod-mostre-um-horsea-ao-ryochi)). Ele manda você derrotar os pescadores na Silence Bridge. Derrote todos os três: **Pescador Mick** (na ponta norte da rota), **Marinheiro Graham** (logo ao norte do Snorlax, no lado leste) e **Pescador Kent** (ao sul da casa do Guru). Depois fale com ele novamente.
 
-**Reward:** **Super Rod**. After that, his apprentice gives you **Big Pearls for your Net Balls**: 1 Big Pearl for 5 Net Balls, 3 for 15, or 9 for 45, repeatable. Trade each pearl for a Heart Scale at [Lavender's House of Memories](03-vermilion-to-celadon.md#lavender-town-trade-big-pearls-for-heart-scales).
+**Recompensa:** **Super Rod**. Depois disso, o aprendiz dele dá **Big Pearls pelas suas Net Balls**: 1 Big Pearl por 5 Net Balls, 3 por 15, ou 9 por 45, repetível. Troque cada pérola por uma Heart Scale na [Casa das Memórias de Lavender](03-vermilion-to-celadon.md#lavender-town-troque-big-pearls-por-heart-scales).
 
-**Notes:** if one of the three is still unbeaten, the Guru says his line and nothing else happens. Come back after the last one.
+**Observações:** se um dos três ainda não tiver sido derrotado, o Guru diz sua fala e nada mais acontece. Volte depois do último.
 
-*Source:* file 200 (scripts 1, 2; Super Rod flag 2070; script 2 L332–L504 takes 5/15/45 Net Balls and gives 1/3/9 Big Pearls), trainer flags 1594–1596 (trainers 234–236). Positions: Guru's door ≈1429,318, Mick ≈1420,274, Graham ≈1433,299, Kent ≈1434,327.
+*Fonte:* arquivo 200 (scripts 1, 2; flag da Super Rod 2070; script 2 L332–L504 consome 5/15/45 Net Balls e entrega 1/3/9 Big Pearls), flags dos treinadores 1594–1596 (treinadores 234–236). Posições: porta do Guru ≈1429,318, Mick ≈1420,274, Graham ≈1433,299, Kent ≈1434,327.
 
-## Route 12: the TM salesman
+## Rota 12: o vendedor de TMs
 <!-- quest: kind=side; id=q-0104 -->
 
-**Where:** on the Silence Bridge north of the Snorlax, about 12 steps straight north of it, on the stretch you walk down from Lavender Town. You can reach him without waking the Snorlax.
+**Onde:** na Silence Bridge ao norte do Snorlax, cerca de 12 passos reto ao norte dele, no trecho em que você desce vindo de Lavender Town. Dá para chegar até ele sem acordar o Snorlax.
 
-**How it works:** he sells TMs, one per purchase, as often as you like (no Badge needed):
+**Como funciona:** ele vende TMs, uma por compra, quantas vezes você quiser (sem exigir Insígnia):
 
-| Option | Price |
+| Opção | Preço |
 |---|---|
-| "Roar TM05, $2000" | **TM05 Roar**, $2,000 |
-| "Toxic TM06, $5000" | **TM06 Toxic**, $5,000 |
-| "Bulk Up TM08, $2000" | **TM08 Bulk Up**, $2,000 |
-| "Hidden Power TM10, $6000" | **TM10 Hidden Power**, $6,000 |
+| "Roar TM05, $2000" | **TM05 Roar**, $2.000 |
+| "Toxic TM06, $5000" | **TM06 Toxic**, $5.000 |
+| "Bulk Up TM08, $2000" | **TM08 Bulk Up**, $2.000 |
+| "Hidden Power TM10, $6000" | **TM10 Hidden Power**, $6.000 |
 
-*Source:* file 199 (script 7, obj 1 with no hide flag; one TM per purchase at L1488/L1548/L1608/L1668; items 332, 333, 335, 337; no badge or flag check). Salesman ≈1427,293.
+*Fonte:* arquivo 199 (script 7, obj 1 sem flag de ocultação; uma TM por compra em L1488/L1548/L1608/L1668; itens 332, 333, 335, 337; sem verificação de insígnia ou flag). Vendedor ≈1427,293.
 
-## Route 12: other optional battles
+## Rota 12: outras batalhas opcionais
 <!-- quest: kind=side; id=q-0105; missable=yes -->
 
-- **Cynthia** (at the north end of Route 12, with Gabite) offers a battle against her new catches (Feebas, Spiritomb, Gabite, Lucario, Lv. 25–30). One time only, no prize. She leaves Route 12 after the meeting with President Goodshow and Lance at Silph Co., so it's missable.
-- **Picnicker Lily**, the would-be ninja (in the south part of the route, on the west side): "Want to see?" → Yes → Double Battle → **Poison Barb** (once).
+- **Cynthia** (na ponta norte da Rota 12, com Gabite) oferece uma batalha contra suas novas capturas (Feebas, Spiritomb, Gabite, Lucario, Nv. 25–30). Uma única vez, sem prêmio. Ela deixa a Rota 12 após a reunião com o Presidente Goodshow e Lance na Silph Co., então é perdível.
+- **Piqueniqueira Lily**, a aspirante a ninja (na parte sul da rota, no lado oeste): "Quer ver?" → Sim → Batalha em Dupla → **Poison Barb** (uma vez).
 
-*Source:* file 199 (scripts 15, 19; L2175, L3294); file 795 @976 sets Cynthia's hide flag 1162. Positions: Cynthia ≈1428,268, Lily ≈1411,333.
+*Fonte:* arquivo 199 (scripts 15, 19; L2175, L3294); arquivo 795 @976 ativa flag de ocultação de Cynthia 1162. Posições: Cynthia ≈1428,268, Lily ≈1411,333.
 
-## Resort Zone (Johto): the broke backpacker
+## Resort Zone (Johto): o mochileiro falido
 <!-- quest: kind=side; id=q-0106 -->
 
-**Where:** Resort Zone guesthouse, in the lobby a few steps below the receptionist (with his Geodude).
+**Onde:** pousada da Resort Zone, no saguão alguns passos abaixo da recepcionista (com seu Geodude).
 
-**How it works:** "Could you lend me $10000?" → Yes with at least $10,000.
+**Como funciona:** "Poderia me emprestar $10000?" → Sim tendo pelo menos $10.000.
 
-**Reward:** **Dread Plate** (once). He never pays the $10,000 back.
+**Recompensa:** **Dread Plate** (uma única vez). Ele nunca devolve os $10.000.
 
-**Notes:** the Youngster hogging the laptop upstairs teaches Brave Bird if you *don't* fight him for it, and a guest who trained at Granny Mae's dojo teaches Flare Blitz for one Fast Ball per lesson.
+**Observações:** o Jovem ocupando o notebook lá em cima ensina Brave Bird se você *não* lutar com ele por ele, e um hóspede que treinou no dojo da Granny Mae ensina Flare Blitz por uma Fast Ball por aula.
 
-*Source:* file 117 (script 4, L694; script 7, L752). Backpacker ≈9,7 in the guesthouse.
+*Fonte:* arquivo 117 (script 4, L694; script 7, L752). Mochileiro ≈9,7 na pousada.
 
-## Resort Zone: Misty's date, the Pal Park and the Couples Double Battle
+## Resort Zone: o encontro da Misty, o Pal Park e a Batalha em Dupla de Casais
 <!-- quest: kind=side; id=q-0107 -->
 
-Continues [Misty's romance](02-pewter-to-vermilion.md#cerulean-gym--cerulean-cape-mistys-romance); how partners are chosen is in the [central romance entry](09-ilex-goldenrod.md#romance-route-how-its-unlocked-how-your-partner-is-chosen-and-what-locks-a-partner-out-central-entry).
+Continua [o romance da Misty](02-pewter-to-vermilion.md#ginásio-de-cerulean--cabo-de-cerulean-o-romance-da-misty); como os pares são escolhidos está na [entrada central da rota do romance](09-ilex-goldenrod.md#rota-do-romance-como-desbloquear-como-escolher-seu-par-e-o-que-bloqueia-cada-personagem-guia-central).
 
-**Where:** starts from Misty's date menu in the Cerulean Gym, once you're dating her. You're taken to the Resort Zone.
+**Onde:** começa pelo menu de encontros da Misty no Ginásio de Cerulean, quando você já está namorando com ela. Você é levado à Resort Zone.
 
-**How it works:** a Pal Park catching scene (no input needed), then Misty signs you both up for the Couples Double Battle. Win **four Multi Battles** in a row with Misty as your partner. A blessing ceremony follows and you return to Cerulean City.
+**Como funciona:** uma cena de captura no Pal Park (sem precisar de comandos), depois Misty inscreve vocês dois na Batalha em Dupla de Casais. Vença **quatro Batalhas Múltiplas** seguidas tendo Misty como parceira. Segue-se uma cerimônia de bênção e vocês voltam para Cerulean City.
 
-**Notes:** starting the date removes Misty from the Cerulean Gym.
-- **If you lose a Couples battle**, you white out and Misty is not in the Gym. Find her at the photo spot at the tip of Cerulean Cape: say Yes to her photo (you need room in your album) and the Cape date plays again. Afterwards she's back in the Gym and you can ask for the Resort Zone date again.
-- **If you win**, the date ends in the Gym, but Misty doesn't reappear there or at the Cape, so her next date ("I want you to meet my mom", in Pallet Town) can't be started. The other scenes that send her back to the Gym all belong to the main story, which is over by then, so nothing found brings her back. Save before the date. This looks like a hack bug (tested in an emulator: after the date's ending Misty is neither in the Gym, also after leaving and coming back, nor at the Cape; see [the known issue](known-issues.md#misty-missing-from-cerulean-gym)).
+**Observações:** iniciar o encontro remove Misty do Ginásio de Cerulean.
+- **Se você perder uma batalha de Casais**, você desmaia e Misty não está no Ginásio. Encontre-a no ponto da foto na ponta do Cabo de Cerulean: diga Sim para a foto dela (você precisa de espaço no álbum) e o encontro do Cabo toca novamente. Depois ela volta ao Ginásio e você pode pedir o encontro da Resort Zone de novo.
+- **Se você vencer**, o encontro termina no Ginásio, mas Misty não reaparece lá nem no Cabo, então o próximo encontro dela ("Quero que conheça minha mãe", em Pallet Town) não pode ser iniciado. As outras cenas que a mandam de volta ao Ginásio pertencem todas à história principal, que já acabou até lá, então nada encontrado a traz de volta. Salve antes do encontro. Isso parece um bug da hack (testado em emulador: após o fim do encontro Misty não está nem no Ginásio, mesmo saindo e voltando, nem no Cabo; veja [o problema conhecido](known-issues.md#misty-some-do-ginásio-de-cerulean)).
 
-*Source:* file 758 (L7555–L7857; the date start sets Misty's hide flag 595 at @7636; the Gym's map script, script 8 → L3641, only clears 595 when flag 1645 is clear or flag 2142 is set), file 809 (script 15, L2897–L4348; trainer pairs 426+982, 565+10, 560+915, 674+1023). Next date: var 0x40b5 = 4 (809 @4348, after the warp to the Gym at L4324; 809 never clears 595). Retry after a loss: every loss goes to L4885 `WhiteOut` with var 0x40b5 = 3 (@592) and 595 still set; Route 25's map script (216 script 4 → L3164) then shows the Cape Misty (flag 598), and her Cape date (script 41) ends at L12196, which clears 595 (@12236). With var = 4 she stays hidden at the Cape too. The other scripts that clear 595 (files 34, 195, 217, 795, 821, 834, 853, 912) are one-time story scenes, all over before the final Hall of Fame (flag 2261) that the dates need. Emulator (`emu_harness.py guide0107 --case misty_date`): 809 script 15 run from L4312 with 2261 and 1645 set, 2142 clear and 595 set → zone 427 with var 0x40b5 = 4, object 6 absent, also after a fresh warp into the Gym; Route 25 object 35 (flag 598) absent.
+*Fonte:* arquivo 758 (L7555–L7857; iniciar o encontro ativa flag de ocultação da Misty 595 em @7636; o script de mapa do Ginásio, script 8 → L3641, só limpa 595 quando flag 1645 está limpa ou flag 2142 está ativada), arquivo 809 (script 15, L2897–L4348; duplas de treinadores 426+982, 565+10, 560+915, 674+1023). Próximo encontro: var 0x40b5 = 4 (809 @4348, após o warp para o Ginásio em L4324; 809 nunca limpa 595). Nova tentativa após derrota: toda derrota vai para L4885 `WhiteOut` com var 0x40b5 = 3 (@592) e 595 ainda ativada; o script de mapa da Rota 25 (216 script 4 → L3164) então mostra a Misty do Cabo (flag 598), e o encontro do Cabo dela (script 41) termina em L12196, que limpa 595 (@12236). Com var = 4 ela continua oculta no Cabo também. Os outros scripts que limpam 595 (arquivos 34, 195, 217, 795, 821, 834, 853, 912) são cenas únicas da história, todas concluídas antes do Hall da Fama final (flag 2261) exigido pelos encontros. Emulador (`emu_harness.py guide0107 --case misty_date`): 809 script 15 executado a partir de L4312 com 2261 e 1645 ativadas, 2142 limpa e 595 ativada → zona 427 com var 0x40b5 = 4, objeto 6 ausente, também após novo warp para o Ginásio; Rota 25 objeto 35 (flag 598) ausente.
 
-## Resort Zone: the Pal Park's Fixed Catch mode (wild Pokémon by weekday)
+## Resort Zone: o modo Captura Fixa do Pal Park (Pokémon selvagens por dia da semana)
 <!-- quest: kind=side; id=q-0108 -->
 
-**Where:** the Pal Park reception building in the Resort Zone (Route 48, open after the Cianwood Gym story).
+**Onde:** o prédio de recepção do Pal Park na Resort Zone (Rota 48, aberto após a história do Ginásio de Cianwood).
 
-**How it works:** talk to the receptionist and ask to take part. You need room for six more Pokémon in your PC Boxes. If you haven't brought Pokémon over from a Game Boy Advance game, she offers **Fixed Catch mode**: pay **$10,000** and you're taken into the park, where you catch with your own Poké Balls. (She says each catch costs $10,000, but the game only charges once, when you go in.)
+**Como funciona:** fale com a recepcionista e peça para participar. Você precisa de espaço para mais seis Pokémon nas suas Boxes do PC. Se você não tiver trazido Pokémon de um jogo de Game Boy Advance, ela oferece o **modo Captura Fixa**: pague **$10.000** e você entra no parque, onde captura usando suas próprias Poké Balls. (Ela diz que cada captura custa $10.000, mas o jogo só cobra uma vez, quando você entra.)
 
-**What you'll find:**
-- **Wild Pokémon:** a different table on each day of the week (by the DS clock). Each day's table is on the [Pal Park location page](/locations/safari-zone-gate/#wild) (listed as Safari Zone Gate, the map's name in the game). Friday's is the only place to find **Stunfisk** (1%). On Sundays you can also surf and fish in the park's pond and sea.
-- **Pokémon standing in the park** (Lv. 10, one battle each): two of the eight groups below appear, depending on the day.
+**O que você vai encontrar:**
+- **Pokémon selvagens:** uma tabela diferente em cada dia da semana (pelo relógio do DS). A tabela de cada dia está na [página de localização do Pal Park](/locations/safari-zone-gate/#wild) (listada como Safari Zone Gate, o nome do mapa no jogo). A de sexta-feira é o único lugar para encontrar **Stunfisk** (1%). Aos domingos você também pode usar Surf e pescar no lago e no mar do parque.
+- **Pokémon parados no parque** (Nv. 10, uma batalha cada): dois dos oito grupos abaixo aparecem, dependendo do dia.
 
 - **A:** Treecko, Ralts, Mawile, Carvanha, Seviper, Tropius
 - **B:** Torchic, Shroomish, Meditite, Numel, Corphish, Absol
@@ -594,91 +594,91 @@ Continues [Misty's romance](02-pewter-to-vermilion.md#cerulean-gym--cerulean-cap
 - **G:** Piplup, Budew, Shellos, Bronzor, Hippopotas, Snover
 - **H:** Pachirisu, Drifloon, Chatot, Gible, Croagunk, Rotom
 
-| Day | Groups |
+| Dia | Grupos |
 |---|---|
-| Sunday | C and D |
-| Monday | A and D from 7:00 to 18:59, E and H the rest of the day |
-| Tuesday | E and F |
-| Wednesday | A and B |
-| Thursday | F and G |
-| Friday | B and C |
-| Saturday | G and H |
+| Domingo | C e D |
+| Segunda-feira | A e D das 7:00 às 18:59, E e H no resto do dia |
+| Terça-feira | E e F |
+| Quarta-feira | A e B |
+| Quinta-feira | F e G |
+| Sexta-feira | B e C |
+| Sábado | G e H |
 
-**Notes:** a Fixed Catch show never ends with a score or a Berry prize: it only counts Pokémon stocked from a GBA game, so leave whenever you like and keep what you caught ([known issue](known-issues.md#pal-park-fixed-catch-show-never-ends), tested in an emulator). Sunday's table is the same as Cerulean Cave's, probably by mistake in the hack. Monday's groups depend on the hour of the DS clock. The weekday tables and Monday's hours were checked in an emulator (each day loads the table listed; on a Monday the receptionist sets out A and D from 7:00 to 18:59), and wild Pokémon met in the park on a Friday, a Sunday and a Monday all came from that day's table; the rest is read from the game's scripts.
+**Observações:** uma apresentação de Captura Fixa nunca termina com pontuação nem prêmio de Berry: ela só conta Pokémon estocados de um jogo de GBA, então saia quando quiser e fique com o que capturou ([problema conhecido](known-issues.md#modo-fixed-catch-do-pal-park-nunca-termina), testado em emulador). A tabela de domingo é igual à da Cerulean Cave, provavelmente por engano na hack. Os grupos de segunda-feira dependem da hora do relógio do DS. As tabelas por dia da semana e os horários de segunda-feira foram conferidos em emulador (cada dia carrega a tabela listada; numa segunda-feira a recepcionista coloca A e D das 7:00 às 18:59), e os Pokémon selvagens encontrados no parque numa sexta, num domingo e numa segunda vieram todos da tabela daquele dia; o resto foi lido dos scripts do jogo.
 
-*Source:* file 809 (receptionist: L5439 room check, L5785 weekday branches clearing hide flags 2124–2131, L6431–L6528 $10,000 and warp to map 109); file 12 (48 one-time battles, scripts 7–54); wild table record = 142 + weekday − 1 (arm9 0x0203A7B0, D-1484). Monday branch L6143: `ScrCmd_522` (the current hour, observed) 7–18 → L6679 clears 2124 + 2127 (A, D), else 2128 + 2131 (E, H); emulator `emu_harness.py guide0107 --case monday` (00:30, 06:30 → E+H; 07:30, 12:30, 18:30 → A+D; 19:30, 23:30 → E+H).
+*Fonte:* arquivo 809 (recepcionista: L5439 verificação de espaço, L5785 ramificações de dia da semana limpando flags de ocultação 2124–2131, L6431–L6528 $10.000 e warp para mapa 109); arquivo 12 (48 batalhas únicas, scripts 7–54); registro de tabela selvagem = 142 + dia da semana − 1 (arm9 0x0203A7B0, D-1484). Ramificação de segunda-feira L6143: `ScrCmd_522` (a hora atual, observada) 7–18 → L6679 limpa 2124 + 2127 (A, D), senão 2128 + 2131 (E, H); emulador `emu_harness.py guide0107 --case monday` (00:30, 06:30 → E+H; 07:30, 12:30, 18:30 → A+D; 19:30, 23:30 → E+H).
 
-## Silph Co. (Saffron takeover): the employee's Lapras (missable)
+## Silph Co. (ocupação de Saffron): o Lapras do funcionário (perdível)
 <!-- quest: kind=side; id=q-0109; missable=yes -->
 
-**Where:** Silph Co. cafeteria floor, among the locked-up hostages (next to the hostage who heals your Pokémon), during the Team Rocket occupation of Saffron.
+**Onde:** andar do refeitório da Silph Co., entre os reféns trancados (ao lado do refém que cura seus Pokémon), durante a ocupação de Saffron pela Equipe Rocket.
 
-**How it works:** after Jessie & James and the Maxie fight on this floor, talk to the employee in the hostages' room: "Would you like to take [Lapras] with you?" → Yes.
+**Como funciona:** após Jessie & James e a luta contra Maxie neste andar, fale com o funcionário na sala dos reféns: "Gostaria de levar [Lapras] com você?" → Sim.
 
-**Reward:** **Lapras, Lv. 70** (party must have room; No lets you ask again).
+**Recompensa:** **Lapras, Nv. 70** (a equipe precisa ter espaço; Não permite perguntar de novo).
 
-**Notes:** **missable.** The hostages leave at the end of the Rocket Boss battle (win or lose), so take it before you go up to face him. The warehouse items on this floor (PP Max, HP Up, Sacred Ash, Rare Candy) can be picked up once the takeover has started.
+**Observações:** **perdível.** Os reféns vão embora no fim da batalha contra o Chefe da Rocket (vencendo ou perdendo), então pegue-o antes de subir para enfrentá-lo. Os itens do depósito neste andar (PP Max, HP Up, Sacred Ash, Rare Candy) podem ser pegos assim que a ocupação tiver começado.
 
-*Source:* file 755 (script 28, L3176; scripts 11, 29–31; items need flag 1226, set by the takeover (file 17 @12023); it is also set from the end of the Mt. Moon roadblock story (file 9 @5598) until the Rock Tunnel rescue (file 129 @1141), but Saffron City's gates are shut before the rescue: Route 5/6 gates files 182/185 block while var 0x409F = 0, Route 7 gate file 187 while 0x40B9 = 0; read only, see the known-issues entry on the early Lavender curse). Hostages hidden by flag 1208, set at file 834 @5066/@5207. Employee ≈33,8 on the cafeteria map.
+*Fonte:* arquivo 755 (script 28, L3176; scripts 11, 29–31; itens exigem flag 1226, ativada pela ocupação (arquivo 17 @12023); também fica ativada do fim da história do bloqueio de Mt. Moon (arquivo 9 @5598) até o resgate do Rock Tunnel (arquivo 129 @1141), mas os portões de Saffron City ficam fechados antes do resgate: portões das Rotas 5/6 arquivos 182/185 bloqueiam enquanto var 0x409F = 0, portão da Rota 7 arquivo 187 enquanto 0x40B9 = 0; apenas leitura, veja a entrada de problemas conhecidos sobre a maldição antecipada de Lavender). Reféns ocultados pela flag 1208, ativada no arquivo 834 @5066/@5207. Funcionário ≈33,8 no mapa do refeitório.
 
-## Saffron City: the Team Rocket takeover (what it closes)
+## Saffron City: a ocupação da Equipe Rocket (o que ela fecha)
 <!-- quest: kind=main; id=q-0110 -->
 
-**Starts:** when Sabrina laughs in Pokémon Tower ([Pokémon Tower: make Sabrina laugh](03-vermilion-to-celadon.md#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)). **Ends:** after the Rocket Boss scene in the president's office at the top of Silph Co. (win or lose). Lance then gives you a **Vs. Recorder** at the Pokémon Center (see the finale entry below).
+**Começa:** quando Sabrina ri na Torre Pokémon ([Torre Pokémon: faça Sabrina rir](03-vermilion-to-celadon.md#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)). **Termina:** após a cena do Chefe da Rocket no escritório do presidente no topo da Silph Co. (vencendo ou perdendo). Lance então entrega a você um **Vs. Recorder** no Centro Pokémon (veja a entrada do desfecho abaixo).
 
-**Closed for good when it starts, if not done:**
-- the [Route 5 shelter raid](02-pewter-to-vermilion.md#route-5-the-pokémon-shelter-raid-after-the-cascade-badge) and the [Route 9 Squirtle Squad](03-vermilion-to-celadon.md#route-9-the-squirtle-squad-steals-your-pokédex-pikachu-starters-only)
-- the Cerulean burglary case, if you haven't beaten the Route 24 grunt yet ([Route 24 / Cerulean City: the burglary case](02-pewter-to-vermilion.md#route-24--cerulean-city-the-burglary-case--tm-case--tm28-dig))
-- the [Battle Marathon](#route-15--route-14-the-cape-battle-marathon-missable), and with it the [White Flute](#fuchsia-city-the-dodrio-owners-white-flute-battle-marathon-before-the-saffron-takeover)
-- Cynthia's and Steven's battles in Fuchsia, if you already have the Soul Badge ([their entry](#fuchsia-city-cynthia-and-steven-after-the-soul-badge-before-the-saffron-takeover))
-- [Goh at the Tropius display](#fuchsia-city-goh-and-the-tropius-on-display-choice-no-reward)
-- the Shota step at Silph Co. ([Grandma's treats](#celadon-condominiums--silph-co-5f-grandmas-treats-for-shota-master-ball-missable)); the grandma's errand is closed at the end of the takeover
-**Paused during it:** Koga is hidden from the Fuchsia Gym until Saffron is freed.
+**Fechado para sempre quando começa, se não tiver sido feito:**
+- o [ataque ao abrigo da Rota 5](02-pewter-to-vermilion.md#rota-5-o-ataque-ao-abrigo-pokémon-após-a-insígnia-da-cascata) e o [Esquadrão Squirtle da Rota 9](03-vermilion-to-celadon.md#rota-9-o-esquadrão-squirtle-rouba-sua-pokédex-apenas-iniciais-de-pikachu)
+- o caso do roubo de Cerulean, se você ainda não tiver derrotado o recruta da Rota 24 ([Rota 24 / Cerulean City: o caso do roubo](02-pewter-to-vermilion.md#rota-24--cerulean-city-o-caso-do-roubo--tm-case--tm28-dig))
+- a [Maratona de Batalha](#rota-15--rota-14-a-maratona-de-batalha-do-cabo-perdível) e, junto com ela, a [White Flute](#fuchsia-city-a-white-flute-do-dono-do-dodrio-maratona-de-batalha-antes-da-ocupação-de-saffron)
+- as batalhas da Cynthia e do Steven em Fuchsia, se você já tiver a Insígnia da Alma ([a entrada deles](#fuchsia-city-cynthia-e-steven-após-a-insígnia-da-alma-antes-da-ocupação-de-saffron))
+- [Goh na exposição do Tropius](#fuchsia-city-goh-e-o-tropius-em-exposição-escolha-sem-recompensa)
+- a etapa de Shota na Silph Co. ([os doces da vovó](#condomínios-de-celadon--silph-co-5f-os-doces-da-vovó-para-shota-master-ball-perdível)); o recado da vovó é encerrado no fim da ocupação
+**Pausado durante ela:** Koga fica oculto do Ginásio de Fuchsia até Saffron ser libertada.
 
-**Can't get into Saffron?** An invisible barrier seals all four gates. The way in is [the next entry](#saffron-city-takeover-getting-past-the-barrier-into-the-city).
+**Não consegue entrar em Saffron?** Uma barreira invisível sela todos os quatro portões. O caminho de entrada está na [próxima entrada](#saffron-city-ocupação-passando-pela-barreira-para-entrar-na-cidade).
 
-*Source:* file 17 (L11987–L12610), file 834 (L5062–L5221, L5641, L5948–L5994).
+*Fonte:* arquivo 17 (L11987–L12610), arquivo 834 (L5062–L5221, L5641, L5948–L5994).
 
-## Saffron City (takeover): getting past the barrier into the city
+## Saffron City (ocupação): passando pela barreira para entrar na cidade
 <!-- quest: kind=main; id=q-0111 -->
 
-**Where:** the four roads into Saffron City, just outside each gatehouse. Gym Leaders, Elite Four members and friends stand at every one, all stuck behind the same invisible barrier.
+**Onde:** as quatro estradas que entram em Saffron City, logo do lado de fora de cada guarita. Líderes de Ginásio, membros da Elite dos Quatro e amigos ficam em cada uma, todos barrados pela mesma barreira invisível.
 
-**Who gets it / when:** everyone. This is the main story, right after Sabrina's call in Pokémon Tower. Players get stuck here because talking to the Leaders seems to do nothing. The step that's easy to miss is going back to Sabrina at the end.
+**Quem recebe / quando:** todo mundo. Esta é a história principal, logo após a ligação da Sabrina na Torre Pokémon. Jogadores ficam presos aqui porque falar com os Líderes parece não fazer nada. O passo fácil de esquecer é voltar para a Sabrina no final.
 
-**How it works:**
-1. **East gate (Route 8, the Lavender side):** Sabrina waits here with Agatha and Green (boys) or Red (girls). She explains the barrier and asks you to check the other three entrances while she thinks of another way in.
-2. **Check the other three gates.** At each one, talk to at least one of the **people** (talking to their Pokémon doesn't count). The order doesn't matter.
+**Como funciona:**
+1. **Portão leste (Rota 8, o lado de Lavender):** Sabrina espera aqui com Agatha e Green (meninos) ou Red (meninas). Ela explica a barreira e pede que você verifique as outras três entradas enquanto ela pensa em outro jeito de entrar.
+2. **Verifique os outros três portões.** Em cada um, fale com pelo menos uma das **pessoas** (falar com o Pokémon delas não conta). A ordem não importa.
 
-   | Gate | Talk to any of |
+   | Portão | Fale com qualquer um de |
    |---|---|
-   | North (Route 5, the Cerulean side) | Brock, Misty, Bruno, Bill or Blue |
-   | South (Route 6, the Vermilion side) | Lt. Surge, Blaine, Lorelei or Cynthia |
-   | West (Route 7, the Celadon side) | Koga, Erika, Lance or Steven |
+   | Norte (Rota 5, lado de Cerulean) | Brock, Misty, Bruno, Bill ou Blue |
+   | Sul (Rota 6, lado de Vermilion) | Lt. Surge, Blaine, Lorelei ou Cynthia |
+   | Oeste (Rota 7, lado de Celadon) | Koga, Erika, Lance ou Steven |
 
-3. **Go back to Sabrina on Route 8.** She says "So you've checked all of Saffron City's other entrances..." and offers to send you in through her other dimension. Answer **Yes**. If you answer No, talk to her again and she asks again; nothing is lost. If she still repeats her first speech, a gate is missing.
-4. You land in the **pocket dimension**, the copy of Saffron from [Sabrina's willpower test](05-saffron-cinnabar.md#saffron-gym-sabrinas-willpower-test-and-the-pocket-dimension-before-the-takeover). Go to the house in the south-east, where Mr. Psychic's house stands in the real city, and talk to the caretaker at the back. She gives you the **Sub. Doll** and sends you into the occupied Saffron Gym.
-5. In Saffron, Blue turns up (Bill sent him in through the PC storage system) and the two of you fight off the Rockets together. Blue then suggests sneaking into **Silph Co.**, where their boss and the key to the barrier should be.
+3. **Volte à Sabrina na Rota 8.** Ela diz "Então você já verificou todas as outras entradas de Saffron City..." e oferece mandar você para dentro através da outra dimensão dela. Responda **Sim**. Se responder Não, fale com ela de novo e ela pergunta novamente; nada se perde. Se ela continuar repetindo a primeira fala, algum portão está faltando.
+4. Você cai na **dimensão de bolso**, a cópia de Saffron do [teste de força de vontade da Sabrina](05-saffron-cinnabar.md#ginásio-de-saffron-o-teste-de-força-de-vontade-da-sabrina-e-a-dimensão-de-bolso-antes-da-invasão). Vá até a casa no sudeste, onde a casa do Sr. Psychic fica na cidade real, e fale com a cuidadora nos fundos. Ela dá a você o **Sub. Doll** e manda você para o Ginásio de Saffron ocupado.
+5. Em Saffron, Blue aparece (Bill o enviou pelo sistema de armazenamento do PC) e vocês dois enfrentam os Rockets juntos. Blue então sugere invadir a **Silph Co.**, onde o chefe deles e a chave da barreira devem estar.
 
-**Next:** Silph Co. In Rotom's Room, a glowing floor panel leads on to the hostages' floor ([Rotom's Room](05-saffron-cinnabar.md#rotoms-room-silph-co-change-rotoms-form), [the employee's Lapras](#silph-co-saffron-takeover-the-employees-lapras-missable)). Then go up to Ariana and the [president's office](#silph-co-presidents-office-the-goodshow-meeting-and-the-saffron-takeover-finale). Optional on the way: [help Ma Baoguo](05-saffron-cinnabar.md#saffron-city-takeover-help-ma-baoguo-fight-off-team-rocket) outside the Hunyuan Dojo.
+**Em seguida:** Silph Co. No Quarto do Rotom, um painel luminoso no chão leva ao andar dos reféns ([Quarto do Rotom](05-saffron-cinnabar.md#rotoms-room-silph-co-mude-a-forma-do-rotom), [o Lapras do funcionário](#silph-co-ocupação-de-saffron-o-lapras-do-funcionário-perdível)). Depois suba até Ariana e o [escritório do presidente](#escritório-do-presidente-da-silph-co-a-reunião-com-goodshow-e-o-desfecho-da-ocupação-de-saffron). Opcional no caminho: [ajude Ma Baoguo](05-saffron-cinnabar.md#saffron-city-invasão-ajude-ma-baoguo-a-expulsar-a-equipe-rocket) do lado de fora do Dojo Hunyuan.
 
-**Notes:** Fly can't get you over the barrier either: Lance says it covers the sky. Read from the game's scripts; the Blue scene in step 5 was also played in an emulator.
+**Observações:** Fly também não faz você atravessar a barreira: Lance diz que ela cobre o céu. Lido dos scripts do jogo; a cena do Blue no passo 5 também foi jogada em emulador.
 
-*Source:* file 188 (Route 8), script 16 (Sabrina, L618): message 62 while any of flags 1494–1496 is set; message 68 once all three are clear; Yes → L1965 → L2723 `Warp 405` 52,40. If you said No, L1957 clears flag 1504 and the next talk goes to L1792 (message 74). The gate flags are cleared by talking to the people at the gates: file 179 (Route 5, scripts 9/11/13/15/16), file 186 (Route 7, scripts 8/10/12/14), file 184 (Route 6, scripts 10/12/14/16). They're set earlier by the Pokémon Tower ghosts' ideas (file 17 @3333, @5653/@5719, @5852), so they are all set when the takeover starts. Blue's scene: message bank 524, lines 20–44 (the Saffron Pokémon Center, zone 407, coord script 5 of file 827). Emulator (`emu_harness.py guide0107 --case blue_saffron`, both ROMs): run from the trigger tile with a Lv100 lead, TrainerBattle 414 and the two MultiBattles with Blue (385+416+613, 385+614+615) won, lines 20–44 shown (32 and 34 are the female-player versions; the script never prints 24), ending with #44 (Silph Co.).
+*Fonte:* arquivo 188 (Rota 8), script 16 (Sabrina, L618): mensagem 62 enquanto qualquer das flags 1494–1496 está ativada; mensagem 68 quando todas as três estão limpas; Sim → L1965 → L2723 `Warp 405` 52,40. Se você disse Não, L1957 limpa flag 1504 e a próxima fala vai para L1792 (mensagem 74). As flags de portão são limpas ao falar com as pessoas nos portões: arquivo 179 (Rota 5, scripts 9/11/13/15/16), arquivo 186 (Rota 7, scripts 8/10/12/14), arquivo 184 (Rota 6, scripts 10/12/14/16). Elas são ativadas antes pelas ideias dos fantasmas da Torre Pokémon (arquivo 17 @3333, @5653/@5719, @5852), então ficam todas ativadas quando a ocupação começa. Cena do Blue: banco de mensagens 524, linhas 20–44 (Centro Pokémon de Saffron, zona 407, script de coordenada 5 do arquivo 827). Emulador (`emu_harness.py guide0107 --case blue_saffron`, ambas as ROMs): rodado a partir do bloco gatilho com um líder Nv100, TrainerBattle 414 e as duas MultiBattles com Blue (385+416+613, 385+614+615) vencidas, linhas 20–44 exibidas (32 e 34 são as versões de jogadora menina; o script nunca imprime 24), terminando em #44 (Silph Co.).
 
-## Silph Co. president's office: the Goodshow meeting and the Saffron takeover finale
+## Escritório do presidente da Silph Co.: a reunião com Goodshow e o desfecho da ocupação de Saffron
 <!-- quest: kind=main; id=q-0112 -->
 
-**Where:** the president's office at the top of Silph Co. Two scenes play here:
-1. **Before the takeover:** Lance brings you, Blue and Green/Red to meet President Goodshow. He gives you **3 Rare Candies**. The two answers to his question only change one line. This meeting makes the Pokémon Tower ghosts appear for Sabrina's trial ([Pokémon Tower: make Sabrina laugh](03-vermilion-to-celadon.md#pokémon-tower-make-sabrina-laugh-the-marsh-badge-trial)).
-2. **End of the takeover:** the only way in is the door behind **Ariana** on the Silph Co. top floor. Beat her (losing whites you out) and you walk straight into the office, where the Rocket Boss is pressing the president to join Team Rocket.
-**How it works:**
-1. The game asks "Team Rocket's boss seems to be talking with Silph's president. Act now?": **Listen a little longer** / **Attack the barrier Pokémon** / **Attack the Rocket Boss directly**. Listening lets you overhear the president hand over Shota's Master Ball, then asks again (barrier or boss only). The choice changes only a few lines: every branch ends the same way.
-2. The boss spots you and his Nidoqueen floors you. Your **Sub. Doll** (from the Saffron Gym caretaker, [Saffron Gym: Sabrina's willpower test](05-saffron-cinnabar.md#saffron-gym-sabrinas-willpower-test-and-the-pocket-dimension-before-the-takeover)) takes the final blow, and your Pokémon knocks out the Hypno that powers the barrier.
-3. Battle **Rocket Boss** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, all Lv. 100). **Losing doesn't white out** and the story goes on either way. If you win, Ariana reports the barrier is cracking and the Rockets flee by train; if you lose, Blue tells you they retreated once the barrier broke.
-4. You wake up in the Pokémon Center with your friends. Lance gives you a **Vs. Recorder**, the Sub. Doll is used up, and Saffron is freed.
-**Reward:** Vs. Recorder (plus 3 Rare Candies from the earlier meeting).
+**Onde:** o escritório do presidente no topo da Silph Co. Duas cenas acontecem aqui:
+1. **Antes da ocupação:** Lance traz você, Blue e Green/Red para conhecer o Presidente Goodshow. Ele dá a você **3 Rare Candies**. As duas respostas à pergunta dele mudam apenas uma fala. Essa reunião faz os fantasmas da Torre Pokémon aparecerem para a prova da Sabrina ([Torre Pokémon: faça Sabrina rir](03-vermilion-to-celadon.md#torre-pokémon-faça-sabrina-rir-a-prova-da-insígnia-do-pântano)).
+2. **Fim da ocupação:** a única entrada é a porta atrás de **Ariana** no último andar da Silph Co. Derrote-a (perder faz você desmaiar) e você entra direto no escritório, onde o Chefe da Rocket está pressionando o presidente para se juntar à Equipe Rocket.
+**Como funciona:**
+1. O jogo pergunta "O chefe da Equipe Rocket parece estar conversando com o presidente da Silph. Agir agora?": **Ouvir mais um pouco** / **Atacar o Pokémon da barreira** / **Atacar o Chefe da Rocket diretamente**. Ouvir deixa você escutar o presidente entregar a Master Ball de Shota e depois pergunta novamente (apenas barreira ou chefe). A escolha muda apenas algumas falas: todas as ramificações terminam do mesmo jeito.
+2. O chefe percebe você e o Nidoqueen dele o derruba. Seu **Sub. Doll** (da cuidadora do Ginásio de Saffron, [Ginásio de Saffron: teste de força de vontade da Sabrina](05-saffron-cinnabar.md#ginásio-de-saffron-o-teste-de-força-de-vontade-da-sabrina-e-a-dimensão-de-bolso-antes-da-invasão)) absorve o golpe final, e seu Pokémon nocauteia o Hypno que alimenta a barreira.
+3. Enfrente o **Chefe da Rocket** (Nidoqueen, Beedrill, Rhydon, Marowak, Swampert, Sandslash, todos Nv. 100). **Perder não faz você desmaiar** e a história segue de qualquer jeito. Se vencer, Ariana informa que a barreira está rachando e os Rockets fogem de trem; se perder, Blue conta que eles recuaram assim que a barreira se rompeu.
+4. Você acorda no Centro Pokémon com seus amigos. Lance entrega um **Vs. Recorder**, o Sub. Doll é consumido e Saffron é libertada.
+**Recompensa:** Vs. Recorder (além de 3 Rare Candies da reunião anterior).
 
-*Source:* script file 834 (script 30 Ariana, L1401, Warp to map 377 then L3302; choice L3400/L3756; battle L4755; Vs. Recorder L5641; end flags L5948–L6010), script file 795 (script 1, coord var 0x40c5).
+*Fonte:* arquivo de script 834 (script 30 Ariana, L1401, Warp para mapa 377 depois L3302; escolha L3400/L3756; batalha L4755; Vs. Recorder L5641; flags finais L5948–L6010), arquivo de script 795 (script 1, coord var 0x40c5).
 
-See [Known issues](known-issues.md#celadon-city-fuchsia-city-and-saffron-city) for suspected hack bugs in this area.
+Veja [Problemas conhecidos](known-issues.md#celadon-city-fuchsia-city-e-saffron-city) para suspeitas de bugs da hack nesta área.

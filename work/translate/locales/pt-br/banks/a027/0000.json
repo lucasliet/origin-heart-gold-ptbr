@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 0,
+  "source_bank_sha256": "8b0d529d186805e6180b3b32d884c12f16a01ada2cc7a09a56407c7eadb3c553",
+  "strings": [
+    {
+      "ref": "a027/0000#0",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "SAIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#1",
+      "source_sha256": "db8db0530432bd1596cd1ef21016dfc12392548a4b82019f1b1d7a315e0a55c0",
+      "text": "VER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#2",
+      "source_sha256": "b16f71b55691cdc3055ae0a3fb270f0222252c3c032223ae78ccc562be4f212b",
+      "text": "APAGAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#3",
+      "source_sha256": "fc6bb436b8caf08ba08a057e6dfaf60f1a015064d882cb47d70c8d88de41bdb1",
+      "text": "MOVER",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#4",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#5",
+      "source_sha256": "b33cec765589f325105dc26fc01db921d17ccc05f1ac530f05b9741a7b941ae8",
+      "text": "Escolha uma foto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#6",
+      "source_sha256": "d8db123576d1292fcd849f43499bb999faed4b1dbd5e658b3a5526131cfe59fc",
+      "text": "O que fazer com a{NEWLINE}foto escolhida?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#7",
+      "source_sha256": "dcb4e43e684c92b8d5998282d537e833f375fad6c6b92d40271b4254a2f3b681",
+      "text": "Trocar com qual foto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#8",
+      "source_sha256": "a44fad67f6f8dd6c78cd0dc468968e599c29d4eb738e75fd4ca10ef16ebc408a",
+      "text": "As fotos escolhidas{NEWLINE}trocaram de lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#9",
+      "source_sha256": "818dc843b85bda83f7152d5462febca3167df6ba0dca87abdb49698635b856a2",
+      "text": "Quer apagar esta{NEWLINE}foto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#10",
+      "source_sha256": "1880824a86b77a812aecb66e7abcf10aa5118e0292d05fe4dcdedb97a9b3a841",
+      "text": "Foto de {VAR:0103:0}{NEWLINE}Local: {VAR:0104:1}{NEWLINE}Com: {VAR:0101:2}{NEWLINE}{VAR:0133:4}/{VAR:0133:5}/{VAR:0135:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0000#11",
+      "source_sha256": "9ba16f608962b42f79ec8dd8aaf14000fea55d4fa9fa8d6cd7b7a373389ac835",
+      "text": "Foto de {VAR:0103:0}{NEWLINE}Local: {VAR:0104:1}{NEWLINE}Com: {VAR:0101:2} e amigos{NEWLINE}{VAR:0133:4}/{VAR:0133:5}/{VAR:0135:3}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

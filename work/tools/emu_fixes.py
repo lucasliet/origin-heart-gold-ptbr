@@ -346,9 +346,12 @@ def _fix_expect_bytes(fix_id, region_id):
 # push {r4-r10, lr}; sub sp, sp, #0x80: the entries' original first 8 bytes (all six regions expect the same)
 ANTIPIRACY_PROLOGUE = _fix_expect_bytes("antipiracy", "antipiracy-ov114-0x864")
 # font-glyphs: the codes the fix restores and the fonts whose width tables the field keeps in RAM
-FONT_CODES = (0x01AF, 0x01B4, 0x01B5)      # … “ ”
+FONT_CODES = (0x0162, 0x0174, 0x0194, 0x01AF, 0x01B4, 0x01B5)      # Ã Õ õ … “ ”
 FONT_RAM = (0, 1, 4)                       # font 2 is not loaded in the field
-FONT_WIDTHS = {"fixed": {0: 6, 1: 6, 4: 7}, "original": {0: 12, 1: 12, 4: 13}}
+FONT_WIDTHS = {
+    "fixed": {0: [6, 6, 6, 6, 6, 6], 1: [6, 6, 6, 6, 6, 6], 4: [7, 7, 7, 7, 7, 7]},
+    "original": {0: [6, 6, 6, 12, 12, 12], 1: [6, 6, 6, 12, 12, 12], 4: [0, 0, 0, 13, 13, 13]},
+}
 # text-speed: Options bits 2-3 (1 = FAST; native.c fast())
 TEXT_SPEED_MSG = (457, 123)         # a field message of the text-speed corpus (work/notes/text_speed_harness.md)
 TEXT_WINDOW = (8, 150, 232, 186)    # the field message window's text area (top screen), without the page arrow
@@ -2167,7 +2170,7 @@ def judge_font(scenario, obs, ref=None):
     why = {"fonts": fonts}
 
     def is_state(state):
-        return all(fonts[str(fi)]["widths"] == [[FONT_WIDTHS[state][fi]] * len(FONT_CODES)] for fi in FONT_RAM)
+        return all(fonts[str(fi)]["widths"] == [FONT_WIDTHS[state][fi]] for fi in FONT_RAM)
     return _state(is_state("fixed"), is_state("original"), why)
 
 

@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 434,
+  "source_bank_sha256": "dcf1b170d0283359e0e8ff1ee4efb3c3b1c276160beecc8ee66be264d504fe99",
+  "strings": [
+    {
+      "ref": "a027/0434#0",
+      "source_sha256": "95191dc38665d4ee64f3630bd2bd38de045c744543292f2842763edc233cca0e",
+      "text": "Aguarde um momento.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#1",
+      "source_sha256": "305450794c2ac68e3930187de3bf31f6dfbafaa5d234c78442de9c19a11965d7",
+      "text": "Pode entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#2",
+      "source_sha256": "7156e2ed8cc26e0f0f9394cee74a3f2ca4ca7e1413a12e0734b4addc4eb630bc",
+      "text": "Os PS de {VAR:0100:0}{NEWLINE}foram recuperados!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#3",
+      "source_sha256": "ca7aad2dd21d87a992b3e51c92f871dffe49c4d5d946d0caae1b25cacfa34e37",
+      "text": "A seguir, a batalha nº {VAR:0135:0}!{NEWLINE}Tudo pronto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#4",
+      "source_sha256": "3209bb12cc49e80a198b35ab879b149e2f35ba4898e33542c516c41c07c3e0b2",
+      "text": "Quer salvar a última batalha como Vídeo{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#5",
+      "source_sha256": "bc182aa9f140d87c33b4d62565c70ff4191dde99f9f8ecd63264ce0ee9d7fa47",
+      "text": "A batalha de {VAR:0103:0} foi salva como{NEWLINE}Vídeo de Batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#6",
+      "source_sha256": "c6b08bc6d44ec15ad830c1d9bb2a360e031a393e1f7445f9a856f991e1494dce",
+      "text": "Houve um erro. Não foi possível salvar{NEWLINE}o vídeo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#7",
+      "source_sha256": "163eb9094e99659cc09dd8d250aaa9f4a986ca52964fd977dabf924e5f4fe20d",
+      "text": "Apagar o Vídeo de Batalha atual e{NEWLINE}salvar a última batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#8",
+      "source_sha256": "1a37462447fd3ffd93176242b5f244e07815d366100aa974dd87b0bf57df9142",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#9",
+      "source_sha256": "a52dc52733f9836a6f7484fb46029cf3394e63fb92bfa8943f38fc2cf29a16fa",
+      "text": "Quer salvar e fazer uma pausa?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#10",
+      "source_sha256": "7491b9ea5ca81e92735671ccd354cfa4f802a31fee1a1acce2e2fc5015836eab",
+      "text": "Quer desistir do desafio do Palco{NEWLINE}de Batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#11",
+      "source_sha256": "217822a4946afc3b0d497a1f2a8a560caa02a5a74377b48d3f40f00a628b4c10",
+      "text": "Espere a escolha de {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#12",
+      "source_sha256": "1ce7dffb7f4b7c37f96850070525ee966049064464e198b841bf401c443d24f5",
+      "text": "{VAR:0103:0} escolheu descansar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#13",
+      "source_sha256": "bbf8708edde83fa74159b7aca2865d329916ada0fd65e928202476b8864de080",
+      "text": "{VAR:0103:0} escolheu desistir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#14",
+      "source_sha256": "fbd166e2f110abb797a601794dfd72d63ef761bc9e31810eab35ff5e72b7518d",
+      "text": "Parabéns pelas 10 vitórias seguidas!{SCROLL}Pela grande vitória sua e de{NEWLINE}{VAR:0100:0}, receba os seus Pontos{CLEAR}de Batalha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#15",
+      "source_sha256": "a445e196abf9e41ac339dd7e4af28fc7aa7cc58b1b9253a1653bcd016e779610",
+      "text": "{VAR:0103:0} recebeu {VAR:0133:1} BP!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#16",
+      "source_sha256": "daff9a0d87e685d77ff440c318226d55fd25629326b801359d027dd8409289ac",
+      "text": "Você não pode ter mais Pontos de{NEWLINE}Batalha do que isso.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#17",
+      "source_sha256": "5869399f520cbdf234e1c6e5e0ae33fcc8a95c56b357964340d8104431a3c055",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#18",
+      "source_sha256": "609e2e41e54c7e7d9d9dd9eed0f35e4eadd99c6d8473fd99dad04ecfbdd6c54b",
+      "text": "{VAR:0103:0} está conferindo a situação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#19",
+      "source_sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "text": "CONTINUAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#20",
+      "source_sha256": "9fad24e2c377ee89a4eafece1f2d252243911209f7c737564a81780e64abfb40",
+      "text": "GRAVAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#21",
+      "source_sha256": "fff33732fc978a09a1bbdd36973dcd593ace255840e33b34b0996a436bfe4201",
+      "text": "DESCANSAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#22",
+      "source_sha256": "498e1d59b4d787ee29cafe969574585589db49a4c02c093e8fca5e3b50600764",
+      "text": "DESISTIR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#23",
+      "source_sha256": "690632f32293559b827f4e84b865f5fccce807ee9fb384b5b598113ab4b96e66",
+      "text": "Escolha o tipo de Pokémon que{NEWLINE}quer enfrentar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#24",
+      "source_sha256": "d1fb612457d00c0466ea655d50e62cc8b9c57a611ae4ae4dda73776b54520d55",
+      "text": "Enfrentar um Pokémon do tipo {VAR:010F:0}{NEWLINE}de nível {VAR:0133:1}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#25",
+      "source_sha256": "6077162f95bbeb3cac3c3d69ba5015e0cd40a1257c80a1ed9f4485f62846ab59",
+      "text": "Boa sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#26",
+      "source_sha256": "7244144018c42d4dc6a442fe7b79c688106bb72a2083f028ea00b4e0a6eb96d4",
+      "text": "Batalhe comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#27",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#28",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#29",
+      "source_sha256": "559eba5c10d81adf60570da6582d395a6c9c7cdb5c818d284df318d1d963b72f",
+      "text": "㊚",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#30",
+      "source_sha256": "21a50c22b312fa6d01310213a8ede52545fa8dea911bc15fc483e891f309f744",
+      "text": "㊛",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#31",
+      "source_sha256": "450f87d4fec4d25086f4d40f86eddabf63880d65853d64e61f853ad266888174",
+      "text": "Quer enfrentar a Dama do Palco?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#32",
+      "source_sha256": "3561883126faeb4b57313e746aa28cb1acaef36807c03a8ffc351d0a9c37c54a",
+      "text": "Um momento!{SCROLL}A nossa consultora, que veio provar a{NEWLINE}própria força, parece querer batalhar{CLEAR}com você!{SCROLL}Enfrente a Dama do Palco!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#33",
+      "source_sha256": "3d43562b61b8eeb3c5db098593962813198a3a9aa7f82a4d6ba860be2f041e14",
+      "text": "Argenta: Não me surpreende nem um{NEWLINE}pouco que você tenha vencido tudo{CLEAR}até aqui.{SCROLL}Obrigada por essas batalhas{NEWLINE}esplêndidas. Só de assistir, já senti a{CLEAR}enorme distância que existe entre nós.{SCROLL}Argenta: Mas, afinal, quem manda aqui{NEWLINE}sou eu. Mesmo diante de um Campeão{CLEAR}da Liga invencível, vou tentar{CLEAR}superar você!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#34",
+      "source_sha256": "9424f2863d8de54a39e1f17f55900ac2b018e7f76c1267d73329782af02496b9",
+      "text": "Argenta: Hum! Os Pokémon do{NEWLINE}Campeão, claro... Uma força de tirar{CLEAR}as esperanças!{SCROLL}Como dizer... Mesmo dentro da Poké{NEWLINE}Bola, nada segura esse brilho!{SCROLL}Argenta: Agora eu, a Dama do Palco, vou{NEWLINE}sentir esse brilho incomparável numa{CLEAR}batalha de verdade. Ou seja... que{CLEAR}comece a batalha Pokémon.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#35",
+      "source_sha256": "25ec9946cc364b0274f6c5ae889404ed9050c7e4d82a7a3bacd8cf5c39108a9e",
+      "text": "Argenta: Não duvidar da própria{NEWLINE}escolha, não mudar de ideia, ir até o{CLEAR}fim... Isso fica muito claro em você.{SCROLL}Argenta: Aprendi muito com a nossa{NEWLINE}batalha. Traga de novo o seu Pokémon{CLEAR}preferido ao meu Palco de Batalha.{CLEAR}Até mais!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#36",
+      "source_sha256": "1271dd81d4fcfc38b2f8815a6170a4ec6b57bfa1e2224032987198fe6b77dd7f",
+      "text": "Argenta: O entrosamento entre você e o{NEWLINE}seu Pokémon irradia uma amizade{CLEAR}fascinante. Obrigada por me mostrar um{CLEAR}nível que eu nunca alcancei.{SCROLL}Vou passar adiante, para muito mais{NEWLINE}gente, o que aprendi com você.{SCROLL}Argenta: Obrigada por ter vindo ao{NEWLINE}Palco de Batalha. Até mais!!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0434#37",
+      "source_sha256": "8b0f49ebf16716f3fc95acd418963645d6c208a5f9ddccfb902ec787475b8188",
+      "text": "Escolha o tipo de Pokémon que{NEWLINE}quer enfrentar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

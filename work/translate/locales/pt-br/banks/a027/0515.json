@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 515,
+  "source_bank_sha256": "7ba447df66c1d7c51fc9e108a21ee5ad76ff783b502aba00d32baa2f2d054ee4",
+  "strings": [
+    {
+      "ref": "a027/0515#0",
+      "source_sha256": "6331cc703dd40d42c203b1805547940f862670bb28a04f4deecd781a1171b73e",
+      "text": "Lorelei: A viagem por Kanto deixou você{NEWLINE}muito mais forte.{SCROLL}Escolha como quer batalhar comigo, e{NEWLINE}vamos testar o quanto você evoluiu!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#1",
+      "source_sha256": "30828769384813d9cb092c7e2a6e65361fbbecc678f044d9f8ca0e50e5eb8d18",
+      "text": "Lorelei: De volta à sede da Liga para{NEWLINE}treinar? Então vou brincar um pouco{CLEAR}com você.{SCROLL}Lorelei: Individual ou em Dupla{NEWLINE}desta vez?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#2",
+      "source_sha256": "b929f15ca4bf15dbee64cb5192278b65116337fc349c3397e0975a0756593020",
+      "text": "Lorelei: Puxa, dá para sentir que você{NEWLINE}ficou mais forte de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#3",
+      "source_sha256": "d024ca7aca6bfac40b55dd30c479cefb63fa95be529de689aae0ac9666126c4e",
+      "text": "A região inteira vai ver os seus{NEWLINE}melhores momentos pela minha câmera!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#4",
+      "source_sha256": "1e74c7a24c3c2c694d1ac7c9bb43651dc75d9077bc1501e067264c9ec6d60d6d",
+      "text": "Quer que eu cure os seus Pokémon?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#5",
+      "source_sha256": "33627685d187bb89f1bbc762f60aa7d621328d1f3076cc94b3426daefc33d378",
+      "text": "Seus Pokémon estão{NEWLINE}totalmente recuperados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#6",
+      "source_sha256": "be7e2c25acc885f5ac0ddf86edacba17e8ffb7715dbb5271fd24a1ab8a636de8",
+      "text": "Olá, {VAR:0103:0}.{SCROLL}Quer que eu cure os seus Pokémon ou vai{NEWLINE}seguir para a próxima sala?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#7",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#8",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#9",
+      "source_sha256": "9f774ded3c3fe3abc4ce0d25d3906bec053ac035b76e16619638a5d76f6d8836",
+      "text": "Lorelei: Hum-hum. Pode vir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#10",
+      "source_sha256": "ee7194a55a0c5231f8f3481f97437e8061379817fb785f016dd9ef63f43d6cc7",
+      "text": "Curar os Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#11",
+      "source_sha256": "9b51de0d120d430513841b481db9a93ef00b1c060981e0445f6079b232b6e705",
+      "text": "Ir à próxima sala",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#12",
+      "source_sha256": "1fa76f69693297f8d947710c1ccfdc5da8370e8bfc50fb371a7def776ff8dd78",
+      "text": "Deixa para lá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#13",
+      "source_sha256": "7a86fa350fc62b7f59f977e1cb4d20e3327357f05e096c982e4b5de2d2ea9c76",
+      "text": "Certo. Vou curá-los agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#14",
+      "source_sha256": "8e212d1cce89339d56f8785f4502c0c10e39df04fcb1769f3dba29b610733b37",
+      "text": "Certo. Vou abrir a porta agora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#15",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#16",
+      "source_sha256": "915fbaf0fbfa786c4809320ed2887d889a0c073dd606310214e309d61f9fb0a6",
+      "text": "A porta está aberta. Pode passar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#17",
+      "source_sha256": "b1a15b1c332b3a3347c99bc67733d6879a261e7c56843fc7d29ca911fc795a53",
+      "text": "Você não tem Pokémon suficientes para{NEWLINE}uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#18",
+      "source_sha256": "1e2e95f2fd269c522595b41a8d1bebace94b193992796bb13567c1f97cebcef8",
+      "text": "{VAR:0103:0}: Archie, Charon!{SCROLL}As suas mãos estão manchadas{NEWLINE}com o sangue de incontáveis{CLEAR}pessoas e Pokémon.{SCROLL}Hoje vocês vão pagar pelos seus crimes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#19",
+      "source_sha256": "974de88b255e33b807998c19cecc25bbaeb99e18b7a7472f4f85023e2b4df436",
+      "text": "Archie: Ha-ha-ha, acha que pode{NEWLINE}nos julgar?{SCROLL}Agora tenho o poder do Kyogre. Ninguém{NEWLINE}pode me julgar. Nin-guém!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#20",
+      "source_sha256": "471425e9ce6f9eb5e35ebb53047ab5e820f5e9e0f145fe7247f6a8f9d03187ff",
+      "text": "Charon: Antes, lá fora, você só nos{NEWLINE}venceu porque eu tinha poucos Pokémon{CLEAR}e fui pego de surpresa.{SCROLL}Não vou cometer o mesmo erro duas{NEWLINE}vezes, então aqui você não tem chance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#21",
+      "source_sha256": "c2f7ddca72ee4ba91d52230192c72bc1f9ac1f04aa62fddbd5f13d06c3405d17",
+      "text": "A batalha fala por mim",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#22",
+      "source_sha256": "eabbe98075668f5b5b50ef6a343cde2db467161611803a264ac10dd8f9a08102",
+      "text": "Venham os dois juntos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#23",
+      "source_sha256": "5814b7e605fbc8c3c0ed274523f7a67eacd990247b53368432a85a1f58f49be7",
+      "text": "{VAR:0103:0}: Parem de se achar tanto.{SCROLL}Batalhem comigo e vamos ver quem é que{NEWLINE}não tem chance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#24",
+      "source_sha256": "bbaea6a88228adaba9f93e6ce53e10040d4a385731cbcd17024be3531a3bb902",
+      "text": "Charon: Com prazer!{SCROLL}O número um da Liga vai dar um excelente{NEWLINE}material de pesquisa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#25",
+      "source_sha256": "d3bcb8145f87442a9bac6d17e05509aef51f60eb67280bce025cfa04281a49ec",
+      "text": "Charon: Giratina, cadê o seu poder{NEWLINE}de reversão?{SCROLL}Reflita o dano, agora...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#26",
+      "source_sha256": "5d033d3069994edea05c414326a7a821b440e2f77e7e1bea9ea351cee590b751",
+      "text": "Giratina: Giii...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#27",
+      "source_sha256": "11a5b557aecbc2ad92a97d0216e8c33524e5a9eb3fa2b5b7d1cf79a547d61aa7",
+      "text": "Charon: Não! Giratina!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#28",
+      "source_sha256": "557e7bce80eb00b36aececc77dc3484df39b89aa1338b8688c231257ab60bd8b",
+      "text": "Archie: O Giratina gastou muita força{NEWLINE}montando as armadilhas na caverna.{SCROLL}Não admira que esteja exausto.{SCROLL}Veja como uso o Kyogre, ainda cheio de{NEWLINE}energia, para afogar essa praga em uma{CLEAR}chuva sem fim!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#29",
+      "source_sha256": "388355126c87750f9dbfcd2ab1b93ef030fa8b9c62ec16d04c7ec083399030ea",
+      "text": "Kyogre: Kyyy...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#30",
+      "source_sha256": "3a0fa07aad4b6b0d4eb34188a5e6583ed1b531e1d99e1fb0b9e4e6ba69afded7",
+      "text": "Archie: Impossível... Até o Kyogre, a{NEWLINE}encarnação da água...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#31",
+      "source_sha256": "8ef293845828ca5cd3e83a00c0db055df7bc91a4bae947ef0144e636d67a6cfb",
+      "text": "{VAR:0103:0}: Está decidido.{SCROLL}De agora em diante, gente como vocês,{NEWLINE}sem respeito pela vida, nunca mais vai{CLEAR}comandar Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#32",
+      "source_sha256": "d5c3a116d37923f5a7dd0acea9ab1e9c8c46786141089d5b448699e1de184aef",
+      "text": "Viva! A vitória é nossa! Uhuuu! A Equipe{NEWLINE}Rocket foi derrotada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#33",
+      "source_sha256": "b1a2e6752c2124d94382494f6f55d4f9ba96171f020676f2137c33126e9257ab",
+      "text": "{VAR:0103:0}: Você já perdeu para mim e só{NEWLINE}sabe contar vantagem.{SCROLL}Desta vez, venham os dois juntos. E{NEWLINE}nada de desculpas quando perderem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#34",
+      "source_sha256": "0e758f71ddaf237c1b7e0cf2f51e3c8f21d8e89a5ff5fdf9aff6540d146289af",
+      "text": "Charon: Humpf, sem ajuda contra dois?{NEWLINE}Está pedindo para morrer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#35",
+      "source_sha256": "72aa1f755290e55be7bfd51c7629f19eeb2d85db73909e00f18f951b53911a80",
+      "text": "Archie: Contemple o terror da Chuva{NEWLINE}Eterna do Kyogre!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#36",
+      "source_sha256": "e9c68a88564f6e2cb94aa8ec989d85cf3952c67ed86861c69d6e8a0edf4962b5",
+      "text": "Archie: Sou um Treinador Ás destinado a{NEWLINE}ficar acima de todos!{SCROLL}Eu me recuso a admitir a derrota!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#37",
+      "source_sha256": "aea806eae65a1d540a1bd2fa8232559890e74a58623a9398aa791f4e2784a157",
+      "text": "Charon: Décadas de trabalho árduo da{NEWLINE}Equipe Rocket... arruinadas por você...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#38",
+      "source_sha256": "5388a81097f6ca8229b73add4e2152e1c9f6b5944f7e45ca0ec0e0aae0c73cd2",
+      "text": "Você é quem eu mais admiro neste mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#39",
+      "source_sha256": "492480613539d992d3f39dbf95dea87878b6a93873be38b96a70ae4eb718cd76",
+      "text": "Achei que fosse o meu fim.{SCROLL}Ainda bem que você chegou a tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#40",
+      "source_sha256": "5760ef1f089b7d62d5ccf0dc026d4f0df2202defe45fac0bddb5b53a60d4b8e6",
+      "text": "Se a Equipe Rocket roubar as pesquisas{NEWLINE}da Liga, vai ser outra catástrofe.{SCROLL}Então, por favor, acabe com a{NEWLINE}Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0515#41",
+      "source_sha256": "b8b6318a245d2aa349786b9f82b436a9e419b908922c1f5da293c00069f89733",
+      "text": "A Equipe Rocket levou o equipamento e{NEWLINE}os remédios que uso para curar{CLEAR}Pokémon, então não posso curar os{CLEAR}seus agora.{SCROLL}Sinto muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

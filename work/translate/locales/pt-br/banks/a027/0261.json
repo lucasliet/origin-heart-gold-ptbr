@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 261,
+  "source_bank_sha256": "6dde542c3c0c4b6ce010d9d5b52c5799544b5884def3e2450fcbd711b4454dc5",
+  "strings": [
+    {
+      "ref": "a027/0261#0",
+      "source_sha256": "d27e6d019179999c5e2e462b30007191d1f6103a1208974c51183a090fb43755",
+      "text": "Esquecer as palavras que acabou{NEWLINE}de aprender? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#1",
+      "source_sha256": "1a43cd272ed06b30e33e831e68a04552e5862de08f858c093d3429dbda609fae",
+      "text": "Toque em “Avançar” e fale no microfone!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#2",
+      "source_sha256": "6f10de94eee636210bd10247d3cc9e0229278cda831dc445162efdf4e435bfd3",
+      "text": "{VAR:0101:0} aprendeu as palavras!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#3",
+      "source_sha256": "e1f24d3b5f0d7404ec84d3f9ac5389c91d9a1f6cc41355d7cdc42c77267f9f2e",
+      "text": "Parece que {VAR:0101:0} não aprendeu{NEWLINE}as palavras!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#4",
+      "source_sha256": "10fd162334c5c612cd594cfe4dc9b5f39ef08c5e49d4f810fb6cc9521be40a18",
+      "text": "Tentar de novo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#5",
+      "source_sha256": "162bf5889ef2f030c92573a833638ea4ea0b38fd7548316b19e7dd5817680443",
+      "text": "Parece que o ambiente está{NEWLINE}distraindo demais...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#6",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#7",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0261#8",
+      "source_sha256": "af718e2cd531510c4681aac970384e9621c537fcbcab8b44c0bfdabe619515ae",
+      "text": "Preparando o microfone{VAR:FF02:1,0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

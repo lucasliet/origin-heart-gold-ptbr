@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import { formatTimeHints, timeHint } from '../src/lib/time-hints.mjs';
 
 test('encounter and evolution daytime keep their different hour ranges', () => {
-  assert.equal(timeHint('morning').hours, '04:00–09:59');
-  assert.equal(timeHint('day').hours, '10:00–19:59');
-  assert.equal(timeHint('day', 'evolution').hours, '04:00–19:59');
-  assert.equal(timeHint('night').hours, '20:00–03:59');
-  assert.match(timeHint('night').description, /listed calendar date/);
-  assert.equal(timeHint('any').hours, 'All 24 hours');
-  assert.equal(timeHint('evening').hours, 'Part of Day', 'do not invent a separate evening encounter period');
+  assert.equal(timeHint('morning').hours, '04:00 a 09:59');
+  assert.equal(timeHint('day').hours, '10:00 a 19:59');
+  assert.equal(timeHint('day', 'evolution').hours, '04:00 a 19:59');
+  assert.equal(timeHint('night').hours, '20:00 a 03:59');
+  assert.match(timeHint('night').description, /data específica/);
+  assert.equal(timeHint('any').hours, 'Todas as 24 horas');
+  assert.equal(timeHint('evening').hours, 'Parte do Dia', 'do not invent a separate evening encounter period');
 });
 
 test('combined periods preserve wording and have keyboard-accessible descriptions', () => {
@@ -18,10 +18,10 @@ test('combined periods preserve wording and have keyboard-accessible description
   assert.match(html, /data-time-hint="morning"/);
   assert.match(html, /data-time-hint="day"/);
   assert.match(html, /<button type="button"/);
-  assert.match(html, /title="10:00–19:59/);
+  assert.match(html, /title="10:00 a 19:59/);
   assert.equal((html.match(/<button /g) ?? []).length, 2);
   assert.match(formatTimeHints('All day'), /data-time-hint="any"/);
-  assert.match(formatTimeHints('during the day (4:00–19:59)', 'evolution'), /title="04:00–19:59/);
+  assert.match(formatTimeHints('de dia (4:00 a 19:59)', 'evolution'), /title="04:00 a 19:59/);
 });
 
 test('condition markup escapes prose, and ordinary text is left alone', () => {

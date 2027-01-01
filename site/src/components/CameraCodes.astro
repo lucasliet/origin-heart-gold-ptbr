@@ -7,34 +7,34 @@ const hex2 = (i: number) => i.toString(16).toUpperCase().padStart(2, '0');
 ---
 <div class="camb not-content" data-presets={JSON.stringify(PRESETS.map(toSettings))}>
 	<form class="camb-form" hidden onsubmit="return false">
-		<p class="camb-title">Camera code builder</p>
+		<p class="camb-title">Construtor de código de câmera</p>
 		<fieldset class="camb-scope">
-			<legend>Change the camera</legend>
-			<label><input type="radio" name="scope" value="interiors" checked /> Inside buildings only</label>
-			<label><input type="radio" name="scope" value="everywhere" /> On every map</label>
+			<legend>Alterar a câmera</legend>
+			<label><input type="radio" name="scope" value="interiors" checked /> Apenas dentro de construções</label>
+			<label><input type="radio" name="scope" value="everywhere" /> Em todos os mapas</label>
 		</fieldset>
 		<label class="camb-row">
-			<span>Start from preset</span>
+			<span>Começar a partir de uma predefinição</span>
 			<select name="preset">
 				{PRESETS.map((_, i) => <option value={i}>{hex2(i)}: {NAMES[i]}</option>)}
 			</select>
 		</label>
-		<label class="camb-row" for="camera-tilt"><span>Tilt (looking down) <output name="tiltOut"></output></span>
+		<label class="camb-row" for="camera-tilt"><span>Inclinação (olhando para baixo) <output name="tiltOut"></output></span>
 			<input id="camera-tilt" type="range" name="tilt" min="10" max="75" step="1" /></label>
-		<label class="camb-row" for="camera-distance"><span>Distance (zoom) <output name="distanceOut"></output></span>
+		<label class="camb-row" for="camera-distance"><span>Distância (zoom) <output name="distanceOut"></output></span>
 			<input id="camera-distance" type="range" name="distance" min="250" max="2000" step="1" /></label>
-		<label class="camb-row" for="camera-fov"><span>Field of view <output name="fovOut"></output></span>
+		<label class="camb-row" for="camera-fov"><span>Campo de visão <output name="fovOut"></output></span>
 			<input id="camera-fov" type="range" name="fov" min="4" max="45" step="1" /></label>
-		<label class="camb-row" for="camera-far"><span>Draw distance <output name="farOut"></output></span>
+		<label class="camb-row" for="camera-far"><span>Distância de renderização <output name="farOut"></output></span>
 			<input id="camera-far" type="range" name="far" min="600" max="2500" step="5" /></label>
-		<label class="camb-check"><input type="checkbox" name="flat" /> Flat (orthographic) instead of 3D</label>
+		<label class="camb-check"><input type="checkbox" name="flat" /> Plana (ortográfica) em vez de 3D</label>
 		<p class="camb-hint"></p>
 		<div class="camb-out">
-			<p class="sr-only" id="camb-code-label">Action Replay code</p><pre class="camb-code" role="region" aria-labelledby="camb-code-label"></pre>
-			<button type="button" class="camb-copy">Copy code</button>
+			<p class="sr-only" id="camb-code-label">Código Action Replay</p><pre class="camb-code" role="region" aria-labelledby="camb-code-label"></pre>
+			<button type="button" class="camb-copy">Copiar código</button>
 			<span class="camb-copied" role="status" aria-live="polite"></span>
 		</div>
-		<button type="button" class="camb-reset">Reset to the preset</button>
+		<button type="button" class="camb-reset">Restaurar predefinição</button>
 	</form>
 </div>
 
@@ -103,9 +103,9 @@ const hex2 = (i: number) => i.toString(16).toUpperCase().padStart(2, '0');
 			const sc = scope();
 			code.textContent = buildCode(sc, s, Number(presetSel.value)).join('\n');
 			hint.textContent = sc === 'interiors'
-				? 'Changes the camera of almost every building interior. Routes, towns, caves and gyms with their own angle keep their camera.'
-				: 'Every map uses this camera, including gyms and towers that normally have their own angle.';
-			if (s.distance > 900 && !s.flat && sc === 'everywhere') hint.textContent += ' A long distance with a normal field of view zooms far out: the edge of the loaded map shows.';
+				? 'Altera a câmera de quase todos os interiores de construções. Rotas, cidades, cavernas e ginásios com ângulo próprio mantêm sua câmera.'
+				: 'Todos os mapas usam esta câmera, incluindo ginásios e torres que normalmente têm ângulo próprio.';
+			if (s.distance > 900 && !s.flat && sc === 'everywhere') hint.textContent += ' Uma distância longa com campo de visão normal afasta bastante o zoom: a borda do mapa carregado fica visível.';
 			copied.textContent = '';
 		};
 		form.addEventListener('input', (e) => {
@@ -118,8 +118,8 @@ const hex2 = (i: number) => i.toString(16).toUpperCase().padStart(2, '0');
 		});
 		root.querySelector('.camb-reset')!.addEventListener('click', () => load(Number(presetSel.value), scope() === 'interiors' ? false : undefined));
 		root.querySelector('.camb-copy')!.addEventListener('click', async () => {
-			try { await navigator.clipboard.writeText(code.textContent || ''); copied.textContent = 'Copied.'; }
-			catch { copied.textContent = 'Select the code and copy it by hand.'; }
+			try { await navigator.clipboard.writeText(code.textContent || ''); copied.textContent = 'Copiado.'; }
+			catch { copied.textContent = 'Selecione o código e copie manualmente.'; }
 		});
 		presetSel.value = '4';
 		load(4, false);

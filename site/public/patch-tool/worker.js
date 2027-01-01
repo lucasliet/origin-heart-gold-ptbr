@@ -46,10 +46,10 @@ async function hashZip(file, preferCrc) {
 	const nds = ndsEntries(all);
 	if (!nds.length) {
 		const kinds = all.filter((e) => !e.name.endsWith('/')).map((e) => e.name.split('/').pop()).slice(0, 5);
-		throw zipError(`This .zip has no .nds file inside${kinds.length ? ` (it holds ${kinds.join(', ')}${all.length > 5 ? ', …' : ''})` : ''}. Choose the .zip or .nds that holds your HeartGold game.`);
+		throw zipError(`Este arquivo .zip não contém nenhum .nds${kinds.length ? ` (há ${kinds.join(', ')}${all.length > 5 ? ', …' : ''})` : ''}. Escolha o .zip ou .nds que contém o seu Pokémon HeartGold.`);
 	}
 	const entry = nds.find((e) => e.crc32 === preferCrc) || nds.reduce((a, b) => (b.size > a.size ? b : a));
-	if (entry.size > 512 * 1024 * 1024) throw zipError('This .nds entry is larger than a Nintendo DS cartridge. Unzip it yourself and check the file.');
+	if (entry.size > 512 * 1024 * 1024) throw zipError('Este arquivo .nds é maior do que um cartucho de Nintendo DS. Descompacte manualmente e confira o arquivo.');
 	const crc = new Crc32(), sha = new Sha1();
 	const head = new Uint8Array(16);
 	const parts = [];
@@ -78,9 +78,9 @@ async function download(url, expectedSize) {
 	try {
 		res = await fetch(url);
 	} catch (e) {
-		throw Object.assign(new Error('The patch could not be downloaded from this website. Check your connection and try again.'), { kind: 'download' });
+		throw Object.assign(new Error('Não foi possível baixar o patch deste site. Verifique sua conexão e tente novamente.'), { kind: 'download' });
 	}
-	if (!res.ok) throw Object.assign(new Error(`The patch could not be downloaded (HTTP ${res.status}).`), { kind: 'download' });
+	if (!res.ok) throw Object.assign(new Error(`Não foi possível baixar o patch (HTTP ${res.status}).`), { kind: 'download' });
 	const total = Number(res.headers.get('content-length')) || expectedSize || 0;
 	const parts = [];
 	let done = 0;
@@ -94,7 +94,7 @@ async function download(url, expectedSize) {
 	}
 	progress('download', done, total, true);
 	if (expectedSize && done !== expectedSize) {
-		throw Object.assign(new Error(`The downloaded patch is ${done} bytes, not ${expectedSize}. The download was cut short; try again.`), { kind: 'download' });
+		throw Object.assign(new Error(`O patch baixado tem ${done} bytes, em vez de ${expectedSize}. O download foi interrompido; tente novamente.`), { kind: 'download' });
 	}
 	return new Blob(parts);
 }

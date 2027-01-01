@@ -1,28 +1,31 @@
 id = "font-glyphs"
-title = "Font: the USA … “ ” glyphs instead of the hack's 12-13 px ones"
+title = "Font: the USA Ã Õ õ … “ ” glyphs instead of the hack's blank/12-13 px ones"
 kind = "font"
 enabled = true
 decisions = ["D-2082"]
 requires = []
 why = """
-Players: in English text an ellipsis or a pair of double quotes shows as a wide gap ("Wait…" has a
+Players: in English/PT-BR text an ellipsis or a pair of double quotes shows as a wide gap ("Wait…" has a
 double-width "…", and “quotes” stand apart from their words); lines with them can run past the edge of the
-text box.
+text box. In PT-BR, font 4 (menu_touch_*) also has blank (0 px) glyphs for Ã, Õ, and õ in the Chinese hack.
 
 Technical: the hack redrew the ellipsis (code 0x01AF) and the curly double quotes (0x01B4, 0x01B5) of the
 font NARC a/0/1/6 as CJK-width glyphs: 12 px wide in fonts 0, 1 and 2 and 13 px in font 4 (the hack's
-redrawn Latin font), where the USA fonts have 6-7 px. In fonts 0-2 the half-width Latin range (0-9, A-Z,
-a-z, 0x0121-0x015E, and the ASCII punctuation but ~) is byte-identical to the USA ROM. Every other code that differs
-(《 》, some full-width punctuation, a few accented letters, spacing codes, the hack's added 0x01F0-0x01FD) is
-listed in work/notes/text_metrics.md; this fix leaves them as they are.
-QA lays out the English against the vanilla widths and flags lines that only fit with them
+redrawn Latin font), where the USA fonts have 6-7 px. In font 4, codes 0x0162 (Ã), 0x0174 (Õ), and 0x0194
+(õ) are width 0 (blank) in hack_v4 while the USA font has 7 px bitmaps and widths. In fonts 0-2 the
+half-width Latin range (0-9, A-Z, a-z, 0x0121-0x015E, and the ASCII punctuation but ~) is byte-identical to
+the USA ROM. Every other code that differs (《 》, some full-width punctuation, a few accented letters,
+spacing codes, the hack's added 0x01F0-0x01FD) is listed in work/notes/text_metrics.md; this fix leaves
+them as they are.
+QA lays out the text against the vanilla widths and flags lines that only fit with them
 (needs_vanilla_glyphs).
 """
 what = """
-Old: … “ ” are 12-13 px CJK-width glyphs in fonts 0, 1, 2 and 4.
-New: the glyph bitmap and the width-table byte of these three codes are copied from the USA ROM's font
+Old: … “ ” are 12-13 px CJK-width glyphs in fonts 0, 1, 2 and 4; Ã Õ õ are blank (0 px) in font 4.
+New: the glyph bitmap and the width-table byte of these six codes are copied from the USA ROM's font
 files 0, 1, 2 and 4, so they are the US glyphs again (6 px in fonts 0/1, 7 px in fonts 2/4). No other
-glyph changes. build.py --glyph-fonts can narrow the font list; the verify step checks every restored glyph against the USA font.
+glyph changes. build.py --glyph-fonts can narrow the font list; the verify step checks every restored glyph
+against the USA font.
 """
 evidence = [
   "D-2082: the user confirmed the glyph restore (the question D-2042, resolved)",
@@ -37,6 +40,6 @@ evidence = [
 [[font]]
 narc = "a/0/1/6"
 fonts = [0, 1, 2, 4]
-codes = ["0x01AF", "0x01B4", "0x01B5"]
+codes = ["0x0162", "0x0174", "0x0194", "0x01AF", "0x01B4", "0x01B5"]
 source = "usa"
-notes = "restore … “ ” (codes 0x01AF, 0x01B4, 0x01B5) in font NARC a/0/1/6 files 0/1/2/4 from the USA ROM's font (glyph bitmap + width-table byte); the hack drew them 12/13 px wide"
+notes = "restore Ã Õ õ … “ ” (codes 0x0162, 0x0174, 0x0194, 0x01AF, 0x01B4, 0x01B5) in font NARC a/0/1/6 files 0/1/2/4 from the USA ROM's font (glyph bitmap + width-table byte); the hack left Ã/Õ/õ blank in font 4 and drew …/“/” 12/13 px wide"

@@ -8,7 +8,7 @@ Stages (and the order of this list): font → graphics → NARC bytes → hardco
 
 | Fix | Kind | Enabled | Requires | Title |
 |---|---|---|---|---|
-| [`font-glyphs`](#font-glyphs) | font | yes | – | Font: the USA … “ ” glyphs instead of the hack's 12-13 px ones |
+| [`font-glyphs`](#font-glyphs) | font | yes | – | Font: the USA Ã Õ õ … “ ” glyphs instead of the hack's blank/12-13 px ones |
 | [`gfx-bag-labels`](#gfx-bag-labels) | graphics | yes | – | Bag labels HM / 1 SET / 2 SET |
 | [`gfx-battle-panel-labels`](#gfx-battle-panel-labels) | graphics | yes | – | Battle info panel labels Ⓑ EXIT / ✚✚ SWAP |
 | [`gfx-battle-result-labels`](#gfx-battle-result-labels) | graphics | yes | – | Battle result labels WIN / LOSE / DRAW |
@@ -89,7 +89,7 @@ Stages (and the order of this list): font → graphics → NARC bytes → hardco
 
 ## font-glyphs
 
-**Font: the USA … “ ” glyphs instead of the hack's 12-13 px ones**
+**Font: the USA Ã Õ õ … “ ” glyphs instead of the hack's blank/12-13 px ones**
 
 - Kind: font
 - Enabled: yes
@@ -99,26 +99,29 @@ Stages (and the order of this list): font → graphics → NARC bytes → hardco
 
 **Why (the Chinese hack):**
 
-Players: in English text an ellipsis or a pair of double quotes shows as a wide gap ("Wait…" has a
+Players: in English/PT-BR text an ellipsis or a pair of double quotes shows as a wide gap ("Wait…" has a
 double-width "…", and “quotes” stand apart from their words); lines with them can run past the edge of the
-text box.
+text box. In PT-BR, font 4 (menu_touch_*) also has blank (0 px) glyphs for Ã, Õ, and õ in the Chinese hack.
 
 Technical: the hack redrew the ellipsis (code 0x01AF) and the curly double quotes (0x01B4, 0x01B5) of the
 font NARC a/0/1/6 as CJK-width glyphs: 12 px wide in fonts 0, 1 and 2 and 13 px in font 4 (the hack's
-redrawn Latin font), where the USA fonts have 6-7 px. In fonts 0-2 the half-width Latin range (0-9, A-Z,
-a-z, 0x0121-0x015E, and the ASCII punctuation but ~) is byte-identical to the USA ROM. Every other code that differs
-(《 》, some full-width punctuation, a few accented letters, spacing codes, the hack's added 0x01F0-0x01FD) is
-listed in work/notes/text_metrics.md; this fix leaves them as they are.
-QA lays out the English against the vanilla widths and flags lines that only fit with them
+redrawn Latin font), where the USA fonts have 6-7 px. In font 4, codes 0x0162 (Ã), 0x0174 (Õ), and 0x0194
+(õ) are width 0 (blank) in hack_v4 while the USA font has 7 px bitmaps and widths. In fonts 0-2 the
+half-width Latin range (0-9, A-Z, a-z, 0x0121-0x015E, and the ASCII punctuation but ~) is byte-identical to
+the USA ROM. Every other code that differs (《 》, some full-width punctuation, a few accented letters,
+spacing codes, the hack's added 0x01F0-0x01FD) is listed in work/notes/text_metrics.md; this fix leaves
+them as they are.
+QA lays out the text against the vanilla widths and flags lines that only fit with them
 (needs_vanilla_glyphs).
 
 **What (old → new):**
 
-Old: … “ ” are 12-13 px CJK-width glyphs in fonts 0, 1, 2 and 4.
+Old: … “ ” are 12-13 px CJK-width glyphs in fonts 0, 1, 2 and 4; Ã Õ õ are blank (0 px) in font 4.
 
-New: the glyph bitmap and the width-table byte of these three codes are copied from the USA ROM's font
+New: the glyph bitmap and the width-table byte of these six codes are copied from the USA ROM's font
 files 0, 1, 2 and 4, so they are the US glyphs again (6 px in fonts 0/1, 7 px in fonts 2/4). No other
-glyph changes. build.py --glyph-fonts can narrow the font list; the verify step checks every restored glyph against the USA font.
+glyph changes. build.py --glyph-fonts can narrow the font list; the verify step checks every restored glyph
+against the USA font.
 
 **Evidence:**
 
@@ -132,7 +135,7 @@ glyph changes. build.py --glyph-fonts can narrow the font list; the verify step 
 
 **Touches:**
 
-- `a/0/1/6` fonts 0, 1, 2, 4: glyph + width of 0x01AF, 0x01B4, 0x01B5 from the USA ROM
+- `a/0/1/6` fonts 0, 1, 2, 4: glyph + width of 0x0162, 0x0174, 0x0194, 0x01AF, 0x01B4, 0x01B5 from the USA ROM
 
 ## gfx-bag-labels
 
@@ -2243,14 +2246,14 @@ message NARCs.
 
 Old: 确认 / 形象1 / 形象3 / 形象2 in overlay 58.
 
-New: 'OK' is written in place. 'Outfit 1/2/3' do not fit their 3-character slots, so the armips source
-(outfit-chooser-strings.asm) appends them to the end of overlay 58 (the overlay grows by 56 bytes, at most the
+New: 'OK' is written in place. 'Traje 1/2/3' do not fit their 3-character slots, so the armips source
+(outfit-chooser-strings.asm) appends them to the end of overlay 58 (the overlay grows by 48 bytes, at most the
 [[grow]] max of 64; the build updates its y9 ramSize), repoints the pointer words at +0x7C0/+0x7C4/+0x7C8 and
 fills the old slots with 0xFFFF. The code copies each label into a String of capacity 16, so up to 15
-characters are safe. The English lives in the asm and in the [[string]] `en` below (translators and the text
-checks read it here); fixes.py check and the build refuse if they differ. The build also refuses if the ROM
-no longer holds the Chinese, the growth passes the [[grow]] max, the overlay has .bss or another overlay starts
-in the grown range.
+characters are safe. The localized text lives in the asm and in the [[string]] `en` below (translators and
+the text checks read it here); fixes.py check and the build refuse if they differ. The build also refuses if
+the ROM no longer holds the Chinese, the growth passes the [[grow]] max, the overlay has .bss or another
+overlay starts in the grown range.
 
 **Evidence:**
 
@@ -2263,9 +2266,9 @@ in the grown range.
 **Touches:**
 
 - `overlay58+0x6F0` (RAM 0x021E8AB0) (slot of 2 characters, pointers 0x4E4): 确认 → 'OK' (in place)
-- `overlay58+0x6F6` (RAM 0x021E8AB6) (slot of 3 characters, pointers 0x7C0): 形象1 → 'Outfit 1' (relocated, at most 15 characters there)
-- `overlay58+0x6FE` (RAM 0x021E8ABE) (slot of 3 characters, pointers 0x7C8): 形象3 → 'Outfit 3' (relocated, at most 15 characters there)
-- `overlay58+0x706` (RAM 0x021E8AC6) (slot of 3 characters, pointers 0x7C4): 形象2 → 'Outfit 2' (relocated, at most 15 characters there)
+- `overlay58+0x6F6` (RAM 0x021E8AB6) (slot of 3 characters, pointers 0x7C0): 形象1 → 'Traje 1' (relocated, at most 15 characters there)
+- `overlay58+0x6FE` (RAM 0x021E8ABE) (slot of 3 characters, pointers 0x7C8): 形象3 → 'Traje 3' (relocated, at most 15 characters there)
+- `overlay58+0x706` (RAM 0x021E8AC6) (slot of 3 characters, pointers 0x7C4): 形象2 → 'Traje 2' (relocated, at most 15 characters there)
 - `overlay58`: may grow by up to 64 bytes (appended at its end)
 
 **Disassembly snapshot:** [`outfit-chooser-strings.listing`](outfit-chooser-strings/outfit-chooser-strings.listing) (every edit, old → new; `python3 work/tools/asmpatch.py listing --write outfit-chooser-strings`)
@@ -2284,9 +2287,9 @@ in the grown range.
 ; String of capacity 16 (String_New(0x10) + CopyU16ArrayToString), so a label may have 15 characters.
 ;   确认   confirm, last list item   slot of 2 characters   loaded from the literal pool at +0x4E4
 ;   形象1/3/2  outfit 1, 3, 2         slots of 3 characters  read through the pointer table at +0x7C0
-; 'OK' fits its slot and is written in place. 'Outfit 1/2/3' do not fit, so they are appended to the end of
+; 'OK' fits its slot and is written in place. 'Traje 1/2/3' do not fit, so they are appended to the end of
 ; the overlay, the pointer table is repointed and the old slots are blanked. The overlay grows from 0x7E0 to
-; 0x818 bytes; fix.toml [[grow]] allows 64, and the build updates its ramSize in the y9 overlay table.
+; 0x810 bytes; fix.toml [[grow]] allows 64, and the build updates its ramSize in the y9 overlay table.
 ;
 ; The English here must equal `en` of the [[string]] entries in fix.toml (translators and the text checks
 ; read it there): fixes.py check compares the literals, the build compares the bytes.
@@ -2339,11 +2342,11 @@ expect32_abs OutfitChooser_ConfirmLabelRef, OutfitChooser_ConfirmLabel
 .area 64                                          ; fix.toml [[grow]] max
     expect_end
 Outfit1Label_EN:
-    .string "Outfit 1"
+    .string "Traje 1"
 Outfit3Label_EN:
-    .string "Outfit 3"
+    .string "Traje 3"
 Outfit2Label_EN:
-    .string "Outfit 2"
+    .string "Traje 2"
     .align 4, 0xFF                                ; the overlay stays a multiple of 4 bytes
 .endarea
 

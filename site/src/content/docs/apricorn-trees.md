@@ -1,103 +1,103 @@
 ---
-title: Apricorn trees
-description: Every Apricorn tree you can pick from in Origin HeartGold v4.0.3, sorted by colour, with where to find it and what you need to reach it.
+title: Árvores de Apricorn
+description: Todas as árvores de Apricorn que você pode colher em Origin HeartGold v4.0.3, organizadas por cor, com onde encontrar cada uma e o que é necessário para alcançá-las.
 ---
 
-Apricorns turn into Poké Balls at Kurt's workshop in Azalea Town, so the colour of a tree decides which balls you can farm. The colour of each tree is fixed: it never changes with the day, the time or your save. The trees and their colours come from the game's own map and script data, and each one was confirmed by picking from it in an emulator. The directions were read from screenshots of each spot, and several of the harder trees were walked from the nearest entrance.
+Apricorns viram Pokébolas na oficina de Kurt em Azalea Town, então a cor de cada árvore define quais bolas você pode produzir. A cor de cada árvore é fixa: nunca muda com o dia, o horário ou o save. As árvores e suas cores vêm dos dados reais de mapa e script do jogo, e todas foram confirmadas colhendo em emulador.
 
-**35 trees can be picked.** Only **two** need Surf: the Route 35 tree and the Route 43 tree. Everything else can be reached on foot, with no HM, though some are tucked behind one-way ledges.
+**É possível colher em 35 árvores.** Apenas **duas** exigem Surf: a árvore da Rota 35 e a da Rota 43. Todas as outras podem ser alcançadas a pé, sem HM, embora algumas fiquem atrás de degraus de mão única (ledges).
 
-## Read this first: twin trees
+## Leia antes: árvores gêmeas
 
-The game keeps one "picked or not" record per tree *type*, and several trees share one. **Picking from one empties all of its twins.** The twins are:
+O jogo guarda apenas um registro de "colhida ou não" por *tipo* de árvore, e várias árvores compartilham o mesmo registro. **Colher em uma esvazia todas as gêmeas dela.** Os grupos são:
 
-| Twin group | Trees |
+| Grupo de gêmeas | Árvores |
 |---|---|
-| A (Yellow) | Route 2 (south), Route 6, Violet City |
-| B (Blue) | Route 18, Route 36 |
-| C (Pink) | Route 30 (Mr. Pokémon's house), Vermilion City |
-| D (Green) | Route 25, Route 29 |
-| E (Black) | Route 9, Route 37 |
-| F (White) | Route 4, Azalea Town |
+| A (Amarela) | Rota 2 (sul), Rota 6, Violet City |
+| B (Azul) | Rota 18, Rota 36 |
+| C (Rosa) | Rota 30 (casa do Mr. Pokémon), Vermilion City |
+| D (Verde) | Rota 25, Rota 29 |
+| E (Preta) | Rota 9, Rota 37 |
+| F (Branca) | Rota 4, Azalea Town |
 
-So take one Apricorn from each group, then do the rest of the list. Trees that are not in a group are separate.
+Portanto, colha uma Apricorn de cada grupo e depois faça o restante da lista. Árvores fora de grupos são independentes.
 
-## When trees refill
+## Quando as árvores recarregam
 
-Picked trees refill when the game clock naturally rolls over from **11:59 p.m. to midnight**, just like Apricorn Ball crafting. You do not need to wait a full 24 hours after picking: collect before midnight, let the clock tick over, then collect again. For repeated farming, set the clock to 11:59 p.m. and let it naturally reach midnight each time.
+Árvores colhidas recarregam quando o relógio do jogo vira naturalmente das **23:59 para a meia-noite**, exatamente como o preparo de Apricorn Balls. Você não precisa esperar 24 horas completas após colher: pegue antes da meia-noite, deixe o relógio virar e colha de novo. Para farm repetido, ajuste o relógio para 23:59 e deixe passar da meia-noite naturalmente a cada vez.
 
-## Black
+## Preta (Black)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 1** | In a walled-in strip on the west side, south of the Viridian City gatehouse. From the gatehouse walk about 5 steps south, 4 west and 4 south, then **hop south over the one-way ledge** and walk west along the strip to the cliff. A youngster stands near it. The ledge is the only way in. |
-| **Route 9** (group E) | On a sandy shelf in the eastern part of the route, a few steps from the Route 10 Pokémon Center side. Two or three trainers stand on the shelf, and the tree is just below a small one-way ledge, with a short stairway beside it. |
-| **Route 31** | On the north side of the sandy path, about 20 steps east of the Violet City gatehouse and a good dozen steps past the signpost, in a gap in the tree line just north of a small ledge. |
-| **Route 37** (group E) | South of Ecruteak City's south gate, in a clearing on the east side of the path with a flower bed on its west edge. The path continues south through tall grass beside the flowers. |
-| **Route 43** | On the **west bank of the river** that runs down the route, in a small opening in the forest just north of a rocky outcrop. **Needs Surf**: cross the river from the path on the east side. |
+| **Rota 1** | Em uma faixa cercada no lado oeste, ao sul da guarita de Viridian City. Da guarita, ande cerca de 5 passos para o sul, 4 para oeste e 4 para o sul, então **pule para o sul pelo degrau de mão única** e siga a oeste até o penhasco. Um Youngster fica por perto. O degrau é o único acesso. |
+| **Rota 9** (grupo E) | Em um platô arenoso na parte leste da rota, a poucos passos do lado do Pokémon Center da Rota 10. Dois ou três treinadores ficam no platô, e a árvore está logo abaixo de um pequeno degrau de mão única, com uma escada curta ao lado. |
+| **Rota 31** | No lado norte do caminho arenoso, cerca de 20 passos a leste da guarita de Violet City e uma boa dúzia de passos depois da placa, em uma abertura entre as árvores logo ao norte de um pequeno degrau. |
+| **Rota 37** (grupo E) | Ao sul do portão sul de Ecruteak City, em uma clareira no lado leste do caminho com um canteiro de flores na borda oeste. O caminho segue ao sul pela grama alta ao lado das flores. |
+| **Rota 43** | Na **margem oeste do rio** que corta a rota, em uma pequena clareira na floresta logo ao norte de um afloramento rochoso. **Exige Surf**: atravesse o rio a partir do caminho no lado leste. |
 
-## Pink
+## Rosa (Pink)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 2** (north) | Right beside the small Route 2 house, just east of its door, about 20 steps south of the Diglett's Cave entrance. |
-| **Route 30** (group C) | In the yard on the west side of Mr. Pokémon's house (the grey-roofed house with the red mailbox), just west of the mailbox. |
-| **Route 33** | South-east of the Union Cave entrance, at the far east end of the grassy strip below the rocks, past the tall grass and next to the east cliff wall. A lady trainer stands close. |
-| **Vermilion City** (group C) | Inside the fenced rocky garden in the north-east of town. The tree is on the garden's east side, in its upper half, just below the two big boulders and against the iron fence. A trainer and a Pokémon stand nearby. From the Pokémon Center, head east along the main street. |
+| **Rota 2** (norte) | Bem ao lado da casinha da Rota 2, logo a leste da porta, cerca de 20 passos ao sul da entrada da Diglett's Cave. |
+| **Rota 30** (grupo C) | No quintal ao lado oeste da casa do Mr. Pokémon (casa de telhado cinza com a caixa de correio vermelha), logo a oeste da caixa de correio. |
+| **Rota 33** | A sudeste da entrada da Union Cave, na ponta leste da faixa de grama abaixo das rochas, depois da grama alta e junto ao paredão leste. Uma treinadora fica por perto. |
+| **Vermilion City** (grupo C) | Dentro do jardim rochoso cercado no nordeste da cidade. A árvore fica no lado leste do jardim, na metade superior, logo abaixo das duas pedras grandes e junto à cerca de ferro. Um treinador e um Pokémon ficam próximos. A partir do Pokémon Center, siga para leste pela rua principal. |
 
-## Yellow
+## Amarela (Yellow)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 2** (south), group A | At the southern end of the route, in a small clearing east of the main path, just below a row of one-way ledges and a patch of flowers. Two trainers stand close by. |
-| **Route 6**, group A | On a grassy strip west of the Saffron-side gatehouse, between a row of trees to the north and a one-way ledge to the south. The tree is at its west end, about 12 steps from the gatehouse. |
-| **Route 8** | At the Lavender Town end of the route, in a narrow strip at the foot of the north cliff, north of the paved road and behind a column of trees, about 15 steps west of the Lavender Town Pokémon Center and Poké Mart. |
-| **Route 42** | In a small forest clearing about 9 steps south of the middle Mt. Mortar entrance, with a trainer standing beside it. |
-| **Route 45** (south) | At the south end of the route, just north-east of the wooden bridge over the river, among flowers and below a low ledge. |
-| **Violet City**, group A | At the south-west of town, on the east side of the forest path just south of the town square, where it narrows between two rows of trees, about 12 steps west of the purple-roofed house. |
+| **Rota 2** (sul), grupo A | Na ponta sul da rota, em uma pequena clareira a leste do caminho principal, logo abaixo de uma fileira de degraus de mão única e um canteiro de flores. Dois treinadores ficam por perto. |
+| **Rota 6**, grupo A | Em uma faixa de grama a oeste da guarita do lado de Saffron City, entre uma fileira de árvores ao norte e um degrau ao sul. A árvore fica na ponta oeste, a cerca de 12 passos da guarita. |
+| **Rota 8** | Na extremidade de Lavender Town da rota, em uma faixa estreita ao pé do penhasco norte, ao norte da estrada pavimentada e atrás de uma fileira de árvores, cerca de 15 passos a oeste do Pokémon Center e Poké Mart de Lavender Town. |
+| **Rota 42** | Em uma pequena clareira na floresta, cerca de 9 passos ao sul da entrada central do Mt. Mortar, com um treinador parado ao lado. |
+| **Rota 45** (sul) | Na ponta sul da rota, logo a nordeste da ponte de madeira sobre o rio, entre flores e abaixo de um degrau baixo. |
+| **Violet City**, grupo A | No sudoeste da cidade, no lado leste do caminho da floresta logo ao sul da praça central, onde o caminho estreita entre duas fileiras de árvores, cerca de 12 passos a oeste da casa de telhado roxo. |
 
-## Blue
+## Azul (Blue)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 18**, group B | On the small fenced grassy shore at the west end of the route, just below the ramp of the Cycling Road bridge, at the south-west corner of the white fence. A bald man stands next to it. |
-| **Route 26** | Beside the small house in the north of the route, on its west side, to the left of the door. |
-| **Route 36**, group B | In a small clearing about 8 steps east of the west gatehouse, in a nook at the north edge against the trees, a few steps north-east of the sign. |
-| **Viridian City** | In the south-east of town, at the edge of the eastern tree wall just east of the bend in the paved road, about 15 steps north-east of the Route 1 gatehouse. |
-| **Pewter City** | On the grass terrace in the north-east of town, above and east of the Museum of Science and a little north-east of the grey-roofed house. The White tree is two steps east of it. Take the stairs at the terrace's east end. |
+| **Rota 18**, grupo B | Na pequena margem cercada na ponta oeste da rota, logo abaixo da rampa da ponte da Cycling Road, no canto sudoeste da cerca branca. Um homem careca fica ao lado dela. |
+| **Rota 26** | Ao lado da casinha no norte da rota, no lado oeste, à esquerda da porta. |
+| **Rota 36**, grupo B | Em uma pequena clareira cerca de 8 passos a leste da guarita oeste, em um recanto na borda norte junto às árvores, poucos passos a nordeste da placa. |
+| **Viridian City** | No sudeste da cidade, na borda da parede de árvores leste logo a leste da curva da estrada pavimentada, cerca de 15 passos a nordeste da guarita da Rota 1. |
+| **Pewter City** | No terraço gramado no nordeste da cidade, acima e a leste do Museum of Science e um pouco a nordeste da casa de telhado cinza. A árvore Branca fica dois passos a leste dela. Suba pelas escadas na ponta leste do terraço. |
 
-## Green
+## Verde (Green)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 7** | In a small gap in the tree line just north of the path, about 15 steps west of the Saffron-side gatehouse, with a wooden fence and a rocky ledge on its west side. |
-| **Route 25**, group D | On the raised grassy shelf under the north cliff, at the west end of a block of tall grass, where the sandy path forks. A ledge separates the shelf from the path. The Cerulean Cape festival crowd stands on the path further east, and the way up to the shelf from there was not confirmed step by step. |
-| **Route 29**, group D | In the raised grass clearing among the trees north of the main path, about 26 steps west of the Route 46 gatehouse. Uncle Apricorn stands next to the tree. Enter from the tall grass on the clearing's east side. |
-| **Route 30** | Beside the Apricorn house, at the front-left (west) of the pink-roofed house, next to the lake and the wooden fence posts. |
-| **Route 35** | At the **north-west corner of the pond**, on a grassy bank walled in by forest on the other sides. **Needs Surf**: from the sandy east side of the pond, below the white fence, surf west along the pond's north edge. A Camper challenges you on the way in from the north gate. |
-| **Route 39** | Beside MooMoo Farm, just east of the big red-roofed log farmhouse, on the grass between the house and the path. |
-| **Route 45** (shelf) | On a narrow grassy shelf on the east side of the route, about two-thirds of the way down, with a tall-grass field just below. **Reach it from the north**: leave the Dark Cave at the north end and go south, hopping over about nine one-way ledges. There is no way in from the south and no way back up, so leave over the ledge at its south side. No HM needed. A man in the narrow part of the path has to be walked around. |
-| **Route 46** | On the upper shelf at the foot of the mountain face, about 11 steps west of the Dark Cave entrance, between two small clusters of trees. |
+| **Rota 7** | Em uma pequena abertura na linha de árvores logo ao norte do caminho, cerca de 15 passos a oeste da guarita do lado de Saffron City, com cerca de madeira e degrau rochoso no lado oeste. |
+| **Rota 25**, grupo D | No platô gramado elevado sob o penhasco norte, na ponta oeste de um bloco de grama alta onde o caminho arenoso se bifurca. Um degrau separa o platô do caminho. A multidão do festival de Cerulean Cape fica mais a leste no caminho, e a subida exata até o platô a partir dali não foi confirmada passo a passo. |
+| **Rota 29**, grupo D | Na clareira gramada elevada entre as árvores ao norte do caminho principal, cerca de 26 passos a oeste da guarita da Rota 46. Tio Apricorn fica ao lado da árvore. Entre pela grama alta no lado leste da clareira. |
+| **Rota 30** | Ao lado da casa da Apricorn, na frente esquerda (oeste) da casa de telhado rosa, junto ao lago e aos postes da cerca de madeira. |
+| **Rota 35** | No **canto noroeste do lago**, em uma margem gramada cercada pela floresta nos outros lados. **Exige Surf**: da margem arenosa ao leste do lago, abaixo da cerca branca, use Surf para oeste pela borda norte do lago. Um Camper desafia você na entrada vinda do portão norte. |
+| **Rota 39** | Ao lado da MooMoo Farm, logo a leste da grande fazenda de madeira de telhado vermelho, na grama entre a casa e o caminho. |
+| **Rota 45** (platô) | Em um platô gramado estreito no lado leste da rota, cerca de dois terços caminho abaixo, com um campo de grama alta logo abaixo. **Alcance pelo norte**: saia da Dark Cave pela saída norte e desça para o sul pulando cerca de nove degraus de mão única. Não há entrada pelo sul nem volta para cima, então saia pulando o degrau do lado sul. Não precisa de HM. É preciso contornar um homem na parte estreita do caminho. |
+| **Rota 46** | No platô superior ao pé da encosta da montanha, cerca de 11 passos a oeste da entrada da Dark Cave, entre dois pequenos grupos de árvores. |
 
-## Red
+## Vermelha (Red)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 44** | On the grassy patch just west of the end of the wooden bridge, beside a flower bed. A hiker stands a few steps north. |
-| **Viridian City** | On the east edge of town in a gap in the tree wall, about 9 steps east and 6 north of the Poké Mart door, south-east of the Gym and beside some flowers. |
-| **Fuchsia City** | In the garden just east of the Poké Mart, on the east side of the two hedged fountain gardens, in a nook next to the tree line. |
+| **Rota 44** | No trecho gramado logo a oeste da ponta da ponte de madeira, ao lado de um canteiro de flores. Um Hiker fica alguns passos ao norte. |
+| **Viridian City** | Na borda leste da cidade, em uma abertura na parede de árvores, cerca de 9 passos a leste e 6 ao norte da porta do Poké Mart, a sudeste do Ginásio e ao lado de algumas flores. |
+| **Fuchsia City** | No jardim logo a leste do Poké Mart, no lado leste dos dois jardins de fontes cercados por sebes, em um recanto junto às árvores. |
 
-## White
+## Branca (White)
 
-| Where | How to find it |
+| Onde | Como encontrar |
 |---|---|
-| **Route 4**, group F | East of Mt. Moon, at the top of a short column of three trees in the narrow grassy pass at the foot of the cliff wall, with the fenced sand lot a few steps to the east. |
-| **Route 38** | In a small clearing in the tall grass in the middle of the route, in a nook among four trees. Magician Lott, the Apricorn picker, stands directly south of it. |
-| **Pewter City** | On the same north-east terrace as the Blue tree, two steps east of it. |
-| **Azalea Town**, group F | Right next to Kurt's house, just west of its door, near the Azalea gatehouse. |
+| **Rota 4**, grupo F | A leste de Mt. Moon, no topo de uma coluna curta de três árvores na passagem gramada estreita ao pé do penhasco, com a área cercada de areia poucos passos a leste. |
+| **Rota 38** | Em uma pequena clareira na grama alta no meio da rota, em um recanto entre quatro árvores. O Magician Lott, o colhedor de Apricorns, fica diretamente ao sul dela. |
+| **Pewter City** | No mesmo terraço nordeste da árvore Azul, dois passos a leste dela. |
+| **Azalea Town**, grupo F | Bem ao lado da casa de Kurt, logo a oeste da porta, perto da guarita de Azalea Town. |
 
-## Notes
+## Notas
 
-- **Two more trees exist in the game's files but never appear in normal play** (one on Route 4, one in a cave in Fuchsia City), so they are not listed.
-- **Not tested:** the exact route up to the Route 25 shelf during the festival.
-- The Route 29 tree and the Route 38 tree match what the [quest guide](../guide/) already says about Uncle Apricorn and Magician Lott.
+- **Existem mais duas árvores nos arquivos do jogo que nunca aparecem em jogo normal** (uma na Rota 4 e outra em uma caverna em Fuchsia City), por isso não estão listadas.
+- **Não testado:** o caminho exato para subir ao platô da Rota 25 durante o festival.
+- As árvores da Rota 29 e da Rota 38 correspondem ao que o [guia de missões](../guide/) já informa sobre o Tio Apricorn e o Magician Lott.

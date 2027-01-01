@@ -36,8 +36,8 @@ function updateThemeToggle(): void {
   themeToggle.replaceChildren(svg(dark
     ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>'
     : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>'));
-  themeToggle.title = `Switch to ${dark ? 'light' : 'dark'} mode`;
-  themeToggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
+  themeToggle.title = `Alternar para modo ${dark ? 'claro' : 'escuro'}`;
+  themeToggle.setAttribute('aria-label', `Alternar para modo ${dark ? 'claro' : 'escuro'}`);
 }
 themeToggle.addEventListener('click', () => {
   const dark = document.documentElement.dataset.theme === 'dark'
@@ -51,10 +51,27 @@ systemTheme.addEventListener('change', updateThemeToggle);
 updateThemeToggle();
 
 const data = loadBundledOriginData();
-const NATURES = ['Hardy','Lonely','Brave','Adamant','Naughty','Bold','Docile','Relaxed','Impish','Lax','Timid','Hasty','Serious','Jolly','Naive','Modest','Mild','Quiet','Bashful','Rash','Calm','Gentle','Sassy','Careful','Quirky'];
+const NATURES = ['Robusta','Solitária','Brava','Firme','Travessa','Ousada','Dócil','Tranquila','Arteira','Desleixada','Tímida','Apressada','Séria','Alegre','Ingênua','Modesta','Branda','Quieta','Acanhada','Imprudente','Calma','Gentil','Atrevida','Cuidadosa','Excêntrica'];
+const TYPE_PT: Record<string, string> = {
+  Normal: 'Normal', Fighting: 'Lutador', Flying: 'Voador', Poison: 'Veneno', Ground: 'Terra',
+  Rock: 'Pedra', Bug: 'Inseto', Ghost: 'Fantasma', Steel: 'Aço', Fire: 'Fogo',
+  Water: 'Água', Grass: 'Planta', Electric: 'Elétrico', Psychic: 'Psíquico', Ice: 'Gelo',
+  Dragon: 'Dragão', Dark: 'Sombrio', Fairy: 'Fada',
+};
+const POCKET_LABELS: Record<PocketId, string> = {
+  items: 'Itens', keyItems: 'Itens-Chave', tmHm: 'TMs e HMs', mail: 'Cartas',
+  medicine: 'Remédios', berries: 'Berries', balls: 'Pokébolas', battle: 'Batalha',
+};
+const BADGE_PT: Record<string, string> = {
+  Boulder: 'Rocha', Cascade: 'Cascata', Thunder: 'Trovão', Rainbow: 'Arco-Íris',
+  Marsh: 'Pântano', Soul: 'Alma', Volcano: 'Vulcão', Earth: 'Terra',
+  Zephyr: 'Zéfiro', Hive: 'Colmeia', Plain: 'Planalto', Fog: 'Névoa',
+  Storm: 'Tempestade', Mineral: 'Mineral', Glacier: 'Geleira', Rising: 'Ascensão',
+};
+const POKERUS_PT: Record<PokerusStatus, string> = { none: 'Nenhum', infected: 'Infectado', cured: 'Curado' };
 const NATURE_STATS: StatKey[] = ['attack', 'defense', 'speed', 'spAttack', 'spDefense'];
-const STAT_LABEL: Record<StatKey, string> = {hp: 'HP', attack: 'Attack', defense: 'Defense', speed: 'Speed', spAttack: 'Sp. Atk', spDefense: 'Sp. Def'};
-const STAT_SHORT: Record<StatKey, string> = {hp: 'HP', attack: 'Atk', defense: 'Def', speed: 'Spe', spAttack: 'SpA', spDefense: 'SpD'};
+const STAT_LABEL: Record<StatKey, string> = {hp: 'PS', attack: 'Ataque', defense: 'Defesa', speed: 'Velocidade', spAttack: 'Atq. Esp.', spDefense: 'Def. Esp.'};
+const STAT_SHORT: Record<StatKey, string> = {hp: 'PS', attack: 'Atq', defense: 'Def', speed: 'Vel', spAttack: 'AEsp', spDefense: 'DEsp'};
 const STAT_ORDER: StatKey[] = ['hp', 'attack', 'defense', 'spAttack', 'spDefense', 'speed'];
 
 interface Session { original: Uint8Array; working: Uint8Array; container: SaveContainer; filename: string; history: Uint8Array[] }
@@ -87,11 +104,12 @@ function toast(text: string, error = false): void {
   toastTimer = window.setTimeout(() => { toastNode.className = 'toast'; }, error ? 4200 : 2000);
 }
 const errorText = (error: unknown) => editorErrorMessage(error, id => data.inventory.getItem(id)?.name);
-const speciesName = (id: number, form = 0) => { const choice = speciesSelection(id); return hisuiName(choice.speciesId, form || choice.form) ?? data.catalog.getSpecies(choice.speciesId)?.name ?? `Species #${id}`; };
-const itemName = (id: number) => id === 0 ? 'None' : data.inventory.getItem(id)?.name ?? `Item #${id}`;
+const speciesName = (id: number, form = 0) => { const choice = speciesSelection(id); return hisuiName(choice.speciesId, form || choice.form) ?? data.catalog.getSpecies(choice.speciesId)?.name ?? `Espécie #${id}`; };
+const itemName = (id: number) => id === 0 ? 'Nenhum' : data.inventory.getItem(id)?.name ?? `Item #${id}`;
 const typeKey = (id: number) => typeName(id).toLowerCase();
+const typeLabel = (id: number) => TYPE_PT[typeName(id)] ?? typeName(id);
 function typeChip(id: number, small = false): HTMLElement {
-  return h('span', {class: `type${small ? ' sm' : ''}`, style: `--c: var(--t-${typeKey(id)})`}, typeName(id));
+  return h('span', {class: `type${small ? ' sm' : ''}`, style: `--c: var(--t-${typeKey(id)})`}, typeLabel(id));
 }
 function sameBytes(a: Uint8Array, b: Uint8Array): boolean {
   if (a.length !== b.length) return false;
@@ -150,36 +168,36 @@ function editorContext(): EditorContext {
 /* ---------- tiles ---------- */
 function heroTile(mon: DecodedPokemon): HTMLElement {
   const info = speciesInfo(mon.speciesId, mon.form);
-  const name = mon.isEgg ? 'Egg' : mon.nickname ?? speciesName(mon.speciesId, mon.form);
+  const name = mon.isEgg ? 'Ovo' : mon.nickname ?? speciesName(mon.speciesId, mon.form);
   const types = info ? [...new Set(info.types)] : [];
   const tile = h('section', {class: 'tile hero span-2 row-2', style: types[0] !== undefined ? `--tint: var(--t-${typeKey(types[0])})` : undefined});
   const star = h('button', {type: 'button', class: 'star', 'aria-pressed': String(mon.shiny), 'aria-label': 'Shiny',
-    title: mon.naturalShiny ? 'Naturally shiny (cannot be removed)' : mon.shiny ? 'Shiny: click to remove' : 'Make shiny',
+    title: mon.naturalShiny ? 'Shiny natural (não pode ser removido)' : mon.shiny ? 'Shiny: clique para remover' : 'Tornar shiny',
     disabled: mon.isEgg || (mon.naturalShiny && mon.shiny),
-    onclick: () => editMon(r => patchPokemonShiny(r, !mon.shiny), mon.shiny ? 'No longer shiny' : 'Now shiny')},
+    onclick: () => editMon(r => patchPokemonShiny(r, !mon.shiny), mon.shiny ? 'Não é mais shiny' : 'Agora é shiny')},
   svg('<svg viewBox="0 0 16 16"><path d="M8 1.5l1.6 4.3 4.4.3-3.4 2.8 1.1 4.4L8 10.9l-3.7 2.4 1.1-4.4L2 6.1l4.4-.3z" fill="currentColor"/></svg>'));
   const genderInfo = speciesInfo(mon.speciesId, 0);
   const genders = genderInfo ? possibleGenders(genderInfo.genderRatio) : [];
-  const genderIcon = h('div', {id:'pokemon-gender', class:'gender-toggle', role:'group', 'aria-label':'Pokémon gender', 'data-gender':mon.gender},
+  const genderIcon = h('div', {id:'pokemon-gender', class:'gender-toggle', role:'group', 'aria-label':'Gênero do Pokémon', 'data-gender':mon.gender},
     h('span', {class:'gender-selection', 'aria-hidden':'true'}));
   for (const gender of ['male','female'] as const) {
-    genderIcon.append(h('button', {type:'button', class:'gender-choice', 'aria-label':gender === 'male' ? 'Male' : 'Female',
-      title:'Changes personality ID; nature, ability and shiny status stay the same. Spinda spots or Wurmple evolution may change.',
+    genderIcon.append(h('button', {type:'button', class:'gender-choice', 'aria-label':gender === 'male' ? 'Macho' : 'Fêmea',
+      title:'Altera o PID; nature, habilidade e status shiny são mantidos. Manchas de Spinda ou evolução de Wurmple podem mudar.',
       'aria-pressed':String(mon.gender === gender), disabled:mon.isEgg || !genders.includes(gender) || genders.length < 2,
       onclick:event => {
         const previous = mon.gender === 'female' ? 'translateX(30px)' : 'translateX(0)';
-        editMon(record => patchPokemonGender(record, gender), `Gender changed to ${gender}`);
+        editMon(record => patchPokemonGender(record, gender), `Gênero alterado para ${gender === 'male' ? 'macho' : 'fêmea'}`);
         const slider = document.querySelector<HTMLElement>('#pokemon-gender .gender-selection');
         if(slider && event instanceof MouseEvent && event.detail > 0 && !matchMedia('(prefers-reduced-motion: reduce)').matches)
           slider.animate([{transform:previous},{transform:gender === 'female' ? 'translateX(30px)' : 'translateX(0)'}],{duration:160,easing:'ease-out'});
       }}, gender === 'male' ? '♂' : '♀'));
   }
-  const species = mon.isEgg ? '' : mon.nickname && mon.nickname !== speciesName(mon.speciesId, mon.form) ? speciesName(mon.speciesId, mon.form) : `No. ${String(mon.speciesId).padStart(4, '0')}`;
+  const species = mon.isEgg ? '' : mon.nickname && mon.nickname !== speciesName(mon.speciesId, mon.form) ? speciesName(mon.speciesId, mon.form) : `Nº ${String(mon.speciesId).padStart(4, '0')}`;
   tile.append(h('div', {class: 'hero-top'},
     h('div', {}, h('h1', {class: 'hero-name'}, name), h('div', {class: 'hero-species'}, species)),
-    h('div', {style: 'display:flex;gap:10px;align-items:center'}, mon.party ? h('span', {class: 'hero-lv'}, `Lv ${mon.party.level}`) : null, h('div', {class:'hero-actions'}, star, genderIcon))));
+    h('div', {style: 'display:flex;gap:10px;align-items:center'}, mon.party ? h('span', {class: 'hero-lv'}, `Nv. ${mon.party.level}`) : null, h('div', {class:'hero-actions'}, star, genderIcon))));
   const art = h('div', {class: 'hero-art'});
-  if (mon.isEgg) art.append(h('span', {class: 'missing'}, 'Egg — hatch it to edit'));
+  if (mon.isEgg) art.append(h('span', {class: 'missing'}, 'Ovo — choque para editar'));
   else if (hisuiName(mon.speciesId, mon.form)) art.append(h('span', {class: 'missing'}, hisuiName(mon.speciesId, mon.form)!));
   else art.append(img(artworkUrl(mon.speciesId, mon.shiny), speciesName(mon.speciesId, mon.form), '', fallbackArtworkUrl(mon.speciesId, mon.shiny)));
   tile.append(art, h('div', {class: 'types'}, ...types.map(t => typeChip(t))));
@@ -187,23 +205,23 @@ function heroTile(mon: DecodedPokemon): HTMLElement {
   const facts = h('dl', {class: 'hero-facts'});
   const fact = (k: string, v: string) => facts.append(h('div', {}, h('dt', {}, k), h('dd', {title: v}, v)));
   fact('Nature', NATURES[mon.nature] ?? '—');
-  fact('Ability', ability?.name ?? `#${mon.ability}`);
-  fact('Held item', itemName(mon.heldItem));
-  if (mon.party) fact(view === 'pc' ? 'Calculated HP' : 'HP', `${mon.party.currentHp} / ${mon.party.stats.hp}`);
-  tile.append(facts, combobox({id: 'change-species', label: 'Change this Pokémon’s species',
+  fact('Habilidade', ability?.name ?? `#${mon.ability}`);
+  fact('Item segurado', itemName(mon.heldItem));
+  if (mon.party) fact(view === 'pc' ? 'PS calculado' : 'PS', `${mon.party.currentHp} / ${mon.party.stats.hp}`);
+  tile.append(facts, combobox({id: 'change-species', label: 'Alterar espécie deste Pokémon',
     value: selectionId(mon.speciesId, mon.form), disabled: mon.isEgg, choices: [...data.catalog.species, ...FORM_CHOICES],
     onSelect: id => editMon((record, current) => {
       const next = speciesSelection(id);
       return patchPokemonSpecies(record, next.speciesId, data.catalog.getSpecies(next.speciesId)!.name, data.getPersonal(next.speciesId, next.form),
         data.getPersonal(current.speciesId, current.form).growthThresholds, speciesInfo(next.speciesId, next.form)!.genderRatio, next.form);
-    }, `Species changed to ${speciesName(id)}`)}),
-    h('p', {class: 'note'}, 'Changes this Pokémon only. Keeps nickname, moves, ability, held item, IVs and EVs; uses the selected form and keeps level.'));
+    }, `Espécie alterada para ${speciesName(id)}`)}),
+    h('p', {class: 'note'}, 'Altera apenas este Pokémon. Mantém apelido, golpes, habilidade, item segurado, IVs e EVs; usa a forma escolhida e preserva o nível.'));
   return tile;
 }
 
 let moveChoices: ComboChoice[] | undefined;
 function getMoveChoices(): ComboChoice[] {
-  moveChoices ??= [{id: 0, name: '— Empty —'}, ...data.catalog.moves.map(m => ({id: m.id, name: m.name,
+  moveChoices ??= [{id: 0, name: '— Vazio —'}, ...data.catalog.moves.map(m => ({id: m.id, name: m.name,
     meta: () => h('span', {class: 'meta'}, typeChip(m.type, true), h('span', {class: 'num'}, m.power ? String(m.power) : '—'))}))];
   return moveChoices;
 }
@@ -217,26 +235,26 @@ function movesTile(mon: DecodedPokemon): HTMLElement {
   mon.moves.forEach((move, index) => {
     const meta = data.catalog.getMove(move.id);
     const card = h('div', {class: 'move', style: meta && move.id ? `--c: var(--t-${typeKey(meta.type)})` : 'opacity:.85'});
-    card.append(combobox({choices: getMoveChoices(), value: move.id, label: `Move ${index + 1}`, id: `move-${index}`, disabled: mon.isEgg,
-      placeholder: 'Empty — search a move',
+    card.append(combobox({choices: getMoveChoices(), value: move.id, label: `Golpe ${index + 1}`, id: `move-${index}`, disabled: mon.isEgg,
+      placeholder: 'Vazio — buscar um golpe',
       onSelect: id => {
         const m = data.catalog.getMove(id);
-        setMove(index, {id, pp: id ? m?.basePp ?? 0 : 0, ppUps: 0}, id ? `Move ${index + 1}: ${m?.name ?? id}` : `Move ${index + 1} cleared`);
+        setMove(index, {id, pp: id ? m?.basePp ?? 0 : 0, ppUps: 0}, id ? `Golpe ${index + 1}: ${m?.name ?? id}` : `Golpe ${index + 1} removido`);
       }}));
     if (move.id && meta) {
       const max = maxMovePp(meta, move.ppUps);
       const ups = h('span', {class: 'pp-ups', title: 'PP Ups'}, ...[1, 2, 3].map(n => h('button', {type: 'button', class: n <= move.ppUps ? 'on' : '', 'aria-label': `${n} PP Up${n > 1 ? 's' : ''}`, disabled: mon.isEgg,
         onclick: () => { const target = move.ppUps === n ? n - 1 : n; setMove(index, {id: move.id, ppUps: target, pp: maxMovePp(meta, target)}, `PP Ups: ${target}`); }})));
       card.append(h('div', {class: 'move-meta'}, typeChip(meta.type, true),
-        h('span', {}, 'Pow ', h('span', {class: 'num'}, meta.power || '—')),
-        h('span', {}, 'Acc ', h('span', {class: 'num'}, meta.accuracy ? meta.accuracy : '—'))));
+        h('span', {}, 'Pod. ', h('span', {class: 'num'}, meta.power || '—')),
+        h('span', {}, 'Prec. ', h('span', {class: 'num'}, meta.accuracy ? meta.accuracy : '—'))));
       card.append(h('div', {class: 'move-pp'}, h('span', {}, 'PP'),
-        numberInput({id: `pp-${index}`, value: move.pp, min: 0, max, label: `Move ${index + 1} PP`, disabled: mon.isEgg}, pp => setMove(index, {...move, pp}, `PP set to ${pp}`)),
+        numberInput({id: `pp-${index}`, value: move.pp, min: 0, max, label: `PP do golpe ${index + 1}`, disabled: mon.isEgg}, pp => setMove(index, {...move, pp}, `PP ajustado para ${pp}`)),
         h('span', {class: 'num'}, `/ ${max}`), h('span', {style: 'margin-left:auto'}, 'PP Ups'), ups));
-    } else if (move.id) card.append(h('p', {class: 'note'}, `Unnamed move #${move.id} — kept as is unless replaced.`));
+    } else if (move.id) card.append(h('p', {class: 'note'}, `Golpe sem nome #${move.id} — mantido como está salvo se substituído.`));
     grid.append(card);
   });
-  return h('section', {class: 'tile span-4 glow glow-tr wide'}, h('h2', {}, 'Moves', h('span', {class: 'aside'}, 'New moves start with full PP')), grid);
+  return h('section', {class: 'tile span-4 glow glow-tr wide'}, h('h2', {}, 'Golpes', h('span', {class: 'aside'}, 'Novos golpes começam com PP cheio')), grid);
 }
 
 function abilityTile(mon: DecodedPokemon): HTMLElement {
@@ -244,58 +262,58 @@ function abilityTile(mon: DecodedPokemon): HTMLElement {
   const slots: {slot: number; id: number; label: string}[] = [];
   if (info) {
     const [a1, a2, hidden] = info.abilities;
-    if (a1) slots.push({slot: 0, id: a1, label: 'Ability 1'});
-    if (a2 && a2 !== a1) slots.push({slot: 1, id: a2, label: 'Ability 2'});
-    if (hidden) slots.push({slot: 2, id: hidden, label: 'Hidden'});
+    if (a1) slots.push({slot: 0, id: a1, label: 'Habilidade 1'});
+    if (a2 && a2 !== a1) slots.push({slot: 1, id: a2, label: 'Habilidade 2'});
+    if (hidden) slots.push({slot: 2, id: hidden, label: 'Oculta'});
   }
   const own = slots.some(s => s.id === mon.ability);
   const list = h('div', {class: 'abilities'}, ...slots.map(s => {
     const ability = getAbility(s.id);
     const active = mon.ability === s.id && (mon.abilitySlot === s.slot || !slots.some(o => o.id === s.id && o.slot === mon.abilitySlot));
     return h('button', {type: 'button', class: 'ability', 'aria-pressed': String(active), disabled: mon.isEgg,
-      onclick: () => editMon(r => patchPokemonAbility(r, s.id, s.slot), `Ability: ${ability?.name ?? s.id}`)},
+      onclick: () => editMon(r => patchPokemonAbility(r, s.id, s.slot), `Habilidade: ${ability?.name ?? s.id}`)},
     h('span', {class: 'a-name'}, ability?.name ?? `#${s.id}`), h('span', {class: 'a-slot'}, s.label),
     h('span', {class: 'a-desc'}, ability?.description ?? ''));
   }));
   const custom = h('div', {class: 'custom-ability'},
-    h('label', {class: 'field', for: 'ability-any'}, 'Any ability'),
-    combobox({id: 'ability-any', label: 'Any ability', value: own ? undefined : mon.ability, disabled: mon.isEgg, placeholder: 'Search all abilities…',
+    h('label', {class: 'field', for: 'ability-any'}, 'Qualquer habilidade'),
+    combobox({id: 'ability-any', label: 'Qualquer habilidade', value: own ? undefined : mon.ability, disabled: mon.isEgg, placeholder: 'Buscar entre todas as habilidades…',
       choices: ABILITIES.map(a => ({id: a.id, name: a.name, meta: () => a.description.length > 38 ? `${a.description.slice(0, 36)}…` : a.description})),
       onSelect: id => {
         const slot = slots.find(s => s.id === id)?.slot;
-        editMon(r => patchPokemonAbility(r, id, slot), `Ability: ${getAbility(id)?.name ?? id}`);
+        editMon(r => patchPokemonAbility(r, id, slot), `Habilidade: ${getAbility(id)?.name ?? id}`);
       }}));
   if (!own && !mon.isEgg) {
     const current = getAbility(mon.ability);
-    custom.append(h('p', {class: 'note warn'}, `${current?.name ?? `#${mon.ability}`} is not one of this species’ abilities. Evolving may reset it.`));
-  } else custom.append(h('p', {class: 'note'}, 'Picking an off-species ability keeps the slot, so evolution may swap it back.'));
-  return h('section', {class: 'tile span-2 glow glow-bl alt'}, h('h2', {}, 'Ability'), list, custom);
+    custom.append(h('p', {class: 'note warn'}, `${current?.name ?? `#${mon.ability}`} não pertence a esta espécie. Ao evoluir ela pode voltar ao padrão.`));
+  } else custom.append(h('p', {class: 'note'}, 'Escolher uma habilidade fora da espécie mantém o slot, então evoluir pode trocá-la de volta.'));
+  return h('section', {class: 'tile span-2 glow glow-bl alt'}, h('h2', {}, 'Habilidade'), list, custom);
 }
 
 function detailsTile(mon: DecodedPokemon): HTMLElement {
   const disabled = mon.isEgg || !mon.party;
   const nature = h('select', {id: 'nature', disabled, 'aria-label': 'Nature'}, ...NATURES.map((n, i) => {
     const up = NATURE_STATS[Math.floor(i / 5)]!, down = NATURE_STATS[i % 5]!;
-    return h('option', {value: i}, up === down ? `${n} (neutral)` : `${n}  +${STAT_SHORT[up]} −${STAT_SHORT[down]}`);
+    return h('option', {value: i}, up === down ? `${n} (neutra)` : `${n}  +${STAT_SHORT[up]} −${STAT_SHORT[down]}`);
   }));
   nature.value = String(mon.nature);
   nature.addEventListener('change', () => editStats({nature: Number(nature.value)}, `Nature: ${NATURES[Number(nature.value)]}`));
-  const level = numberInput({id: 'level', value: mon.party?.level ?? 1, min: 1, max: 100, label: 'Level', disabled},
-    lv => editStats({level: lv}, `Level ${lv}`));
+  const level = numberInput({id: 'level', value: mon.party?.level ?? 1, min: 1, max: 100, label: 'Nível', disabled},
+    lv => editStats({level: lv}, `Nível ${lv}`));
   const seg = h('div', {class: 'seg', role: 'group', 'aria-label': 'Pokérus'}, ...(['none', 'infected', 'cured'] as PokerusStatus[]).map(status =>
     h('button', {type: 'button', 'aria-pressed': String(mon.pokerus.status === status), disabled: mon.isEgg,
-      onclick: () => editMon(r => patchPokemonPokerus(r, status), `Pokérus: ${status}`)}, status[0]!.toUpperCase() + status.slice(1))));
-  const held = combobox({id: 'held-item', label: 'Held item', value: mon.heldItem, disabled: mon.isEgg, placeholder: 'None — search items',
-    choices: [{id: 0, name: 'None'}, ...data.inventory.items.filter(i => i.pocket !== 'keyItems' && i.pocket !== 'tmHm' && i.name && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name,
+      onclick: () => editMon(r => patchPokemonPokerus(r, status), `Pokérus: ${POKERUS_PT[status]}`)}, POKERUS_PT[status])));
+  const held = combobox({id: 'held-item', label: 'Item segurado', value: mon.heldItem, disabled: mon.isEgg, placeholder: 'Nenhum — buscar itens',
+    choices: [{id: 0, name: 'Nenhum'}, ...data.inventory.items.filter(i => i.pocket !== 'keyItems' && i.pocket !== 'tmHm' && i.name && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name,
       icon: () => img(itemSpriteUrl(i.name, i.pocket), '')}))],
-    onSelect: id => editMon(r => patchPokemonHeldItem(r, id), id ? `Holding ${itemName(id)}` : 'Held item removed')});
-  return h('section', {class: 'tile span-2 glow glow-br'}, h('h2', {}, 'Details'),
+    onSelect: id => editMon(r => patchPokemonHeldItem(r, id), id ? `Segurando ${itemName(id)}` : 'Item segurado removido')});
+  return h('section', {class: 'tile span-2 glow glow-br'}, h('h2', {}, 'Detalhes'),
     h('div', {class: 'kv'},
-      h('div', {class: 'inline'}, h('label', {class: 'field', style: 'width:88px'}, 'Level', level),
+      h('div', {class: 'inline'}, h('label', {class: 'field', style: 'width:88px'}, 'Nível', level),
         h('label', {class: 'field', style: 'flex:1'}, 'Nature', nature)),
-      h('div', {class: 'field'}, h('span', {}, 'Held item'), held),
+      h('div', {class: 'field'}, h('span', {}, 'Item segurado'), held),
       h('div', {class: 'field'}, h('span', {}, 'Pokérus'), seg),
-      mon.pokerus.status === 'infected' ? h('p', {class: 'note'}, `${mon.pokerus.days} day${mon.pokerus.days === 1 ? '' : 's'} left. Time passed since your last save may cure it on load.`) : null));
+      mon.pokerus.status === 'infected' ? h('p', {class: 'note'}, `${mon.pokerus.days} dia${mon.pokerus.days === 1 ? '' : 's'} restante${mon.pokerus.days === 1 ? '' : 's'}. O tempo decorrido desde o último save pode curar ao carregar.`) : null));
 }
 
 /** Last drawn bar widths, so a re-render can animate from the previous value. */
@@ -355,62 +373,63 @@ function statsTile(mon: DecodedPokemon): HTMLElement {
       h('td', {class: 'base'}, base[key]),
       h('td', {}, ivInputs[key]),
       h('td', {}, evInputs[key]),
-      h('td', {class: 'bar-cell'}, h('div', {class: 'stat-bar', title: mon.party ? `Max at Lv ${level}: ${maxStat(base[key], level, key)}` : undefined},
+      h('td', {class: 'bar-cell'}, h('div', {class: 'stat-bar', title: mon.party ? `Máx. no Nv. ${level}: ${maxStat(base[key], level, key)}` : undefined},
         h('div', {class: 'track'}, fills[key]), vals[key]))));
   }
   live();
   const hp = hiddenPowerType(mon.ivs);
-  const hpSelect = h('select', {id: 'hidden-power', disabled, 'aria-label': 'Hidden Power type'}, ...HIDDEN_POWER_TYPES.map((t, i) => h('option', {value: i}, `Hidden Power ${t}`)));
+  const hpSelect = h('select', {id: 'hidden-power', disabled, 'aria-label': 'Tipo do Hidden Power'}, ...HIDDEN_POWER_TYPES.map((t, i) => h('option', {value: i}, `Hidden Power ${TYPE_PT[t] ?? t}`)));
   hpSelect.value = String(hp);
   hpSelect.addEventListener('change', () => {
     const type = Number(hpSelect.value);
-    editStats({ivs: ivsForHiddenPower(mon.ivs, type)}, `Hidden Power ${HIDDEN_POWER_TYPES[type]} (IVs adjusted by 1 where needed)`);
+    const label = TYPE_PT[HIDDEN_POWER_TYPES[type]!] ?? HIDDEN_POWER_TYPES[type];
+    editStats({ivs: ivsForHiddenPower(mon.ivs, type)}, `Hidden Power ${label} (IVs ajustados em 1 onde necessário)`);
   });
   const all = (v: number): StatValues => mapStats(() => v);
   const hpTypeId = TYPE_NAMES.indexOf(HIDDEN_POWER_TYPES[hp]!);
   return h('section', {class: 'tile span-4 glow glow-tl alt wide'},
-    h('h2', {}, 'Stats', h('span', {class: 'aside'}, mon.party ? `Lv ${level} · ${NATURES[mon.nature]} · bars vs. max at this level` : '')),
-    h('table', {class: 'stats'}, h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', {}, 'Base'), h('th', {}, 'IV'), h('th', {}, 'EV'), h('th', {}, 'Stat'))), body),
+    h('h2', {}, 'Atributos', h('span', {class: 'aside'}, mon.party ? `Nv. ${level} · ${NATURES[mon.nature]} · barras comparadas ao máximo neste nível` : '')),
+    h('table', {class: 'stats'}, h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', {}, 'Base'), h('th', {}, 'IV'), h('th', {}, 'EV'), h('th', {}, 'Valor'))), body),
     h('div', {class: 'stats-foot'},
       evTotalWrap,
       hpTypeId >= 0 ? typeChip(hpTypeId, true) : null, hpSelect,
-      h('button', {type: 'button', class: 'btn small', disabled, onclick: () => editStats({ivs: all(31)}, 'All IVs set to 31')}, 'Max IVs'),
-      h('button', {type: 'button', class: 'btn small', disabled, onclick: () => editStats({evs: all(0)}, 'EVs cleared')}, 'Clear EVs')));
+      h('button', {type: 'button', class: 'btn small', disabled, onclick: () => editStats({ivs: all(31)}, 'Todos os IVs em 31')}, 'Maximizar IVs'),
+      h('button', {type: 'button', class: 'btn small', disabled, onclick: () => editStats({evs: all(0)}, 'EVs zerados')}, 'Zerar EVs')));
 }
 
 function infoTile(mon: DecodedPokemon, partyCount: number): HTMLElement {
   const info = h('dl', {class: 'info'});
   const row = (k: string, v: string) => info.append(h('div', {}, h('dt', {}, k), h('dd', {title: v}, v)));
-  row('Experience', mon.experience.toLocaleString());
-  row('Personality', mon.pid.toString(16).toUpperCase().padStart(8, '0'));
-  row('Form', String(mon.form));
-  row('Ability slot', mon.abilitySlot === 2 ? 'Hidden' : String(mon.abilitySlot + 1));
-  const otName = h('input', {type: 'text', id: 'ot-name', maxlength: 7, value: mon.otName ?? '', placeholder: mon.otName === undefined ? 'Unsupported name characters' : undefined, 'aria-label': 'Original trainer name'});
+  row('Experiência', mon.experience.toLocaleString('pt-BR'));
+  row('Personalidade (PID)', mon.pid.toString(16).toUpperCase().padStart(8, '0'));
+  row('Forma', String(mon.form));
+  row('Slot de habilidade', mon.abilitySlot === 2 ? 'Oculta' : String(mon.abilitySlot + 1));
+  const otName = h('input', {type: 'text', id: 'ot-name', maxlength: 7, value: mon.otName ?? '', placeholder: mon.otName === undefined ? 'Caracteres não suportados' : undefined, 'aria-label': 'Nome do treinador original'});
   otName.addEventListener('change', () => {
-    if (otName.value !== mon.otName) editMon(record => patchPokemonOT(record, {name: otName.value}), 'Original trainer name updated');
+    if (otName.value !== mon.otName) editMon(record => patchPokemonOT(record, {name: otName.value}), 'Nome do treinador original atualizado');
   });
   const otFields = h('div', {class: 'ot-fields'},
-    h('label', {class: 'field', for: 'ot-name'}, 'Original trainer (OT)', otName),
+    h('label', {class: 'field', for: 'ot-name'}, 'Treinador original (TO)', otName),
     h('div', {class: 'ot-ids'},
-      h('label', {class: 'field', for: 'ot-tid'}, 'Trainer ID', numberInput({id: 'ot-tid', value: mon.tid, min: 0, max: 65535, label: 'Pokémon Trainer ID'}, tid => editMon(record => patchPokemonOT(record, {tid}), 'Trainer ID updated'))),
-      h('label', {class: 'field', for: 'ot-sid'}, 'Secret ID', numberInput({id: 'ot-sid', value: mon.sid, min: 0, max: 65535, label: 'Pokémon Secret ID'}, sid => editMon(record => patchPokemonOT(record, {sid}), 'Secret ID updated')))),
-    h('p', {class: 'note'}, 'These fields belong to this Pokémon. Changing them can affect ownership and natural shiny status.'));
+      h('label', {class: 'field', for: 'ot-tid'}, 'ID de Treinador', numberInput({id: 'ot-tid', value: mon.tid, min: 0, max: 65535, label: 'ID de Treinador do Pokémon'}, tid => editMon(record => patchPokemonOT(record, {tid}), 'ID de Treinador atualizado'))),
+      h('label', {class: 'field', for: 'ot-sid'}, 'ID Secreto', numberInput({id: 'ot-sid', value: mon.sid, min: 0, max: 65535, label: 'ID Secreto do Pokémon'}, sid => editMon(record => patchPokemonOT(record, {sid}), 'ID Secreto atualizado')))),
+    h('p', {class: 'note'}, 'Estes campos pertencem a este Pokémon. Alterá-los pode afetar a posse e o status de shiny natural.'));
   const remove = h('button', {type: 'button', class: 'btn small danger', disabled: view !== 'pc' && partyCount <= 1,
-    title: view !== 'pc' && partyCount <= 1 ? 'The party needs at least one Pokémon' : undefined,
+    title: view !== 'pc' && partyCount <= 1 ? 'A equipe precisa de pelo menos um Pokémon' : undefined,
     onclick: () => {
       const name = mon.nickname ?? speciesName(mon.speciesId, mon.form);
       if (view === 'pc') {
-        if (confirm(`Remove ${name} from this PC slot? You can undo this.`)) commit(bytes => patchBoxRecord(bytes, pcBox, pcSlot, emptyPartyRecord().slice(0, 136)), `${name} removed from PC`);
+        if (confirm(`Remover ${name} deste espaço do PC? Você pode desfazer depois.`)) commit(bytes => patchBoxRecord(bytes, pcBox, pcSlot, emptyPartyRecord().slice(0, 136)), `${name} removido do PC`);
         return;
       }
-      if (!confirm(`Remove ${name} from the party? You can undo this.`)) return;
+      if (!confirm(`Remover ${name} da equipe? Você pode desfazer depois.`)) return;
       const slot = selected;
-      commit(bytes => removePartyRecord(bytes, slot), `${name} removed`);
-    }}, view === 'pc' ? 'Remove from PC' : 'Remove from party');
-  return h('section', {class: 'tile span-2 glow glow-tr'}, h('h2', {}, 'Info'), info, otFields, h('div', {class: 'tile-foot'}, remove));
+      commit(bytes => removePartyRecord(bytes, slot), `${name} removido`);
+    }}, view === 'pc' ? 'Remover do PC' : 'Remover da equipe');
+  return h('section', {class: 'tile span-2 glow glow-tr'}, h('h2', {}, 'Informações'), info, otFields, h('div', {class: 'tile-foot'}, remove));
 }
 
-const LANGUAGES: Record<number, string> = {1: 'Japanese', 2: 'English', 3: 'French', 4: 'Italian', 5: 'German', 7: 'Spanish', 8: 'Korean'};
+const LANGUAGES: Record<number, string> = {1: 'Japonês', 2: 'Inglês', 3: 'Francês', 4: 'Italiano', 5: 'Alemão', 7: 'Espanhol', 8: 'Coreano'};
 const pad = (n: number, w = 2) => String(n).padStart(w, '0');
 
 const BADGE_COLORS: Record<string, string> = {
@@ -436,20 +455,20 @@ function trainerOverview(party: DecodedPokemon[], badges: [number, number]): HTM
     h('div', {class: 'tc-progress'}, ...['Kanto', 'Johto'].map((region, bank) => {
       const earned = count(badges[bank]!);
       return h('div', {class: 'tc-region'},
-        h('div', {class: 'tc-section-heading'}, h('span', {}, `${region} badges`), h('strong', {class: 'num'}, `${earned} / 8`)),
-        h('progress', {max: 8, value: earned, 'aria-label': `${region} badges earned`}),
-        h('span', {class: 'note'}, earned === 8 ? 'All badges earned' : `${8 - earned} remaining`));
+        h('div', {class: 'tc-section-heading'}, h('span', {}, `Insígnias de ${region}`), h('strong', {class: 'num'}, `${earned} / 8`)),
+        h('progress', {max: 8, value: earned, 'aria-label': `Insígnias de ${region} obtidas`}),
+        h('span', {class: 'note'}, earned === 8 ? 'Todas obtidas' : `Faltam ${8 - earned}`));
     })),
-    h('div', {class: 'tc-section-heading'}, h('h2', {}, 'Current party'), h('span', {class: 'note'}, `${party.length} / 6 · select to edit`)),
+    h('div', {class: 'tc-section-heading'}, h('h2', {}, 'Equipe atual'), h('span', {class: 'note'}, `${party.length} / 6 · clique para editar`)),
     h('div', {class: 'tc-party'}, ...party.map((mon, slot) => {
       const hp = mon.party;
       return h('button', {type: 'button', class: 'tc-member', onclick: () => { selected = slot; setView('pokemon'); },
-        'aria-label': `Edit party slot ${slot + 1}: ${mon.isEgg ? 'Egg' : speciesName(mon.speciesId, mon.form)}`},
-        mon.isEgg ? h('span', {class: 'tc-egg'}, 'Egg') : img(miniSpriteUrl(mon.speciesId, mon.shiny), '', 'tc-member-sprite'),
+        'aria-label': `Editar espaço ${slot + 1} da equipe: ${mon.isEgg ? 'Ovo' : speciesName(mon.speciesId, mon.form)}`},
+        mon.isEgg ? h('span', {class: 'tc-egg'}, 'Ovo') : img(miniSpriteUrl(mon.speciesId, mon.shiny), '', 'tc-member-sprite'),
         h('div', {class: 'tc-member-info'},
-          h('strong', {}, mon.isEgg ? 'Egg' : mon.nickname ?? speciesName(mon.speciesId, mon.form)),
-          h('span', {class: 'note'}, mon.isEgg ? 'Waiting to hatch' : `${speciesName(mon.speciesId, mon.form)} · Lv. ${hp?.level ?? '—'}`),
-          !mon.isEgg && hp ? h('span', {class: 'tc-hp num'}, `HP ${hp.currentHp} / ${hp.stats.hp}`) : null));
+          h('strong', {}, mon.isEgg ? 'Ovo' : mon.nickname ?? speciesName(mon.speciesId, mon.form)),
+          h('span', {class: 'note'}, mon.isEgg ? 'Aguardando chocar' : `${speciesName(mon.speciesId, mon.form)} · Nv. ${hp?.level ?? '—'}`),
+          !mon.isEgg && hp ? h('span', {class: 'tc-hp num'}, `PS ${hp.currentHp} / ${hp.stats.hp}`) : null));
     })));
 }
 
@@ -461,78 +480,77 @@ function trainerCardTile(party: DecodedPokemon[]): HTMLElement {
     h('div', {class: 'tc-top'},
       h('div', {class: 'tc-avatar', 'data-gender': t.gender}, name.slice(0, 1).toUpperCase()),
       h('div', {class: 'tc-id'},
-        h('span', {class: 'tc-label'}, 'Trainer'),
-        h('h1', {class: 'tc-name'}, name, h('span', {class: `tc-gender ${t.gender}`, title: t.gender}, t.gender === 'female' ? '♀' : '♂')),
-        h('span', {class: 'tc-sub num'}, `ID No. ${pad(t.tid, 5)}`)),
+        h('span', {class: 'tc-label'}, 'Treinador'),
+        h('h1', {class: 'tc-name'}, name, h('span', {class: `tc-gender ${t.gender}`, title: t.gender === 'female' ? 'Feminino' : 'Masculino'}, t.gender === 'female' ? '♀' : '♂')),
+        h('span', {class: 'tc-sub num'}, `ID Nº ${pad(t.tid, 5)}`)),
       lead ? img(artworkUrl(lead.speciesId, lead.shiny), '', 'tc-lead', fallbackArtworkUrl(lead.speciesId, lead.shiny)) : null),
     h('dl', {class: 'tc-stats'},
-      h('div', {}, h('dt', {}, 'Money'), h('dd', {class: 'num'}, `₽${readInventory(session!.working).money.toLocaleString()}`)),
-      h('div', {}, h('dt', {}, 'Play time'), h('dd', {class: 'num'}, `${t.playTime.hours}:${pad(t.playTime.minutes)}`)),
-      h('div', {}, h('dt', {}, 'Badges'), h('dd', {class: 'num'}, t.badgeCount)),
-      h('div', {}, h('dt', {}, 'Coins'), h('dd', {class: 'num'}, t.coins.toLocaleString())),
-      h('div', {}, h('dt', {}, 'Secret ID'), h('dd', {class: 'num'}, pad(t.sid, 5))),
-      h('div', {}, h('dt', {}, 'Language'), h('dd', {}, LANGUAGES[t.language] ?? `#${t.language}`))),
+      h('div', {}, h('dt', {}, 'Dinheiro'), h('dd', {class: 'num'}, `$${readInventory(session!.working).money.toLocaleString('pt-BR')}`)),
+      h('div', {}, h('dt', {}, 'Tempo de jogo'), h('dd', {class: 'num'}, `${t.playTime.hours}:${pad(t.playTime.minutes)}`)),
+      h('div', {}, h('dt', {}, 'Insígnias'), h('dd', {class: 'num'}, t.badgeCount)),
+      h('div', {}, h('dt', {}, 'Fichas'), h('dd', {class: 'num'}, t.coins.toLocaleString('pt-BR'))),
+      h('div', {}, h('dt', {}, 'ID Secreto'), h('dd', {class: 'num'}, pad(t.sid, 5))),
+      h('div', {}, h('dt', {}, 'Idioma'), h('dd', {}, LANGUAGES[t.language] ?? `#${t.language}`))),
     trainerOverview(party, t.badges),
-    h('p', {class: 'note', style: 'margin-top:12px'}, 'Edit your name, IDs and gender under Trainer profile. Existing Pokémon keep their original trainer details.'));
+    h('p', {class: 'note', style: 'margin-top:12px'}, 'Edite seu nome, IDs e gênero em Perfil do treinador. Pokémon existentes mantêm os dados do treinador original.'));
 }
 
 function badgesTile(): HTMLElement {
   const t = readTrainer(session!.working);
-  // Origin's GiveBadge scripts award Kanto IDs 0–7 (the first stored byte).
   const kanto = ['Boulder', 'Cascade', 'Thunder', 'Rainbow', 'Marsh', 'Soul', 'Volcano', 'Earth'];
   const johto = ['Zephyr', 'Hive', 'Plain', 'Fog', 'Storm', 'Mineral', 'Glacier', 'Rising'];
   const row = (bank: number, label: string, names: string[]) => h('div', {class: 'badge-row'},
     h('span', {class: 'badge-label'}, label),
     h('div', {class: 'badges'}, ...names.map((name, bit) => {
       const earned = !!(t.badges[bank]! & (1 << bit));
+      const pt = BADGE_PT[name] ?? name;
       return h('button', {type: 'button', class: `badge${earned ? ' on' : ''}`, style: `--badge-color: ${BADGE_COLORS[name]}`,
-        title: `${name} Badge · ${earned ? 'earned' : 'not earned'}`,
-        'aria-label': `${label}: ${name} Badge`, 'aria-pressed': String(earned),
+        title: `Insígnia ${pt} · ${earned ? 'obtida' : 'não obtida'}`,
+        'aria-label': `${label}: Insígnia ${pt}`, 'aria-pressed': String(earned),
         onclick: () => {
-          commit(bytes => patchBadge(bytes, bank, bit, !earned), `${name} Badge ${earned ? 'removed' : 'earned'}`);
-          // Rendering replaces the controls; restore keyboard focus to this badge.
+          commit(bytes => patchBadge(bytes, bank, bit, !earned), `Insígnia ${pt} ${earned ? 'removida' : 'obtida'}`);
           app.querySelector<HTMLButtonElement>(`[data-badge="${bank}-${bit}"]`)?.focus();
         }, 'data-badge': `${bank}-${bit}`},
         badgeArt(name),
-        h('span', {class: 'badge-name'}, name));
+        h('span', {class: 'badge-name'}, pt));
     })));
-  return h('section', {class: 'tile span-2 glow glow-tr gold'}, h('h2', {}, 'Badges', h('span', {class: 'aside'}, `${t.badgeCount} / 16`)),
+  return h('section', {class: 'tile span-2 glow glow-tr gold'}, h('h2', {}, 'Insígnias', h('span', {class: 'aside'}, `${t.badgeCount} / 16`)),
     row(0, 'Kanto', kanto), row(1, 'Johto', johto),
-    h('p', {class: 'note', style: 'margin-top:12px'}, 'Select a badge to mark it earned or remove it. Badge edits do not complete gym battles or story events.'));
+    h('p', {class: 'note', style: 'margin-top:12px'}, 'Clique em uma insígnia para marcar como obtida ou removê-la. Editar insígnias não conclui batalhas de ginásio nem eventos da história.'));
 }
 
 function walletTile(): HTMLElement {
   const inv = readInventory(session!.working);
   const trainer = readTrainer(session!.working);
-  const trainerFields=h('div',{class:'trainer-profile'},h('h3',{},'Trainer profile'));
-  const trainerName=h('input',{type:'text',value:trainer.name??'',maxlength:7,'aria-label':'Player name'});
-  trainerName.addEventListener('change',()=>commit(bytes=>patchTrainerProfile(bytes,{name:trainerName.value}),'Trainer name updated'));
-  const trainerGender=h('select',{'aria-label':'Player gender'},h('option',{value:'male'},'Male'),h('option',{value:'female'},'Female'));trainerGender.value=trainer.gender;
-  trainerGender.addEventListener('change',()=>commit(bytes=>patchTrainerProfile(bytes,{gender:trainerGender.value as 'male'|'female'}),'Trainer gender updated'));
-  trainerFields.append(h('div',{class:'editor-fields'},h('label',{class:'field'},'Name',trainerName),h('label',{class:'field'},'Gender',trainerGender),
-  h('label',{class:'field'},'Trainer ID',numberInput({id:'player-tid',value:trainer.tid,min:0,max:65535,label:'Player Trainer ID'},tid=>commit(bytes=>patchTrainerProfile(bytes,{tid}),'Player ID updated'))),
-  h('label',{class:'field'},'Secret ID',numberInput({id:'player-sid',value:trainer.sid,min:0,max:65535,label:'Player Secret ID'},sid=>commit(bytes=>patchTrainerProfile(bytes,{sid}),'Player secret ID updated')))),h('p',{class:'note'},'Changing the player profile does not change existing Pokémon OT fields.'));
+  const trainerFields=h('div',{class:'trainer-profile'},h('h3',{},'Perfil do treinador'));
+  const trainerName=h('input',{type:'text',value:trainer.name??'',maxlength:7,'aria-label':'Nome do jogador'});
+  trainerName.addEventListener('change',()=>commit(bytes=>patchTrainerProfile(bytes,{name:trainerName.value}),'Nome do treinador atualizado'));
+  const trainerGender=h('select',{'aria-label':'Gênero do jogador'},h('option',{value:'male'},'Masculino'),h('option',{value:'female'},'Feminino'));trainerGender.value=trainer.gender;
+  trainerGender.addEventListener('change',()=>commit(bytes=>patchTrainerProfile(bytes,{gender:trainerGender.value as 'male'|'female'}),'Gênero do treinador atualizado'));
+  trainerFields.append(h('div',{class:'editor-fields'},h('label',{class:'field'},'Nome',trainerName),h('label',{class:'field'},'Gênero',trainerGender),
+  h('label',{class:'field'},'ID de Treinador',numberInput({id:'player-tid',value:trainer.tid,min:0,max:65535,label:'ID de Treinador do jogador'},tid=>commit(bytes=>patchTrainerProfile(bytes,{tid}),'ID do jogador atualizado'))),
+  h('label',{class:'field'},'ID Secreto',numberInput({id:'player-sid',value:trainer.sid,min:0,max:65535,label:'ID Secreto do jogador'},sid=>commit(bytes=>patchTrainerProfile(bytes,{sid}),'ID secreto do jogador atualizado')))),h('p',{class:'note'},'Alterar o perfil do jogador não modifica os campos de TO dos Pokémon já existentes.'));
 
   const t = readTrainer(session!.working);
-  const money = numberInput({id: 'money', value: inv.money, min: 0, max: MONEY_MAX, label: 'Money'}, v => commit(b => patchMoney(b, v), `Money: ₽${v.toLocaleString()}`));
-  const coins = numberInput({id: 'coins', value: t.coins, min: 0, max: COINS_MAX, label: 'Coins'}, v => commit(b => patchCoins(b, v), `Coins: ${v.toLocaleString()}`));
-  return h('section', {class: 'tile span-2 glow glow-bl gold'}, h('h2', {}, 'Wallet'), trainerFields,
+  const money = numberInput({id: 'money', value: inv.money, min: 0, max: MONEY_MAX, label: 'Dinheiro'}, v => commit(b => patchMoney(b, v), `Dinheiro: $${v.toLocaleString('pt-BR')}`));
+  const coins = numberInput({id: 'coins', value: t.coins, min: 0, max: COINS_MAX, label: 'Fichas'}, v => commit(b => patchCoins(b, v), `Fichas: ${v.toLocaleString('pt-BR')}`));
+  return h('section', {class: 'tile span-2 glow glow-bl gold'}, h('h2', {}, 'Carteira'), trainerFields,
     h('div', {class: 'kv'},
-      h('div', {class: 'field'}, h('label', {for: 'money'}, 'Money (₽)'), h('div', {class: 'money'}, money,
-        h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchMoney(b, MONEY_MAX), 'Money maxed')}, 'Max'))),
-      h('div', {class: 'field'}, h('label', {for: 'coins'}, 'Game Corner coins'), h('div', {class: 'money'}, coins,
-        h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchCoins(b, COINS_MAX), 'Coins maxed')}, 'Max')))));
+      h('div', {class: 'field'}, h('label', {for: 'money'}, 'Dinheiro ($)'), h('div', {class: 'money'}, money,
+        h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchMoney(b, MONEY_MAX), 'Dinheiro maximizado')}, 'Máx'))),
+      h('div', {class: 'field'}, h('label', {for: 'coins'}, 'Fichas do Game Corner'), h('div', {class: 'money'}, coins,
+        h('button', {type: 'button', class: 'btn', onclick: () => commit(b => patchCoins(b, COINS_MAX), 'Fichas maximizadas')}, 'Máx')))));
 }
 
 function playTimeTile(): HTMLElement {
   const t = readTrainer(session!.working).playTime;
-  const set = (part: 'hours' | 'minutes' | 'seconds') => (v: number) => commit(b => patchPlayTime(b, {...t, [part]: v}), 'Play time updated');
-  return h('section', {class: 'tile span-2 glow glow-br'}, h('h2', {}, 'Play time'),
+  const set = (part: 'hours' | 'minutes' | 'seconds') => (v: number) => commit(b => patchPlayTime(b, {...t, [part]: v}), 'Tempo de jogo atualizado');
+  return h('section', {class: 'tile span-2 glow glow-br'}, h('h2', {}, 'Tempo de jogo'),
     h('p', {class: 'big-money'}, `${t.hours}`, h('small', {}, 'h '), pad(t.minutes), h('small', {}, 'm '), pad(t.seconds), h('small', {}, 's')),
     h('div', {class: 'time-inputs'},
-      h('label', {class: 'field'}, 'Hours', numberInput({id: 'pt-h', value: t.hours, min: 0, max: HOURS_MAX, label: 'Hours'}, set('hours'))),
-      h('label', {class: 'field'}, 'Min', numberInput({id: 'pt-m', value: t.minutes, min: 0, max: 59, label: 'Minutes'}, set('minutes'))),
-      h('label', {class: 'field'}, 'Sec', numberInput({id: 'pt-s', value: t.seconds, min: 0, max: 59, label: 'Seconds'}, set('seconds')))));
+      h('label', {class: 'field'}, 'Horas', numberInput({id: 'pt-h', value: t.hours, min: 0, max: HOURS_MAX, label: 'Horas'}, set('hours'))),
+      h('label', {class: 'field'}, 'Min', numberInput({id: 'pt-m', value: t.minutes, min: 0, max: 59, label: 'Minutos'}, set('minutes'))),
+      h('label', {class: 'field'}, 'Seg', numberInput({id: 'pt-s', value: t.seconds, min: 0, max: 59, label: 'Segundos'}, set('seconds')))));
 }
 
 const POCKET_ICONS: Record<PocketId, string> = {
@@ -542,16 +560,17 @@ const POCKET_ICONS: Record<PocketId, string> = {
 function bagTile(): HTMLElement {
   const inv = readInventory(session!.working);
   const def = POCKETS.find(p => p.id === pocket)!;
+  const pocketLabel = POCKET_LABELS[pocket] ?? def.label;
   const stacks = inv.pockets[pocket];
   if (!stacks.some(s => s.id === bagSelectedId)) bagSelectedId = stacks[0]?.id;
   const chosen = stacks.find(s => s.id === bagSelectedId);
   const setPocket = (items: ItemStack[], done: string) => commit(b => patchInventoryPocket(b, pocket, items, data.inventory), done);
-  const pockets = h('nav', {class: 'game-pockets', 'aria-label': 'Bag pockets'}, ...POCKETS.map(p =>
-    h('button', {type: 'button', class: 'game-pocket', id: `bag-pocket-${p.id}`, 'aria-pressed': String(p.id === pocket), title: p.label,
+  const pockets = h('nav', {class: 'game-pockets', 'aria-label': 'Bolsos da mochila'}, ...POCKETS.map(p =>
+    h('button', {type: 'button', class: 'game-pocket', id: `bag-pocket-${p.id}`, 'aria-pressed': String(p.id === pocket), title: POCKET_LABELS[p.id] ?? p.label,
       onclick: () => { pocket = p.id; bagSelectedId = undefined; render(); }},
       img(itemSpriteUrl(POCKET_ICONS[p.id], p.id), '', 'game-pocket-icon'),
-      h('span', {}, p.label), h('small', {class: 'num'}, inv.pockets[p.id].length))));
-  const list = h('div', {class: 'game-item-list', 'aria-label': `${def.label} items`});
+      h('span', {}, POCKET_LABELS[p.id] ?? p.label), h('small', {class: 'num'}, inv.pockets[p.id].length))));
+  const list = h('div', {class: 'game-item-list', 'aria-label': `Itens em ${pocketLabel}`});
   stacks.forEach(stack => {
     const meta = data.inventory.getItem(stack.id);
     list.append(h('button', {type: 'button', class: 'game-item-row', id: `bag-item-${stack.id}`, 'aria-pressed': String(stack.id === bagSelectedId),
@@ -560,71 +579,71 @@ function bagTile(): HTMLElement {
       meta ? img(itemSpriteUrl(meta.name, meta.pocket), '', 'game-row-icon') : h('span', {class: 'ph'}),
       h('span', {class: 'game-item-name'}, itemName(stack.id)), h('span', {class: 'num'}, `×${stack.quantity}`)));
   });
-  if (!stacks.length) list.append(h('p', {class: 'game-empty'}, 'This pocket is empty.', h('small', {}, 'Add an item below to fill it.')));
-  const detail = h('aside', {class: 'game-item-detail', 'aria-label': 'Selected item'});
+  if (!stacks.length) list.append(h('p', {class: 'game-empty'}, 'Este bolso está vazio.', h('small', {}, 'Adicione um item abaixo para preencher.')));
+  const detail = h('aside', {class: 'game-item-detail', 'aria-label': 'Item selecionado'});
   if (chosen) {
     const meta = data.inventory.getItem(chosen.id), name = itemName(chosen.id);
     detail.append(h('div', {class: 'game-item-art'}, meta ? img(itemSpriteUrl(meta.name, meta.pocket), '', '') : h('span', {class: 'ph'})),
-      h('span', {class: 'game-detail-label'}, def.label), h('h2', {}, name),
-      h('label', {class: 'field', for: `bag-qty-${chosen.id}`}, 'Quantity',
-        numberInput({id: `bag-qty-${chosen.id}`, value: chosen.quantity, min: 1, max: def.maxQuantity, label: `${name} quantity`},
+      h('span', {class: 'game-detail-label'}, pocketLabel), h('h2', {}, name),
+      h('label', {class: 'field', for: `bag-qty-${chosen.id}`}, 'Quantidade',
+        numberInput({id: `bag-qty-${chosen.id}`, value: chosen.quantity, min: 1, max: def.maxQuantity, label: `Quantidade de ${name}`},
           quantity => setPocket(stacks.map(s => s.id === chosen.id ? {...s, quantity} : s), `${name} ×${quantity}`))),
       h('div', {class: 'game-item-actions'},
         h('button', {type: 'button', class: 'btn', disabled: chosen.quantity === def.maxQuantity,
-          onclick: () => setPocket(stacks.map(s => s.id === chosen.id ? {...s, quantity: def.maxQuantity} : s), `${name} quantity maxed`)}, `Max ×${def.maxQuantity}`),
-        h('button', {type: 'button', class: 'btn danger', onclick: () => setPocket(stacks.filter(s => s.id !== chosen.id), `Removed ${name}`)}, 'Remove')));
+          onclick: () => setPocket(stacks.map(s => s.id === chosen.id ? {...s, quantity: def.maxQuantity} : s), `Quantidade de ${name} maximizada`)}, `Máx ×${def.maxQuantity}`),
+        h('button', {type: 'button', class: 'btn danger', onclick: () => setPocket(stacks.filter(s => s.id !== chosen.id), `${name} removido`)}, 'Remover')));
     const ref = editorReference.items[chosen.id];
     if (ref) detail.append(h('dl', {class: 'bag-reference'},
-      ...[['Price', `₽${ref.price.toLocaleString()}`], ['Fling power', String(ref.flingPower)],
-        ['Held effect ID', `${ref.hold} / ${ref.holdParameter}`], ['Fling effect ID', String(ref.flingEffect)],
-        ['Use IDs · field / battle / party', `${ref.fieldUse} / ${ref.battleUse} / ${ref.partyUse}`]]
+      ...[['Preço', `$${ref.price.toLocaleString('pt-BR')}`], ['Poder de Fling', String(ref.flingPower)],
+        ['ID de efeito segurado', `${ref.hold} / ${ref.holdParameter}`], ['ID de efeito de Fling', String(ref.flingEffect)],
+        ['IDs de uso · mapa / batalha / equipe', `${ref.fieldUse} / ${ref.battleUse} / ${ref.partyUse}`]]
         .map(([label, value]) => h('div', {}, h('dt', {}, label), h('dd', {class: 'num'}, value)))));
-  } else detail.append(h('div', {class: 'game-item-art'}, img(itemSpriteUrl(POCKET_ICONS[pocket], pocket), '', '')), h('h2', {}, def.label), h('p', {class: 'note'}, 'Select an item to change its quantity or remove it.'));
+  } else detail.append(h('div', {class: 'game-item-art'}, img(itemSpriteUrl(POCKET_ICONS[pocket], pocket), '', '')), h('h2', {}, pocketLabel), h('p', {class: 'note'}, 'Selecione um item para alterar a quantidade ou removê-lo.'));
   const present = new Set(stacks.map(s => s.id));
   let pendingId = 0;
   const full = stacks.length >= def.capacity;
-  const qty = h('input', {type: 'number', min: 1, max: def.maxQuantity, value: 1, disabled: full, 'aria-label': 'New item quantity', id: 'add-qty'});
+  const qty = h('input', {type: 'number', min: 1, max: def.maxQuantity, value: 1, disabled: full, 'aria-label': 'Quantidade do novo item', id: 'add-qty'});
   const add = () => {
-    if (!pendingId) { toast('Pick an item first', true); return; }
+    if (!pendingId) { toast('Escolha um item primeiro', true); return; }
     const quantity = Math.min(def.maxQuantity, Math.max(1, Math.floor(Number(qty.value)) || 1));
     bagSelectedId = pendingId;
-    setPocket([...stacks, {id: pendingId, quantity}], `Added ${quantity}× ${itemName(pendingId)}`);
+    setPocket([...stacks, {id: pendingId, quantity}], `Adicionado ${quantity}× ${itemName(pendingId)}`);
   };
-  const picker = combobox({id: 'add-item', label: `Add to ${def.label}`, value: undefined, disabled: full,
-    placeholder: full ? 'Pocket full' : 'Find an item to add…',
+  const picker = combobox({id: 'add-item', label: `Adicionar em ${pocketLabel}`, value: undefined, disabled: full,
+    placeholder: full ? 'Bolso cheio' : 'Buscar item para adicionar…',
     choices: data.inventory.items.filter(i => i.pocket === pocket && !present.has(i.id) && !i.name.startsWith('Item #')).map(i => ({id: i.id, name: i.name, icon: () => img(itemSpriteUrl(i.name, i.pocket), '')})),
     onSelect: id => { pendingId = id; qty.focus(); qty.select(); }});
   qty.addEventListener('keydown', e => { if (e.key === 'Enter') add(); });
   return h('section', {class: 'tile span-6 game-bag'},
-    h('div', {class: 'game-bag-title'}, h('h1', {}, 'Bag'), h('button', {type: 'button', class: 'btn small',
-      title: 'Fill available slots; key items unchanged. TMs/HMs use ×99.',
+    h('div', {class: 'game-bag-title'}, h('h1', {}, 'Mochila'), h('button', {type: 'button', class: 'btn small',
+      title: 'Preenche os espaços livres; itens-chave não mudam. TMs/HMs usam ×99.',
       onclick: () => {
         try {
           const result = fillBag(session!.working, data.inventory);
-          commit(() => result.bytes, 'Bag filled');
-          toast(`Bag filled: ×999 (TMs/HMs ×99). ${result.omitted} items did not fit. Key items unchanged.`);
+          commit(() => result.bytes, 'Mochila preenchida');
+          toast(`Mochila preenchida: ×999 (TMs/HMs ×99). ${result.omitted} itens não couberam. Itens-chave mantidos.`);
         } catch (error) { toast(errorText(error), true); }
-      }}, 'Add all items ×999'), h('span', {}, def.label), h('span', {class: 'num'}, `${stacks.length} / ${def.capacity} slots`)),
+      }}, 'Adicionar todos os itens ×999'), h('span', {}, pocketLabel), h('span', {class: 'num'}, `${stacks.length} / ${def.capacity} espaços`)),
     pockets, h('div', {class: 'game-bag-screen'}, list, detail),
-    h('div', {class: 'game-bag-footer'}, h('div', {class: 'game-add'}, picker, qty, h('button', {type: 'button', class: 'btn primary', disabled: full, onclick: add}, 'Add item')),
-      h('div', {class: 'game-bag-status'}, h('span', {}, `${def.capacity - stacks.length} slots free`),
+    h('div', {class: 'game-bag-footer'}, h('div', {class: 'game-add'}, picker, qty, h('button', {type: 'button', class: 'btn primary', disabled: full, onclick: add}, 'Adicionar item')),
+      h('div', {class: 'game-bag-status'}, h('span', {}, `${def.capacity - stacks.length} espaços livres`),
         h('button', {type: 'button', class: 'btn small', disabled: !stacks.length || stacks.every(s => s.quantity === def.maxQuantity),
-          onclick: () => setPocket(stacks.map(s => ({...s, quantity: def.maxQuantity})), `All ${def.label.toLowerCase()} set to ${def.maxQuantity}`)}, `Max this pocket ×${def.maxQuantity}`))));
+          onclick: () => setPocket(stacks.map(s => ({...s, quantity: def.maxQuantity})), `Todos em ${pocketLabel.toLowerCase()} em ×${def.maxQuantity}`)}, `Maximizar bolso ×${def.maxQuantity}`))));
 }
 
 function partyRail(party: DecodedPokemon[]): HTMLElement {
-  const rail = h('nav', {class: 'party', 'aria-label': 'Party'}, h('div', {class: 'party-label'}, h('span', {}, 'Party'), h('span', {class: 'num'}, `${party.length}/6`)));
+  const rail = h('nav', {class: 'party', 'aria-label': 'Equipe'}, h('div', {class: 'party-label'}, h('span', {}, 'Equipe'), h('span', {class: 'num'}, `${party.length}/6`)));
   party.forEach((mon, slot) => {
-    const name = mon.isEgg ? 'Egg' : mon.nickname ?? speciesName(mon.speciesId, mon.form);
+    const name = mon.isEgg ? 'Ovo' : mon.nickname ?? speciesName(mon.speciesId, mon.form);
     rail.append(h('button', {type: 'button', class: 'slot', 'aria-current': String(slot === selected), onclick: () => { selected = slot; render(); }},
-      mon.isEgg ? h('span', {class: 'egg'}, 'Egg') : img(miniSpriteUrl(mon.speciesId, mon.shiny), ''),
-      h('span', {}, h('span', {class: 'slot-name'}, name), h('span', {class: 'slot-sub'}, mon.party ? `Lv ${mon.party.level}` : ''))));
+      mon.isEgg ? h('span', {class: 'egg'}, 'Ovo') : img(miniSpriteUrl(mon.speciesId, mon.shiny), ''),
+      h('span', {}, h('span', {class: 'slot-name'}, name), h('span', {class: 'slot-sub'}, mon.party ? `Nv. ${mon.party.level}` : ''))));
   });
   const full = party.length >= 6, noTemplate = !party.some(m => !m.isEgg);
-  rail.append(h('button', {type: 'button', class: 'slot-add', disabled: full || noTemplate, 'aria-label': 'Add Pokémon',
-    title: full ? 'Party is full — remove one first' : noTemplate ? 'Needs one hatched Pokémon in the party' : 'Add a Pokémon to the party',
+  rail.append(h('button', {type: 'button', class: 'slot-add', disabled: full || noTemplate, 'aria-label': 'Adicionar Pokémon',
+    title: full ? 'Equipe cheia — remova um antes' : noTemplate ? 'Precisa de pelo menos um Pokémon chocado na equipe' : 'Adicionar um Pokémon à equipe',
     onclick: openAddDialog},
-  h('span', {class: 'plus'}, '+'), h('span', {class: 'label'}, 'Add Pokémon', h('small', {}, full ? 'Party full' : `${6 - party.length} slot${6 - party.length === 1 ? '' : 's'} free`))));
+  h('span', {class: 'plus'}, '+'), h('span', {class: 'label'}, 'Adicionar Pokémon', h('small', {}, full ? 'Equipe cheia' : `${6 - party.length} ${6 - party.length === 1 ? 'espaço livre' : 'espaços livres'}`))));
   return rail;
 }
 
@@ -642,7 +661,7 @@ function renderPC(bento: HTMLElement): void {
   try {
     const storage = readStorage(session!.working);
     const records = storage.boxes[pcBox]!;
-    const boxSelect = h('select', {id: 'pc-box', 'aria-label': 'PC box'}, ...storage.names.map((name, box) => h('option', {value: box}, name || `Box ${box + 1}`)));
+    const boxSelect = h('select', {id: 'pc-box', 'aria-label': 'Caixa do PC'}, ...storage.names.map((name, box) => h('option', {value: box}, name || `Caixa ${box + 1}`)));
     boxSelect.value = String(pcBox);
     boxSelect.addEventListener('change', () => { pcBox = Number(boxSelect.value); pcSlot = 0; render(); });
     const wallpaper = storage.wallpapers[pcBox]!;
@@ -653,27 +672,27 @@ function renderPC(bento: HTMLElement): void {
         const mon = decodePokemon(record), empty = !mon.speciesId;
         if (!empty) occupied++;
         grid.append(h('button', {type: 'button', class: `pc-slot${slot === pcSlot ? ' selected' : ''}${empty ? ' empty' : ''}`,
-          'aria-pressed': String(slot === pcSlot), title: `Slot ${slot + 1}: ${empty ? 'Empty' : mon.isEgg ? 'Egg' : mon.nickname ?? speciesName(mon.speciesId, mon.form)}`, 'aria-label': `Slot ${slot + 1}: ${empty ? 'Empty' : mon.isEgg ? 'Egg' : speciesName(mon.speciesId, mon.form)}`,
-          onclick: () => { pcSlot = slot; render(); }}, empty ? null : mon.isEgg ? h('span', {class: 'pc-egg'}, 'Egg') : pcSprite(mon.speciesId, mon.shiny)));
+          'aria-pressed': String(slot === pcSlot), title: `Espaço ${slot + 1}: ${empty ? 'Vazio' : mon.isEgg ? 'Ovo' : mon.nickname ?? speciesName(mon.speciesId, mon.form)}`, 'aria-label': `Espaço ${slot + 1}: ${empty ? 'Vazio' : mon.isEgg ? 'Ovo' : speciesName(mon.speciesId, mon.form)}`,
+          onclick: () => { pcSlot = slot; render(); }}, empty ? null : mon.isEgg ? h('span', {class: 'pc-egg'}, 'Ovo') : pcSprite(mon.speciesId, mon.shiny)));
       } catch {
-        grid.append(h('button', {type: 'button', class: 'pc-slot', disabled: true, title: 'Record has an invalid checksum'}, 'Unreadable'));
+        grid.append(h('button', {type: 'button', class: 'pc-slot', disabled: true, title: 'O registro tem checksum inválido'}, 'Ilegível'));
       }
     });
     bento.append(h('section', {class: 'tile span-6 pc-browser'},
-      h('h2', {}, 'PC storage', h('span', {class: 'aside'}, `${BOX_COUNT} boxes · ${occupied} / ${BOX_CAPACITY} in this box`)),
-      h('div', {class: 'pc-controls'}, h('button', {type: 'button', class: 'btn pc-arrow', 'aria-label': 'Previous box', title: 'Previous box', disabled: pcBox === 0, onclick: () => { pcBox--; pcSlot = 0; render(); }}, '◀'), boxSelect,
-        h('button', {type: 'button', class: 'btn pc-arrow', 'aria-label': 'Next box', title: 'Next box', disabled: pcBox === BOX_COUNT - 1, onclick: () => { pcBox++; pcSlot = 0; render(); }}, '▶')), grid, boxTools(editorContext(),pcBox)));
+      h('h2', {}, 'Armazenamento do PC', h('span', {class: 'aside'}, `${BOX_COUNT} caixas · ${occupied} / ${BOX_CAPACITY} nesta caixa`)),
+      h('div', {class: 'pc-controls'}, h('button', {type: 'button', class: 'btn pc-arrow', 'aria-label': 'Caixa anterior', title: 'Caixa anterior', disabled: pcBox === 0, onclick: () => { pcBox--; pcSlot = 0; render(); }}, '◀'), boxSelect,
+        h('button', {type: 'button', class: 'btn pc-arrow', 'aria-label': 'Próxima caixa', title: 'Próxima caixa', disabled: pcBox === BOX_COUNT - 1, onclick: () => { pcBox++; pcSlot = 0; render(); }}, '▶')), grid, boxTools(editorContext(),pcBox)));
     const mon = boxedPreview(records[pcSlot]!);
     if (mon.speciesId) {
       bento.append(heroTile(mon), movesTile(mon), abilityTile(mon), detailsTile(mon), statsTile(mon), infoTile(mon, 0), advancedPokemon(editorContext()));
     } else {
       const noTemplate = !readSave(session!.working).partyRecords.some(record => !decodePokemon(record).isEgg);
-      bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, `Empty slot ${pcSlot + 1}`),
-        h('p', {class: 'note'}, 'Select a Pokémon above to edit it, or add one to this slot.'),
-        h('button', {type: 'button', class: 'btn primary', disabled: noTemplate || storage.tied, onclick: openAddDialog}, 'Add Pokémon')));
+      bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, `Espaço vazio ${pcSlot + 1}`),
+        h('p', {class: 'note'}, 'Selecione um Pokémon acima para editar ou adicione um neste espaço.'),
+        h('button', {type: 'button', class: 'btn primary', disabled: noTemplate || storage.tied, onclick: openAddDialog}, 'Adicionar Pokémon')));
     }
   } catch (error) {
-    bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, 'PC storage unavailable'), h('p', {class: 'note'}, errorText(error))));
+    bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, 'Armazenamento do PC indisponível'), h('p', {class: 'note'}, errorText(error))));
   }
 }
 
@@ -699,7 +718,7 @@ function render(): void {
   if (view === 'pokemon') {
     const mon = party[selected];
     if (mon) bento.append(heroTile(mon), movesTile(mon), abilityTile(mon), detailsTile(mon), statsTile(mon), infoTile(mon, party.length), advancedPokemon(editorContext()));
-    else bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, 'Party'), h('p', {class: 'note'}, 'This save has no party Pokémon.')));
+    else bento.append(h('section', {class: 'tile span-6'}, h('h2', {}, 'Equipe'), h('p', {class: 'note'}, 'Este save não possui Pokémon na equipe.')));
     app.replaceChildren(h('div', {class: 'layout'}, partyRail(party), bento));
   } else if (view === 'pc') {
     renderPC(bento);
@@ -720,14 +739,14 @@ function render(): void {
 
   const dirty = isDirty();
   fileMeta.hidden = false;
-  fileMeta.replaceChildren(h('span', {class: 'name'}, session.filename), h('span', {class: 'sep'}, '·'), h('span', {}, dirty ? 'edited' : 'unchanged'));
+  fileMeta.replaceChildren(h('span', {class: 'name'}, session.filename), h('span', {class: 'sep'}, '·'), h('span', {}, dirty ? 'editado' : 'sem alterações'));
   viewSwitch.hidden = false; dock.hidden = false;
   for (const button of [...viewSwitch.querySelectorAll('button'), ...dock.querySelectorAll<HTMLButtonElement>('button[data-view]')]) {
     button.setAttribute('aria-pressed', String(button.dataset.view === view));
   }
   undoButton.disabled = dockUndo.disabled = !session.history.length;
   exportButton.disabled = false;
-  exportButton.replaceChildren(...(dirty ? [h('span', {class: 'dot'}), 'Export'] : ['Export']));
+  exportButton.replaceChildren(...(dirty ? [h('span', {class: 'dot'}), 'Exportar'] : ['Exportar']));
   dockExport.classList.toggle('dirty', dirty);
 }
 for (const button of [...viewSwitch.querySelectorAll('button'), ...dock.querySelectorAll<HTMLButtonElement>('button[data-view]')]) {
@@ -742,9 +761,9 @@ let creationOT = {name:'',tid:0,sid:0};
 let speciesChoices: ComboChoice[] | undefined;
 function abilitySlots(info: NonNullable<ReturnType<typeof speciesInfo>>): {slot: number; id: number; label: string}[] {
   const [a1, a2, hidden] = info.abilities, out: {slot: number; id: number; label: string}[] = [];
-  if (a1) out.push({slot: 0, id: a1, label: 'Ability 1'});
-  if (a2 && a2 !== a1) out.push({slot: 1, id: a2, label: 'Ability 2'});
-  if (hidden) out.push({slot: 2, id: hidden, label: 'Hidden'});
+  if (a1) out.push({slot: 0, id: a1, label: 'Habilidade 1'});
+  if (a2 && a2 !== a1) out.push({slot: 1, id: a2, label: 'Habilidade 2'});
+  if (hidden) out.push({slot: 2, id: hidden, label: 'Oculta'});
   return out;
 }
 function setSpecies(id: number): void {
@@ -775,7 +794,7 @@ function renderAddDialog(): void {
   const types = info ? [...new Set(info.types)] : [];
   const preview = h('div', {class: 'sheet-preview', style: types[0] !== undefined ? `--tint: var(--t-${typeKey(types[0])})` : undefined},
     h('div', {class: 'art'}, speciesSelection(draft.species).form ? h('span',{class:'missing'},name) : img(artworkUrl(draft.species, draft.shiny), name, '', fallbackArtworkUrl(draft.species, draft.shiny))),
-    h('div', {}, h('div', {class: 'p-name'}, name), h('div', {class: 'p-sub'}, `No. ${String(draft.species).padStart(4, '0')} · Lv ${draft.level}`),
+    h('div', {}, h('div', {class: 'p-name'}, name), h('div', {class: 'p-sub'}, `Nº ${String(draft.species).padStart(4, '0')} · Nv. ${draft.level}`),
       h('div', {class: 'types', style: 'margin-top:8px'}, ...types.map(t => typeChip(t, true)))),
     h('div', {class: 'preview-moves'}, ...moves.map(id => {
       const m = data.catalog.getMove(id);
@@ -786,13 +805,13 @@ function renderAddDialog(): void {
   level.addEventListener('change', () => { draft.level = Math.min(100, Math.max(1, Math.floor(Number(level.value)) || 1)); renderAddDialog(); });
   const nature = h('select', {id: 'add-nature'}, ...NATURES.map((n, i) => {
     const up = NATURE_STATS[Math.floor(i / 5)]!, down = NATURE_STATS[i % 5]!;
-    return h('option', {value: i}, up === down ? `${n} (neutral)` : `${n}  +${STAT_SHORT[up]} −${STAT_SHORT[down]}`);
+    return h('option', {value: i}, up === down ? `${n} (neutra)` : `${n}  +${STAT_SHORT[up]} −${STAT_SHORT[down]}`);
   }));
   nature.value = String(draft.nature);
   nature.addEventListener('change', () => { draft.nature = Number(nature.value); });
-  const gender = h('div', {class: 'seg', role: 'group', 'aria-label': 'Gender'}, ...(['male', 'female', 'genderless'] as Gender[]).filter(g => genders.includes(g) || (g !== 'genderless' && genders.length === 2)).map(g =>
+  const gender = h('div', {class: 'seg', role: 'group', 'aria-label': 'Gênero'}, ...(['male', 'female', 'genderless'] as Gender[]).filter(g => genders.includes(g) || (g !== 'genderless' && genders.length === 2)).map(g =>
     h('button', {type: 'button', 'aria-pressed': String(draft.gender === g), disabled: !genders.includes(g), onclick: () => { draft.gender = g; renderAddDialog(); }},
-      g === 'male' ? '♂ Male' : g === 'female' ? '♀ Female' : 'Genderless')));
+      g === 'male' ? '♂ Macho' : g === 'female' ? '♀ Fêmea' : 'Sem gênero')));
   const abilities = h('div', {class: 'abilities'}, ...slots.map(s => {
     const ability = getAbility(s.id);
     return h('button', {type: 'button', class: 'ability', 'aria-pressed': String(draft.slot === s.slot), onclick: () => { draft.slot = s.slot; renderAddDialog(); }},
@@ -801,32 +820,32 @@ function renderAddDialog(): void {
   const shiny = h('input', {type: 'checkbox', checked: draft.shiny});
   shiny.addEventListener('change', () => { draft.shiny = shiny.checked; renderAddDialog(); });
   const ivs = h('div', {class: 'seg', role: 'group', 'aria-label': 'IVs'},
-    h('button', {type: 'button', 'aria-pressed': String(!draft.perfect), onclick: () => { draft.perfect = false; renderAddDialog(); }}, 'Random IVs'),
-    h('button', {type: 'button', 'aria-pressed': String(draft.perfect), onclick: () => { draft.perfect = true; renderAddDialog(); }}, 'Perfect IVs'));
+    h('button', {type: 'button', 'aria-pressed': String(!draft.perfect), onclick: () => { draft.perfect = false; renderAddDialog(); }}, 'IVs aleatórios'),
+    h('button', {type: 'button', 'aria-pressed': String(draft.perfect), onclick: () => { draft.perfect = true; renderAddDialog(); }}, 'IVs perfeitos'));
 
   const form = h('div', {class: 'sheet-form'},
-    h('div', {class: 'field'}, h('label', {for: 'add-species'}, 'Species'),
-      combobox({id: 'add-species', label: 'Species', value: draft.species, choices: speciesChoices, placeholder: 'Search 1025 Pokémon…', limit: 60,
+    h('div', {class: 'field'}, h('label', {for: 'add-species'}, 'Espécie'),
+      combobox({id: 'add-species', label: 'Espécie', value: draft.species, choices: speciesChoices, placeholder: 'Buscar entre 1.025 Pokémon…', limit: 60,
         onSelect: id => { setSpecies(id); renderAddDialog(); addDialog.querySelector<HTMLInputElement>('#add-level')?.focus(); }})),
-    h('div', {class: 'row'}, h('label', {class: 'field'}, 'Level', level), h('label', {class: 'field'}, 'Nature', nature)),
-    h('div', {class: 'field'}, h('span', {}, 'Ability'), abilities),
-    h('div', {class: 'field'}, h('span', {}, 'Gender'), gender),
+    h('div', {class: 'row'}, h('label', {class: 'field'}, 'Nível', level), h('label', {class: 'field'}, 'Nature', nature)),
+    h('div', {class: 'field'}, h('span', {}, 'Habilidade'), abilities),
+    h('div', {class: 'field'}, h('span', {}, 'Gênero'), gender),
     h('div', {class: 'inline', style: 'justify-content:space-between;align-items:center'}, ivs, h('label', {class: 'check'}, shiny, 'Shiny')));
 
   if(creationMetadata){
-    const customOT=h('input',{type:'text',value:creationOT.name,maxlength:7,'aria-label':'New Pokémon OT name'});customOT.addEventListener('change',()=>{creationOT.name=customOT.value;});
-    const otID=h('input',{type:'number',value:creationOT.tid,min:0,max:65535,'aria-label':'New Pokémon Trainer ID'});otID.addEventListener('change',()=>{creationOT.tid=Number(otID.value);});
-    const otSID=h('input',{type:'number',value:creationOT.sid,min:0,max:65535,'aria-label':'New Pokémon Secret ID'});otSID.addEventListener('change',()=>{creationOT.sid=Number(otSID.value);});
-    form.append(h('details',{class:'editor-advanced'},h('summary',{},'Original trainer & encounter'),h('div',{class:'editor-fields'},h('label',{class:'field'},'OT name',customOT),h('label',{class:'field'},'Trainer ID',otID),h('label',{class:'field'},'Secret ID',otSID)),metadataFields(creationMetadata,changes=>{creationMetadata={...creationMetadata!,...changes};})));
+    const customOT=h('input',{type:'text',value:creationOT.name,maxlength:7,'aria-label':'Nome do TO do novo Pokémon'});customOT.addEventListener('change',()=>{creationOT.name=customOT.value;});
+    const otID=h('input',{type:'number',value:creationOT.tid,min:0,max:65535,'aria-label':'ID de Treinador do novo Pokémon'});otID.addEventListener('change',()=>{creationOT.tid=Number(otID.value);});
+    const otSID=h('input',{type:'number',value:creationOT.sid,min:0,max:65535,'aria-label':'ID Secreto do novo Pokémon'});otSID.addEventListener('change',()=>{creationOT.sid=Number(otSID.value);});
+    form.append(h('details',{class:'editor-advanced'},h('summary',{},'Treinador original e encontro'),h('div',{class:'editor-fields'},h('label',{class:'field'},'Nome do TO',customOT),h('label',{class:'field'},'ID de Treinador',otID),h('label',{class:'field'},'ID Secreto',otSID)),metadataFields(creationMetadata,changes=>{creationMetadata={...creationMetadata!,...changes};})));
   }
-  const add = h('button', {type: 'button', class: 'btn primary', disabled: !info, onclick: () => confirmAdd()}, view === 'pc' ? 'Add to PC' : 'Add to party');
+  const add = h('button', {type: 'button', class: 'btn primary', disabled: !info, onclick: () => confirmAdd()}, view === 'pc' ? 'Adicionar ao PC' : 'Adicionar à equipe');
   addDialog.replaceChildren(
-    h('div', {class: 'sheet-head'}, h('h2', {id: 'add-title'}, 'Add Pokémon'),
-      h('button', {type: 'button', class: 'x', 'aria-label': 'Close', onclick: () => addDialog.close()},
+    h('div', {class: 'sheet-head'}, h('h2', {id: 'add-title'}, 'Adicionar Pokémon'),
+      h('button', {type: 'button', class: 'x', 'aria-label': 'Fechar', onclick: () => addDialog.close()},
         svg('<svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>'))),
     h('div', {class: 'sheet-body'}, preview, form),
-    h('div', {class: 'sheet-foot'}, h('p', {class: 'note'}, moves.length ? 'Starts with its level-up moves; edit them after adding.' : 'Starts with empty move slots. Choose its moves after adding, before using it in battle.'),
-      h('button', {type: 'button', class: 'btn', onclick: () => addDialog.close()}, 'Cancel'), add));
+    h('div', {class: 'sheet-foot'}, h('p', {class: 'note'}, moves.length ? 'Começa com os golpes de nível; edite depois de adicionar.' : 'Começa com espaços de golpe vazios. Escolha os golpes após adicionar antes de batalhar.'),
+      h('button', {type: 'button', class: 'btn', onclick: () => addDialog.close()}, 'Cancelar'), add));
 }
 function confirmAdd(): void {
   if (!session) return;
@@ -839,18 +858,18 @@ function confirmAdd(): void {
   commit(bytes => {
     const save = readSave(bytes);
     const template = save.partyRecords.find(r => !decodePokemon(r).isEgg);
-    if (!template) throw new Error('No template');
+    if (!template) throw new Error('Sem modelo base');
     let record = createPokemon(patchPokemonOT(template,creationOT), {speciesId: speciesSelection(draft.species).speciesId, form: speciesSelection(draft.species).form, level: draft.level, nature: draft.nature, shiny: draft.shiny, gender: draft.gender,
       ability: slot.id, abilitySlot: slot.slot, ivs, moves, name: data.catalog.getSpecies(speciesSelection(draft.species).speciesId)!.name, genderRatio: info.genderRatio, baseFriendship: info.baseFriendship,
       personal: data.getPersonal(speciesSelection(draft.species).speciesId, speciesSelection(draft.species).form)});
     if(creationMetadata)record=patchPokemonMetadata(record,{friendship:creationMetadata.friendship,language:creationMetadata.language,originGame:creationMetadata.originGame,otGender:creationMetadata.otGender,ball:creationMetadata.ball||4,metLevel:creationMetadata.metLevel,metLocation:creationMetadata.metLocation,eggLocation:creationMetadata.eggLocation,metDate:creationMetadata.metDate,eggDate:creationMetadata.eggDate,encounterType:creationMetadata.encounterType,fateful:creationMetadata.fateful});
     if (view === 'pc') {
-      if (decodePokemon(readStorage(bytes).boxes[pcBox]![pcSlot]!).speciesId) throw new Error('Choose an empty PC slot first.');
+      if (decodePokemon(readStorage(bytes).boxes[pcBox]![pcSlot]!).speciesId) throw new Error('Escolha um espaço vazio do PC primeiro.');
       return patchBoxRecord(bytes, pcBox, pcSlot, record.slice(0, 136));
     }
     selected = save.partyCount;
     return addPartyRecord(bytes, record);
-  }, `${name} added to ${view === 'pc' ? 'PC' : 'party'}`);
+  }, `${name} adicionado ${view === 'pc' ? 'ao PC' : 'à equipe'}`);
   addDialog.close();
   if (view !== 'pc') view = 'pokemon';
   render(); window.scrollTo(0, 0);
@@ -874,7 +893,7 @@ async function open(file: File): Promise<void> {
       selected = 0; pcBox = 0; pcSlot = 0;
       render();
       const save = readSave(imported.bytes);
-      toast(save.tied ? 'Loaded — this save needs one in-game save before it can be edited' : `Loaded ${imported.filename}`, save.tied);
+      toast(save.tied ? 'Carregado — este save precisa ser salvo uma vez dentro do jogo antes de editar' : `Carregado ${imported.filename}`, save.tied);
     } catch (error) {
       ({session, selected, pcBox, pcSlot} = previous);
       for (const {element, children, attributes} of snapshots) {
@@ -888,7 +907,7 @@ async function open(file: File): Promise<void> {
 }
 fileInput.addEventListener('change', () => {
   const file = fileInput.files?.[0];
-  if (file && (!isDirty() || confirm('Discard your edits and open another save?'))) void open(file);
+  if (file && (!isDirty() || confirm('Descartar suas edições e abrir outro save?'))) void open(file);
   fileInput.value = '';
 });
 // Real buttons open the hidden file input, so the keyboard can reach them (a <label> can't take focus).
@@ -900,7 +919,7 @@ function exportSave(): void {
   const a = h('a', {href: url, download: session.filename});
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  toast(isDirty() ? 'Exported. Keep a backup of the original.' : 'Exported (no changes)');
+  toast(isDirty() ? 'Exportado. Guarde um backup do original.' : 'Exportado (sem alterações)');
 }
 exportButton.addEventListener('click', exportSave);
 dockExport.addEventListener('click', exportSave);
@@ -908,7 +927,7 @@ function undo(): void {
   if (!session?.history.length) return;
   saveImport.invalidate();
   session.working = session.history.pop()!;
-  render(); toast('Undone');
+  render(); toast('Desfeito');
 }
 undoButton.addEventListener('click', undo);
 dockUndo.addEventListener('click', undo);
@@ -923,6 +942,6 @@ window.addEventListener('dragover', e => e.preventDefault());
 window.addEventListener('drop', e => {
   e.preventDefault(); dragDepth = 0; document.body.classList.remove('dragging');
   const file = e.dataTransfer?.files[0];
-  if (file && (!isDirty() || confirm('Discard your edits and open another save?'))) void open(file);
+  if (file && (!isDirty() || confirm('Descartar suas edições e abrir outro save?'))) void open(file);
 });
 window.addEventListener('beforeunload', e => { if (isDirty()) e.preventDefault(); });

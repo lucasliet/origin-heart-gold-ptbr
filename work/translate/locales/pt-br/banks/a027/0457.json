@@ -1,0 +1,2085 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 457,
+  "source_bank_sha256": "e290aa7273ddd44ecbbdc94ace0654a89838e5b1fd5f082aeb4c58de13e2a07d",
+  "strings": [
+    {
+      "ref": "a027/0457#0",
+      "source_sha256": "5e1ed72326606460e4aeb3e9d80ddd7a115758285f1bb0d8ceeb1cd05dcc63f4",
+      "text": "Boas-vindas!{SCROLL}Há um grande espécime em exposição no{NEWLINE}museu ao lado.{SCROLL}Por isso, a entrada aqui está gratuita{NEWLINE}no momento!{SCROLL}Aproveite a visita com calma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#1",
+      "source_sha256": "03e6de82fffb712c5cddf18456b401eb2e001e88dbaa16e0a45bb14c1a82974f",
+      "text": "Sabia? Os fósseis de Pokémon podem ser{NEWLINE}restaurados à forma original.{SCROLL}Quer saber que Pokémon pode surgir de{NEWLINE}cada fóssil?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#2",
+      "source_sha256": "65aa7407a962b72a4e627130ec32fc2c1c2a351cc0a69e03ce5fdcff96c017ce",
+      "text": "Se quiser restaurar algum Pokémon,{NEWLINE}volte aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#3",
+      "source_sha256": "42fd3a0da5aac15a38c499c5b2e150defa3ac3dfe1ff8a3a8a89d9f1218b9078",
+      "text": "Vou restaurar para você.{SCROLL}Espere só um momento!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#4",
+      "source_sha256": "bead1ce7635eecbbb85b9e60e0a428e03f9c4ce0070686c073ab6d003ddefcdb",
+      "text": "Olá!{SCROLL}Consegui restaurar um Pokémon do{NEWLINE}seu fóssil!{SCROLL}Ele se chama {VAR:0100:0}. Cuide{NEWLINE}bem dele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#5",
+      "source_sha256": "93e1742a301b16ea19eda6a207c8b329f1be1b7197d0b171fc683a8730c9691a",
+      "text": "Opa! Sua equipe está cheia.{SCROLL}Que tal ir ao PC abrir um espaço?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#6",
+      "source_sha256": "4f5f1cdd076eae8725a690753da9f2c2eb91b3aa7d5977d94798fae934fc3f13",
+      "text": "Ué, você não tem nenhum fóssil.{SCROLL}Experimente quebrar pedras no Monte{NEWLINE}Moon ou perto da Cidade de Pewter.{CLEAR}Talvez você encontre alguma coisa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#7",
+      "source_sha256": "d8df71b678bf674af95d2967e99ae38fafc17e4864beae8ae0bd5cc80d47848c",
+      "text": "Quer restaurar um Pokémon deste{NEWLINE}item: {VAR:0108:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#8",
+      "source_sha256": "1155ec112df3510ca405a67b9474628ae13b1d93f0b048523281a8c8c80f880d",
+      "text": "{VAR:0103:0} recebeu {VAR:0100:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#9",
+      "source_sha256": "f34537819258f9cceab62fcf4d4b9cf037a6a6eaf53e6654ca73af8f02c92798",
+      "text": "Dar um apelido a {VAR:0100:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#10",
+      "source_sha256": "090aae9bd88bd9020b2e1124f9b826d20e7c58cb09c4f68cdd6f55fc3f0a5ee9",
+      "text": "Ouvi dizer que caiu um meteorito perto{NEWLINE}da Cidade de Pewter.{SCROLL}Eu queria muito expor um meteorito tão{NEWLINE}raro no meu museu...{SCROLL}Mas ele parece emitir uma energia{NEWLINE}estranha, então não tenho coragem de{CLEAR}tocar nele...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#11",
+      "source_sha256": "4e26077f8eaeb27f6e32ee49376eaa61a1c043ec80070e74f70c8ecc9e3162e6",
+      "text": "Há dois lugares que eu mais amo! Um são{NEWLINE}as Ruínas de Alph, em Johto... O outro é{CLEAR}aqui mesmo, o Museu de Pewter! Este{CLEAR}lugar acalma a gente e faz sentir o{CLEAR}romantismo da história, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#12",
+      "source_sha256": "8a23f1fbaa006f380ac7d68b46ce1a0bbba796bab25e495078bba1e8129ef7eb",
+      "text": "Que bênção!{SCROLL}E pensar que os ossos do grande Deus{NEWLINE}Dragão vieram parar aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#13",
+      "source_sha256": "becdf7e737f7f209d6f21da5b92f1b881f569a0f7aace92de0c5a51d9ea5fa73",
+      "text": "..................{SCROLL}Todas essas luzes no céu da noite são{NEWLINE}pedras que eu nunca vou conhecer...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#14",
+      "source_sha256": "115b1845f045f00f0d33a3a67caff5b9fc030905c99258a40ed0d15da40975c9",
+      "text": "Steven: Quem dedica a vida inteira àquilo{NEWLINE}em que acredita é mesmo diferente.{SCROLL}Mas, em paixão, eu também não perco.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#15",
+      "source_sha256": "ea9a34634fe7095b3407149854b95af66fe9457566bd8cd633d0be875c0eca4a",
+      "text": "Hã? Isso que você tem aí é...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#16",
+      "source_sha256": "e4a926b57af3ba54f9660f271ddae3f13fec2e80a1f1284ecd8311f1b9db3266",
+      "text": "Que pedra misteriosa...{SCROLL}Parece que algo brilha lá dentro...{SCROLL}Que elegância, guardando um{NEWLINE}segredo maravilhoso...!{SCROLL}Um especialista deveria estudar{NEWLINE}esta pedra.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#17",
+      "source_sha256": "5205e74b03303874269d27767a8dfae3a691e48eacb2ee39e095b50c228fd0a5",
+      "text": "{VAR:0103:0} entregou a Pedra Enigma{NEWLINE}ao pesquisador!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#18",
+      "source_sha256": "06bb171c42e3ae90c1a379735b3e45910c28f7330886c8b6b6460fb684e54658",
+      "text": "Vou examiná-la. Pode esperar{NEWLINE}um momento?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#19",
+      "source_sha256": "f506ea3ede0090a6b62dff80d8e63e9e00217d990523c102bdc36de075d3b8fa",
+      "text": "Obrigado por esperar! Demorou um{NEWLINE}pouquinho, mas fiz um estudo{CLEAR}completo! Isto se chama {VAR:FF00:2}Orvalho da{CLEAR}Alma{VAR:FF00:0}, uma esfera de cristal com{CLEAR}poderes misteriosos.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#20",
+      "source_sha256": "ae24eef8f719eecbb1ab28102f97c3583b93540e268db53b4f7497f5301d946e",
+      "text": "O Orvalho da Alma é algo raríssimo de se{NEWLINE}ver. Eu adoraria estudá-lo de perto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#21",
+      "source_sha256": "4c38ea410cbfc709b99869ad225cb67dcb5fe07c688f679a76d35337193b6f1e",
+      "text": "Steven: Dizem que o Orvalho da Alma se{NEWLINE}formou quando as almas de Latias e{CLEAR}Latios viraram cristal.{SCROLL}Ele tem o poder de despertar o{NEWLINE}verdadeiro potencial de Latias e Latios.{SCROLL}E dizem que as almas deles e o Orvalho{NEWLINE}da Alma chamam uns pelos outros...{SCROLL}Não sei por que o Orvalho da Alma está{NEWLINE}em Kanto, mas ele atraiu Latias e Latios{CLEAR}para cá.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#22",
+      "source_sha256": "fa4283388c2b33f6fa01f8488209d295c239cc497075089e70608793cb6286d3",
+      "text": "Fino, comprido e retorcido... Será o{NEWLINE}fóssil de uma planta?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#23",
+      "source_sha256": "9d8c20b56040641fbf3c89bf8da4d584c2024b5e84714013fd44318fbb21aa9e",
+      "text": "É fino e pontudo, e parece que machuca.{SCROLL}Talvez seja... o fóssil de alguma{NEWLINE}criatura feroz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#24",
+      "source_sha256": "af1517b1041c90004d515a4401cdec3c118aadd202e9e3a4b23e7caf4553942d",
+      "text": "É achatado e parece duro. Talvez{NEWLINE}seja... uma parte que protegia o corpo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#25",
+      "source_sha256": "8d88c743df530d128506902939c664581e70902ce312e5aabace18272fb56b54",
+      "text": "Parece que há algo preso nesta{NEWLINE}resina marrom!{SCROLL}Se pudesse ser retirado e restaurado,{NEWLINE}um ser da antiguidade poderia...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#26",
+      "source_sha256": "a6ae6ddca463349bcc099648f4d3b050f332e2ad6aa7565f1d82940779a3e5ec",
+      "text": "Vários ossinhos reunidos formam o corpo{NEWLINE}de um Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#27",
+      "source_sha256": "14808ae6786c8d02bade6e131b3a12cfe0e2e148c0d99e299015576d4e39616b",
+      "text": "Há algo escrito ao lado da pedra áspera{NEWLINE}e irregular...{SCROLL}“Objeto misterioso que caiu no{NEWLINE}Monte Moon. Provavelmente é uma{CLEAR}Pedra da Lua.”",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#28",
+      "source_sha256": "0baa6ec4828fdc252d902186d05e456e916402e3327bc00561e54294b4aea3df",
+      "text": "Livros grossos bem enfileirados!{SCROLL}“Princípios da Restauração de Fósseis”{NEWLINE}“Manual de Arqueologia”{CLEAR}“Pokémon Perdidos”{CLEAR}“Ancestrais dos Pokémon”{CLEAR}“Pessoas e Pokémon”{CLEAR}“Uma História de Amor em Kanto”",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#29",
+      "source_sha256": "0054e380744ad0fb6c238294171dbb43e177a9302505e55ca2750d8123fef3cf",
+      "text": "O nosso museu expõe principalmente{NEWLINE}fósseis e espécimes da região de Kanto.{SCROLL}Ao ver os restos de Pokémon que{NEWLINE}sumiram da Terra,{SCROLL}pare um momento para se lembrar do{NEWLINE}mundo da antiguidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#30",
+      "source_sha256": "1db158d54670b2d155294e12f279e894ee647a7df879583cbc51064e717b7627",
+      "text": "Brock: Desculpe. Os meus irmãozinhos{NEWLINE}imploraram para vir ao museu, e tive{CLEAR}que trazê-los.{SCROLL}Aliás, ainda não perguntei o seu nome...{SCROLL}...{SCROLL}Brock: Ah, então é {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#31",
+      "source_sha256": "9a81204db3ab0923688ee755c4d02079a1f5dc31e49b6c43db5d6c4b4bdb6dd1",
+      "text": "Brock: Mil desculpas. Os meus{NEWLINE}irmãozinhos imploraram para vir ao{CLEAR}museu, e não consegui negar.{SCROLL}Brock: E obrigado por me avisar do{NEWLINE}Nidoran♂ doente agora há pouco.{SCROLL}Aliás, ainda não perguntei o seu nome...{SCROLL}...{SCROLL}Brock: Entendi. {VAR:0103:0}, da Cidade{NEWLINE}de Pallet.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#32",
+      "source_sha256": "c3b4e0200a4f59da3187b9683e038b302a8399f9b5e758aa4e3ec0a12c5dd2a8",
+      "text": "Brock: Hum... {VAR:0103:0}... Os meus irmãos{NEWLINE}estão se divertindo tanto que não tenho{CLEAR}coragem de interromper.{SCROLL}Brock: Se você puder brincar um{NEWLINE}pouco com eles, com certeza vão ficar{CLEAR}muito felizes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#33",
+      "source_sha256": "d4dc7ff51a4e84c4ce3536d61d64f199d16973ecf0c5d852e854a8f5ca4ba068",
+      "text": "Brock: Uau! Você é demais, {VAR:0103:0}!{NEWLINE}Respondeu até às perguntas esquisitas{CLEAR}do meu irmão.{SCROLL}Para falar a verdade, quando ele me faz{NEWLINE}perguntas estranhas, nunca sei o que{CLEAR}responder. Ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#34",
+      "source_sha256": "9b62d3dac8b904fe65006cbf1a34fd9ad232ece516659d0f5db0be7e3b511788",
+      "text": "Brock: Obrigado por brincar com os{NEWLINE}meus irmãos!{SCROLL}Ser Líder de Ginásio, batalhar pelo{NEWLINE}sonho de ser Criador e ainda{CLEAR}cuidar deles...{SCROLL}...às vezes, quase não dou conta. Você{NEWLINE}me ajudou muito hoje.{SCROLL}Brock: Eles já se divertiram bastante,{NEWLINE}então vou levá-los de volta ao Ginásio.{CLEAR}Venha me desafiar quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#35",
+      "source_sha256": "2683a1ddc2991efc0a8073d89ac39aa3e794baa9ec09e10225659fffa58e3d7d",
+      "text": "Brock: Ha-ha, não ligue para as{NEWLINE}perguntas estranhas da minha irmã. Às{CLEAR}vezes, a imaginação dela vai longe.{SCROLL}Eu também vivo sem saber o que{NEWLINE}responder. Ha-ha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#36",
+      "source_sha256": "4f16f9e8fa3ac4d96fd4a7ab487dfa023341e26ee58ef2dfbdb92d72cd4f57f0",
+      "text": "As coisas do museu são tão legais! Que{NEWLINE}bom que a gente veio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#37",
+      "source_sha256": "a554c843b785c08297492f26b58e7841b48f3aec1da166765a6ae65adf19e3aa",
+      "text": "Tudo no museu é coisa que nunca vi{NEWLINE}antes. Adoro essa sensação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#38",
+      "source_sha256": "b44708f737f22738d2b043c5d0fdb8c2d14dd3e3cbc82aaa59051b636e18694e",
+      "text": "Ei, moço! Tenho um monte de{NEWLINE}perguntas sobre Pokémon fósseis.{CLEAR}Pode me explicar?{SCROLL}Se eu não matar a curiosidade, não vou{NEWLINE}querer voltar para casa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#39",
+      "source_sha256": "f21a3b0e61d73eef41fe72d5ad784100e4bcba64a858fb9d07b5a5f825daf158",
+      "text": "Ei, moça! Tenho um monte de{NEWLINE}perguntas sobre Pokémon fósseis.{CLEAR}Pode me explicar?{SCROLL}Se eu não matar a curiosidade, não vou{NEWLINE}querer voltar para casa!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#40",
+      "source_sha256": "9397046e612549c1ad125131b67518d3ebec05143232040ddefc4dc15a538412",
+      "text": "Hã? Você também não sabe?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#41",
+      "source_sha256": "55fb6d5b7a0798faae88a8e1eb413e544e17adda04b54fcb4942819873251df3",
+      "text": "Qual destes Pokémon fósseis tem menos{NEWLINE}fraquezas de tipo?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#42",
+      "source_sha256": "f9a5d8e926fcf8edb34c4e83d6fbcb9028c60dae02b32b8af095ac4a6cd79335",
+      "text": "Kabuto",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#43",
+      "source_sha256": "5818cd339145b1b312564710b505e77903c90a3387039407bae0607f4f5b9378",
+      "text": "Anorith",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#44",
+      "source_sha256": "45c277df865731e08cb5ea38dbb02088485b624621d6caf7ec82da25a3477af1",
+      "text": "Aerodactyl",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#45",
+      "source_sha256": "183cfd3ec9cdbf30abd8fc0fa4bcf0501f45f5294d11d9c743e3d9e8129cde65",
+      "text": "Cranidos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#46",
+      "source_sha256": "2db51e8d117f09770c7ad1c1192b96ee4282bb538bb10c7c2fb62cd82440e77c",
+      "text": "Quantos Pokémon fósseis não são do{NEWLINE}tipo Pedra?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#47",
+      "source_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "text": "0",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#48",
+      "source_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "text": "1",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#49",
+      "source_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "text": "2",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#50",
+      "source_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+      "text": "3",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#51",
+      "source_sha256": "e1c0b0bd161bbb3765ed9e008e6bb8c054a5461dcb57ef8b454d62b4bdc9add1",
+      "text": "Qual destes Pokémon fósseis tem a maior{NEWLINE}Defesa base?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#52",
+      "source_sha256": "57e3c2052bb97f4954bc9e609e5ac21823ae6e135233c3626340064b92385560",
+      "text": "Rampardos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#53",
+      "source_sha256": "81037d3c382c7bed25dd8b839e09605675a4c0b055801ce049bb59992ce7ade9",
+      "text": "Cradily",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#54",
+      "source_sha256": "9e2481d11be7ca7c5ec828921c942603d5b164453714164a9eae33fe13e461fb",
+      "text": "Armaldo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#55",
+      "source_sha256": "98c050e6e0ec3da599468a33961697a219222410f3881b9a4e9d1e27fdfb6ee2",
+      "text": "Bastiodon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#56",
+      "source_sha256": "e76dc5213d5d9988182180e4415c3ef1323135e1930e45c76bbd6a3bb3e38007",
+      "text": "Qual destes não é um Pokémon fóssil?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#57",
+      "source_sha256": "b891bcab9b8bc16b1c1deb7c15c9ca813fe759dc91712708c245b64718f26c76",
+      "text": "Omanyte",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#58",
+      "source_sha256": "cd334f3878384c5c23a7acdbf30d40072b9503e73c8723d519524e3abffa3d40",
+      "text": "Kabutops",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#59",
+      "source_sha256": "9512f80a52548f647b80b8cf13c501cd085d6d279c77174ddd6f1753e8b316bc",
+      "text": "Relicanth",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#60",
+      "source_sha256": "183cfd3ec9cdbf30abd8fc0fa4bcf0501f45f5294d11d9c743e3d9e8129cde65",
+      "text": "Cranidos",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#61",
+      "source_sha256": "c1d5436b61d345bc95f3f2a526e326bf106e8d316d9fe0a181871db632379195",
+      "text": "Hum, acho que não é isso, não. Isso que{NEWLINE}você disse não parece certo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#62",
+      "source_sha256": "457bc0624634276c5868bb4a7d5afaf45021d5b03552d6610835f947369b1ed7",
+      "text": "Hum-hum, faz muito sentido, moço!{NEWLINE}Aprendi tanta coisa no museu hoje!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#63",
+      "source_sha256": "9c245af03b7b61d6db563a8951740534af547befaf35a724b2c6759b2b970202",
+      "text": "Hum-hum, faz muito sentido, moça!{NEWLINE}Aprendi tanta coisa no museu hoje!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#64",
+      "source_sha256": "7b69dc646868e6bafb63a9979d9ff4f5c3d67977d82118d536d1a740385a2c1c",
+      "text": "Ei, moço, acho que o meu irmão{NEWLINE}anda estranho.{SCROLL}Vocês dois são garotos, então pode me{NEWLINE}explicar o que ele tem?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#65",
+      "source_sha256": "56b45987ed2eebb27013dc26c6441826b01541034fa03eddc2bef2f5a97031c3",
+      "text": "Ei, moça, acho que o meu irmão{NEWLINE}anda estranho.{SCROLL}Você é mais velha do que eu, então pode{NEWLINE}me explicar o que ele tem?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#66",
+      "source_sha256": "dca07f7bbe12cf7fc0f1af53151b715c49064636fbb92ea38a41a719cb0fe0d3",
+      "text": "O meu irmão anda escrevendo alguma{NEWLINE}coisa escondido. O que você acha que é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#67",
+      "source_sha256": "5798f86f02a544f20fb92e14f142f67838c8a0bfd8f53293027e81b56a1b8cb9",
+      "text": "Análise de batalhas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#68",
+      "source_sha256": "4a6a73389cb4aea2567939206706ce676662f7ecfff1e0ff6011a963d9667d74",
+      "text": "Receitas de comida",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#69",
+      "source_sha256": "5c79258c811aa882ddad46ed743e9856e6a6e685dfe8aa1ad95196a44372b609",
+      "text": "Frases de amor bregas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#70",
+      "source_sha256": "0dd656144693b96b1792093d0776a173c65a40073cfe792312a12de2ca1e1fe4",
+      "text": "Notas de criação",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#71",
+      "source_sha256": "c8f701e2d9c28427a7fde549e1586a690cf29ba24b6508bfbe5b6173ed3c0cf2",
+      "text": "O meu irmão vive olhando para o nada{NEWLINE}sozinho. Por que você acha que é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#72",
+      "source_sha256": "18a772bc00d54f01a3c6a1411c202db2f740e4070db39d7270e249b5ab09e6b3",
+      "text": "Está ficando velho e gagá",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#73",
+      "source_sha256": "e946ebc77ca90cd3dc54b92d092296cf7f23f8655a7594ff40e7cc16f13441d8",
+      "text": "Está estressado e desliga",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#74",
+      "source_sha256": "825fdc5b8fe98a0d97a3959c0bc2bd9e5601de34b22687d2c557809db51d3c26",
+      "text": "Está apaixonado por alguém",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#75",
+      "source_sha256": "d53d0882402636e11f40cbd5b597fa600487b89b179f719154c92abfc0bfdb89",
+      "text": "Está pensando em táticas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#76",
+      "source_sha256": "b2152289024ab16a26bdf811dec35e77fc8b84f9fea220df1549de2af496b6ac",
+      "text": "O que você acha que o meu irmãozinho e{NEWLINE}eu somos na vida do nosso irmão?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#77",
+      "source_sha256": "cd23e335026d0becf1efb72eba4fe458551fb66e40e4f2868b544995dcc3a92f",
+      "text": "Um peso nas costas",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#78",
+      "source_sha256": "76fded97cfd5ae5b7eaa5331011d505a72b8dbe70e0f120fd690357cb5447b63",
+      "text": "Uma família que se ama",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#79",
+      "source_sha256": "b9714449b1361905a211988c19ef7f81e5d26ea616985bd1e8d18daceb9d7b39",
+      "text": "Um dever inevitável",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#80",
+      "source_sha256": "14e1493e164cb109931b161f2c0fde3605c3b7cb495c124677ec6d0320a469cb",
+      "text": "Um consolo para o futuro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#81",
+      "source_sha256": "186064b16bda5811163d0627218cc1c4ccbae2bab34c8dc26d922bd51fcf6ac5",
+      "text": "Então, por que você acha que o meu{NEWLINE}irmão anda tão estranho?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#82",
+      "source_sha256": "d0486255be622fe4a744f3296a7dade3704c2445617817d1d39f3cb18af699ea",
+      "text": "Por causa de um sonho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#83",
+      "source_sha256": "8a91974a7fb91e4438584773fc3997ca37f4ec882e11537f9ad47280e3fec463",
+      "text": "Por falta de dinheiro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#84",
+      "source_sha256": "348c5535b46fe2d7def0945f88ef2d406a84abb3d0c54c7c679744531a37b2ce",
+      "text": "Por causa do estresse",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#85",
+      "source_sha256": "cd01d4e095d9108c0b3b922b96e0e6a6f2a96e5cac75b17440c9d0766b866ccc",
+      "text": "Por causa do amor",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#86",
+      "source_sha256": "a38a3acd1abf6c5c502781878a995fda66e81b6114156cac2e96654a0a76275f",
+      "text": "Humpf?! Como você pode se{NEWLINE}recusar a responder às perguntas{CLEAR}de uma menininha?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#87",
+      "source_sha256": "3b7ff801ac0d4d8a7e962047091cbbeab75f92aa399840e7f7aa8a541f07090b",
+      "text": "É mesmo? A minha intuição feminina me diz{NEWLINE}que não é isso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#88",
+      "source_sha256": "37e48437719f32bf1630f3cc7d1049a6c146c878e088f22e555896789bc53d96",
+      "text": "Hum-hum, eu também tinha essa{NEWLINE}impressão. Que bom que hoje tive{CLEAR}a confirmação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#89",
+      "source_sha256": "71f95c4ed8438464b5e3681ab479bac58a4215fe09c42fb2cad7baae597fefe0",
+      "text": "Hi-hi! Parece que finalmente descobri o{NEWLINE}que eu queria saber há séculos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#90",
+      "source_sha256": "83f4c7fc31e376a93ac3ed90afcdf0703901d14287dc0e78e8cd34aa2059db3d",
+      "text": "Steven: A coleção do Museu de Pewter é{NEWLINE}mesmo impressionante! Nunca vi nenhuma{CLEAR}destas peças no museu de Hoenn.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#91",
+      "source_sha256": "b3a0ad1aa052da347992f9a734d8ba06cfed61a6e78499e1689762cd2d26c20a",
+      "text": "Beldum: Be-Duuuuum!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#92",
+      "source_sha256": "f0d12b772653dd9a8145e4153948f457e0b7329f4d8150dd9614b031358c442b",
+      "text": "Steven: Olá. Eu me chamo Steven e venho{NEWLINE}da região de Hoenn. Estou viajando por{CLEAR}Kanto para estudar.{SCROLL}Posso saber o seu nome?{SCROLL}...{SCROLL}Steven: {VAR:0103:0}? Se não se{NEWLINE}importar, me ajudaria a pôr à prova o{CLEAR}que aprendi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#93",
+      "source_sha256": "0db93a8d6700994316bc8220bb169adacd48fa1e032d968b471ec096eaaeec9d",
+      "text": "Steven: Impressionante! Pelo visto,{NEWLINE}ainda tenho muito que aprender.{SCROLL}Dizem que os fósseis do Museu de Pewter{NEWLINE}vieram todos do Monte Moon, então{CLEAR}quero ir lá dar uma olhada.{SCROLL}Steven: Se tiver tempo, {VAR:0103:0}, venha{NEWLINE}conhecer o Monte Moon também.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#94",
+      "source_sha256": "d6eed39ee7df52904cacf3df0f4e4c4c4b0864510755fa5659d7c092a15d7c20",
+      "text": "Steven: Que pena mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#95",
+      "source_sha256": "ff7362fb4897a5d94b77883ef3485802fd7de350600b9eb51a88afc79684a237",
+      "text": "Steven: {VAR:0103:0}! Que coincidência{NEWLINE}encontrar você aqui de novo.{SCROLL}Aprendi muita coisa nova nas minhas{NEWLINE}viagens por Kanto. Com certeza você{CLEAR}também ficou mais forte desde então.{SCROLL}Que tal mais uma batalha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#96",
+      "source_sha256": "062cab055d9cc06773881e869f2d2308fc0f0f97cceabc92523e654186f9962b",
+      "text": "Olá. Sou o diretor deste museu.{SCROLL}Além destes fósseis raros, de vez em{NEWLINE}quando expomos ao público a joia do{CLEAR}nosso museu.{SCROLL}Se quer saber o que é...{SCROLL}He-he... Se um dia ela for exposta,{NEWLINE}venha ver com os seus próprios olhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#97",
+      "source_sha256": "a8a1d13bc3bef489fdd0768113b5f1d76518358be43b973e65ebf11987ae20eb",
+      "text": "Ah... Olá. O Professor Hale e eu{NEWLINE}estamos pesquisando Pokémon{CLEAR}lendários. Ele é a maior autoridade no{CLEAR}assunto, sabia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#98",
+      "source_sha256": "0e8e3bd0a23e4b53b71ebdbc2a8ac41db79852045ebff6322da94b2a7389a240",
+      "text": "Prof. Hale: ...{SCROLL}Ele está examinando os fósseis com muita{NEWLINE}atenção. Melhor não atrapalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#99",
+      "source_sha256": "eed5da9fdb4c26e10364a2386588515ce76003588372dcab34bf2ba08e92f5bf",
+      "text": "Fóssil Domo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#100",
+      "source_sha256": "a98a91b22885f5cd56e2778abf306831b80449602a4e8fa7a393b1ffde9770ca",
+      "text": "Fóssil Hélix",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#101",
+      "source_sha256": "3c63dc659b6d927ef1c849dda5fe51d612e81298fb11f990952684c9582ac27f",
+      "text": "Âmbar Antigo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#102",
+      "source_sha256": "7b756bad29cf3e6fa9657071c3a33dafc55aa3edcd2a6089223d4683c63bc2d5",
+      "text": "Fóssil Raiz",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#103",
+      "source_sha256": "65e34e1ada188b67c9a32ecd89f726b65d026b130150c5dc17591ff159ed6c00",
+      "text": "Fóssil Garra",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#104",
+      "source_sha256": "0710f4769c308a8e885a46c16443e90df4b39e1303b4257a3fa02638b35d323c",
+      "text": "Fóssil Crânio",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#105",
+      "source_sha256": "3243af9ec04d85002d8b85d03704b4812d27e62b934635aeb26d6664ccae1843",
+      "text": "Fóssil Armad.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#106",
+      "source_sha256": "fedc37ac98c771b5467ebb5adfb134dbaa280c9d386630856b07760be5cd32d3",
+      "text": "Se tiver interesse, volte para saber{NEWLINE}mais quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#107",
+      "source_sha256": "e11aeca385c519d7d067f0c1366fd4f330db471fbb5f9b8cd7c0debf27809b4a",
+      "text": "O Fóssil Domo pode ser restaurado em{NEWLINE}um Kabuto, um Pokémon dos tipos Água{CLEAR}e Pedra.{SCROLL}Quando evolui para Kabutops, ele tem um{NEWLINE}bom Ataque.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#108",
+      "source_sha256": "327351fb60ab6b3e75e2b07ee3cdb9d9e2caf8cc37e7f56912a7747d970912c1",
+      "text": "O Fóssil Hélix pode ser restaurado em{NEWLINE}um Omanyte, um Pokémon dos tipos Água{CLEAR}e Pedra.{SCROLL}Quando evolui para Omastar, ele tem boa{NEWLINE}Defesa e bom Ataque Especial.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#109",
+      "source_sha256": "fc284bad317c186d8d40c4a49e23ac43f23c001292638c988326e43111f46894",
+      "text": "O Âmbar Antigo pode ser restaurado em{NEWLINE}um Aerodactyl, um Pokémon dos tipos{CLEAR}Voador e Pedra.{SCROLL}O Aerodactyl é extremamente rápido, e o{NEWLINE}Ataque dele também é muito bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#110",
+      "source_sha256": "67e310ce030dd20071df44afd9871faf8aae53471679493c510d7b40d05936b6",
+      "text": "O Fóssil Raiz pode ser restaurado em{NEWLINE}um Lileep, um Pokémon dos tipos Planta{CLEAR}e Pedra.{SCROLL}Quando evolui para Cradily, ele tem boa{NEWLINE}Defesa, boa Defesa Especial e bons PS.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#111",
+      "source_sha256": "60cf0df698362661a9a4e7db424663ff05731e767e47815d36ea09c8d757c420",
+      "text": "O Fóssil Garra pode ser restaurado em{NEWLINE}um Anorith, um Pokémon dos tipos Pedra{CLEAR}e Inseto.{SCROLL}Quando evolui para Armaldo,{NEWLINE}tanto o Ataque quanto a Defesa{CLEAR}dele impressionam.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#112",
+      "source_sha256": "b6cfb34d065e879a84db889e36d038ac18786b2e989c65bd3be9f06e3f575c4c",
+      "text": "O Fóssil Crânio pode ser restaurado em{NEWLINE}um Cranidos, um Pokémon do tipo Pedra.{SCROLL}Quando evolui para Rampardos, ele tem{NEWLINE}um Ataque sem igual.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#113",
+      "source_sha256": "fe8f33e8815d7e82f242af636312e989243e368c30414fd714aaf371e6901c4c",
+      "text": "O Fóssil Armadura pode ser restaurado{NEWLINE}em um Shieldon, um Pokémon dos tipos{CLEAR}Aço e Pedra.{SCROLL}Quando evolui para Bastiodon, tanto a{NEWLINE}Defesa quanto a Defesa Especial dele{CLEAR}são altíssimas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#114",
+      "source_sha256": "d1b10338f5708ff66ce17d9ee3c57c6841abe9af0e2b35c0a7ee9cbef5432a3f",
+      "text": "Outra hora",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#115",
+      "source_sha256": "68b359eee2689c5c3f348a1c6887287d47367457469e27546b635a419fb3f16a",
+      "text": "Boas-vindas ao Museu de Ciência de{NEWLINE}Pewter! A joia do museu, o Orbe{CLEAR}Vermelho, está em exposição.{SCROLL}É uma chance rara, então aprecie{NEWLINE}com calma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#116",
+      "source_sha256": "a23c592039c7b446a06e0c2ea59ae5d0998e27a2291770b387eddfbe640e4aff",
+      "text": "{VAR:0103:0}: Diretor, recebemos a{NEWLINE}informação de que viram pessoas{CLEAR}suspeitas no museu.{SCROLL}O senhor notou alguém{NEWLINE}assim ultimamente?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#117",
+      "source_sha256": "59962d6ae80f20041dac3b52870b0afb503b37a8c6e4255e3f3148620927c338",
+      "text": "Puxa, o Brock disse a mesma coisa.{NEWLINE}Mas vêm tantos visitantes todo dia{CLEAR}que é muito difícil saber quem tem{CLEAR}más intenções.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#118",
+      "source_sha256": "68792f2e71e1c267994d0b276621cca2b142c9f7287e4d81fb5fa5231d57f5d0",
+      "text": "{VAR:0103:0}: E há algo no museu que tenha{NEWLINE}ligação com Pokémon lendários?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#119",
+      "source_sha256": "5a07fa284c0c8966a7838b4dc755f93cf63035cf0dd8f1ea79cefb8e9ebecba5",
+      "text": "Ligação com Pokémon lendários... Se eu{NEWLINE}tivesse que citar algo, seria o Orbe{CLEAR}Vermelho em exposição.{SCROLL}Dizem que ele é a chave para despertar{NEWLINE}o deus da terra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#120",
+      "source_sha256": "60232c7154afbb52ed821ca2b6773b82c6fb415d19209a785143ccc841de5d38",
+      "text": "{VAR:0103:0}: Não é meio arriscado expor{NEWLINE}algo tão importante agora? Não dá para{CLEAR}guardar o Orbe Vermelho por enquanto?{CLEAR}Dá para voltar a expô-lo quando{CLEAR}soubermos qual é o perigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#121",
+      "source_sha256": "aebf33804f21d6e09d401a14aac5bf7c07f45eab954ba38857859876f0884eff",
+      "text": "Não se preocupe. A redoma do Orbe{NEWLINE}Vermelho está presa ao chão e é feita{CLEAR}de um material resistentíssimo.{SCROLL}Nem o Gigaimpacto de um Snorlax a{NEWLINE}quebraria. O Orbe Vermelho está{CLEAR}totalmente seguro em exposição, a{CLEAR}qualquer hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#122",
+      "source_sha256": "11a17beea8221c0e513195de47cf58a24c02c4abb541d4dc15178625970a4c53",
+      "text": "{VAR:0103:0}: Será que... não há mesmo{NEWLINE}nenhum risco?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#123",
+      "source_sha256": "9d2c250f85d2eb23f4d6a81a61044160f523d823020bd4283ce7889460b6186c",
+      "text": "{VAR:FF01:200}Maxie: Todos para trás!{VAR:FF01:100}{SCROLL}{VAR:FF01:200}A Equipe Rocket leva o Orbe Vermelho!{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#124",
+      "source_sha256": "2279d3c754182fa1176ebadfcfd712853d67939e769858b317ac0eca17b40a73",
+      "text": "{VAR:0103:0}: Maxie!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#125",
+      "source_sha256": "72bb436ce7360e7c978ab814e3763af836c5f91d26aac8ca1526362db5dd7368",
+      "text": "Brock: Então a Equipe Rocket{NEWLINE}apareceu mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#126",
+      "source_sha256": "199935aa707886a8a0930e9c58976d6891bf89da6ab9e2d49dcd806e3cf456ea",
+      "text": "Calma, vocês dois. Eles não conseguem{NEWLINE}nem encostar no Orbe Vermelho.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#127",
+      "source_sha256": "16ea831e7b7f274f71f4dd99e0300e774c2221767814f7aec8e5e60b8cbb16f6",
+      "text": "Maxie: He-he. Quando vocês o{NEWLINE}expuseram há alguns dias, viemos{CLEAR}estudar esse material.{SCROLL}Ele pode ser duríssimo, mas isso não{NEWLINE}quer dizer que não haja um jeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#128",
+      "source_sha256": "4518c7cd6f1dfba3cece6f26dba702a0fdd9e3f7972abea207340d8f67273078",
+      "text": "{VAR:FF01:200}Maxie: Agora.{VAR:FF01:100}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#129",
+      "source_sha256": "92c7c80d421e17e0e64227dc915153ae460be7213ab0bfafd9026602c2e67892",
+      "text": "Sim, senhor!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#130",
+      "source_sha256": "7b258a42c17183bad054d62848ae424d217b2a1d6f9ee8c8b2201b5f0a1ff931",
+      "text": "Magmortar, use Lança-chamas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#131",
+      "source_sha256": "cd671c63a311855fceca45988ccdb410188e3e24f69c02cf7c427569d46eac2c",
+      "text": "Magmortar: Maa-mo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#132",
+      "source_sha256": "85ca89c75f602832f7f21893cea9fd0401877e284731d3ce05a9a22c3bfd1974",
+      "text": "Brock: Eles vão esquentar a redoma e{NEWLINE}depois esfriar?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#133",
+      "source_sha256": "6d1c8a9207b89f2dde7245efe4969e59eaa22f51198483140fd85c3dc2eb4d8d",
+      "text": "Essa não! Isso é ruim! A redoma vai{NEWLINE}ficar frágil e se despedaçar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#134",
+      "source_sha256": "ae429ba0629689f7fd4174e9959686a7ad3cc9af79491fed052dd3429f102e17",
+      "text": "{VAR:0103:0}: Temos que impedi-los.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#135",
+      "source_sha256": "bad868036f7bb0819e8eebd8efbd1f46bff7f81b5ffed1ba0da145d8742a9adb",
+      "text": "Brock: {VAR:0103:0}, eu ajudo você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#136",
+      "source_sha256": "c7c7aec34b09caa8907367a15d6f5b0db0ebb62d581d689563805083e453dcd9",
+      "text": "Maxie: Humpf! Não vou deixar vocês{NEWLINE}atrapalharem a nossa operação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#137",
+      "source_sha256": "a32a511a512e595a7026daa18d3e94a2e466dcfb1c99c84673b089132ca53c40",
+      "text": "Último passo! Froslass, use{NEWLINE}Raio Congelante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#138",
+      "source_sha256": "6bb9da960afa72c1ea5a5725c14ff9f9e60eea4a45cccb30878c4f9d65b3cb21",
+      "text": "Froslass: Frooo-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#139",
+      "source_sha256": "3f7f8d4c102366c8914ce16ab230dbae1dc10c059eb6242cd4d1a29a96f9f68c",
+      "text": "Essa não, a redoma se despedaçou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#140",
+      "source_sha256": "92d87165565cb9db3e32a92966244286e1006a238decf3173346a1fff3782e34",
+      "text": "---!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#141",
+      "source_sha256": "ac48e4c60050b36c20dcf4312334790692c1ad32030e2594b3a425d2ee50883a",
+      "text": "Maxie: Excelente, conseguimos.{NEWLINE}Recuar agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#142",
+      "source_sha256": "5325630e36f47a4ddc74ecef0597ccc8162aa3843d0f0154aaf4b884f4c72bf4",
+      "text": "{VAR:0103:0}: Que rapidez. Devem ter{NEWLINE}ensaiado isso um monte de vezes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#143",
+      "source_sha256": "43707b38274e3a368971a0cfabb1827cf8e4d8b36b249ae06b3ea5822604020a",
+      "text": "Acabou! A joia do nosso museu, o{NEWLINE}Orbe Vermelho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#144",
+      "source_sha256": "c6baeff24b78050feec1b90536ddf0819f40308d2f8c9592113e2a428737d95a",
+      "text": "Brock: Calma, diretor. Agora que a{NEWLINE}Equipe Rocket tem o Orbe Vermelho,{CLEAR}aonde ela iria para despertar o{CLEAR}Groudon, o deus da terra?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#145",
+      "source_sha256": "6024e34a80b68f1136a777c34c685b406f80b58fb55ca4337ad5cb25f296be7c",
+      "text": "{VAR:0103:0}: Isso. Se corrermos para lá,{NEWLINE}talvez ainda dê para recuperar o Orbe{CLEAR}da Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#146",
+      "source_sha256": "9f92f5c2d98b388c0224d198e373fb9c1883decac0ab70c920a23c0cffce9aa2",
+      "text": "O nosso museu já fez um estudo. O{NEWLINE}poço de lava no ponto mais fundo do{CLEAR}Monte Moon entra em ressonância com o{CLEAR}Orbe Vermelho.{SCROLL}Por isso, acreditamos que o Groudon, o{NEWLINE}deus da terra, dorme embaixo daquele{CLEAR}poço de lava.{SCROLL}Se a Equipe Rocket quiser usar o Orbe{NEWLINE}Vermelho, com certeza também vai{CLEAR}para lá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#147",
+      "source_sha256": "91886994b2ace15f24fd787118d507d7d2425065051b75a3cf08513da0e77dfa",
+      "text": "Brock: Certo, entendemos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#148",
+      "source_sha256": "e345b3e7029bbd3988edbdb87950074b2284fb624637db6855a7e47494c11efc",
+      "text": "Brock: {VAR:0103:0}, vamos fazer o que o{NEWLINE}diretor disse e ir ao poço de lava no{CLEAR}fundo do Monte Moon.{SCROLL}Precisamos impedir a Equipe Rocket de{NEWLINE}despertar o Groudon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#149",
+      "source_sha256": "4f6316a767a8a8082133e24d6cd357a22115287b4de1b94f3946be69caa173f2",
+      "text": "Não aguento mais, Lorde Maxie! Esse{NEWLINE}Líder de Ginásio é forte demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#150",
+      "source_sha256": "6599d737199c80a33b7c821d4b6500133a5cbbbad8a15a7c483404b420e8be38",
+      "text": "Maxie: Ei! Ainda não terminaram?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#151",
+      "source_sha256": "f507e32254783d13b1f6eec1a2ddc9e4e20142f328ee8a0efcbc05f815366c67",
+      "text": "O Museu de Pewter tem uma coleção{NEWLINE}enorme. Há fósseis de todo tipo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#152",
+      "source_sha256": "b8f4f94e70d8025adfc5ff556b9b4fbd3b2d6686d7ee714573822e0b0945cfbb",
+      "text": "Ainda bem que a Equipe Rocket não foi{NEWLINE}atrás destes fósseis preciosos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#153",
+      "source_sha256": "f89e2fbefc547f9416f911d59196f7d7df2342e452f903f9871dea33a36821d0",
+      "text": "Um dos fósseis desta vitrine fui eu que{NEWLINE}dei ao Museu de Pewter, anos atrás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#154",
+      "source_sha256": "a2b79083579d8dbf5b2f0c06c59d8cf2ee3765557638a54ac9124a065cb2a93c",
+      "text": "A Equipe Rocket não respeita lei{NEWLINE}nenhuma. É imperdoável!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#155",
+      "source_sha256": "7c7d7a9b8e032509aa8882db9f3d3d977c320cfeba57747ffae5315ff6874370",
+      "text": "Que Orbe Vermelho lindo! Preciso tirar{NEWLINE}uma foto dele!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#156",
+      "source_sha256": "5d56a4f925ef372e937759a2ba1e913aed175a4c9bccadb8d86973e0e0995b4f",
+      "text": "Filmei com a minha câmera o roubo inteiro{NEWLINE}da Equipe Rocket!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#157",
+      "source_sha256": "f8e5ac5e860835cdccdfe67e0a55ef0f6f69a3cdb7432a1a8516378917c315b2",
+      "text": "Visitar o museu abriu mesmo os{NEWLINE}meus olhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#158",
+      "source_sha256": "d3c7100dcca7ab8a3f02d74180b37cd9f1e4b752707b05c09837163be9846742",
+      "text": "Buááá... A Equipe Rocket dá tanto medo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#159",
+      "source_sha256": "6124357f80d9a33adc70a29995f5187399e43ad88e734daeed11e735b434b166",
+      "text": "O Orbe Vermelho só fica em exposição{NEWLINE}alguns dias por ano. Só de vê-lo já{CLEAR}valeu a visita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#160",
+      "source_sha256": "f597dfc5a3025e0ceecaf721e7e4c17a24fd11e6da1e506d8fe010a9d61dd4f4",
+      "text": "Roubaram o Orbe Vermelho! Que{NEWLINE}notícia bombástica.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#161",
+      "source_sha256": "807c7a71df8951abb51471fc3f24bc0a6f79dba5ba882904097dfa540dd220ef",
+      "text": "Será que o Orbe Vermelho é uma pedra{NEWLINE}natural ou foi feito por alguém?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#162",
+      "source_sha256": "5c58b9719485e60c3b3a64c51fd24225d800fb1cc97373c20ec99ffaf88f2c19",
+      "text": "Se a Equipe Rocket usar o Orbe Vermelho{NEWLINE}para o mal, não quero nem pensar no que{CLEAR}pode acontecer.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#163",
+      "source_sha256": "faae1c286908e4c53ab9a1d54043ff7ee95ec1b851d61cc9401758d9f920f121",
+      "text": "É mesmo a joia do museu. Que lindo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#164",
+      "source_sha256": "25a878953c140431b7137906f0c2c87615f6cfc69f4dc2e8442eefd9c4f94089",
+      "text": "Aqueles brutamontes da Equipe Rocket{NEWLINE}me empurraram com tanta força. Ai...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#165",
+      "source_sha256": "287db5e2b2df98b5f0b3bd1c366469735ffda9e851a4db79688dccb54c750357",
+      "text": "O nosso museu já pesquisou muito o{NEWLINE}Orbe Vermelho.{SCROLL}Todos os estudos mostram que ele tem{NEWLINE}uma ligação profunda com o Groudon, o{CLEAR}Pokémon conhecido como deus da terra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#166",
+      "source_sha256": "9648a96969f5a61b90c7fe5e8ec58e422d3366f2f72ccc0ed4f1b071c3e15764",
+      "text": "Se a Equipe Rocket roubar o poder do{NEWLINE}Groudon, vamos estar em sérios apuros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#167",
+      "source_sha256": "bb9c63cc788c100d05748385957f0fe89eb1f3dfa619c1e15183b5d0aefc7f05",
+      "text": "Brock: {VAR:0103:0}, você também ouviu o{NEWLINE}boato de que a Equipe Rocket está de{CLEAR}olho no Museu de Pewter, né?{SCROLL}O diretor está aqui do meu lado. Se{NEWLINE}tiver alguma dúvida, pode perguntar{CLEAR}a ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#168",
+      "source_sha256": "ac66051d5a6351e4675c201f3e0d84f88000f7750613ba47dda06a4290456c65",
+      "text": "Ai, ai... A Equipe Rocket levou o Orbe{NEWLINE}Vermelho por descuido meu.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#169",
+      "source_sha256": "9396ed9040cd3948398dbc0dccc423e27bd5ca3bc6acebfe5fd89b229d405637",
+      "text": "Boas-vindas!{SCROLL}A joia do nosso museu, o Orbe Vermelho,{NEWLINE}está em exposição.{SCROLL}Por isso, a entrada está gratuita{NEWLINE}no momento!{SCROLL}Aproveite a visita com calma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#170",
+      "source_sha256": "d2d2292d1868746d1552f549f02109764344949ee9b478382b41ec7ab816396b",
+      "text": "E-Equipe Rocket... Q-que medo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#171",
+      "source_sha256": "57cd0d87613dfd442f4a8054686aa34129aa4e6d59cb4accd7919be1b8665bfc",
+      "text": "Nas mãos do número um da Liga, o Orbe{NEWLINE}Vermelho está mais seguro.{SCROLL}De agora em diante, o Museu de Pewter{NEWLINE}vai ter que achar outra joia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0457#172",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

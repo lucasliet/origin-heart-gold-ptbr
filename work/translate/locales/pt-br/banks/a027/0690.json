@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 690,
+  "source_bank_sha256": "b20db3922b43878ab1d9b68dcd88113756ebda2c1fd80671100af99791165a88",
+  "strings": [
+    {
+      "ref": "a027/0690#0",
+      "source_sha256": "2739b27c953ee07c153cb877772be8a13a7ee1598f98338fc1df6e8f13f874a3",
+      "text": "Kenny",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#1",
+      "source_sha256": "e33236d51bbfd9282cb4e6fabd85ccf5278de990a5b24d342d0b43a20861c36f",
+      "text": "Mesmo adversário, mesmos{NEWLINE}Pokémon... e o resultado pode ser{CLEAR}o oposto!{SCROLL}Quero batalhar com você mais vezes.{NEWLINE}Vamos trocar telefones! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#2",
+      "source_sha256": "850bf080ed0fd296604905767c21b61ae49844cf731e07c6367765b501822648",
+      "text": "Quando eu estiver pronto, ligo{NEWLINE}para você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#3",
+      "source_sha256": "da0109258c47db6dd29b36ce0f16274d26312792794c0609ca2cb9ba9a6ae500",
+      "text": "Tudo bem... Ainda tenho as montanhas{NEWLINE}como companhia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#4",
+      "source_sha256": "4d7cd5c690f46be5b73d9855aaf9d8c1b0091510f326355ca8fcc47eb72d31cc",
+      "text": "Quero batalhar com você de novo.{NEWLINE}Vamos trocar telefones! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#5",
+      "source_sha256": "49f30a8704b48ce36849598000c61a9685ccd879fee187890c60883caa679aa4",
+      "text": "Hã? Estou ouvindo a sua voz com{NEWLINE}muita clareza...{SCROLL}Ah, você está aqui perto! Então venha{NEWLINE}falar comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#6",
+      "source_sha256": "26a08cfb6417ed54689ac9e4709de69af2848b5ef4f0f8fc6198359f18cc0246",
+      "text": "Os Pokémon se afeiçoam mais a{NEWLINE}Montanhistas que amam a natureza!{SCROLL}Não sou eu que estou inventando!{NEWLINE}Olhe só: o meu {VAR:0100:10} me obedece{CLEAR}em tudo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#7",
+      "source_sha256": "246d6fb7cfd38b4ba46578e1edbdd8229a6d53ca3a1dde5426f57809b36a1ce2",
+      "text": "Escute só!{SCROLL}Ontem, encontrei um {VAR:0100:11}! Bem{NEWLINE}aqui, no meio da natureza!{SCROLL}É claro que os meus Pokémon deram{NEWLINE}um show de batalha! Bem aqui, no{CLEAR}meio da natureza!{SCROLL}Como descrever essa sensação...? Ah,{NEWLINE}deixe para lá!{SCROLL}Tchau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#8",
+      "source_sha256": "5011e0a5ce4921716bcfbef652af5660105dfc3cfe40dda66e1f0d461cc5030d",
+      "text": "Outro dia, eu subia a montanha quando{NEWLINE}um {VAR:0100:11} pulou do nada.{SCROLL}Me pegou desprevenido e acabou fugindo.{SCROLL}Um Montanhista tem que estar sempre{NEWLINE}preparado. Que vergonha para a classe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#9",
+      "source_sha256": "1f84bc9570647f27ef70d2ff7efddae60a42771ac68913521e2526c2a473dc75",
+      "text": "A esta altura, você já deve estar{NEWLINE}querendo outra batalha comigo, não é?{SCROLL}Que tal? Vamos nessa! Local:{NEWLINE}{VAR:0104:3}! Estou esperando!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#10",
+      "source_sha256": "faec27e2941e8da3a1b7b6ef191f7392f1493faa0d7bf0cff4a872e97ebe590a",
+      "text": "A nossa batalha está marcada! Local:{NEWLINE}{VAR:0104:3}! Espero você no{CLEAR}meio da natureza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0690#11",
+      "source_sha256": "6f7d9ef1aced967b16a0fdf4f87d1323a50579b34eff511ccc7ea06815a5e42a",
+      "text": "Passo quase o ano inteiro na montanha.{SCROLL}Banho?{SCROLL}Não existe essa mordomia por aqui!{SCROLL}Mas, quando vejo um rio limpinho, dou um{NEWLINE}mergulho para não ficar imundo.{SCROLL}Ah, sim! Outro dia, depois de me lavar{NEWLINE}no rio, me confundiram com um Nadador!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

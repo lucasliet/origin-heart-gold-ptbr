@@ -1,25 +1,13 @@
-# Build the guide website from the committed content in site/ and publish it at the host root,
-# https://originheartgold.github.io/, by pushing the build to the user-site repo originheartgold/originheartgold.github.io
-# (deploy key in the PAGES_DEPLOY_KEY secret; that repo serves its main branch with GitHub Pages).
-# The old project address, https://originheartgold.github.io/<this repo>/, stays on this repo's GitHub Pages as a
-# redirect site (work/tools/site/redirect_site.py): every old page forwards to the same page at the root, keeping
-# the query and #anchor, and old download links (patch, PDF, patch tool) keep working.
-# The ROM is never needed here: site/src/data and site/src/content are generated locally
-# (python3 work/tools/site/build.py --content) and committed.
+# Build the guide website from the committed content in site/ and deploy it directly to GitHub Pages
+# for this -ptbr fork (https://lucasliet.github.io/origin-heart-gold-ptbr/).
+# The ROM is never needed here: site/src/data and site/src/content are localized and committed.
 # The in-browser patcher (/patch/) serves the highest-version release's .xdelta from the site itself:
 # the build downloads it with the release's latest.json (work/tools/site/patch_manifest.py). Never committed.
-#
-# Tester preview: the root site also carries a preview build of another branch under /preview/
-# (repository variable PREVIEW_REF, default `website-fix`). Every production run builds it next to main;
-# a push to the preview branch starts a production run (see preview-redeploy). The preview has a banner,
-# noindex and no analytics (GUIDE_PREVIEW=1). A broken preview never blocks the production deploy.
 name: Website
 
 on:
   push:
-    # website-fix: the tester preview branch (keep in step with the PREVIEW_REF variable).
-    # Pushes there only trigger preview-redeploy.
-    branches: [main, website-fix]
+    branches: [main]
     paths: ['site/**', 'guide/**', 'work/tools/site/**', 'work/tools/docs/**', 'work/save-editor/**', 'work/save-core/**', 'work/research/save_core/**', 'work/tools/save_core.py', 'work/tools/test_save_*.py', 'work/tools/check_save_*.py', 'work/tools/test_check_save_harness.py', 'work/tools/check.py', 'work/tools/emu_*.py', 'work/tools/test_emu_*.py', 'work/tools/requirements-runtime.txt', '.github/workflows/site.yml']
   pull_request:
     paths: ['site/**', 'guide/**', 'work/tools/site/**', 'work/tools/docs/**', 'work/save-editor/**', 'work/save-core/**', 'work/research/save_core/**', 'work/tools/save_core.py', 'work/tools/test_save_*.py', 'work/tools/check_save_*.py', 'work/tools/test_check_save_harness.py', 'work/tools/check.py', 'work/tools/emu_*.py', 'work/tools/test_emu_*.py', 'work/tools/requirements-runtime.txt', '.github/workflows/site.yml']
@@ -32,35 +20,14 @@ on:
 permissions:
   contents: read
 
-env:
-  # The public site (host root) and the repo that serves it.
-  ROOT_SITE_URL: https://originheartgold.github.io
-  ROOT_SITE_REPO: originheartgold/originheartgold.github.io
-
 concurrency:
   group: website-${{ (github.event_name == 'pull_request' || github.event_name == 'release' || github.ref_name != github.event.repository.default_branch) && github.ref || 'production' }}
   cancel-in-progress: true
 
 jobs:
-  # A release run starts on the release's tag, and only the default branch deploys (the github-pages
-  # environment of the redirect site enforces it too). So instead of building here, start this workflow
-  # again on the default branch.
-  # (workflow_dispatch is one of the few events GITHUB_TOKEN may trigger.)
+  # A release run starts on the release's tag, and only the default branch deploys.
   redeploy:
     if: github.event_name == 'release'
-    runs-on: ubuntu-latest
-    permissions:
-      actions: write
-    steps:
-      - run: gh workflow run site.yml --repo "$GITHUB_REPOSITORY" --ref "$DEFAULT_BRANCH"
-        env:
-          GH_TOKEN: ${{ github.token }}
-          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
-
-  # A push to the preview branch: rebuild the site from the default branch, which builds the preview
-  # under /preview/ (same reason as redeploy: only the default branch deploys).
-  preview-redeploy:
-    if: github.event_name == 'push' && github.ref_name != github.event.repository.default_branch && github.ref_name == (vars.PREVIEW_REF || 'website-fix')
     runs-on: ubuntu-latest
     permissions:
       actions: write
@@ -111,17 +78,14 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GUIDE_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
-      # Keep in step with ROOT_SITE_URL above (a job's env can't read the workflow's env).
-      GUIDE_SITE_URL: https://originheartgold.github.io
-      GUIDE_BASE: /
-      GUIDE_PUBLIC_URL: https://originheartgold.github.io/
-      # Search Console / Bing Webmaster ownership tags (W-011); empty until the repository variables are set.
+      GUIDE_SITE_URL: https://lucasliet.github.io
+      GUIDE_BASE: /origin-heart-gold-ptbr/
+      GUIDE_PUBLIC_URL: https://lucasliet.github.io/origin-heart-gold-ptbr/
       GUIDE_GOOGLE_VERIFICATION: ${{ vars.GUIDE_GOOGLE_VERIFICATION }}
       GUIDE_BING_VERIFICATION: ${{ vars.GUIDE_BING_VERIFICATION }}
     steps:
       - uses: actions/checkout@v4
         with:
-          # Full history: the sitemap's <lastmod> dates come from git (site/sitemap-config.mjs; skipped in a shallow clone).
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -137,8 +101,6 @@ jobs:
         run: python3 work/tools/site/sync_guide.py
       - name: Test website reference parsers (no ROM required)
         run: python3 -m unittest discover -s work/tools/site -p 'test_*.py'
-      # The PDF is optional: if these two steps fail, the site deploys without it and
-      # the about page leaves out the PDF link.
       - name: Install Pandoc and Typst (for the PDF)
         continue-on-error: true
         run: |
@@ -151,8 +113,6 @@ jobs:
         run: python3 work/tools/site/build_pdf.py
         continue-on-error: true
       - name: Fetch the newest release patch for the in-browser patcher
-        # A release carries latest.json (work/tools/site/patch_manifest.py) next to its .xdelta. Without a usable
-        # one the patcher is off and the page shows only the manual steps: a warning, never a failed build.
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_URL: ${{ github.server_url }}/${{ github.repository }}/releases/tag/
@@ -165,8 +125,6 @@ jobs:
             jq -n --arg reason "$1" '{available: false, reason: $reason}' > "$out/latest.json"
             exit 0
           }
-          # The highest version (vX.Y.Z, vX.Y.Z-rcN; a final beats its rcs), not the newest by date,
-          # so publishing an older release afterwards never replaces the served patch.
           release=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 100 \
             --json tagName,isPrerelease --jq '
               map(select(.tagName | test("^v[0-9]+\\.[0-9]+\\.[0-9]+(-rc[0-9]+)?$")))
@@ -205,129 +163,19 @@ jobs:
           GUIDE_TEST_DIST: '1'
       - name: Check links
         run: python3 work/tools/site/check_site.py --base "$GUIDE_BASE"
-      # Tester preview under /preview/: never fails the job; on any problem production deploys alone.
-      - name: Build the tester preview (PREVIEW_REF) under /preview/
-        id: preview
-        if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
-        continue-on-error: true
-        env:
-          PREVIEW_REF: ${{ vars.PREVIEW_REF || 'website-fix' }}
-          GUIDE_BASE: /preview/
-          GUIDE_PUBLIC_URL: ${{ env.ROOT_SITE_URL }}/preview/
-          GUIDE_PREVIEW: '1'
+      - name: Add site metadata files (robots.txt, .nojekyll)
         run: |
-          set -euo pipefail
-          if ! git ls-remote --exit-code --heads origin "$PREVIEW_REF" >/dev/null; then
-            echo "::notice title=No tester preview::branch $PREVIEW_REF does not exist; deploying production only"
-            exit 0
-          fi
-          git fetch --no-tags --depth 1 origin "refs/heads/$PREVIEW_REF"
-          dir="$RUNNER_TEMP/preview"
-          git worktree add --detach "$dir" FETCH_HEAD
-          echo "Preview: $PREVIEW_REF at $(git -C "$dir" rev-parse --short HEAD)"
-          # Same release patch and PDF tools as production; the PDF stays optional.
-          mkdir -p "$dir/site/public"
-          cp -R site/public/patch "$dir/site/public/patch"
-          cd "$dir"
-          python3 work/tools/site/sync_guide.py
-          python3 work/tools/site/build_pdf.py || echo "::warning title=Tester preview::no PDF"
-          (cd site && npm ci) && (cd work/save-editor && npm ci)
-          (cd site && npm run build)
-          (cd site && GUIDE_TEST_DIST=1 npm test) || echo "::warning title=Tester preview::site tests fail on $PREVIEW_REF"
-          python3 work/tools/site/check_site.py --base "$GUIDE_BASE" || echo "::warning title=Tester preview::broken links on $PREVIEW_REF"
-          echo "dist=$dir/site/dist" >> "$GITHUB_OUTPUT"
-      - name: Add the tester preview to the production site
-        if: steps.preview.outcome == 'success' && steps.preview.outputs.dist != ''
-        env:
-          PREVIEW_DIST: ${{ steps.preview.outputs.dist }}
-        run: cp -R "$PREVIEW_DIST" site/dist/preview
-      - name: Warn when the tester preview failed
-        if: steps.preview.outcome == 'failure'
-        run: echo "::warning title=Tester preview not deployed::the preview build failed; production deploys without /preview/"
-      - name: Add the host-root files (robots.txt, .nojekyll)
-        # The site is served from the host root, so this robots.txt is the one crawlers read.
-        # .nojekyll: the user-site repo is served from a branch, and Jekyll would drop _astro/.
-        run: |
-          # No Disallow for /preview/: its pages carry <meta name="robots" content="noindex">, and a blocked path would hide that.
-          printf 'User-agent: *\nAllow: /\n\nSitemap: %s/sitemap-index.xml\n' "$ROOT_SITE_URL" > site/dist/robots.txt
+          printf 'User-agent: *\nAllow: /\n\nSitemap: %s%ssitemap-index.xml\n' "$GUIDE_SITE_URL" "$GUIDE_BASE" > site/dist/robots.txt
           touch site/dist/.nojekyll
           cat site/dist/robots.txt
-      - name: Build the redirect site for the old project address
-        env:
-          OLD_BASE: /${{ github.event.repository.name }}/
-        run: python3 work/tools/site/redirect_site.py --dist site/dist --out "$RUNNER_TEMP/redirect" --new-url "$ROOT_SITE_URL/" --old-base "$OLD_BASE"
-      - name: Pack the root site
-        if: github.event_name != 'pull_request'
-        run: tar -C site/dist -cf "$RUNNER_TEMP/root-site.tar" .
-      - uses: actions/upload-artifact@v4
-        if: github.event_name != 'pull_request'
-        with:
-          name: root-site
-          path: ${{ runner.temp }}/root-site.tar
-          retention-days: 3
-          if-no-files-found: error
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
-          path: ${{ runner.temp }}/redirect
+          path: site/dist
 
-  # Publish the site at the host root: one orphan commit, force-pushed to the user-site repo's main branch, so the
-  # repo never grows a history of builds. The repo's Pages serves main / (root). Forks have no deploy key: skipped.
-  deploy-root:
-    if: github.event_name != 'pull_request' && github.event_name != 'release' && github.ref_name == github.event.repository.default_branch && github.repository == 'originheartgold/origin-heart-gold-EN-translation'
-    needs: [build, save-editor]
-    concurrency:
-      group: root-site-deploy
-      cancel-in-progress: false
-    runs-on: ubuntu-latest
-    permissions: {}
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: root-site
-          path: ${{ runner.temp }}
-      - name: Push the build to the user-site repo
-        env:
-          DEPLOY_KEY: ${{ secrets.PAGES_DEPLOY_KEY }}
-          SOURCE: ${{ github.repository }}@${{ github.sha }}
-        run: |
-          set -euo pipefail
-          [ -n "$DEPLOY_KEY" ] || { echo "::error::the PAGES_DEPLOY_KEY secret is not set"; exit 1; }
-          ssh_dir="$RUNNER_TEMP/ssh"
-          mkdir -m 700 "$ssh_dir"
-          (umask 077; printf '%s\n' "$DEPLOY_KEY" > "$ssh_dir/deploy_key")
-          # GitHub's published SSH host key (docs.github.com: GitHub's SSH key fingerprints).
-          echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$ssh_dir/known_hosts"
-          export GIT_SSH_COMMAND="ssh -i $ssh_dir/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=$ssh_dir/known_hosts -o StrictHostKeyChecking=yes -o HostKeyAlgorithms=ssh-ed25519"
-          site="$RUNNER_TEMP/root-site"
-          mkdir "$site"
-          tar -C "$site" -xf "$RUNNER_TEMP/root-site.tar"
-          [ -f "$site/index.html" ] && [ -f "$site/.nojekyll" ] && [ -f "$site/robots.txt" ] \
-            || { echo "::error::the root site build is incomplete"; exit 1; }
-          cd "$site"
-          git init -q -b main
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
-          git commit -q -m "Website build from $SOURCE"
-          git push --force "git@github.com:$ROOT_SITE_REPO.git" HEAD:main
-          echo "Pushed $(git rev-parse --short HEAD) ($SOURCE) to $ROOT_SITE_REPO main"
-      - name: Wait until the root site answers
-        # The redirect site must never point at an empty host root (first run, before Pages is switched on for
-        # the user-site repo): fail here, and the old address keeps its previous deployment.
-        run: |
-          for i in $(seq 1 30); do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$ROOT_SITE_URL/") || code=000
-            [ "$code" = 200 ] && { echo "$ROOT_SITE_URL/ answers 200"; exit 0; }
-            echo "attempt $i: $ROOT_SITE_URL/ answers $code"; sleep 20
-          done
-          echo "::error title=Root site not served::$ROOT_SITE_URL/ does not answer; is GitHub Pages on for $ROOT_SITE_REPO (main, / root)? The old address was not switched to redirects."
-          exit 1
-
-  # The old project address: the redirect site, on this repo's GitHub Pages. Only after the root site is live.
   deploy:
-    if: github.event_name != 'pull_request' && github.event_name != 'release' && github.ref_name == github.event.repository.default_branch && github.repository == 'originheartgold/origin-heart-gold-EN-translation'
-    needs: [build, save-editor, deploy-root]
+    if: github.event_name != 'pull_request' && github.event_name != 'release' && github.ref_name == github.event.repository.default_branch
+    needs: [build, save-editor]
     concurrency:
       group: pages-deploy
       cancel-in-progress: false

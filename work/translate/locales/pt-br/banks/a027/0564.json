@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 564,
+  "source_bank_sha256": "67281b750037bc602df17555b74fcc75a0be7f1e18b09478a4f4426b6e5fa24c",
+  "strings": [
+    {
+      "ref": "a027/0564#0",
+      "source_sha256": "408e198481c20ad8b47d9d6f24db89e9602486924ad7bb24e673f90d4ae07b90",
+      "text": "Olá, você que passa por aqui! Diz a{NEWLINE}lenda que Lugia, o deus do mar, vive{CLEAR}nas Ilhas Redemoinho, a leste da Cidade{CLEAR}de Cianwood.{SCROLL}Nós, moradores de Cianwood, criamos o{NEWLINE}Desafio das Ilhas Redemoinho para{CLEAR}agradecer a Lugia por proteger o mar e{CLEAR}mostrar o nosso respeito.{SCROLL}Basta percorrer as Ilhas Redemoinho,{NEWLINE}falar de Lugia em cada uma e mostrar o{CLEAR}laço entre pessoas e Pokémon para{CLEAR}ganhar um prêmio.{SCROLL}Quer tentar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#1",
+      "source_sha256": "35dbe14c89425574a371b2d4fac1d42270b14949edfb153751634580948b28f8",
+      "text": "O Desafio das Ilhas Redemoinho ainda vai{NEWLINE}durar um tempo. Se quiser participar,{CLEAR}fale comigo quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#2",
+      "source_sha256": "7062532f56ada16ccf25c17624239ff2ceda6d2e8abfb170d22437c59c821baf",
+      "text": "Que bom ter você no desafio! Vou{NEWLINE}explicar como funciona.{SCROLL}Você precisa ir às quatro ilhas das{NEWLINE}Ilhas Redemoinho e, em cada uma,{CLEAR}responder às perguntas do Treinador e{CLEAR}enfrentá-lo numa batalha Pokémon.{SCROLL}Depois, volte aqui e me conte. Vou dar{NEWLINE}um prêmio conforme o seu resultado.{SCROLL}O seu Desafio das Ilhas Redemoinho{NEWLINE}começa agora. Pegue os seus Pokémon e{CLEAR}parta para o mar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#3",
+      "source_sha256": "3af10bd39191183849dbe48e42882d61f275bea78bbc20e1f727ebbbbafcd6ce",
+      "text": "Você precisa ir às quatro ilhas das{NEWLINE}Ilhas Redemoinho e, em cada uma,{CLEAR}responder às perguntas do Treinador e{CLEAR}enfrentá-lo numa batalha Pokémon.{SCROLL}Depois, volte aqui e me conte. Vou dar{NEWLINE}um prêmio conforme o seu resultado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#4",
+      "source_sha256": "ee9aa3f66626b88789109e820ea770e38908c2f93bf6f1734245712054da4d19",
+      "text": "Os Treinadores das ilhas já me avisaram.{NEWLINE}Meus parabéns por concluir o Desafio{CLEAR}das Ilhas Redemoinho!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#5",
+      "source_sha256": "badef7ebaa7dbc347117a5e1cc6b67fa67edff6347e0e6ae2420628d050aaf73",
+      "text": "Pelo seu desempenho, entrego o{NEWLINE}prêmio do terceiro lugar: o Kit{CLEAR}de Recuperação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#6",
+      "source_sha256": "4bb9bc50a72aa913e67d91f2601ca3f8bf71ed76229c3ec678a1d99367471129",
+      "text": "Espero que, nas suas viagens, você{NEWLINE}continue encarando os desafios de{CLEAR}frente e mostrando o laço profundo{CLEAR}entre pessoas e Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#7",
+      "source_sha256": "3a6e1741317ed62c11d6b32551f77649ce8bd4a97f19e1510a5cc0ab5c139239",
+      "text": "Pelo seu desempenho, entrego o prêmio{NEWLINE}do segundo lugar: o Kit de Captura!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#8",
+      "source_sha256": "c04cfe1577b99998ebf9abe1ee2803df7c74e608ebb08c5a4722994816faa1a3",
+      "text": "Pelo seu desempenho, entrego o prêmio{NEWLINE}do primeiro lugar: o Kit de Reforço!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#9",
+      "source_sha256": "970e07d3a8ade1cd543598743568625546a66ac0cc10ca9dabff1dffbbf80f0d",
+      "text": "Leafeon: Leee-feo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#10",
+      "source_sha256": "a4b8506fd56ae854e976cc1bc2e8f0a0e2c49dd4626f282b0592ba008fbe358f",
+      "text": "Quero pegar um Corsola, mas é{NEWLINE}difícil pegar Pokémon fisgados com{CLEAR}uma Poké Bola comum. Se eu tivesse{CLEAR}uma Bola Isca...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#11",
+      "source_sha256": "96fe8347faa3aaa11b0cea69a09ffef2f2e33864b043cfc1ef3456ca1ddfc46f",
+      "text": "Dar uma Bola Isca a ela?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#12",
+      "source_sha256": "6f2fef451d4e21ec31714eaf10b56256ffa94354006fcd70d2022725fb5b1dd9",
+      "text": "Uau! Vai me dar uma Bola Isca?{NEWLINE}Obrigada! Agora, quando eu fisgar um{CLEAR}Corsola, vai ser fácil pegar.{SCROLL}Não há Bolotas perto da Cidade de{NEWLINE}Cianwood, então essas Bolas são{CLEAR}difíceis de achar. Como você me deu{CLEAR}algo tão precioso, aceite isto em{CLEAR}troca, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#13",
+      "source_sha256": "88c5f51250f7983abd60ec9e5c553a4e5b19fa21f937f032b5cd2efa0e601425",
+      "text": "Hi-hi, graças à sua Bola Isca, peguei{NEWLINE}um Corsola!{SCROLL}Olhe só esse corpinho redondo e esses{NEWLINE}olhinhos. Não é uma graça?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#14",
+      "source_sha256": "5b4b0a87b3544fc22df819042d558b7c1cb28c6f5ba75f0a461565e9b2a21360",
+      "text": "Corsola: Cooo-so!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#15",
+      "source_sha256": "d527bca2f5846fe0ae8d5819822a46c9707c0679cc391f81101612743e44eefe",
+      "text": "Megaree: Meee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#16",
+      "source_sha256": "fdb727083db4ee923bf570122f12adcc7a8399ed69fb8733e3c7cfed793d7276",
+      "text": "Em Sinnoh, dizem que Eevee só evolui{NEWLINE}para Leafeon se subir de nível perto de{CLEAR}uma Pedra de Musgo.{SCROLL}Mas aqui em Johto basta usar uma Pedra{NEWLINE}da Folha para Eevee virar Leafeon!{SCROLL}Tenho uma Pedra da Folha bem aqui. Leve{NEWLINE}e experimente no seu Eevee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#17",
+      "source_sha256": "4d682b0986f62acc185de6abb2b5b3d8a083f834bd91e4392164d36a12fb84ac",
+      "text": "As evoluções de Eevee não têm só ótimos{NEWLINE}atributos base. As Habilidades delas{CLEAR}também são excelentes!{SCROLL}A Clorofila de Leafeon, por exemplo,{NEWLINE}dobra a Velocidade dele no sol forte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#18",
+      "source_sha256": "5f675d34ebb7c1b2e53db2bc2d949e4a2becc9fc50bd5c3a286e8bd19372c364",
+      "text": "Cidade de Cianwood{NEWLINE}A cidade à beira das{CLEAR}ondas bravias",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#19",
+      "source_sha256": "1d831683298bcc7da68c527c10f87f283e7b6ad6c915f99a843fd688386e4787",
+      "text": "Cidade de Cianwood{NEWLINE}Ginásio Pokémon{CLEAR}Líder: Chuck{CLEAR}O homem dos punhos que rugem",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#20",
+      "source_sha256": "2fe445dd4019e3795401542ca58552396e267b30b9d9fc0eb0a081f776e4f2cc",
+      "text": "Farmácia de Cianwood{SCROLL}Há 500 anos no ramo. Venha se{NEWLINE}consultar conosco!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#21",
+      "source_sha256": "40f17f5d115ab8c2478a91d4f51cb976bbac054edcce71e8eb8656386ca2981e",
+      "text": "Casa do tio Cameron, o fotógrafo. Tire{NEWLINE}uma foto de lembrança!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#22",
+      "source_sha256": "2961c8196dea3cf7d5b8331939c05b0881d61ca5d9f0d398555c0d9bc930b21f",
+      "text": "Este é o caminho para a Zona de{NEWLINE}Lazer. Aprecie a paisagem com calma{CLEAR}e divirta-se!{SCROLL}A Zona de Lazer fica logo do outro lado{NEWLINE}desta caverna!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#23",
+      "source_sha256": "42c22082e5236fed11127d6086156b60add5fcf0ea0445b2e5616919b085e0f4",
+      "text": "Mil desculpas. O meu marido, o Chuck,{NEWLINE}está para sair em treinamento com os{CLEAR}alunos do Ginásio, então por enquanto o{CLEAR}Ginásio não recebe desafiantes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#24",
+      "source_sha256": "b0cb1582e74b1d6f3d915432e0c87f74f1b6d603cdb42377286194bdf96d856e",
+      "text": "Criei os meus Pokémon com os métodos{NEWLINE}que aprendi no Ginásio de Cianwood, e{CLEAR}eles ficaram muito mais fortes.{SCROLL}Quer batalhar comigo e me ajudar a ver{NEWLINE}o quanto cresci?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#25",
+      "source_sha256": "2d5bde5c79699791146e77a4de56a29dd804e051339949a8d473fb19be63aa91",
+      "text": "Este é o golpe secreto que acabei de{NEWLINE}dominar. Veja só!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#26",
+      "source_sha256": "a1f0fa9a5d5a50fa0b20f6e8f07a2840e159bd1d2faf97ab29003507cf63906f",
+      "text": "Uau, você é fera mesmo. Eu achava que{NEWLINE}já tinha melhorado bastante, mas ainda{CLEAR}não dou conta de você.{SCROLL}Mas aposto que você ainda não conhece{NEWLINE}o golpe Corpo-a-corpo, não é?{SCROLL}É a técnica secreta que descobri{NEWLINE}treinando no Ginásio de Cianwood.{SCROLL}Tem só um efeito colateral bem pequeno,{NEWLINE}mas um poder enorme. É perfeito para{CLEAR}Pokémon do tipo Lutador.{SCROLL}Se algum Pokémon seu quiser aprender, é{NEWLINE}só me dar 3 Doces Raros que eu ensino.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#27",
+      "source_sha256": "439a06d63262f5d08e0f2d09132d1fdec8d51e0137019ae8c070463ce2af001f",
+      "text": "Corpo-a-corpo tem só um efeito{NEWLINE}colateral bem pequeno, mas um poder{CLEAR}enorme. É perfeito para Pokémon do{CLEAR}tipo Lutador.{SCROLL}Se algum Pokémon seu quiser aprender, é{NEWLINE}só me dar 3 Doces Raros que eu ensino.{SCROLL}E aí, quer aprender Corpo-a-corpo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#28",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, venha me procurar{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#29",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#30",
+      "source_sha256": "e9c04c316eb7160999de7ed1d8f3c601e869184a7eda52a9c42db1fab25ae81f",
+      "text": "Você não tem Doces Raros{NEWLINE}suficientes. Volte quando juntar a{CLEAR}quantidade certa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#31",
+      "source_sha256": "b92bf8f11b5b996ef21bb8067dcabe1b4c11c2a140f2e31f3605581cd50b0b29",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Corpo-a-corpo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#32",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#33",
+      "source_sha256": "f6a688ddd56f99a1b1a1c99dd6b1910402c6c9113181011a39a412063c970850",
+      "text": "{VAR:0100:0} já sabe Corpo-a-corpo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#34",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#35",
+      "source_sha256": "d0504a6a92e2b5e387079ffdc758fea7b9010fc8a180592a9ebcaba52cb8fc80",
+      "text": "{VAR:0101:0} aprendeu Corpo-a-corpo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#36",
+      "source_sha256": "d5b5400e46bec9f8037749988e1998a4eb402fbac6c93856a179d9adacf7c626",
+      "text": "Pronto, {VAR:0100:0}{NEWLINE}aprendeu Corpo-a-corpo!{SCROLL}Como combinamos, vou ficar com 3{NEWLINE}Doces Raros.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#37",
+      "source_sha256": "7e01b42376ea6ed947c759eb6ba31291a9ed0ab07e14190e777b99808610b6bf",
+      "text": "{VAR:0101:0} quer aprender{NEWLINE}Corpo-a-corpo...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer que esqueça um golpe para{NEWLINE}aprender Corpo-a-corpo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#38",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#39",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#40",
+      "source_sha256": "7c78b7b142c93080da76a2683deae17b13ec7b8e9d4162ad76c75b219886b39d",
+      "text": "Desistir de ensinar Corpo-a-corpo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#41",
+      "source_sha256": "d52e5a236a40b0a35c287130bb8f5ae4e6dd72895c04f13ee459c40b4f13688d",
+      "text": "Eu achava que já era bom com os{NEWLINE}Pokémon do tipo Lutador, mas o{CLEAR}Chuck, Líder do Ginásio de Cianwood,{CLEAR}acabou comigo.{SCROLL}Lembro que o Mestre Ma, do Dojô{NEWLINE}Hunyuan, me disse uma vez: “Jovem,{CLEAR}antes de aprender Receber,{CLEAR}Transformar e Soltar, não superestime{CLEAR}o seu kung fu.”{SCROLL}Na época não acreditei, mas agora vejo{NEWLINE}que é verdade. Ainda me falta muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#42",
+      "source_sha256": "a805a44967d378727d39bea1bb84f0a84bf17a2b0323a2b57802b566adc8b8bd",
+      "text": "Heracross: Heee-ra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#43",
+      "source_sha256": "07f1af2bdb9a10e72623ac4c30d0f85d3950fdf74970146f42cd46f97a2bd266",
+      "text": "Dizem que a chuva de junho vem das{NEWLINE}batidas de asas de Lugia, o deus do{CLEAR}mar. Por isso, há um costume em{CLEAR}Cianwood: em junho, sai-se na chuva{CLEAR}sem guarda-chuva.{SCROLL}As pessoas daqui recebem no próprio{NEWLINE}corpo o vento e a chuva do deus do mar{CLEAR}e rezam para que o ano seguinte tenha{CLEAR}bom tempo e fartura na colheita.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#44",
+      "source_sha256": "cff8840a7a1c6b9dcf531e3f6deb6b948d7c48c27365ce88af6b292bb54fa71d",
+      "text": "Sr. Briney: Adoro navegar, então vim lá{NEWLINE}da distante região de Hoenn até aqui no{CLEAR}meu barquinho.{SCROLL}Quando me cansar de passear por aqui,{NEWLINE}navego de volta para a Cidade de{CLEAR}Petalburg, em Hoenn.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#45",
+      "source_sha256": "584c78a10cefb025b43b9538f1e868e35242505bd91892e312dad59ef196acb9",
+      "text": "Peeko: Wiii-gul!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#46",
+      "source_sha256": "a2b93e17c2b71dd76404dfccbc600dc7a9dcddfc8d811fc3371750f853861cb4",
+      "text": "Goh: Você de novo? Que estorvo. Vou{NEWLINE}pegar um Pokémon raro aqui, então não{CLEAR}me atrapalhe!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#47",
+      "source_sha256": "cd05b3c663a2cf11564c81999a0550f48c3a91128b8fe9b9a6c049b7a585bfe5",
+      "text": "Filho, você gosta de olhar o mar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#48",
+      "source_sha256": "3539adf896028a724d50cf9aef434078ec89f2ba49e0101e70e1017a3f7b910b",
+      "text": "Gosto! Gosto muito!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#49",
+      "source_sha256": "ec75c88f46631aaefab0d93ab827cad1d2ee3378dc02e6ac0a4df1e192fe5667",
+      "text": "É porque Lugia o protege que podemos{NEWLINE}ver um mar tão vasto e bonito.{SCROLL}Se um dia você virar Treinador Ás,{NEWLINE}proteja o nosso mar como Lugia,{CLEAR}está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#50",
+      "source_sha256": "62b634d1e6f771680cb76bbc70a319cfb10af8030e36941e789ebb278b9b8245",
+      "text": "Pode deixar, pai! Virando Treinador ou{NEWLINE}não, vou proteger este mar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#51",
+      "source_sha256": "b9f2c69b9aab058011ef0149370c1ea2c4f2c83d4aeb02c0b26a81b5e4cd6ee2",
+      "text": "Sempre trago o meu filho para ver o{NEWLINE}mar. Espero que isso o ajude a crescer{CLEAR}amando a natureza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#52",
+      "source_sha256": "151f4e755422b7cc6ae800a64dd536110a3e2207cfbe1b1bf7f94dd2ebf8b3a0",
+      "text": "Quando eu crescer, vou proteger o{NEWLINE}nosso mar igual a Lugia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#53",
+      "source_sha256": "78eb3157400f05458ffbd705805bed87325cde31211273f2bea33155d60548d3",
+      "text": "O Chuck, Líder do Ginásio de Cianwood,{NEWLINE}vive lutando corpo a corpo com Pokémon{CLEAR}do tipo Lutador.{SCROLL}Com um treino maluco desses, ele não{NEWLINE}pode ser um humano normal.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#54",
+      "source_sha256": "c363355824e07e43e8f3328fa88cfd540635e0285ae763cd687a2fc4b207a894",
+      "text": "Entre aqui e a Cidade de Olivine há umas{NEWLINE}ilhas, as Ilhas Redemoinho. Dizem que o{CLEAR}lendário Pokémon Lugia vive lá.{SCROLL}Alguns Treinadores de Cianwood sempre{NEWLINE}organizam o Desafio das Ilhas{CLEAR}Redemoinho para homenagear Lugia, o{CLEAR}deus do mar.{SCROLL}Se você ainda não participou, é só{NEWLINE}perguntar àquele tio de óculos{CLEAR}escuros ali.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#55",
+      "source_sha256": "062d37ddf13bed3f56c482c6a85c55e89a7b8283b6035e358a7fc784f7d0e7f5",
+      "text": "Crystal: Senpai, em vez de{NEWLINE}perseguir Suicune sem descanso,{CLEAR}acho que investigar as pegadas que{CLEAR}ele deixou aqui vai ajudar mais a{CLEAR}encontrá-lo depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#56",
+      "source_sha256": "374c3be405b30f615cc244f047d6fac0ec336e1f4b3871d551ed4b7b06525711",
+      "text": "Crystal: Olhe ali, senpai, é Suicune! Vi{NEWLINE}quando ele veio correndo pela{CLEAR}superfície do mar e, vupt, chegou aqui.{SCROLL}Crystal: Logo depois de Suicune, o{NEWLINE}Eusine também apareceu. Parece que{CLEAR}ele o perseguiu até aqui e vai{CLEAR}tentar capturá-lo.{SCROLL}Será que ele consegue...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#57",
+      "source_sha256": "e063c38a3f0970259d8b5ea0c51275b859afd7a3bba423c7dd0f81072dcea7d4",
+      "text": "Eusine: Ah, {VAR:0103:0}! Também sentiu a{NEWLINE}presença de Suicune e veio até aqui?{SCROLL}Mas achei o rastro dele antes, então me{NEWLINE}deixe tentar a captura primeiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#58",
+      "source_sha256": "fa6dadebc3db707befddaf04c5f3e4920d5495877af2829039c6a419f48c4e3c",
+      "text": "Eusine: Suicune! Tê-lo encontrado{NEWLINE}na minha viagem prova que o destino{CLEAR}nos une.{SCROLL}Seguir até aqui os seus passos{NEWLINE}velozes como o vento prova a minha{CLEAR}força como Treinador.{SCROLL}Com o destino e a força provados,{NEWLINE}desejo enfrentá-lo de frente,{SCROLL}para que você me reconheça por{NEWLINE}completo como digno de ser o parceiro{CLEAR}que luta ao seu lado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#59",
+      "source_sha256": "e458857a73663fef0f336f402c20a7a2f05bbb9036996ae0ef1d5baeb2adbaad",
+      "text": "Suicune: Suiii-cun!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#60",
+      "source_sha256": "b9d826241b1ffe938584420fdfdb94334bf9c3baa22b0ca623bde476b4251ea5",
+      "text": "Eusine: Saia, Gengar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#61",
+      "source_sha256": "eceb865d444347d61a547d8057557c684b3758cadd05729419100635e286690a",
+      "text": "Gengar: Geee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#62",
+      "source_sha256": "691b99d9f1324fc6b4b1a86d957a8a3946525d47f675c0d3446fb750bda2e3f3",
+      "text": "Eusine: Gengar, Bola Sombria!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#63",
+      "source_sha256": "cc875839b1c4021c67983d0a3843c106cbeb99f9266609ca6e4a5229ca951d6b",
+      "text": "Gengar: Geee...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#64",
+      "source_sha256": "af501a2e8fd5156583e9b9d8034120d4da7ebbe5b5ed3168112690e6e2ff7506",
+      "text": "Eusine: Nada mal, Suicune. Mas eu já{NEWLINE}esperava que você aguentasse o{CLEAR}ataque do Gengar. Agora é a sua{CLEAR}vez, Electrode!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#65",
+      "source_sha256": "749e633f8dbb0f63aa186d20a8751a76bcbda92f4ab50333bb00bb40edeb2aa2",
+      "text": "Electrode: Eleee-tro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#66",
+      "source_sha256": "2707239cf36e69bfc9f7354654252283c35d742e8047f39ee0a81399f766c6ed",
+      "text": "Eusine: Electrode, Onda de Trovão!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#67",
+      "source_sha256": "15e09d61a298172828e89d2967192a2088015943b9eb889bf229f129aa5e1ecf",
+      "text": "Electrode: Elee...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#68",
+      "source_sha256": "386912f55cb1f4df8f0de474ae7f6199c87def63856deb668c1704b1d52420f9",
+      "text": "Eusine: Obrigado, Electrode!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#69",
+      "source_sha256": "65db02aef6d3c85bcae7ee7456275ba52820802705bf305f1cc4bde9542c1dbe",
+      "text": "Eusine: Alakazam, eu escolho você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#70",
+      "source_sha256": "693a4c441b1c6fe13bbbcc22ac3eb9fff0e1a962194f0b094b0a1356bc564d8d",
+      "text": "Alakazam: Alaa-ka!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#71",
+      "source_sha256": "79601e0761e976abe0ee8fedc3bdee1894c8309bd87eb507263b8de5769442ba",
+      "text": "Suicune: Suiii...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#72",
+      "source_sha256": "b14312793113dae8aa009f7ca05177bb5aaa5b47e11c5c4e1d88ba55e41be70b",
+      "text": "Eusine: Oh? Quer dormir para recuperar{NEWLINE}as forças? É a hora perfeita para{CLEAR}atacar. Vai, Alakazam!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#73",
+      "source_sha256": "f9457276016b78d929f5553edc9f21b96c9dec49905cb0de328fed2a41059e18",
+      "text": "Eusine: Alakazam!!!{SCROLL}Eusine: Como pode? Suicune{NEWLINE}estava dormindo...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#74",
+      "source_sha256": "1826d372188926558349ca98e1f7d06ff31617fd1250dfe2b89f4fc8fe07259d",
+      "text": "Eusine: Entendi. Suicune, você atacou{NEWLINE}com Falar Dormindo.{SCROLL}Eusine: Magnífico! Usei os meus três{NEWLINE}Pokémon mais fortes e não consegui uma{CLEAR}única chance de capturá-lo.{SCROLL}É mesmo o Pokémon que procurei por{NEWLINE}tanto tempo. Gosto de você cada{CLEAR}vez mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#75",
+      "source_sha256": "347201103e4b40d72d53dcd321058a6fc42885c747d2e7f60fd735408b4da608",
+      "text": "Crystal: Suicune é incrível. Reage tão{NEWLINE}bem mesmo sem as ordens de um{CLEAR}Treinador... Até eu fiquei com vontade{CLEAR}de tentar capturá-lo...{SCROLL}Crystal: Mas ele acabou de sair de uma{NEWLINE}batalha. Tentar agora seria me{CLEAR}aproveitar da fraqueza dele. Vou{CLEAR}esperar a próxima chance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#76",
+      "source_sha256": "8bb7bde3ad0f7598460410e4fff805786cd43ffaa7a0199ed19308ffab82394c",
+      "text": "Goh: Ouvi barulho de batalha por aqui...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#77",
+      "source_sha256": "d866538c18f21d39a77453af9f9b46a07aa1603375f46a7adc650713ae8b0e0e",
+      "text": "Goh: Opa, opa, opa, opa! Esse não é o{NEWLINE}lendário Pokémon Suicune? Não é o Mew{CLEAR}que procuro, mas também vale a pena{CLEAR}capturar você.{SCROLL}Goh: Poké Bola, vai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#78",
+      "source_sha256": "01c2347ba336cc1fb1e617e505672547ea155bbf1879f9380c61730116062684",
+      "text": "Eusine: Espere!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#79",
+      "source_sha256": "f65db75720506b5904169eb9ad5212677fa6e66454fea2bba1181bab46363263",
+      "text": "Goh: Ei, o que é isso? Não fique na{NEWLINE}frente do meu arremesso. Saia daí.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#80",
+      "source_sha256": "1621359d3d4c9e4e407a6129f2a644e476e4bee128a68eb9517b4e452075ce55",
+      "text": "Eusine: Acabei de lutar com Suicune,{NEWLINE}e ele ainda está meio cansado. Jogar{CLEAR}uma Bola agora não é se aproveitar{CLEAR}da situação?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#81",
+      "source_sha256": "03c98650a893aa716c1a106d8fe92af904709c801873435b18eab8716006cb22",
+      "text": "Goh: Se você lutou e não conseguiu{NEWLINE}capturar, é porque é incompetente.{CLEAR}Agora veja como eu o capturo com uma{CLEAR}Bola só.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#82",
+      "source_sha256": "ce771b9a337e4019cffed3d9d674003bd606fbde22d33ad5fe7408eab581d519",
+      "text": "Eusine: Suicune é um Pokémon lendário.{NEWLINE}Dizem que, ao voltar ao mundo, ele{CLEAR}procura um parceiro para lutar ao seu{CLEAR}lado e, com Ho-Oh, vencer o mal.{SCROLL}Por isso, antes de capturá-lo, é{NEWLINE}preciso ter a aprovação dele e unir os{CLEAR}dois corações.{SCROLL}Jogar uma Bola enquanto ele está{NEWLINE}cansado é falta de respeito com um{CLEAR}Pokémon lendário.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#83",
+      "source_sha256": "bb0a53bca042ee9fbb5a82f930ecbc41b3a7adafb338f5fcccb603d7794f65c9",
+      "text": "Goh: É só um Pokémon. Se couber na{NEWLINE}minha Bola, a captura é justa e válida.{SCROLL}Isso tudo que você disse não passa de{NEWLINE}drama chato para se achar especial.{CLEAR}Agora, saia da frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#84",
+      "source_sha256": "7ef5290392aa7fa9c22f9021a99b574aecbc1b2c84dad100719f6c5ec5f40079",
+      "text": "Crystal: Respeitar os Pokémon é o{NEWLINE}mínimo para um Treinador. Então,{CLEAR}por favor, respeite a cerimônia que{CLEAR}é capturar Suicune e espere a{CLEAR}próxima chance.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#85",
+      "source_sha256": "0a11a1b01ea4be8c196d3bbf9c68838761d24eb854170be5185dbea7554b5ea2",
+      "text": "Goh: Vocês são mesmo intrometidos.{NEWLINE}Aposto que é porque não conseguem{CLEAR}pegar Suicune e não querem que eu{CLEAR}pegue, não é?{SCROLL}Humpf, que Treinadores mesquinhos.{NEWLINE}Saiam da minha frente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#86",
+      "source_sha256": "a74a84bc11e255fedc58e0c9ec9ab67a426e6f18947e890842ce0bffc5bc8b08",
+      "text": "Crystal: Ah! Por que está empurrando{NEWLINE}os outros?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#87",
+      "source_sha256": "8e0a12a8dc4df3af0f680c679e08c3d9a30f3d032172edcb07bef19582cb58a4",
+      "text": "Goh: Você não para de resmungar. Já{NEWLINE}não aguento mais.{SCROLL}Agora vou capturar Suicune. Se vocês{NEWLINE}ousarem me atrapalhar de novo, não vai{CLEAR}ficar só no empurrão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#88",
+      "source_sha256": "89751e85f9c57adfdb90341f2019dc290f0ff9efa6b44b12c1c6784fa8240734",
+      "text": "Quer impedir o Goh?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#89",
+      "source_sha256": "fbe325c1f0c138a9da2d1038b4599e472d50e54ef533106a8dc85bab7cc1ff0b",
+      "text": "{VAR:0103:0}: Já chega!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#90",
+      "source_sha256": "a84eb955a08586e41ef699a436fe8c69f61bca9cca674bbaad448dcd6730cbcd",
+      "text": "Goh: Humpf, faz tempo que vi você aí do{NEWLINE}lado, criatura irritante. Veio estragar{CLEAR}os meus planos de novo, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#91",
+      "source_sha256": "f24c1fb85165d1d126953e67778dfc3e2af44507a805887b54681fe86d39f1b1",
+      "text": "{VAR:0103:0}: Só quero que você tenha o{NEWLINE}mínimo de respeito ao capturar Suicune.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#92",
+      "source_sha256": "d0a83a8cb52baea39ad9d1d0a8b55c73ca50a021bd61f552fc6adcb7a9e17a06",
+      "text": "Goh: Toda vez que estraga a captura{NEWLINE}dos outros, você arranja uma{CLEAR}desculpa toda nobre. Não suporto{CLEAR}gente falsa assim.{SCROLL}Hoje vou dar uma bela surra em você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#93",
+      "source_sha256": "fff62587619d15d6891fe61db9000dcd57355fb372b60255f16e12dabe9e8c1d",
+      "text": "Goh: He-he, e daí que você me venceu? É{NEWLINE}só eu jogar uma bola curva agora...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#94",
+      "source_sha256": "35302aac5be2ef4e26c7aaef0410bf623c89d54bd92103ef6876006f44420ecf",
+      "text": "Goh: Ei! Suicune!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#95",
+      "source_sha256": "5a0392cf657ac5a52baabf231650d754715bfee11a91942ebbfdcfacf947a21b",
+      "text": "{VAR:0103:0}: Suicune foi embora sem nem{NEWLINE}olhar para você. Pelo visto, não aceita{CLEAR}quem se acha digno de ser o dono dele.{CLEAR}Então desista.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#96",
+      "source_sha256": "1ac6ff100fb6097eed2208c0ed1a90912258505c0edcd20d360f07ddf5648b7c",
+      "text": "Goh: Nunca precisei da aprovação de{NEWLINE}ninguém para capturar Pokémon. É só{CLEAR}jogar a Bola.{SCROLL}Da próxima vez que eu encontrar{NEWLINE}Suicune, ele vai estar na minha Bola.{CLEAR}Esperem só!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#97",
+      "source_sha256": "e52c765d9afd401d193129260324b643e0c59d2e040729fee8b66e1a779e2b1c",
+      "text": "Eusine: {VAR:0103:0}, eu não imaginava que{NEWLINE}alguém tão descarado também quisesse{CLEAR}capturar Suicune.{SCROLL}Não posso baixar a guarda nem um pouco.{NEWLINE}Preciso achar agora mesmo o próximo{CLEAR}destino de Suicune.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#98",
+      "source_sha256": "14cb4d5df9242e27c96eb0e17e5f35f96acf98ae4c7272d54aadd5cf50c9a5c0",
+      "text": "Eusine: Senhorita Crystal, obrigado{NEWLINE}por ter defendido Suicune agora há{CLEAR}pouco. Se o destino quiser, nos{CLEAR}veremos de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#99",
+      "source_sha256": "9c10e832435e21a0f1411a158b770d5bcbd3c270cb83327c05284ba281dd2b1b",
+      "text": "Crystal: O Eusine é mesmo obstinado{NEWLINE}por Suicune...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#100",
+      "source_sha256": "9f8afba5565d375e0dd342ca44038567b1d923402446cca884f57c1a7c51a1b5",
+      "text": "Crystal: Se você não parar, vou usar os{NEWLINE}meus Pokémon para impedir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#101",
+      "source_sha256": "9b2f2846f15cd4248d48c79b387a17397307a6a7332ac25f025f0f47d4b05c11",
+      "text": "Goh: Com esse Meganium caindo aos{NEWLINE}pedaços? He-he, tente a sorte!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#102",
+      "source_sha256": "7e0f76dd7c53b91fe4cd901c219f9312a073bdab49f176a6aa59f2171557dcfb",
+      "text": "Crystal: Suicune foi embora sem nem{NEWLINE}olhar para você. Pelo visto, não aceita{CLEAR}quem se acha digno de ser o dono dele.{CLEAR}Então desista.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#103",
+      "source_sha256": "af048e512ff61004cb8ace5f7699010c6b8182d541f589003f9652c1930750c7",
+      "text": "Eusine: Senhorita Crystal, eu não{NEWLINE}imaginava que alguém tão descarado{CLEAR}também quisesse capturar Suicune.{SCROLL}Não posso baixar a guarda nem um pouco.{NEWLINE}Preciso achar agora mesmo o próximo{CLEAR}destino de Suicune. Se o destino quiser,{CLEAR}nos veremos de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#104",
+      "source_sha256": "ca3dabd47b0acbc82792b877ec79ea55f618ee25bc492d4fde9d590a02529310",
+      "text": "Eusine: Muito bem. Suicune já não se{NEWLINE}move com a mesma agilidade de antes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#105",
+      "source_sha256": "93baaf30aac8384404df0018b1c8974770bfaaa65d349a8c13e7763816d54854",
+      "text": "Eusine: Este é o meu último trunfo. E{NEWLINE}agora, Suicune, o que você vai fazer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0564#106",
+      "source_sha256": "d527bca2f5846fe0ae8d5819822a46c9707c0679cc391f81101612743e44eefe",
+      "text": "Megaree: Meee-ga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

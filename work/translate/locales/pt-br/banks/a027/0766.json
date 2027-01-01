@@ -1,0 +1,1809 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 766,
+  "source_bank_sha256": "e512453c617f7663ab0df64a84d11b2992f437f908953cfd802a3c2d66ec043c",
+  "strings": [
+    {
+      "ref": "a027/0766#0",
+      "source_sha256": "9232e130ea252ddf61ddd5f0c57d066396401606bc6f6c60920b5c65d6fbf449",
+      "text": "Conectar à Conexão Nintendo Wi-Fi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#1",
+      "source_sha256": "2bb24294a985844dba4b00c29a10cbdaa1a30c90e1e3c6778f3e5391836e1bdd",
+      "text": "Conectando à Conexão Nintendo Wi-Fi...{NEWLINE}Aguarde um pouco...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#2",
+      "source_sha256": "95b5cecdc15d949e1bb2328f4f82fb69d7d2895497f25e3343b5a695abdabaf5",
+      "text": "{VAR:0103:0} procura alguém para batalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#3",
+      "source_sha256": "a2b8b4aab217e75a667a3b7de775252beeebb88f77b286fdd8b6055126f96765",
+      "text": "{VAR:0103:0} procura alguém para trocar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#4",
+      "source_sha256": "e85dc7898374e9ac64bbf0c3346404ad6a8bd78d4142ca16d6b2d99c4085ad8e",
+      "text": "{VAR:0103:0} procura alguém para cozinhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#5",
+      "source_sha256": "6e180568a4b017483a86e8c90ceebbdf4c1f1b39b73de8be40c947e8eabba198",
+      "text": "{VAR:0103:0} procura participantes para a{NEWLINE}Fronteira de Batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#6",
+      "source_sha256": "36f1fa4e4f364b594567c67290a9f9d453d17e50667e6f057d5f419dd308b8e0",
+      "text": "{VAR:0103:0} procura participantes{NEWLINE}para {VAR:0300:1}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#7",
+      "source_sha256": "b17a9b5f97c301381bebf4db9845240145577aa4bb4972dc864b9ba2462fed28",
+      "text": "{VAR:0103:0} está em espera.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#8",
+      "source_sha256": "995a8844f0e75e32ff3c67712a21f6924ac527351a40aa6bb2361c8f48e1b833",
+      "text": "O que você quer buscar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#9",
+      "source_sha256": "789fc41297a308a6a206c5921b4a682f18770c41c92405c8140d3f1318e917af",
+      "text": "Buscando participantes...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#10",
+      "source_sha256": "22a0e6a14c2e4b76c2a632810bb1d1f51267f6279ad6e2a23a1944e25ade03a0",
+      "text": "Suspender o convite?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#11",
+      "source_sha256": "a19ad59f0b0b41e2e3142abac34400b94ce9bef2792e6600d342c11fcf5e9a59",
+      "text": "{VAR:0103:0} quer participar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#12",
+      "source_sha256": "c10f831bd05a81bd2ea7a9857dd9be7fdf0b17a3e979e8174ed00bfb85077349",
+      "text": "Quer sair da Nintendo WFC?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#13",
+      "source_sha256": "ecae4e92fe6703656b10181efcecb995f1d29ef0835cc1e315260ac9c227e0bd",
+      "text": "Salvando... Não desligue o console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#14",
+      "source_sha256": "bbd48859099eb4c8ba4241a95f6a40c3ed113337b416c4a488c1879438bfa64d",
+      "text": "{VAR:0103:0} convida você para um chat{NEWLINE}de voz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#15",
+      "source_sha256": "1490b0c7d5bdfb970b9ca3ec10a0521d92086c6b7f28d6e27d4a21077160a862",
+      "text": "Parece que {VAR:0103:0} não pode agora...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#16",
+      "source_sha256": "5b6c24cc5fce5bc3c1fa9aeb908f9d6aec7f591698b55d6237b542635daa69a4",
+      "text": "Não foi possível conectar com {VAR:0103:0}.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#17",
+      "source_sha256": "0e6f3b806000c03fe48eae37e3653f926a41926e037f7244c2d573ff5ced772f",
+      "text": "Enviando um pedido a {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#18",
+      "source_sha256": "922556b0e168a9d10cc7b5d5cb538335ad3fb313bd3c84f9293a1a2dc8cfbb4d",
+      "text": "{VAR:0103:0} não respondeu...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#19",
+      "source_sha256": "c952201357ded5f5d16a02ce95eb462e5d2788c29c9124f6fb85cd9e078b9dac",
+      "text": "{VAR:0103:0} encerrou o chat de voz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#20",
+      "source_sha256": "fb816dace2a58ed1b107955e04ee3a5b26ddafedad7d76125c11fb5341c42173",
+      "text": "Quer encerrar este chat de voz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#21",
+      "source_sha256": "82d39e8ef617fd48f157a8cd155860e8c8c941355c6844a31310c7b028c62391",
+      "text": "Conexão Nintendo Wi-Fi",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#22",
+      "source_sha256": "6e021049a4160d8941bc827c7f97e4046481129b2e5718303e5a44350a229b27",
+      "text": "AMIGOS ON-LINE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#23",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#24",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#25",
+      "source_sha256": "0a4f99198e33a0a52ae3a6cc279188a30e5cc745a304802ea817ce9062e681f4",
+      "text": "BATALHA NV. 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#26",
+      "source_sha256": "6a35984f584649bc15b60f0b97f1e73bdccb6916409100b544d4851b09b1f9af",
+      "text": "BATALHA NV. 100",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#27",
+      "source_sha256": "fed44cbd3d7c1fa17acd40bde2a40fdac38d2d5ef97b8fa3aceff69e2ee10549",
+      "text": "EM BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#28",
+      "source_sha256": "c9c3d2d1754925a47da20aeb98b43d7337377a4488b154953e6de03b82d7a63d",
+      "text": "TROCAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#29",
+      "source_sha256": "f0cb31b5d56122c79581a61635e655376722e79378136c7d09b438190dcf71ef",
+      "text": "TROCANDO...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#30",
+      "source_sha256": "d894d4292f1230538fa28426610fd3ff48c842f53faf7702fe618ed2f15209c9",
+      "text": "COZINHAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#31",
+      "source_sha256": "ceb68b35cd0b1efd15fe95a7230dda7c6d3909fa947de8f235e999145df09c91",
+      "text": "COZINHANDO...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#32",
+      "source_sha256": "4ab1e1668ab1aeb95c8b9f0f7f1dc72c6bd2aa09cb53cff60fd01bc1807c862c",
+      "text": "FRONTEIRA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#33",
+      "source_sha256": "9a63ab9fa337276f2bcf4641ee1c3b54db0974428810ae7228c7fbb379c31aa2",
+      "text": "EM DESAFIO...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#34",
+      "source_sha256": "70c641ecf86ddb68cd00ff6d01df856fc341794a4cb232dc33438bacc64ea96f",
+      "text": "JOGOS DA PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#35",
+      "source_sha256": "38d30b1f185f414ab3a9af87852e31de6979ce915a8145ef4b49b6645890c231",
+      "text": "JOGANDO...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#36",
+      "source_sha256": "b03bba3614f0aed201e77eb9fe5af1a99b3e6c4f732ad59df884ade1c15968c8",
+      "text": "CHAT DE VOZ",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#37",
+      "source_sha256": "de416f887ec175d9a4ec86ff716b46c0e5c3ae742909b33b7c08251ad7cebc51",
+      "text": "BUSCAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#38",
+      "source_sha256": "5d9d4a065456365b3de2025ac2d9fb7f5d066baa4964f5be6c4cf0650cf11dc2",
+      "text": "DESCONECTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#39",
+      "source_sha256": "436a02934223ecdc2aa179ea3f7b7d082034928c0c1516627fbb33dc66131c88",
+      "text": "INSCREVER-SE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#40",
+      "source_sha256": "d0557b30cd3e1d73269859d17d2f4f8ef45d1f1a8300c9b1407e876e78c0eeed",
+      "text": "RECORDES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#41",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#42",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#43",
+      "source_sha256": "d5fa6f985127afa36dbb6c4794173dddffc8761704e7c7f8faf1e906a45645bc",
+      "text": "GRUPO DE {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#44",
+      "source_sha256": "c841f4dddd75917198915ca361ac3ec00c934ff20ff5c11a6f0bc469b9864c70",
+      "text": "REGISTRO DE BATALHAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#45",
+      "source_sha256": "fc5d6ad29a3a68c900315756ea746e66c11400021ddce2afec39543b8e5c2ec8",
+      "text": "V: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#46",
+      "source_sha256": "63c67424d0fc6a0ac893b13bd1a60ed27dd56c05bbec8a2bb6e3d9cdd122a3d1",
+      "text": "D: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#47",
+      "source_sha256": "0acdf1271034a4e391a83b50dabc83c4f35578db498d6d3877970d4fa9a4a304",
+      "text": "TROCAS DE Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#48",
+      "source_sha256": "a718f811827038ce7aab64f4e5d1b779d0e16332cb718f394463fcb1c1063601",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#49",
+      "source_sha256": "6676e284ba55bbfb1722e12a5bc707e5592e15ac0d3a25b65817f03b54747cbc",
+      "text": "VEZES NA COZINHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#50",
+      "source_sha256": "a718f811827038ce7aab64f4e5d1b779d0e16332cb718f394463fcb1c1063601",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#51",
+      "source_sha256": "3c2b6164efe74451cc1373fd176af7f93d1a0fb3b8058e33687c5feebab0cfd7",
+      "text": "ÚLTIMA PARTIDA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#52",
+      "source_sha256": "2cb0023f5478a2dd4e43e2942a77e64953c9ca240c9465f5fa1c6779307bb5cb",
+      "text": "TORRE DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#53",
+      "source_sha256": "360fb375f8bfbbe995d25ddf5c2e93f1e5c39342e85b8afe8a384a6fc8c2c8c9",
+      "text": "FÁBRICA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#54",
+      "source_sha256": "587cac2bfb250b4cc60dcaf8e9aa3ff09cb356ff9ce3857799cb618f81314999",
+      "text": "CASTELO DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#55",
+      "source_sha256": "ba0898df12ff02a09be935b3cc57bb7abb389a1d09cc698eaa01710aaecdb300",
+      "text": "PALCO DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#56",
+      "source_sha256": "8fb8f5874018742dcc32babe6000c8cf118c281bd4296e42df51a4c43820db1f",
+      "text": "ROLETA DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#57",
+      "source_sha256": "f664edd9036b794e12914afdc60c717e2f3952dd4cd65cf8a498d8f52d77c9ab",
+      "text": "ANTES",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#58",
+      "source_sha256": "43584f37c1f4932ff09f95daf231e5d3caa45e6e05dfa751f6b0b33a01c830c5",
+      "text": "ATUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#59",
+      "source_sha256": "8672864e9041713891eb1fdddfa13fc6450905ece015347bc68e45e2904634f0",
+      "text": "RECORDE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#60",
+      "source_sha256": "693663cf3b1d23da68596b702e465f7025f4d59bee9518fe1a89ce38495cad86",
+      "text": "NÍVEL 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#61",
+      "source_sha256": "252c0481002cfd1a4cfee97078b526517985659fb11d048866bc3fe6813ed670",
+      "text": "NÍVEL LIVRE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#62",
+      "source_sha256": "bc88c720a77d6a6df43bf0182d9b9f8cb87cf5f811776f2bffee841975b7ec3d",
+      "text": "ALUGUEL/TROCA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#63",
+      "source_sha256": "63649c643ad4879157e8845a6ed1cb3b53ea1f183d8572fc6f0063d89800e3b4",
+      "text": "PONTOS DE CASTELO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#64",
+      "source_sha256": "623e827804e513d51a73ab7a6a61cc87ef9555fe559ac0bb1b02360ac62bbd05",
+      "text": "{VAR:0100:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#65",
+      "source_sha256": "2eea7431eb192ec45b81e6c50f6b533a7c870b3d85333dd1437238dd1b7b97e5",
+      "text": "SEQUÊNCIA: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#66",
+      "source_sha256": "8b7244bd195a3239b04727a75b6ad0c0329a3cfb190fb8c6aae1df41229da92b",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#67",
+      "source_sha256": "bcc191008c0be65df083cf9955a03d860cb6d69b61564336d7144c5c8c163ad3",
+      "text": "{VAR:0135:0} CP",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#68",
+      "source_sha256": "2eea7431eb192ec45b81e6c50f6b533a7c870b3d85333dd1437238dd1b7b97e5",
+      "text": "SEQUÊNCIA: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#69",
+      "source_sha256": "0211be72cdb607fddda2ba808e14cbe278b45953bd714c2620231fd76a92d728",
+      "text": "JOGOS VENCIDOS: {VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#70",
+      "source_sha256": "edf518b310c4675b682be5fdd19208b55ac4db2401fe775df5d611d9cf1dfee3",
+      "text": "JOGOS DA PRAÇA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#71",
+      "source_sha256": "7256881bb0ae39e4cbe362d00ce614d50e32243d3bb0de13a95238dd9ddd6cee",
+      "text": "{VAR:0300:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#72",
+      "source_sha256": "8b7244bd195a3239b04727a75b6ad0c0329a3cfb190fb8c6aae1df41229da92b",
+      "text": "{VAR:0135:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#73",
+      "source_sha256": "3fd47edce45b3603d4192f61dbf3e51162589b0951042a18d244132ac92e7bb7",
+      "text": "FECHAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#74",
+      "source_sha256": "8be779c51e84a56ac2675b0701cb25aa492ec92bb675e79737e19f1af63efedb",
+      "text": "{VAR:0135:0}/{VAR:0133:1}/{VAR:0133:2}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#75",
+      "source_sha256": "2e1db7f601919a61cd305e95c48b22e70cc07a5d846d6bb2fd1e3ef8ca2e3f0b",
+      "text": "HISTÓRICO COM {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#76",
+      "source_sha256": "789afab42b5b269239a6904494e12b4239201fdde345f48a3299a25aabe1e887",
+      "text": "{VAR:0103:0} quer se juntar a você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#77",
+      "source_sha256": "eb0a94df55102cad4ea56ee166acdd426782bb782cb6268c5a0db8671a10186c",
+      "text": "Quer batalhar de novo contra {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#78",
+      "source_sha256": "0ade07879ffdd18bc00334dae4f8075ddaffdf181ad6f346b0d8006d198503d8",
+      "text": "Quer trocar de novo com {VAR:0103:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#79",
+      "source_sha256": "77d6d77e69f112999ca59131021a4af0ca7314b205440574f588a7f5e9fb0d83",
+      "text": "Aguardando...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#80",
+      "source_sha256": "624fadf855c8dbe8d9c10f851305996873ef2a708d0bbc561fc453902ffa9f0b",
+      "text": "DESCONECTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#81",
+      "source_sha256": "3f4a19bbe5909e81e5f6f9bec707cf2d4a5bc7a4a99a766244b1dc4cb19c57b3",
+      "text": "{VAR:0103:0} está em batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#82",
+      "source_sha256": "8ce9b61333fdeb272e69abd30a710d269bbcba32d4ff9149cbfd143049c3fd9e",
+      "text": "{VAR:0103:0} está trocando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#83",
+      "source_sha256": "561717dbdc253f33a3f4c7283e4ce9f3e9ec80ec2d3679abc7df8c687f4797b8",
+      "text": "{VAR:0103:0} está cozinhando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#84",
+      "source_sha256": "ae9edd9faa17c4b11e0fc97d9d088b3acc378f68b19e51fe45fa85be9340d1d6",
+      "text": "{VAR:0103:0} está num desafio da Fronteira{NEWLINE}de Batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#85",
+      "source_sha256": "ca3a6f03ea67bd08a015a83a8b45ab1673868aa26a131bcff193be1a396eaca7",
+      "text": "{VAR:0103:0} está num Jogo da Praça.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#86",
+      "source_sha256": "347bedfdc38857bfa2376b25781b7f06c6db8ebc809a444a81ba44e9a9e1b134",
+      "text": "{VAR:0103:0} está no chat de voz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#87",
+      "source_sha256": "4af2cb655008f4366e723e239af40442440b104f475a4b0286e377a278cc65ae",
+      "text": "Desligar o console e mudar as{NEWLINE}configurações de Wi-Fi?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#88",
+      "source_sha256": "0b9f0281cd1a6fccc4104725704d3e986b0e450f137a2a982487f966cbc346b1",
+      "text": "Reconectar à Nintendo WFC?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#89",
+      "source_sha256": "97160b69434f2e531d799281b14ee8574fbc9170c72e33c97d2c830eab4dbadf",
+      "text": "Você precisa de pelo menos dois Pokémon{NEWLINE}para trocar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#90",
+      "source_sha256": "a88598ad72368ef0ced9cf92176bd33b78151304ee87e7ce2ee4e129fdba80d0",
+      "text": "O chat de voz foi ATIVADO.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#91",
+      "source_sha256": "322bc8dccef61aabda05e9a4d5d035cf77fe91c494e7668806b38f134921cd9a",
+      "text": "O chat de voz foi DESATIVADO.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#92",
+      "source_sha256": "3fe3a9d5ff5031b4a1a9f594cb565c8f7ef7186527690676d3e3ef2f40304c71",
+      "text": "???",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#93",
+      "source_sha256": "fb4f546ee1b5f1e770451ca7212df4c88a3c265450dbb04312398e05ba5af277",
+      "text": "BATALHA INDIVIDUAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#94",
+      "source_sha256": "c0333cdf51e2a3de62864ca4614ddddb38b967d4404f34eeb3fc5e64e0e1bef7",
+      "text": "BATALHA EM DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#95",
+      "source_sha256": "7cb1b00363e67e3a03069e8d527235a6bc6bdabfb752ed43e1c1e4e68131b35c",
+      "text": "INDIVIDUAL LIVRE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#96",
+      "source_sha256": "df55e5ae016bad335fddbf53cf05a836fd1a87f9acce2a36b70da0666adb08b7",
+      "text": "INDIVIDUAL NV. 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#97",
+      "source_sha256": "10c59285ee3004b2aefe50e85551a86836805388c0b138bbd010934b5ccc5bfc",
+      "text": "INDIVIDUAL NV. 100",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#98",
+      "source_sha256": "b7964b21b99e04d948f0d7efa0a6fcffff20f87aad3ce7116afe0eabd1030d88",
+      "text": "DUPLA LIVRE",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#99",
+      "source_sha256": "0b8c33764873d5a16a6496d76b8229fc227d44edfba7798c747c4ee7d547826f",
+      "text": "DUPLA NV. 50",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#100",
+      "source_sha256": "6828e7984fa9543c92cde73bf8212365310f80b941310a35dc78fce64271ede0",
+      "text": "DUPLA NV. 100",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#101",
+      "source_sha256": "b9bf9b3d1cc1ad711d3e1217fc602e3750e181c8d240e90b58d25f569477b232",
+      "text": "A outra pessoa encerrou a batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#102",
+      "source_sha256": "edb7b7465abdf8b7ff9c1456e3c29f0953e4674f982ccaa42c86d737e841d87f",
+      "text": "Comunicando. Aguarde...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#103",
+      "source_sha256": "8b1fe45a4c12087426e3185d8aee4a684c3b6828735741e1a030185b714dffde",
+      "text": "Não dá para fazer uma Batalha em Dupla{NEWLINE}com um só Pokémon...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#104",
+      "source_sha256": "6a8480d3a7c563ebc460d6f1586220ec84e8e5cf5a9dc46ee704fbb6340d9de3",
+      "text": "Você não tem frutas...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#105",
+      "source_sha256": "49e94f58014b35d69da0e6c18dc66dd0f8d44b9b65a5ddf77caf64ea5d08f427",
+      "text": "A sua Caixa de Poffins está cheia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#106",
+      "source_sha256": "420692983fbda20e984ff98a661b13233f86541da5e27f1b722cf154b73ace98",
+      "text": "Sem uma Caixa de Poffins, não dá para{NEWLINE}cozinhar frutas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#107",
+      "source_sha256": "a5124bf32b71bf16e91026bebe3a5ee72aeccf57fb34edc1f58faf05012e28d2",
+      "text": "Quando o grupo estiver pronto:{NEWLINE}Botão A: Avançar{CLEAR}Botão B: Cancelar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#108",
+      "source_sha256": "414c94bc6ca0e547c9234d69c3a07b3c2b0c4edd547197f13e995f15064d10a7",
+      "text": "Alguém quer participar. Aceitar esta{NEWLINE}pessoa no grupo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#109",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#110",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#111",
+      "source_sha256": "44557b9f5fe3f0953783b80f97cfcaa76ca4dd45e80025801c0c958981c4bc4d",
+      "text": "Pode ser com estes membros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#112",
+      "source_sha256": "b5141d3d19e9a04855acdb2dd5218b0924254b73d3cb663557ed0f9f73403750",
+      "text": "SIM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#113",
+      "source_sha256": "0c70665b6eb65f1aebf3b59f684ce52ed3473b2443ed4b4e0b815e2e9d66b8c2",
+      "text": "NÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#114",
+      "source_sha256": "7438d2b3698ac5d00e9d67196f9de6ac17ee4160448a0ab57cb8bd0c6cea7946",
+      "text": "Aguardando a resposta de {VAR:0103:0}...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#115",
+      "source_sha256": "59d1e90bd4f535ab8105cec134a7ba94f672ddc259923da5370cd9e8836a1b98",
+      "text": "{VAR:0103:0} aceitou o seu pedido{NEWLINE}de inscrição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#116",
+      "source_sha256": "c1b97f43d411aec87d41a7555413f69ef28da138ab78d549f8157d0acf549016",
+      "text": "{VAR:0103:0} recusou o seu pedido...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#117",
+      "source_sha256": "2260e3e16a0c7f590e351a59a8d88387e1c1ffa3e80083562615a69cade837e6",
+      "text": "Os outros membros estão esperando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#118",
+      "source_sha256": "8f0d8e9dfa2003ba4d892caf2a15ea9b5a53c3175cb1cf2410e14015e66855d6",
+      "text": "A conexão de um membro falhou.{SCROLL}Inscreva-se de novo, desde o começo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#119",
+      "source_sha256": "ca55f96be017b0c34c23e8727bb92516ba6fa736309acb735f492c3ac53f4c21",
+      "text": "Não há membros suficientes.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#120",
+      "source_sha256": "51d9654ec97aeebdf1c0cb42fa0573775da43e1325f70844fda5c66776a6467b",
+      "text": "Parar de procurar membros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#121",
+      "source_sha256": "b0bd0fbc8cb98a9124825927b51708dea7f18383b37dea5ffa98893ec97c1cbd",
+      "text": "Se o líder cancelar, o grupo será{NEWLINE}desfeito. Tudo bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#122",
+      "source_sha256": "08e121cb1f046ee2dc95ce8f317cfa620b10f961a477a9cb2cfe482d840945a1",
+      "text": "Então, parar de procurar membros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#123",
+      "source_sha256": "a32cb3b52ecd8ccc8dbc8b95431cd04bdc604bbf469db56dc0a90f609c59fd76",
+      "text": "Os outros membros estão esperando.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#124",
+      "source_sha256": "5569a45d0d699af3003471b6f100d56cfc5f0af82dde124d6f7a8795f406fd4f",
+      "text": "Tudo bem ativar o chat de voz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#125",
+      "source_sha256": "afe87174db7cddd908f1515e1e455b91934ae7eec05251a06632dca29489a990",
+      "text": "Tudo bem desativar o chat de voz?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#126",
+      "source_sha256": "7e9f977735f33fef4117f9484ba590581eb9b27de35a524f781f6073f95de136",
+      "text": "Procurando cozinheiros de Poffin!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#127",
+      "source_sha256": "175af97e74ee8f947ef074b25f703dd80981275642b0f5bae3fd553e0a702404",
+      "text": "Procurando jogadores de {VAR:0300:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#128",
+      "source_sha256": "bae4f93b77f9d81e5ae3fd213ee6e66dbab1ea6fbd2f1a0b71fbdd85f869d274",
+      "text": "Ativar/desativar chat de voz: Botão X",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#129",
+      "source_sha256": "7c42c9e106f4174444881e050da1ffb76b9ea5f0f5a54cc7cea4ed8f10f79e66",
+      "text": "{VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#130",
+      "source_sha256": "243e5975970d3c73c1b0963f82a60b2535cf121907caf38b0aa8e507c5245f2e",
+      "text": "ID {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#131",
+      "source_sha256": "a0e3e5189313d53e7d7b36af9bf6149d677e0116a1cc19d93ff6065a0b51741a",
+      "text": "{VAR:0103:0} ID {VAR:0136:1}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#132",
+      "source_sha256": "09b4aa300d53e0447b0bbf5d1b2015923fb06cd020d2536bb12009258286d4a2",
+      "text": "Parece que o líder não pode agora.{NEWLINE}Inscreva-se de novo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#133",
+      "source_sha256": "b89d82dfff89554051fdde9c7af414d98ac95f9d5ebdd61391dbbe906b34c5e6",
+      "text": "Cancelar a sua inscrição?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#134",
+      "source_sha256": "ebebd31f434a2883c6d43458d9c9be52e447cc3991e7f75eda74efbbf430d443",
+      "text": "O chat de voz será ATIVADO enquanto{NEWLINE}vocês jogarem.{SCROLL}Quer responder a este convite?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#135",
+      "source_sha256": "bf88c7121530da4671f0219a30a9d690b0d0d8788cd1488a250a7912ef98cc99",
+      "text": "O chat de voz será DESATIVADO enquanto{NEWLINE}vocês jogarem.{SCROLL}Quer responder a este convite?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#136",
+      "source_sha256": "dae89848c44826f6099376ffd3bac8c0dade21b87d1d455c23e3e085bc90e448",
+      "text": "Inscrição cancelada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#137",
+      "source_sha256": "ed18a275a677dcb125ec8650f0ba00619b3cf126bc1be60b160a855ca01fdbfe",
+      "text": "Não dá para responder a este convite!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#138",
+      "source_sha256": "b4aaadd1cadab0d2c0702e2dcfb0696e852d192b165fd0e9fa231a1c4a4a496c",
+      "text": "Aguardando a decisão da outra pessoa.{NEWLINE}Um momento...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#139",
+      "source_sha256": "a27c888b3653c353c1f76bdba2a139af831813c71ece9dae7fb9332973293aa0",
+      "text": "A música de batalha e troca{NEWLINE}foi DESATIVADA.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#140",
+      "source_sha256": "c0fe48125aab72408bf4a282e76dc7838d5af8b269e4540f12bf71f1a597ffd6",
+      "text": "A música de batalha e troca foi ATIVADA.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#141",
+      "source_sha256": "0ba52ec886b8ae3b8435dbcf45803fc03f82fd5af3af044f230fc30f8207fd06",
+      "text": "Ocorreu um erro de comunicação. {VAR:0136:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#142",
+      "source_sha256": "12f889377353166d09e3ef6c5f4013964cc7b4d0c207a76575ce94e65962ac11",
+      "text": "Atraso ATIVADO{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#143",
+      "source_sha256": "567f81329fa157f1439dc0af0deb25c615586a30e5dd655cbb9ea668f70feeb2",
+      "text": "Atraso DESATIVADO = volta ao normal{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#144",
+      "source_sha256": "e3ed89f2f1c3740eddb870a608cbf965824aa54b999b93ba7feb053adb64c2e6",
+      "text": "PASSEAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#145",
+      "source_sha256": "0534eb37e0b35d9e797cfa4d2e3f2989916af0d31e948a3be608d131030ce7ae",
+      "text": "BATALHA MULTI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#146",
+      "source_sha256": "725fb1d120dd6a953f02a5f3d87fedb74334dd3c6f35d18ac8df759d83fa1750",
+      "text": "2BITADPCM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#147",
+      "source_sha256": "08c280d4c6cdf61b17f6ff3a8553ba084b99f92d7cc99ae450248e669f90f2cd",
+      "text": "3BITADPCM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#148",
+      "source_sha256": "c4333a2f2d4f9ca57b39d5d202e74fae716c7a312a6850c6a1f348b80ba9026f",
+      "text": "4BITADPCM",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0766#149",
+      "source_sha256": "2146d9aa5e828f6776ab6fb4c9d2ad1afe7880af74f69e4cfa4ea03249ed4dff",
+      "text": "BUCKET",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

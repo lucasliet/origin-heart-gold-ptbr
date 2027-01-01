@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 592,
+  "source_bank_sha256": "02246b26c9e9ad75033f75e8636c8f32259545d3c6b052fa5b1783c47631806f",
+  "strings": [
+    {
+      "ref": "a027/0592#0",
+      "source_sha256": "c714ec48ede70573068de2bfd55f657dcf2ea5cebe556858cc90e89ee2c8e2e8",
+      "text": "Boas-vindas! Esta é a Estação de{NEWLINE}Trocas Globais, ou GTS.{SCROLL}Aqui dá para trocar Pokémon com{NEWLINE}gente do mundo todo pela{CLEAR}Nintendo WFC.{SCROLL}Quer fazer uma troca global{NEWLINE}de Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#1",
+      "source_sha256": "410dd741555d710174203873567c346d3313dec5a1f39116356e017706a41581",
+      "text": "Olá! Boas-vindas à GTS!{SCROLL}Quer fazer uma troca global{NEWLINE}de Pokémon pela Conexão{CLEAR}Nintendo Wi-Fi? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#2",
+      "source_sha256": "057f7ed9586d08e2839134d650c772565da6eda04e7cfb8f7371b126a25b4fcd",
+      "text": "Há dois jeitos de trocar Pokémon{NEWLINE}na GTS.{SCROLL}Você pode oferecer um Pokémon{NEWLINE}para troca ou procurar entre{CLEAR}os oferecidos.{SCROLL}Quer uma explicação{NEWLINE}mais detalhada? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#3",
+      "source_sha256": "2515a2059b41a746f0661368e1a6801f67ba366329486f1fef881ba0e3a0f572",
+      "text": "Você deixa aqui o Pokémon que quer{NEWLINE}oferecer em troca.{SCROLL}Nessa hora, perguntamos que{NEWLINE}Pokémon você quer receber.{SCROLL}Se alguém oferecer o Pokémon que{NEWLINE}você quer em troca do seu, a troca{CLEAR}é feita.{SCROLL}Quer que eu explique mais{NEWLINE}alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#4",
+      "source_sha256": "6a5df5441c4fd0d30320d4ba699d94da982518077d00f83587a2ebc485bba7f7",
+      "text": "Você também pode procurar, entre{NEWLINE}os muitos Pokémon deixados aqui,{CLEAR}aquele que quer.{SCROLL}Para trocar, precisa deixar{NEWLINE}conosco o Pokémon que o outro{CLEAR}Treinador deseja.{SCROLL}Quer que eu explique mais{NEWLINE}alguma coisa? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#5",
+      "source_sha256": "74fd4d639e1922f4313fe392156a66277ee8c3d2548e153cf1a17d7f6cb137f5",
+      "text": "Quer fazer uma troca global{NEWLINE}de Pokémon? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#6",
+      "source_sha256": "f54084259027f9abbf420aee2c0ab864e9871bcc481147db655e3a41fc2a3b04",
+      "text": "Volte sempre que quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#7",
+      "source_sha256": "5fd36fef8204dfdff7165e1d8689840c4aa31437a5a8fb7a083ce75a07e3ccb2",
+      "text": "Boas-vindas à GTS!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#8",
+      "source_sha256": "2e98557b122a69a9d0efc40cd76d1592ad3bc8643180cf7f7f307fbe476f2d90",
+      "text": "Sinto muito...{SCROLL}A sua equipe e as Caixas do seu PC estão{NEWLINE}cheias de Pokémon.{SCROLL}Abra espaço na equipe ou numa Caixa{NEWLINE}antes de usar a GTS, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#9",
+      "source_sha256": "2622e0d97738e3d59d19ba3457979bdc6c0f7fea4d9c4db611f7c740dcb355a0",
+      "text": "Sinto muito, mas, sem pelo menos dois{NEWLINE}Pokémon com você,{SCROLL}não dá para usar a GTS.{SCROLL}Volte com mais Pokémon, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#10",
+      "source_sha256": "8bb4c75aa1275c260d8c7b6496caa434ad439fceae57237c0f02274bb1cf3303",
+      "text": "Por que a Terra é tão pequenininha? O{NEWLINE}quê?! Isto é só um modelo?{SCROLL}A Terra de verdade é milhares e milhares{NEWLINE}de vezes maior?{SCROLL}Uooooooou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#11",
+      "source_sha256": "9b0eb9434f2c10e30c4b9decf510187ea69dcb852356f1ed0a82413f65fabeb3",
+      "text": "Este globo também registra onde moram{NEWLINE}os jogadores com quem você trocou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#12",
+      "source_sha256": "6a4746b5f6c136737f98d29a663f5159ea333a4bf24664b857d0e04041d0248d",
+      "text": "A gente deixa os Pokémon aqui, vai para{NEWLINE}casa dormir bem e, quando acorda, a{CLEAR}troca já está feita!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#13",
+      "source_sha256": "593d56315142bcce928e1beb4a85bd84a754a7125d5ed32925f996f6eba2ae2c",
+      "text": "Com o equipamento daqui, dá para trocar{NEWLINE}Pokémon facilmente com outros fãs do{CLEAR}outro lado do mundo!{SCROLL}Que incrível!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#14",
+      "source_sha256": "d4de16cd6928fdeea77b111d32199d7fb32b3b794fec339a1b2eeaaf80a1ead7",
+      "text": "Este globo pode registrar onde você{NEWLINE}mora! Depois disso, os jogadores com{CLEAR}quem você trocou também veem onde{CLEAR}você mora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#15",
+      "source_sha256": "17400ae0b0f6453d7100a4b1a9973919cd4b528166bd3fdd89fd60767ec93e52",
+      "text": "Graças à Nintendo WFC, agora{NEWLINE}posso trocar com outros{CLEAR}jogadores facilmente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#16",
+      "source_sha256": "b9ab629e6e612c9ad943bc6ea90d34700f09372434ea59f27ac45d83bc22cc40",
+      "text": "Fique vendo. Esta semana com{NEWLINE}certeza fico entre os quatro{CLEAR}primeiros do ranking...{SCROLL}É, no dia de São Nunca.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#17",
+      "source_sha256": "8a758f3893b3aafc175113effa2b7dd5f3ff14b861d827e42e0bde6329a0451c",
+      "text": "O Terminal Global tem três andares!{SCROLL}Você pode usar os painéis de teleporte{NEWLINE}para ir de um a outro facilmente!{SCROLL}O azul vai para a GTS e o Ranking de{NEWLINE}Treinadores, no 1.º andar!{SCROLL}O verde vai para os Dados de Caixa e de{NEWLINE}Moda, no 2.º!{SCROLL}O rosa vai para os Vídeos de Batalha,{NEWLINE}no 3.º!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#18",
+      "source_sha256": "683d025cef9df4b0139c0b5e6bface5562af1c39111ee03928faf4e35534dc12",
+      "text": "O seu favorito é {VAR:0100:0},{NEWLINE}não é? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#19",
+      "source_sha256": "21b347471c605990d6dcd36cd35e321cfb8bf34a5540013728faa4db58a41794",
+      "text": "O seu favorito é aquele Ovo, não é? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#20",
+      "source_sha256": "2b1b86e21e10fb06f5d5e197492bd38624f2a5d3013ce751aa315bda6aff8e7e",
+      "text": "Viu? Acertei! Eu sabia desde o começo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#21",
+      "source_sha256": "44042347983007fdea76de53f68cefbc2e9fdfbb38f150166dccb408a3da41dd",
+      "text": "...Oh? O seu favorito não é {VAR:0100:0}?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#22",
+      "source_sha256": "cef481ac7e7bc05d60fe30f07f7a15c63fbb2f1e047ab512496eec6fb83d0042",
+      "text": "...Oh? O seu favorito não é aquele Ovo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#23",
+      "source_sha256": "2aa46931e7ad9763cb63fd83ac0747bf649bc8a4391c4f0e72c216b9829a638d",
+      "text": "Quero saber o Pokémon favorito de{NEWLINE}todo mundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#24",
+      "source_sha256": "e70b8ca8a5d895bf8002907532ad4a896fd22516e46ffc5d6da19e96bc2996a2",
+      "text": "O que você diz quando se apresenta{NEWLINE}aos outros? Conte logo! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#25",
+      "source_sha256": "8ef76522a17b1c2095327a86c3a58ecf25d015ce61f8d1deaee30550e5227c50",
+      "text": "Sinto que agora conheço você!{SCROLL}Se quiser mudar o que diz, é só{NEWLINE}falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#26",
+      "source_sha256": "ff7caa411da647b1b3c0f9c90f8abbe20d249e3ba53a6ed9582857768b747285",
+      "text": "O quê?! Não tem nada que queira dizer?{SCROLL}Se quiser mudar o que diz, é só{NEWLINE}falar comigo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#27",
+      "source_sha256": "a939f7a7ea7b614dbb419acc039662d581154a2926365dfefef8942dc0b7218a",
+      "text": "O Terminal Global tem máquinas de{NEWLINE}todo tipo.{SCROLL}Dá para se conectar a elas com o seu{NEWLINE}Gravador VS!{SCROLL}Primeiro, escolha a máquina{NEWLINE}que preferir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#28",
+      "source_sha256": "e9817061795843b00158d4693e2af395aac63a82fcc4aff1171485ac689cf0dd",
+      "text": "Boas-vindas ao Terminal Global!{SCROLL}Aqui você vê os registros de{NEWLINE}Treinadores do mundo todo{SCROLL}e troca Pokémon com jogadores do{NEWLINE}planeta inteiro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#29",
+      "source_sha256": "eb5cab2d40aac34870356bc77a9602e1c64ced8a5edbc65f3818809752bd4d16",
+      "text": "Usar a Conexão Nintendo Wi-Fi para o{NEWLINE}Ranking de Treinadores? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#30",
+      "source_sha256": "e4bf723822e3b3da98aa2f9906b4ac9df705a09044b99bd9e5b8017fb0bfe34e",
+      "text": "O Ranking de Treinadores divide os{NEWLINE}Treinadores do mundo em várias equipes,{CLEAR}que disputam o primeiro lugar.{SCROLL}Os seus resultados vão para a sua{NEWLINE}equipe automaticamente.{SCROLL}Atenção!{SCROLL}Se você participar do mesmo ranking mais{NEWLINE}de uma vez,{SCROLL}os novos resultados vão substituir{NEWLINE}os anteriores.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#31",
+      "source_sha256": "aaea2b7b11ff3fd1b7950a7752506e94307ec55ad43f89166cc7c14321ec21d6",
+      "text": "Usar a Conexão Nintendo Wi-Fi para{NEWLINE}ver o Ranking de Vídeos de Batalha? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#32",
+      "source_sha256": "5591c0f5ac12c60b971b63a1b1ef58cdcc43e4ffc69f0c18cd9f655f0339f7e2",
+      "text": "O Ranking de Vídeos de Batalha{NEWLINE}recomenda os vídeos mais populares.{SCROLL}Dá para estudá-los e aprender como{NEWLINE}outros Treinadores pensam em batalha.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#33",
+      "source_sha256": "cdfd0b34e4918648910bd74bb862cf6076871cdf7fb6c6571a8a5bda78e9b942",
+      "text": "USAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#34",
+      "source_sha256": "bfe14f92290b2cb6520d9bb00c8240850a78e90e6267f1d2dcb3ab7e6db14709",
+      "text": "INFO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#35",
+      "source_sha256": "2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0592#36",
+      "source_sha256": "28aa12177317bf5c51edb0fc88aedb2ee8783ce9ed4d849965c4f42a034abe72",
+      "text": "Escolha o verde para ir ao 2.º andar e{NEWLINE}ver os Dados de Caixa e de Moda.{SCROLL}Escolha o rosa para ir ao 3.º andar e{NEWLINE}ver os Vídeos de Batalha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

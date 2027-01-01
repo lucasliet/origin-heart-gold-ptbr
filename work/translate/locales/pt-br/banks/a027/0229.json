@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 229,
+  "source_bank_sha256": "13332dcd53c6b082220275c5bee69b9014cd5725d98548921767505fa101ebc2",
+  "strings": [
+    {
+      "ref": "a027/0229#0",
+      "source_sha256": "eb3dcc2cee1605c25cdd47750998c13321002dd62cbfb71c5c1a9886015552ac",
+      "text": "Teste de Microfone",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0229#1",
+      "source_sha256": "0b8333b1fee21eb94a94df3ce33290dc0b0e7bcfc00fa0d80e39bb4df5832a92",
+      "text": "Fale algo diretamente{NEWLINE}no microfone do console.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0229#2",
+      "source_sha256": "8aeef876587ad19a95d56f08fb48379487be4499cc511d127e8ce2490de64ee1",
+      "text": "{VAR:0205}VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

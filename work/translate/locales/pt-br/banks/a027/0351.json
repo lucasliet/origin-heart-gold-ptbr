@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 351,
+  "source_bank_sha256": "a0a2d2fe949997f5fdd9990d7efdab99fa994445f1df1ec6cb366dfb716e7bb2",
+  "strings": [
+    {
+      "ref": "a027/0351#0",
+      "source_sha256": "6a9a6baf039ebf24a9c3be9ea3d211a1a63e49b23e33ba5f5f0b41fa123baa3a",
+      "text": "Rota 18{NEWLINE}Leste: Cidade de Fuchsia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#1",
+      "source_sha256": "cd9701319cfd942a2775bb625871d4b925ffe6cdb9f73be29480adf9f63681bd",
+      "text": "Eu sou o chefe da Aliança Veloz de{NEWLINE}Kanto. Meus rapazes disseram que{CLEAR}alguém teve a ousadia de invadir o{CLEAR}nosso território.{SCROLL}Mas chegar até aqui é impressionante.{SCROLL}Estou curioso para ver a sua força.{NEWLINE}Quero conferir por mim mesmo se você{CLEAR}merece cruzar o nosso território!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#2",
+      "source_sha256": "1d59df46378b4c2d4c1c41d2e8ec2c9a5ecc9b69128d5855eff3bb0d2ced6d91",
+      "text": "Aceitar o desafio?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#3",
+      "source_sha256": "3d3440608fd503644c75db5a7c1e76d47516442d59bd207def2ee27010295fe5",
+      "text": "{VAR:0103:0}: Tenho algo muito urgente{NEWLINE}para fazer. Não posso perder tempo{CLEAR}aqui com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#4",
+      "source_sha256": "f1474de71782b853ecf76c9bf50ee6e981533650eb7a735fe49aac172938ac9e",
+      "text": "Ah, é? E o que é tão urgente assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#5",
+      "source_sha256": "8256dc37fc76a2b06ece42a270cd2b5f8aead21786558c79934eff2bbb354e93",
+      "text": "{VAR:0103:0}: Um Pokémon da Zona do Safári{NEWLINE}da Cidade de Fuchsia está muito{CLEAR}doente. Preciso entregar o remédio{CLEAR}para salvá-lo, então, por favor, me{CLEAR}deixe passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#6",
+      "source_sha256": "385bd791281b2e8ffacffd3997b3d6d466827353f0421b537b0733c316d5cab4",
+      "text": "{VAR:0103:0}: Um Pokémon da Zona do Safári{NEWLINE}da Cidade de Fuchsia está muito doente.{CLEAR}Preciso entregar o remédio para{CLEAR}salvá-lo, então saia da frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#7",
+      "source_sha256": "0c10b0ee33f9149f203f7259eb18f29f2f05b898fa3d8b2b27759ebd8ee8c5d8",
+      "text": "Remédio para um Pokémon doente? E{NEWLINE}daí?! Ninguém cruza o nosso território{CLEAR}sem prestar contas antes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#8",
+      "source_sha256": "f91546c01ab06b8631cdc416d48ff23be122c9deee8bb40b3c78d7f105e1889a",
+      "text": "Ha-ha, nada mal, nada mal! Com essa{NEWLINE}habilidade, você entraria fácil na{CLEAR}Aliança Veloz de Kanto.{SCROLL}O que eu mais gosto é de gente com{NEWLINE}talento de verdade, como você.{CLEAR}Pode passar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#9",
+      "source_sha256": "386d79517296bb579ffe650b9ff19d34d9d6195dcde0c8506c206d9c93250bf4",
+      "text": "Você me venceu. Impressionante.{NEWLINE}Respeito gente forte assim. Venha{CLEAR}curtir a nossa Ciclovia quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#10",
+      "source_sha256": "069553b3d55f559b1f22d7d22ba0a0900b8a5e022ca6c8f8b850ebf0e0562ff4",
+      "text": "Respeito gente forte como você. E aí,{NEWLINE}não quer pensar em entrar para a{CLEAR}Aliança Veloz de Kanto?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#11",
+      "source_sha256": "f210c6dedb3dc2a4f17ef0f537d571c090bec30bccbbfbc1a248ee85a6327eb5",
+      "text": "Claro! Sempre quis entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#12",
+      "source_sha256": "0fbaf18fd3c43de342597a2540a14e5128d8ef3949a349f5809da294cb63e319",
+      "text": "Liberem a Ciclovia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#13",
+      "source_sha256": "31b53b1863a84390989e3c3a201be94a33a754f9d391ca916b4083554f2a67ff",
+      "text": "Ha-ha-ha-ha! Eu sabia que não estava{NEWLINE}enganado. De agora em diante, você{CLEAR}está com a gente. Ninguém mais vai{CLEAR}barrar você na Ciclovia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#14",
+      "source_sha256": "e4fa3215c0d28524ed055601980ee7e33014a66bc39982cd253af12a07836813",
+      "text": "Está brincando? Usar isto aqui como{NEWLINE}território é a nossa liberdade! Ninguém{CLEAR}manda na gente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#15",
+      "source_sha256": "c316d704f00a4581286b8c50591e4941706f7ebabfb707d0cf17e6133d1f197b",
+      "text": "Isso! Liberdade! Quero entrar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#16",
+      "source_sha256": "5718519f9681a1ae01bb147ef01ed3be4ca6f5f9fc92c99368f13c83df931678",
+      "text": "Liberdade não é vale-tudo",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#17",
+      "source_sha256": "c9cf76b4d23cae11be7181e5a296355bdd453dd50f85687c6b734f858e17d047",
+      "text": "Está dizendo que a minha liberdade tem{NEWLINE}que obedecer à lei e aos bons costumes?{CLEAR}Liberdade com regras? Que droga de{CLEAR}liberdade é essa? Como é que alguém vai{CLEAR}se divertir assim?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#18",
+      "source_sha256": "133be7fff4b1af4d3c0f590b579999507d093994dc97b6eff9502d8ba56cc339",
+      "text": "É, com limites não há liberdade",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#19",
+      "source_sha256": "78b854855c90c053e38b2b05bb968930b4f8766408ce9f031448b2128bf59a46",
+      "text": "E eu, de acabar com o bloqueio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#20",
+      "source_sha256": "c0a9f8b1dab106296df3b7b712d6bd678dd24b803723e05dbbd2c565402a8ed4",
+      "text": "Certo. O que você quer fazer é{NEWLINE}liberdade sua. Se consegue ou não,{CLEAR}depende da sua habilidade.{SCROLL}Se você vencer toda a Aliança Veloz{NEWLINE}de Kanto, nós deixamos a Ciclovia{CLEAR}para sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#21",
+      "source_sha256": "cbdbc4aea0ee375b047fbc0ce81be1b79823b84793be0b4a1d351f032ebdfb12",
+      "text": "Ande à vontade pela Ciclovia! Este lugar{NEWLINE}é nosso, da Aliança Veloz de Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#22",
+      "source_sha256": "80bf7d6c6625e420370c0fd84cf5ae6a3e19e7aaebbb6a552f4762773ddd0acc",
+      "text": "Se você vencer toda a Aliança Veloz{NEWLINE}de Kanto, nós deixamos a Ciclovia{CLEAR}para sempre.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#23",
+      "source_sha256": "d139cd839f9a13567f190aa12177b1d5dc2c5d4c9469451f285dc56f5a617c9b",
+      "text": "Você venceu mesmo todos os meus{NEWLINE}rapazes? Ótimo, então eu mesmo cuido de{CLEAR}você. Desta vez não vou perder!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#24",
+      "source_sha256": "bf37b776f73db310fe77634617d602820c27e2ac546e66d07c753839dee36a18",
+      "text": "Tá bom, você venceu. Tirou a nossa{NEWLINE}liberdade na marra. A Aliança Veloz de{CLEAR}Kanto vai embora daqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#25",
+      "source_sha256": "97a1f63af94dda4ee054b5685202d0bd85955b264894151cca6f1fe1329629ca",
+      "text": "É assim que se fala! Vamos batalhar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#26",
+      "source_sha256": "2131db80153cbd5e7054193432d1ea69193b28bcb28b23d09a71a4ca9cfbfcbb",
+      "text": "Dá para ver tanto mar daqui. Pena que a{NEWLINE}cerca atrapalha e não dá para pescar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#27",
+      "source_sha256": "d02b65cf893d7dd0b5d4be7f574165dfb83974ed4a933f12e6ac9be2d46bdace",
+      "text": "Tauros: Tau-ro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#28",
+      "source_sha256": "b8d4a8ef79a9b39b6581ecaa078dd396fcca44136bac484354217d4e88617cec",
+      "text": "O Tauros está pastando de{NEWLINE}cabeça baixa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#29",
+      "source_sha256": "345c1f34f67b39893976faea2eee38dec0fdb09205cf051de8e988cf48c38382",
+      "text": "Ponyta: Poooo-ny!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#30",
+      "source_sha256": "43c03414fdb385fb43655b45a61f6417415b49353613dc3d0e65579388a6f965",
+      "text": "O Tauros atacou!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#31",
+      "source_sha256": "688275f029f4a263eed3c97ea649183b8a4a0609e291bb0caee1e90f4c6946f6",
+      "text": "Lara: Nunca pensei que o Tauros{NEWLINE}fosse atacar alguém de repente. Você{CLEAR}está bem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#32",
+      "source_sha256": "9a38d6f7ac16c16ddbc301294b586958c7835a4cad1afc4078f0c64865f8d2d2",
+      "text": "{VAR:0103:0}: Está tudo bem. Não{NEWLINE}me machuquei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#33",
+      "source_sha256": "3d644f4d1ca4a0639f99c4371d8218e2d43f731773f89c8aa3428e758d10aed1",
+      "text": "Lara: Os Tauros estão na época de{NEWLINE}acasalamento, então ficam mais{CLEAR}agressivos do que o normal. Mas você o{CLEAR}dominou com facilidade. É{CLEAR}impressionante mesmo.{SCROLL}Lara: Eu sou a Lara, do clã Laramie.{NEWLINE}Como você se chama?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#34",
+      "source_sha256": "766b84eb78b003e690282fc1828600a74fca948b84f63461b8d78a6980a8b820",
+      "text": "{VAR:0103:0}: Sou {VAR:0103:0}, da Cidade{NEWLINE}de Pallet.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#35",
+      "source_sha256": "48cb3b635c02e646260f01b0a5e1122811969b3eb8260faec03bd4f9b0277f4b",
+      "text": "Lara: {VAR:0103:0}, vai ter uma maratona de{NEWLINE}batalhas na Rota 15. É uma prova de{CLEAR}resistência em que você enfrenta um{CLEAR}adversário atrás do outro, e quem{CLEAR}vence ganha um grande prêmio.{SCROLL}Lara: Seria tão divertido se{NEWLINE}alguém forte como você fosse! E{CLEAR}aí, quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#36",
+      "source_sha256": "6cf68df3260c5579a99031e789c33ad162718a0c2f53a555c0de75a370d2f55e",
+      "text": "Lara: Ah, não diga isso. A maratona de{NEWLINE}batalhas é um grande desafio, perfeito{CLEAR}para alguém forte como você. E aí,{CLEAR}quer participar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#37",
+      "source_sha256": "522799a25aa3a1d7a00a0c205c9271cd491367f9cecd82a48f170a60e0e6880b",
+      "text": "Lara: Que bom! Vou na frente e{NEWLINE}espero você no local da corrida. Não{CLEAR}deixe de ir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#38",
+      "source_sha256": "eca057775c4b1621ed77916992d923c17ff6494eee1eac156a87f238444bc9c7",
+      "text": "Lara: Nos últimos anos, o clã Laramie{NEWLINE}tem ajudado os guardas-florestais da{CLEAR}Cidade de Fuchsia a proteger a natureza{CLEAR}daqui. Se os Tauros estão tão cheios de{CLEAR}vida, é um pouco graças a mim!{SCROLL}Lara: Se você também gosta dos{NEWLINE}Tauros, pode fazer carinho neles. São{CLEAR}muito mansos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#39",
+      "source_sha256": "9ba618aff9f27a8642be1dbd956af403c379431e63b1fb6df303e18cfa8a670e",
+      "text": "Lara: {VAR:0103:0}, como vai a viagem? Já{NEWLINE}que está na Cidade de Fuchsia, fique{CLEAR}uns dias!{SCROLL}Lara: O meu Pokémon aprendeu Bocejo{NEWLINE}durante uma batalha. Se algum Pokémon{CLEAR}seu quiser aprender, eu ensino.{SCROLL}E aí, quer aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#40",
+      "source_sha256": "e954b2ff0ccdacc3c1109f54f3cc09c8d24cc9380d83db15b2cf2d7252287062",
+      "text": "Lara: Tauros! Não machuque ninguém!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#41",
+      "source_sha256": "07e002a675d4cf14aab321a8e3209f89ef69961b11b23915ab62388f5b9c178d",
+      "text": "He-he. Nós, da Aliança Veloz de Kanto,{NEWLINE}somos os donos desta Ciclovia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#42",
+      "source_sha256": "0c40a060e733bb398fda9a40a707182a4b0ade4f8eedf13a689b025bf559a129",
+      "text": "Graças aos céus, os motoqueiros que{NEWLINE}tomavam conta da Ciclovia foram embora.{CLEAR}Estou de ótimo humor, então, se algum{CLEAR}Pokémon seu quiser aprender o golpe{CLEAR}voador Golpe de Ar, eu ensino de graça!{SCROLL}E aí, quer aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#43",
+      "source_sha256": "7e0f952acf1afd6c855441a81417f964d3ea9401f7a86ed845b84d39d7f31fe9",
+      "text": "Qual Pokémon vai aprender?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#44",
+      "source_sha256": "ce628235d80fff2fb539b1fb320548d1b1412ab7a7a00940e9aa62ec68de198e",
+      "text": "Se quiser aprender, é só me procurar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#45",
+      "source_sha256": "f278c60368cdc5d8c25dab5562ea9f5aaa6a9c838c5bcc8d06c90500dda19e73",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Golpe de Ar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#46",
+      "source_sha256": "50919c6464cc48629ee623d4dc5bd907c243ca63439e4d3feabc2a8e87824ec5",
+      "text": "Acho que um Pokémon que ainda não{NEWLINE}nasceu não consegue aprender{CLEAR}este golpe...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#47",
+      "source_sha256": "ee87af5d8c926cdc6058243bee5cf9b29d70199520853af2160606a465eac2d6",
+      "text": "{VAR:0100:0} já sabe Golpe de Ar!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#48",
+      "source_sha256": "83ab6ec10b1c42d41bb6674cb8600e68b5f32213d3143a0db268d73cefabdf6d",
+      "text": "1{VAR:0201:20} 2{VAR:0201:20} ...{VAR:0201:20}...{VAR:0201:20}Pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#49",
+      "source_sha256": "4fb8a34115417cc742f86d1f6cd14826e98ce484ab9813353eba7bab11179233",
+      "text": "{VAR:0101:0} esqueceu{NEWLINE}completamente {VAR:0106:1}!{SCROLL}E então...!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#50",
+      "source_sha256": "e69033b8e2a843cef1b545b887e03ef2acc3924b472f41f62a96b5fa37fc0153",
+      "text": "{VAR:0101:0} aprendeu Golpe de Ar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#51",
+      "source_sha256": "d316691aa2291e06861a88375b2e414d27813078389afd0cc98943bd5f9e47ca",
+      "text": "E, com isso, {VAR:0100:0} aprendeu Golpe{NEWLINE}de Ar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#52",
+      "source_sha256": "c875688039a8fa1b7c00b0bd498701618d1932bbb6b4f73fc859bfaeaec95d4a",
+      "text": "{VAR:0101:0} quer aprender Golpe{NEWLINE}de Ar...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Golpe de Ar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#53",
+      "source_sha256": "010a4b184ac4387fc2f02ffbfd63a6ece6328eebe00a104a48c8c3b6f6f22a01",
+      "text": "Esquecer {VAR:0106:1}.{NEWLINE}Tem certeza? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#54",
+      "source_sha256": "d95cccbc52acfc675a6e6fdca30b33a101e16496b7d4a892e97758929d0c3469",
+      "text": "Desistir de ensinar Golpe de Ar?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#55",
+      "source_sha256": "152783f2060acd20e82f68f979077ae53b2b26154e34cd41cc2e96fcbe3dd0fb",
+      "text": "Desculpe... Este Pokémon não consegue{NEWLINE}aprender Bocejo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#56",
+      "source_sha256": "bcbcbe47cf4b124e155b55d123d357c5610b4ef4acf2fb01ad7e089419812b0c",
+      "text": "{VAR:0100:0} já sabe Bocejo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#57",
+      "source_sha256": "c8a4454cd79256c98ecff424399c9c2df1c75709da622aedbf4dbfe1199049af",
+      "text": "{VAR:0101:0} aprendeu Bocejo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#58",
+      "source_sha256": "5a069cf3dfc6f178a87f14721c7414ed0041355bc612f5245a2e592ea40abbdc",
+      "text": "E, com isso, {VAR:0100:0}{NEWLINE}aprendeu Bocejo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#59",
+      "source_sha256": "9740ef0d8e4a0df23fd1fe2a9e713c0e05261850bae3c4f78bf2ca8ec409d49c",
+      "text": "{VAR:0101:0} quer{NEWLINE}aprender Bocejo...!{SCROLL}Mas {VAR:0101:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender Bocejo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0351#60",
+      "source_sha256": "851b13ad097951fafb5d8ce2e0e4deb668924c1ab6f724a945030a4a3960ca86",
+      "text": "Desistir de ensinar Bocejo?{VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

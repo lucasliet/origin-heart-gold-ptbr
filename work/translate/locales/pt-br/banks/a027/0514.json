@@ -1,0 +1,825 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 514,
+  "source_bank_sha256": "6e5c9d0b2c3241e72af8812a9f5b54085b82de105dbd81c74b43b772d5718f6a",
+  "strings": [
+    {
+      "ref": "a027/0514#0",
+      "source_sha256": "eb5caa99e3f74730d8b5591f5d488b8bf47f720e686bcbbdd547581ec0fc2e93",
+      "text": "Na Liga Pokémon, a Elite dos Quatro vai{NEWLINE}testar você. É preciso vencer todos.{SCROLL}Se perder, tem que começar tudo{NEWLINE}de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#1",
+      "source_sha256": "8edeebab46d531e9dd6e90e8c9c4a0c9a4833849456c0c376b2c9fa2871071c1",
+      "text": "O meu Abra pode usar Teletransporte e{NEWLINE}levar você para casa em um instante.{SCROLL}Que tal? Quer ir para casa agora?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#2",
+      "source_sha256": "04186acccec8a7a4cd27343e94ff94d44cd3bc8020122f7c0cabba60f2254b5b",
+      "text": "Abra: A-bra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#3",
+      "source_sha256": "b90d48fb700ed886727d857129907365d1a0a955145e087aa7957ce16d2a5b7e",
+      "text": "{VAR:0103:0}: Espere aí.{SCROLL}Vai enfrentar a Liga Pokémon agora?{SCROLL}Mas... é melhor desistir.{SCROLL}Porque os Pokémon que treinei para{NEWLINE}ficarem mais fortes vão vencer você{CLEAR}desta vez!{SCROLL}Venha, aqui mesmo! Vamos resolver isso!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#4",
+      "source_sha256": "2ce2d959200113e6b84eb19573ac427810d1cff156eb198fb4d28cc8fd3e49e4",
+      "text": "{VAR:0103:0}: ...Ah, não... Ainda não consigo{NEWLINE}vencer, mesmo depois de tanto treino...{SCROLL}Eu... eu tenho que acreditar mais nos{NEWLINE}meus Pokémon...{SCROLL}...Não é nada. Desculpe atrapalhar.{SCROLL}Não se esqueça de descansar os seus{NEWLINE}Pokémon antes de ir atrás do título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#5",
+      "source_sha256": "63e5f3ea348f0b8937d0ed0210c7ec55ac7ccb61271b3059c40776f7629b80cc",
+      "text": "Ao passar por esta porta, você vai{NEWLINE}enfrentar um dos membros da Elite{CLEAR}dos Quatro.{SCROLL}Eles são muito fortes! Depois de{NEWLINE}entrar, não dá para sair. Tudo pronto?{CLEAR}Coragem e vá em frente!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#6",
+      "source_sha256": "4ebccd849cc1f9439d4916f9e557d720ffec98bdc2d33c2353bc67cdda329e5f",
+      "text": "Ao passar por esta porta, você vai{NEWLINE}enfrentar um dos membros da Elite{CLEAR}dos Quatro.{SCROLL}Eles são muito fortes! Depois de{NEWLINE}entrar, não dá para sair. Tudo pronto?{CLEAR}Coragem e vá em frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#7",
+      "source_sha256": "4763621cd280318c47e2aae054f7593e9387ed25fe427a8ae53fd545ad31aefa",
+      "text": "Qual Ranking você quer ver? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#8",
+      "source_sha256": "23779e1fff79a280c75bb04500bb93d4d9121f00baac5ad9c739154538cd8565",
+      "text": "RANKING DO GRUPO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#9",
+      "source_sha256": "ac37ab6420b95320db20173760857e4107981c3c840fdda8fa033fd4950a2415",
+      "text": "RANKING GLOBAL",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#10",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#11",
+      "source_sha256": "3c5eeeb73b691b66952b0e28609af09bfdd9435b00af069599842044c97b5ee4",
+      "text": "Que tipo de Ranking você quer ver? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#12",
+      "source_sha256": "5852de69a44efadbec67c28639ae8776bf92cbbfb1e07aa24283847d9e04799d",
+      "text": "RECORDES Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#13",
+      "source_sha256": "529e234034bdacffde0ecf4c72d94337ccb3fda716426b49a7e213de22696575",
+      "text": "TORRE DE BATALHA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#14",
+      "source_sha256": "e7f51b070effdbe91ef57e73bf05796afd5d6ab5c2b9b5bd0a02d3523dd9982a",
+      "text": "CANCELAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#15",
+      "source_sha256": "977590e34f020e73693ed39712273de2f132c668d2586193ce2f0d241ccb55a2",
+      "text": "Qual recorde você quer ver? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#16",
+      "source_sha256": "ec06529a2cfb873a704b724f1f6e260be5387abdbedad7145d21d1b40738106d",
+      "text": "Pokémon{NEWLINE}DERROTADOS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#17",
+      "source_sha256": "f9270e1e6dda0168eeacfa8fd416ebc06e02e37d0143ff5416f91aa5b2df545a",
+      "text": "Pokémon{NEWLINE}CAPTURADOS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#18",
+      "source_sha256": "ddc4da026e2c5a5b364f54b27b3833237994ca47018be0f7569cb5eea46e5ffc",
+      "text": "OVOS DE{NEWLINE}Pokémon",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#19",
+      "source_sha256": "994bc5f52495ba281f12283540761401307f1cf3fe895c628bf3e383b3e477e2",
+      "text": "ACHADOS{NEWLINE}NA PESCA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#20",
+      "source_sha256": "be13aafa964652be85a69cbf324f309dfb19cdd81ca5382f31181d2d758c82a3",
+      "text": "INDIVIDUAIS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#21",
+      "source_sha256": "3d2adf00457173fab0dab6b20fcc17f08c49d4ae11b25334147b0252d1d254db",
+      "text": "EM DUPLA",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#22",
+      "source_sha256": "a692a02d38ae32134ce41e500d7bb5cdd6bea880942a49db93d0bb702a0f54d6",
+      "text": "BATALHAS{NEWLINE}MULTI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#23",
+      "source_sha256": "2ee87d9d7d4f3a1bcc2eabada87e3a7d14fe70b7d400f3ff37ee31aef1dfd28a",
+      "text": "MULTI POR{NEWLINE}CONEXÃO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#24",
+      "source_sha256": "0556225943b2d0b98a1173389b1a85855bf95ce3f28240594f27021ebf6b60db",
+      "text": "BATALHA WI-FI",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#25",
+      "source_sha256": "450d77704e98ae9b4e216d4b97260d1d5117a971527844bb29d6d969adf3944c",
+      "text": "MÉDIA DE VITÓRIAS",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#26",
+      "source_sha256": "572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+      "text": "VOLTAR",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#27",
+      "source_sha256": "68e103dd5e092d5ab3650d055792bc7c05ebc62da9b01ad75a056020a7fec408",
+      "text": "Muito bem, pode ir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#28",
+      "source_sha256": "2325b3bc90498c02cb38ddc20bc9bca6d67f4c424d004beb371b1819122a2b1c",
+      "text": "Este é o salão administrativo da Liga.{NEWLINE}Só pessoal autorizado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#29",
+      "source_sha256": "6cbc580d958dee6684ddf7ee508c4aa2aac07ab7c06508bd94fe4487247f7036",
+      "text": "Este é o gabinete do Presidente{NEWLINE}Goodshow. Só pessoal autorizado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#30",
+      "source_sha256": "b705ca84d69065b75fac840ae0f935db5051412cdd37dcfe3bc13139c0385287",
+      "text": "Este é o gabinete do Presidente{NEWLINE}Goodshow. Pode entrar, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#31",
+      "source_sha256": "640c9238a5d42efdac09973f3fec14bb54f0a7723fad23993f25d33d38fe257a",
+      "text": "É uma honra. Boas-vindas à sede{NEWLINE}da Liga Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#32",
+      "source_sha256": "f8701646e052c2994b8964c92afc292b0a990ba0ebc17cdceb358e0583c0c39b",
+      "text": "Este é o salão administrativo da Liga.{NEWLINE}Pode entrar, por favor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#33",
+      "source_sha256": "30006259680aa0116f08d895f5cab8992c2c6a12727734304b46fc9f0293bc20",
+      "text": "Esta entrada leva às salas da Elite{NEWLINE}dos Quatro.{SCROLL}Não é para lá que você precisa ir agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#34",
+      "source_sha256": "ac3435fcde6d5305d9dac44e0f9b4941e54506a2424120dd10c994169db6823c",
+      "text": "{VAR:0103:0}: Goh! Joy!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#35",
+      "source_sha256": "3d895c9592f23984d2bcb92f6c16e83be96a519b2cb7cf7bab6d8011cb2fe10a",
+      "text": "Goh: Ora, vejam só quem apareceu, com{NEWLINE}aquele título desprezível.{SCROLL}Nunca pensei que você fosse mesmo{NEWLINE}passar por todos aqueles obstáculos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#36",
+      "source_sha256": "da2aba2b69ac76073c6e0cc4ac0f549beac765b0e7bbc6929d27b4e74a9aefbc",
+      "text": "Joy: {VAR:0103:0}, ainda dá tempo de{NEWLINE}voltar atrás.{SCROLL}Ninguém mais detém a Equipe Rocket, e{NEWLINE}logo vamos governar a região inteira.{SCROLL}É só se juntar a nós, e um dia todas as{NEWLINE}pessoas e todos os Pokémon desta terra{CLEAR}vão obedecer a você.{SCROLL}Por favor, não hesite mais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#37",
+      "source_sha256": "8fe460108d803c2ad04bde8e8a2af9296048c6793018369e267d2970926a4079",
+      "text": "{VAR:0103:0}: Mandar nos outros e{NEWLINE}esmagá-los, como vocês fazem?{SCROLL}Desculpe, isso eu não faço!{SCROLL}O Giovanni, o Presidente Goodshow e as{NEWLINE}autoridades da Liga estão nas salas da{CLEAR}Elite dos Quatro ali na frente, né?{SCROLL}Vou vencer o Giovanni agora mesmo,{NEWLINE}salvar todos e acabar com o plano de{CLEAR}vocês de uma vez por todas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#38",
+      "source_sha256": "bf0b82d2c1730f30055cc585a34a0ad5120717ca20b5dd8f58e738a4936e2dd9",
+      "text": "Goh: Senhorita Joy, eu avisei{NEWLINE}há séculos.{SCROLL}Esse desgraçado não sabe o que é bom{NEWLINE}para ele.{SCROLL}Pare de perder tempo com ele e me ajude{NEWLINE}a derrubá-lo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#39",
+      "source_sha256": "2d014f100d4dbe41ed98a0a845623f757c8db01893f4aedefed4a0f3a3fd202f",
+      "text": "Goh: Senhorita Joy, eu avisei{NEWLINE}há séculos.{SCROLL}Essa desgraçada não sabe o que é bom{NEWLINE}para ela.{SCROLL}Pare de perder tempo com ela e me ajude{NEWLINE}a derrubá-la!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#40",
+      "source_sha256": "2c7228c78185e53bd726bddbff52e958e92710b9aaa4d295e6468add74181a26",
+      "text": "Joy: Ai, ai... Já disse tudo o que tinha{NEWLINE}a dizer.{SCROLL}Se você ainda não mudou de ideia, não{NEWLINE}preciso mais pegar leve.{SCROLL}Então, por favor, facilite as coisas{NEWLINE}e morra!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#41",
+      "source_sha256": "a6c54c4a01f1b3e4999c7af35fae6d5adafba95662fd085e5bbf3bfdaf37a9f4",
+      "text": "Goh: Não pode ser... Eu tenho seis{NEWLINE}Pokémon Lendários!{SCROLL}Como é que eu ia perder para você?!{NEWLINE}Não, deve ter algum engano. Não{CLEAR}pode ser...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#42",
+      "source_sha256": "6b87388624c43d0bb4b7d1d04ed9bfd5a95890665a841c59aadb54faa9ae0c75",
+      "text": "{VAR:0103:0}: Não seja bobo, Goh.{SCROLL}Os Pokémon Lendários que você usou são{NEWLINE}iguais aos que vi na Estrada da Vitória.{SCROLL}São só fantasmas feitos com a energia{NEWLINE}de Pokémon Lendários.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#43",
+      "source_sha256": "cdab441e52cc15a9ed29f25d2268955266d0fda8a19eb8f02c053af03c769e5d",
+      "text": "Goh: O quê?!{SCROLL}Está dizendo que os Pokémon que o{NEWLINE}Chefe Giovanni me deu são todos{CLEAR}fantasmas falsos?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#44",
+      "source_sha256": "541c62bc37eece20bd4c2f28cb9cc017aaf084e4261305b4c4b10a89c0f2fa51",
+      "text": "Goh: Ei, Joy, é verdade o que essa{NEWLINE}peste disse?{SCROLL}A Equipe Rocket prometeu me ajudar a{NEWLINE}completar a Pokédex, e vocês ficaram me{CLEAR}enrolando com fantasmas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#45",
+      "source_sha256": "5fcc9d644b1fa16227c08fee4d41b31508f1d9f406db08304e1d98591a56544d",
+      "text": "Joy: Um vira-casaca como você...{SCROLL}Se não tivesse jeito para capturar{NEWLINE}Pokémon, o Chefe Giovanni nem olharia{CLEAR}para a sua cara.{SCROLL}E você sonhava mesmo em ficar com os{NEWLINE}Pokémon Lendários que a Equipe Rocket{CLEAR}tanto suou para capturar?{SCROLL}Você? Como se merecesse.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#46",
+      "source_sha256": "a22742ed54b6a04750508f1847cc9e042492e2ef94c3c5b02ad1acb5a0e082ab",
+      "text": "Goh: Vocês me fizeram de bobo? Eu acabo{NEWLINE}com você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#47",
+      "source_sha256": "3d4da18acee7de54c17faa86757b77b1cfa7d28c778f92b8c3a05e6daed2b281",
+      "text": "{VAR:0103:0}: Pare, Goh!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#48",
+      "source_sha256": "983a5345ff280508e0f5923d612c1e355e1405ca17336408c4f9a91f40cec350",
+      "text": "{VAR:0103:0}: Romper com a Equipe Rocket{NEWLINE}agora não apaga o fato de que você{CLEAR}a ajudou.{SCROLL}Se quer compensar isso, me diga{NEWLINE}sem rodeios.{SCROLL}A Equipe Rocket armou alguma armadilha{NEWLINE}nas salas da Elite dos Quatro?{SCROLL}Há algo com que eu deva tomar cuidado{NEWLINE}quando for salvar os reféns?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#49",
+      "source_sha256": "e10ecb9c78175f783e7ca38045a6df74f95a37ad6de3f0239c6168815efa75f2",
+      "text": "Goh: Tá bom.{SCROLL}Se a Equipe Rocket me passou para trás,{NEWLINE}não pode reclamar se eu me voltar{CLEAR}contra ela.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#50",
+      "source_sha256": "29c4866162380e2a674d4d1cbe29101417bc949a9d5163d77d5684becf90583d",
+      "text": "Joy: Humpf, traidor. O Chefe sempre{NEWLINE}teve razão sobre você.{SCROLL}Que vergonha ter sido a sua parceira!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#51",
+      "source_sha256": "5c060665e4a67f381a6afa2b21e088d7df72cf724825eff8505cbcd33eefa574",
+      "text": "Goh: Cale a boca. Agora estou{NEWLINE}ajudando a Liga Pokémon a acabar com{CLEAR}a Equipe Rocket.{SCROLL}Estou do lado da justiça!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#52",
+      "source_sha256": "51233c80d37f38b43ade798d9c573a116d99af113b2ed183e2cbb8f9cdb8b18e",
+      "text": "{VAR:0103:0}: Chega de conversa. Conte logo{NEWLINE}o que você sabe.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#53",
+      "source_sha256": "ea431453b0d6cf38fc3c7bf79484f5a37d2dea3bb8b8b0d38f26f3de7e1fc0e0",
+      "text": "Goh: Também não vou com a sua cara, mas{NEWLINE}agora o que mais quero é me vingar da{CLEAR}Equipe Rocket.{SCROLL}O que vou contar eu vi com os meus{NEWLINE}próprios olhos, então preste atenção.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#54",
+      "source_sha256": "d39fb59c42de671d53a0597afc16f570b70ac3f5268b0c124366f416c7dd89f2",
+      "text": "Goh: A Equipe Rocket ligou o sistema que{NEWLINE}a Liga Índigo usa.{SCROLL}Assim que alguém entra nas salas da{NEWLINE}Elite dos Quatro, a entrada se fecha.{SCROLL}Então só há um inimigo de cada vez{NEWLINE}lá dentro.{SCROLL}Assim, não importa quantos Treinadores{NEWLINE}venham, os Executivos acabam com um{CLEAR}por um.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#55",
+      "source_sha256": "25ec8ee527b2bd14f11e991830611f4ffe019d6d7cd1d6f68879282168c45a24",
+      "text": "{VAR:0103:0}: Então, lá dentro, vai ser só{NEWLINE}por minha conta...{SCROLL}Mais alguma coisa com que eu deva{NEWLINE}tomar cuidado?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#56",
+      "source_sha256": "d4f339af2f8acc503de43b88416c65833a8993e94a3b2d93efde8af03cd802e7",
+      "text": "Goh: Desde a primeira sala da Elite dos{NEWLINE}Quatro, há dois Executivos vigiando os{CLEAR}reféns em cada uma.{SCROLL}São 10 Executivos nas salas da Elite dos{NEWLINE}Quatro e na sala do Campeão.{SCROLL}E o Giovanni levou o Goodshow para o{NEWLINE}Hall da Fama.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#57",
+      "source_sha256": "586ed16a62129a11367d8715ec946b9921a2d24699a22151830a3569ed2cc920",
+      "text": "{VAR:0103:0}: Então cada um desses{NEWLINE}11 inimigos tem pelo menos um{CLEAR}Pokémon Lendário?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#58",
+      "source_sha256": "339dca9bcd3248852a7c2e8cf09908d9bc99f59253ed92bf80f26bec1f317834",
+      "text": "Goh: Isso eu não sei. Eu achava que{NEWLINE}todos os Pokémon Lendários{CLEAR}estivessem comigo.{SCROLL}E eram todos falsos! Aqueles malditos{NEWLINE}desgraçados! Merecem morrer!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#59",
+      "source_sha256": "fd46475067acfd86691fedd38a8291b13faaef43459b765eabc27f1be51e8e32",
+      "text": "{VAR:0103:0}: Pare de reclamar. Mais alguma{NEWLINE}coisa que eu deva saber?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#60",
+      "source_sha256": "13e2c9a06b3f51e115038f0903a4e3222bbff075f6e9517bbec0e6f5804eaf88",
+      "text": "Goh: Uma última coisa.{SCROLL}Lá dentro, ninguém vai curar os seus{NEWLINE}Pokémon no caminho todo.{SCROLL}Então leve bastante remédio, ou vai cair{NEWLINE}na metade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#61",
+      "source_sha256": "615444f0bc427298ebfbd27a06e760ef6a6a2bb814d78fe080f5e20e53fbfce3",
+      "text": "{VAR:0103:0}: Certo. Depois de entrar, vai{NEWLINE}ser uma luta longa.{SCROLL}É melhor eu me preparar bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#62",
+      "source_sha256": "66124c9ac9ef7324dafcc8ed1670a1ae4cd86bfb514bb48d7e270473b2cc7fc7",
+      "text": "Depois de entrar, não há volta, nem{NEWLINE}lugar para curar os seus Pokémon{CLEAR}no caminho.{SCROLL}Quer mesmo entrar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#63",
+      "source_sha256": "c5e0e44b68890c8770270d154d097ad4efc89e1d1879eac4b24a9704526512f6",
+      "text": "Eu curo os Pokémon do pessoal da Equipe{NEWLINE}Rocket aqui.{SCROLL}Claro que, se você pagar, também posso{NEWLINE}curar os seus.{SCROLL}São $10000 por vez. Quer pagar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#64",
+      "source_sha256": "6d34c1b003e7691ff044716a17b741e726b66a9c46e231e43f4efb9702c47730",
+      "text": "O dinheiro fala mais alto. Não ligo se{NEWLINE}somos inimigos.{SCROLL}É só pagar que eu curo os{NEWLINE}seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#65",
+      "source_sha256": "cc92e12bc72643799c30bf6ff3bd44a933a701eccb5bfdbccb63c18e298e0abd",
+      "text": "É o número um da Liga e nem $10000{NEWLINE}consegue pagar?{SCROLL}Por que ainda trabalha para o{NEWLINE}Goodshow? Venha logo para a{CLEAR}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#66",
+      "source_sha256": "c1b00979240b4afa33b5682bfaaf580f02df3ee5f2a5af5cc9c927a3fab7dbf7",
+      "text": "Goh: Lá dentro, ninguém vai curar os{NEWLINE}seus Pokémon no caminho todo.{SCROLL}Então leve bastante remédio, ou vai cair{NEWLINE}na metade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0514#67",
+      "source_sha256": "15193d3a91f2a82ea82cf6b19a2b7634c74e1d22e5fbae389216ffa6e85a018e",
+      "text": "Joy: Você é forte, mas continuo{NEWLINE}acreditando que o Chefe Giovanni é mais.{SCROLL}Desafiá-lo é como jogar um ovo contra{NEWLINE}uma pedra.{SCROLL}Você só vai se destruir.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

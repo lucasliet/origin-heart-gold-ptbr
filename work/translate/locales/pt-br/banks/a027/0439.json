@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 439,
+  "source_bank_sha256": "37336248a8e2a9e8d608adfcdde9cc219bb6f652b799e4d3ccc65c127319e4cc",
+  "strings": [
+    {
+      "ref": "a027/0439#0",
+      "source_sha256": "71191e910f78b3312a7263bfb6f3293d408bc5915c3c6d828705682495891c35",
+      "text": "O meu Eevee é ótimo, né? Nós dois agora{NEWLINE}fazemos a segurança da cidade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#1",
+      "source_sha256": "4ed962adae039c82a6b97b30e93f4d00b6b53b06bfaff9853dbc9c65df260bc5",
+      "text": "A ciência é incrível!{SCROLL}Em Johto, há um lugar onde dá para{NEWLINE}trocar Pokémon com gente de{CLEAR}outros países!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#2",
+      "source_sha256": "bcae33ef46a8fe4eec8f011d72c36c3c018ea1d063a2c14ffb71a378bffafd1e",
+      "text": "Cidade de Pallet{NEWLINE}Um Começo Branco e Puro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#3",
+      "source_sha256": "ffbdc1ff5436181695de17f8c4627160e548e671bf4cd8f4f7194940c6a1c857",
+      "text": "Casa de {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#4",
+      "source_sha256": "430efe52a566657d1f96b8058fa84d701ce16a4f9ba083ddaf9dbe8b354660a7",
+      "text": "Laboratório de Pesquisa Pokémon{NEWLINE}do Carvalho",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#5",
+      "source_sha256": "ca670cd1ff856975f2176c07924276cd2723d5fadbe4af8e9820957efccedc0a",
+      "text": "Casa do Blue",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#6",
+      "source_sha256": "544b31a5ad49a08fa25e78180b1225bdd34a11c1b6293c4c127231546cd4502c",
+      "text": "Ah! {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#7",
+      "source_sha256": "544b31a5ad49a08fa25e78180b1225bdd34a11c1b6293c4c127231546cd4502c",
+      "text": "Ah! {VAR:0103:0}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#8",
+      "source_sha256": "6aa170b80551a473b72789ee7d65904adb579f09c59f2ded5511931e52eecf0c",
+      "text": "Aonde você vai sem companhia?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#9",
+      "source_sha256": "ea7640522b9b85ecb94bb4b017b6aa428a68ca83d50195eaf9f44f3706632363",
+      "text": "Espere aí! É perigoso andar por aí sem{NEWLINE}um Pokémon!{SCROLL}No caminho até a próxima cidade,{NEWLINE}Pokémon selvagens pulam do matinho o{CLEAR}tempo todo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#10",
+      "source_sha256": "c025b7dae414ec3e584a628775841e18ba935ad038e64c521f1d65d724b17d99",
+      "text": "Que Pokémon mais fofo! Cuide bem dele!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#11",
+      "source_sha256": "5c4a509f8eaa6bc188f15a430c2515fa4872f986af3767b8e98a4798e1e9ea41",
+      "text": "Parece que você ainda não tem um{NEWLINE}Pokémon. Vá falar com o{CLEAR}Professor Carvalho!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#12",
+      "source_sha256": "655ad423f85a3ecc6ae3b187ec9e2d7e26ea4d3ff6c4c8e687501af0de25133e",
+      "text": "Eevee: Eeee-vee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#13",
+      "source_sha256": "6fde25539cb4de76fd5161f552ccf15bad1092d2e5feba4f4c15553f57ddd28d",
+      "text": "Ah, você ganhou um Pokémon tão fofo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#14",
+      "source_sha256": "579c263f700f6bf5279a73d73e88383561a80a99fd69c7e3c6fc7cd6d505343a",
+      "text": "Mas, antes de partir em viagem...{SCROLL}não é melhor se despedir de todo mundo{NEWLINE}da cidade?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#15",
+      "source_sha256": "86ab30980b4118c18ce83b89492db268da16ea9a6ab43805573dea1ab20065d4",
+      "text": "Blue: Ah! {VAR:0103:0}!{SCROLL}Blue: Acabou de sair da{NEWLINE}cama, dorminhoco?{SCROLL}O vovô já me deu o meu Squirtle!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#16",
+      "source_sha256": "c236134da38f9d824d753223f279502d9c76438e1bb09aba44f6d9fe4690d6e1",
+      "text": "Blue: Ah! {VAR:0103:0}!{SCROLL}Blue: Por que demorou tanto, sua lesma?{NEWLINE}O vovô já me deu o meu Squirtle!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#17",
+      "source_sha256": "2fa2733553d9b30e1feeeee782edd0716dc851dc9a8b42a7bddcb58ad730f4e3",
+      "text": "Squirtle: Squir...tle!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#18",
+      "source_sha256": "14552edf0b73b21572d78390c7554c4c0073b348efb5cf41ddf21f4874a33b66",
+      "text": "Blue: Pare de ficar aí e vá buscar o{NEWLINE}seu Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#19",
+      "source_sha256": "9a56ba6300fb7ec021db7a15ace701f6f36b3e82c856d2024405c88ec2bd4da7",
+      "text": "Lembro que, há mais de dez anos, uma{NEWLINE}criança daqui foi arrastada para o{CLEAR}matinho e devorada por um Tangela.{CLEAR}Depois disso, construíram esta cerca ao{CLEAR}sul da Cidade de Pallet para proteger{CLEAR}todo mundo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#20",
+      "source_sha256": "59553d516e6fbccffb9e674f038ebef84c47c178f2efc92ff8ae9add4d80120b",
+      "text": "{VAR:0103:0}, escolher o caminho difícil de{NEWLINE}Treinador Pokémon exige muita coragem.{SCROLL}Como vizinha da Cidade de Pallet, quero{NEWLINE}lhe dar um presente antes da partida.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#21",
+      "source_sha256": "7c9987c425fa55ca044caeb63d321f1a03dbb64427a67809b7d5137fb5b0da83",
+      "text": "Este é o filhote do meu Poliwhirl, o{NEWLINE}pequeno Poliwag.{SCROLL}Se quiser, leve-o com você. Com certeza{NEWLINE}vai ajudar muito na sua viagem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#22",
+      "source_sha256": "b266794d53b9691e046cd55cff2bb0f3b022eae5ef65f74a37d4e77ffccea554",
+      "text": "Levar o Poliwag na viagem?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#23",
+      "source_sha256": "195240d42ce56f9eacdd517ec818e4562221a75cda173f03b135bf29a7fae337",
+      "text": "Ué? Não precisa dele?{SCROLL}Acho que o pequeno Poliwag poderia{NEWLINE}ajudar você, {VAR:0103:0}.{SCROLL}Se precisar dele, venha falar comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#24",
+      "source_sha256": "fea86a5e64f97c929cecb0c65474335c3edea4ef075604364eccfc73c4360928",
+      "text": "Você está com Pokémon demais. Não há{NEWLINE}lugar para o pequeno Poliwag.{SCROLL}Organize a sua equipe e volte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#25",
+      "source_sha256": "570f9d903db0818f7d790b660e76f25b84a467bea3f58ec18ae2e53cd3f66de0",
+      "text": "{VAR:0103:0} recebeu Poliwag da vizinha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#26",
+      "source_sha256": "d00ec8801804348fd4ea0f1e4f3601d612b1ae9bf9722950438196d3e2374049",
+      "text": "Dar um apelido ao Poliwag que{NEWLINE}você recebeu? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#27",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#28",
+      "source_sha256": "9414fcda08acd8dd774544435f3757bdd2590155d10aef8edeac4fdc9c5f8f7f",
+      "text": "Cuide bem do pequeno Poliwag!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#29",
+      "source_sha256": "6ef8511a2963e0e5e009391e6438afd0dfaf856d9df4fab9b47d44d329df00a2",
+      "text": "Achei isto há uns dias, enquanto{NEWLINE}consertava a fiação de casa. Deve ser{CLEAR}útil na sua viagem. Tome!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#30",
+      "source_sha256": "f70d68222d501f89b0d4c88e9bb23290aa3324aff8263ec228179d43b8d13600",
+      "text": "{VAR:0103:0} recebeu uma Bola de Luz{NEWLINE}da vizinha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#31",
+      "source_sha256": "a5cf91478f23f15f71f4c6fe07da099955392b7d6a998b61426c1d0e92817f2d",
+      "text": "Achei isto há uns dias, enquanto{NEWLINE}limpava o fogão. Deve ser útil na sua{CLEAR}viagem. Tome!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#32",
+      "source_sha256": "5bc636d90712a8ddacfcf5ba30a4803fe8bdb74b0aa37f7e77c8e2e81ea57217",
+      "text": "{VAR:0103:0} recebeu Carvão da vizinha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#33",
+      "source_sha256": "777fb694f09654a9b6b106219a189ef4f2a80a098b07d68280c7323585e441e1",
+      "text": "Irmãozão {VAR:0103:0}, você viu o Wade?{SCROLL}Quase não o vejo mais brincando{NEWLINE}na cidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#34",
+      "source_sha256": "13e0aca6e3f27347cbcce69071672ba2c2816f4abc5f7e0d7445da47beb0ba8b",
+      "text": "Irmãzona {VAR:0103:0}, você viu o Wade?{SCROLL}Quase não o vejo mais brincando{NEWLINE}na cidade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#35",
+      "source_sha256": "ae2261cb1ea03f775c963eed1c956a51f4c6cf4f67aa7f2713e55f82621f48d5",
+      "text": "Então o Wade anda saindo escondido da{NEWLINE}cidade para brincar com Pokémon! E{CLEAR}nunca me leva junto. Humpf!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#36",
+      "source_sha256": "fe4fbfca1e31a809e4111f9ffb3887c7f91a156fa1266b46fedd43756d243d3f",
+      "text": "Spearow: Speeee-ro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#37",
+      "source_sha256": "b30bf7828e8a782225db73864dee37501703d37b286c940fb948a52f51181636",
+      "text": "Hi-hi! Da última vez, fui escondida atrás{NEWLINE}do Wade até a Rota 1 e peguei este{CLEAR}Spearowzinho! Agora finalmente tenho o{CLEAR}meu próprio Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#38",
+      "source_sha256": "e76518087257530d1cf33a81ce27dae59636b635df5c5790daa31e0e6655bacb",
+      "text": "Corsola: Cor-sola!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#39",
+      "source_sha256": "2bfce6ed97c02efd211db04a9104df2012fb9d0b0580ba4f271fee44ce2bc8a4",
+      "text": "Tentacool: Ten-ta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#40",
+      "source_sha256": "33e531bb57771515183067e7693a6216aed828498330524f6d3640a897e666e5",
+      "text": "Tentacruel: Ten-ta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#41",
+      "source_sha256": "d58a6c77214de5df60d5e48a37563c18ab7dd96aa8f91b43db849b8a50b1e79b",
+      "text": "Goldeen: Gol-deen!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#42",
+      "source_sha256": "b168bf3413602cc8809cb4f771ec67c665e179ee40c7e50608368d711207f410",
+      "text": "O mar ao sul da Cidade de Pallet fica bem{NEWLINE}em cima de uma falha vulcânica. Toda vez{CLEAR}que a terra treme por lá, os Pokémon{CLEAR}assustados nadam em bando até aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0439#43",
+      "source_sha256": "05a9ee5796ff264b853c0866f91ffa19adde032ce9e02c9b48fd31cc920161ab",
+      "text": "Ah, {VAR:0103:0}. Ouvi dizer que você vai{NEWLINE}partir em viagem logo. Não é fácil{CLEAR}viajar assim. Tome, leve isto. Espero{CLEAR}que ajude.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

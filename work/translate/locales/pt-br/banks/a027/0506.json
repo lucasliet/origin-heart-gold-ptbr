@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 506,
+  "source_bank_sha256": "643114da24b53fe69fba594f3535525468ac0e5672efcc935f2bdcae10fceaa0",
+  "strings": [
+    {
+      "ref": "a027/0506#0",
+      "source_sha256": "ab37952029b537922ac858743e7a9996e453f82ef6eb6b8e251e2957b0cdea43",
+      "text": "Koga: Primeiro você derrotou a Janine{NEWLINE}no Ginásio, depois conquistou o sino na{CLEAR}Floresta de Fuchsia e ainda venceu o{CLEAR}Venonat que criei com tanto cuidado. Um{CLEAR}desempenho notável.{SCROLL}Koga: Aguardei com grande expectativa{NEWLINE}esta batalha oficial de Ginásio com você.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#1",
+      "source_sha256": "5bf78f1f0f404d8274f1977168975133184800de00c9ade0fe1922557a0a9e86",
+      "text": "Koga: Impressionante! Você decifrou as{NEWLINE}minhas artes ninjas uma a uma e{CLEAR}contra-atacou. É digno desta Insígnia{CLEAR}da Alma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#2",
+      "source_sha256": "863bb2f8f8715009fae0c11edcdd3b4e46174dce9a63ee085b33c8b28e9a8b25",
+      "text": "{VAR:0103:0} recebeu de Koga a Insígnia{NEWLINE}da Alma!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#3",
+      "source_sha256": "2df726b18b360ab5c32761bbb9db126185813e026952ce53075ed8f43265c134",
+      "text": "Koga: Você fez da Equipe Rocket uma{NEWLINE}inimiga. Temo que ainda vá cruzar com{CLEAR}ela muitas vezes, e lutar.{SCROLL}Dou-lhe uma MT. Ela guarda a arte{NEWLINE}secreta do tipo Veneno, passada de{CLEAR}geração em geração no Ginásio de{CLEAR}Fuchsia. Que lhe sirva bem nas batalhas{CLEAR}que virão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#4",
+      "source_sha256": "0e4f03c070dcebb8f0910b159ce2da093f638999b76726dcdba089ab04ce5a08",
+      "text": "Koga: O caminho de Treinador é tão duro{NEWLINE}quanto o caminho ninja. Mas, sendo{CLEAR}você, não tenho dúvida. Siga em frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#5",
+      "source_sha256": "82d683f214c4dc5f8576849513a54658e1a3321a26c0fc330d1e9f445e6f17bb",
+      "text": "E aí, futura lenda!{SCROLL}Opa! Olhe bem à sua volta.{SCROLL}Há um monte de Líderes Koga aqui!{SCROLL}Consegue dizer qual é o verdadeiro?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#6",
+      "source_sha256": "c60c4bdac642f50b2b9e2ceac18e83e6b102c9d6c32eb116ad026198b5f99601",
+      "text": "Foi uma ótima batalha, talento da Cidade{NEWLINE}de Pallet!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#7",
+      "source_sha256": "e2fd2e0ac4fdfdd27c43e53aabac09a7d5eeae742f5fdb2921ee5839330aef5b",
+      "text": "Enganei você! Ha-ha-ha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#8",
+      "source_sha256": "639dd61a13ddd8ee1250093e4c1deb49685e4671797f472126bc45fe00813a54",
+      "text": "O que achou do meu disfarce? Dizem que{NEWLINE}combina muito comigo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#9",
+      "source_sha256": "76d4232ae266900243be4012a2879e5ca9bd5ad9a73a0c94eba7ddcf1dc59942",
+      "text": "Uá-ha-ha-ha!{SCROLL}Isso mesmo! Eu sou o Koga!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#10",
+      "source_sha256": "737143a33f33bf2f4829aed64a96408b9bd3017d45e913e15703c823794b4964",
+      "text": "Isso mesmo, sou ninja! Belo disfarce de{NEWLINE}Koga, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#11",
+      "source_sha256": "9f70f52e0808c30138f73d4417833968d9b5a8a110dda1b54d45acc2243aaf0b",
+      "text": "Hu-hu-hu! Eu sou Koga, o Líder do{NEWLINE}Ginásio... Ha-ha! Brincadeira!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#12",
+      "source_sha256": "eeb522e05d90dd22ee8267a61f2792faf024c00669cb348f2e0c33639ece10ce",
+      "text": "Ha-ha-ha-ha-ha! Foi tão divertido.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#13",
+      "source_sha256": "6397761a02495d27f33f3e178ae07add68d4fc3d1400f022dbc0b51249bb9795",
+      "text": "Que alegria poder me vestir de Koga, o{NEWLINE}meu ídolo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#14",
+      "source_sha256": "43b5ab11f6fed9c177b4068fee68477721606c3b67a5c62212a572fc826cebba",
+      "text": "Eu sou o Koga! Muito bem, você me{NEWLINE}achou! Impressionante!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#15",
+      "source_sha256": "20d39715cd5eb314fb603083605cd52eb322ae35936469d7acf786c668e2daa7",
+      "text": "Brincadeira!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#16",
+      "source_sha256": "e4adff92e64d9a13f0863b237ecf4ab114ad332dd0bb61e39708341a1af5445c",
+      "text": "Eu me sinto mais forte vestido de Koga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#17",
+      "source_sha256": "42be83b240019ab46746d1efe0819176267c15edc0b3540c08a1a82c042df8bb",
+      "text": "Ginásio Pokémon da Cidade de Fuchsia",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#18",
+      "source_sha256": "3a98ada3a04988b6b2aa1c5e9e71e0be59518dd7645a205116621e79fa1f5bf4",
+      "text": "Ginásio Pokémon da Cidade de Fuchsia{SCROLL}Líder: Koga Treinadores{NEWLINE}vencedores: {VAR:0103:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#19",
+      "source_sha256": "6b41a19cb2bc08a3bdcde2e9f30fc2a72312cff3dc4d2536fba949728b20893f",
+      "text": "Koga: Desafiante, encontrou a minha{NEWLINE}verdadeira forma? Pelas regras da{CLEAR}Liga Pokémon, se derrotar o Líder do{CLEAR}Ginásio de Fuchsia, a Insígnia da Alma{CLEAR}é sua!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#20",
+      "source_sha256": "dccba5c15403fdcee7176666b7ee9382e36232e9d4f25efddaf55dc190588bd0",
+      "text": "Koga: He-he, você me venceu, mas não{NEWLINE}posso lhe dar a Insígnia da Alma.{CLEAR}Acabei de dizer, não foi? Só quem{CLEAR}derrota o Líder do Ginásio ganha a{CLEAR}Insígnia da Alma.{SCROLL}Que pena! Eu não sou o Líder, então{NEWLINE}nada de Insígnia!{SCROLL}Koga: Se quer saber onde está o{NEWLINE}verdadeiro Líder...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#21",
+      "source_sha256": "a945af545c93432412a9fc7a6bd02b1a925ee09a5b99ebd6e636887ac4e19918",
+      "text": "Koga: Olhe ali!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#22",
+      "source_sha256": "6d885b5404bb1086ea2fe35432b14d9716f77aa00bd587f2bf6dc7c0c49f994f",
+      "text": "Koga: Muito bem, Janine.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#23",
+      "source_sha256": "6fae3d8205c8e6668bbd7845023c15b32fc3289b8d5a7e49fc2cfeac0e5d962d",
+      "text": "Janine: Hi-hi, pai, é a primeira vez que o{NEWLINE}senhor me deixa pregar uma peça em{CLEAR}quem vem desafiar. Foi divertido!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#24",
+      "source_sha256": "b377c700ca68fb6073ab333f188bb2542ea5e9d740153accef621a87dbe4e70b",
+      "text": "Koga: Você aí, desafiante. Venha cá.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#25",
+      "source_sha256": "95818c34dd837a20b2840690e7e3047031191827ff349df5a130e87f6b136238",
+      "text": "Koga: Derrotar a minha filha Janine{NEWLINE}mostra que você tem habilidade. Mas{CLEAR}ganhar a Insígnia da Alma exige mais do{CLEAR}que habilidade.{SCROLL}Koga: Pelo que sei, dois amigos seus{NEWLINE}também vieram à Cidade de Fuchsia pela{CLEAR}Insígnia da Alma. Se quer o direito de me{CLEAR}desafiar, primeiro traga-os até mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#26",
+      "source_sha256": "bf96035b85740ca1d6f6ccc24e9a01c90e1bc1023f89e56f9d33bcaf6f1e318e",
+      "text": "Blue: Ai, esse Líder está fazendo{NEWLINE}mistério de novo. Diz que só conta as{CLEAR}regras do desafio quando nós três{CLEAR}estivermos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#27",
+      "source_sha256": "80fcf72244f8bffe97e1fe4d3d4239b1cfe1179d05939cebe5c90078a7630cb0",
+      "text": "Blue: Parece que o Líder Koga preparou{NEWLINE}um teste especial para nós.{SCROLL}Ele só vai contar as regras quando nós{NEWLINE}três estivermos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#28",
+      "source_sha256": "a762cc14e5d05abbcaed3d6663ce76c1144b124f98966a64fea29a42bed397e5",
+      "text": "Blue: Agora que está todo mundo aqui,{NEWLINE}vamos perguntar as regras a ele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#29",
+      "source_sha256": "bd8aee142d547297c9b70ef54b33a651703065df06f32aeba10c17b48a30188d",
+      "text": "Red: Se perguntarmos ao Líder Koga{NEWLINE}agora, ele deve explicar as regras{CLEAR}do desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#30",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#31",
+      "source_sha256": "88899094187274c6e369fbf17b088bb958a577c3ec0b213e9020d2823c0fe205",
+      "text": "Green: O Líder disse que explica as{NEWLINE}regras quando nós três estivermos{CLEAR}aqui. {VAR:0103:0}, sabe onde está o Blue?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#32",
+      "source_sha256": "7e40e8f8737ea5aae0b855079073eb5a38d78146d0807aced958482948f0b70d",
+      "text": "Red: O Líder disse que explica as regras{NEWLINE}quando nós três estivermos aqui.{CLEAR}{VAR:0103:0}, sabe onde está o Blue?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#33",
+      "source_sha256": "7af1640980fb76d16485e787d08da9fb0384e9e02e4af60cedcf4d6ac9378ed4",
+      "text": "Green: Se perguntarmos ao Líder{NEWLINE}Koga agora, ele deve explicar as{CLEAR}regras do desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#34",
+      "source_sha256": "d406b7c40c439d351d2bae49b58ea61d97b9863b3d3940bd7e34b86d9e5905bb",
+      "text": "Blastoise: Blas-to!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#35",
+      "source_sha256": "6d374ef0adb387b9baebb1a3c3b14756d9a20194729dd2322a781632446e6ac7",
+      "text": "Koga: Então chegou o último. Agora{NEWLINE}estão todos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#36",
+      "source_sha256": "82410bf3860b2fc9e99a3d39613c27beb7ff4d1ad62cb73df83e911b1213ad55",
+      "text": "Koga: Você aí, desafiante, venha{NEWLINE}até aqui.{SCROLL}Vou explicar as regras do desafio.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#37",
+      "source_sha256": "a862e55a8ca1e781079745fb845c1dc7558a6e9fbeeb03b1e45d53f96183e6ec",
+      "text": "Koga: Boas-vindas a todos ao Ginásio{NEWLINE}de Fuchsia.{SCROLL}O Presidente Goodshow me falou de{NEWLINE}vocês. Disse que são novatos{CLEAR}excepcionais e que há pouco ajudaram a{CLEAR}Líder Erika a destruir a base da Equipe{CLEAR}Rocket na Cidade de Celadon.{SCROLL}Para Treinadores tão capazes, as{NEWLINE}regras comuns seriam fáceis demais.{CLEAR}Por isso, criei um teste especial só{CLEAR}para vocês.{SCROLL}Se querem a Insígnia da Alma, precisam{NEWLINE}fazer este teste. Alguma objeção?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#38",
+      "source_sha256": "d9385aadfde53704c23e6da4e2a5a67c297f499c49843d2fd978d35e6e6c53ac",
+      "text": "Blue: Quem você quer assustar? Acha{NEWLINE}que temos medo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#39",
+      "source_sha256": "70251e3a92c87f93688be2170f60675c103c013aaa36839076ee77ab3051cc83",
+      "text": "Green: Hã??? Eu preferia{NEWLINE}ganhar a Insígnia do jeito{CLEAR}normal, sem complicação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#40",
+      "source_sha256": "985638d8df2085930abcb8346c77f835f0d548d5695d4d92879bcf98f1be704d",
+      "text": "Red: Sem problema. Aceito o teste.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#41",
+      "source_sha256": "8472ce2dc1f9661980d5e9d9b61e4f2211584c78b62d9e5378036cc6e43267f8",
+      "text": "{VAR:0103:0}: Sem problema. Aceito o teste.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#42",
+      "source_sha256": "db4dd1994c6bcfae8433cb30c83fd83a157e14b449a624d4d4ef52d76c600b49",
+      "text": "{VAR:0103:0}: Hã??? Eu preferia{NEWLINE}ganhar a Insígnia do jeito normal,{CLEAR}sem complicação.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#43",
+      "source_sha256": "7ca85311f4fc54f234d00bf70a3333fdaadb503c246f47992d8fe3aaafe8103d",
+      "text": "Koga: He-he. Se querem a Insígnia da{NEWLINE}Alma, não têm escolha. Vou explicar as{CLEAR}regras, então ouçam com atenção.{SCROLL}Koga: A nordeste da Cidade de Fuchsia{NEWLINE}há uma floresta. Normalmente ninguém{CLEAR}pode entrar, mas hoje abro uma exceção{CLEAR}para vocês.{SCROLL}Coloquei um sino na Floresta de Fuchsia.{NEWLINE}Vocês três devem entrar na floresta e{CLEAR}encontrá-lo. Só quem terminar com o{CLEAR}sino terá o direito de me desafiar.{SCROLL}Os outros dois ficam proibidos de{NEWLINE}desafiar o Ginásio de Fuchsia por{CLEAR}um ano.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#44",
+      "source_sha256": "1baeff5719d46e37e92e4b3e58026e26cfedbeac9352af5cb8aeb08ce5f26f6f",
+      "text": "Blue: Só pode ser brincadeira! Recusar{NEWLINE}desafiantes desse jeito é contra as{CLEAR}regras da Liga Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#45",
+      "source_sha256": "fdd297e107be8b51b44d4c2735e3fb7d00cc140f797a257c42f2bf78ca3e47f2",
+      "text": "Koga: Está nervoso porque teme não{NEWLINE}conseguir o sino? Se é tão covarde{CLEAR}assim, só posso dizer que o Presidente{CLEAR}Goodshow se enganou a seu respeito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#46",
+      "source_sha256": "d0e001b2e7d7f93008dd49158f858a419ef925009e114a0a7a20d0a60f8c1368",
+      "text": "Blue: Não me subestime! Quem vai pegar{NEWLINE}o sino sou eu, com certeza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#47",
+      "source_sha256": "bd78d1a5915243e1b3457c8caae14e6c5534afd0e0b5318a0ec2d7e65c589ac9",
+      "text": "Koga: Muito bem. E vocês dois,{NEWLINE}alguma objeção?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#48",
+      "source_sha256": "cb2696923080ca1e664f0beacec29bd36d38c53e559081cd535ee892a0ecbd99",
+      "text": "Green: Ai, do jeito que você armou{NEWLINE}isso, não tenho a menor chance de{CLEAR}pegar o sino.{SCROLL}Vou só servir de treino para {VAR:0103:0} e{NEWLINE}o Blue. Na pior das hipóteses, vou{CLEAR}juntar Insígnias em Johto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#49",
+      "source_sha256": "ad7d8cd6df43298e25caf54d1b8673cb940e9c7d6b70e51c854c966dce1eef35",
+      "text": "Red: É um belo desafio, mas não vou{NEWLINE}fugir dele.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#50",
+      "source_sha256": "9030c342d4d21c25f00292896df7d9deed21c745eb657e97b713cf0696f3a866",
+      "text": "{VAR:0103:0}: A chance de ganhar uma{NEWLINE}Insígnia? Como é que eu não ia tentar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#51",
+      "source_sha256": "bfbd10880bab77d5a685bb56321ceb6592f5b91caa1424fb4e739807d2176cbe",
+      "text": "Koga: Muito bem. O teste começa agora.{NEWLINE}Vence quem voltar aqui com o sino!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#52",
+      "source_sha256": "7b984aa17c8912f14f906818619b40b19579e550170bbaf2a124fcae727300c8",
+      "text": "Green: {VAR:0103:0}, Blue, não vou esperar{NEWLINE}vocês. Fui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#53",
+      "source_sha256": "1a06dc6ae4115ac42b830426091e34d566e789e74d4d9723568d38176608716d",
+      "text": "Red: {VAR:0103:0}, Blue, vejo vocês{NEWLINE}na floresta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#54",
+      "source_sha256": "80e11024c714d886853424b7e3d3fc9e4d2995bf4ccd108acabde265fd795cad",
+      "text": "Blue: Vamos, {VAR:0103:0}. É a chance{NEWLINE}perfeita de decidir quem é o melhor da{CLEAR}Cidade de Pallet!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#55",
+      "source_sha256": "7548931dbe2c2e9a431ec74de3ca47f74ba5d6841dd4319841be60c3c7d1ce47",
+      "text": "Koga: Há uma floresta a nordeste da{NEWLINE}Cidade de Fuchsia. Só quem encontrar{CLEAR}lá o sino ninja e trouxer para mim pode{CLEAR}me desafiar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#56",
+      "source_sha256": "b0436ee2e05f438a584f465cddb4190e38ccbb702458cd63654e7fa4bf851aed",
+      "text": "Koga: O filho de um casal, perdido há{NEWLINE}muitos anos, pode estar na Floresta{CLEAR}de Fuchsia? E por isso querem{CLEAR}procurá-lo lá?{SCROLL}Koga: A dor dos pais é igual em todo{NEWLINE}lugar. Vou dizer aos guardas que os{CLEAR}deixem passar. Avise que podem{CLEAR}procurar à vontade.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#57",
+      "source_sha256": "f73823b5163d671242871662609d4cbc2ac0fdbf9f85c9c01beb2a44556795a3",
+      "text": "Janine: Não se deixe enganar pela minha{NEWLINE}aparência. Sou a segunda melhor{CLEAR}lutadora do Ginásio de Fuchsia! Se{CLEAR}ganhar a Insígnia da Alma, batalho mais{CLEAR}umas vezes com você para aumentar os{CLEAR}PE de Ataque do seu Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#58",
+      "source_sha256": "051da572a49916d5c85e0244da88e056e2221d8f82e3dfa799a2fa4ec49e8fcb",
+      "text": "Janine: Agora você tem a Insígnia da{NEWLINE}Alma! Então, se me der 1 Fruta Rawst,{CLEAR}posso ajudar a treinar os PE de Ataque{CLEAR}do seu Pokémon. E aí? Quer?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#59",
+      "source_sha256": "084cff8a3fe20aa4a46670a5d9e68d3b41c40184c3e552755e3d95e6b308371a",
+      "text": "Janine: Se quiser treinar, me procure{NEWLINE}quando quiser.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#60",
+      "source_sha256": "c7c863cd55581db6f20f5b54a873a5674f1afb662c94d14ac7a9536f017b9ad9",
+      "text": "Janine: Muito bem! Que comece o treino{NEWLINE}ninja do Ginásio de Fuchsia!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#61",
+      "source_sha256": "68c14cdc2831185aeb6a0df43ef1892a600b9b900c34d450308f580a889078c0",
+      "text": "Janine: Uuh, você manda bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#62",
+      "source_sha256": "2bb65678d051ebfa9c75c9baf5cb7693469e257e122640455710ff608c92d77c",
+      "text": "Koga: Pelo que sei, dois amigos seus{NEWLINE}também vieram à Cidade de Fuchsia pela{CLEAR}Insígnia da Alma. Se quer o direito de me{CLEAR}desafiar, primeiro traga-os até mim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#63",
+      "source_sha256": "d37c55ac688f5c9af6884a72ee5160463342cd2895ad42b40e7ae9226d31df42",
+      "text": "Koga: E este é o meu telefone. É{NEWLINE}provável que lhe seja útil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#64",
+      "source_sha256": "631b4db39b0432fd5737aeb78b1d8e355dd5ff8fd907e0e653b8b2177807e912",
+      "text": "{VAR:0103:0} registrou Koga no Pokégear!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#65",
+      "source_sha256": "8239baf9c597c9a53c9d2d00c0128552f9577c6253c298323de93e6a8f56c7a4",
+      "text": "Koga: Eu acreditava que o Sr. Giovanni{NEWLINE}fosse o ponto mais alto a que um{CLEAR}Treinador pode chegar, mas você{CLEAR}conseguiu derrotá-lo.{SCROLL}Koga: Encontrar alguém tão forte dá{NEWLINE}vontade de trocar uns golpes. Você{CLEAR}também gostaria de uma luta comigo,{CLEAR}não é?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#66",
+      "source_sha256": "42fca35e0be8966bdc0b1ebd79ab7d8d55355801cbdb11a5e3e56694e98eda03",
+      "text": "Koga: Observe bem. Esta é a arte{NEWLINE}secreta de batalha de nós, ninjas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#67",
+      "source_sha256": "4ba2e938b7178a44ce580ea8b5c5be69a7d889d8ad23172f7cd48d80ef23b9f1",
+      "text": "Koga: Como eu imaginava. Só no{NEWLINE}combate de verdade se sente o quanto{CLEAR}você é forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#68",
+      "source_sha256": "65fa432402fb5945aad8ee4d5077110ae1fdea05fac16341c2df9fc92302e9e6",
+      "text": "Janine: {VAR:0103:0}, você é o número um da{NEWLINE}Liga, mas o treino não pode parar por{CLEAR}aí! Se me der 1 Fruta Rawst, ajudo você{CLEAR}a treinar os PE de Ataque. E aí? Quer?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#69",
+      "source_sha256": "7f3bbdeca99968a2c6d3532ad220f1f69f7d52721829fda4abe9902d1c907bff",
+      "text": "Janine: Você não tem uma Fruta Rawst.{NEWLINE}Volte quando tiver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#70",
+      "source_sha256": "7bbb3be606dc26213fcd87ffd06eb58ffedc9089acaf0d2a6ecae325b2c6c58b",
+      "text": "Koga: Prefere uma Batalha Individual ou{NEWLINE}em Dupla?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#71",
+      "source_sha256": "8f32ce1e97803bcbe94ad3f2608ae1a4d82f7a40c2237cd8d6099c39bef42e5c",
+      "text": "Individual",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#72",
+      "source_sha256": "481f2680a0375844f9f41931a9409cc03a6f442b7f4671a94a3e43bee9d213cb",
+      "text": "Em dupla",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#73",
+      "source_sha256": "a2658d4a6b191110d32f288c8fd11fbfc51eb6c5207e6119c9aa37b1519b40b6",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0506#74",
+      "source_sha256": "b107b6d293ec7f7cc208de3c64f3f1b1127cb440dbf2f5db3b971cf8622eeddc",
+      "text": "Koga: Você não tem Pokémon suficientes{NEWLINE}para uma Batalha em Dupla.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

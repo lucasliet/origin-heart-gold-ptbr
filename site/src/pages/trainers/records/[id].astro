@@ -10,28 +10,28 @@ export function getStaticPaths() { return trainers.map(t => ({params: {id: Strin
 const { t } = Astro.props as {t: Trainer};
 const profile = trainerProfileById.get(t.id)!;
 const headings = [
-  { depth: 2, slug: 'encounters', text: 'Encounters and locations' },
-  { depth: 2, slug: 'teams', text: 'Full teams' },
-  ...(profile.inactive.length || profile.unconfirmed.length ? [{ depth: 2, slug: 'other-teams', text: 'Inactive and unconfirmed encounters' }] : []),
+  { depth: 2, slug: 'encounters', text: 'Encontros e locais' },
+  { depth: 2, slug: 'teams', text: 'Equipes completas' },
+  ...(profile.inactive.length || profile.unconfirmed.length ? [{ depth: 2, slug: 'other-teams', text: 'Encontros inativos e não confirmados' }] : []),
 ];
 ---
 <StarlightPage frontmatter={{ title: profile.label, description: trainerSeo(t).description, seo: { title: trainerSeo(t).title, canonical: trainerSeo(t).canonical } }} headings={headings}>
-<p>{profile.teams.length} {profile.teams.length === 1 ? 'team' : 'teams'} across all documented encounters, including rematches and partner appearances. Choose a location below to find the team used there.</p>
+<p>{profile.teams.length} {profile.teams.length === 1 ? 'equipe' : 'equipes'} em todos os encontros documentados, incluindo revanches e aparições como parceiro. Escolha um local abaixo para ver a equipe usada ali.</p>
 {profile.note && <p>{profile.note}</p>}
-<p>Conditions can depend on story progress; see the <a href={url('/guide/')}>quest guide</a> for prerequisites. Teams are numbered by level for reference, not encounter order.</p>
-<h2 id="encounters">Encounters and locations</h2>
-{profile.encounters.length ? <TrainerEncounters encounters={profile.encounters} /> : <p>No active encounter has been identified for these teams.</p>}
-<h2 id="teams">Full teams</h2>
-<p>A trainer’s held items are not necessarily obtainable; item pages list how to get them.</p>
+<p>As condições podem depender do progresso na história; veja o <a href={url('/guide/')}>guia de missões</a> para pré-requisitos. As equipes estão numeradas por nível para referência, não em ordem de encontro.</p>
+<h2 id="encounters">Encontros e locais</h2>
+{profile.encounters.length ? <TrainerEncounters encounters={profile.encounters} /> : <p>Nenhum encontro ativo foi identificado para estas equipes.</p>}
+<h2 id="teams">Equipes completas</h2>
+<p>Os itens segurados por um treinador não são necessariamente obtíveis; as páginas dos itens listam como obtê-los.</p>
 {profile.teams.map((team, index) => <>
-  <h3>Team {index + 1} · {teamLevelRange(team)}</h3>
+  <h3>Equipe {index + 1} · {teamLevelRange(team)}</h3>
   <TrainerCard t={team} showPlaces expanded showProfileLink={false} />
 </>)}
 {(profile.inactive.length > 0 || profile.unconfirmed.length > 0) && <>
-  <h2 id="other-teams">Inactive and unconfirmed encounters</h2>
-  <p>These scenes cannot trigger, or their battle locations have not been established.</p>
-  {profile.inactive.length > 0 && <TrainerEncounters encounters={profile.inactive} caption="Inactive scenes for this trainer" />}
-  {profile.unconfirmed.length > 0 && <ul>{profile.unconfirmed.map(team => <li><a href={`#trainer-${team.id}`}>Team {profile.teams.indexOf(team) + 1} · {teamLevelRange(team)}</a>: encounter unconfirmed.</li>)}</ul>}
+  <h2 id="other-teams">Encontros inativos e não confirmados</h2>
+  <p>Estas cenas não podem ser acionadas ou seus locais de batalha ainda não foram estabelecidos.</p>
+  {profile.inactive.length > 0 && <TrainerEncounters encounters={profile.inactive} caption="Cenas inativas deste treinador" />}
+  {profile.unconfirmed.length > 0 && <ul>{profile.unconfirmed.map(team => <li><a href={`#trainer-${team.id}`}>Equipe {profile.teams.indexOf(team) + 1} · {teamLevelRange(team)}</a>: encontro não confirmado.</li>)}</ul>}
 </>}
-<p><a href={url('/trainers/')}>Browse all trainers</a></p>
+<p><a href={url('/trainers/')}>Ver todos os treinadores</a></p>
 </StarlightPage>

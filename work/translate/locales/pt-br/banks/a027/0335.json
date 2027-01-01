@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 335,
+  "source_bank_sha256": "aeab8e26e8e00918b9a46c8e18f943b1db96fd2f173ac0c279345e3c603501d6",
+  "strings": [
+    {
+      "ref": "a027/0335#0",
+      "source_sha256": "8fc064590354311ef7c9ba53601fbd2a3a47e54233000f73683012d55398292e",
+      "text": "Para atravessar o Túnel de Pedra, você{NEWLINE}precisa de um Pokémon que saiba Clarão{CLEAR}para iluminar a caverna.{SCROLL}Por acaso, tenho aqui um Bellsprout{NEWLINE}de primeira. Quer comprar para ajudar{CLEAR}na travessia?{SCROLL}Custa só $5000!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#1",
+      "source_sha256": "a2534e16280161ad1e1f9b8e689297f5be5dc271f882232d16a5efe4c0ccb5cd",
+      "text": "Vai explorar o Túnel de Pedra? Então vai{NEWLINE}precisar da MT de Clarão. Sem ela, não{CLEAR}dá para ver nada lá dentro!{SCROLL}Por acaso, tenho uma MT de Clarão aqui{NEWLINE}por $8000. Quer comprar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#2",
+      "source_sha256": "163a9181c619e664095d4f0f7345fb2ae6569dc695b102c6bb3cb876d5fd1cd2",
+      "text": "He-he! Com a MT de Clarão, atravessar{NEWLINE}o Túnel de Pedra é moleza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#3",
+      "source_sha256": "ff7074f7ab62f20dd66efb1faccaee3d66b70e1f5f8b3c16a394aead8c1402d5",
+      "text": "Se estiver sem dinheiro, dê uma volta{NEWLINE}pela cidade.{SCROLL}Pode ser que você ache uma Pepita ou um{NEWLINE}Pedaço de Estrela. Dá para vender por{CLEAR}uma boa grana!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#4",
+      "source_sha256": "d7a8ae41285f07d8111d6e81d2b4663d37087996dcda9e59b392c4a2aab855d4",
+      "text": "Ei, ei, ei! Se não tem dinheiro, nem{NEWLINE}venha querer comprar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#5",
+      "source_sha256": "1a7c1c8478218db8cd15955d60731da80bba90d911ca3f53b6d0b1bcb90f65e4",
+      "text": "Diz a lenda que o herói que venceu um{NEWLINE}demônio descansa no Túnel de Pedra.{SCROLL}Muitos estudiosos já vieram até aqui{NEWLINE}para explorar essa história.{SCROLL}Ouvi dizer que até um especialista{NEWLINE}da região de Johto veio de longe{CLEAR}para pesquisar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#6",
+      "source_sha256": "777ca687187d6474ddaa1e47f1cfa3c0406a31365c161302533fdb0a6972abc6",
+      "text": "Persian: Per-siiii!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#7",
+      "source_sha256": "21ba12a04370fa68fdf9484671efd298129a22ac628cfcb97559a346be93baf1",
+      "text": "{VAR:0103:0} comprou um Bellsprout!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#8",
+      "source_sha256": "3e6d1841c55da337603b0e30b713e502a73c1ccc6d32f2f9541742880a7f5def",
+      "text": "Dar um apelido ao Bellsprout?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#9",
+      "source_sha256": "60f355ec6e6ee22e8b96622e595706531a7da5ad53af376d9df8716b01bb811c",
+      "text": "O apelido será {VAR:0101:1}.{NEWLINE}Pode ser? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#10",
+      "source_sha256": "caba3aae6294369236291f6d5fb145d1bf86c93bdb4138f505cbfdc45221bef0",
+      "text": "A sua equipe está cheia. Mesmo{NEWLINE}que compre o Bellsprout, não há{CLEAR}onde colocá-lo.{SCROLL}Organize a equipe e volte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#11",
+      "source_sha256": "04dd67b9ce0204ee09cb291d2c4c7d1f3e9a692bb7bc674eaf36d69777e0dd4f",
+      "text": "Gabite: Gabiiiiii!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#12",
+      "source_sha256": "77f619f229df4e17e4c24b9bb30e390ccb29e3f18f14ffc8a33caf51fd221694",
+      "text": "Cynthia: Espero aqui para ver ou dou{NEWLINE}uma volta por outro lugar? Que{CLEAR}escolha difícil.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0335#13",
+      "source_sha256": "a5fc446ff88df2df987c2da8989b2fc7afc60cad2a3b4bae48b6ee7f9e2b0c15",
+      "text": "Cynthia: Ah, é você, {VAR:0103:0}.{NEWLINE}Parece que o Túnel de Pedra está{CLEAR}fechado porque há cientistas{CLEAR}trabalhando lá dentro.{SCROLL}Cynthia: Já que não tenho nada para{NEWLINE}fazer aqui, que tal uma batalha para{CLEAR}matar a saudade?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

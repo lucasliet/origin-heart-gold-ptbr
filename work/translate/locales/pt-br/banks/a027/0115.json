@@ -1,0 +1,2265 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 115,
+  "source_bank_sha256": "98c96256dd9fbfa7abfea01866ff787e30c1367161e1afffc80d751db80faa07",
+  "strings": [
+    {
+      "ref": "a027/0115#0",
+      "source_sha256": "b384be055b786c1413e3fbb0598f00e9c1602508ee5f02447320b616ae75c05a",
+      "text": "Adoro coisinhas pequenas. Se tiver{NEWLINE}umas miudezas, a vovó aqui troca por{CLEAR}algo maior.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#1",
+      "source_sha256": "5b0813e98dd573a3fbe28dbb6516f39082e7fc5aba0433423798a0720133bbe8",
+      "text": "Boas-vindas! Somos uma loja de{NEWLINE}itens baratos.{SCROLL}Vendemos itens raros que nenhuma{NEWLINE}outra loja tem, mas só um por dia. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#2",
+      "source_sha256": "2bed7fa25e0fc413a553a1e8b5fa62b6bfe328e8fd57ceee35f242f9c4796d7d",
+      "text": "{VAR:0108:0} custa ${VAR:0135:1}. Quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#3",
+      "source_sha256": "dda554647cbb5e47f8b0390af8aef18ff4df5cd4f027f9894b5c8a7a4d081f61",
+      "text": "Obrigada.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#4",
+      "source_sha256": "a567dbd7691a3a6b51fb4a3389bcbb298a47960d6c990dcee88256589e208650",
+      "text": "Você guardou {VAR:0108:0} no{NEWLINE}Bolso {VAR:0112:1}. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#5",
+      "source_sha256": "c25429dfbe08b9b503ca6e33ddf7103dffe4626e3946d84127c126133b44367a",
+      "text": "Você já comprou esse. Estou sem{NEWLINE}nenhum no estoque. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#6",
+      "source_sha256": "b5bbf01f78182441ae93fca0e7ec7a81f303ad9ba61b1332a0155151bc49b83c",
+      "text": "Parece que falta dinheiro. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#7",
+      "source_sha256": "293ebbf3fa8006fd3db2799a0baff54ace2bf30d1c5a362998004d2bf6ac7cdd",
+      "text": "A sua Mochila parece cheia. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#8",
+      "source_sha256": "4583caa5ad466d03c85319b7eddd5ef40e33817c53b812deafe08a79760039dc",
+      "text": "Fechamos por hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#9",
+      "source_sha256": "14c1277c9ef04770e85b048e0114c7901e8f105666ecc15b3c70d5537132a736",
+      "text": "Passe por aqui outra hora.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#10",
+      "source_sha256": "4cc34650bafbc6c44ff30ce4b4840e4746b60d4050d9ca58693f38b773c0f75a",
+      "text": "Boas-vindas! Este é o{NEWLINE}Salão Pokémon!{SCROLL}Sou o talentoso irmão mais velho dos{NEWLINE}Irmãos Cabeleireiros. Deixo o seu{CLEAR}Pokémon lindo por só $500!{SCROLL}O trato deixa o pelo mais bonito{NEWLINE}e faz o Pokémon se apegar mais{CLEAR}ao dono.{SCROLL}E então? Quer um corte? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#11",
+      "source_sha256": "bcfa3986ddefd6fd9a3328bb0fdb1bc0d85937d685038f522a5affa24db2da4b",
+      "text": "De qual Pokémon devo cuidar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#12",
+      "source_sha256": "60e97744cc7338a357f5494869011d421ec3d413ef2749e13b279aa139f581ae",
+      "text": "Certo! Veja só ele ficar lindo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#13",
+      "source_sha256": "e931efc9182f18e4dc3f2443628bdcc67cfb9c3b1b50aa97df4f8f55b745615e",
+      "text": "Pronto! Terminamos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#14",
+      "source_sha256": "91bb4787d67b69825d9391a504a670069704145849cd9333e90f7bcdf9e4aa91",
+      "text": "É mesmo? Que pena!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#15",
+      "source_sha256": "6bcecd0a6af9c8d326cda73ee8fdf002ddc1bdcdd39d0315bbbba738838b02cc",
+      "text": "Parece que falta dinheiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#16",
+      "source_sha256": "082c60bc971c752a430a509c53bd794edec0c061ea8feef259057b3d1ab99683",
+      "text": "Só faço um corte por dia, desculpe. Já{NEWLINE}encerrei por hoje.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#17",
+      "source_sha256": "10e24a76480bf9652a4de4848aa0a99912676cd4a2a779f3cc6efb669c91e940",
+      "text": "Boas-vindas ao Salão Pokémon!{SCROLL}Sou o mais novo dos dois{NEWLINE}Irmãos Cabeleireiros!{SCROLL}O meu forte é o preço baixo! Deixo o{NEWLINE}seu Pokémon lindo por só $300!{SCROLL}O trato deixa o pelo mais bonito, e{NEWLINE}ele se apega mais ao dono.{SCROLL}E então? Que tal? Quer que{NEWLINE}eu faça? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#18",
+      "source_sha256": "e13e623b7d97cbfbe23be367c65dc9a2364bf715722d87e9551996967de1739b",
+      "text": "Certo, qual Pokémon devo ajeitar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#19",
+      "source_sha256": "94674bd99857bc3c0f7075043bba95419afbcc06b8942c5e9494cc218708d61c",
+      "text": "Certo! Vou caprichar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#20",
+      "source_sha256": "e931efc9182f18e4dc3f2443628bdcc67cfb9c3b1b50aa97df4f8f55b745615e",
+      "text": "Aí está! Tudo pronto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#21",
+      "source_sha256": "15f64f6707d390c1334db18f3f9c86b6f91faf9189e8b0b6d2a38c28a3b9b596",
+      "text": "Não? Que decepção!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#22",
+      "source_sha256": "6bcecd0a6af9c8d326cda73ee8fdf002ddc1bdcdd39d0315bbbba738838b02cc",
+      "text": "Parece que falta dinheiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#23",
+      "source_sha256": "b8f916e7d8e830b7ae57659db3ec8892144c9c35d9a6b1566fe4abee552fd779",
+      "text": "Sinto que na próxima não vai dar certo.{NEWLINE}Melhor eu fechar por hoje!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#24",
+      "source_sha256": "dbbadee42bf5a73fc0de1d04109bad0645aee4b4d651ef00a1b2351680388ee0",
+      "text": "{VAR:0100:0} parece um pouco mais feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#25",
+      "source_sha256": "c036f44cf1c524ef124777cb629d4561ca8a6c0fa6e37aa29e39eb458f26828a",
+      "text": "{VAR:0100:0} parece feliz.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#26",
+      "source_sha256": "71642785a0b7fa97befc9279bcd4274e0c18c8fc61a3e780f5efcc06530fc3eb",
+      "text": "{VAR:0100:0} está radiante!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#27",
+      "source_sha256": "77fa4dc48cd84aaaf95d6571ba0912306f816d23e99adc9a736f90e41eda4378",
+      "text": "ENTRADA PROIBIDA A PARTIR DESTE PONTO",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#28",
+      "source_sha256": "a96ed4beb71f6330851ac90c82f54c0225b48e6fd47115d0b03778f1ad302813",
+      "text": "{VAR:0103:0} inseriu a Chave do Porão.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#29",
+      "source_sha256": "94625a13b98854c764537440016f7ba8cab3c269ef94a2dcce803cee424b3036",
+      "text": "Oh, boas-vindas! Boas-vindas ao{NEWLINE}Estúdio de Fotos de Recordação.{SCROLL}Não tiramos fotos comuns{NEWLINE}de lembrança!{SCROLL}Escute só: aqui você se fantasia{NEWLINE}de membro da Equipe Rocket para{CLEAR}a foto!{SCROLL}E então? Quer tentar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#30",
+      "source_sha256": "4bba379deedf61cc4e007c56150383c8fb59db55c9c7bb199f3c8827946303d4",
+      "text": "Fique na frente da câmera assim que{NEWLINE}trocar de roupa, por favor.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#31",
+      "source_sha256": "7d4c3a48672f5f5f017a9b37dc02189bbfaf8a3281273e3e4a6f449f51cf20d5",
+      "text": "Lá vai!{SCROLL}Quero ver aquele{SCROLL}ar de “O mundo é meu!”! Certo,{NEWLINE}diga xiiis!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#32",
+      "source_sha256": "823475bd003fd857881ae8d303e03e4e77f72ff85fe38ba74c14375cfb4c633c",
+      "text": "Bom trabalho.{SCROLL}Você pode ver a foto no PC.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#33",
+      "source_sha256": "55cdfff5d53a4c752b729f53a3465b80893bffd2e0e07ea7a40a2acdb1c39dde",
+      "text": "Aqui você tira foto com o uniforme{NEWLINE}da Equipe Rocket!{SCROLL}Quer tentar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#34",
+      "source_sha256": "7ad9b543a6ed9573d09c1ac59aeb82eec2865fc6ac9b566d7d1963b08cdd3ecf",
+      "text": "...Faz sentido.{SCROLL}Ninguém deveria admirar a{NEWLINE}Equipe Rocket.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#35",
+      "source_sha256": "55e54e7a5a00c038e988edff89894b6b2d9791db47fa796a21d35de1d0ddfa53",
+      "text": "Hum? O seu Álbum de Fotos parece cheio.{SCROLL}Desculpe, organize as fotos no PC{NEWLINE}primeiro e volte depois.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#36",
+      "source_sha256": "06bc6dff15f849cb7e5557be480c94d718b200685c139ebec07dce82bf89a758",
+      "text": "Hã? Você também é recruta?{SCROLL}Se vamos pôr mais gente na operação da{NEWLINE}Torre de Rádio, vão faltar uniformes da{CLEAR}Equipe Rocket.{SCROLL}Aí ouvi dizer que o estúdio de fotos{NEWLINE}tinha alguns, então fui lá e roubei um.{SCROLL}Que hora perfeita! Vamos, troque-se{NEWLINE}aqui mesmo.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#37",
+      "source_sha256": "bed7b53af3a4a67671ea211cf57eab5f30bb8b5902007a86c02a4966910cb548",
+      "text": "Hum, até que ficou bem em você!{SCROLL}Mas passear pela cidade com essa roupa{NEWLINE}e assustar as pessoas não seria legal!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#38",
+      "source_sha256": "594838eed5035fd8de209c5c390ff5fa307eef49d88f3ff0a0ac29061bbab1aa",
+      "text": "Oh, com licença!{SCROLL}Esta sala é só para Treinadores fofos{NEWLINE}que têm Acessórios.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#39",
+      "source_sha256": "ff8766c47dfc23974a5ff0b7995197b2ab74617faeab3c34a2effeb2ff6343c4",
+      "text": "Os seus Pokémon são{NEWLINE}tão encantadores!{SCROLL}Se eles se arrumarem aqui,{NEWLINE}vão ficar ainda mais, mais,{CLEAR}MAIS encantadores!{SCROLL}Aí posso pendurar uma foto{NEWLINE}especialmente para você na sala lá{CLEAR}do fundo!{SCROLL}E então? Quer tentar? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#40",
+      "source_sha256": "7a489eb28f6f6f7040416bb9af3c104d544673d53e5428d942d946f71852e911",
+      "text": "Francamente! Que pessoa fria...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#41",
+      "source_sha256": "6ae71c14dcb6a861e0b43594bfc00fa7d44634d23d82d45904926d84f3402b54",
+      "text": "Ótimo, ótimo! Então vamos começar!{SCROLL}Você... precisa de explicação? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#42",
+      "source_sha256": "2bbb539925a1f605dc5a24e271d10113ae6f1ec2bb1c4bd202e57770d6620072",
+      "text": "Ai, qual Pokémon será que você{NEWLINE}vai arrumar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#43",
+      "source_sha256": "e4105eab21898a150abb50b2adc463691df08ff4b6992883ee9e7c5d114edeb2",
+      "text": "Hi-hi-hi... Tomara que fique{NEWLINE}uma gracinha!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#44",
+      "source_sha256": "70944fba3052333ff87b8fd207df21612e38eed4f29c2955ca575d86dc5303bc",
+      "text": "Escolha os Acessórios de que{NEWLINE}gostar na sua Caixa de Moda e{CLEAR}ponha no seu Pokémon!{SCROLL}Quando terminar, penduro a foto na{NEWLINE}sala lá do fundo.{SCROLL}Se você misturar registros, dá até{NEWLINE}para receber as fotos dos amigos!{SCROLL}Enfim, vamos só{NEWLINE}experimentar primeiro! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#45",
+      "source_sha256": "e52d08c926c14ed4be5cab9ef0abd47bee9ed03a773e4ab7c4fd9372b30deb81",
+      "text": "Obrigada pelo capricho! Vamos{NEWLINE}pendurar a foto pronta. Ah, e ela{CLEAR}precisa de um título!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#46",
+      "source_sha256": "14331f781c93d079faed33fc281ec67fa1c6798e18701793925f8073f3c871fa",
+      "text": "{VAR:011C:0} ... ... ...{SCROLL}Sim, sim, entendi! Está deslumbrante!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#47",
+      "source_sha256": "e7c4947e4bb03113b538b23b1fd1785081ed546531dc539b9a38d0084656bfd4",
+      "text": "Ai, não! Sem um título, parece que falta{NEWLINE}alguma coisa.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#48",
+      "source_sha256": "d15f5df4909e7995748acd8a704a744c7450d5ed8daa7e4f216588e53c650325",
+      "text": "Oh... Vai deixar sem nada mesmo?{NEWLINE}Que tristeza!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#49",
+      "source_sha256": "bcbe92fd5b12221840bd003cdccee13ad2f5cd02c66a66c034d380b3d8c0a148",
+      "text": "Se arrumar um Pokémon de novo,{NEWLINE}troco a foto exposta por uma nova!{SCROLL}Quer arrumar um? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#50",
+      "source_sha256": "1a60bd640e9a0fb6c3a4e62ab22e1d6af8fabcd008c499af6321a8664db8fb9b",
+      "text": "E se eu também me arrumasse e{NEWLINE}pendurasse uma foto...?{SCROLL}O título seria... Hmm... que tal{NEWLINE}“Paraíso das Garotas”?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#51",
+      "source_sha256": "d83903574434744333b1a5c4e13b10835532b1d4e465610f0e967081394fe10b",
+      "text": "Ai, isso é um Ovo. Ainda não dá{NEWLINE}para arrumar.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#52",
+      "source_sha256": "7ca22b331de6b796741a6805c512aa2dbbee4923dcdb35405e63e353e817e9a8",
+      "text": "A sua foto agora está exposta na sala{NEWLINE}lá do fundo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#53",
+      "source_sha256": "369ddaf2b9ec68676b3c3f908db0319f27569430f431b9216a6fde553e42aec8",
+      "text": "É uma moldura para retratos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#54",
+      "source_sha256": "d2d4f259ef88768ec4a496634c5ef867d1ea0c435cd7a4b45fcf8e2de907f7e2",
+      "text": "Boas-vindas! Temos Acessórios aqui.{SCROLL}Ah, espere! Ah! O seu Pokémon é{NEWLINE}superfofo! Ah! Ia ficar perfeito!{CLEAR}Absolutamente perfeito! Compre um!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#55",
+      "source_sha256": "545b8047e685a23d13251d55e0a85850cb0c268e00f782446ac0b77cdf93169b",
+      "text": "Uns membros da Equipe Rocket de preto{NEWLINE}andavam correndo em pânico...{SCROLL}Achei que estavam aprontando algo, mas{NEWLINE}foi você que deu naqueles Rockets{CLEAR}uma... Quanta força!{SCROLL}Nesse caso, o lendário...{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#56",
+      "source_sha256": "5a9cbafdb326fbff4d2fb02c3e144059b4ee871bf5f4f8ea78ebc7c0e1d0ff7c",
+      "text": "Ho-ho-ho! Não digo mais nada.{SCROLL}Bom, já vou indo!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#57",
+      "source_sha256": "eeca2150bb534b3a5fb9c4a253ebb3a743732f037ec8e6a59c46d4fe99d64290",
+      "text": "Boas-vindas!{SCROLL}Este é um sorteio de Acessórios.{NEWLINE}Nunca se sabe o que vai sair.{SCROLL}Quer tentar por $100? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#58",
+      "source_sha256": "8d1167dc87c8d03685122c094fa4679fe98a6210f7615a7377dda7040571606a",
+      "text": "Uau, que demais! Quantos Acessórios e{NEWLINE}papéis de parede!{SCROLL}Vá em frente e arrume os seus Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#59",
+      "source_sha256": "57d541f7dbc4b5a6e65306ee6df709b9513f72b99ed68825f862586d353c6b5d",
+      "text": "Tchau! Volte para brincar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#60",
+      "source_sha256": "e6f25849061e357e29943dc16896e999ea0f4402afcff186bac8fa97b2cbd59c",
+      "text": "Ah, não! Falta dinheiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#61",
+      "source_sha256": "284c3c8439462a87f78620e95a5656ffd4443338a8ec036924e4a8e4454695d2",
+      "text": "Lá vai!{SCROLL}.................. ..................{NEWLINE}...... Você ganhou!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#62",
+      "source_sha256": "f3ce8b170dbee90d9d92860da08dbc4723dc2717f29eb024ca18e6befe298497",
+      "text": "Que tal um papel de parede?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#63",
+      "source_sha256": "aa23553133a7ce00317c7b69a386b72ae45cbabdd8e6bff16a7b2d02e37971a2",
+      "text": "Tchau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#64",
+      "source_sha256": "1fec85d00fbfcf6032029d785ac7f7884b8ad391fa1ffacae8847c4212c62710",
+      "text": "Ah, não ganhou. Que pena.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#65",
+      "source_sha256": "2dcda27144f8d039fa8e5fe069f9c3d692ad3b1529ae3a4a0a5b9d8b1a982ad1",
+      "text": "O item de hoje é um PP Máximo. São $3000{NEWLINE}cada. Quer comprar um?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#66",
+      "source_sha256": "50930bdf011f1b8cc28787fb084bd9cb418b7e365c8e68831f7da71632d0d0c4",
+      "text": "O item de hoje é um Doce Raro. São{NEWLINE}$5000 cada. Quer comprar um?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#67",
+      "source_sha256": "a32dda631a4d53c5d6248f3247afb9d6da3f73ec5b817ffd5b53c1eff9e0e8f4",
+      "text": "O item de hoje é um Elixir Máximo. São{NEWLINE}$2000 cada. Quer comprar um?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#68",
+      "source_sha256": "0df1cd8380727712b085b21574e24146addd13cd6c271145f79a23a2383b2fe7",
+      "text": "O item de hoje é uma Fruta Lum. São{NEWLINE}$500 cada. Quer comprar uma?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#69",
+      "source_sha256": "24045ab530cc79a75ff8acb9f7913a95a70cb7a121f0c1faafd625b0eb5dedd1",
+      "text": "O item de hoje é a Cinza Sagrada. São{NEWLINE}$8000 cada. Quer comprar uma?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#70",
+      "source_sha256": "676ea62d66aa07c4632a82868442817807279c6d6d264725112a0912e17db2e7",
+      "text": "O item de hoje é uma Escama de Coração.{NEWLINE}São $5000 cada. Quer comprar uma?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#71",
+      "source_sha256": "c57b370c8d3dcf4b94078d0767aacae50c61566267bff0b58e950e446e58372a",
+      "text": "O item de hoje é uma Bola Esporte. São{NEWLINE}$1000 cada. Quer comprar uma?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#72",
+      "source_sha256": "3991e3262ee2268ad47e790ffa4ed0a947eedb8ad25e574ca1b100c500c42802",
+      "text": "Aqui está. Pode pegar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#73",
+      "source_sha256": "c6b20490692a03cc259c9a16e364a557579b29ddb8944c2b54e7e233f9e189dc",
+      "text": "O estoque de hoje acabou.{NEWLINE}Volte amanhã.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#74",
+      "source_sha256": "54285c0ad81e2768485b2a81e9a0228a3b8a9c731c54f23a55c6c678cccdb550",
+      "text": "6 Pérolas por 1 Pérola Grande",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#75",
+      "source_sha256": "5e7e47c3d9f25cedb92faf21cff1446d3e58b72ee59f287167e13741d4d86c13",
+      "text": "5 Poeira Est. por 1 Pedaço Est.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#76",
+      "source_sha256": "4530e7174612c6b353f93d206eee8f46e578e1f384192e0d51cee49844cf465f",
+      "text": "3 Reviver por 1 Máximo Reviver",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#77",
+      "source_sha256": "b2b602c8f3ef13f3da42963e73fe545f3fd2513eb5b756824a533c989b25784a",
+      "text": "Agora não",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#78",
+      "source_sha256": "f681845e1b99533cf9a98d69247ca7d5ed6c4de06f66011a8382cbfa68deb71a",
+      "text": "Você não tem o suficiente disso.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#79",
+      "source_sha256": "88441e58b8f307d760b574aa108c5ff56bf42cac5731e22592bf1dd0b423e01b",
+      "text": "Certo, fico com as suas coisinhas. Esta{NEWLINE}grandona agora é sua.{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#80",
+      "source_sha256": "be1a53007450aa69bed2cccff8ef6a7c9a89b9894643e6ddf6b340288aa48422",
+      "text": "Os seus Pokémon são tão encantadores.{SCROLL}Se você tiver uma Caixa de Moda,{NEWLINE}podemos tirar uma foto única que mostre{CLEAR}o encanto deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#81",
+      "source_sha256": "0f0a16b212c27b693f2ef0fedcd1e63ad90591920db4b0cd566454a9c002c03e",
+      "text": "Boas-vindas!{SCROLL}Este é o sorteio de Acessórios, em que{NEWLINE}nunca se sabe o que vai sair! São $100{CLEAR}por tentativa.{SCROLL}Ah, você não tem uma Caixa de Moda,{NEWLINE}então não posso deixar tentar.{CLEAR}Sinto muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#82",
+      "source_sha256": "8a3f7e4d9faedd9fbbe67bafddd0a5e225c2fe13399b93e192a0afdbf78bde7a",
+      "text": "Essa gente, francamente. Esta rua de{NEWLINE}lojas subterrânea era ótima, e viraram{CLEAR}tudo de cabeça para baixo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#83",
+      "source_sha256": "fac86a50620503d5ac2e4e697255b9ecf14c10b4fbb063a0dc26834bb2b75613",
+      "text": "Oh, você é...! Você é {VAR:0103:0}, número{NEWLINE}um da Liga, não é?! Que bom que está{CLEAR}aqui. Pode dar um jeito nesses{CLEAR}baderneiros das batalhas clandestinas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#84",
+      "source_sha256": "5b80d6ae3efa4e0917f5cb2f0477649a45fcf20c15916f583301d5e1db142cb9",
+      "text": "Você é o número um da Liga! Como pode{NEWLINE}deixar essa baderna rolar solta aqui?{CLEAR}Pode dar um jeito nesses baderneiros{CLEAR}das batalhas clandestinas?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#85",
+      "source_sha256": "ab00d8c1e2335633f5ba4ae5f0725a3685fb93beaae32b41dec52124589ad1c4",
+      "text": "{VAR:0103:0}: Parem! Chega de brigar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#86",
+      "source_sha256": "58d05da0c2b38e438dace30f36aa2aa8fd677006bdb9a1a99cb3e149f9aa1f4e",
+      "text": "{VAR:0103:0}: Já chega! Todos vocês, parem{NEWLINE}agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#87",
+      "source_sha256": "3631e339d003e136eb9cfcb331bf8b2575d4e490ef4597c1a1faed6786fd6040",
+      "text": "Oh! Juventude! Você parece ter força e{NEWLINE}senso de justiça. Por favor, vá deter{CLEAR}aqueles jovens que fazem batalhas{CLEAR}clandestinas ali na frente. Se{CLEAR}continuarem assim, nem nós, vendedores{CLEAR}do Subterrâneo, nem os visitantes{CLEAR}teremos sossego.{SCROLL}Por favor, pode dar um jeito{NEWLINE}nesses baderneiros?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#88",
+      "source_sha256": "626512728ef3c1c5bd34644619a6f516983804010e5728c86e2910899ca8287c",
+      "text": "Não quer se envolver... Achei que{NEWLINE}tivesse um senso de justiça de verdade.{CLEAR}Pelo visto, me enganei.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#89",
+      "source_sha256": "00b4f887e50607bf544ac82e267a5187c854022a9a10f4f30ad72c3564dc023e",
+      "text": "Por que os jovens andam tão doidos{NEWLINE}por briga? Eu ia fazer um negocinho{CLEAR}aqui, mas, graças a eles, nem consigo{CLEAR}abrir a banca.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#90",
+      "source_sha256": "794308d4c357c338b17f6487554e45eb1e0e9bda1ea659159527e12ade48402b",
+      "text": "Ei! O que está fazendo?! Não vê que{NEWLINE}estamos no meio de uma batalha?! Saia{CLEAR}da frente!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#91",
+      "source_sha256": "2f8267a89ad55e6b6ccc4831c09edd812a53e8086c49c33d7eb1ae014dd1ea59",
+      "text": "---",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#92",
+      "source_sha256": "6d24b94999a2e59a3de28d2f4c4ce54b4dbbc1010516253f22267e92d18e33db",
+      "text": "O título é meu. Parem com isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#93",
+      "source_sha256": "708c4d1288b7be965c06550627d18c8d87e9b0e30203c048d71f20c34253d5be",
+      "text": "Vocês são ruins. Que vergonha",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#94",
+      "source_sha256": "d9c06a959e5802128c86dc9e258123642fbfaa9c0737525ee7b424566858384b",
+      "text": "{VAR:0103:0}: Sou {VAR:0103:0}, número um da{NEWLINE}Liga. As batalhas de vocês aqui{CLEAR}atrapalham a vida das pessoas, então{CLEAR}ordeno que parem agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#95",
+      "source_sha256": "83f207c2e8ac62e16be05b8b83c19dfa4a76c656461e465f4e119c9c6fb6987a",
+      "text": "C-C-Campeão da Liga?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#96",
+      "source_sha256": "28cc02be2816c10d6632d381dd23f403d213e05451617db4d9983375cb9e4597",
+      "text": "É sério? Esse tampinha é {VAR:0103:0}, o{NEWLINE}lendário Treinador mais forte?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#97",
+      "source_sha256": "af182c4bd074e7ef7666935f27831a6188624b4a9ec8fb1e96a7541023e6bceb",
+      "text": "Não ache que pode posar de Campeão e{NEWLINE}enganar os outros só porque se veste{CLEAR}como o Campeão da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#98",
+      "source_sha256": "7fbe927e4e91d2bcd2e7f6fa0464b714f64eaa8a1791834167568b35a16905d6",
+      "text": "Ei, vire-se e deixe a gente ver a cara{NEWLINE}desse tal Campeão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#99",
+      "source_sha256": "2604644c3c20ce39f139f3c26431a87a0703e756ab0d14d902837f10a7a1acaf",
+      "text": "Sabe, olhando de perto, essa peste até{NEWLINE}parece um pouco {VAR:0103:0} da TV.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#100",
+      "source_sha256": "709d4a4c1e8b97fe20a1a8c1a4727d06b09d861d0baa1efafe824435bda70650",
+      "text": "Calem a boca, todos vocês! É mesmo...{NEWLINE}{VAR:0103:0}, número um da Liga!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#101",
+      "source_sha256": "eb0e0c4c02a62c7e6bca64ad71876451869c9c3e578a918ab2f83206af58aa28",
+      "text": "Você é mesmo o número um da Liga?!?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#102",
+      "source_sha256": "c4bfe70428ebc855ec8c9611ceea4bd181b07052652f1251db3a32d18c7095a1",
+      "text": "O que estão fazendo parados{NEWLINE}aí?! Corram!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#103",
+      "source_sha256": "086525c0d368e8322d61954bd5e1784f5c3cec1b817b07ce790e75c452685b2a",
+      "text": "Sem esses arruaceiros, o Subterrâneo{NEWLINE}enfim pode voltar ao normal. Obrigado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#104",
+      "source_sha256": "7ebd0b212618a66a44552f2fd96a1e872a801032526e1133156615ac1d4cba01",
+      "text": "Meu jovem, não entendi direito que{NEWLINE}palavras mágicas você disse, mas são{CLEAR}poderosas! Espantou aquele bando{CLEAR}inteiro de uma vez.{SCROLL}Graças a você, a minha banquinha enfim{NEWLINE}pode abrir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#105",
+      "source_sha256": "3c29193bf2cd949b8d32b6ffaf390f24292222c8a1283fe264b513b90a156318",
+      "text": "Mocinha, não entendi direito que{NEWLINE}palavras mágicas você disse, mas são{CLEAR}poderosas! Espantou aquele bando{CLEAR}inteiro de uma vez.{SCROLL}Graças a você, a minha banquinha enfim{NEWLINE}pode abrir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#106",
+      "source_sha256": "87fa2b3ab0cc4b8eb86d6c4d0d8d452d23a88d40381e410fb2fe2aaa19f03dd3",
+      "text": "Crystal: Uau, {VAR:0103:0} é isso aí! Assim{NEWLINE}que ouviram o seu nome, fugiram sem nem{CLEAR}olhar para trás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#107",
+      "source_sha256": "c9e7b642dd165f4275e0760c5da241dad7a4cfd7d82a16455143e754b4031e3c",
+      "text": "{VAR:0103:0}: As batalhas de vocês são{NEWLINE}fracas demais. Sugiro que parem de{CLEAR}ocupar espaço e passar vergonha.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#108",
+      "source_sha256": "18492507bb7f78ab21a0a767d71c24c8473db8a378c08898324b7098c85d7d6e",
+      "text": "{VAR:0103:0}: Com um nível desses, vocês têm{NEWLINE}coragem de batalhar na frente de todo{CLEAR}mundo? Quem é ruim assim não devia nem{CLEAR}dar as caras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#109",
+      "source_sha256": "5c02d60b3481c743dea54718020fc35c549c6dd78b967e26d510611787d048cf",
+      "text": "Ha-ha-ha-ha-ha!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#110",
+      "source_sha256": "fef52df7b970d093841db1854fc756f76abc1ab86c08cc42e71456b4ecbd805c",
+      "text": "Ei, pessoal, ouviram essa? Tem gente{NEWLINE}dizendo que somos fracos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#111",
+      "source_sha256": "a1cf7b62854a74fe6cfb2de20bad0b1aaf7dc772c1920978e0ca8d7b4e34121a",
+      "text": "De onde saiu esse Treinador de várzea?{NEWLINE}Pare de se achar tanto.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#112",
+      "source_sha256": "b8efad2c1e5c505c4a9c6c7453a17b7f3a634c0f9e5c07a6a7f0ef99fdc6e320",
+      "text": "Pelo visto, essa peste está pedindo{NEWLINE}uma surra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#113",
+      "source_sha256": "398d18231ad27bf53ee440d5e0f2d126bebf97b81f8f11143a8d3def556811d2",
+      "text": "Me ponham contra essa peste na{NEWLINE}próxima! Vou mostrar a ele como{CLEAR}sou “fraco”!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#114",
+      "source_sha256": "45bf8181562adbfffb51ca3f651ab15c295e0e5b0b3baba77b23bd5a637708c7",
+      "text": "Me ponham contra essa peste na{NEWLINE}próxima! Vou mostrar a ela como{CLEAR}sou “fraco”!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#115",
+      "source_sha256": "cc5e345b31c0fdaf3a188f105270c25d0fe2f1d16197c48a24ec30081b94a00e",
+      "text": "Vou explicar assim. Em Goldenrod, fora a{NEWLINE}Whitney, a Líder do Ginásio, ninguém{CLEAR}ousaria dizer que batalha melhor do que{CLEAR}nós, os clandestinos!{SCROLL}Se quer nos expulsar, vença os 6{NEWLINE}Treinadores das batalhas daqui. Se{CLEAR}perder, deixa $100.000, dá cem tapas{CLEAR}na própria cara e some.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#116",
+      "source_sha256": "f782e55f9efa9f580dc4dc7e0fe1365023310df6478611bc96d3db34e706f190",
+      "text": "{VAR:0103:0}: Tá, fechado. Se eu{NEWLINE}ganhar, vocês nunca mais voltam{CLEAR}ao Subterrâneo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#117",
+      "source_sha256": "6ac87dcdf6bcb01bac63dd09ee1b260753ce8f3e0c91dacbe55e34d3914922c6",
+      "text": "Oh... Não tem medo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#118",
+      "source_sha256": "71c1928e7286fc4ed795ebca7b40bd5ee263de9ddd9a1201e2134539fbaed435",
+      "text": "Tá. Se quer se humilhar, não nos culpe.{NEWLINE}Temos 6 Treinadores. Você vai{CLEAR}enfrentá-los em 3 rodadas de Batalha{CLEAR}em Dupla, 2 Treinadores de uma vez em{CLEAR}cada rodada. Sem descansar nem curar{CLEAR}no meio.{SCROLL}Se vencer até o fim, nunca mais{NEWLINE}voltamos aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#119",
+      "source_sha256": "4ce9fa2e8b8d4aaf7cdeb731f785406f1bc34bf7be43c882e24a3ab39b719de9",
+      "text": "Se não há problema, vamos começar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#120",
+      "source_sha256": "98c1080cdce11a317e66032072e562da47791ed576ab5155283a1930cad79d2c",
+      "text": "Crystal: Parem aí!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#121",
+      "source_sha256": "f83ad0cb1b59ad15bf9c66fcdf5889077337b334ab70ad8683d151cccd9764f4",
+      "text": "E de onde você surgiu, menininha?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#122",
+      "source_sha256": "67171fe1b620407f5392196f742ddb1a50cbbe533748ef386a15e4461154cacb",
+      "text": "Crystal: Essa regra põe 6 pessoas com{NEWLINE}36 Pokémon contra só 6 Pokémon. É{CLEAR}injusto demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#123",
+      "source_sha256": "7b0d230ac96f315bb65eb4e8c20b6964cc6a0d4dbfcd3743ce136c4757a6a801",
+      "text": "{VAR:0103:0}: Crystal...?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#124",
+      "source_sha256": "d262f90572ad0241729e874f5c88d060da6243bcb24f6c3c807e63eecf8d34d2",
+      "text": "Se não querem seguir as nossas regras,{NEWLINE}podem ir embora! Não venham ao{CLEAR}Subterrâneo nos atrapalhar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#125",
+      "source_sha256": "3aae8a75bdee98487614be815e58a98181493ff6f373473b6f3e04c8da27b1c6",
+      "text": "Crystal: Se não querem uma partida{NEWLINE}justa, então saiam do Subterrâneo. Ele{CLEAR}nunca foi de vocês, para começar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#126",
+      "source_sha256": "fe85c233be5a63047d387e21f32e40a2faf9c3e04a2c144422dae21732016af2",
+      "text": "He, agora a menininha age como se fosse{NEWLINE}a dona do lugar. Não tem mesmo medo de{CLEAR}apanhar, hein?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#127",
+      "source_sha256": "0cde6851bb6baf458f991e03fac9063e027faf921878525985b221b9a059d675",
+      "text": "{VAR:0103:0}: Não somos só nós dois que{NEWLINE}queremos vocês fora daqui hoje. Se{CLEAR}tentarem alguma coisa, vão virar{CLEAR}inimigos de todo mundo no Subterrâneo!{CLEAR}Se querem continuar com as batalhas{CLEAR}aqui, façam regras justas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#128",
+      "source_sha256": "de4395204b84c1d5b16d65b8554a67e9e8c134bc6772a2a338906a061a68e5da",
+      "text": "Tá, você tem coragem. Vamos ceder um{NEWLINE}pouco cada um. Você se junta a essa{CLEAR}menininha contra os nossos 6. Três{CLEAR}rodadas de Batalha em Dupla, 2 contra{CLEAR}2, direto, sem descanso. Vençam as 3{CLEAR}seguidas e nos derrotam.{SCROLL}Se nem assim está bom, então sumam.{NEWLINE}Quanto mais longe, melhor.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#129",
+      "source_sha256": "888c272ffff53e65d3ea8dcc1d31a9cd6e6bad057907776cc7f81a1198725e1b",
+      "text": "{VAR:0103:0}: Sem problema. Vamos com{NEWLINE}essas regras.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#130",
+      "source_sha256": "be38991b74e0c4c5d2e56fd1bc51101418e58b8246831eecd2c4ac5a31b5fb65",
+      "text": "He-he-he, vamos mostrar do que{NEWLINE}somos capazes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#131",
+      "source_sha256": "3e168f645c4795911586e7d02d7db141d88b28c1b9892cd8e4bde5e3369d85c7",
+      "text": "Brooks, Dawson, vocês primeiro.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#132",
+      "source_sha256": "4df63bd7773f6c6e764e35363a5dc312bbac3267194df9e107c2f4e882f8152a",
+      "text": "Moleza. Nunca fui com a cara desses{NEWLINE}intrometidos mesmo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#133",
+      "source_sha256": "ce30bdb2105bb65dc926cc98a82f2be42edb813fdaceec36f774372d29d29da7",
+      "text": "Crystal: Insuportáveis de verdade{NEWLINE}são vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#134",
+      "source_sha256": "aab3a14a66af1bf193dd897211fa6f8a616a8099bf8505442515728f5f313d21",
+      "text": "Cale a boca, sua mulher fedida. Quem{NEWLINE}ainda banca o bom samaritano hoje em{CLEAR}dia? Chego a ter vergonha por você!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#135",
+      "source_sha256": "972419e8760db45257e369383bbb50848cd07351318fb20c549ccebd7a872adb",
+      "text": "Muito bem, os heróis que guardam as{NEWLINE}batalhas clandestinas e a dupla de{CLEAR}intrometidos estão a postos.{SCROLL}A primeira rodada da Defesa das{NEWLINE}Batalhas Clandestinas... começa agora!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#136",
+      "source_sha256": "6bf0319fd6133640ea9d630dc98f0576659c8ce3fffcf68a80109a1730e7e9b4",
+      "text": "Quem é essa pessoa na minha frente? É{NEWLINE}forte demais!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#137",
+      "source_sha256": "ce1d40a887124b0871c2bd447d2e3a653a0175184d4bfa15226edcb1476921b7",
+      "text": "A menininha não é nada de mais, mas a{NEWLINE}outra pessoa é dureza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#138",
+      "source_sha256": "2bc282137acc6e0b0d0a8c305e3bc55303a9fd9bda5c6a72f041a9bac5ba1a4d",
+      "text": "Vocês dois, intrometidos, não são maus:{NEWLINE}venceram dois dos nossos Treinadores.{CLEAR}Mas não cantem vitória. Foi só a{CLEAR}primeira rodada.{SCROLL}Lucky, Conan, é a vez de vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#139",
+      "source_sha256": "8a751002c421258b599e097a9ba6604be7be3806e57953f1b3d29d1d0ea2ab0b",
+      "text": "A cada um de vocês que a gente vencer,{NEWLINE}são $100.000.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#140",
+      "source_sha256": "931347cc05fde0aea3b76e52afee883cebb4bb79092e32191aa0544f9acad29c",
+      "text": "Se vencermos os dois, vocês nos{NEWLINE}devem $200.000!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#141",
+      "source_sha256": "10906f4b02f6b58bab66d4a7ed5be275353f5b6e4682d6c78b9bd54d3cccf1ef",
+      "text": "Isso mesmo! Quem perde paga! É no que{NEWLINE}dá se achar demais e nos incomodar.{CLEAR}Guardiões das batalhas clandestinas,{CLEAR}mostrem a eles do que somos feitos!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#142",
+      "source_sha256": "57758e88bcb4732c2bfa2063f71a68cc3a766560bd7b29e7369ac888d2413e6d",
+      "text": "Que pressão... Mal consigo respirar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#143",
+      "source_sha256": "f382cf9bbf114b58f7512f445c2cad5334c5ffa220c0d047f03ef72a120fdec9",
+      "text": "Estou com um péssimo pressentimento...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#144",
+      "source_sha256": "9951ea3f4c8d44da1ea85bc8c76e90f394ebc7ccda3531f2f7ee367b00e74e85",
+      "text": "Ei! O que há com vocês dois? Não são{NEWLINE}sempre tão durões? Como perderam{CLEAR}num instante?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#145",
+      "source_sha256": "5b58431638d2c593f04c5a0be4ddbc6bd2c8247b03a1952ddc24dac67f02e025",
+      "text": "Mas eles são mesmo difíceis de encarar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#146",
+      "source_sha256": "b7daefd5441564fee2fa5493a3a5c6ab97d1c6fa2657853f2ec7ef4c2460977b",
+      "text": "É sério, fizemos o possível...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#147",
+      "source_sha256": "7b1d4636b6e680e294d86f09ce68257c775a0ab1cf3f0220e81856d52f317e0a",
+      "text": "Chega, troca, troca. Chan,{NEWLINE}Vince, vocês!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#148",
+      "source_sha256": "fc082363d8104e5b757b1e2daf887ed18e38da401457176d9316780d7352ca78",
+      "text": "Já é a terceira rodada. Não ousem{NEWLINE}perder de novo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#149",
+      "source_sha256": "53fb7ecc2f77d7c0d3ad8271967024f454ba11edea633347012e65772ab299ed",
+      "text": "Relaxe. Aqueles dois já{NEWLINE}estão esgotados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#150",
+      "source_sha256": "51691beeca29aa4999db6337167c034b76a5dc47eb901bc16cf2c1e908d848bf",
+      "text": "Com 36 Pokémon para usar, não tem como{NEWLINE}a gente perder.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#151",
+      "source_sha256": "5c24907e1db3f0ae84500175fddeca8d2e030f4944927ba9092fd64a5b6e62f9",
+      "text": "Muito bem, está com vocês. A terceira{NEWLINE}rodada começa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#152",
+      "source_sha256": "6487afd1c5f6f662ba71cf75a51f00cdbd06e4625bfca98564fc6c026736e0e0",
+      "text": "Já era. Não tenho mais nenhum Pokémon{NEWLINE}que possa lutar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#153",
+      "source_sha256": "405c29b2211f7b6efb3daa7f93b214b156e24782453343b627ad9f45e966cb05",
+      "text": "Derrota total. Completa, absoluta...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#154",
+      "source_sha256": "a623dd9658fb5d2730afaa90133aa2d819314bc6e29a9acfc43e4093d896bdb7",
+      "text": "Só pode ser brincadeira! É só{NEWLINE}isso?! Vocês não são os{CLEAR}invencíveis Treinadores das{CLEAR}batalhas clandestinas?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#155",
+      "source_sha256": "c8f6e28ccc483e7a17a8c7fcb2b080f9bc673ee283f29b3e4d10f23dbf7f54cf",
+      "text": "Não aceito! Não aceito que tenham{NEWLINE}vencido! Vocês nunca vão nos expulsar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#156",
+      "source_sha256": "419e329f679c3d0cbd72850dea2368e057fabbc375df36475cdacd87b353b5d0",
+      "text": "Crystal: Saibam perder. Ninguém vence{NEWLINE}{VAR:0103:0}, número um da Liga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#157",
+      "source_sha256": "89b41ff1a7bd225834e350880ece015d039c374065d9ac65a1bae55e46eebee9",
+      "text": "{VAR:0103:0}, número um da Liga?! Quer dizer{NEWLINE}que a pessoa do seu lado é... {VAR:0103:0},{CLEAR}o invencível Campeão da Liga?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#158",
+      "source_sha256": "f17e2f14ac6a0cdbf45e20c963f3f10e1d1d2097041219cc5b0166c373384107",
+      "text": "Crystal: Hã? Vocês não tinham percebido{NEWLINE}quem era esse tempo todo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#159",
+      "source_sha256": "faabf3a23792abaa442b2888dc0e0cccbee0b422ca685d3f23b039166860658c",
+      "text": "Puxa... A gente mexeu com alguém de{NEWLINE}outro nível...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#160",
+      "source_sha256": "b3a4a9d549f66812d20499dc1bb03a635c4575dfa82e1fdfa72d52074e106d74",
+      "text": "Perder para o Campeão da Liga é{NEWLINE}natural, mas, agora, o melhor plano{CLEAR}é correr...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#161",
+      "source_sha256": "35b8596152df17855527776cf9834e04870458b6455ac4410690d76522ba656a",
+      "text": "He-he, sempre achei o seu rosto{NEWLINE}conhecido, como se já tivesse visto em{CLEAR}algum lugar. Então você é mesmo o{CLEAR}número um da Liga! Mil perdões por{CLEAR}qualquer ofensa. Tenha a bondade de{CLEAR}deixar passar uns peixes pequenos como{CLEAR}nós. Já vamos indo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#162",
+      "source_sha256": "df13de6439e85b212e5f981ab458d55922aa5690dc3f933c2dd29a8c8a02398c",
+      "text": "O que estão fazendo parados{NEWLINE}aí?! Vazem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#163",
+      "source_sha256": "98738e4a6054ddabc3202f71a4ce830a7c5db38328efe47276c2ff129ef6fc14",
+      "text": "Crystal: Assim que ouviram o nome{NEWLINE}de {VAR:0103:0}, fugiram sem nem olhar{CLEAR}para trás.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#164",
+      "source_sha256": "04e1acbe51324751429b72b5ab77f84db29b82b6d0ad3a78509e8d731026a44d",
+      "text": "Agora a minha banquinha enfim{NEWLINE}pode abrir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#165",
+      "source_sha256": "b76bc584a036c8e73a57b3d0509cee738b9a6ef888f84b27dd36b865aadbd1cb",
+      "text": "Ver aquele bando apanhar hoje foi{NEWLINE}tão bom!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#166",
+      "source_sha256": "86274145515461a55bec4e4a1c4f0ea7724410361d4d652a27151430431bcf8d",
+      "text": "Vamos lá, pessoal, mãos à obra para{NEWLINE}animar o Subterrâneo de novo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#167",
+      "source_sha256": "bf50d04b4a382cf80ee10ecbaaa19dc8b7f3aa19b66fff242ef12b44977a71a7",
+      "text": "É a primeira vez que os vejo com tanto{NEWLINE}medo. Nem quando a Líder Whitney veio{CLEAR}enxotá-los ficaram tão apavorados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#168",
+      "source_sha256": "a508498e5cb2797b8be4afdd595f3cda28c3a07392554e324879689d2e8f6486",
+      "text": "O nosso oponente é forte além{NEWLINE}do esperado...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#169",
+      "source_sha256": "c7c480e6df8c2de8e736b28de758a3cb2dfb729c945b3bcfb96e857b7c4b5479",
+      "text": "Nunca vi ninguém tão forte...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#170",
+      "source_sha256": "ddbb3a053c8e97b945dd471b57cda1d00fe44ddad368265d8b25270d7a6b0ae5",
+      "text": "{VAR:0103:0}: Vai, {VAR:0100:1}! Acabe com a{NEWLINE}batalha deles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#171",
+      "source_sha256": "679c574ca3a475c9ee525066bf4dc8b0fce404a4865bddc8b7380b273df13eea",
+      "text": "Uhu, vamos nessa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#172",
+      "source_sha256": "b8751c3c76875c97172a54258e4a5df65ca2ec6beb763929e8f6c49f7ffd2377",
+      "text": "Briga, briga, briga! Lutem até cansar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#173",
+      "source_sha256": "ee24f5378d975d5adde1bc9b439d86f1ede272b4e20ddfd0d77832d31fa3bd6e",
+      "text": "Ha-ha, estou pegando fogo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#174",
+      "source_sha256": "318036b7cec8ea2685a0755897f7c0d32ffe5b29478169d1fde3755eed8e5b88",
+      "text": "Mostrem algo irado!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#175",
+      "source_sha256": "253450815c4f865a37b1aa96911209e14a207518c8fbc2778cca74d80ab14a50",
+      "text": "Por que essa gente tinha que escolher{NEWLINE}este lugar para brigar? Como é que se{CLEAR}trabalha assim?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#176",
+      "source_sha256": "abdee7be0b4206e4084fefe5ca9107e6a499050503b823c1ad1fee581e62cf4d",
+      "text": "Este bando soube que a Líder{NEWLINE}Whitney foi à Torre de Rádio de{CLEAR}Goldenrod gravar um programa hoje,{CLEAR}então se juntou aqui de novo na{CLEAR}maior cara de pau.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#177",
+      "source_sha256": "656b79d89682df11803cfb2d5da48dc08184478033659b41c546de4b6e4cd5b0",
+      "text": "Se os meus Pokémon fossem fortes o{NEWLINE}bastante, eu já teria enxotado esses{CLEAR}arruaceiros há muito tempo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#178",
+      "source_sha256": "a948ff68a0cd6da238b483ee7fcca2f00bc4562f70823433235bca92a11811d6",
+      "text": "Uns anos atrás, quando a Equipe Rocket{NEWLINE}aprontava, esses jovens não fizeram{CLEAR}nada. Agora que ela sumiu, quem apronta{CLEAR}são eles.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#179",
+      "source_sha256": "e0ae1d9b4aa486a7222bd28b8bdb384a737562745d55f5db18266e3034ccb166",
+      "text": "Buááá... Vim ao Subterrâneo fazer{NEWLINE}compras, mas esses clandestinos{CLEAR}estragaram tudo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#180",
+      "source_sha256": "9b18e3c79be857ae54fda1eb8b4eb61bb9afdef2241b1df9fc141651160b1146",
+      "text": "Por causa dessas batalhas clandestinas{NEWLINE}barulhentas, ninguém mais tem coragem{CLEAR}de vir ao nosso estúdio de fotos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#181",
+      "source_sha256": "55372a4d368733d0cbbb20d2395781ae545f44e6421f6f1b9a5be1b75caf4a4a",
+      "text": "Crystal: Ei, batalhar numa rua de{NEWLINE}lojas subterrânea não atrapalha a{CLEAR}vida das pessoas? Que costume{CLEAR}estranho esse de Goldenrod.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#182",
+      "source_sha256": "59ec11da39e02bc56d95abf043de731c6622e4b96199171b40c7f2d2264db0ad",
+      "text": "Baylee: Bayyy-lee!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#183",
+      "source_sha256": "4d2e763d1f3c8b2359c6deccaa7ca99e64686b0ed70e44bf4a852067734b01ce",
+      "text": "Crystal: Sabe, Goldenrod hoje é tão{NEWLINE}diferente do que lembro de criança.{CLEAR}Pessoas ou cidades, tudo não para{CLEAR}mesmo de crescer e mudar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#184",
+      "source_sha256": "919748b38c9b2c0c211f8a9de76a7fa924d5e9d532687ac8c0b3a7152bc251a9",
+      "text": "Batalha Pokémon é violenta demais.{NEWLINE}Passear pelas lojas todo dia assim é que{CLEAR}é bom.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#185",
+      "source_sha256": "8589840c1a291ed86cc1c1da23ee202ef2e4cbb7ce9625b00700a6793fcf13fa",
+      "text": "Usar o Subterrâneo para lojas é algo{NEWLINE}que só se vê em Goldenrod.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#186",
+      "source_sha256": "ac6140967bf6e2f20257f8fd8b55943411c89e53b35d056e6e12ac3168f57901",
+      "text": "O estúdio de fotos do Subterrâneo tira{NEWLINE}fotos bem especiais de você com os{CLEAR}seus Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0115#187",
+      "source_sha256": "ad80d83f43ef246b431bf8e46854fcaa8c61533294f24c2010ee93f661a56f2a",
+      "text": "Então esta é a rua de lojas{NEWLINE}subterrânea de Goldenrod? É{CLEAR}tão animada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

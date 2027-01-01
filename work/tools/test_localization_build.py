@@ -40,12 +40,12 @@ class LocaleBuildTests(unittest.TestCase):
         (self.locale_dir / "voices.json").write_text('{"speaker":"voice"}', encoding="utf-8")
         (self.locale_dir / "decisions.jsonl").write_text("", encoding="utf-8")
 
-    def set_record(self, *, status="reviewed", source_hash="a" * 64, text="Texte français"):
+    def set_record(self, *, status="reviewed", source_hash="a" * 64, text="Texte français", **extra):
         path = loc.bank_path("fr", "a027", 0)
         bank = loc.empty_locale_bank("fr", "a027", 0, "bank-a")
         bank["strings"] = [{"ref": "a027/0000#0", "source_sha256": source_hash, "text": text,
                             "status": status, "provenance": {"kind": "local"},
-                            "alignment": {"state": "direct_source_ref"}}]
+                            "alignment": {"state": "direct_source_ref"}, **extra}]
         loc.atomic_json(path, bank)
 
     def test_partial_imported_and_stale_catalogues_do_not_stage(self):
@@ -83,6 +83,11 @@ class LocaleBuildTests(unittest.TestCase):
         self.assertFalse(loc.readiness("fr", self.sources)["catalogue_ready"])
         with self.assertRaises(lb.LocaleBuildError):
             lb.prepare("fr", self.sources)
+
+    def test_declared_blank_text_is_stageable(self):
+        self.set_record(text="", qa_ignore=["empty"])
+        self.assertTrue(loc.readiness("fr", self.sources)["catalogue_ready"])
+        self.assertEqual(lb.prepare("fr", self.sources)["manifest"]["locale"], "fr")
 
     def test_matrix_exposes_locale_asset_blockers_and_keeps_english_default(self):
         self.set_record()
@@ -162,6 +167,137 @@ class LocaleBuildTests(unittest.TestCase):
         self.assertNotEqual(first["stage"], second["stage"])
         self.assertNotEqual(first["manifest"]["trainer_display"]["alias_sha256"],
                             second["manifest"]["trainer_display"]["alias_sha256"])
+
+    def test_ptbr_prepare_preserves_reviewed_noncjk_and_gates_compile_ready_on_rom(self):
+        pt_dir = self.locale_root / "pt-br"
+        pt_dir.mkdir(parents=True)
+        ev = pt_dir / "evidence.txt"
+        ev.write_text("ok", encoding="utf-8")
+        ev_hash = loc.file_sha256(ev)
+        cfg = {
+            "locale": "pt-br",
+            "glossary": "glossary.json",
+            "voices": "voices.json",
+            "decisions": "decisions.jsonl",
+            "build_resources": {
+                k: {"state": "integrated", "files": [{"path": "evidence.txt", "sha256": ev_hash}]}
+                for k in ("graphics", "hardcoded_strings", "font", "grammar_audit")
+            },
+        }
+        (pt_dir / "locale.json").write_text(json.dumps(cfg), encoding="utf-8")
+        (pt_dir / "glossary.json").write_text('{"宝可梦":"Pokémon"}', encoding="utf-8")
+        (pt_dir / "voices.json").write_text('{"Red":"..."}', encoding="utf-8")
+        (pt_dir / "decisions.jsonl").write_text("", encoding="utf-8")
+        sources = {
+            "a027/0219#0": {"text": "？？？", "source_sha256": loc.sha256_text("？？？"),
+                            "source_bank_sha256": "bank-x", "source_path": "synthetic"},
+            "a027/0219#1": {"text": "{VAR:0137:0}¥", "source_sha256": loc.sha256_text("{VAR:0137:0}¥"),
+                            "source_bank_sha256": "bank-x", "source_path": "synthetic"},
+            "a027/0219#2": {"text": "！？", "source_sha256": loc.sha256_text("！？"),
+                            "source_bank_sha256": "bank-x", "source_path": "synthetic"},
+            "a027/0219#3": {"text": "中文文本", "source_sha256": loc.sha256_text("中文文本"),
+                            "source_bank_sha256": "bank-x", "source_path": "synthetic"},
+        }
+        bank_path = loc.bank_path("pt-br", "a027", 219)
+        bank = loc.empty_locale_bank("pt-br", "a027", 219, "bank-x")
+        bank["strings"] = [
+            {"ref": "a027/0219#0", "source_sha256": sources["a027/0219#0"]["source_sha256"],
+             "text": "Kit Explorador", "status": "reviewed", "provenance": {"kind": "agent"},
+             "alignment": {"state": "direct_source_ref"}},
+            {"ref": "a027/0219#1", "source_sha256": sources["a027/0219#1"]["source_sha256"],
+             "text": "${VAR:0137:0}", "status": "reviewed", "provenance": {"kind": "agent"},
+             "alignment": {"state": "direct_source_ref"}},
+            {"ref": "a027/0219#3", "source_sha256": sources["a027/0219#3"]["source_sha256"],
+             "text": "Texto PT-BR", "status": "reviewed", "provenance": {"kind": "agent"},
+             "alignment": {"state": "direct_source_ref"}},
+        ]
+        loc.atomic_json(bank_path, bank)
+        cn_rom = self.root / "work/rom/origin_v4.0.3_cn.nds"
+        with patch.object(lb, "CN_ROM", cn_rom):
+            res_no_rom = lb.prepare("pt-br", sources)
+            self.assertFalse(res_no_rom["manifest"]["compile_ready"])
+            self.assertTrue(any("origin_v4.0.3_cn.nds is missing" in b
+                                for b in res_no_rom["manifest"]["compile_blockers"]))
+            stage = lb.ROOT / res_no_rom["stage"]
+            staged = json.loads((stage / "workspace/a027/0219.json").read_text(encoding="utf-8"))
+            self.assertEqual(staged["strings"][0]["en"], "Kit Explorador")
+            self.assertEqual(staged["strings"][1]["en"], "${VAR:0137:0}")
+            self.assertEqual(staged["strings"][2]["en"], "！？")
+            self.assertEqual(staged["strings"][2]["origin"], "copy")
+            cn_rom.parent.mkdir(parents=True)
+            cn_rom.write_bytes(b"synthetic")
+            res_with_rom = lb.prepare("pt-br", sources)
+            self.assertTrue(res_with_rom["manifest"]["compile_ready"])
+            # Structural tag error on reviewed non-CJK row must fail staging.
+            bank["strings"][1]["text"] = "$0"
+            loc.atomic_json(bank_path, bank)
+            with self.assertRaisesRegex(lb.LocaleBuildError, "tag_mismatch"):
+                lb.prepare("pt-br", sources)
+
+    def test_build_py_ptbr_trainer_display_wiring(self):
+        import build
+        import ws
+        from types import SimpleNamespace
+
+        pt_dir = self.locale_root / "pt-br"
+        pt_dir.mkdir(parents=True)
+        (pt_dir / "locale.json").write_text(json.dumps({"locale": "pt-br", "glossary": "glossary.json",
+            "voices": "voices.json", "decisions": "decisions.jsonl", "build_resources": {}}), encoding="utf-8")
+        (pt_dir / "glossary.json").write_text('{"宝可梦":"Pokémon"}', encoding="utf-8")
+        (pt_dir / "voices.json").write_text('{"Red":"..."}', encoding="utf-8")
+        (pt_dir / "decisions.jsonl").write_text("", encoding="utf-8")
+        ref = "a027/0719#17"
+        sources = {ref: {"text": "中文组名", "source_sha256": loc.sha256_text("中文组名"),
+                         "source_bank_sha256": "bank-c", "source_path": "synthetic"}}
+        bank_path = loc.bank_path("pt-br", "a027", 719)
+        bank = loc.empty_locale_bank("pt-br", "a027", 719, "bank-c")
+        bank["strings"] = [{"ref": ref, "source_sha256": sources[ref]["source_sha256"],
+                            "text": "Dupla Completa", "status": "reviewed",
+                            "provenance": {"kind": "agent"},
+                            "alignment": {"state": "direct_source_ref"}}]
+        loc.atomic_json(bank_path, bank)
+        extract_dir = self.root / "extract"
+        (extract_dir / "a027").mkdir(parents=True)
+        loc.atomic_json(extract_dir / "a027/0719.json",
+                        {"bank": 719, "seed": 7, "strings": [{"id": 17, "text": "中文组名"}]})
+        work_dir = self.root / "build_out"
+        base_rom = self.root / "base.nds"
+        cn_rom = self.root / "cn.nds"
+        base_rom.write_bytes(b"us")
+        cn_rom.write_bytes(b"cn")
+        fake_rom = SimpleNamespace(files=[], name=b"HEARTGOLD", idCode=b"IPKE",
+                                   saveToFile=lambda p: Path(p).write_bytes(b"out"))
+        calls = {}
+
+        def fake_apply(rom, aliases, armips):
+            calls["apply_aliases"] = aliases
+            calls["apply_armips"] = armips
+            return {"enabled": True, "aliases": aliases}
+
+        def fake_verify_storage(rom, receipt):
+            calls["verified_receipt"] = receipt
+
+        with patch.object(loc, "resolve_source_entries", return_value=sources), \
+             patch.object(build.fixreg, "active_fixes", return_value=[]), \
+             patch.object(build.fixreg, "check_overlay_bases"), \
+             patch.object(build.asmpatch, "find_armips", return_value="armips"), \
+             patch.object(build.asmpatch, "check_armips", return_value="0.11.0"), \
+             patch.object(build.asmpatch, "apply", return_value={"strings": [], "code_regions": []}), \
+             patch.object(build.m, "load_rom", return_value=fake_rom), \
+             patch.object(build.m, "get_file", return_value=b""), \
+             patch.object(build.m, "set_file"), \
+             patch.object(build.m.Narc, "parse", return_value=SimpleNamespace(files=[], build=lambda: b"")), \
+             patch.object(build.m, "build_msg_narc", return_value=SimpleNamespace(files=[], build=lambda: b"")), \
+             patch.object(build.trainer_display, "apply", side_effect=fake_apply), \
+             patch.object(build.trainer_display, "verify_storage", side_effect=fake_verify_storage), \
+             patch.object(ws, "export", wraps=ws.export) as spy_export:
+            build.main(["--locale", "pt-br", "--extract", str(extract_dir), "--rom", str(cn_rom),
+                        "--base", str(base_rom), "--work-dir", str(work_dir), "--no-patch", "--no-verify",
+                        "--no-glyphs", "--no-graphics"])
+            self.assertEqual(calls["apply_aliases"], {17: "Dupla Completa"})
+            self.assertEqual(calls["apply_armips"], "armips")
+            self.assertTrue(calls["verified_receipt"]["enabled"])
+            self.assertEqual(spy_export.call_args.kwargs["trainer_aliases"], {17: "Dupla Completa"})
 
 
 if __name__ == "__main__":

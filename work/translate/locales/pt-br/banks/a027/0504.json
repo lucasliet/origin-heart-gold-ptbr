@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 504,
+  "source_bank_sha256": "ceb8335fd83e9c113a2f58eb704594a42d4d9cda1ba9b250720b90c8326168cf",
+  "strings": [
+    {
+      "ref": "a027/0504#0",
+      "source_sha256": "1d37731876830d379a97fdb4a0d26ea6a4900851ce4dce93f5d0846ad0c88130",
+      "text": "O Baoba, Diretor da Zona do Safári,{NEWLINE}parece ter reformado tudo há pouco.{CLEAR}Dizem que a nova Zona do Safári está{CLEAR}bem diferente.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#1",
+      "source_sha256": "d8f65f18487297744775be9722ec5c5d8445948d3c79bc82556d120cd547ba6d",
+      "text": "A região da Cidade de Fuchsia é rica em{NEWLINE}Pokémon selvagens, então os casos de{CLEAR}caça ilegal são muito comuns por aqui.{SCROLL}Por sorte, desde que o Líder Koga{NEWLINE}assumiu o Ginásio, ele vem formando{CLEAR}uma equipe de guardas, e a caça ilegal{CLEAR}caiu muito.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#2",
+      "source_sha256": "73464f0125a9002b75c56656040971674a2a4fb002deb8cb4d83384bbc1444b6",
+      "text": "A atração famosa daqui é a Zona do{NEWLINE}Safári da Cidade de Fuchsia. Parte dos{CLEAR}Pokémon da reserva fica liberada para{CLEAR}captura com moderação.{SCROLL}Isso reduz o mercado da caça ilegal e{NEWLINE}evita que os Pokémon se multipliquem{CLEAR}demais. Boa ideia, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#3",
+      "source_sha256": "e030422f0771ffff0dc43ec0207d9e511905d7121183ac01d1fcc18727fc93cc",
+      "text": "Cidade de Fuchsia{NEWLINE}Uma Cidade Animada e Próspera",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#4",
+      "source_sha256": "e50d7706736d57577e3fd3198878bc2ecf8272df890e3fbac35472596cd9ca08",
+      "text": "O Líder do Ginásio de Fuchsia, Koga,{NEWLINE}é um ninja que aparece e some como{CLEAR}um fantasma.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#5",
+      "source_sha256": "08f70953b89f2cf928964f625dbbee7633f1acf17deeed8dac4163a698965b1d",
+      "text": "Há um anúncio na parede!{SCROLL}Zona do Safári da Cidade de Fuchsia:{NEWLINE}um encontro romântico entre você e{CLEAR}os Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#6",
+      "source_sha256": "3c79ad3c5f1a71abfe2556004415ff0ec2a540897c0b317ed29551e1e84afd45",
+      "text": "Casa do Diretor da Zona do Safári",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#7",
+      "source_sha256": "c7df91dfd804cb07bb5ba4954623274a99349e2e0f260dffa78f6d258905773d",
+      "text": "Caco por Fruta! Caco por Fruta!{SCROLL}Ei, ei! Eu troco Fruta por Caco.{SCROLL}Me traga uns Cacos e eu lhe dou três{NEWLINE}Frutas, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#8",
+      "source_sha256": "90e62259b3da08f1a84d11d8c543e4322d208b3d8930ff0a121016343cbeaf61",
+      "text": "Caco por Fruta! Caco por Fruta!{SCROLL}Ei, ei! Eu troco Fruta por Caco.{SCROLL}Me traga uns Cacos e eu lhe dou{NEWLINE}três Frutas, ei!{SCROLL}Que Caco você vai trocar{NEWLINE}por Fruta? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#9",
+      "source_sha256": "927adb381a3c4ee9bbcd793295c407d0d4b36dec7429ae612f82b56223331c76",
+      "text": "Mais Cacos para trocar por Frutas? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#10",
+      "source_sha256": "ca58536e85f31ea22c1e0e1dee17de7cffae99cf222493c20f2a6bcf574af02e",
+      "text": "Ei, ei! Volte quando mudar de ideia, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#11",
+      "source_sha256": "bf06a9adbb12f30853315fb420d4a7ea7019e22097efb0ac2b6a9c873b349336",
+      "text": "Me dê um Caco Vermelho e eu lhe dou o{NEWLINE}Conjunto de Frutas E, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#12",
+      "source_sha256": "d953a791a7fa46aa5e7235c6506455d16056f2d9d2a363ed0e8e5ffdfd3af70f",
+      "text": "Me dê um Caco Azul e eu lhe dou o{NEWLINE}Conjunto de Frutas F, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#13",
+      "source_sha256": "7214e172db4f94901d51e83eed497bc42f6a8134029fe5052a68fb6c555529ce",
+      "text": "Me dê um Caco Amarelo e eu lhe dou o{NEWLINE}Conjunto de Frutas G, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#14",
+      "source_sha256": "9e16e3cbe7acc6f9560f5f9fd4992a0cb906b3a9f0bdee05b4d04630ca22841c",
+      "text": "Me dê um Caco Verde e eu lhe dou o{NEWLINE}Conjunto de Frutas H, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#15",
+      "source_sha256": "d42f97036c06e85355153c630f4e564a917c26895f07898009af68aabb535053",
+      "text": "Você não consegue levar mais{NEWLINE}deste conjunto.{SCROLL}Use alguns e depois volte, ei!{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#16",
+      "source_sha256": "d9c5ee467f45653938b35d5c14843d20e9e336acba95a3be8e229cb06a6e39ac",
+      "text": "Patroa, esse Koga é o Líder do Ginásio{NEWLINE}de Fuchsia.{SCROLL}Será que ele vai mesmo fazer o que a{NEWLINE}gente mandar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#17",
+      "source_sha256": "e29b344d46fa281c7b8ee84cd2952aad95108cfcc9ecc9deef15c3cb9de6eca3",
+      "text": "Vovó Kin: He-he. Esse Koga não é só{NEWLINE}Líder de Ginásio. Também é o chefe de{CLEAR}todos os ninjas de Kanto, meu bem.{SCROLL}Vovó Kin: No mundo ninja, princípios não{NEWLINE}valem nada perto do serviço{CLEAR}contratado, meu bem. Ele aceitou o{CLEAR}nosso pagamento gordo, então vai fazer{CLEAR}exatamente o que pedimos, meu bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#18",
+      "source_sha256": "84cdb9eb7a465d03b1d13b67ca83c7a9ffcf69e369ace90bc0c111bd3510cc6d",
+      "text": "Entendi. Então ele é mesmo o homem{NEWLINE}ideal para comprar. Brilhante como{CLEAR}sempre, patroa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#19",
+      "source_sha256": "07c42870b1e11b095ae6ef9c546366aa26144d405179e4a752059a8a748ffd58",
+      "text": "Vovó Kin: Ha-ha-ha! Vamos embora,{NEWLINE}meu bem.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#20",
+      "source_sha256": "0e01b9f538f72fba5c8899843062c70a97390db13744807628b0259733e3b954",
+      "text": "Green: {VAR:0103:0}, já foi ao Ginásio de{NEWLINE}Fuchsia? O Líder manda todo mundo se{CLEAR}vestir igual a ele, e eu nem soube{CLEAR}quem desafiar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#21",
+      "source_sha256": "94a5a63ce3ffa22b4895b4fd1016654e99ca9bf5b9e48f357981580e9638f79e",
+      "text": "Red: {VAR:0103:0}, já foi ao Ginásio de{NEWLINE}Fuchsia? Lá todo mundo é mestre do{CLEAR}disfarce. Quando entrei, todos eram a{CLEAR}cara do Líder! Eu não fazia ideia de{CLEAR}quem desafiar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#22",
+      "source_sha256": "ddb8af8574b1303726faf40fffe8d6381b01929a6bf9a694d657b37ab2db81c9",
+      "text": "Green: Hã? O Líder apareceu? E convidou{NEWLINE}a gente para desafiá-lo? Que ótimo!{SCROLL}Agora não precisamos mais descobrir{NEWLINE}quem está por trás dos disfarces.{SCROLL}Green: Vou desafiá-lo agora mesmo.{NEWLINE}{VAR:0103:0}, vá logo você também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#23",
+      "source_sha256": "55e32520ee85505d041f29e8c92e3e6b2ef08778c73688d3b264405e92d1b74d",
+      "text": "Red: O Líder apareceu? E convidou a{NEWLINE}gente para desafiá-lo? Que ótimo! Senão{CLEAR}eu nunca ia descobrir quem era o Líder.{SCROLL}Red: Vou desafiá-lo agora mesmo.{NEWLINE}{VAR:0103:0}, vá logo você também!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#24",
+      "source_sha256": "d79ecfe90e23d34dcc1dfa55af402b5e82fd9b49015e2087a46d26d971860aef",
+      "text": "Venusaur: Venu-sau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#25",
+      "source_sha256": "19ca21e75142a03fff4269989ca0b91246631b0b34bba436dac812c3a2401152",
+      "text": "Goh: Uau, uau, uau, tem um Tropius aqui!{NEWLINE}Quase nunca se vê esse Pokémon em{CLEAR}Kanto. Eu ainda nem o tenho na Pokédex!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#26",
+      "source_sha256": "bce3f0c9b96db51d05993c54d9e5ebf734576df5434d807052888c59c5e8772e",
+      "text": "Goh: Com licença, este Tropius é um{NEWLINE}Pokémon selvagem da Zona do Safári?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#27",
+      "source_sha256": "b4030716e5913da88cd3c4495383e41ebc0efacccf83613928ddc82574a354af",
+      "text": "Isso mesmo. Este Tropius é um Pokémon{NEWLINE}selvagem da Zona do Safári.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#28",
+      "source_sha256": "80056c33c6a1d68f64fa52f2a1b444e6c3036d59f58ce0f4deeaefca4dcac824",
+      "text": "Goh: Se é um Pokémon selvagem da{NEWLINE}Zona do Safári, então posso capturar{CLEAR}à vontade!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#29",
+      "source_sha256": "1e81fc7920f1729d9e91a54fac487ede9f58c01fd02a1e1fd3cffb854716c03c",
+      "text": "Hã, não, não. Pode até ser da Zona do{NEWLINE}Safári, mas o Diretor o colocou aqui em{CLEAR}exposição. Você não pode capturá-lo.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#30",
+      "source_sha256": "21e8a5e143c0dca6b3a1604852ea7782adbfe18a707a3bcb97decc20f82b48fe",
+      "text": "Goh: Ah, não seja tão certinho. Só{NEWLINE}quero completar a minha Pokédex.{SCROLL}Não é como se eu fosse mesmo levar o{NEWLINE}Tropius embora.{SCROLL}Goh: Vou lançar uma Bola. Só uma. Se eu{NEWLINE}o capturar, registro na Pokédex e{CLEAR}devolvo na mesma hora. Se não der{CLEAR}certo com uma Bola, eu paro. Que tal? É{CLEAR}justo, né?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#31",
+      "source_sha256": "521b9f34a7db532e01cb74e4d543f3811f2f2e2d99b37c9d28b8e48787d3eb39",
+      "text": "Não, não. Os Pokémon em exposição não{NEWLINE}podem ser capturados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#32",
+      "source_sha256": "d7b53ac5810c8688a10da416d17567bb502f231b55f5bbdb13ef7b6d5bff19c2",
+      "text": "Goh: Não estou tentando ficar com o{NEWLINE}Tropius. Só quero completar a minha{CLEAR}Pokédex. É o meu sonho!{SCROLL}Goh: A Zona do Safári pisa no sonho dos{NEWLINE}outros só para ganhar uns trocados?{CLEAR}Humpf! Regras tão mesquinhas não{CLEAR}merecem ser seguidas!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#33",
+      "source_sha256": "31a434965e0f6ed30ed50b9bade130e9048aaa2d3972b85759e2aca40de0ed6f",
+      "text": "Ei! O que você está fazendo?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#34",
+      "source_sha256": "338e0c352e8cda513ccaffacb9b859c64740fd9c81c52834dd8ea9299d9481ef",
+      "text": "Goh: Calma. Já devolvo para vocês.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#35",
+      "source_sha256": "034ddb8e96985ff44912a481fc0a46c8937cf295fed9fe1591e835ed2965a469",
+      "text": "Impedir que o Goh capture o Tropius?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#36",
+      "source_sha256": "43984393f9ba826b6af141ebc7293e068f8ca659333067216927ead0b2be84eb",
+      "text": "Goh: Poké Bola! Vai!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#37",
+      "source_sha256": "559be4109fb9250013c3615bc76beeba7202eedb9d237596ee9aee7b77967dca",
+      "text": "Goh: He-he. Nunca erro. Facinho! Vou{NEWLINE}ver a minha Pokédex...{SCROLL}Goh: Ótimo, está registrado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#38",
+      "source_sha256": "823a2d34755155888e14e880f5a8448ecdf67cf9d56cd60752f013b2ba187957",
+      "text": "Goh: Saia, Tropius!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#39",
+      "source_sha256": "d53727cd33a33236d1c46930e510c2062e87b5fe50dd659d100939172941d013",
+      "text": "Goh: Pronto, você já não me serve para{NEWLINE}nada. Vou soltar você. Pode voltar a{CLEAR}ser peça de exposição.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#40",
+      "source_sha256": "7cb0043a350a00b8b6347bc9fa7f783af44210471d0c3159f87d83eb809e5cd4",
+      "text": "Goh: Viu? Eficiente. Vocês não{NEWLINE}perderam nada.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#41",
+      "source_sha256": "906e3cf5e19c7bc91dadda6987b0f933ebcc72f97ba5b7bae0a1c37232088e05",
+      "text": "Como você pode ser tão irresponsável?!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#42",
+      "source_sha256": "f7eb3dc39fa25e7c903e79309d245d0f5cbec585378f609cefd8c60da97be60a",
+      "text": "Goh: Quem corre atrás de um grande{NEWLINE}sonho sempre topa com críticos rasos{CLEAR}como você. Fale o que quiser. Não vou{CLEAR}parar de completar a minha Pokédex.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#43",
+      "source_sha256": "9ca82ec5c91165dfc6ecd65ac1625d1d64a9ccf1a52bd260e71e451c37a15365",
+      "text": "{VAR:0103:0}: Pare! Você não pode capturar{NEWLINE}este Tropius.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#44",
+      "source_sha256": "e17f229422c8c4f3a34e20432cb37bef8e3c2aed90f3ff251cced92b802da60f",
+      "text": "{VAR:0103:0}: Pare! Não ouviu que não pode{NEWLINE}capturar o Tropius?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#45",
+      "source_sha256": "baa12abfbfdc8e3db24e6537a35efc21b7293e16bb79b4643e9778e71a28a8c5",
+      "text": "Goh: E o que você tem com isso? Quem{NEWLINE}mandou se meter?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#46",
+      "source_sha256": "2bcea15ea11cc0714c038548dc9bb97255ca0bd8b1cca6c2c1fce2ec1d84677b",
+      "text": "{VAR:0103:0}: Você está capturando Pokémon{NEWLINE}contra as regras. Qualquer um tem o{CLEAR}direito de impedir!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#47",
+      "source_sha256": "8693855396fb75cfac591bf96360c5e1e7a83b97b6021a7de885262a0d2cffa5",
+      "text": "{VAR:0103:0}: Humpf! Quem você pensa que é{NEWLINE}para sair capturando Pokémon aqui como{CLEAR}bem entende?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#48",
+      "source_sha256": "85de2178f424ef871bcd7bcc8a7edd38e6d814d717458b89b7e8362b45caa39b",
+      "text": "Goh: Quer atrapalhar a minha Pokédex?{NEWLINE}Humpf. É bom ter força para isso!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#49",
+      "source_sha256": "7e397dd2ca4e0b74669b74047bf5e4dcb769a4d1c15acbbfe86bb808b14bfb06",
+      "text": "Goh: É divertido acabar com o sonho dos{NEWLINE}outros? Faz você se sentir importante?{CLEAR}Aposto que está se achando o máximo{CLEAR}agora, né?{SCROLL}Goh: Isso não vai ficar assim. O meu{NEWLINE}sonho não vai morrer por sua causa!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#50",
+      "source_sha256": "50297272ed53558924aadc714f3645ae9b40fba22c000581a9a73127e590d688",
+      "text": "Goh: Um Treinador fraco como você devia{NEWLINE}ficar de boca fechada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#51",
+      "source_sha256": "3fb3a020a4f7b59678618d7dd935d97595017bb53dc45bb907d8fcc9c43537e1",
+      "text": "Goh: Viu? Está tudo como antes. Só{NEWLINE}você saiu correndo para atrapalhar,{CLEAR}feito bobo.{SCROLL}O mundo seria bem mais fácil com menos{NEWLINE}gente como você. Espero que aprenda a{CLEAR}lição e pare de se meter.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#52",
+      "source_sha256": "82b67cc6f1a7367db1d7e7338ceeec79ab34a9e8caf4a163e7252a43283d2999",
+      "text": "Anos atrás, trouxe a minha mulher e o{NEWLINE}meu filho à Cidade de Fuchsia.{SCROLL}Em um momento de descuido, nos{NEWLINE}perdemos do nosso menino, o Taro.{SCROLL}A minha mulher e eu procuramos o Taro{NEWLINE}por aqui há anos, mas não achamos{CLEAR}nada... Ai, ai. Se eu pudesse voltar{CLEAR}atrás, nunca teria sido tão descuidado.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#53",
+      "source_sha256": "3eb23cb1c957df59410039a501afe56128264d2d7bc5dbbd6d25909e6ca48f5e",
+      "text": "O meu marido e eu procuramos o nosso{NEWLINE}filho perdido, o Taro, por esta região{CLEAR}há tantos anos. Nem sabemos se ele{CLEAR}está vivo... Buááá...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#54",
+      "source_sha256": "dc34ef1dc7dea7f486193c8c0fc02508017d0ca7cb851867c908c90b412a6514",
+      "text": "O quê? Acharam um menino que pode ser o{NEWLINE}Taro na Floresta de Fuchsia?! Minha{CLEAR}nossa, finalmente uma pista do Taro!!!{SCROLL}Quero ir à Floresta de Fuchsia com a{NEWLINE}minha mulher agora mesmo, mas gente{CLEAR}comum não pode entrar. Você pode pedir{CLEAR}ao Líder Koga que nos deixe passar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#55",
+      "source_sha256": "ce2ea0b273007f9e7ab88f69d642633205a86397a29f18922ca0f94b0dd29754",
+      "text": "O quê? Acharam um menino que pode ser o{NEWLINE}Taro na Floresta de Fuchsia?! Minha{CLEAR}nossa, finalmente uma pista do Taro!!!{SCROLL}Quero ir à Floresta de Fuchsia com o meu{NEWLINE}marido agora mesmo, mas gente comum{CLEAR}não pode entrar. Você pode pedir ao{CLEAR}Líder Koga que nos deixe passar?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#56",
+      "source_sha256": "c6273eecdbb7e583120b8cd9aa8293225d001877ee56e630d06a40789d12c62f",
+      "text": "O Líder Koga nos deixou entrar?{SCROLL}Que maravilha! Vamos à Floresta de{NEWLINE}Fuchsia procurar o Taro agora mesmo!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#57",
+      "source_sha256": "a2c4e7776bd2a0fcc4afd1782f82bb10ce257d3e4593043a0140667684090ba3",
+      "text": "Olá! Gosta dos Pokémon em{NEWLINE}exposição aqui?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#58",
+      "source_sha256": "f79aaae39923bade8cfc41383db5ae5269de93398ca485a934781b736a8d73c7",
+      "text": "Se der uma volta pela nossa Zona do{NEWLINE}Safári, tenho certeza de que vai se{CLEAR}apaixonar por estes Pokémon fofinhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#59",
+      "source_sha256": "a0284a8406c5b32785d24f7d220efbd3e205fb13400561ef6e75aa07cc7a2c8a",
+      "text": "Se gosta destes Pokémon fofinhos,{NEWLINE}visite a nossa Zona do Safári. Lá há{CLEAR}mais espécies de Pokémon do que dá{CLEAR}para contar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#60",
+      "source_sha256": "cd8143cdcfabe18e1bfc41c151ca06e7dd30048238addd85589da39d696b4081",
+      "text": "Há tantas espécies de Pokémon na Zona{NEWLINE}do Safári. Até da região de Hoenn.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#61",
+      "source_sha256": "5b56e2627762c4f393a2482a7727ed2e924a3caa89cc781593e70e7713c9044d",
+      "text": "O Lapras é um Pokémon tão elegante e{NEWLINE}bonito. Dizem que a Lorelei, da Elite dos{CLEAR}Quatro, tem um.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#62",
+      "source_sha256": "3d40d79c214364efd6455f6f6de0dadd785a7214b106a9339f621e8f92745717",
+      "text": "He-he. O meu Dodrio é conhecido como o{NEWLINE}avião de terra firme. Em corrida, confio{CLEAR}nele de olhos fechados.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#63",
+      "source_sha256": "3ee6b010a32bf476640632fd7757471811c016fe4254473c7ca27f3ce0b294e5",
+      "text": "Ouvi dizer que, em Johto, há uma{NEWLINE}competição Pokémon de velocidade, e não{CLEAR}de batalha. Será que lá não é um lugar{CLEAR}melhor para o Dodrio correr?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#64",
+      "source_sha256": "5afa528918d43d5353862b444743fc919aff292582a37e8dd1ccbd7743c5b603",
+      "text": "Dodrio: Dodo-ri!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#65",
+      "source_sha256": "4cc58c2d9e6282abc129e84a4492b33390706eae6a97d9b842711dd50acb174b",
+      "text": "O meu Electrode tem os nervos frágeis.{NEWLINE}Qualquer susto o faz explodir. Quero{CLEAR}levá-lo à Maratona de Batalhas para ele{CLEAR}ficar mais durão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#66",
+      "source_sha256": "e85a53cb8a989794dafd1352ed78b88aa8d3b5e1880085169063b56c98ac6e8c",
+      "text": "Desde que entrou na Maratona de{NEWLINE}Batalhas, o Electrode aguenta muito bem{CLEAR}a pressão.{SCROLL}Não se autodestrói mais à toa.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#67",
+      "source_sha256": "fd2bc1acac26c98959d657b101cced6171ea51bb1f53080a37c58aa6728d2142",
+      "text": "Electrode: Elec-tro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#68",
+      "source_sha256": "4dec89b21dd5023ab6dc96206ade971dbf47de698e83ad75f3fe1b4cd22bbaac",
+      "text": "Tenho umas Bolas Safari, daquelas que{NEWLINE}só existem na Zona do Safári. Restam{CLEAR}poucas e, quando acabarem, acabou.{CLEAR}Quer comprar?{SCROLL}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#69",
+      "source_sha256": "3681e64011a5a42210f21d712f8fe95e34a401e7a3c4fd80bc4a10f23ba75059",
+      "text": "1 Bola Safari, $1500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#70",
+      "source_sha256": "c9dc5e5d359c0d6c99ab8e7dfa6760a6467fa27ffacd09b5a5c030c9646cfcb9",
+      "text": "5 Bolas Safari, $7000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#71",
+      "source_sha256": "86f0e48e9da59a75f8bfc3ef5adc2110f15ed59068c9be62b11349356a66e237",
+      "text": "10 Bolas Safari, $13500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#72",
+      "source_sha256": "690137e10151a48a65c7b650e37cb71919d5f335ba871ffb9ec42374ca3a70db",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#73",
+      "source_sha256": "78ee1663dd1e35c73030601ae8b9abb95c65edba152b3cdf2b2d91b4ab6cb2e9",
+      "text": "Não é todo dia que se vê uma Bola{NEWLINE}Safari. Quem perde esta chance não{CLEAR}tem outra.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#74",
+      "source_sha256": "61dd766d77cada8d5e7ab5c5df5bfbced28fe6b835560531a9ccd6b5f7948055",
+      "text": "Aqui estão as suas Bolas Safari. Cuide{NEWLINE}bem delas.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#75",
+      "source_sha256": "2b64f5be4d6c64d77603260436d13578e6202328d6b421d854065c2e2723802c",
+      "text": "Com tão pouco dinheiro, fica difícil lhe{NEWLINE}vender Bolas Safari.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#76",
+      "source_sha256": "3c06674f849db5108fce93552b6b1a736c99a4f65e1530ab7570ac444978a2ed",
+      "text": "A Cidade de Fuchsia tem montanhas e{NEWLINE}florestas às costas e o mar à frente.{CLEAR}Se eu fosse um Pokémon, também ia{CLEAR}querer viver em um lugar assim.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#77",
+      "source_sha256": "993bcc4b6f15cbc74f1747ce123a11597f91153d67e84a72822889ddc51df0cd",
+      "text": "O Dewgong é tão lindo! Nem no{NEWLINE}espetáculo do Ginásio de Cerulean vi um{CLEAR}Dewgong tão grande. Para ver Pokémon,{CLEAR}nada como a Cidade de Fuchsia.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#78",
+      "source_sha256": "533dc1dacceed952155ebb8fd58565d5832551ef50f91d46256959a60336f26c",
+      "text": "Também quero ser guarda Pokémon da{NEWLINE}Cidade de Fuchsia e viver feliz com os{CLEAR}Pokémon na natureza.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#79",
+      "source_sha256": "b353febf1d7eeeb89617cdfe39583c775866cae21f8d9eb3940efae34ff113e5",
+      "text": "Omastar: Oma-sta!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#80",
+      "source_sha256": "2ab3af54df5bc92076e01f1012f2270d6a122b63c34c4d3a02592da341b1ed52",
+      "text": "Reserva Florestal da Cidade de Fuchsia.{NEWLINE}Proibido entrar sem a permissão do{CLEAR}Líder Koga.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#81",
+      "source_sha256": "9060cb8277dd3295b72947c2b5eae7687a0ae892040fb49a791b3064ce64b5c8",
+      "text": "O seu desempenho na maratona de{NEWLINE}corrida foi mesmo impressionante. Este é{CLEAR}o apito que uso para treinar o meu{CLEAR}Dodrio. Fique com ele, como{CLEAR}agradecimento por abrir os meus olhos.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#82",
+      "source_sha256": "e8ad3aee8c2f361e3253bfefa086ad3b2dc578db58e16c68e451151c9776bb95",
+      "text": "Garchomp: Gar-chom!!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#83",
+      "source_sha256": "084e95d6bde308d03a9ee76da91cf253a64762e7f21adc4f95a13f4ec2c06a4c",
+      "text": "Cynthia: {VAR:0103:0}, você já tem a{NEWLINE}Insígnia da Alma? Que rápido!{SCROLL}Cynthia: O meu Gabite evoluiu{NEWLINE}para Garchomp.{SCROLL}Quer batalhar comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#84",
+      "source_sha256": "cc536c18458f8de4b79106aad482b65450acb9deadaa8928b8c8f189cab500d6",
+      "text": "Cynthia: Na verdade, a Equipe Rocket{NEWLINE}me atacou no caminho para cá. Por{CLEAR}sorte, o Gabite evoluiu para Garchomp{CLEAR}na hora decisiva, e venci todos sem{CLEAR}sofrer um arranhão.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#85",
+      "source_sha256": "ce350d162dd9cd671ecf64aa49d8142800dd53a2eace987d42f06945cebaf6d6",
+      "text": "Cynthia: Não quer batalhar? Tem andado{NEWLINE}sem energia?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#86",
+      "source_sha256": "86ebcbbb76c99b2d6e3fbb4025f1c935e8712926e909b8bdc4264f1f54cf4fd4",
+      "text": "Cynthia: É melhor se preparar. O meu{NEWLINE}Garchomp é muito forte.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0504#87",
+      "source_sha256": "7df257fe3a520b924ecbffad9444102914e6db513af00af1116caa8624a389fc",
+      "text": "Cynthia: Também preciso ficar mais forte{NEWLINE}se quiser estar à altura do Garchomp.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

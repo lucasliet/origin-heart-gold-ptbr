@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 308,
+  "source_bank_sha256": "0e3a2a9dad5d56d508cbf8332823c2979e94916882e0f2991ca8b6cf0a9d5152",
+  "strings": [
+    {
+      "ref": "a027/0308#0",
+      "source_sha256": "3a9c481731e464aab6c22d6c6ae279135c5a52e558b5836d8518bb106d38b81d",
+      "text": "{VAR:0100:0} está comendo{NEWLINE}o Poffin todo feliz!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0308#1",
+      "source_sha256": "358a4b5c8c640f46c4baf66313e0b81e9665d25c53866d970c22ac17d530abd8",
+      "text": "{VAR:0100:0} está comendo{NEWLINE}o Poffin a contragosto...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0308#2",
+      "source_sha256": "63c3ccebd05d2e72f7b6062d8d72bb09ba0620e0a225703974e2cd1378a7e5dc",
+      "text": "{VAR:0100:0} comeu o Poffin.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 450,
+  "source_bank_sha256": "b62e3e19a7f350c9e8e496259f3c33e6081471aa49377458a7c7ea6790a36822",
+  "strings": [
+    {
+      "ref": "a027/0450#0",
+      "source_sha256": "79ae86723b255541e0c37dd652d9a84e7e04ad1bb2dcf1f36707fb2fa41f0643",
+      "text": "Eu sou o Tutor de Golpes que ajuda{NEWLINE}Treinadores loucos por batalha{CLEAR}como você!{SCROLL}Divida uns BP comigo, e eu ensino{NEWLINE}golpes técnicos ao seu Pokémon! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#1",
+      "source_sha256": "a06e0a2c3a9e53c9a47ca52ccfd1cd596624b2ed113ebaf57c7711678df4eca6",
+      "text": "Ah, que azar! Não há golpe que eu possa{NEWLINE}ensinar a esse Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#2",
+      "source_sha256": "f2566953cbe9d7ac37564b90171c2f8cef96b3d8a41ada5e895b0247a2b2fa70",
+      "text": "Ah, que decepção! Você não tem{NEWLINE}BP suficientes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#3",
+      "source_sha256": "2da368c63cb4ae5c93600768a94296e63a3f7d8a915ad70fb9349b4c75d937ed",
+      "text": "Desistir de ensinar um golpe a{NEWLINE}{VAR:0100:0}! É isso que você quer? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#4",
+      "source_sha256": "0a77b718ff87dc15abe4f751d4781916fd5abf3f54167b0da502114f532d50f5",
+      "text": "{VAR:0100:0} quer{NEWLINE}aprender {VAR:0106:1}...{SCROLL}Mas {VAR:0100:0} já sabe quatro{NEWLINE}golpes, então não dá!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#5",
+      "source_sha256": "e34e460298556f1a32e1e42c9023b31ac50ff9038e3b1f020a250effb7d288ae",
+      "text": "{VAR:0106:1} vai ser esquecido.{NEWLINE}Tudo bem, né? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#6",
+      "source_sha256": "2870999d7b79b6a679db3b9ebb6209f628084729d71c73e127e990a286644812",
+      "text": "Então você quer desistir de{NEWLINE}{VAR:0106:1}, é isso? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#7",
+      "source_sha256": "746057e3f8aa61fa9a4aed068c4b7fa19bc29a64fced69a293ba1eb2de7fba3a",
+      "text": "{VAR:0100:0} desistiu de{NEWLINE}aprender {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#8",
+      "source_sha256": "9e463480c9a10b3d6b0d7ce16666bde351fadd8f301f642aa8fdc34759ffef63",
+      "text": "{VAR:0100:0} aprendeu{NEWLINE}{VAR:0106:1}. Uau!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#9",
+      "source_sha256": "d7eeba165e8decffd03140963acf4039db3b99eab075d4e03c17b0eddbb3b51f",
+      "text": "Muito bem! Até a próxima!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#10",
+      "source_sha256": "ef8677dfc13231d1b92bce3db98edf6cf1749174ce9ad0208214ee940c039de2",
+      "text": "Eu sou o Tutor de Golpes, o{NEWLINE}poderoso aliado de quem aposta a{CLEAR}vida nas batalhas Pokémon!{SCROLL}Divida uns BP comigo, e eu ensino{NEWLINE}golpes poderosos ao seu Pokémon! {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#11",
+      "source_sha256": "834ff469ef30e1e0ab3192b2102095c1c97f0a0c0168f832dd08e1dd53e1a8eb",
+      "text": "Ah, não! Não há golpe que eu possa{NEWLINE}ensinar a esse Pokémon!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#12",
+      "source_sha256": "29168b1aae3ef1ff1d88b11683982edd5c5031bce39a9a6ee78790b485ff98fb",
+      "text": "Ah, não! Você não tem BP suficientes!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#13",
+      "source_sha256": "1bead526093dbf78c231f1fb15f7b2551a4bf9ccd5d4bfdbc89a75d5a2e204b7",
+      "text": "Desistir de ensinar golpes{NEWLINE}a {VAR:0100:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#14",
+      "source_sha256": "e8437e7fe7db06b43d0d8aefcb9afb26ca0097320da5ca45ce724daa34a1c2c7",
+      "text": "{VAR:0100:0} quer{NEWLINE}aprender {VAR:0106:1}...{SCROLL}Mas {VAR:0100:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#15",
+      "source_sha256": "9c1c5d1441dcca6dc651845a32935adb3502ce6bae4dbaec0a1414517d92b979",
+      "text": "Esquecer {VAR:0106:1}. Tudo bem? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#16",
+      "source_sha256": "63e9b1632a8ac31bb7fa75e8547823a5f533640d02b362ba87b56370ce924a43",
+      "text": "Hum... Então quer desistir de{NEWLINE}{VAR:0106:1}, hein? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#17",
+      "source_sha256": "fdcc1e99a6c0ebd92adae59de577ce4b77ce32c2776b35ccfdd380240d82203c",
+      "text": "{VAR:0100:0} desistiu de{NEWLINE}aprender {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#18",
+      "source_sha256": "5ad9d9f34d6bb20958a8c5b75a47b6498855b44092b4c514718f3f2b0e94b352",
+      "text": "{VAR:0100:0} aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#19",
+      "source_sha256": "c0ae6dc840f517bcd0c6f06a1e9bb4df2db7343e234b3122377a54243562a9e0",
+      "text": "Muito bem! Volte para me ver!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#20",
+      "source_sha256": "252f56fc3770a018a99ab8dfa25448f5eb4c3736383ec9a384c9e9001108203b",
+      "text": "Eu sou o Tutor de Golpes, o gentil{NEWLINE}aliado de quem põe a alma nas{CLEAR}batalhas Pokémon!{SCROLL}Divida uns BP comigo, e eu ensino{NEWLINE}ao seu Pokémon golpes que tocam{CLEAR}o coração. {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#21",
+      "source_sha256": "e0af01af8fac8c97996d640cc1232e5ee74a8268a9b79dd2cb04541dffe0b8b5",
+      "text": "Hum... Não há nenhum golpe que eu possa{NEWLINE}ensinar a esse Pokémon.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#22",
+      "source_sha256": "b45edd50d6ab67097f3ab4c33219ed4a11093161c2ef7c2edb436058d34c556e",
+      "text": "Ai, ai... Parece que você não tem{NEWLINE}BP suficientes.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#23",
+      "source_sha256": "061e4648053cc6847b0e18e36cb0fc69cc191dc1c5f70e454e24623bcda47121",
+      "text": "Desistir de ensinar um golpe{NEWLINE}a {VAR:0100:0}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#24",
+      "source_sha256": "68372e51996e82e0d7d90c3ec1c28b98cc98740d475d7ae491905dd16da30946",
+      "text": "{VAR:0100:0} quer{NEWLINE}aprender {VAR:0106:1}...{SCROLL}Mas {VAR:0100:0} já sabe{NEWLINE}quatro golpes!{SCROLL}Quer esquecer um golpe para{NEWLINE}aprender {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#25",
+      "source_sha256": "3c06120002e8dcd90759c4be7057ef188390666d31129621bac110515a50b4b5",
+      "text": "{VAR:0106:1} vai ser esquecido. É{NEWLINE}isso mesmo? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#26",
+      "source_sha256": "c508f91d06d26ffcb82b3ba01af8cae65e3949bb3d6fbd2938370bd7bc03fdff",
+      "text": "Então... você quer desistir{NEWLINE}de {VAR:0106:1}? {VAR:0200:0}",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#27",
+      "source_sha256": "746057e3f8aa61fa9a4aed068c4b7fa19bc29a64fced69a293ba1eb2de7fba3a",
+      "text": "{VAR:0100:0} desistiu de {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#28",
+      "source_sha256": "5ad9d9f34d6bb20958a8c5b75a47b6498855b44092b4c514718f3f2b0e94b352",
+      "text": "{VAR:0100:0} aprendeu {VAR:0106:1}!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#29",
+      "source_sha256": "81885ac3b9dc924825179c7a6dd4967b410be3d7735205bec1c53a4f1c1e310d",
+      "text": "Até mais! Volte quando juntar mais BP!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#30",
+      "source_sha256": "1324b5d2c995fc2c9ec970e2d29a72a6cc34a069ca6d2c4c5eea0bdfd1972471",
+      "text": "Olá, esta é a Casa dos Treinadores.{NEWLINE}Aqui, quem vai à Fronteira de Batalha{CLEAR}pode descansar e fazer contatos.{SCROLL}No subsolo, há também uma sala onde{NEWLINE}Treinadores podem batalhar à vontade.{SCROLL}Se quiser fazer amizade com outros{NEWLINE}Treinadores, é um ótimo lugar.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#31",
+      "source_sha256": "b1bb9960e56eec3171893b2706435a7e5febea9ba151eab66b4f9247aeff2f27",
+      "text": "Os Ases da Fronteira podem não ser{NEWLINE}famosos, mas, na escolha da Elite dos{CLEAR}Quatro, ficaram em segundo lugar por{CLEAR}muito pouco.{SCROLL}A força deles não deve nada à dos{NEWLINE}Líderes de Ginásio!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#32",
+      "source_sha256": "8e73a1c9a866a25c28413bc6bb99d962600dd035fd0110a5b19099fe56cd5633",
+      "text": "BP são os Pontos de Batalha, que{NEWLINE}você ganha batalhando na Fronteira{CLEAR}de Batalha.{SCROLL}Com eles, você pode aprender golpes{NEWLINE}muito úteis com o pessoal daqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#33",
+      "source_sha256": "e70b7cec3470d5100eb25c6d6261125894c7ed76c5ef04ecd0187add2361e0d9",
+      "text": "Viajar por várias cidades e batalhar com{NEWLINE}todo tipo de Treinador...{SCROLL}não serve só para treinar os{NEWLINE}Pokémon. É também uma chance de{CLEAR}ganhar experiência.{SCROLL}Aposto que o Campeão da Cidade de{NEWLINE}Pallet passou por todas as cidades{CLEAR}de Kanto!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#34",
+      "source_sha256": "6ec84fa76db23646c39b5c4e13cd3ec34ba7ddcfd76c87646e9dd569c45113b4",
+      "text": "Ufa...{SCROLL}Se as batalhas Pokémon deram canseira,{NEWLINE}descanse um pouquinho aqui!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#35",
+      "source_sha256": "806b354cca59238751d149277ee9cb39f161fdb485a5f6808ab4bc34bcdde8ab",
+      "text": "As batalhas de treino acontecem no{NEWLINE}salão do subsolo.{SCROLL}Treinadores confiantes, participem!{SCROLL}Comunique-se com amigos pelo Pokéwalker{NEWLINE}para trazê-los aqui!{SCROLL}Atenção: enquanto você estiver no{NEWLINE}subsolo, eles não virão, mesmo com{CLEAR}a comunicação!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#36",
+      "source_sha256": "73b81a24b927fba72fcff72879a048a3e157297ca1d13eb7af03d029f9908b1a",
+      "text": "Regras da Casa dos Treinadores{SCROLL}1. Você enfrenta um Treinador diferente{NEWLINE}de cada vez.{SCROLL}2. Pokémon acima do Nível 50{NEWLINE}batalham no Nível 50. Os que estão{CLEAR}abaixo não mudam.{SCROLL}3. Não é permitido usar itens da Mochila.{SCROLL}4. Itens de cura usados pelos Pokémon{NEWLINE}em batalha são devolvidos.{SCROLL}5. As batalhas não dão experiência.{SCROLL}6. Em compensação, quem vence ganha{NEWLINE}Pontos de Batalha!{SCROLL}Treinadores confiantes, participem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0450#37",
+      "source_sha256": "17d7128aaf21f621b023566236149fcd974a7d118a4888a437bf5de48049437a",
+      "text": "Um guia de estratégias de batalha...{SCROLL}A letra parece o rastro de um Onix. Não{NEWLINE}dá para entender nada...",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

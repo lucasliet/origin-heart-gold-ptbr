@@ -32,7 +32,7 @@ export async function applyPatch(createModule, io) {
 			printErr: (line) => stderr.push(line),
 		});
 	} catch (e) {
-		return { ok: false, message: 'Could not load the patcher (WebAssembly): ' + (e?.message || e) };
+		return { ok: false, message: 'Não foi possível carregar o aplicador de patch (WebAssembly): ' + (e?.message || e) };
 	}
 	let patchPos = 0;
 	module.readSource = (ptr, offset, size) => copyIn(io.readSource(Number(offset), size), ptr);
@@ -48,11 +48,11 @@ export async function applyPatch(createModule, io) {
 	module.reportError = (ptr) => { xdeltaMessage = module.UTF8ToString(ptr); };
 	try {
 		const code = module.callMain([String(BUFFER_SIZE), String(CACHE_BLOCKS), 'false']);
-		if (code !== 0) return { ok: false, code, message: xdeltaMessage || stderr.join('\n') || 'xdelta3 error ' + code };
+		if (code !== 0) return { ok: false, code, message: xdeltaMessage || stderr.join('\n') || 'erro xdelta3 ' + code };
 		return { ok: true };
 	} catch (e) {
 		const text = String(e?.message || e);
 		const oom = /memory|OOM|Cannot enlarge|abort/i.test(text + stderr.join(' '));
-		return { ok: false, oom, message: oom ? 'The browser ran out of memory while patching.' : 'The patcher stopped: ' + text };
+		return { ok: false, oom, message: oom ? 'O navegador ficou sem memória ao aplicar o patch.' : 'O aplicador foi interrompido: ' + text };
 	}
 }

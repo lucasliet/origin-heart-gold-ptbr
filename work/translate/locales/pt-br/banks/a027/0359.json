@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "locale": "pt-br",
+  "narc": "a027",
+  "bank": 359,
+  "source_bank_sha256": "e37be61df2d7371f528478a0dac2c8b20e1fc3745af952ff8870b4152850ec7c",
+  "strings": [
+    {
+      "ref": "a027/0359#0",
+      "source_sha256": "a41babcf3bb2cedfda805f833db0af93799671c07ccd086032cc2f51cfa31bf5",
+      "text": "“Que sorte achar um cantinho gostoso{NEWLINE}para descansar!”{SCROLL}É isso que você está pensando, não é?{SCROLL}Todo Treinador que passa quer{NEWLINE}descansar de graça aqui, mas não é{CLEAR}assim, não.{SCROLL}Para curar os Pokémon, a taxa é{NEWLINE}de $2000.{SCROLL}E aí? Quer curar os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#1",
+      "source_sha256": "7d1ff3b1f090bec4ced02f6ad9545fdf429133796a4466c252e9eba10dcefa5a",
+      "text": "Tem cara de quem tem dinheiro, mas é{NEWLINE}tão pão-duro!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#2",
+      "source_sha256": "a4bdc217a933afed06348cfb40551f6a942bacb33148680091f9aec1de8303e4",
+      "text": "A sua carteira está mais limpa que a{NEWLINE}sua cara.{SCROLL}Não tem nem $2000? Então nada de{NEWLINE}descansar aqui.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#3",
+      "source_sha256": "6b2aaa6704b2132a6b14e5dd2e499c22af8d2c0a40e01bfdf2e38fc2e77ede10",
+      "text": "Ótimo. Pode descansar tranquilamente{NEWLINE}um pouco.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#4",
+      "source_sha256": "341cee5f39039d5cc777d0172145ac9d6c1c69533365ecb6e45842ce16e64578",
+      "text": "Meu jovem, pelo jeito, você está indo à{NEWLINE}Liga Pokémon para disputar a Liga{CLEAR}Índigo, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#5",
+      "source_sha256": "7a0087ce72bad7916d9a9352e425059274eebbf6c5bdc0b07b7f751acf62fd83",
+      "text": "Mocinha, pelo jeito, você está indo à{NEWLINE}Liga Pokémon para disputar a Liga{CLEAR}Índigo, não é?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#6",
+      "source_sha256": "ad16711ef896db2c5c746dc996829398dc29600a328c9a642c179608cd2e0918",
+      "text": "Você aceita pagar para descansar aqui,{NEWLINE}não é como os outros. Então vou fazer a{CLEAR}gentileza de dar um conselho.{SCROLL}A Liga Índigo não é brincadeira.{NEWLINE}Os Treinadores de lá são todos{CLEAR}muito fortes.{SCROLL}Quem não vai bem preparado leva uma{NEWLINE}surra e pode até perder para sempre a{CLEAR}confiança como Treinador.{SCROLL}Para garantir a segurança dos seus{NEWLINE}Pokémon na Liga Índigo, que tal fazer um{CLEAR}seguro comigo?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#7",
+      "source_sha256": "f57d5d61678964f248bbcc0d251b6cd82cdc118247ec999f90cd45e3788f9e84",
+      "text": "Claro, me mostra esse seu seguro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#8",
+      "source_sha256": "4adbc392d48b0b6cd658ea043d7fc134cbb9beaeef1ca7c74688f6ce8a533a8d",
+      "text": "Tenho o título, dispenso seguro",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#9",
+      "source_sha256": "eb16419780771c6093c6105be787ed2342f117979fede60e51a8af6be3e07c38",
+      "text": "Você é {VAR:0103:0}, número um da Liga? Pare{NEWLINE}de brincadeira!{SCROLL}Dizem que {VAR:0103:0}, da Liga, é a pessoa{NEWLINE}mais forte que existe.{SCROLL}Vence um Machamp na queda de braço,{NEWLINE}corre mais que um Dodrio e pensa mais{CLEAR}rápido que um Alakazam.{SCROLL}Não pode ser um pirralho como você.{SCROLL}O meu seguro nem é caro.{SCROLL}São só $500 cada. Nada de inventar{NEWLINE}história para economizar, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#10",
+      "source_sha256": "8200e22853d3c7fe5f168494d60b01d03547ed312264a679e5efaa8076ad77c7",
+      "text": "He-he, é isso aí. O que eu vendo é{NEWLINE}a Apólice de Fraqueza, feita só{CLEAR}para Pokémon.{SCROLL}Quando o seu Pokémon leva um golpe no{NEWLINE}ponto fraco, o Ataque e o Atq. Esp.{CLEAR}dele sobem muito.{SCROLL}Para você, só $500 cada. Quantas{NEWLINE}vai querer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#11",
+      "source_sha256": "4e61c38c1e3d232e583b4af99fcd4a39f9c663e19d6c202e54eac6977755ea3e",
+      "text": "Apól. Fraqueza{NEWLINE}1 por $500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#12",
+      "source_sha256": "c83fd1878733a9a23c5f12623f218840a04d5458bff18052907844d07a3ead9c",
+      "text": "Apól. Fraqueza{NEWLINE}5 por $2500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#13",
+      "source_sha256": "60e8f0cd322adfe6aacb82ff477d9137f87fcd8ce5b4a30e446b490336010306",
+      "text": "Apól. Fraqueza{NEWLINE}10 por $5000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#14",
+      "source_sha256": "abb7e316628a9992657309d88704d37bc046318ef5799cefbc5c6acf30ff0de5",
+      "text": "Apól. Fraqueza{NEWLINE}20 por $10000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#15",
+      "source_sha256": "c0d71e880bd347c1260c0d9af2db078e68b01afdd5b1579adccec9188d9f634a",
+      "text": "Nada, valeu",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#16",
+      "source_sha256": "f0c903d0a921bcb2cdb89529a18a34339e0171bead43396cc934b0ce2550e017",
+      "text": "Quando quiser comprar, é só{NEWLINE}me procurar!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#17",
+      "source_sha256": "e424f367ce6ec12fc1fc292401f6e1ed70f904e80445aef838d336e6f5b9f8c4",
+      "text": "Pronto, aqui está o seu seguro.{NEWLINE}Guarde bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#18",
+      "source_sha256": "ab96b4361fc7a5d01b890bf7001a1511822c2a9c12e0ef0d1c8218f06065343f",
+      "text": "O dinheiro que você tem aí não dá para{NEWLINE}comprar nada!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#19",
+      "source_sha256": "af567658242644ad5ef68f2e2d7f2f60bd2f5654076381e9c87f99e0709b9a96",
+      "text": "De volta? Quer comprar um seguro para{NEWLINE}os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#20",
+      "source_sha256": "51066fff50df6bba557a61c5ccbf2e99318568dd071f994225c029aa4e00c941",
+      "text": "Então quer descansar aqui? São $2000{NEWLINE}por vez.",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#21",
+      "source_sha256": "f8580f69f1b6985f6f93770aca566b0cfc28ec154c25e75bbbb6c3724bd307b3",
+      "text": "Não quer nada? Então veio fazer o{NEWLINE}que aqui?{SCROLL}Não atrapalhe os meus negócios!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#22",
+      "source_sha256": "4833e76b9e3a30700c919dfc12a77083eb9113ec1716d5675c185df358666ba0",
+      "text": "Você aceita pagar para descansar aqui,{NEWLINE}não é como os outros. Então vou fazer a{CLEAR}gentileza de dar um conselho.{SCROLL}A Liga Índigo não é brincadeira.{NEWLINE}Os Treinadores de lá são todos{CLEAR}muito fortes.{SCROLL}Quem não vai bem preparado leva uma{NEWLINE}surra e pode até perder para sempre a{CLEAR}confiança como Treinador.{SCROLL}Para os seus Pokémon aguentarem por um{NEWLINE}fio, mesmo levando uma surra na Liga{CLEAR}Índigo, posso vender uma Faixa Foco.{SCROLL}E aí? Vai querer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#23",
+      "source_sha256": "f28c20c7e52ac337efc4c190ee1c34d1ca6be8ff67658e7b593d95746d17c781",
+      "text": "Uma Faixa Foco viria a calhar",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#24",
+      "source_sha256": "cfdc260259d2c3bd61ff89ccd2a112967a62c838fac2baa4b34e082a5b280aaf",
+      "text": "Com o título, só eu é que bato",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#25",
+      "source_sha256": "5eb775d18d25683eede438b646ea907456365903b6c26bf0169d661aaa2b4e05",
+      "text": "Você é {VAR:0103:0}, número um da Liga? Pare{NEWLINE}de brincadeira!{SCROLL}Dizem que {VAR:0103:0}, da Liga, é a pessoa{NEWLINE}mais forte que existe.{SCROLL}Vence um Machamp na queda de braço,{NEWLINE}corre mais que um Dodrio e pensa mais{CLEAR}rápido que um Alakazam.{SCROLL}Não pode ser um pirralho como você.{SCROLL}A minha Faixa Foco também não é cara.{SCROLL}São só $500 cada. Nada de inventar{NEWLINE}história para economizar, tá?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#26",
+      "source_sha256": "68fcd114a3ca4e9f2fbbf90327c916eeee2f35069f902aa69e19c25d1fcf3318",
+      "text": "He-he, segurando uma Faixa Foco, um{NEWLINE}Pokémon com os PS cheios não cai com um{CLEAR}golpe só.{SCROLL}E custa só $500 cada. Uma pechincha!{NEWLINE}Quantas vai querer?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#27",
+      "source_sha256": "b300cf95bb8c87b25cb47bf15f414ec752c9067cbe48c8357c220fd214415c65",
+      "text": "Faixa Foco{NEWLINE}1 por $500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#28",
+      "source_sha256": "40f3c3a609ab3d77a751f94ad15a78fecb177b5f04ff00b2b122aaeec163f5d1",
+      "text": "Faixa Foco{NEWLINE}5 por $2500",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#29",
+      "source_sha256": "8333208c25040ac70875283bdc35d8039aa2fba66ef64610ae9842a13ee56311",
+      "text": "Faixa Foco{NEWLINE}10 por $5000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#30",
+      "source_sha256": "fb1f33a1c51f50321cd0312ca59aff65e0f80e6ecfc8e18d75939b4883d2f677",
+      "text": "Faixa Foco{NEWLINE}20 por $10000",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#31",
+      "source_sha256": "28cea41a30227da4c7c1b1c9f46a3ce27ab16f1d1b3e421846ba95e3ca15b436",
+      "text": "Pronto, aqui está a sua faixa.{NEWLINE}Guarde bem!",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    },
+    {
+      "ref": "a027/0359#32",
+      "source_sha256": "64721925c7a1296c579623d01711912f377a7869dc1e9140f7e208cd5250f54c",
+      "text": "De volta? Quer comprar uma faixa para{NEWLINE}os seus Pokémon?",
+      "status": "reviewed",
+      "provenance": {
+        "kind": "agent"
+      },
+      "alignment": {
+        "state": "reviewed"
+      }
+    }
+  ]
+}

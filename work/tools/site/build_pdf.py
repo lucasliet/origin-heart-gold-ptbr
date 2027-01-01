@@ -25,8 +25,8 @@ SITE_URL = os.environ.get('GUIDE_PUBLIC_URL', '')
 
 TEMPLATE_HEADER = r'''
 #set page(paper: "a4", margin: (x: 2cm, y: 2.2cm), numbering: "1",
-  header: context { if counter(page).get().first() > 2 [ #set text(8pt, fill: luma(120)); Origin HeartGold · Quest guide #h(1fr) #counter(page).display() ] })
-#set text(font: ("Noto Sans", "Helvetica Neue", "Arial", "PingFang SC", "Noto Sans CJK SC"), size: 9.5pt, lang: "en")
+  header: context { if counter(page).get().first() > 2 [ #set text(8pt, fill: luma(120)); Origin HeartGold · Guia de missões #h(1fr) #counter(page).display() ] })
+#set text(font: ("Noto Sans", "Helvetica Neue", "Arial", "PingFang SC", "Noto Sans CJK SC"), size: 9.5pt, lang: "pt", region: "BR")
 #set par(justify: false, leading: 0.6em)
 #show heading.where(level: 1): it => { pagebreak(weak: true); block(below: 1em, text(20pt, weight: "bold", fill: rgb("#8c6400"), it.body)) }
 #show heading.where(level: 2): it => block(above: 1.4em, below: 0.6em, sticky: true, text(12pt, weight: "bold", it.body))
@@ -67,13 +67,13 @@ def chapter_markdown(ch, blocks):
     """One chapter file -> Markdown: title, intro, walkthrough, then its quest entries."""
     out = ['# ' + ch['title'], '', ch['intro'].strip(), '']
     if ch['steps']:
-        out += ['## Walkthrough', '']
+        out += ['## Detonado', '']
         for st in ch['steps']:
             out += [st['text'].strip(), '']
             if st.get('unlocks'):
-                out += ['Opens up:', ''] + ['- ' + QUEST_TITLES[q] for q in st['unlocks']] + ['']
+                out += ['Desbloqueia:', ''] + ['- ' + QUEST_TITLES[q] for q in st['unlocks']] + ['']
             if st.get('closes'):
-                out += ['**Warning: this closes for good:**', ''] + ['- ' + QUEST_TITLES[q] for q in st['closes']] + ['']
+                out += ['**Aviso: fazer isso encerra para sempre:**', ''] + ['- ' + QUEST_TITLES[q] for q in st['closes']] + ['']
     for q in ch['quests']:
         out += [blocks[q['id']].rstrip('\n'), '']
         extra = [x for x in (q.get('available_note'), q.get('level_note')) if x]
@@ -93,16 +93,16 @@ def prepare(fn, text):
     lines = text.rstrip('\n').split('\n')
     out, skip = [], False
     for ln in lines:
-        if re.match(r'^\[← Guide index\]\(README\.md\)\s*$', ln):
+        if re.match(r'^\[← (?:Guide index|Índice do guia)\]\(README\.md\)\s*$', ln):
             continue
-        if ln.strip() == '**Quests on this page:**':
+        if ln.strip() in ('**Quests on this page:**', '**Missões nesta página:**'):
             skip = True
             continue
         if skip:
             if ln.startswith('- ') or not ln.strip():
                 continue
             skip = False
-        if re.match(r'^\*Sources?:\*', ln):
+        if re.match(r'^\*(?:Sources?|Fontes?):\*', ln):
             continue
         if re.match(r'^<!--\s*quest:.*-->\s*$', ln.strip()):
             continue  # quest metadata for the website (see sync_guide.py)
@@ -145,12 +145,12 @@ def main(argv=None):
     intro = open(os.path.join(GUIDE, 'README.md'), encoding='utf-8').read()
     intro_par = '\n\n'.join(p for p in intro.split('\n\n')[1:4] if not p.startswith('#'))
     today = datetime.date.today().isoformat()
-    title = ['---', 'title: "Origin HeartGold — Quest Guide"',
-             'subtitle: "起源心金 v4.0.3 · English · side quests, puzzles and easy-to-miss events"',
+    title = ['---', 'title: "Origin HeartGold — Guia de Missões"',
+             'subtitle: "起源心金 v4.0.3 · Português (PT-BR) · missões secundárias, quebra-cabeças e eventos fáceis de perder"',
              'date: "%s"' % today, '---', '',
              intro_par, '',
-             ('The full guide, with the Pokédex, every location, items, trainers and move tutors, is online at <%s>. '
-              'Report mistakes there.' % SITE_URL) if SITE_URL else '', '']
+             ('O guia completo, com Pokédex, todos os locais, itens, treinadores e tutores de golpes, está online em <%s>. '
+              'Informe erros por lá.' % SITE_URL) if SITE_URL else '', '']
     blocks = quest_blocks()
     for q, text in blocks.items():
         QUEST_TITLES[q] = text.split('\n')[0][3:].strip()
@@ -172,9 +172,9 @@ def main(argv=None):
         hdr = os.path.join(tmp, 'header.typ')
         open(src, 'w', encoding='utf-8').write(md)
         open(hdr, 'w', encoding='utf-8').write(TEMPLATE_HEADER)
-        cmd = ['pandoc', src, '-f', 'gfm+yaml_metadata_block', '-o', a.out, '--pdf-engine=typst',
+        cmd = ['pandoc', src, '-f', 'gfm+yaml_metadata_block-tex_math_dollars', '--wrap=none', '-o', os.path.abspath(a.out), '--pdf-engine=typst',
                '--toc', '--toc-depth=1', '--resource-path=' + GUIDE, '-H', hdr, '-V', 'papersize=a4']
-        r = subprocess.run(cmd, capture_output=True, text=True)
+        r = subprocess.run(cmd, capture_output=True, text=True, cwd=GUIDE)
         if r.returncode:
             print(r.stderr[-3000:])
             return r.returncode
